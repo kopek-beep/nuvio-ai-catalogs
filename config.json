@@ -1,0 +1,85 @@
+{
+  "addon_id": "community.nuvio.ai.simkl.pl",
+  "addon_name": "AI Polecane (SIMKL)",
+  "addon_description": "Automatyczne, samouczace sie katalogi AI dla Nuvio ARC (Filmy, Seriale, Polskie, Dla Dzieci 9 lat).",
+  "catalog_language": "pl-PL",
+  "reason_language": "Polish",
+  "gemini_models": [
+    "gemini-4-hydrogen",
+    "gemini-3.8-flash",
+    "gemini-3.6-flash",
+    "gemini-3.5-flash-lite"
+  ],
+  "deduplicate_across_catalogs": true,
+  "catalog_names": {
+    "movies": "Filmy",
+    "series": "Seriale",
+    "polish_movies": "Polskie Filmy",
+    "polish_series": "Polskie Seriale",
+    "kids_movies": "Filmy dla Dzieci (9 lat)",
+    "kids_series": "Seriale dla Dzieci (9 lat)"
+  },
+  "catalog_sizes": {
+    "movies": 25,
+    "series": 25,
+    "polish_movies": 20,
+    "polish_series": 20,
+    "kids_movies": 20,
+    "kids_series": 20
+  },
+  "filters": {
+    "general": {
+      "min_tmdb_rating": 6.4,
+      "min_tmdb_votes_movies": 100,
+      "min_tmdb_votes_series": 50,
+      "exclude_original_languages": [
+        "pl"
+      ],
+      "exclude_genres": [],
+      "allow_unreleased": false
+    },
+    "polish": {
+      "min_tmdb_rating": 6.0,
+      "min_tmdb_votes_movies": 25,
+      "min_tmdb_votes_series": 15,
+      "min_year": 1995,
+      "exclude_genres": [],
+      "allow_unreleased": false
+    },
+    "kids": {
+      "target_age": 9,
+      "min_tmdb_rating": 6.4,
+      "min_tmdb_votes_movies": 120,
+      "min_tmdb_votes_series": 40,
+      "min_year": 1995,
+      "max_us_movie_cert": "PG",
+      "blocked_movie_certs": [
+        "PG-13",
+        "R",
+        "NC-17",
+        "16",
+        "18"
+      ],
+      "blocked_tv_ratings": [
+        "TV-14",
+        "TV-MA",
+        "16",
+        "18",
+        "R"
+      ],
+      "blocked_genre_ids": [
+        27,
+        53,
+        80,
+        10749,
+        10768
+      ],
+      "kids_interests_hint": "adventure, fantasy, smart comedy, sports/teamwork, STEM/science curiosity, mystery for kids, Pixar/DreamWorks/Ghibli/live-action family hits — NO preschool/toddler cartoons (ages 2-5) and NO horror/teen violence"
+    }
+  },
+  "feedback_loop": {
+    "stale_after_days": 21,
+    "cooldown_days": 90,
+    "seed_count_per_type": 12
+  }
+}
