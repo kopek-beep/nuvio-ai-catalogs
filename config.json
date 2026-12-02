@@ -1,80 +1,213 @@
 {
-  "addon_id": "community.nuvio.ai.simkl.pl",
+  "addon_id": "community.nuvio.ai.simkl.pl.v5",
   "addon_name": "AI Polecane (SIMKL)",
-  "addon_description": "Automatyczne, samouczace sie katalogi AI dla Nuvio ARC (Filmy, Seriale, Polskie, Dla Dzieci 9 lat).",
+  "addon_description": "18 osobnych katalogow AI dla Nuvio ARC (Nowosci = ostatnie 6 mies., Top 5 lat, Popularne w Polsce; 2 osobne manifesty: Dorosli i Dzieci 9 lat — bez Anime).",
   "catalog_language": "pl-PL",
   "reason_language": "Polish",
+  "block_anime": true,
   "gemini_models": [
-    "gemini-4-hydrogen",
-    "gemini-3.8-flash",
     "gemini-3.6-flash",
-    "gemini-3.5-flash-lite"
+    "gemini-3.5-flash-lite",
+    "gemini-3.8-flash",
+    "gemini-4-hydrogen"
   ],
-  "deduplicate_across_catalogs": true,
-  "catalog_names": {
-    "movies": "Filmy",
-    "series": "Seriale",
-    "polish_movies": "Polskie Filmy",
-    "polish_series": "Polskie Seriale",
-    "kids_movies": "Filmy dla Dzieci (9 lat)",
-    "kids_series": "Seriale dla Dzieci (9 lat)"
+  "performance": {
+    "tmdb_workers": 12,
+    "gemini_workers": 2,
+    "hero_picks_with_reason": 20,
+    "cache_ttl_days": 30,
+    "max_cache_entries": 4000
   },
   "catalog_sizes": {
-    "movies": 25,
-    "series": 25,
-    "polish_movies": 20,
-    "polish_series": 20,
-    "kids_movies": 20,
-    "kids_series": 20
+    "new_movies": 100,
+    "new_series": 100,
+    "top5_movies": 100,
+    "top5_series": 100,
+    "pop_pl_movies": 100,
+    "pop_pl_series": 100,
+    "pl_new_movies": 100,
+    "pl_new_series": 100,
+    "pl_top5_movies": 100,
+    "pl_top5_series": 100,
+    "pl_pop_movies": 100,
+    "pl_pop_series": 100,
+    "kids_new_movies": 100,
+    "kids_new_series": 100,
+    "kids_top_movies": 100,
+    "kids_top_series": 100,
+    "kids_pop_movies": 100,
+    "kids_pop_series": 100
+  },
+  "catalog_names": {
+    "new_movies": "Nowości Filmy",
+    "new_series": "Nowości Seriale",
+    "top5_movies": "Najlepiej Oceniane Filmy (do 5 lat)",
+    "top5_series": "Najlepiej Oceniane Seriale (do 5 lat)",
+    "pop_pl_movies": "Filmy Popularne teraz w Polsce",
+    "pop_pl_series": "Seriale Popularne teraz w Polsce",
+    "pl_new_movies": "Polskie Nowości Filmy",
+    "pl_new_series": "Polskie Nowości Seriale",
+    "pl_top5_movies": "Polskie Najlepiej Oceniane Filmy (do 5 lat)",
+    "pl_top5_series": "Polskie Najlepiej Oceniane Seriale (do 5 lat)",
+    "pl_pop_movies": "Filmy Polskie Popularne teraz w Polsce",
+    "pl_pop_series": "Seriale Polskie Popularne teraz w Polsce",
+    "kids_new_movies": "Nowe Filmy dla Dzieci (9 lat)",
+    "kids_new_series": "Nowe Seriale dla Dzieci (9 lat)",
+    "kids_top_movies": "Najlepiej Oceniane Filmy dla Dzieci (9 lat)",
+    "kids_top_series": "Najlepiej Oceniane Seriale dla Dzieci (9 lat)",
+    "kids_pop_movies": "Filmy dla Dzieci Popularne teraz w Polsce",
+    "kids_pop_series": "Seriale dla Dzieci Popularne teraz w Polsce"
   },
   "filters": {
-    "general": {
-      "min_tmdb_rating": 6.4,
-      "min_tmdb_votes_movies": 100,
-      "min_tmdb_votes_series": 50,
+    "general_new": {
+      "lookback_months": 6,
+      "min_tmdb_rating": 6.2,
+      "min_tmdb_votes_movies": 20,
+      "min_tmdb_votes_series": 10,
       "exclude_original_languages": [
         "pl"
       ],
-      "exclude_genres": [],
-      "allow_unreleased": false
+      "exclude_tv_genre_ids": [
+        10762,
+        10763,
+        10764,
+        10766,
+        10767
+      ]
     },
-    "polish": {
+    "general_top5": {
+      "lookback_years": 5,
+      "min_tmdb_rating": 7.0,
+      "min_tmdb_votes_movies": 250,
+      "min_tmdb_votes_series": 100,
+      "exclude_original_languages": [
+        "pl"
+      ],
+      "exclude_tv_genre_ids": [
+        10762,
+        10763,
+        10764,
+        10766,
+        10767
+      ]
+    },
+    "general_popular_pl": {
       "min_tmdb_rating": 6.0,
-      "min_tmdb_votes_movies": 25,
-      "min_tmdb_votes_series": 15,
-      "min_year": 1995,
-      "exclude_genres": [],
-      "allow_unreleased": false
+      "min_tmdb_votes_movies": 40,
+      "min_tmdb_votes_series": 20,
+      "exclude_original_languages": [
+        "pl"
+      ],
+      "exclude_tv_genre_ids": [
+        10762,
+        10763,
+        10764,
+        10766,
+        10767
+      ]
+    },
+    "polish_new": {
+      "lookback_months": 6,
+      "min_tmdb_rating": 5.0,
+      "min_tmdb_votes_movies": 2,
+      "min_tmdb_votes_series": 1,
+      "exclude_tv_genre_ids": [
+        10762,
+        10763,
+        10764,
+        10766,
+        10767
+      ]
+    },
+    "polish_top5": {
+      "lookback_years": 5,
+      "min_tmdb_rating": 6.0,
+      "min_tmdb_votes_movies": 15,
+      "min_tmdb_votes_series": 8,
+      "exclude_tv_genre_ids": [
+        10762,
+        10763,
+        10764,
+        10766,
+        10767
+      ]
+    },
+    "polish_popular_pl": {
+      "min_tmdb_rating": 5.5,
+      "min_tmdb_votes_movies": 5,
+      "min_tmdb_votes_series": 3,
+      "exclude_tv_genre_ids": [
+        10762,
+        10763,
+        10764,
+        10766,
+        10767
+      ]
     },
     "kids": {
       "target_age": 9,
-      "min_tmdb_rating": 6.4,
-      "min_tmdb_votes_movies": 120,
-      "min_tmdb_votes_series": 40,
-      "min_year": 1995,
+      "new_lookback_months": 6,
+      "top_min_year": 1980,
+      "min_tmdb_rating_new": 6.0,
+      "min_tmdb_rating_top": 6.8,
+      "min_tmdb_rating_pop": 6.0,
+      "min_tmdb_votes_movies_new": 10,
+      "min_tmdb_votes_series_new": 5,
+      "min_tmdb_votes_movies_top": 120,
+      "min_tmdb_votes_series_top": 30,
+      "min_tmdb_votes_movies_pop": 30,
+      "min_tmdb_votes_series_pop": 15,
+      "polish_min_votes": 2,
       "max_us_movie_cert": "PG",
+      "required_any_genre_ids_movie": [
+        10751,
+        16
+      ],
+      "required_any_genre_ids_series": [
+        10762,
+        10751,
+        16
+      ],
       "blocked_movie_certs": [
         "PG-13",
         "R",
         "NC-17",
+        "15",
         "16",
-        "18"
+        "18",
+        "MA15+"
       ],
       "blocked_tv_ratings": [
         "TV-14",
         "TV-MA",
+        "15",
         "16",
         "18",
-        "R"
+        "R",
+        "MA15+"
       ],
       "blocked_genre_ids": [
         27,
         53,
         80,
         10749,
+        10763,
+        10764,
+        10766,
+        10767,
         10768
       ],
-      "kids_interests_hint": "adventure, fantasy, smart comedy, sports/teamwork, STEM/science curiosity, mystery for kids, Pixar/DreamWorks/Ghibli/live-action family hits — NO preschool/toddler cartoons (ages 2-5) and NO horror/teen violence"
+      "preferred_studios": [
+        "Pixar",
+        "Walt Disney Animation Studios",
+        "Walt Disney Pictures",
+        "DreamWorks Animation",
+        "Cartoon Saloon",
+        "Aardman Animations",
+        "Laika",
+        "Blue Sky Studios"
+      ],
+      "kids_style_guidance": "Favor CALM, thoughtful, wise, educational, and heartwarming productions (Disney, Pixar, DreamWorks, Cartoon Saloon, Laika, Aardman, nature/science/adventure stories, smart family comedies, beloved family live-action classics like Home Alone / Kevin sam w domu, Home Alone 2, Paddington, Matilda, AND quality Polish kids/family productions). STRICTLY REJECT ALL Anime (Japanese animation), hyperactive overstimulating brainrot cartoons, toddler/preschool shows (ages 2-5 like Peppa Pig, Cocomelon, Paw Patrol, Teletubbies), and anything scary, violent, or teen/adult-oriented (PG-13/TV-14/TV-MA)."
     }
   },
   "feedback_loop": {
