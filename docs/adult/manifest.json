@@ -1,0 +1,38 @@
+{
+  "id": "community.nuvio.ai.simkl.pl.adult",
+  "version": "2.0.0",
+  "name": "AI Polecane (SIMKL)",
+  "description": "Filmy, Seriale, Polskie Filmy i Seriale.",
+  "resources": [
+    "catalog"
+  ],
+  "types": [
+    "movie",
+    "series"
+  ],
+  "idPrefixes": [
+    "tt"
+  ],
+  "catalogs": [
+    {
+      "type": "movie",
+      "id": "ai-filmy",
+      "name": "Filmy"
+    },
+    {
+      "type": "series",
+      "id": "ai-seriale",
+      "name": "Seriale"
+    },
+    {
+      "type": "movie",
+      "id": "ai-polskie-filmy",
+      "name": "Polskie Filmy"
+    },
+    {
+      "type": "series",
+      "id": "ai-polskie-seriale",
+      "name": "Polskie Seriale"
+    }
+  ]
+}

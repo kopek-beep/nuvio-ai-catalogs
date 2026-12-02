@@ -1,0 +1,28 @@
+{
+  "id": "community.nuvio.ai.simkl.pl.kids",
+  "version": "2.0.0",
+  "name": "AI Dla Dzieci (9 lat)",
+  "description": "Bezpieczne Filmy i Seriale AI dla 9-latków.",
+  "resources": [
+    "catalog"
+  ],
+  "types": [
+    "movie",
+    "series"
+  ],
+  "idPrefixes": [
+    "tt"
+  ],
+  "catalogs": [
+    {
+      "type": "movie",
+      "id": "ai-kids-filmy",
+      "name": "Filmy dla Dzieci (9 lat)"
+    },
+    {
+      "type": "series",
+      "id": "ai-kids-seriale",
+      "name": "Seriale dla Dzieci (9 lat)"
+    }
+  ]
+}

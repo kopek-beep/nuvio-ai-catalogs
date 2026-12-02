@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="pl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>AI Polecane (SIMKL) — Nuvio ARC</title>
+<style>
+  body { font-family: system-ui, -apple-system, sans-serif; background: #0d1117; color: #e6edf3; max-width: 780px; margin: 2rem auto; padding: 0 1.25rem; line-height: 1.55; }
+  h1 { font-size: 1.7rem; margin-bottom: 0.25rem; }
+  .muted { color: #8b949e; font-size: 0.9rem; }
+  .card { background: #161b22; border: 1px solid #30363d; border-radius: 12px; padding: 1.25rem; margin: 1.25rem 0; }
+  .url-row { margin-top: 0.9rem; }
+  .url-label { font-size: 0.85rem; color: #c9d1d9; margin-bottom: 0.25rem; font-weight: 600; }
+  .url-box { display: flex; gap: 0.5rem; }
+  input { flex: 1; background: #0d1117; color: #58a6ff; border: 1px solid #30363d; border-radius: 8px; padding: 0.55rem 0.75rem; font-family: monospace; font-size: 0.85rem; }
+  button { background: #238636; color: #fff; border: none; border-radius: 8px; padding: 0.55rem 0.9rem; font-weight: 600; cursor: pointer; white-space: nowrap; }
+  button:hover { background: #2ea043; }
+  .tag { display: inline-block; padding: 0.2rem 0.6rem; border-radius: 999px; font-size: 0.8rem; margin: 0.2rem 0.25rem 0.2rem 0; }
+  .pos { background: #1b3a2b; color: #7ee787; border: 1px solid #2ea043; }
+  .neg { background: #3b1c20; color: #ffa198; border: 1px solid #f85149; }
+  ul { padding-left: 1.2rem; }
+</style>
+</head>
+<body>
+  <h1>AI Polecane (SIMKL)</h1>
+  <div class="muted">Ostatnia aktualizacja: 2026-12-02T00:44:36Z · Trafienia: 0 · Pudła: 0 · Cooldown: 0</div>
+
+  <div class="card">
+    <strong>Podłącz do Nuvio ARC (wybierz wariant)</strong>
+    <div class="url-row">
+      <div class="url-label">1. Wszystkie 6 katalogów razem (Filmy, Seriale, Polskie, Dla Dzieci 9 lat):</div>
+      <div class="url-box">
+        <input id="urlAll" readonly>
+        <button onclick="copyField('urlAll', this)">Kopiuj</button>
+      </div>
+    </div>
+    <div class="url-row">
+      <div class="url-label">2. Tylko dla dorosłych (Filmy, Seriale, Polskie Filmy, Polskie Seriale):</div>
+      <div class="url-box">
+        <input id="urlAdult" readonly>
+        <button onclick="copyField('urlAdult', this)">Kopiuj</button>
+      </div>
+    </div>
+    <div class="url-row">
+      <div class="url-label">3. Tylko profil dziecięcy (Filmy i Seriale dla Dzieci 9 lat):</div>
+      <div class="url-box">
+        <input id="urlKids" readonly>
+        <button onclick="copyField('urlKids', this)">Kopiuj</button>
+      </div>
+    </div>
+  </div>
+
+  <div class="card">
+    <strong>Aktywne katalogi</strong>
+    <ul><li><strong>Filmy</strong>: 25 tytułów</li><li><strong>Seriale</strong>: 25 tytułów</li><li><strong>Polskie Filmy</strong>: 18 tytułów</li><li><strong>Polskie Seriale</strong>: 20 tytułów</li><li><strong>Filmy dla Dzieci (9 lat)</strong>: 20 tytułów</li><li><strong>Seriale dla Dzieci (9 lat)</strong>: 20 tytułów</li></ul>
+  </div>
+
+  <div class="card">
+    <strong>Profil gustu AI (katalogi dla dorosłych)</strong>
+    <p>Profil widza koncentruje się wokół kina i seriali o wysokim ciężarze gatunkowym, surowym realizmie oraz silnym zakorzenieniu w historii lub realiach społecznych. Najwyższe oceny dla takich dzieł jak Wołyń (10/10), Szeregowiec Ryan (10/10) oraz Lista Schindlera (8/10) potwierdzają wyraźne upodobanie do bezkompromisowych, naturalistycznych dramatów wojennych i historycznych, które nie łagodzą okrucieństwa w imię rozrywki. Rdzeniem gustu jest szeroko pojęta kinematografia polska: od bezlitosnej analizy traum, uzależnień i patologii społecznych w kinie Wojciecha Smarzowskiego (Dom zły, Róża, Drogówka, Pod Mocnym Aniołem, Dom dobry) oraz tragikomicznym nurcie Marka Koterskiego (Dzień świra), przez klasykę historyczną i PRL-owską satyrę (Potop, Miś, Seksmisja, Znachor), po współczesne dramaty, biografie (Boże Ciało, Bogowie, Jesteś Bogiem) i mroczne rodzime seriale (Wataha, Ślepnąc od świateł, Wielka woda). W produkcjach zagranicznych widz preferuje gęste, metodycznie prowadzone seriale śledcze i dramaty oparte na faktach (Broadchurch, The Fall, Czarnobyl, Lekomania, The Long Shadow), w których napięcie wynika z psychologii postaci i autentyzmu sytuacji, a nie z taniej sensacji. Ważnym uzupełnieniem są precyzyjne thrillery psychologiczne (Zaginiona dziewczyna, Wyspa tajemnic) oraz surowe historie przetrwania (Zjawa, Helikopter w ogniu). Bardzo niska ocena serialu Ozark (3/10) wyznacza wyraźną granicę: widz odrzuca sterylne, cyniczne amerykańskie dramaty kryminalne o antybohaterach, w których narracja opiera się na sztucznej eskalacji kłamstw, powtarzalnych komplikacjach biznesowo-kartelowych i braku emocjonalnej lub społecznej wiarygodności.</p>
+    <div><span class='tag pos'>Bezkompromisowy realizm historyczny oraz brutalne, naturalistyczne dramaty wojenne (Wołyń, Szeregowiec Ryan, Pianista)</span><span class='tag pos'>Polskie kino społeczno-obyczajowe demaskujące patologie, traumy i naturę ludzką (twórczość Smarzowskiego, Boże Ciało, Cicha noc)</span><span class='tag pos'>Metodyczne, mroczne seriale kryminalne i proceduralne o powolnym, gęstym tempie (Broadchurch, The Fall, Wataha, The Long Shadow)</span><span class='tag pos'>Dramaty i miniseriale oparte na faktach oraz katastrofach stawiające na autentyzm detali (Czarnobyl, Lekomania, Wielka woda, Bogowie)</span><span class='tag pos'>Thrillery psychologiczne oparte na zagadce, paranoi i niejednoznacznej perspektywie (Wyspa tajemnic, Zaginiona dziewczyna, Jestem mordercą)</span><span class='tag pos'>Polska klasyka komediowa i satyra społeczna z okresu PRL oraz przełomu wieków (Miś, Dzień świra, Kiler, Sami swoi)</span><span class='tag pos'>Epickie kino historyczne i surowe opowieści o przetrwaniu lub heroizmie (Potop, Znachor, Braveheart, Zjawa)</span><span class='tag pos'>Mroczny kryminał miejski lub pograniczny głęboko osadzony w lokalnym kontekście kulturowym (Ślepnąc od świateł, Symetria, Furioza)</span><span class='tag pos'>Kino autorskie i gatunkowe o wysokich walorach narracyjnych oraz wyrazistej atmosferze zagrożenia (Interstellar, Django, Układ zamknięty)</span><span class='tag pos'>Poruszające biografie i dramaty psychologiczne o zmaganiach z przeciwnościami losu (Piękny umysł, Nietykalni, Jesteś Bogiem)</span><span class='tag pos'>Polskie kino sensacyjno-obyczajowe z wyrazistym rysem psychologicznym (Sara, Chłopaki nie płaczą, Mała Róża)</span><span class='tag pos'>Seriale i filmy katastroficzne oraz dokumentalne analizujące prawdziwe tragedie (Ostatnie dni, Wielka woda, Czarnobyl)</span></div>
+    <div style="margin-top:0.5rem;"><span class='tag neg'>Wielosezonowe amerykańskie seriale kryminalne oparte na sztucznej eskalacji intrygi i ciągłych zwrotach akcji (jak Ozark)</span><span class='tag neg'>Chłodny, sterylny cynizm oraz brak moralnego lub emocjonalnego zakorzenienia głównych bohaterów</span><span class='tag neg'>Powtarzalne schematy antybohaterów uwikłanych w telenowelowe konflikty kartelowo-finansowe</span><span class='tag neg'>Powierzchowna, czysto rozrywkowa akcja pozbawiona ciężaru psychologicznego, historycznego lub społecznego</span><span class='tag neg'>Płaskie, plastikowe kino gatunkowe oderwane od realiów kulturowych i wiarygodnej psychologii postaci</span></div>
+  </div>
+
+<script>
+  document.getElementById('urlAll').value = new URL('manifest.json', window.location.href).href;
+  document.getElementById('urlAdult').value = new URL('adult/manifest.json', window.location.href).href;
+  document.getElementById('urlKids').value = new URL('kids/manifest.json', window.location.href).href;
+  function copyField(id, btn) {
+    navigator.clipboard.writeText(document.getElementById(id).value);
+    btn.textContent = 'Skopiowano!';
+    setTimeout(() => btn.textContent = 'Kopiuj', 1500);
+  }
+</script>
+</body>
+</html>

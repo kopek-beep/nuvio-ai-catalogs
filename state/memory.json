@@ -1,7 +1,776 @@
 {
-  "last_run_utc": null,
-  "taste_profile": "",
-  "shown_history": {},
+  "last_run_utc": "2026-12-02T00:44:36Z",
+  "taste_profile": "Profil widza koncentruje się wokół kina i seriali o wysokim ciężarze gatunkowym, surowym realizmie oraz silnym zakorzenieniu w historii lub realiach społecznych. Najwyższe oceny dla takich dzieł jak Wołyń (10/10), Szeregowiec Ryan (10/10) oraz Lista Schindlera (8/10) potwierdzają wyraźne upodobanie do bezkompromisowych, naturalistycznych dramatów wojennych i historycznych, które nie łagodzą okrucieństwa w imię rozrywki. Rdzeniem gustu jest szeroko pojęta kinematografia polska: od bezlitosnej analizy traum, uzależnień i patologii społecznych w kinie Wojciecha Smarzowskiego (Dom zły, Róża, Drogówka, Pod Mocnym Aniołem, Dom dobry) oraz tragikomicznym nurcie Marka Koterskiego (Dzień świra), przez klasykę historyczną i PRL-owską satyrę (Potop, Miś, Seksmisja, Znachor), po współczesne dramaty, biografie (Boże Ciało, Bogowie, Jesteś Bogiem) i mroczne rodzime seriale (Wataha, Ślepnąc od świateł, Wielka woda). W produkcjach zagranicznych widz preferuje gęste, metodycznie prowadzone seriale śledcze i dramaty oparte na faktach (Broadchurch, The Fall, Czarnobyl, Lekomania, The Long Shadow), w których napięcie wynika z psychologii postaci i autentyzmu sytuacji, a nie z taniej sensacji. Ważnym uzupełnieniem są precyzyjne thrillery psychologiczne (Zaginiona dziewczyna, Wyspa tajemnic) oraz surowe historie przetrwania (Zjawa, Helikopter w ogniu). Bardzo niska ocena serialu Ozark (3/10) wyznacza wyraźną granicę: widz odrzuca sterylne, cyniczne amerykańskie dramaty kryminalne o antybohaterach, w których narracja opiera się na sztucznej eskalacji kłamstw, powtarzalnych komplikacjach biznesowo-kartelowych i braku emocjonalnej lub społecznej wiarygodności.",
+  "shown_history": {
+    "tt0091763": {
+      "first_seen": "2026-12-02T00:44:36Z",
+      "last_seen": "2026-12-02T00:44:36Z",
+      "title": "Pluton",
+      "catalog": "ai-filmy"
+    },
+    "tt0087553": {
+      "first_seen": "2026-12-02T00:44:36Z",
+      "last_seen": "2026-12-02T00:44:36Z",
+      "title": "Pola śmierci",
+      "catalog": "ai-filmy"
+    },
+    "tt0252480": {
+      "first_seen": "2026-12-02T00:44:36Z",
+      "last_seen": "2026-12-02T00:44:36Z",
+      "title": "Szara strefa",
+      "catalog": "ai-filmy"
+    },
+    "tt0091251": {
+      "first_seen": "2026-12-02T00:44:36Z",
+      "last_seen": "2026-12-02T00:44:36Z",
+      "title": "Idź i patrz",
+      "catalog": "ai-filmy"
+    },
+    "tt0097027": {
+      "first_seen": "2026-12-02T00:44:36Z",
+      "last_seen": "2026-12-02T00:44:36Z",
+      "title": "Ofiary wojny",
+      "catalog": "ai-filmy"
+    },
+    "tt2713180": {
+      "first_seen": "2026-12-02T00:44:36Z",
+      "last_seen": "2026-12-02T00:44:36Z",
+      "title": "Furia",
+      "catalog": "ai-filmy"
+    },
+    "tt0266425": {
+      "first_seen": "2026-12-02T00:44:36Z",
+      "last_seen": "2026-12-02T00:44:36Z",
+      "title": "Ostateczne rozwiązanie",
+      "catalog": "ai-filmy"
+    },
+    "tt3808342": {
+      "first_seen": "2026-12-02T00:44:36Z",
+      "last_seen": "2026-12-02T00:44:36Z",
+      "title": "Syn Szawła",
+      "catalog": "ai-filmy"
+    },
+    "tt0120863": {
+      "first_seen": "2026-12-02T00:44:36Z",
+      "last_seen": "2026-12-02T00:44:36Z",
+      "title": "Cienka czerwona linia",
+      "catalog": "ai-filmy"
+    },
+    "tt6828390": {
+      "first_seen": "2026-12-02T00:44:36Z",
+      "last_seen": "2026-12-02T00:44:36Z",
+      "title": "Obywatel Jones",
+      "catalog": "ai-filmy"
+    },
+    "tt0074695": {
+      "first_seen": "2026-12-02T00:44:36Z",
+      "last_seen": "2026-12-02T00:44:36Z",
+      "title": "Żelazny krzyż",
+      "catalog": "ai-filmy"
+    },
+    "tt0082096": {
+      "first_seen": "2026-12-02T00:44:36Z",
+      "last_seen": "2026-12-02T00:44:36Z",
+      "title": "Okręt",
+      "catalog": "ai-filmy"
+    },
+    "tt3521134": {
+      "first_seen": "2026-12-02T00:44:36Z",
+      "last_seen": "2026-12-02T00:44:36Z",
+      "title": "Scena ciszy",
+      "catalog": "ai-filmy"
+    },
+    "tt0387914": {
+      "first_seen": "2026-12-02T00:44:36Z",
+      "last_seen": "2026-12-02T00:44:36Z",
+      "title": "Głosy Niewinności",
+      "catalog": "ai-filmy"
+    },
+    "tt0420901": {
+      "first_seen": "2026-12-02T00:44:36Z",
+      "last_seen": "2026-12-02T00:44:36Z",
+      "title": "Shooting Dogs",
+      "catalog": "ai-filmy"
+    },
+    "tt0443706": {
+      "first_seen": "2026-12-02T00:44:36Z",
+      "last_seen": "2026-12-02T00:44:36Z",
+      "title": "Zodiak",
+      "catalog": "ai-filmy"
+    },
+    "tt19869662": {
+      "first_seen": "2026-12-02T00:44:36Z",
+      "last_seen": "2026-12-02T00:44:36Z",
+      "title": "Przysięga Ireny",
+      "catalog": "ai-filmy"
+    },
+    "tt0135706": {
+      "first_seen": "2026-12-02T00:44:36Z",
+      "last_seen": "2026-12-02T00:44:36Z",
+      "title": "Kiedy ucichną działa",
+      "catalog": "ai-filmy"
+    },
+    "tt0093137": {
+      "first_seen": "2026-12-02T00:44:36Z",
+      "last_seen": "2026-12-02T00:44:36Z",
+      "title": "Hamburger Hill",
+      "catalog": "ai-filmy"
+    },
+    "tt0077416": {
+      "first_seen": "2026-12-02T00:44:36Z",
+      "last_seen": "2026-12-02T00:44:36Z",
+      "title": "Łowca jeleni",
+      "catalog": "ai-filmy"
+    },
+    "tt4882376": {
+      "first_seen": "2026-12-02T00:44:36Z",
+      "last_seen": "2026-12-02T00:44:36Z",
+      "title": "Najpierw zabili mojego ojca",
+      "catalog": "ai-filmy"
+    },
+    "tt0103759": {
+      "first_seen": "2026-12-02T00:44:36Z",
+      "last_seen": "2026-12-02T00:44:36Z",
+      "title": "Zły Porucznik",
+      "catalog": "ai-filmy"
+    },
+    "tt0061811": {
+      "first_seen": "2026-12-02T00:44:36Z",
+      "last_seen": "2026-12-02T00:44:36Z",
+      "title": "W upalną noc",
+      "catalog": "ai-filmy"
+    },
+    "tt0100157": {
+      "first_seen": "2026-12-02T00:44:36Z",
+      "last_seen": "2026-12-02T00:44:36Z",
+      "title": "Misery",
+      "catalog": "ai-filmy"
+    },
+    "tt1730768": {
+      "first_seen": "2026-12-02T00:44:36Z",
+      "last_seen": "2026-12-02T00:44:36Z",
+      "title": "Azyl",
+      "catalog": "ai-filmy"
+    },
+    "tt10155688": {
+      "first_seen": "2026-12-02T00:44:36Z",
+      "last_seen": "2026-12-02T00:44:36Z",
+      "title": "Mare z Easttown",
+      "catalog": "ai-seriale"
+    },
+    "tt11899030": {
+      "first_seen": "2026-12-02T00:44:36Z",
+      "last_seen": "2026-12-02T00:44:36Z",
+      "title": "Policjant",
+      "catalog": "ai-seriale"
+    },
+    "tt14466018": {
+      "first_seen": "2026-12-02T00:44:36Z",
+      "last_seen": "2026-12-02T00:44:36Z",
+      "title": "Na niebieskich światłach",
+      "catalog": "ai-seriale"
+    },
+    "tt0185906": {
+      "first_seen": "2026-12-02T00:44:36Z",
+      "last_seen": "2026-12-02T00:44:36Z",
+      "title": "Kompania braci",
+      "catalog": "ai-seriale"
+    },
+    "tt4192812": {
+      "first_seen": "2026-12-02T00:44:36Z",
+      "last_seen": "2026-12-02T00:44:36Z",
+      "title": "Niezapomniane",
+      "catalog": "ai-seriale"
+    },
+    "tt2649356": {
+      "first_seen": "2026-12-02T00:44:36Z",
+      "last_seen": "2026-12-02T00:44:36Z",
+      "title": "Ostre przedmioty",
+      "catalog": "ai-seriale"
+    },
+    "tt2396135": {
+      "first_seen": "2026-12-02T00:44:36Z",
+      "last_seen": "2026-12-02T00:44:36Z",
+      "title": "Zbrodnie na Szetlandach",
+      "catalog": "ai-seriale"
+    },
+    "tt5290382": {
+      "first_seen": "2026-12-02T00:44:36Z",
+      "last_seen": "2026-12-02T00:44:36Z",
+      "title": "MINDHUNTER",
+      "catalog": "ai-seriale"
+    },
+    "tt15007172": {
+      "first_seen": "2026-12-02T00:44:36Z",
+      "last_seen": "2026-12-02T00:44:36Z",
+      "title": "Through The Darkness",
+      "catalog": "ai-seriale"
+    },
+    "tt2077823": {
+      "first_seen": "2026-12-02T00:44:36Z",
+      "last_seen": "2026-12-02T00:44:36Z",
+      "title": "Perry Mason",
+      "catalog": "ai-seriale"
+    },
+    "tt4604612": {
+      "first_seen": "2026-12-02T00:44:36Z",
+      "last_seen": "2026-12-02T00:44:36Z",
+      "title": "Alienista",
+      "catalog": "ai-seriale"
+    },
+    "tt3428912": {
+      "first_seen": "2026-12-02T00:44:36Z",
+      "last_seen": "2026-12-02T00:44:36Z",
+      "title": "Happy Valley",
+      "catalog": "ai-seriale"
+    },
+    "tt5583512": {
+      "first_seen": "2026-12-02T00:44:36Z",
+      "last_seen": "2026-12-02T00:44:36Z",
+      "title": "Cardinal",
+      "catalog": "ai-seriale"
+    },
+    "tt9348692": {
+      "first_seen": "2026-12-02T00:44:36Z",
+      "last_seen": "2026-12-02T00:44:36Z",
+      "title": "Criminal: Wielka Brytania",
+      "catalog": "ai-seriale"
+    },
+    "tt2701582": {
+      "first_seen": "2026-12-02T00:44:36Z",
+      "last_seen": "2026-12-02T00:44:36Z",
+      "title": "Endeavour",
+      "catalog": "ai-seriale"
+    },
+    "tt7909970": {
+      "first_seen": "2026-12-02T00:44:36Z",
+      "last_seen": "2026-12-02T00:44:36Z",
+      "title": "Niewiarygodne",
+      "catalog": "ai-seriale"
+    },
+    "tt4836846": {
+      "first_seen": "2026-12-02T00:44:36Z",
+      "last_seen": "2026-12-02T00:44:36Z",
+      "title": "Midnattssol",
+      "catalog": "ai-seriale"
+    },
+    "tt27995114": {
+      "first_seen": "2026-12-02T00:44:36Z",
+      "last_seen": "2026-12-02T00:44:36Z",
+      "title": "Dept. Q",
+      "catalog": "ai-seriale"
+    },
+    "tt0337792": {
+      "first_seen": "2026-12-02T00:44:36Z",
+      "last_seen": "2026-12-02T00:44:36Z",
+      "title": "Wire in the Blood",
+      "catalog": "ai-seriale"
+    },
+    "tt2887954": {
+      "first_seen": "2026-12-02T00:44:36Z",
+      "last_seen": "2026-12-02T00:44:36Z",
+      "title": "Tokyo Vice",
+      "catalog": "ai-seriale"
+    },
+    "tt15574312": {
+      "first_seen": "2026-12-02T00:44:36Z",
+      "last_seen": "2026-12-02T00:44:36Z",
+      "title": "Pacjent",
+      "catalog": "ai-seriale"
+    },
+    "tt5875444": {
+      "first_seen": "2026-12-02T00:44:36Z",
+      "last_seen": "2026-12-02T00:44:36Z",
+      "title": "Kulawe konie",
+      "catalog": "ai-seriale"
+    },
+    "tt2802850": {
+      "first_seen": "2026-12-02T00:44:36Z",
+      "last_seen": "2026-12-02T00:44:36Z",
+      "title": "Fargo",
+      "catalog": "ai-seriale"
+    },
+    "tt6439752": {
+      "first_seen": "2026-12-02T00:44:36Z",
+      "last_seen": "2026-12-02T00:44:36Z",
+      "title": "Snowfall",
+      "catalog": "ai-seriale"
+    },
+    "tt0368479": {
+      "first_seen": "2026-12-02T00:44:36Z",
+      "last_seen": "2026-12-02T00:44:36Z",
+      "title": "Dowody zbrodni",
+      "catalog": "ai-seriale"
+    },
+    "tt13473548": {
+      "first_seen": "2026-12-02T00:44:36Z",
+      "last_seen": "2026-12-02T00:44:36Z",
+      "title": "Żeby nie było śladów",
+      "catalog": "ai-polskie-filmy"
+    },
+    "tt11368998": {
+      "first_seen": "2026-12-02T00:44:36Z",
+      "last_seen": "2026-12-02T00:44:36Z",
+      "title": "25 lat niewinności",
+      "catalog": "ai-polskie-filmy"
+    },
+    "tt0225535": {
+      "first_seen": "2026-12-02T00:44:36Z",
+      "last_seen": "2026-12-02T00:44:36Z",
+      "title": "Dług",
+      "catalog": "ai-polskie-filmy"
+    },
+    "tt0095468": {
+      "first_seen": "2026-12-02T00:44:36Z",
+      "last_seen": "2026-12-02T00:44:36Z",
+      "title": "Krótki film o zabijaniu",
+      "catalog": "ai-polskie-filmy"
+    },
+    "tt0420318": {
+      "first_seen": "2026-12-02T00:44:36Z",
+      "last_seen": "2026-12-02T00:44:36Z",
+      "title": "Wesele",
+      "catalog": "ai-polskie-filmy"
+    },
+    "tt5936692": {
+      "first_seen": "2026-12-02T00:44:36Z",
+      "last_seen": "2026-12-02T00:44:36Z",
+      "title": "Ostatnia rodzina",
+      "catalog": "ai-polskie-filmy"
+    },
+    "tt11369540": {
+      "first_seen": "2026-12-02T00:44:36Z",
+      "last_seen": "2026-12-02T00:44:36Z",
+      "title": "Mistrz",
+      "catalog": "ai-polskie-filmy"
+    },
+    "tt2209266": {
+      "first_seen": "2026-12-02T00:44:36Z",
+      "last_seen": "2026-12-02T00:44:36Z",
+      "title": "Obława",
+      "catalog": "ai-polskie-filmy"
+    },
+    "tt6737766": {
+      "first_seen": "2026-12-02T00:44:36Z",
+      "last_seen": "2026-12-02T00:44:36Z",
+      "title": "Najlepszy",
+      "catalog": "ai-polskie-filmy"
+    },
+    "tt1808045": {
+      "first_seen": "2026-12-02T00:44:36Z",
+      "last_seen": "2026-12-02T00:44:36Z",
+      "title": "Czarny Czwartek. Janek Wiśniewski padł",
+      "catalog": "ai-polskie-filmy"
+    },
+    "tt2785288": {
+      "first_seen": "2026-12-02T00:44:36Z",
+      "last_seen": "2026-12-02T00:44:36Z",
+      "title": "Jack Strong",
+      "catalog": "ai-polskie-filmy"
+    },
+    "tt0108033": {
+      "first_seen": "2026-12-02T00:44:36Z",
+      "last_seen": "2026-12-02T00:44:36Z",
+      "title": "Samowolka",
+      "catalog": "ai-polskie-filmy"
+    },
+    "tt0476872": {
+      "first_seen": "2026-12-02T00:44:36Z",
+      "last_seen": "2026-12-02T00:44:36Z",
+      "title": "Skazany na bluesa",
+      "catalog": "ai-polskie-filmy"
+    },
+    "tt14315584": {
+      "first_seen": "2026-12-02T00:44:36Z",
+      "last_seen": "2026-12-02T00:44:36Z",
+      "title": "Hiacynt",
+      "catalog": "ai-polskie-filmy"
+    },
+    "tt10651230": {
+      "first_seen": "2026-12-02T00:44:36Z",
+      "last_seen": "2026-12-02T00:44:36Z",
+      "title": "Chłopi",
+      "catalog": "ai-polskie-filmy"
+    },
+    "tt0488027": {
+      "first_seen": "2026-12-02T00:44:36Z",
+      "last_seen": "2026-12-02T00:44:36Z",
+      "title": "Plac Zbawiciela",
+      "catalog": "ai-polskie-filmy"
+    },
+    "tt2719094": {
+      "first_seen": "2026-12-02T00:44:36Z",
+      "last_seen": "2026-12-02T00:44:36Z",
+      "title": "Papusza",
+      "catalog": "ai-polskie-filmy"
+    },
+    "tt6543652": {
+      "first_seen": "2026-12-02T00:44:36Z",
+      "last_seen": "2026-12-02T00:44:36Z",
+      "title": "Zimna wojna",
+      "catalog": "ai-polskie-filmy"
+    },
+    "tt33322230": {
+      "first_seen": "2026-12-02T00:44:36Z",
+      "last_seen": "2026-12-02T00:44:36Z",
+      "title": "Ołowiane dzieci",
+      "catalog": "ai-polskie-seriale"
+    },
+    "tt1096980": {
+      "first_seen": "2026-12-02T00:44:36Z",
+      "last_seen": "2026-12-02T00:44:36Z",
+      "title": "Pitbull",
+      "catalog": "ai-polskie-seriale"
+    },
+    "tt0998810": {
+      "first_seen": "2026-12-02T00:44:36Z",
+      "last_seen": "2026-12-02T00:44:36Z",
+      "title": "Odwróceni",
+      "catalog": "ai-polskie-seriale"
+    },
+    "tt0988049": {
+      "first_seen": "2026-12-02T00:44:36Z",
+      "last_seen": "2026-12-02T00:44:36Z",
+      "title": "Glina",
+      "catalog": "ai-polskie-seriale"
+    },
+    "tt32253092": {
+      "first_seen": "2026-12-02T00:44:36Z",
+      "last_seen": "2026-12-02T00:44:36Z",
+      "title": "Heweliusz",
+      "catalog": "ai-polskie-seriale"
+    },
+    "tt8174330": {
+      "first_seen": "2026-12-02T00:44:36Z",
+      "last_seen": "2026-12-02T00:44:36Z",
+      "title": "Kruk",
+      "catalog": "ai-polskie-seriale"
+    },
+    "tt8855592": {
+      "first_seen": "2026-12-02T00:44:36Z",
+      "last_seen": "2026-12-02T00:44:36Z",
+      "title": "Rojst",
+      "catalog": "ai-polskie-seriale"
+    },
+    "tt15802666": {
+      "first_seen": "2026-12-02T00:44:36Z",
+      "last_seen": "2026-12-02T00:44:36Z",
+      "title": "Minuta ciszy",
+      "catalog": "ai-polskie-seriale"
+    },
+    "tt10132320": {
+      "first_seen": "2026-12-02T00:44:36Z",
+      "last_seen": "2026-12-02T00:44:36Z",
+      "title": "Król",
+      "catalog": "ai-polskie-seriale"
+    },
+    "tt19723614": {
+      "first_seen": "2026-12-02T00:44:36Z",
+      "last_seen": "2026-12-02T00:44:36Z",
+      "title": "Informacja zwrotna",
+      "catalog": "ai-polskie-seriale"
+    },
+    "tt6281238": {
+      "first_seen": "2026-12-02T00:44:36Z",
+      "last_seen": "2026-12-02T00:44:36Z",
+      "title": "Belfer",
+      "catalog": "ai-polskie-seriale"
+    },
+    "tt5389750": {
+      "first_seen": "2026-12-02T00:44:36Z",
+      "last_seen": "2026-12-02T00:44:36Z",
+      "title": "Prokurator",
+      "catalog": "ai-polskie-seriale"
+    },
+    "tt34476674": {
+      "first_seen": "2026-12-02T00:44:36Z",
+      "last_seen": "2026-12-02T00:44:36Z",
+      "title": "Wzgórze psów",
+      "catalog": "ai-polskie-seriale"
+    },
+    "tt32360916": {
+      "first_seen": "2026-12-02T00:44:36Z",
+      "last_seen": "2026-12-02T00:44:36Z",
+      "title": "Breslau",
+      "catalog": "ai-polskie-seriale"
+    },
+    "tt14417144": {
+      "first_seen": "2026-12-02T00:44:36Z",
+      "last_seen": "2026-12-02T00:44:36Z",
+      "title": "Skazana",
+      "catalog": "ai-polskie-seriale"
+    },
+    "tt2190324": {
+      "first_seen": "2026-12-02T00:44:36Z",
+      "last_seen": "2026-12-02T00:44:36Z",
+      "title": "Krew z krwi",
+      "catalog": "ai-polskie-seriale"
+    },
+    "tt11558684": {
+      "first_seen": "2026-12-02T00:44:36Z",
+      "last_seen": "2026-12-02T00:44:36Z",
+      "title": "Odwilż",
+      "catalog": "ai-polskie-seriale"
+    },
+    "tt35503291": {
+      "first_seen": "2026-12-02T00:44:36Z",
+      "last_seen": "2026-12-02T00:44:36Z",
+      "title": "Przesmyk",
+      "catalog": "ai-polskie-seriale"
+    },
+    "tt5104362": {
+      "first_seen": "2026-12-02T00:44:36Z",
+      "last_seen": "2026-12-02T00:44:36Z",
+      "title": "Pakt",
+      "catalog": "ai-polskie-seriale"
+    },
+    "tt8589990": {
+      "first_seen": "2026-12-02T00:44:36Z",
+      "last_seen": "2026-12-02T00:44:36Z",
+      "title": "Nielegalni",
+      "catalog": "ai-polskie-seriale"
+    },
+    "tt29623480": {
+      "first_seen": "2026-12-02T00:44:36Z",
+      "last_seen": "2026-12-02T00:44:36Z",
+      "title": "Dziki robot",
+      "catalog": "ai-kids-filmy"
+    },
+    "tt4633694": {
+      "first_seen": "2026-12-02T00:44:36Z",
+      "last_seen": "2026-12-02T00:44:36Z",
+      "title": "Spider-Man Uniwersum",
+      "catalog": "ai-kids-filmy"
+    },
+    "tt3915174": {
+      "first_seen": "2026-12-02T00:44:36Z",
+      "last_seen": "2026-12-02T00:44:36Z",
+      "title": "Kot w butach: Ostatnie życzenie",
+      "catalog": "ai-kids-filmy"
+    },
+    "tt4468740": {
+      "first_seen": "2026-12-02T00:44:36Z",
+      "last_seen": "2026-12-02T00:44:36Z",
+      "title": "Paddington 2",
+      "catalog": "ai-kids-filmy"
+    },
+    "tt2380307": {
+      "first_seen": "2026-12-02T00:44:36Z",
+      "last_seen": "2026-12-02T00:44:36Z",
+      "title": "Coco",
+      "catalog": "ai-kids-filmy"
+    },
+    "tt0892769": {
+      "first_seen": "2026-12-02T00:44:36Z",
+      "last_seen": "2026-12-02T00:44:36Z",
+      "title": "Jak wytresować smoka",
+      "catalog": "ai-kids-filmy"
+    },
+    "tt2096673": {
+      "first_seen": "2026-12-02T00:44:36Z",
+      "last_seen": "2026-12-02T00:44:36Z",
+      "title": "W głowie się nie mieści",
+      "catalog": "ai-kids-filmy"
+    },
+    "tt0241527": {
+      "first_seen": "2026-12-02T00:44:36Z",
+      "last_seen": "2026-12-02T00:44:36Z",
+      "title": "Harry Potter i Kamień Filozoficzny",
+      "catalog": "ai-kids-filmy"
+    },
+    "tt2948356": {
+      "first_seen": "2026-12-02T00:44:36Z",
+      "last_seen": "2026-12-02T00:44:36Z",
+      "title": "Zwierzogród",
+      "catalog": "ai-kids-filmy"
+    },
+    "tt0910970": {
+      "first_seen": "2026-12-02T00:44:36Z",
+      "last_seen": "2026-12-02T00:44:36Z",
+      "title": "WALL·E",
+      "catalog": "ai-kids-filmy"
+    },
+    "tt2245084": {
+      "first_seen": "2026-12-02T00:44:36Z",
+      "last_seen": "2026-12-02T00:44:36Z",
+      "title": "Wielka Szóstka",
+      "catalog": "ai-kids-filmy"
+    },
+    "tt0113497": {
+      "first_seen": "2026-12-02T00:44:36Z",
+      "last_seen": "2026-12-02T00:44:36Z",
+      "title": "Jumanji",
+      "catalog": "ai-kids-filmy"
+    },
+    "tt0363771": {
+      "first_seen": "2026-12-02T00:44:36Z",
+      "last_seen": "2026-12-02T00:44:36Z",
+      "title": "Opowieści z Narnii: Lew, Czarownica i stara szafa",
+      "catalog": "ai-kids-filmy"
+    },
+    "tt2543472": {
+      "first_seen": "2026-12-02T00:44:36Z",
+      "last_seen": "2026-12-02T00:44:36Z",
+      "title": "Cudowny chłopak",
+      "catalog": "ai-kids-filmy"
+    },
+    "tt6718170": {
+      "first_seen": "2026-12-02T00:44:36Z",
+      "last_seen": "2026-12-02T00:44:36Z",
+      "title": "Super Mario Bros. Film",
+      "catalog": "ai-kids-filmy"
+    },
+    "tt0088323": {
+      "first_seen": "2026-12-02T00:44:36Z",
+      "last_seen": "2026-12-02T00:44:36Z",
+      "title": "Niekończąca się opowieść",
+      "catalog": "ai-kids-filmy"
+    },
+    "tt4729430": {
+      "first_seen": "2026-12-02T00:44:36Z",
+      "last_seen": "2026-12-02T00:44:36Z",
+      "title": "Klaus",
+      "catalog": "ai-kids-filmy"
+    },
+    "tt8864596": {
+      "first_seen": "2026-12-02T00:44:36Z",
+      "last_seen": "2026-12-02T00:44:36Z",
+      "title": "Transformers: Początek",
+      "catalog": "ai-kids-filmy"
+    },
+    "tt5198068": {
+      "first_seen": "2026-12-02T00:44:36Z",
+      "last_seen": "2026-12-02T00:44:36Z",
+      "title": "Sekret wilczej gromady",
+      "catalog": "ai-kids-filmy"
+    },
+    "tt0083866": {
+      "first_seen": "2026-12-02T00:44:36Z",
+      "last_seen": "2026-12-02T00:44:36Z",
+      "title": "E.T.",
+      "catalog": "ai-kids-filmy"
+    },
+    "tt1865718": {
+      "first_seen": "2026-12-02T00:44:36Z",
+      "last_seen": "2026-12-02T00:44:36Z",
+      "title": "Wodogrzmoty małe",
+      "catalog": "ai-kids-seriale"
+    },
+    "tt6385540": {
+      "first_seen": "2026-12-02T00:44:36Z",
+      "last_seen": "2026-12-02T00:44:36Z",
+      "title": "Hilda",
+      "catalog": "ai-kids-seriale"
+    },
+    "tt5531466": {
+      "first_seen": "2026-12-02T00:44:36Z",
+      "last_seen": "2026-12-02T00:44:36Z",
+      "title": "Kacze opowieści",
+      "catalog": "ai-kids-seriale"
+    },
+    "tt0417299": {
+      "first_seen": "2026-12-02T00:44:36Z",
+      "last_seen": "2026-12-02T00:44:36Z",
+      "title": "Awatar: Legenda Aanga",
+      "catalog": "ai-kids-seriale"
+    },
+    "tt0852863": {
+      "first_seen": "2026-12-02T00:44:36Z",
+      "last_seen": "2026-12-02T00:44:36Z",
+      "title": "Fineasz i Ferb",
+      "catalog": "ai-kids-seriale"
+    },
+    "tt1942683": {
+      "first_seen": "2026-12-02T00:44:36Z",
+      "last_seen": "2026-12-02T00:44:36Z",
+      "title": "Niesamowity świat Gumballa",
+      "catalog": "ai-kids-seriale"
+    },
+    "tt4816058": {
+      "first_seen": "2026-12-02T00:44:36Z",
+      "last_seen": "2026-12-02T00:44:36Z",
+      "title": "Jeźdźcy smoków: Na końcu świata",
+      "catalog": "ai-kids-seriale"
+    },
+    "tt13979288": {
+      "first_seen": "2026-12-02T00:44:36Z",
+      "last_seen": "2026-12-02T00:44:36Z",
+      "title": "Kajko i Kokosz",
+      "catalog": "ai-kids-seriale"
+    },
+    "tt1734135": {
+      "first_seen": "2026-12-02T00:44:36Z",
+      "last_seen": "2026-12-02T00:44:36Z",
+      "title": "Łowcy trolli: Opowieści z Arkadii",
+      "catalog": "ai-kids-seriale"
+    },
+    "tt8050756": {
+      "first_seen": "2026-12-02T00:44:36Z",
+      "last_seen": "2026-12-02T00:44:36Z",
+      "title": "Sowi dom",
+      "catalog": "ai-kids-seriale"
+    },
+    "tt8050740": {
+      "first_seen": "2026-12-02T00:44:36Z",
+      "last_seen": "2026-12-02T00:44:36Z",
+      "title": "Płazowyż",
+      "catalog": "ai-kids-seriale"
+    },
+    "tt11875316": {
+      "first_seen": "2026-12-02T00:44:36Z",
+      "last_seen": "2026-12-02T00:44:36Z",
+      "title": "Tajne Stowarzyszenie Nicholasa Benedicta",
+      "catalog": "ai-kids-seriale"
+    },
+    "tt0799922": {
+      "first_seen": "2026-12-02T00:44:36Z",
+      "last_seen": "2026-12-02T00:44:36Z",
+      "title": "Czarodzieje z Waverly Place",
+      "catalog": "ai-kids-seriale"
+    },
+    "tt3596174": {
+      "first_seen": "2026-12-02T00:44:36Z",
+      "last_seen": "2026-12-02T00:44:36Z",
+      "title": "Niebezpieczny Henryk",
+      "catalog": "ai-kids-seriale"
+    },
+    "tt2580046": {
+      "first_seen": "2026-12-02T00:44:36Z",
+      "last_seen": "2026-12-02T00:44:36Z",
+      "title": "Miraculum: Biedronka i Czarny Kot",
+      "catalog": "ai-kids-seriale"
+    },
+    "tt3869122": {
+      "first_seen": "2026-12-02T00:44:36Z",
+      "last_seen": "2026-12-02T00:44:36Z",
+      "title": "Magiczny autobus znów rusza w trasę",
+      "catalog": "ai-kids-seriale"
+    },
+    "tt1871731": {
+      "first_seen": "2026-12-02T00:44:36Z",
+      "last_seen": "2026-12-02T00:44:36Z",
+      "title": "Ninjago – Mistrzowie Spinjitzu",
+      "catalog": "ai-kids-seriale"
+    },
+    "tt0892700": {
+      "first_seen": "2026-12-02T00:44:36Z",
+      "last_seen": "2026-12-02T00:44:36Z",
+      "title": "Pingwiny z Madagaskaru",
+      "catalog": "ai-kids-seriale"
+    },
+    "tt1660055": {
+      "first_seen": "2026-12-02T00:44:36Z",
+      "last_seen": "2026-12-02T00:44:36Z",
+      "title": "Scooby-Doo i Brygada Detektywów",
+      "catalog": "ai-kids-seriale"
+    },
+    "tt1807859": {
+      "first_seen": "2026-12-02T00:44:36Z",
+      "last_seen": "2026-12-02T00:44:36Z",
+      "title": "Dziki świat braci Kratt",
+      "catalog": "ai-kids-seriale"
+    }
+  },
   "cooldown": {},
   "feedback_log": {
     "hits": [],
