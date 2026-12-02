@@ -1,8 +1,8 @@
 {
-  "id": "community.nuvio.ai.simkl.pl.adult",
-  "version": "2.0.0",
-  "name": "AI Polecane (SIMKL)",
-  "description": "Filmy, Seriale, Polskie Filmy i Seriale.",
+  "id": "community.nuvio.ai.simkl.pl.v5.adult",
+  "version": "5.0.0",
+  "name": "AI Polecane (SIMKL) — Dorośli",
+  "description": "12 osobnych katalogów: Nowości (6 mies.), Top 5 lat i Popularne teraz w Polsce (Świat + Polskie, bez Anime).",
   "resources": [
     "catalog"
   ],
@@ -16,23 +16,63 @@
   "catalogs": [
     {
       "type": "movie",
-      "id": "ai-filmy",
-      "name": "Filmy"
+      "id": "ai-nowosci-filmy",
+      "name": "Nowości Filmy"
     },
     {
       "type": "series",
-      "id": "ai-seriale",
-      "name": "Seriale"
+      "id": "ai-nowosci-seriale",
+      "name": "Nowości Seriale"
     },
     {
       "type": "movie",
-      "id": "ai-polskie-filmy",
-      "name": "Polskie Filmy"
+      "id": "ai-top5-filmy",
+      "name": "Najlepiej Oceniane Filmy (do 5 lat)"
     },
     {
       "type": "series",
-      "id": "ai-polskie-seriale",
-      "name": "Polskie Seriale"
+      "id": "ai-top5-seriale",
+      "name": "Najlepiej Oceniane Seriale (do 5 lat)"
+    },
+    {
+      "type": "movie",
+      "id": "ai-pop-pl-filmy",
+      "name": "Filmy Popularne teraz w Polsce"
+    },
+    {
+      "type": "series",
+      "id": "ai-pop-pl-seriale",
+      "name": "Seriale Popularne teraz w Polsce"
+    },
+    {
+      "type": "movie",
+      "id": "ai-pl-nowosci-filmy",
+      "name": "Polskie Nowości Filmy"
+    },
+    {
+      "type": "series",
+      "id": "ai-pl-nowosci-seriale",
+      "name": "Polskie Nowości Seriale"
+    },
+    {
+      "type": "movie",
+      "id": "ai-pl-top5-filmy",
+      "name": "Polskie Najlepiej Oceniane Filmy (do 5 lat)"
+    },
+    {
+      "type": "series",
+      "id": "ai-pl-top5-seriale",
+      "name": "Polskie Najlepiej Oceniane Seriale (do 5 lat)"
+    },
+    {
+      "type": "movie",
+      "id": "ai-polskie-pop-filmy",
+      "name": "Filmy Polskie Popularne teraz w Polsce"
+    },
+    {
+      "type": "series",
+      "id": "ai-polskie-pop-seriale",
+      "name": "Seriale Polskie Popularne teraz w Polsce"
     }
   ]
 }

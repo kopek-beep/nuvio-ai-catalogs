@@ -1,8 +1,8 @@
 {
-  "id": "community.nuvio.ai.simkl.pl.kids",
-  "version": "2.0.0",
+  "id": "community.nuvio.ai.simkl.pl.v5.kids",
+  "version": "5.0.0",
   "name": "AI Dla Dzieci (9 lat)",
-  "description": "Bezpieczne Filmy i Seriale AI dla 9-latków.",
+  "description": "6 osobnych katalogów: Spokojne, pouczające (Nowe 6 mies., Top, Popularne w Polsce + klasyki, bez Anime).",
   "resources": [
     "catalog"
   ],
@@ -16,13 +16,33 @@
   "catalogs": [
     {
       "type": "movie",
-      "id": "ai-kids-filmy",
-      "name": "Filmy dla Dzieci (9 lat)"
+      "id": "ai-kids-nowe-filmy",
+      "name": "Nowe Filmy dla Dzieci (9 lat)"
     },
     {
       "type": "series",
-      "id": "ai-kids-seriale",
-      "name": "Seriale dla Dzieci (9 lat)"
+      "id": "ai-kids-nowe-seriale",
+      "name": "Nowe Seriale dla Dzieci (9 lat)"
+    },
+    {
+      "type": "movie",
+      "id": "ai-kids-top-filmy",
+      "name": "Najlepiej Oceniane Filmy dla Dzieci (9 lat)"
+    },
+    {
+      "type": "series",
+      "id": "ai-kids-top-seriale",
+      "name": "Najlepiej Oceniane Seriale dla Dzieci (9 lat)"
+    },
+    {
+      "type": "movie",
+      "id": "ai-kids-pop-filmy",
+      "name": "Filmy dla Dzieci Popularne teraz w Polsce"
+    },
+    {
+      "type": "series",
+      "id": "ai-kids-pop-seriale",
+      "name": "Seriale dla Dzieci Popularne teraz w Polsce"
     }
   ]
 }
