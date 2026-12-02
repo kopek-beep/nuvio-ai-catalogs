@@ -1,7 +1,7 @@
 {
-  "addon_id": "community.nuvio.ai.simkl.pl.v7",
+  "addon_id": "community.nuvio.ai.simkl.pl.v9",
   "addon_name": "AI Polecane (SIMKL)",
-  "addon_description": "21 osobnych katalogow AI dla Nuvio ARC (13 Dorosli + 8 Dzieci/Chlopcy 9 lat: Nowosci 6m VOD/HD, Top 5 lat, Popularne w Polsce, Dokumenty 2 lata, Przyroda/Eksperymenty/Pilka; bez Japonii, Korei, Indii i Anime).",
+  "addon_description": "23 osobne katalogi AI bez duplikatow (15 Dorosli w tym Plan to Watch + 8 Chlopcy 9 lat: Nowosci 6m VOD/HD, Top 5 lat z cotygodniowa rotacja, Popularne w Polsce, Dokumenty 2 lata, Przyroda/Eksperymenty/Pilka BEZ animacji; bez JP/KR/IN i Anime).",
   "catalog_language": "pl-PL",
   "reason_language": "Polish",
   "block_anime": true,
@@ -34,16 +34,18 @@
   ],
   "performance": {
     "tmdb_workers": 12,
-    "gemini_workers": 1,
-    "gemini_call_delay_sec": 1.5,
+    "gemini_call_delay_sec": 1.2,
     "gemini_max_rounds": 3,
     "gemini_model_cooldown_sec": 45,
-    "hero_picks_with_reason": 20,
-    "cache_ttl_days": 30,
-    "max_cache_entries": 5500,
+    "hero_picks_per_catalog": 15,
+    "cache_ttl_days": 21,
+    "cache_prune_unused_days": 14,
+    "max_cache_entries": 4200,
     "use_imdb_ratings": true
   },
   "catalog_sizes": {
+    "ptw_movies": 100,
+    "ptw_series": 100,
     "new_movies": 100,
     "new_series": 100,
     "top5_movies": 100,
@@ -67,6 +69,8 @@
     "kids_edu_sport_series": 100
   },
   "catalog_names": {
+    "ptw_movies": "Z Twojej listy Do Obejrzenia — Filmy",
+    "ptw_series": "Z Twojej listy Do Obejrzenia — Seriale",
     "new_movies": "Nowości Filmy",
     "new_series": "Nowości Seriale",
     "top5_movies": "Najlepiej Oceniane Filmy (do 5 lat)",
@@ -93,9 +97,14 @@
     "require_digital_release_movies": true,
     "digital_fallback_days_intl": 60,
     "digital_fallback_days_pl": 45,
+    "polish_new_require_vod_or_mature": true,
+    "polish_new_mature_days": 21,
+    "polish_new_mature_min_votes_movie": 4,
+    "polish_new_mature_min_votes_series": 2,
     "min_movie_runtime_adult": 75,
     "min_movie_runtime_doc": 55,
     "min_movie_runtime_kids": 50,
+    "min_movie_runtime_edu_sport": 40,
     "blocked_format_keywords": [
       "stand-up comedy",
       "stand up",
@@ -106,10 +115,11 @@
       "live performance",
       "music video"
     ],
-    "deduplicate_new_vs_top5": true,
+    "deduplicate_across_manifest": true,
+    "weekly_rotation_top_lists": true,
+    "weekly_rotation_pool_size": 35,
     "exclude_canceled_single_season_top5": true,
     "exclude_unwatched_sequels_adult": true,
-    "prioritize_plantowatch": true,
     "use_creator_graph": true,
     "min_imdb_rating_intl": 6.0,
     "min_imdb_rating_top5": 6.8,
@@ -150,8 +160,8 @@
     "general_top5": {
       "lookback_years": 5,
       "min_tmdb_rating": 7.0,
-      "min_tmdb_votes_movies": 250,
-      "min_tmdb_votes_series": 100,
+      "min_tmdb_votes_movies": 200,
+      "min_tmdb_votes_series": 80,
       "exclude_original_languages": [
         "pl"
       ],
@@ -165,8 +175,8 @@
     },
     "general_popular_pl": {
       "min_tmdb_rating": 6.0,
-      "min_tmdb_votes_movies": 40,
-      "min_tmdb_votes_series": 20,
+      "min_tmdb_votes_movies": 35,
+      "min_tmdb_votes_series": 15,
       "exclude_original_languages": [
         "pl"
       ],
@@ -187,7 +197,7 @@
     },
     "polish_new": {
       "lookback_months": 6,
-      "min_tmdb_rating": 5.0,
+      "min_tmdb_rating": 5.2,
       "min_tmdb_votes_movies": 2,
       "min_tmdb_votes_series": 1,
       "exclude_tv_genre_ids": [
@@ -201,8 +211,8 @@
     "polish_top5": {
       "lookback_years": 5,
       "min_tmdb_rating": 6.0,
-      "min_tmdb_votes_movies": 15,
-      "min_tmdb_votes_series": 8,
+      "min_tmdb_votes_movies": 12,
+      "min_tmdb_votes_series": 6,
       "exclude_tv_genre_ids": [
         10762,
         10763,
@@ -229,18 +239,19 @@
       "new_lookback_months": 6,
       "top_min_year": 1980,
       "edu_sport_min_year": 1995,
+      "edu_sport_forbid_animation": true,
       "min_tmdb_rating_new": 6.0,
-      "min_tmdb_rating_top": 6.8,
+      "min_tmdb_rating_top": 6.7,
       "min_tmdb_rating_pop": 6.0,
-      "min_tmdb_rating_edu_sport": 6.3,
+      "min_tmdb_rating_edu_sport": 6.2,
       "min_tmdb_votes_movies_new": 10,
       "min_tmdb_votes_series_new": 5,
-      "min_tmdb_votes_movies_top": 120,
-      "min_tmdb_votes_series_top": 30,
-      "min_tmdb_votes_movies_pop": 30,
-      "min_tmdb_votes_series_pop": 15,
-      "min_tmdb_votes_movies_edu_sport": 10,
-      "min_tmdb_votes_series_edu_sport": 8,
+      "min_tmdb_votes_movies_top": 90,
+      "min_tmdb_votes_series_top": 25,
+      "min_tmdb_votes_movies_pop": 25,
+      "min_tmdb_votes_series_pop": 12,
+      "min_tmdb_votes_movies_edu_sport": 8,
+      "min_tmdb_votes_series_edu_sport": 6,
       "polish_min_votes": 2,
       "prioritize_pl_vod_and_dubbing": true,
       "require_pl_vod_or_localization_top_pop": true,
@@ -322,6 +333,16 @@
         "beauty pageant",
         "ballet school"
       ],
+      "edu_sport_blocked_animation_keywords": [
+        "animation",
+        "animated",
+        "cartoon",
+        "stop motion",
+        "computer animation",
+        "3d animation",
+        "2d animation",
+        "claymation"
+      ],
       "preferred_keywords": [
         "football (soccer)",
         "soccer",
@@ -340,7 +361,6 @@
         "friendship",
         "cars",
         "racing",
-        "lego",
         "mystery",
         "exploration",
         "ocean",
@@ -356,9 +376,15 @@
         "ocean",
         "football (soccer)",
         "soccer",
+        "sports",
         "invention",
         "robot",
-        "astronomy"
+        "astronomy",
+        "engineering",
+        "animal",
+        "exploration",
+        "volcano",
+        "universe"
       ],
       "kids_special_queries": [
         "Ronaldinho",
@@ -369,24 +395,38 @@
         "Pelé",
         "Kylian Mbappé",
         "Erling Haaland",
+        "Neymar",
+        "Zlatan",
+        "David Beckham",
         "FC Barcelona",
         "Real Madrid",
+        "FIFA World Cup",
+        "Błaszczykowski",
         "Planet Earth",
         "Our Planet",
         "Prehistoric Planet",
         "Blue Planet",
         "Frozen Planet",
+        "Life on Our Planet",
+        "Seven Worlds One Planet",
+        "Dynasties",
+        "Night on Earth",
+        "March of the Penguins",
+        "African Cats",
+        "Born in China",
+        "Disneynature",
+        "David Attenborough",
         "MythBusters",
         "Brain Games",
         "Emily's Wonder Lab",
+        "Brainchild",
         "Cosmos",
         "How It's Made",
-        "Once Upon a Time Life",
-        "Było sobie życie",
         "Science Fair",
-        "Disneynature",
-        "National Geographic",
-        "LEGO"
+        "Good Night Oppy",
+        "Apollo 11",
+        "The Universe",
+        "National Geographic"
       ],
       "preferred_studios": [
         "Pixar",
@@ -396,14 +436,27 @@
         "Cartoon Saloon",
         "Aardman Animations",
         "Laika",
-        "Blue Sky Studios",
+        "Blue Sky Studios"
+      ],
+      "edu_sport_studios": [
         "Disneynature",
         "BBC Natural History Unit",
-        "National Geographic"
+        "National Geographic",
+        "Silverback Films",
+        "IMAX"
       ],
-      "kids_loved_titles": [],
+      "kids_loved_titles": [
+        "Paddington 2",
+        "The Wild Robot",
+        "How to Train Your Dragon",
+        "Coco",
+        "Home Alone",
+        "Planet Earth II",
+        "MythBusters",
+        "Cars"
+      ],
       "kids_disliked_titles": [],
-      "kids_style_guidance": "Target audience: 9-YEAR-OLD BOYS in Poland. Favor CALM, thoughtful, inspiring, educational, and adventurous productions appealing to 9yo boys: football & famous footballers (Ronaldinho, Lamine Yamal, Messi, Lewandowski, Ronaldo, Pelé), nature & wildlife documentaries, science experiments, space, robots, dinosaurs, inventions, smart adventures & comedies, LEGO, cars/racing, Disney/Pixar/DreamWorks/Aardman/Cartoon Saloon/Laika hits, beloved family classics (Home Alone / Kevin sam w domu, Home Alone 2, Paddington), AND Polish family/educational hits. STRONGLY AVOID overly girly/princess/fashion/doll franchises (Barbie, Bratz, Monster High, Winx, My Little Pony, Polly Pocket, princess makeover shows). STRICTLY REJECT ALL titles from Japan, South Korea, and India, ALL Anime, toddler/preschool shows (ages 2-5 like Peppa Pig, Cocomelon, Paw Patrol), hyperactive brainrot cartoons, and anything scary, violent, true-crime, or teen/adult-oriented (PG-13/TV-14/TV-MA)."
+      "kids_style_guidance": "Target audience: 9-YEAR-OLD BOYS in Poland. Favor CALM, thoughtful, inspiring, educational, and adventurous productions appealing to 9yo boys: football & famous footballers (Ronaldinho, Lamine Yamal, Messi, Lewandowski, Ronaldo, Pelé), nature & wildlife documentaries, science experiments, space, robots, dinosaurs, inventions, smart adventures & comedies, cars/racing, Disney/Pixar/DreamWorks/Aardman/Cartoon Saloon/Laika hits, beloved family classics (Home Alone / Kevin sam w domu, Home Alone 2, Paddington), AND Polish family/educational hits. STRONGLY AVOID overly girly/princess/fashion/doll franchises (Barbie, Bratz, Monster High, Winx, My Little Pony, Polly Pocket, princess makeover shows). STRICTLY REJECT ALL titles from Japan, South Korea, and India, ALL Anime, toddler/preschool shows (ages 2-5 like Peppa Pig, Cocomelon, Paw Patrol), hyperactive brainrot cartoons, and anything scary, violent, true-crime, or teen/adult-oriented (PG-13/TV-14/TV-MA)."
     }
   },
   "feedback_loop": {
