@@ -1,17 +1,34 @@
 {
   "metas": [
     {
-      "id": "tt35410859",
+      "id": "tt35511966",
       "type": "movie",
-      "name": "Fjord",
+      "name": "Czarna kula",
       "posterShape": "poster",
-      "description": "✨ AI Pick: Gęsty dramat o skomplikowanych relacjach dwóch rodzin w surowym skandynawskim klimacie idealnie trafia w gust widza.\n\n📌 Z Twojej listy Do Obejrzenia\n\nDwie rodziny mieszkają w małej norweskiej wiosce. Jedna jest rumuńska, druga szwedzko-norweska. Ich dzieci, w podobnym wieku, chodzą do tej samej szkoły, a rodziny zbliżają się do siebie. Jednak ich pozornie harmonijna relacja zaczyna się rozpadać, gdy ujawniają się różne perspektywy kulturowe dotyczące życia rodzinnego, edukacji i wartości społecznych.",
-      "poster": "https://image.tmdb.org/t/p/w500/rIhqYAVPmMQaTCiBJI5o21KDFM2.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/iPVAMaI0W4lr7Rl56m0H388eR5.jpg",
+      "description": "✨ AI Pick: Wielowarstwowy, potężny ciężarem gatunkowym dramat o uniwersalnych i nierozerwalnych ludzkich losach.\n\nPowiązane ze sobą historie trzech mężczyzn z trzech różnych epok. Trzy życia ściśle ze sobą powiązane seksualnością i pożądaniem, bólem i dziedzictwem, inspirowane jednym z ostatnich niedokończonych dzieł Federico Garcii Lorci.",
+      "poster": "https://image.tmdb.org/t/p/w500/t1azKLExwUxKj6v6m2L535evuRa.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/wM4LLukeBIfhjn7LcVP6VIced4p.jpg",
       "releaseInfo": "2026",
-      "imdbRating": "7.5",
+      "imdbRating": "8.2",
       "genres": [
-        "Dramat"
+        "Dramat",
+        "Wojenny"
+      ]
+    },
+    {
+      "id": "tt34206385",
+      "type": "movie",
+      "name": "Primetime",
+      "posterShape": "poster",
+      "description": "✨ AI Pick: Mroczny i nieustępliwy thriller kryminalny wnikający w najciemniejsze zakamarki podziemia.\n\nChris Hansen, charyzmatyczny reporter, przenika do podziemnego świata przestępczego i pragnie zmienić oblicze telewizji. Z czasem jednak ulega własnej obsesji i w drodze na szczyt popularności zaczyna zatracać swój pierwotny cel.",
+      "poster": "https://image.tmdb.org/t/p/w500/lmrulvLbmaejTix1YaMxo1oGhH1.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/4E5RVsSUG1A4Adwbqupu5w6kofZ.jpg",
+      "releaseInfo": "2026",
+      "imdbRating": "6.8",
+      "genres": [
+        "Thriller",
+        "Dramat",
+        "Kryminał"
       ]
     },
     {
@@ -19,7 +36,7 @@
       "type": "movie",
       "name": "De Gaulle: Ruch Oporu",
       "posterShape": "poster",
-      "description": "✨ AI Pick: Poruszający dramat historyczno-wojenny o gen. de Gaullu wpisuje się w zamiłowanie do mocnych faktów historycznych.\n\nCzerwiec 1940 roku. Francja podpisuje zawieszenie broni, a generał Charles de Gaulle ucieka do Londynu, by kontynuować walkę. Bez armii, pieniędzy i poparcia próbuje przekonać świat, że wojna jeszcze się nie skończyła. Wkrótce do jego sprawy dołączają żołnierze, studenci i bojownicy ruchu oporu, gotowi zaryzykować wszystko w imię wolności",
+      "description": "✨ AI Pick: Rzetelna rekonstrukcja historyczna ukazująca dramatyczne decyzje u progu II wojny światowej.\n\nCzerwiec 1940 roku. Francja podpisuje zawieszenie broni, a generał Charles de Gaulle ucieka do Londynu, by kontynuować walkę. Bez armii, pieniędzy i poparcia próbuje przekonać świat, że wojna jeszcze się nie skończyła. Wkrótce do jego spraw",
       "poster": "https://image.tmdb.org/t/p/w500/nwgEAaNjsnzTa1QFDE8kDS5VsDr.jpg",
       "background": "https://image.tmdb.org/t/p/w1280/eZA5G4Ahe02jpVnF3bzy02F5wqD.jpg",
       "releaseInfo": "2026",
@@ -31,11 +48,74 @@
       ]
     },
     {
+      "id": "tt6933238",
+      "type": "movie",
+      "name": "Unabomber",
+      "posterShape": "poster",
+      "description": "✨ AI Pick: Psychologiczne studium radykalizacji i tragicznej ewolucji genialnego umysłu oparte na faktach.\n\nInspirowany prawdziwą historią dramat o przemianie Teda Kaczynskiego z genialnego studenta Harvardu i uczestnika badań naukowych w Unabombera poszukiwanego przez FBI.",
+      "poster": "https://image.tmdb.org/t/p/w500/39aMkR8Y5vhCG9dTkjiqRl8AVqp.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/58D9nalUYW5L5K0guw7hcpsEJBH.jpg",
+      "releaseInfo": "2026",
+      "imdbRating": "6.2",
+      "genres": [
+        "Thriller",
+        "Dramat",
+        "Kryminał"
+      ]
+    },
+    {
+      "id": "tt34379051",
+      "type": "movie",
+      "name": "Ponad prawem",
+      "posterShape": "poster",
+      "description": "✨ AI Pick: Surowy, osadzony w realiach historycznych dramat kryminalny o poszukiwaniu prawdy.\n\nMłody czarnoskóry agent FBI zostaje wysłany do Missisipi w latach 60. XX wieku, aby zbadać falę brutalnych zabójstw wymierzonych w działaczy ruchu praw obywatelskich. Zmuszony do współpracy z osławionym płatnym zabójcą Gregiem Scarpą, zosta",
+      "poster": "https://image.tmdb.org/t/p/w500/lsNnvdgkvxqG4r56IGlW6j9LnVG.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/1jANqIbqrWJZb8GM5Kb3L6U8iHi.jpg",
+      "releaseInfo": "2026",
+      "imdbRating": "6.5",
+      "genres": [
+        "Thriller",
+        "Historyczny",
+        "Kryminał"
+      ]
+    },
+    {
+      "id": "tt37660509",
+      "type": "movie",
+      "name": "W drodze",
+      "posterShape": "poster",
+      "description": "✨ AI Pick: Surowa i bezkompromisowa opowieść drogi o moralnym upadku i społecznego marginesie.\n\nVeneno, zbuntowany młody włóczęga, często bywa w przydrożnych barach, gdzie sypia z kierowcami ciężarówek. Pilnie potrzebując transportu, spotyka Muñeco, surowego i zamkniętego w sobie kierowcę. Przekonuje Muñeco, aby zabrał go w głąb męski",
+      "poster": "https://image.tmdb.org/t/p/w500/7tBqPnIbdw9r5C8thiUGQokIbTF.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/hcPbtkReett3egrOnQRII2PqqvK.jpg",
+      "releaseInfo": "2026",
+      "imdbRating": "7.1",
+      "genres": [
+        "Dramat",
+        "Thriller",
+        "Kryminał"
+      ]
+    },
+    {
+      "id": "tt10794054",
+      "type": "movie",
+      "name": "Przemytnicy",
+      "posterShape": "poster",
+      "description": "✨ AI Pick: Ciężki dramat psychologiczny z wyrazistą rolą o zmaganiach z nieuchronnym losem.\n\nDoświadczony weteran wojenny Samuel Murphy (Ethan Hawke) traci ostatnią rzecz, która nadaje jego życiu sens – ukochaną córkę. Gdy na jego drodze pojawia się bezwzględny, przebiegły i żądny wielkich pieniędzy Clancy (Russell Crowe), nadarza",
+      "poster": "https://image.tmdb.org/t/p/w500/eFmBDhHwhopnlwKlrlaWJNUQ98q.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/4klejBUCWsq2F9GHB5EH5mQdFOg.jpg",
+      "releaseInfo": "2026",
+      "imdbRating": "6.7",
+      "genres": [
+        "Dramat",
+        "Thriller"
+      ]
+    },
+    {
       "id": "tt6262770",
       "type": "movie",
       "name": "Tenzing",
       "posterShape": "poster",
-      "description": "✨ AI Pick: Zdeterminowany człowiek stawia czoła ekstremalnym wyzwaniom, co rezonuje z potrzebą bezkompromisowego realizmu.\n\nZdeterminowany człowiek wyrusza na pełną wyzwań wyprawę i stawia czoła przeciwnościom, by spełnić swoje marzenie i jako pierwszy zdobyć szczyt Mount Everest.",
+      "description": "✨ AI Pick: Monumentalna, pełna fizycznego trudu i determinacji opowieść o historycznej wyprawie.\n\nZdeterminowany człowiek wyrusza na pełną wyzwań wyprawę i stawia czoła przeciwnościom, by spełnić swoje marzenie i jako pierwszy zdobyć szczyt Mount Everest.",
       "poster": "https://image.tmdb.org/t/p/w500/eI0QW02PYqhnmIvLRdn9vrfVVP7.jpg",
       "background": "https://image.tmdb.org/t/p/w1280/tKvVgMfM6GS4AGZn2KhP8bX1mJm.jpg",
       "releaseInfo": "2026",
@@ -51,7 +131,7 @@
       "type": "movie",
       "name": "Młody Waszyngton",
       "posterShape": "poster",
-      "description": "✨ AI Pick: Rzetelna rekonstrukcja historyczna wczesnych lat George'a Washingtona z mocnym zacięciem wojenno-dramatycznym.\n\nNiezwykła historia George'a Washingtona - geodety, który został dowódcą, stanął do walki o niepodległość Ameryki i jednogłośnie wybrano go na pierwszego prezydenta kraju.",
+      "description": "✨ AI Pick: Solidny, historyczno-wojenny portret formowania się legendarnej postaci.\n\nNiezwykła historia George'a Washingtona - geodety, który został dowódcą, stanął do walki o niepodległość Ameryki i jednogłośnie wybrano go na pierwszego prezydenta kraju.",
       "poster": "https://image.tmdb.org/t/p/w500/6CdoTKnRQHJkjRGxTefFGkPQplB.jpg",
       "background": "https://image.tmdb.org/t/p/w1280/mj3RFamNUleZB94zMWgGnJkQCAH.jpg",
       "releaseInfo": "2026",
@@ -63,43 +143,11 @@
       ]
     },
     {
-      "id": "tt35856037",
-      "type": "movie",
-      "name": "Your Mother Your Mother Your Mother",
-      "posterShape": "poster",
-      "description": "✨ AI Pick: Mroczny kryminał z płatnym zabójcą usiłującym ochronić dzieci w dusznym klimacie Houston.\n\nLatif, pobożny płatny zabójca, przemierza Houston po śmierci żony, usiłując ochronić swoje dzieci przed zagrożeniem związanym z jego przeszłością.",
-      "poster": "https://image.tmdb.org/t/p/w500/58g3PjU11nBszOWc836lC8t2Mzi.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/45Mbs6dmn2W0hvuyxXPDkKREHpP.jpg",
-      "releaseInfo": "2026",
-      "imdbRating": "6.6",
-      "genres": [
-        "Dramat",
-        "Kryminał",
-        "Thriller"
-      ]
-    },
-    {
-      "id": "tt6933238",
-      "type": "movie",
-      "name": "Unabomber",
-      "posterShape": "poster",
-      "description": "✨ AI Pick: Skrupulatny dramat oparty na prawdziwej historii terrorysty Teda Kaczynskiego o psychologicznej głębi.\n\nInspirowany prawdziwą historią dramat o przemianie Teda Kaczynskiego z genialnego studenta Harvardu i uczestnika badań naukowych w Unabombera poszukiwanego przez FBI.",
-      "poster": "https://image.tmdb.org/t/p/w500/39aMkR8Y5vhCG9dTkjiqRl8AVqp.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/58D9nalUYW5L5K0guw7hcpsEJBH.jpg",
-      "releaseInfo": "2026",
-      "imdbRating": "6.2",
-      "genres": [
-        "Thriller",
-        "Dramat",
-        "Kryminał"
-      ]
-    },
-    {
       "id": "tt37042085",
       "type": "movie",
       "name": "Elize: Cienie kobiety",
       "posterShape": "poster",
-      "description": "✨ AI Pick: Oparte na faktach, mocne studium psychologiczne o kobiecie mierzącej się z bolesną zdradą.\n\nW tej opartej na faktach historii była prostytutka nie potrafi pogodzić się ze zdradą swojego bogatego męża, która zatruwa ich związek.",
+      "description": "✨ AI Pick: Mroczny, oparty na faktach dramat kryminalny o zdradzie, obsesji i ciemnej stronie ludzkiej natury.\n\nW tej opartej na faktach historii była prostytutka nie potrafi pogodzić się ze zdradą swojego bogatego męża, która zatruwa ich związek.",
       "poster": "https://image.tmdb.org/t/p/w500/612ZyfilK8CVEEFphgPb3GOw0NF.jpg",
       "background": "https://image.tmdb.org/t/p/w1280/z8mTDyKdAWjKsD0vwa7e9LTSY1j.jpg",
       "releaseInfo": "2026",
@@ -111,11 +159,41 @@
       ]
     },
     {
+      "id": "tt14129116",
+      "type": "movie",
+      "name": "A Talent for Murder",
+      "posterShape": "poster",
+      "description": "✨ AI Pick: Zagadkowy thriller psychologiczny z międzynarodową intrygą i gęstą atmosferą.\n\nTajemniczy młody mężczyzna z nowojorskiego wydawnictwa zostaje wysłany do Szwajcarii, aby przekonać słynną pisarkę Patricię Highsmith do napisania ostatniej części cyklu o Ripleyu.",
+      "poster": "https://image.tmdb.org/t/p/w500/oKsS2mUf87ClNjrruq8s0aXrDSb.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/b3EGc5Ucj7wIeUjFc64Wq4IYgkp.jpg",
+      "releaseInfo": "2026",
+      "imdbRating": "6.3",
+      "genres": [
+        "Thriller",
+        "Dramat",
+        "Kryminał"
+      ]
+    },
+    {
+      "id": "tt28535715",
+      "type": "movie",
+      "name": "Upadek wieloryba",
+      "posterShape": "poster",
+      "description": "✨ AI Pick: Duszny, małomiasteczkowy thriller o żałobie i rozliczaniu mrocznych tajemnic przeszłości.\n\nPo śmierci ojca Jay Gardiner nurkuje u wybrzeży Kalifornii, próbując odnaleźć jego szczątki. Gdy niespodziewanie zostaje połknięty przez ogromnego kaszalota, jego misja zamienia się w desperacką walkę o przetrwanie. Uwięziony we wnętrzu wie",
+      "poster": "https://image.tmdb.org/t/p/w500/hilQ76Y9EdwFMUeOHrkrS4KXMCa.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/uCA9Uz9Iq7PxCc21S5cRrjyEn2x.jpg",
+      "releaseInfo": "2026",
+      "imdbRating": "6.5",
+      "genres": [
+        "Thriller"
+      ]
+    },
+    {
       "id": "tt11561116",
       "type": "movie",
       "name": "Szeptacz",
       "posterShape": "poster",
-      "description": "✨ AI Pick: Gęsty thriller kryminalny o poszukiwaniu zaginionego syna z udziałem emerytowanego detektywa.\n\nWdowiec, którego syn zniknął, prosi o pomoc swojego dawno niewidzianego ojca — emerytowanego detektywa, który wysłał do więzienia związanego ze sprawą seryjnego mordercę.",
+      "description": "✨ AI Pick: Skupiony na relacjach rodzinnych kryminał z mocnym podłożem psychologicznym.\n\nWdowiec, którego syn zniknął, prosi o pomoc swojego dawno niewidzianego ojca — emerytowanego detektywa, który wysłał do więzienia związanego ze sprawą seryjnego mordercę.",
       "poster": "https://image.tmdb.org/t/p/w500/ra32dy7x1gt1dCCyUjBCGNi1MtH.jpg",
       "background": "https://image.tmdb.org/t/p/w1280/uauoVKKCkNA9iWjgJCL8TdSfLf5.jpg",
       "releaseInfo": "2026",
@@ -127,17 +205,127 @@
       ]
     },
     {
-      "id": "tt28535715",
+      "id": "tt32358390",
       "type": "movie",
-      "name": "Upadek wieloryba",
+      "name": "Pętla",
       "posterShape": "poster",
-      "description": "✨ AI Pick: Trzymający w napięciu thriller o nurkowaniu u wybrzeży Kalifornii połączony z rodzinną tajemnicą.\n\nPo śmierci ojca Jay Gardiner nurkuje u wybrzeży Kalifornii, próbując odnaleźć jego szczątki. Gdy niespodziewanie zostaje połknięty przez ogromnego kaszalota, jego misja zamienia się w desperacką walkę o przetrwanie. Uwięziony we wnętrzu wieloryba, dysponując zapasem tlenu na zaledwie godzinę, Jay musi wykorzystać wszystko, czego nauczył go ojciec, by zachowa",
-      "poster": "https://image.tmdb.org/t/p/w500/hilQ76Y9EdwFMUeOHrkrS4KXMCa.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/uCA9Uz9Iq7PxCc21S5cRrjyEn2x.jpg",
+      "description": "✨ AI Pick: Niejednoznaczny horror psychologiczny i tajemnica zbrodni tłumiąca wszelką nadzieję.\n\nKiedy Meg  dowiaduje się, że na miejscu makabrycznej zbrodni odkryto ciało jej zaginionego od 36 lat ojca, zmuszona będzie rozwikłać jego mroczną przeszłość.",
+      "poster": "https://image.tmdb.org/t/p/w500/ayjjtZgctieAnD1XmnyWbcgEl19.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/bgHW6AJl2SdKzxglvf9tshXbI84.jpg",
       "releaseInfo": "2026",
-      "imdbRating": "6.5",
+      "imdbRating": "6.3",
       "genres": [
+        "Horror",
+        "Thriller",
+        "Tajemnica"
+      ]
+    },
+    {
+      "id": "tt35856037",
+      "type": "movie",
+      "name": "Your Mother Your Mother Your Mother",
+      "posterShape": "poster",
+      "description": "✨ AI Pick: Gęsty moralnie dramat kryminalny o płatnym zabójcy próbującym odnaleźć ludzki odruch.\n\nLatif, pobożny płatny zabójca, przemierza Houston po śmierci żony, usiłując ochronić swoje dzieci przed zagrożeniem związanym z jego przeszłością.",
+      "poster": "https://image.tmdb.org/t/p/w500/58g3PjU11nBszOWc836lC8t2Mzi.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/45Mbs6dmn2W0hvuyxXPDkKREHpP.jpg",
+      "releaseInfo": "2026",
+      "imdbRating": "6.6",
+      "genres": [
+        "Dramat",
+        "Kryminał",
         "Thriller"
+      ]
+    },
+    {
+      "id": "tt33095251",
+      "type": "movie",
+      "name": "Tony",
+      "posterShape": "poster",
+      "description": "Młody Anthony Bourdain podczas upalnego lata 1976 roku odkrywa swoją pasję, powołanie i to, kim tak naprawdę jest.",
+      "poster": "https://image.tmdb.org/t/p/w500/uwZF5guNR5EnXkjIVTk4UPTVGiS.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/uQvz6NdyhoWE6dMurFn0BriLIv9.jpg",
+      "releaseInfo": "2026",
+      "imdbRating": "7.2",
+      "genres": [
+        "Dramat",
+        "Komedia"
+      ]
+    },
+    {
+      "id": "tt35854741",
+      "type": "movie",
+      "name": "Moscas",
+      "posterShape": "poster",
+      "description": "Kiedy Olga musi wynająć pokój w swoim mieszkaniu ojcu, nawiązuje nietypową więź z jego dziewięcioletnim synem, gdy niespodziewanie ich losy się splatają.",
+      "poster": "https://image.tmdb.org/t/p/w500/zBwSaw3sEwqH9vSijiPbUdbHNQz.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/dlVvlYfvpD05KYbKFxEUvskvWWd.jpg",
+      "releaseInfo": "2026",
+      "imdbRating": "7.3",
+      "genres": [
+        "Dramat",
+        "Komedia"
+      ]
+    },
+    {
+      "id": "tt14173636",
+      "type": "movie",
+      "name": "Zaproszenie",
+      "posterShape": "poster",
+      "description": "Małżeństwo Joe i Angeli wisi na włosku. Kiedy zapraszają na kolację swoich tajemniczych sąsiadów z mieszkania powyżej, wieczór przybiera zupełnie nieoczekiwany obrót. Czy na nowo rozpalili między sobą iskrę, czy też zapalili lont, który dop",
+      "poster": "https://image.tmdb.org/t/p/w500/a1ZdjJ5fG8XVOPUI9639X3L6OkJ.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/lEwqBGNR65KZv6Ej5ufcmhZu2y2.jpg",
+      "releaseInfo": "2026",
+      "imdbRating": "7.4",
+      "genres": [
+        "Komedia",
+        "Dramat",
+        "Romans"
+      ]
+    },
+    {
+      "id": "tt10375624",
+      "type": "movie",
+      "name": "Wiadomości dla Isabelle",
+      "posterShape": "poster",
+      "description": "Zabawne wyznania młodej kobiety nagrywane na pocztę głosową jej zmarłej siostry przez przypadek trafiają do nieznajomego, który zaczyna się w niej zakochiwać.",
+      "poster": "https://image.tmdb.org/t/p/w500/canZTWSxACSnAluir3dCtMxKpA1.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/2WU6Y6aonzD6uAaCmNnEFlesxxJ.jpg",
+      "releaseInfo": "2026",
+      "imdbRating": "7.2",
+      "genres": [
+        "Romans",
+        "Komedia",
+        "Dramat"
+      ]
+    },
+    {
+      "id": "tt15047880",
+      "type": "movie",
+      "name": "Dzień objawienia",
+      "posterShape": "poster",
+      "description": "Ekspert ds. cyberbezpieczeństwa wpada na trop globalnego spisku. Potężna korporacja Wardex od lat ukrywa informacje o kontakcie z pozaziemską inteligencją. Następuje wyścig z czasem o ujawnienie prawdy, zanim potężne siły zdołają ją stłumić",
+      "poster": "https://image.tmdb.org/t/p/w500/AsTNDKxTltcNuNjn9COdl9dz4OG.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/1e0KDRYKRPHiVNj8yQKYuU2jVyQ.jpg",
+      "releaseInfo": "2026",
+      "imdbRating": "6.4",
+      "genres": [
+        "Sci-Fi",
+        "Thriller"
+      ]
+    },
+    {
+      "id": "tt15095848",
+      "type": "movie",
+      "name": "Być człowiekiem: historia Judy Heumann",
+      "posterShape": "poster",
+      "description": "Nieustępliwa, buntownicza i mająca już dość bycia traktowaną jak ciężar, Judy Heumann przekształca swoje oburzenie w rewolucję. W 1977 roku wraz z ponad setką innych aktywistów walczących o prawa osób z niepełnosprawnościami z hukiem uderza",
+      "poster": "https://image.tmdb.org/t/p/w500/u77wLiH63UJiwfQsrUmHF4nXq0z.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/25aB8RXP4mfQLFRSuEEhk0d0sTC.jpg",
+      "releaseInfo": "2026",
+      "imdbRating": "6.9",
+      "genres": [
+        "Dramat",
+        "Historyczny"
       ]
     },
     {
@@ -145,7 +333,7 @@
       "type": "movie",
       "name": "Miłość twojego życia",
       "posterShape": "poster",
-      "description": "✨ AI Pick: Głęboki dramat obyczajowy o przypadkowym spotkaniu przeradzającym się w porywający romans.\n\nFilm opowiada o Mai, której przypadkowe spotkanie z Charliem przeradza się w porywający romans i obietnicę wspólnej przyszłości. Gdy jej plany legną w gruzach, Maya musi odnaleźć się w nowym życiu i zmierzyć z tym, kim jest, czego pragnie i jak znów pokochać.",
+      "description": "Film opowiada o Mai, której przypadkowe spotkanie z Charliem przeradza się w porywający romans i obietnicę wspólnej przyszłości. Gdy jej plany legną w gruzach, Maya musi odnaleźć się w nowym życiu i zmierzyć z tym, kim jest, czego pragnie i",
       "poster": "https://image.tmdb.org/t/p/w500/76OKe2D0E93yt2bGm50zVmS39vd.jpg",
       "background": "https://image.tmdb.org/t/p/w1280/4hneB0UFKOZAGJHqJ3VhDcG72uH.jpg",
       "releaseInfo": "2026",
@@ -156,50 +344,393 @@
       ]
     },
     {
-      "id": "tt10794054",
+      "id": "tt36429458",
       "type": "movie",
-      "name": "Przemytnicy",
+      "name": "Żyjemy dalej",
       "posterShape": "poster",
-      "description": "✨ AI Pick: Ethan Hawke jako weteran wojenny tracący ostatni sens życia w bezkompromisowej opowieści.\n\nDoświadczony weteran wojenny Samuel Murphy (Ethan Hawke) traci ostatnią rzecz, która nadaje jego życiu sens – ukochaną córkę. Gdy na jego drodze pojawia się bezwzględny, przebiegły i żądny wielkich pieniędzy Clancy (Russell Crowe), nadarza się szansa, by odzyskać dziewczynkę.",
-      "poster": "https://image.tmdb.org/t/p/w500/eFmBDhHwhopnlwKlrlaWJNUQ98q.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/4klejBUCWsq2F9GHB5EH5mQdFOg.jpg",
+      "description": "Kiedy Anika – młoda samotna matka walcząca o utrzymanie rodziny – zaczyna wymieniać listy z Carouselem, skazanym odbywającym karę pozbawienia wolności, rodzi się między nimi nieoczekiwana więź na odległość, która przeradza się w coś zupełni",
+      "poster": "https://image.tmdb.org/t/p/w500/8WjHUmtpP0c1wJ0IQQwi20gnaau.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/nDScZ6YR2nfNCeK5bmJ1ujb355b.jpg",
       "releaseInfo": "2026",
-      "imdbRating": "6.7",
+      "imdbRating": "6.6",
       "genres": [
-        "Dramat",
-        "Thriller"
+        "Romans",
+        "Dramat"
       ]
     },
     {
-      "id": "tt34206385",
+      "id": "tt13609648",
       "type": "movie",
-      "name": "Primetime",
+      "name": "Rozważna i romantyczna",
       "posterShape": "poster",
-      "description": "✨ AI Pick: Mroczny thriller o reporterze przenikającym do podziemnego świata przestępczego.\n\nChris Hansen, charyzmatyczny reporter, przenika do podziemnego świata przestępczego i pragnie zmienić oblicze telewizji. Z czasem jednak ulega własnej obsesji i w drodze na szczyt popularności zaczyna zatracać swój pierwotny cel.",
-      "poster": "https://image.tmdb.org/t/p/w500/lmrulvLbmaejTix1YaMxo1oGhH1.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/sEsMwSDUWGIx9EfNxzM6KzVSsSQ.jpg",
-      "releaseInfo": "2026",
-      "imdbRating": "6.8",
-      "genres": [
-        "Thriller",
-        "Dramat",
-        "Kryminał"
-      ]
-    },
-    {
-      "id": "tt37660509",
-      "type": "movie",
-      "name": "W drodze",
-      "posterShape": "poster",
-      "description": "✨ AI Pick: Bezwzględny i naturalistyczny dramat drogi o młodym włóczędze walczącym o przetrwanie.\n\nVeneno, zbuntowany młody włóczęga, często bywa w przydrożnych barach, gdzie sypia z kierowcami ciężarówek. Pilnie potrzebując transportu, spotyka Muñeco, surowego i zamkniętego w sobie kierowcę. Przekonuje Muñeco, aby zabrał go w głąb męskiego świata długodystansowych przewozów ciężarowych na północy Meksyku. Podczas wspólnej podróży rodzi się między nimi ni",
-      "poster": "https://image.tmdb.org/t/p/w500/7tBqPnIbdw9r5C8thiUGQokIbTF.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/hcPbtkReett3egrOnQRII2PqqvK.jpg",
+      "description": "Urocza, dowcipna i głęboko poruszająca opowieść o miłości i siostrzeństwie.",
+      "poster": "https://image.tmdb.org/t/p/w500/gmt2pP075Gz7mIEmU89vvGoTRTW.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/tIcONOFK9D3F89ETK8DBS1hIwVF.jpg",
       "releaseInfo": "2026",
       "imdbRating": "7.1",
       "genres": [
         "Dramat",
+        "Romans"
+      ]
+    },
+    {
+      "id": "tt32432654",
+      "type": "movie",
+      "name": "Girls Like Girls",
+      "posterShape": "poster",
+      "description": "Nastoletnia Coley jest zagubiona po śmierci matki. Spotkanie z Sonyą wzbudza w niej nowe uczucia.",
+      "poster": "https://image.tmdb.org/t/p/w500/gbP30EOIwUW0HZY9BwQMTRrk8uX.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/hSdK33Mjsdfb8TpoUTI3A3OE3RO.jpg",
+      "releaseInfo": "2026",
+      "imdbRating": "6.3",
+      "genres": [
+        "Romans",
+        "Dramat"
+      ]
+    },
+    {
+      "id": "tt32261958",
+      "type": "movie",
+      "name": "Verity. Coraz większy mrok",
+      "posterShape": "poster",
+      "description": "Lowen Ashleigh, początkująca pisarka, zostaje zatrudniona w tajemniczych okolicznościach jako ghostwriterka Verity Crawford. Zlecenie przybiera mroczny obrót po odkryciu przerażających notatek autobiograficznych, a dodatkowo jej relacje z J",
+      "poster": "https://image.tmdb.org/t/p/w500/sKrVmUkFZhBVf4NdTZTm1Nti3eI.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/cKetrF2dAnQ0AMV5i4BMOs41I5P.jpg",
+      "releaseInfo": "2026",
+      "imdbRating": "6.0",
+      "genres": [
+        "Tajemnica",
+        "Thriller"
+      ]
+    },
+    {
+      "id": "tt27165187",
+      "type": "movie",
+      "name": "Koniec ulicy Dębowej",
+      "posterShape": "poster",
+      "description": "Gdy kosmiczne zjawisko przenosi całe podmiejskie osiedle w nieznane miejsce, rodzina Plattów jednoczy siły, aby przetrwać w nowej rzeczywistości.",
+      "poster": "https://image.tmdb.org/t/p/w500/8deNRbzUW7Zh5RGiFIdwEbVtNjC.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/w9AiymbmQGt3jdtsm78HdfKkChy.jpg",
+      "releaseInfo": "2026",
+      "imdbRating": "6.1",
+      "genres": [
+        "Sci-Fi",
+        "Tajemnica",
+        "Thriller"
+      ]
+    },
+    {
+      "id": "tt37853455",
+      "type": "movie",
+      "name": "Tylko jedna noc",
+      "posterShape": "poster",
+      "description": "Owen i romantyczka Allie szukają prawdziwej miłości, lecz seria pomyłek komplikuje ich relację, prowadząc ich do odkrycia, że szczęście jest bliżej, niż myślą.",
+      "poster": "https://image.tmdb.org/t/p/w500/AjMwpRqk6dA4oHrHf8SqlBquqDx.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/bpll0oy6gHwLvypfFNfT2QI4VkT.jpg",
+      "releaseInfo": "2026",
+      "imdbRating": "6.0",
+      "genres": [
+        "Romans",
+        "Komedia"
+      ]
+    },
+    {
+      "id": "tt33565722",
+      "type": "movie",
+      "name": "Moje dziecko",
+      "posterShape": "poster",
+      "description": "Silne pragnienie macierzyństwa i narastająca presja ze strony najbliższych popychają Alejandrę do desperackiego kroku - zaczyna udawać, że jest w ciąży. Niewinne kłamstwo...",
+      "poster": "https://image.tmdb.org/t/p/w500/AqFRon8p9ffsxD55tp6gKi24cMc.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/jJ3SrQoGsCa6xMfbfgB19OazGwX.jpg",
+      "releaseInfo": "2026",
+      "imdbRating": "6.0",
+      "genres": [
+        "Dokumentalny"
+      ]
+    },
+    {
+      "id": "tt30332656",
+      "type": "movie",
+      "name": "Hasta el Fin del Mundo",
+      "posterShape": "poster",
+      "description": "Manuel's life is upended when Esmeralda, his lost love from 15 years ago, calls unexpectedly. Despite being set to marry another, he rediscovers Esmeralda, and they realize their love transcends time.",
+      "poster": "https://image.tmdb.org/t/p/w500/kwuQPxbJPfjU0TKXcVpdzJ0RvJ5.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/hmoNULa9OEIM5pCzXr1XnuTVgUT.jpg",
+      "releaseInfo": "2026",
+      "imdbRating": "4.8",
+      "genres": [
+        "Dramat"
+      ]
+    },
+    {
+      "id": "tt31450459",
+      "type": "movie",
+      "name": "Digger",
+      "posterShape": "poster",
+      "description": "Najpotężniejszy człowiek na świecie wyrusza na desperacką misję, by udowodnić, że jest wybawcą ludzkości zanim katastrofa, którą sam wywołał, zniszczy wszystko.",
+      "poster": "https://image.tmdb.org/t/p/w500/2aN8UGVhTSGYP6EggPkzoAelDmJ.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/rrII8v7ExyX9KzyHopW6B9mfrOD.jpg",
+      "releaseInfo": "2026",
+      "imdbRating": "7.5",
+      "genres": [
+        "Komedia",
+        "Dramat",
+        "Sci-Fi"
+      ]
+    },
+    {
+      "id": "tt7526136",
+      "type": "movie",
+      "name": "W sercu dziczy",
+      "posterShape": "poster",
+      "description": "Po tragicznej katastrofie lotniczej, oficer sił specjalnych James Belmont i jego pies bojowy Odin znajdują się w samym sercu alaskańskiej dziczy. Razem są zmuszeni do brutalnej walki o przetrwanie w obliczu żywiołów.",
+      "poster": "https://image.tmdb.org/t/p/w500/eGRIWQswCb5Jz1KHrT4ir1dXxDD.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/yE766yhgg98tKwTKd8CyNvAtmn6.jpg",
+      "releaseInfo": "2026",
+      "imdbRating": "7.1",
+      "genres": [
+        "Przygodowy",
+        "Thriller"
+      ]
+    },
+    {
+      "id": "tt22526100",
+      "type": "movie",
+      "name": "The Love Hypothesis",
+      "posterShape": "poster",
+      "description": "Oparty na bestsellerze „New York Timesa\" film „The Love Hypothesis\" opowiada o Olive, doktorantce, która pod wpływem impulsu całuje najbardziej onieśmielającego profesora na wydziale, Adama Carlsena. Ich obopólna potrzeba nawiązania fikcyjn",
+      "poster": "https://image.tmdb.org/t/p/w500/vfZxVHextAGC70zrNhS8lsROqP1.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/o7Oy9Gbx1CCyaweL8xUhtMW4Puq.jpg",
+      "releaseInfo": "2026",
+      "imdbRating": "6.8",
+      "genres": [
+        "Romans",
+        "Komedia"
+      ]
+    },
+    {
+      "id": "tt28014327",
+      "type": "movie",
+      "name": "Katastrofa w duecie",
+      "posterShape": "poster",
+      "description": "Jest zimna wojna. Pilot marynarki wojennej USA w wyniku tajnej misji zostaje uwięziony za liniami wroga. Jego jedyną szansą na przeżycie jest zawarcie sojuszu z ekscentrycznym byłym agentem KGB.",
+      "poster": "https://image.tmdb.org/t/p/w500/fZy8RBq5sbQqE4yABltRJ0fILpd.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/g7Ccid5kuD7A8hXWlsQiNfwOxaD.jpg",
+      "releaseInfo": "2026",
+      "imdbRating": "6.8",
+      "genres": [
+        "Akcja",
+        "Komedia"
+      ]
+    },
+    {
+      "id": "tt29714073",
+      "type": "movie",
+      "name": "Zgniłek",
+      "posterShape": "poster",
+      "description": "Maria, nauczycielka szkoły podstawowej, robi wszystko, co w jej mocy, by zainspirować klasę 10-latków, ale nie udaje jej się to z powodu wulgarnego i agresywnego ucznia.",
+      "poster": "https://image.tmdb.org/t/p/w500/pcPLnxCThCIo9JFQIMFX4kAE5Yz.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/dNCK3daKbOi6IHSsM9O2Nwyd91Y.jpg",
+      "releaseInfo": "2026",
+      "imdbRating": "6.7",
+      "genres": [
+        "Komedia",
+        "Thriller"
+      ]
+    },
+    {
+      "id": "tt31349844",
+      "type": "movie",
+      "name": "Runner",
+      "posterShape": "poster",
+      "description": "Hank Malone, były żołnierz przyzwyczajony do realizowania najtrudniejszych zadań, otrzymuje pozornie prostą misję: dostarczyć zdrową wątrobę potrzebną do pilnego przeszczepu siedmioletniej dziewczynki. Wraz z nieoczekiwanym partnerem Benem",
+      "poster": "https://image.tmdb.org/t/p/w500/fIwdJQM6xKnKPi0TeN3ubtqHJCS.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/npXZNWjOEYrqdMDPQ11SGBrXqAG.jpg",
+      "releaseInfo": "2026",
+      "imdbRating": "6.2",
+      "genres": [
+        "Akcja",
+        "Komedia",
+        "Thriller"
+      ]
+    },
+    {
+      "id": "tt39390497",
+      "type": "movie",
+      "name": "Pojmanie El Chapo",
+      "posterShape": "poster",
+      "description": "Dwaj meksykańscy agenci muszą przetrwać ostatnie godziny swojej służby po tym, jak pokrzyżowali plany przywódcy kartelu w tym dramacie policyjnym zainspirowanym prawdziwymi wydarzeniami.",
+      "poster": "https://image.tmdb.org/t/p/w500/my8euQR37XeJ8lfLz3XgBR03R45.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/c4U96GrPRfnNrS01mBtqnocvlLJ.jpg",
+      "releaseInfo": "2026",
+      "imdbRating": "6.7",
+      "genres": [
+        "Kryminał",
+        "Akcja",
+        "Thriller"
+      ]
+    },
+    {
+      "id": "tt21285562",
+      "type": "movie",
+      "name": "Gwiazdozbiór Psa",
+      "posterShape": "poster",
+      "description": "Akcja rozgrywa się w Kolorado po pandemii grypy, która zabiła większość ludzkości, gdzie obserwujemy poczynania garstki ocalałych. Cywilny pilot o imieniu Hig mieszka w hangarze lotniczym ze swoim psem i towarzyszy im były żołnierz Bangley,",
+      "poster": "https://image.tmdb.org/t/p/w500/kywmjGFWDlOsmQEyPq63fJFcBXy.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/3k7GzxOdLZkN3eZsuhLi2eRzkXO.jpg",
+      "releaseInfo": "2026",
+      "imdbRating": "6.2",
+      "genres": [
+        "Akcja",
         "Thriller",
-        "Kryminał"
+        "Sci-Fi"
+      ]
+    },
+    {
+      "id": "tt39518280",
+      "type": "movie",
+      "name": "Papi Ricky: La Película",
+      "posterShape": "poster",
+      "description": "Alicia returns to Chile to introduce her future husband, an eccentric young Spanish hipster who embodies modernity. His arrival causes a family upheaval, and the clash with the conservative Papi Ricky and the irreverent Catrala leads both p",
+      "poster": "https://image.tmdb.org/t/p/w500/y0EhzwaNnpMezpIDNoBcRCoAhMN.jpg",
+      "releaseInfo": "2026",
+      "imdbRating": "6.0",
+      "genres": [
+        "Komedia",
+        "Romans"
+      ]
+    },
+    {
+      "id": "tt43063916",
+      "type": "movie",
+      "name": "Loco México Mágico",
+      "posterShape": "poster",
+      "description": "A man finds the best motivation to secure and save his town: making an independent Mexican film.",
+      "poster": "https://image.tmdb.org/t/p/w500/eCUYoQP0tB5mfwVUT3NidnoQCI3.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/8gg1n99c3LC0SEq99FLIDDXVSa.jpg",
+      "releaseInfo": "2026",
+      "imdbRating": "6.8",
+      "genres": [
+        "Komedia"
+      ]
+    },
+    {
+      "id": "tt37764533",
+      "type": "movie",
+      "name": "Tres de más",
+      "posterShape": "poster",
+      "description": "Julia and Ernesto's perfect relationship, careers, and child-free life are upended when they wake to find three kids calling them mom and dad. They must learn to parent while discovering the children's origins.",
+      "poster": "https://image.tmdb.org/t/p/w500/bG87VicPzkGtlrl9v2oXS56oeIL.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/bERXJB7QSf3T8hlwN8RCzWToTAM.jpg",
+      "releaseInfo": "2026",
+      "imdbRating": "5.1",
+      "genres": [
+        "Komedia"
+      ]
+    },
+    {
+      "id": "tt39143902",
+      "type": "movie",
+      "name": "Leviticus",
+      "posterShape": "poster",
+      "description": "Gdy Naim i Ryan odkrywają wzajemne uczucie, muszą stawić czoła religijnemu fanatyzmowi oraz wrogiej, agresywnej istocie przyjmującej postać najbardziej pożądanego obiektu pragnień swojej ofiary.",
+      "poster": "https://image.tmdb.org/t/p/w500/gnAsZvBygplNpp8PtjoTEYv3VPB.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/8stjEyaNvZrWAgLODiJoeBDmxza.jpg",
+      "releaseInfo": "2026",
+      "imdbRating": "6.4",
+      "genres": [
+        "Horror",
+        "Romans"
+      ]
+    },
+    {
+      "id": "tt32273171",
+      "type": "movie",
+      "name": "Robin Hood: Koniec legendy",
+      "posterShape": "poster",
+      "description": "Legenda była kłamstwem. Zapomnijcie o historii, którą znacie. Nadchodzi najmroczniejsza i najbardziej bezkompromisowa opowieść o legendarnym banicie. Robin Hood (Hugh Jackman), który do tej pory wiódł życie bandyty — naznaczone przemocą, kr",
+      "poster": "https://image.tmdb.org/t/p/w500/AspoQq2FQCNFv3w2FLMybzx50hp.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/lh3BDkmWJh998n4fQcHYcVi7dpm.jpg",
+      "releaseInfo": "2026",
+      "imdbRating": "6.0",
+      "genres": [
+        "Przygodowy",
+        "Dramat",
+        "Akcja"
+      ]
+    },
+    {
+      "id": "tt38515310",
+      "type": "movie",
+      "name": "O psie, który uratował święta",
+      "posterShape": "poster",
+      "description": "Gdy problem zdrowotny rozdziela rodzinę Gossów, zdeterminowany pies Winstead robi wszystko, aby połączyć swoich ludzi przed Wigilią.",
+      "poster": "https://image.tmdb.org/t/p/w500/zvsNAohDHRWcGvbPSD7r3WojpKb.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/hhQT0TySg3LXCE8BEPpfPJ5zJA2.jpg",
+      "releaseInfo": "2026",
+      "imdbRating": "6.5",
+      "genres": [
+        "Komedia",
+        "Dramat"
+      ]
+    },
+    {
+      "id": "tt32213169",
+      "type": "movie",
+      "name": "Droga wojowniczego dzieciaka",
+      "posterShape": "poster",
+      "description": "Jake, kontuzjowany komandos Navy SEAL, zostaje mentorem swojego nieśmiałego, borykającego się z trudnościami siostrzeńca Marca. Bazując na swoim wojskowym szkoleniu, Jake uczy Marca, który wkrótce rozpocznie naukę w liceum, jak być wojownic",
+      "poster": "https://image.tmdb.org/t/p/w500/lZhG2dkxUEUjMRpMJPWp3MapRrz.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/vOByLZRhCIIItlSlCT7bYbI9MYL.jpg",
+      "releaseInfo": "2026",
+      "imdbRating": "6.4",
+      "genres": [
+        "Dramat"
+      ]
+    },
+    {
+      "id": "tt37267166",
+      "type": "movie",
+      "name": "Quasimodo, duch Paryża",
+      "posterShape": "poster",
+      "description": "Paryż, rok 1830. Miastu grozi epidemia cholery, a nieszczęśliwe zakochany Quasimodo, poszukiwany do eksperymentów medycznych, trafia w sam środek politycznego chaosu.",
+      "poster": "https://image.tmdb.org/t/p/w500/23OMujPNisTu0fL23MBwGYiEJLZ.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/7bsFkCxWM2Dx3vv7ollsGDLdlWn.jpg",
+      "releaseInfo": "2026",
+      "imdbRating": "6.0",
+      "genres": [
+        "Dramat"
+      ]
+    },
+    {
+      "id": "tt6611324",
+      "type": "movie",
+      "name": "W te święta mam cię na oku",
+      "posterShape": "poster",
+      "description": "Kiedy bezkompromisowy ochroniarz zostaje przydzielony do ochrony uroczej gwiazdy filmów akcji, szybko zaczyna między nimi iskrzyć, na jaw wychodzą sekrety, a święta stają się o wiele bardziej skomplikowane.",
+      "poster": "https://image.tmdb.org/t/p/w500/fNp5a5ipYDZrveetzywa9k5Sv2P.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/qHvap0vpfTBIbv7cnR0OyBRqQHG.jpg",
+      "releaseInfo": "2026",
+      "imdbRating": "6.1",
+      "genres": [
+        "Romans",
+        "Komedia"
+      ]
+    },
+    {
+      "id": "tt29611136",
+      "type": "movie",
+      "name": "Wiklinowy mąż",
+      "posterShape": "poster",
+      "description": "Wykluczona przez społeczność rybaczka zleca miejscowemu koszykarzowi wyplecenie dla niej męża. Gdy jednak wiklinowy człowiek okazuje się kimś niezwykłym, jego pojawienie się wywołuje zazdrość i chaos, które zagrażają spokojowi całej wioski.",
+      "poster": "https://image.tmdb.org/t/p/w500/l8gbeIft14iCQKLrVZNmCgNe3sA.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/9vVJCgiUJXbUSFOz1P4QOxHYnUU.jpg",
+      "releaseInfo": "2026",
+      "imdbRating": "7.3",
+      "genres": [
+        "Romans",
+        "Fantasy",
+        "Komedia"
       ]
     },
     {
@@ -218,62 +749,67 @@
       ]
     },
     {
-      "id": "tt35511966",
+      "id": "tt9213874",
       "type": "movie",
-      "name": "Czarna kula",
+      "name": "Hodowla",
       "posterShape": "poster",
-      "description": "Powiązane ze sobą historie trzech mężczyzn z trzech różnych epok. Trzy życia ściśle ze sobą powiązane seksualnością i pożądaniem, bólem i dziedzictwem, inspirowane jednym z ostatnich niedokończonych dzieł Federico Garcii Lorci.",
-      "poster": "https://image.tmdb.org/t/p/w500/t1azKLExwUxKj6v6m2L535evuRa.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/wM4LLukeBIfhjn7LcVP6VIced4p.jpg",
+      "description": "HodowlaRussell to młody naukowiec ze świetnymi pomysłami na ratowanie populacji pszczół i tragicznym stanem konta – nikt nie chce finansować ani jego badań, ani też jego utrzymania. Do czasu. Pewnego dnia do Russella zgłasza się Patti (znan",
+      "poster": "https://image.tmdb.org/t/p/w500/k7lUJOVMwE6xJs8DnYI9Hca4qYN.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/jUZPTTNTlom7VaSesvAZpnL4IGe.jpg",
       "releaseInfo": "2026",
-      "imdbRating": "8.2",
+      "imdbRating": "6.1",
       "genres": [
-        "Dramat",
-        "Wojenny"
-      ]
-    },
-    {
-      "id": "tt15095848",
-      "type": "movie",
-      "name": "Być człowiekiem: historia Judy Heumann",
-      "posterShape": "poster",
-      "description": "Nieustępliwa, buntownicza i mająca już dość bycia traktowaną jak ciężar, Judy Heumann przekształca swoje oburzenie w rewolucję. W 1977 roku wraz z ponad setką innych aktywistów walczących o prawa osób z niepełnosprawnościami z hukiem uderza pięścią w stół, mówiąc: to system jest problemem, a nie my.",
-      "poster": "https://image.tmdb.org/t/p/w500/u77wLiH63UJiwfQsrUmHF4nXq0z.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/25aB8RXP4mfQLFRSuEEhk0d0sTC.jpg",
-      "releaseInfo": "2026",
-      "imdbRating": "6.9",
-      "genres": [
-        "Dramat",
-        "Historyczny"
-      ]
-    },
-    {
-      "id": "tt45368240",
-      "type": "movie",
-      "name": "Zobaczysz wszystko",
-      "posterShape": "poster",
-      "description": "Na trzydzieści cztery dni przed rozpoczęciem odsiadki w więzieniu, owiana złą sławą założycielka firmy z Doliny Krzemowej, Elizabeth Holmes, zaprasza sceptycznie nastawioną ekipę filmową, by dokumentowała każdy jej krok. To, co zaczyna się jako kameralny portret zagadkowej przestępczyni, przeradza się w zdumiewającą, trzyletnią podróż w otchłań.",
-      "poster": "https://image.tmdb.org/t/p/w500/jIW5nxjWLcfZvYBLNTiGi5me3Vw.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/fnIcdPVaO4JAzfLhv8OVEqFK6a7.jpg",
-      "releaseInfo": "2026",
-      "imdbRating": "8.8",
-      "genres": [
-        "Dokumentalny"
-      ]
-    },
-    {
-      "id": "tt32261958",
-      "type": "movie",
-      "name": "Verity. Coraz większy mrok",
-      "posterShape": "poster",
-      "description": "Lowen Ashleigh, początkująca pisarka, zostaje zatrudniona w tajemniczych okolicznościach jako ghostwriterka Verity Crawford. Zlecenie przybiera mroczny obrót po odkryciu przerażających notatek autobiograficznych, a dodatkowo jej relacje z Jeremym, mężem mocodawczyni, stają się coraz bardziej niejednoznaczne. W obliczu serii śmiertelnie niebezpiecznych rodzin",
-      "poster": "https://image.tmdb.org/t/p/w500/sKrVmUkFZhBVf4NdTZTm1Nti3eI.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/cKetrF2dAnQ0AMV5i4BMOs41I5P.jpg",
-      "releaseInfo": "2026",
-      "imdbRating": "6.0",
-      "genres": [
-        "Tajemnica",
+        "Horror",
         "Thriller"
+      ]
+    },
+    {
+      "id": "tt37027309",
+      "type": "movie",
+      "name": "Solidna terapia",
+      "posterShape": "poster",
+      "description": "Znany psychoanalityk nie wierzy już w tradycyjne metody terapii. Przekonany, że gabinet konsultacyjny jest niewystarczający, zaczyna potajemnie ingerować w życie swoich pacjentów i przesuwać granice swojej praktyki, co zdaje się potwierdzać",
+      "poster": "https://image.tmdb.org/t/p/w500/vaok2Dm7suKG2gEY2cKBXL4OMYf.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/3eZQoaWm2cDE2QV02GUHUrWsxAC.jpg",
+      "releaseInfo": "2026",
+      "imdbRating": "6.2",
+      "genres": [
+        "Komedia",
+        "Dramat"
+      ]
+    },
+    {
+      "id": "tt39120306",
+      "type": "movie",
+      "name": "Przebudzenie",
+      "posterShape": "poster",
+      "description": "Elitarna jednostka wojskowa wyrusza w głąb amazońskiej dżungli, by zlikwidować groźny cel. Operacja zmienia się w walkę o przetrwanie, gdy żołnierze wkraczają na święte terytorium strzeżone przez Mobuyę – starożytnego, nadprzyrodzonego duch",
+      "poster": "https://image.tmdb.org/t/p/w500/w3YJx1PPPC6aiVKusxfc9QA0uYS.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/4pYKqctQvvdyhuGjiK4szH9jEv9.jpg",
+      "releaseInfo": "2026",
+      "imdbRating": "3.5",
+      "genres": [
+        "Horror",
+        "Akcja",
+        "Wojenny",
+        "Fantasy",
+        "Thriller"
+      ]
+    },
+    {
+      "id": "tt35538033",
+      "type": "movie",
+      "name": "Resident Evil",
+      "posterShape": "poster",
+      "description": "Bryan pracuje jako kurier medyczny, przewożąc organy między szpitalami na potrzeby przeszczepów. Późną zimową nocą otrzymuje zlecenie dostarczenia pojemnika do szpitala Raccoon General Hospital w Raccoon City w Kolorado. Podczas jazdy przez",
+      "poster": "https://image.tmdb.org/t/p/w500/gAgWJhUSQWCgtKR8170nMkYlBda.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/vqNSvCFknXObgqn7nOFrJVEeGht.jpg",
+      "releaseInfo": "2026",
+      "imdbRating": "7.4",
+      "genres": [
+        "Horror",
+        "Sci-Fi",
+        "Przygodowy"
       ]
     },
     {
@@ -293,108 +829,52 @@
       ]
     },
     {
-      "id": "tt14129116",
+      "id": "tt39399214",
       "type": "movie",
-      "name": "A Talent for Murder",
+      "name": "Gungo y Los Juegos Cavernícolas",
       "posterShape": "poster",
-      "description": "Tajemniczy młody mężczyzna z nowojorskiego wydawnictwa zostaje wysłany do Szwajcarii, aby przekonać słynną pisarkę Patricię Highsmith do napisania ostatniej części cyklu o Ripleyu.",
-      "poster": "https://image.tmdb.org/t/p/w500/oKsS2mUf87ClNjrruq8s0aXrDSb.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/b3EGc5Ucj7wIeUjFc64Wq4IYgkp.jpg",
-      "releaseInfo": "2026",
-      "imdbRating": "6.3",
-      "genres": [
-        "Thriller",
-        "Dramat",
-        "Kryminał"
-      ]
-    },
-    {
-      "id": "tt32358390",
-      "type": "movie",
-      "name": "Pętla",
-      "posterShape": "poster",
-      "description": "Kiedy Meg  dowiaduje się, że na miejscu makabrycznej zbrodni odkryto ciało jej zaginionego od 36 lat ojca, zmuszona będzie rozwikłać jego mroczną przeszłość.",
-      "poster": "https://image.tmdb.org/t/p/w500/ayjjtZgctieAnD1XmnyWbcgEl19.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/bgHW6AJl2SdKzxglvf9tshXbI84.jpg",
-      "releaseInfo": "2026",
-      "imdbRating": "6.3",
-      "genres": [
-        "Horror",
-        "Thriller",
-        "Tajemnica"
-      ]
-    },
-    {
-      "id": "tt33095251",
-      "type": "movie",
-      "name": "Tony",
-      "posterShape": "poster",
-      "description": "Młody Anthony Bourdain podczas upalnego lata 1976 roku odkrywa swoją pasję, powołanie i to, kim tak naprawdę jest.",
-      "poster": "https://image.tmdb.org/t/p/w500/uwZF5guNR5EnXkjIVTk4UPTVGiS.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/uQvz6NdyhoWE6dMurFn0BriLIv9.jpg",
-      "releaseInfo": "2026",
-      "imdbRating": "7.2",
-      "genres": [
-        "Dramat",
-        "Komedia"
-      ]
-    },
-    {
-      "id": "tt34379051",
-      "type": "movie",
-      "name": "Ponad prawem",
-      "posterShape": "poster",
-      "description": "Młody czarnoskóry agent FBI zostaje wysłany do Missisipi w latach 60. XX wieku, aby zbadać falę brutalnych zabójstw wymierzonych w działaczy ruchu praw obywatelskich. Zmuszony do współpracy z osławionym płatnym zabójcą Gregiem Scarpą, zostaje wciągnięty w morderczy pościg, w którym granica sprawiedliwości i zemsty zaczyna się zacierać.",
-      "poster": "https://image.tmdb.org/t/p/w500/lsNnvdgkvxqG4r56IGlW6j9LnVG.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/1jANqIbqrWJZb8GM5Kb3L6U8iHi.jpg",
-      "releaseInfo": "2026",
-      "imdbRating": "6.5",
-      "genres": [
-        "Thriller",
-        "Historyczny",
-        "Kryminał"
-      ]
-    },
-    {
-      "id": "tt44766123",
-      "type": "movie",
-      "name": "NAZA",
-      "posterShape": "poster",
-      "description": "Film nakręcony nocą na dachach Tel Awiwu szczegółowo ukazuje systemy stojące za zaplanowanymi masowymi mordami palestyńskich cywilów w Strefie Gazy dokonywanymi przez Izrael.",
-      "poster": "https://image.tmdb.org/t/p/w500/cbxiZ1l21KUATu2KKQQ8J8fJhpe.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/inju8joDtL7KHtlFEGjFZ2UuqFa.jpg",
-      "releaseInfo": "2026",
-      "imdbRating": "8.3",
-      "genres": [
-        "Dokumentalny"
-      ]
-    },
-    {
-      "id": "tt39453404",
-      "type": "movie",
-      "name": "Schumacher ’94: Narodziny legendy",
-      "posterShape": "poster",
-      "description": "Szczere wywiady i archiwalne nagrania z legendarnego sezonu 1994 pozwalają nam ponownie przeżyć pierwszy tryumf Michaela Schumachera w mistrzostwach świata.",
-      "poster": "https://image.tmdb.org/t/p/w500/96j0nx8Y07no5vWvX5mlBcnM3Qf.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/8ADvnUHcEyt2247A1EL9WK4IdMI.jpg",
-      "releaseInfo": "2026",
-      "imdbRating": "7.2",
-      "genres": [
-        "Dokumentalny"
-      ]
-    },
-    {
-      "id": "tt33565722",
-      "type": "movie",
-      "name": "Moje dziecko",
-      "posterShape": "poster",
-      "description": "Silne pragnienie macierzyństwa i narastająca presja ze strony najbliższych popychają Alejandrę do desperackiego kroku - zaczyna udawać, że jest w ciąży. Niewinne kłamstwo...",
-      "poster": "https://image.tmdb.org/t/p/w500/AqFRon8p9ffsxD55tp6gKi24cMc.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/jJ3SrQoGsCa6xMfbfgB19OazGwX.jpg",
+      "description": "Gungo is a scrawny, spoiled young caveman who has lived a life of luxury as the son of the tribal chief. In an age where only the strongest survive, he’d rather perform his “Tik-Rocks” dances than hunt or fight. But when he’s falsely accuse",
+      "poster": "https://image.tmdb.org/t/p/w500/mQNBZITnRDwhRGRqWzM7dPEFoXn.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/upxQBHRpgUJx33d1iG6rpzg0M5S.jpg",
       "releaseInfo": "2026",
       "imdbRating": "6.0",
       "genres": [
-        "Dokumentalny"
+        "Animacja",
+        "Komedia",
+        "Przygodowy"
+      ]
+    },
+    {
+      "id": "tt32333324",
+      "type": "movie",
+      "name": "Batman: Knightfall Part 1: Knightfall",
+      "posterShape": "poster",
+      "description": "Gdy tajemniczy kolos znany jedynie jako Bane uwalnia z Azylu Arkham wszystkich arcywrogów Batmana, Mroczny Rycerz zostaje doprowadzony do granic wytrzymałości psychicznej i fizycznej.",
+      "poster": "https://image.tmdb.org/t/p/w500/360qdtu2hLnqMu8SVHMywn420w1.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/caBIySpwuFi2i7ynvHIlnxJLOdN.jpg",
+      "releaseInfo": "2026",
+      "imdbRating": "7.8",
+      "genres": [
+        "Animacja",
+        "Akcja",
+        "Przygodowy",
+        "Dramat"
+      ]
+    },
+    {
+      "id": "tt37281055",
+      "type": "movie",
+      "name": "Buddy",
+      "posterShape": "poster",
+      "description": "Grupa dzieci zostaje uwięziona w surrealistycznym serialu dla dzieci.",
+      "poster": "https://image.tmdb.org/t/p/w500/1BdZbNvl1SfrrX8J9X5tQzN6Ivu.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/ytoLEl5yDaxB8AtZ52uKWjaQ9ql.jpg",
+      "releaseInfo": "2026",
+      "imdbRating": "6.6",
+      "genres": [
+        "Horror",
+        "Komedia",
+        "Fantasy"
       ]
     },
     {
@@ -411,6 +891,72 @@
         "Przygodowy",
         "Akcja",
         "Fantasy"
+      ]
+    },
+    {
+      "id": "tt18259538",
+      "type": "movie",
+      "name": "Awatar Aang: Ostatni władca wiatru",
+      "posterShape": "poster",
+      "description": "Aang i jego przyjaciele stawiają czoło nowemu zagrożeniu, próbując zabezpieczyć potężną moc zdolną ocalić kulturę władców powietrza przed ostatecznym wyginięciem.",
+      "poster": "https://image.tmdb.org/t/p/w500/jU2EutuBYYAqypugTkU12qI0qis.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/ezbrL1dMymKQZw7mDEWa2ZTzN7d.jpg",
+      "releaseInfo": "2026",
+      "imdbRating": "7.7",
+      "genres": [
+        "Animacja",
+        "Przygodowy",
+        "Fantasy",
+        "Akcja"
+      ]
+    },
+    {
+      "id": "tt0427340",
+      "type": "movie",
+      "name": "Władcy Wszechświata",
+      "posterShape": "poster",
+      "description": "Po 15 latach rozłąki Miecz Mocy prowadzi księcia Adama z powrotem do Eternii, gdzie odkrywa, że ​​jego dom został zniszczony pod diabolicznym panowaniem Szkieletora. Aby ocalić rodzinę i świat, Adam musi połączyć siły z najbliższymi sojuszn",
+      "poster": "https://image.tmdb.org/t/p/w500/A2zAxSDGABWQxAlxHBJHDSUAops.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/5MUMB3aPEPEQPCIAaygXFUTWE9Y.jpg",
+      "releaseInfo": "2026",
+      "imdbRating": "6.4",
+      "genres": [
+        "Akcja",
+        "Fantasy",
+        "Sci-Fi"
+      ]
+    },
+    {
+      "id": "tt36955518",
+      "type": "movie",
+      "name": "Jim Queen à la Recherche de la Chloroqueer",
+      "posterShape": "poster",
+      "description": "When Heterosis, a mysterious virus that turns gay men straight, sweeps through the Parisian gay scene, Jim, the six-packed sovereign of the Gym Queens, goes from Pride royalty to social outcast. With only Lucien, a freshly-out twink with mo",
+      "poster": "https://image.tmdb.org/t/p/w500/nvmGrOzolKlW1z90rLudSjPm9cG.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/vQw05sfFEVCVpysDAU5C8NU1gMO.jpg",
+      "releaseInfo": "2026",
+      "imdbRating": "7.6",
+      "genres": [
+        "Animacja",
+        "Komedia"
+      ]
+    },
+    {
+      "id": "tt36583977",
+      "type": "movie",
+      "name": "Zapomniana Wyspa",
+      "posterShape": "poster",
+      "description": "Podczas świętowania ostatniej wspólnej nocy, Jo i Raissa natrafiają na tajemniczy portal, który przenosi je na fantastyczną wyspę Nakali, pełną magicznych i mitycznych stworzeń, o których słuchały w opowieściach swoich filipińskich rodzin.",
+      "poster": "https://image.tmdb.org/t/p/w500/66q5oCicNBzGs1WqMn7eiFm0chm.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/2o9FzuBzCqrDTdlHRuEVnGD2d5h.jpg",
+      "releaseInfo": "2026",
+      "imdbRating": "7.4",
+      "genres": [
+        "Animacja",
+        "Fantasy",
+        "Przygodowy",
+        "Familijny",
+        "Komedia"
       ]
     }
   ]

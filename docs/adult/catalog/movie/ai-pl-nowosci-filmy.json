@@ -1,41 +1,11 @@
 {
   "metas": [
     {
-      "id": "tt39384300",
-      "type": "movie",
-      "name": "Mniej obcy",
-      "posterShape": "poster",
-      "description": "✨ AI Pick: Klimatyczny dramat muzyczny z 1983 roku o buncie Lady Pank idealnie wpisuje się w realia PRL.\n\nPolska, 1983 rok. Lider zespołu Lady Pank, Jan Borysewicz, wchodzi na scenę wbrew zakazowi komunistycznej milicji, która chce ocenzurować jego utwór. Koncert zostaje przerwany, a muzycy aresztowani. Akcja cofa się w czasie, by pokazać, jak to wszystko się zaczęło – historia charyzmatycznego, ale złożonego artysty rozwija się na oczach widza.",
-      "poster": "https://image.tmdb.org/t/p/w500/hQaLRcJhByvqQhGw4DaTZuJCzej.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/kKoviQTDH6p9a37CfNoKscxMg4Z.jpg",
-      "releaseInfo": "2026",
-      "imdbRating": "6.2",
-      "genres": [
-        "Dramat",
-        "Muzyczny"
-      ]
-    },
-    {
-      "id": "tt37082105",
-      "type": "movie",
-      "name": "Lalka",
-      "posterShape": "poster",
-      "description": "✨ AI Pick: Klasyczna warszawska opowieść o namiętności i wielkiej literaturze z mocnym zakorzenieniem w historii.\n\nWarszawa końca XIX wieku. Serce Stanisława Wokulskiego owładnięte jest szaloną miłością do Izabeli Łęckiej. Dzięki fortunie zdobytej na wojnie, powraca do kraju i postanawia wejść do świata wyższych sfer, aby zdobyć rękę ukochanej. Wkracza w labirynt arystokratycznych salonów, gdzie każdy gest może być początkiem intrygi, a każde słowo – zapowiedzią zdrady.",
-      "poster": "https://image.tmdb.org/t/p/w500/6vN4ppExgYQXuCeyXkrEfnvTqIT.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/cT0Beeme1WVc4udpfg9t0stX05s.jpg",
-      "releaseInfo": "2026",
-      "imdbRating": "7.7",
-      "genres": [
-        "Romans",
-        "Dramat"
-      ]
-    },
-    {
       "id": "tt37304295",
       "type": "movie",
       "name": "Ojczyzna",
       "posterShape": "poster",
-      "description": "✨ AI Pick: Głęboki dramat historyczny o zrujnowanych Niemczech i trudnej relacji Thomasa Manna z córką.\n\nThomas Mann i jego córka - Erika - wyruszają w wymagającą i emocjonalną podróż przez zrujnowane Niemcy, od zdominowanego przez USA Frankfurtu po kontrolowany przez ZSRR Weimar. Po raz pierwszy od zakończenia wojny Mann wraca do swojej ojczyzny, podjąwszy wcześniej trudną decyzję o emigracji do Stanów Zjednoczonych.",
+      "description": "✨ AI Pick: Poruszająca podróż Thomasa Manna przez zrujnowaną Europę oferuje głęboki, historyczny dramat, którego szuka ten dojrzały widz.\n\nThomas Mann i jego córka - Erika - wyruszają w wymagającą i emocjonalną podróż przez zrujnowane Niemcy, od zdominowanego przez USA Frankfurtu po kontrolowany przez ZSRR Weimar. Po raz pierwszy od zakończenia wojny Mann wraca do swojej ojczy",
       "poster": "https://image.tmdb.org/t/p/w500/7VjwmvDG5mksJBXMcmK6PudqH88.jpg",
       "background": "https://image.tmdb.org/t/p/w1280/zKoBjLggS4v22a9ZiCvmLaZrht7.jpg",
       "releaseInfo": "2026",
@@ -46,18 +16,33 @@
       ]
     },
     {
-      "id": "tt39602504",
+      "id": "tt37082105",
       "type": "movie",
-      "name": "Powiedz mi, co czujesz",
+      "name": "Lalka",
       "posterShape": "poster",
-      "description": "Historia Patryka i Marii to opowieść o tym jak zakochując się i wchodząc w pierwszy poważny związek w dorosłym życiu jednocześnie przywołujemy schematy bliskości i relacji miłosnych z dzieciństwa. Główni bohaterowie walcząc o dojrzały związek muszą przepracować traumy bliskości, które zaszczepili im rodzice. Patryk i Maria jako artyści wykorzystują również s",
-      "poster": "https://image.tmdb.org/t/p/w500/5gFCerIKWIqXx7Lom1ioCr4wYNq.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/OYikwyUKEWvjlsMIOjpxgqrPIL.jpg",
+      "description": "✨ AI Pick: Klasyczny polski dramat XIX-wiecznej Warszawy o obsesyjnej miłości idealnie trafia w bezkompromisowy gust kinowy.\n\nWarszawa końca XIX wieku. Serce Stanisława Wokulskiego owładnięte jest szaloną miłością do Izabeli Łęckiej. Dzięki fortunie zdobytej na wojnie, powraca do kraju i postanawia wejść do świata wyższych sfer, aby zdobyć rękę ukochanej. Wkracza",
+      "poster": "https://image.tmdb.org/t/p/w500/6vN4ppExgYQXuCeyXkrEfnvTqIT.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/cT0Beeme1WVc4udpfg9t0stX05s.jpg",
       "releaseInfo": "2026",
-      "imdbRating": "5.8",
+      "imdbRating": "7.7",
+      "genres": [
+        "Romans",
+        "Dramat"
+      ]
+    },
+    {
+      "id": "tt39384300",
+      "type": "movie",
+      "name": "Mniej obcy",
+      "posterShape": "poster",
+      "description": "✨ AI Pick: Surowy obraz realiów stanu wojennego i zespołu Lady Pank w PRL-u dostarcza silnych emocji i historycznego zakorzenienia.\n\nPolska, 1983 rok. Lider zespołu Lady Pank, Jan Borysewicz, wchodzi na scenę wbrew zakazowi komunistycznej milicji, która chce ocenzurować jego utwór. Koncert zostaje przerwany, a muzycy aresztowani. Akcja cofa się w czasie, by pokazać, jak",
+      "poster": "https://image.tmdb.org/t/p/w500/hQaLRcJhByvqQhGw4DaTZuJCzej.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/kKoviQTDH6p9a37CfNoKscxMg4Z.jpg",
+      "releaseInfo": "2026",
+      "imdbRating": "6.2",
       "genres": [
         "Dramat",
-        "Romans"
+        "Muzyczny"
       ]
     }
   ]

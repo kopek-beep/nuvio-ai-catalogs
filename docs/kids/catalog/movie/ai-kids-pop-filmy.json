@@ -1,27 +1,11 @@
 {
   "metas": [
     {
-      "id": "tt0104431",
-      "type": "movie",
-      "name": "Kevin sam w Nowym Jorku",
-      "posterShape": "poster",
-      "description": "✨ AI Pick: Kultowy hit z Kevinem w Nowym Jorku to idealna, pełna humoru świąteczna przygoda dla każdego chłopca.\n\n📺 PL: Disney Plus, Apple TV Store, YouTube\n\nDruga część przygód małego Kevina (Macaulay Culkin). Tym razem rodzina McCallisterów wybiera się na Florydę. Podczas zamieszania na lotnisku, nasz bohater traci z oczu swoich bliskich i przez pomyłkę wsiada do niewłaściwego samolotu... Tym sposobem trafia do Nowego Jorku. Mały Kevin musi tutaj radzić sobie sam. Z odpowiednią ilością gotówki i kart kredytowyc",
-      "poster": "https://image.tmdb.org/t/p/w500/nml7EGnUFNYeWyZtGDQfyrS5xjB.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/8fnYJPoXxwAN4valDLgz2whMGTH.jpg",
-      "releaseInfo": "1992",
-      "imdbRating": "6.9",
-      "genres": [
-        "Komedia",
-        "Familijny",
-        "Przygodowy"
-      ]
-    },
-    {
       "id": "tt29623480",
       "type": "movie",
       "name": "Dziki robot",
       "posterShape": "poster",
-      "description": "✨ AI Pick: Zachwycająca, pełna akcji opowieść o robocie walczącym o przetrwanie na dzikiej wyspie.\n\n📺 PL: HBO Max, Apple TV Store, YouTube\n\nROZZUM jest robotem, jednostką 7134. Rozbija się na niezamieszkanej wyspie i musi nauczyć dostosowywać do surowego otoczenia. Stopniowo zaczyna budować relacje z tamtejszymi zwierzętami i staje się również przybranym rodzicem osieroconej gęsi. Animacja oparta jest na bestsellerowej książce dla dzieci o tym samym tytule i opowiada o odkrywaniu siebie oraz bad",
+      "description": "✨ AI Pick: Robot trafia na dziką wyspę i musi uczyć się przetrwania w hicie od DreamWorks.\n\n🎙️ PL audio prawdopodobne · 📺 HBO Max, Apple TV Store, YouTube\n\nROZZUM jest robotem, jednostką 7134. Rozbija się na niezamieszkanej wyspie i musi nauczyć dostosowywać do surowego otoczenia. Stopniowo zaczyna budować relacje z tamtejszymi zwierzętami i staje się również przybranym rodzicem osieroconej gę",
       "poster": "https://image.tmdb.org/t/p/w500/FTd11HGc8FfkBChRCrFAxtjJJm.jpg",
       "background": "https://image.tmdb.org/t/p/w1280/1pmXyN3sKeYoUhu5VBZiDU4BX21.jpg",
       "releaseInfo": "2024",
@@ -34,21 +18,36 @@
       ]
     },
     {
-      "id": "tt6718170",
+      "id": "tt0892769",
       "type": "movie",
-      "name": "Super Mario Bros. Film",
+      "name": "Jak wytresować smoka",
       "posterShape": "poster",
-      "description": "✨ AI Pick: Dynamiczna i kolorowa adaptacja kultowej gry wideo o braciach Mario pełna świetnej zabawy.\n\n📺 PL: Apple TV Store, YouTube, Player\n\nPodczas pracy pod ziemią przy naprawie głównej rury wodociągowej, brooklyńscy hydraulicy i jednocześnie bracia Mario i Luigi zostają wciągnięci do tajemniczej rury i trafiają do magicznego, nieznanego świata. Gdy jednak zostają rozdzieleni, Mario wyrusza w epicką podróż, aby odnaleźć Luigiego.",
-      "poster": "https://image.tmdb.org/t/p/w500/sLE6bkOri1h0T2VFZAp5rDxyIUN.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/9n2tJBplPbgR2ca05hS5CKXwP2c.jpg",
-      "releaseInfo": "2023",
-      "imdbRating": "7.0",
+      "description": "✨ AI Pick: Młody wiking zaprzyjaźnia się ze smokiem w tej niesamowitej animowanej przygodzie.\n\n🎙️ PL audio prawdopodobne · 📺 Netflix, Amazon Prime Video, SkyShowtime\n\nProducenci \"Shreka\", „Madagaskaru\" i „Kung Fu Pandy\" przedstawiają film na podstawie książki Cressidy Cowell  „Jak wytresować smoka\", której akcja rozgrywa się w świecie Wikingów i dzikich smoków. Bohaterem filmu jest nastoletni Wiking mies",
+      "poster": "https://image.tmdb.org/t/p/w500/hQnJzbvV0zFLwrCgzpz3coC3sdZ.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/59vDC1BuEQvti24OMr0ZvtAK6R1.jpg",
+      "releaseInfo": "2010",
+      "imdbRating": "8.1",
       "genres": [
-        "Familijny",
-        "Komedia",
-        "Przygodowy",
         "Fantasy",
-        "Animacja"
+        "Przygodowy",
+        "Animacja",
+        "Familijny"
+      ]
+    },
+    {
+      "id": "tt4729430",
+      "type": "movie",
+      "name": "Klaus",
+      "posterShape": "poster",
+      "description": "✨ AI Pick: Wspaniała i ciepła świąteczna opowieść o narodzinach legendy o Mikołaju.\n\n🎙️ PL audio prawdopodobne · 📺 Netflix\n\nSamolubny listonosz i samotny twórca zabawek nawiązują niezwykłą przyjaźń, dając radość mieszkańcom mroźnego i mrocznego miasteczka, którzy bardzo jej potrzebują.",
+      "poster": "https://image.tmdb.org/t/p/w500/3saCdQSoZYUGxATcLxeNKXQyHQ7.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/cYQvXNPZLow73lhspVQ7CYlT3Mi.jpg",
+      "releaseInfo": "2019",
+      "imdbRating": "8.2",
+      "genres": [
+        "Animacja",
+        "Familijny",
+        "Komedia"
       ]
     },
     {
@@ -56,7 +55,7 @@
       "type": "movie",
       "name": "Kot w butach: Ostatnie życzenie",
       "posterShape": "poster",
-      "description": "✨ AI Pick: Znakomita, widowiskowa animacja o przygodach nieustraszonego Kota w Butach.\n\n📺 PL: HBO Max, Apple TV Store, YouTube\n\nKot w Butach odkryje, że jest pasjonatem przygód. Wykorzystał już wszystkie swoje osiem z dziewięciu istnień. Postanawia wyruszyć w podróż, aby znaleźć mityczne „Ostatnie Życzenie” i przywrócić swoje dziewięć żyć.",
+      "description": "✨ AI Pick: Kot w Butach wraca w spektakularnej, pełnej akcji i humoru przygodzie.\n\n🎙️ PL audio prawdopodobne · 📺 HBO Max, Apple TV Store, YouTube\n\nKot w Butach odkryje, że jest pasjonatem przygód. Wykorzystał już wszystkie swoje osiem z dziewięciu istnień. Postanawia wyruszyć w podróż, aby znaleźć mityczne „Ostatnie Życzenie” i przywrócić swoje dziewięć żyć.",
       "poster": "https://image.tmdb.org/t/p/w500/1AX2JluOHZTJva3OhpJ5jYdiSCE.jpg",
       "background": "https://image.tmdb.org/t/p/w1280/jr8tSoJGj33XLgFBy6lmZhpGQNu.jpg",
       "releaseInfo": "2022",
@@ -70,28 +69,11 @@
       ]
     },
     {
-      "id": "tt8864596",
-      "type": "movie",
-      "name": "Transformers: Początek",
-      "posterShape": "poster",
-      "description": "✨ AI Pick: Epicka i widowiskowa historia początków Optimusa Prime'a i Megatrona dla fanów robotów.\n\n📺 PL: Apple TV Store, YouTube, Player\n\nPoznaj historię Optimusa Prime'a i Megatrona, lepiej znanych jako zaprzysięgli wrogowie. Kiedyś byli jednak przyjaciółmi związanymi jak bracia, którzy na zawsze zmienili los Cybertronu.",
-      "poster": "https://image.tmdb.org/t/p/w500/9SreQFuTBKRlMOlcfk9c8IkIS12.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/gfxGibm7hpZxqPl5DOb95QmHy2g.jpg",
-      "releaseInfo": "2024",
-      "imdbRating": "7.6",
-      "genres": [
-        "Animacja",
-        "Sci-Fi",
-        "Przygodowy",
-        "Familijny"
-      ]
-    },
-    {
       "id": "tt18259086",
       "type": "movie",
       "name": "Sonic 3. Szybki jak błyskawica",
       "posterShape": "poster",
-      "description": "✨ AI Pick: Szybki jeż Sonic powraca w kolejnej pełnej akcji i humoru przygodzie z nowymi rywalami.\n\n📺 PL: Netflix, Apple TV Store, Player\n\nSonic, Knuckles i Tails ponownie łączą siły przeciwko potężnemu nowemu przeciwnikowi, Shadowowi. Shadow to tajemniczy złoczyńca z mocami niepodobnymi do niczego, z czym mieli do czynienia wcześniej. Drużyna Sonica musi szukać nieprawdopodobnego sojuszu w nadziei na powstrzymanie złoczyńcy i ochronę planety.",
+      "description": "✨ AI Pick: Sonic, Knuckles i Tails łączą siły przeciwko nowemu groźnemu rywalowi.\n\n🎙️ PL audio prawdopodobne · 📺 Netflix, Apple TV Store, Player\n\nSonic, Knuckles i Tails ponownie łączą siły przeciwko potężnemu nowemu przeciwnikowi, Shadowowi. Shadow to tajemniczy złoczyńca z mocami niepodobnymi do niczego, z czym mieli do czynienia wcześniej. Drużyna Sonica musi szukać nieprawdopodob",
       "poster": "https://image.tmdb.org/t/p/w500/jB2YMUEq4xbQAcL2q1mhCcPeEFP.jpg",
       "background": "https://image.tmdb.org/t/p/w1280/zOpe0eHsq0A2NvNyBbtT6sj53qV.jpg",
       "releaseInfo": "2024",
@@ -104,87 +86,18 @@
       ]
     },
     {
-      "id": "tt4729430",
+      "id": "tt8864596",
       "type": "movie",
-      "name": "Klaus",
+      "name": "Transformers: Początek",
       "posterShape": "poster",
-      "description": "✨ AI Pick: Ciepła, wzruszająca i magiczna opowieść o narodzinach tradycji Świętego Mikołaja.\n\n📺 PL: Netflix\n\nSamolubny listonosz i samotny twórca zabawek nawiązują niezwykłą przyjaźń, dając radość mieszkańcom mroźnego i mrocznego miasteczka, którzy bardzo jej potrzebują.",
-      "poster": "https://image.tmdb.org/t/p/w500/3saCdQSoZYUGxATcLxeNKXQyHQ7.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/cYQvXNPZLow73lhspVQ7CYlT3Mi.jpg",
-      "releaseInfo": "2019",
-      "imdbRating": "8.2",
+      "description": "✨ AI Pick: Poznaj początki legendarnej rywalizacji Optimusa Prime'a i Megatrona.\n\n🎙️ PL audio prawdopodobne · 📺 Apple TV Store, YouTube, Player\n\nPoznaj historię Optimusa Prime'a i Megatrona, lepiej znanych jako zaprzysięgli wrogowie. Kiedyś byli jednak przyjaciółmi związanymi jak bracia, którzy na zawsze zmienili los Cybertronu.",
+      "poster": "https://image.tmdb.org/t/p/w500/9SreQFuTBKRlMOlcfk9c8IkIS12.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/gfxGibm7hpZxqPl5DOb95QmHy2g.jpg",
+      "releaseInfo": "2024",
+      "imdbRating": "7.6",
       "genres": [
         "Animacja",
-        "Familijny",
-        "Komedia"
-      ]
-    },
-    {
-      "id": "tt0892769",
-      "type": "movie",
-      "name": "Jak wytresować smoka",
-      "posterShape": "poster",
-      "description": "✨ AI Pick: Wspaniała, widowiskowa opowieść o przyjaźni chłopca z potężnym smokiem.\n\n📺 PL: Netflix, Amazon Prime Video, SkyShowtime\n\nProducenci \"Shreka\", „Madagaskaru\" i „Kung Fu Pandy\" przedstawiają film na podstawie książki Cressidy Cowell  „Jak wytresować smoka\", której akcja rozgrywa się w świecie Wikingów i dzikich smoków. Bohaterem filmu jest nastoletni Wiking mieszkający na wyspie Berk, gdzie walki ze smokami są codziennością. Zbliża się właśnie czas inicjacji i jedyna szansa na ud",
-      "poster": "https://image.tmdb.org/t/p/w500/hQnJzbvV0zFLwrCgzpz3coC3sdZ.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/59vDC1BuEQvti24OMr0ZvtAK6R1.jpg",
-      "releaseInfo": "2010",
-      "imdbRating": "8.1",
-      "genres": [
-        "Fantasy",
-        "Przygodowy",
-        "Animacja",
-        "Familijny"
-      ]
-    },
-    {
-      "id": "tt1490017",
-      "type": "movie",
-      "name": "LEGO® Przygoda",
-      "posterShape": "poster",
-      "description": "✨ AI Pick: Pomysłowa i zwariowana komedia przygodowa ze świata kultowych klocków LEGO.\n\n📺 PL: Disney Plus, Apple TV Store, Player\n\nPierwszy pełnometrażowy film kinowy, przedstawiający przygody postaci ze świata klocków LEGO. Opowiada historię Emmeta, zwyczajnej, niewychylającej się i zupełnie przeciętnej minifigurki LEGO, którą przypadkowo wzięto za bardzo niezwykłą postać, stanowiącą klucz do ocalenia całego świata. W ten sposób Emmet dołącza do niesamowitej drużyny, która ma do wykona",
-      "poster": "https://image.tmdb.org/t/p/w500/uJjhjdgHYHBqfOhcw8r2CCQCtV2.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/6gI1dAkOaUQ6659OdRPsTLlsem5.jpg",
-      "releaseInfo": "2014",
-      "imdbRating": "7.7",
-      "genres": [
-        "Animacja",
-        "Familijny",
-        "Przygodowy",
-        "Komedia",
-        "Fantasy"
-      ]
-    },
-    {
-      "id": "tt0114709",
-      "type": "movie",
-      "name": "Toy Story",
-      "posterShape": "poster",
-      "description": "✨ AI Pick: Ponadczasowy klasyk Pixara o sekretnym życiu zabawek, które ożywają, gdy nikt nie patrzy.\n\n📺 PL: Disney Plus, Apple TV Store, YouTube\n\nW świecie zabawek Andy'ego, których niekwestionowanym liderem był dotychczas kowboj Chudy, pojawia się nowa zabawka - astronauta Buzz.",
-      "poster": "https://image.tmdb.org/t/p/w500/94tkkZYlr35UC4JzrtiACfpF6Ua.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/8AqWECiUHnz1Crj69uB9vhiK9Le.jpg",
-      "releaseInfo": "1995",
-      "imdbRating": "8.3",
-      "genres": [
-        "Familijny",
-        "Komedia",
-        "Animacja",
-        "Przygodowy"
-      ]
-    },
-    {
-      "id": "tt0126029",
-      "type": "movie",
-      "name": "Shrek",
-      "posterShape": "poster",
-      "description": "✨ AI Pick: Zabawna i przewrotna opowieść o dzielnym ogrze, który ratuje księżniczkę.\n\n📺 PL: Netflix, Amazon Prime Video, SkyShowtime\n\nShrek – samotny ogr zostaje wciągnięty w konflikt z Lordem Farquaadem przez wygnane postaci z bajek. Shrek aby ratować swój spokój musi ocalić księżniczkę Fionę z rąk smoka. Towarzyszy mu napotkany przypadkiem gadający Osioł.",
-      "poster": "https://image.tmdb.org/t/p/w500/zscUsmzDJFZjUY8f8BQqMSWlmNQ.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/2Biv1mSzaaxWOqvcnDZn4GcYEAb.jpg",
-      "releaseInfo": "2001",
-      "imdbRating": "7.9",
-      "genres": [
-        "Animacja",
-        "Komedia",
-        "Fantasy",
+        "Sci-Fi",
         "Przygodowy",
         "Familijny"
       ]
@@ -194,7 +107,7 @@
       "type": "movie",
       "name": "WALL·E",
       "posterShape": "poster",
-      "description": "✨ AI Pick: Mądra i piękna opowieść science-fiction o małym robocie sprzątającym opuszczoną Ziemię.\n\n📺 PL: Disney Plus, Apple TV Store, Player\n\nCo się stanie, jeżeli ludzie opuszczą kiedyś Ziemię i pozostanie na niej jedynie mały robot? WALL.E (Wysypiskowy Automat Likwidująco Lewarujący. E-klasa) przez siedemset lat w samotności oczyszcza Ziemię z odpadów pozostawionych przez ludzi. Pewnego dnia na planetę przybywa EVE – nowoczesna, przepiękna, myśląca maszyna. Tego dnia życie WALL.E’ego zupełnie si",
+      "description": "✨ AI Pick: Mały samotny robot na opuszczonej Ziemi wyrusza w wielką kosmiczną podróż.\n\n🎙️ PL audio prawdopodobne · 📺 Disney Plus, Apple TV Store, Player\n\nCo się stanie, jeżeli ludzie opuszczą kiedyś Ziemię i pozostanie na niej jedynie mały robot? WALL.E (Wysypiskowy Automat Likwidująco Lewarujący. E-klasa) przez siedemset lat w samotności oczyszcza Ziemię z odpadów pozostawionych przez ludzi",
       "poster": "https://image.tmdb.org/t/p/w500/hbhFnRzzg6ZDmm8YAmxBnQpQIPh.jpg",
       "background": "https://image.tmdb.org/t/p/w1280/nYs4ZwnJBK4AgljhvzwNz7fpr3E.jpg",
       "releaseInfo": "2008",
@@ -206,20 +119,37 @@
       ]
     },
     {
-      "id": "tt0338348",
+      "id": "tt9362722",
       "type": "movie",
-      "name": "Ekspres Polarny",
+      "name": "Spider-Man: Poprzez multiwersum",
       "posterShape": "poster",
-      "description": "✨ AI Pick: Magiczna świąteczna podróż pociągiem na Biegun Północny pobudzająca wiarę w cuda.\n\n📺 PL: Netflix, Amazon Prime Video, Disney Plus\n\nHistoria 8-letniego chłopca, który zaczyna tracić wiarę w istnienie Świętego Mikołaja. W Wigilię Bożego Narodzenia zostaje obudzony przez nadjeżdżający pociąg. Osobliwy pan Konduktor zaprasza chłopca w niezwykłą podróż na sam Biegun Północny. Podczas podróży poznaje on trójkę nowych przyjaciół, z którymi przeżyje wiele niezwykłych przygód i, co najważniejsze",
-      "poster": "https://image.tmdb.org/t/p/w500/eK41MZ2LOPqLXOvLh7zILRXs96c.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/jtOvTVlkF8TlaOq94oNXRc9u2yp.jpg",
-      "releaseInfo": "2004",
-      "imdbRating": "6.6",
+      "description": "✨ AI Pick: Miles Morales wkracza w ekscytujące, wielowymiarowe przygody Spider-Mana.\n\n🎙️ PL audio prawdopodobne · 📺 Polsat Box Go, Apple TV Store, YouTube\n\nZ Brooklynu Miles trafia do multiwersum. Razem z Gwen Stacy, spotykają innych Spider-Man’ów, którzy mają za zadanie ochronę świata przed zagrożeniami. Kiedy bohaterowie spierają się o to, jak poradzić sobie z nowymi niebezpieczeństwami, Mil",
+      "poster": "https://image.tmdb.org/t/p/w500/A01BJKPux9Bo1mbXuBl5Ejp9VgK.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/kVd3a9YeLGkoeR50jGEXM6EqseS.jpg",
+      "releaseInfo": "2023",
+      "imdbRating": "8.5",
       "genres": [
-        "Przygodowy",
         "Animacja",
+        "Akcja",
+        "Przygodowy",
+        "Sci-Fi"
+      ]
+    },
+    {
+      "id": "tt2380307",
+      "type": "movie",
+      "name": "Coco",
+      "posterShape": "poster",
+      "description": "✨ AI Pick: Miguel odkrywa muzyczne sekrety swoich przodków w kolorowej Krainie Umarłych.\n\n🎙️ PL audio prawdopodobne · 📺 Disney Plus, Apple TV Store, Player\n\nFilm opowiada o historii małego chłopca - Miguela, który próbuje rozwiązać pewną tajemnicę rodzinną. Za sprawą nieoczekiwanych wydarzeń dochodzi do spotkania chłopca i rodziny, żywej jak i martwej.",
+      "poster": "https://image.tmdb.org/t/p/w500/yMapvyFKryN8lgR1o0wD4tsCUw3.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/g7CHF8gTLGooTbP4GznIGwaqAGL.jpg",
+      "releaseInfo": "2017",
+      "imdbRating": "8.4",
+      "genres": [
         "Familijny",
-        "Fantasy"
+        "Animacja",
+        "Muzyczny",
+        "Przygodowy"
       ]
     },
     {
@@ -227,7 +157,7 @@
       "type": "movie",
       "name": "Wielka Szóstka",
       "posterShape": "poster",
-      "description": "✨ AI Pick: Genialna animacja o młodym konstruktorze i opiekuńczym robocie ratujących miasto.\n\n📺 PL: Disney Plus, Apple TV Store, Player\n\nWypadek podczas pokazów robotyki staje się początkiem serii wydarzeń zagrażających bezpieczeństwu całego miasta San Fransokyo. Pragnąc odkryć źródło zagrożenia i aby zapobiec zbliżającej się katastrofie, Hiro  wraz z przyjaciółmi - nieustaraszoną ryzykantką, neurotycznym miłośnikiem porządku, genialną chemiczką, zwariowanym fanem komiksów oraz nieco nadopiek",
+      "description": "✨ AI Pick: Chłopak i jego opiekuńczy robot budują wielką drużynę obrońców miasta.\n\n🎙️ PL audio prawdopodobne · 📺 Disney Plus, Apple TV Store, Player\n\nWypadek podczas pokazów robotyki staje się początkiem serii wydarzeń zagrażających bezpieczeństwu całego miasta San Fransokyo. Pragnąc odkryć źródło zagrożenia i aby zapobiec zbliżającej się katastrofie, Hiro  wraz z przyjaciółmi - nieustar",
       "poster": "https://image.tmdb.org/t/p/w500/erRGYVt8N4rlg79IBywqp8HLmmk.jpg",
       "background": "https://image.tmdb.org/t/p/w1280/4s2d3xdyqotiVNHTlTlJjrr3q0H.jpg",
       "releaseInfo": "2014",
@@ -241,158 +171,105 @@
       ]
     },
     {
-      "id": "tt2096673",
+      "id": "tt0317219",
       "type": "movie",
-      "name": "W głowie się nie mieści",
+      "name": "Auta",
       "posterShape": "poster",
-      "description": "✨ AI Pick: Wyjątkowa i mądra podróż w głąb ludzkiego umysłu pełna emocji i humoru.\n\n📺 PL: Disney Plus, Apple TV Store, Player\n\nNajnowsza produkcja studia Disney/Pixar zabierze was w szaloną podróż w głąb umysłu. W Centrum dowodzenia, znajdującym się w głowie 11-letniej Riley, praca wre w najlepsze. Dziewczynką kieruje 5 pracujących w pocie czoła emocji pod dowództwem optymistycznej Radości, która robi wszystko, by Riley pozostała szczęśliwa. Nie jest to jednak łatwe, kiedy współprac",
-      "poster": "https://image.tmdb.org/t/p/w500/hf0z2LV69XedGf2RAGfOtgLaIo.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/jJKZaTBNenlFclQyjrnvzkRmvWE.jpg",
-      "releaseInfo": "2015",
-      "imdbRating": "8.1",
+      "description": "✨ AI Pick: Zygzak McQueen uczy się, że w życiu liczy się coś więcej niż tylko wygrana.\n\n🎙️ PL audio prawdopodobne · 📺 Disney Plus, Apple TV Store, YouTube\n\nZygzak McQueen jest młodym i ambitnym samochodem wyścigowym, który marzy o olśniewających sukcesach i przygotowuje się do startu w wielkim wyścigu o Mistrzostwo Złotego Tłoka w Kalifornii. Zamiast na trasę wyścigu, trafia jednak do pustynne",
+      "poster": "https://image.tmdb.org/t/p/w500/xTLUx4xnZSgn0AINCJC6vo3vqld.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/sd4xN5xi8tKRPrJOWwNiZEile7f.jpg",
+      "releaseInfo": "2006",
+      "imdbRating": "7.3",
       "genres": [
         "Animacja",
-        "Familijny",
         "Przygodowy",
-        "Dramat",
-        "Komedia"
-      ]
-    },
-    {
-      "id": "tt0266543",
-      "type": "movie",
-      "name": "Gdzie jest Nemo",
-      "posterShape": "poster",
-      "description": "✨ AI Pick: Barwna i emocjonująca podwodna wyprawa w poszukiwaniu małej zagubionej rybki.\n\n📺 PL: Disney Plus, Apple TV Store, YouTube\n\nWielką Rafę Koralową zamieszkują kolorowe rybki zwane błazenkami. Jedną z nich o imieniu Marlin spotyka tragedia. Drapieżna ryba pożera mu żonę - Coral i prawie wszystkie jajeczka ikry, z których miały młode błazenki. Ocalał jedynie jeden mały błazenek o imieniu Nemo, który staje się oczkiem w głowie Marlina. Gdy jednak nadopiekuńczy ojciec postanawia wysyła",
-      "poster": "https://image.tmdb.org/t/p/w500/81ULtY262mzmTR8PagVdNApcoHp.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/eCynaAOgYYiw5yN5lBwz3IxqvaW.jpg",
-      "releaseInfo": "2003",
-      "imdbRating": "8.2",
-      "genres": [
-        "Animacja",
-        "Familijny",
-        "Przygodowy"
-      ]
-    },
-    {
-      "id": "tt0268380",
-      "type": "movie",
-      "name": "Epoka lodowcowa",
-      "posterShape": "poster",
-      "description": "✨ AI Pick: Przezabawna prehistoryczna komedia o zwierzakach próbujących przetrwać epokę lodowcową.\n\n📺 PL: Netflix, Disney Plus, Apple TV Store\n\nAkcja rozpoczyna się 20 000 lat temu w obliczu nadchodzącej epoki lodowcowej i wielkiej migracji zwierząt na południe. Samotny mamut Maniek i gadatliwy leniwiec Sid pomagają ludzkiemu dziecku powrócić do jego plemienia. Dołącza do nich tygrys szablozębny Diego, który początkowo ma ukryty, niecny plan.",
-      "poster": "https://image.tmdb.org/t/p/w500/wdJenM5i7mDqrI5WdaD4HbZVTx2.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/tyVAGH1vw9JDgxPyTUQPn91nIYc.jpg",
-      "releaseInfo": "2002",
-      "imdbRating": "7.5",
-      "genres": [
-        "Animacja",
-        "Komedia",
-        "Familijny",
-        "Przygodowy"
-      ]
-    },
-    {
-      "id": "tt3794354",
-      "type": "movie",
-      "name": "Sonic. Szybki jak błyskawica",
-      "posterShape": "poster",
-      "description": "✨ AI Pick: Dynamiczne kino familijne z niebieskim, superszybkim jeżem w roli głównej.\n\n📺 PL: Netflix, SkyShowtime, CDA Premium\n\nNajszybsze na świecie, pewne siebie i nieco bezczelne humanoidalne stworzenie przeżywa kolejne przygody na Ziemi. Sonic, będąc jeszcze dzieckiem, przyciąga niechcianą uwagę na swoje nadprzyrodzone zdolności. Wkrótce staje się ofiarą zamaskowanych napastników. To wydarzenie sprawia, że mały niebieski jeż z pomocą swojej opiekunki oraz z sakiewką magicznych pi",
-      "poster": "https://image.tmdb.org/t/p/w500/f3sbTJHAGjtKV3P96VYCUZv56N8.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/stmYfCUGd8Iy6kAMBr6AmWqx8Bq.jpg",
-      "releaseInfo": "2020",
-      "imdbRating": "6.5",
-      "genres": [
-        "Akcja",
-        "Sci-Fi",
         "Komedia",
         "Familijny"
       ]
     },
     {
-      "id": "tt29356163",
+      "id": "tt1490017",
       "type": "movie",
-      "name": "Psi Patrol i dinozaury",
+      "name": "LEGO® Przygoda",
       "posterShape": "poster",
-      "description": "✨ AI Pick: Ekscytująca przygoda dzielnych szczeniaków na tajemniczej wyspie pełnej dinozaurów.\n\n📺 PL: Player, Amazon Video, CHILI\n\nPo tym, jak ich statek wpada w tajemniczą burzę, psiaki z Psiego Patrolu rozbijają się na nieznanej tropikalnej wyspie pełnej dinozaurów. Spotykają Rexa, szczeniaka, który od lat utknął na wyspie i stał się ekspertem w sprawach związanych z dinozaurami. Kiedy odwieczny rywal Psiego Patrolu, Humdinger, rozpoczyna brawurową eksploatację zasobów naturalnych wys",
-      "poster": "https://image.tmdb.org/t/p/w500/kMFQj05jHF8A4HMn6kwf46foXyZ.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/dY4LyVSvjk9dN20YsxuouaMIMox.jpg",
-      "releaseInfo": "2026",
-      "imdbRating": "6.0",
+      "description": "✨ AI Pick: Szalone przygody w uniwersum zabawek LEGO pełnym akcji i humoru.\n\n🎙️ PL audio prawdopodobne · 📺 Disney Plus, Apple TV Store, Player\n\nPierwszy pełnometrażowy film kinowy, przedstawiający przygody postaci ze świata klocków LEGO. Opowiada historię Emmeta, zwyczajnej, niewychylającej się i zupełnie przeciętnej minifigurki LEGO, którą przypadkowo wzięto za bardzo niezwykłą po",
+      "poster": "https://image.tmdb.org/t/p/w500/uJjhjdgHYHBqfOhcw8r2CCQCtV2.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/6gI1dAkOaUQ6659OdRPsTLlsem5.jpg",
+      "releaseInfo": "2014",
+      "imdbRating": "7.7",
       "genres": [
         "Animacja",
+        "Familijny",
+        "Przygodowy",
+        "Komedia",
+        "Fantasy"
+      ]
+    },
+    {
+      "id": "tt2990140",
+      "type": "movie",
+      "name": "Kronika świąteczna",
+      "posterShape": "poster",
+      "description": "✨ AI Pick: Bracia pomagają Świętemu Mikołajowi w zwariowanej świątecznej misji ratunkowej.\n\n🎙️ PL audio prawdopodobne · 📺 Netflix\n\nFilm opowiada historię siostry i brata, Kate (Darby Camp) i Teddy’ego (Judah Lewis) Pierce’ów, których plan zarejestrowania Świętego Mikołaja (Kurt Russell) na filmie prowadzi do nieoczekiwanej podróży, o której większość dzieci mogłaby tyl",
+      "poster": "https://image.tmdb.org/t/p/w500/1yHVA2dIEjWIwsTOQZOMDvNceT0.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/zQVsXIPXU040BnFtBmzoOfYGcDu.jpg",
+      "releaseInfo": "2018",
+      "imdbRating": "7.0",
+      "genres": [
+        "Komedia",
         "Przygodowy",
         "Familijny",
-        "Fantasy",
+        "Fantasy"
+      ]
+    },
+    {
+      "id": "tt1430607",
+      "type": "movie",
+      "name": "Artur ratuje Gwiazdkę",
+      "posterShape": "poster",
+      "description": "✨ AI Pick: Świąteczna misja syna Mikołaja, by dostarczyć zapomniany prezent na czas.\n\n🎙️ PL audio prawdopodobne · 📺 Polsat Box Go, Apple TV Store, Amazon Video\n\nKiedy dostawa prezentu do jednego z sześciuset milionów dzieci nie dochodzi do skutku, Mikołaj i jego uzdolniony syn Steve uznają to za \"dopuszczalny margines błędu\". Jednak Arthur Christmas, nieprzystosowany najmłodszy syn Mikołaja, nie mo",
+      "poster": "https://image.tmdb.org/t/p/w500/5vmkqmTc2vj1DDrGrxEeB5GWKGc.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/hwtYE4Gs0IsBnrJ0nTZItOXlz19.jpg",
+      "releaseInfo": "2011",
+      "imdbRating": "7.1",
+      "genres": [
+        "Dramat",
+        "Animacja",
+        "Familijny",
         "Komedia"
       ]
     },
     {
-      "id": "tt29355505",
+      "id": "tt4772188",
       "type": "movie",
-      "name": "Toy Story 5",
+      "name": "Flow",
       "posterShape": "poster",
-      "description": "📺 PL: Disney Plus, Apple TV Store, Player\n\nPraca Buzza, Chudego, Jessie i reszty ekipy staje się wykładniczo trudniejsza, gdy mierzą się z zupełnie nowym zagrożeniem dla zabawy: technologią.",
-      "poster": "https://image.tmdb.org/t/p/w500/1Yu8ILEVcUIVOPWJxGuPqgUdwD9.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/qjTqY5coNiz6sVtPng40IzltsoN.jpg",
-      "releaseInfo": "2026",
-      "imdbRating": "7.3",
+      "description": "✨ AI Pick: Odważne zwierzęta ratują swój dom przed wielką powodzią w pięknym filmie.\n\n🎙️ PL audio prawdopodobne · 📺 Cinobo\n\nNadchodzi wielka powódź. Dom kota zostaje zniszczony, więc wspólnie z kapibarą, lemurem, ptakiem i psem muszą teraz nawigować łodzią w poszukiwaniu suchego lądu, a także polegać na zaufaniu, odwadze i sprycie, aby przetrwać niebezpieczeństw",
+      "poster": "https://image.tmdb.org/t/p/w500/jAiMt4gKZIb9VaX7kx9cYUBanMq.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/pZfpUMEJzw9BZHtXuZzzOrRxtMa.jpg",
+      "releaseInfo": "2024",
+      "imdbRating": "7.8",
       "genres": [
+        "Przygodowy",
         "Animacja",
         "Familijny",
-        "Komedia",
-        "Przygodowy"
+        "Fantasy"
       ]
     },
     {
-      "id": "tt28650488",
+      "id": "tt0170016",
       "type": "movie",
-      "name": "Super Mario  Galaxy Film",
+      "name": "Grinch: Świąt nie będzie",
       "posterShape": "poster",
-      "description": "📺 PL: SkyShowtime, Sky Showtime Amazon Channel, Apple TV Store\n\nMario i Luigi spotykają i szybko zaprzyjaźniają się z Yoshim, po czym wyruszają wraz z Księżniczką Peach i Toadem na przygodę w kosmosie i całej galaktyce. Stają naprzeciwko syna Bowsera, Bowsera Juniora, i poznają Rosalinę.",
-      "poster": "https://image.tmdb.org/t/p/w500/e3D2CQcSbpYq2zswNKbiTxwqD92.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/kxQiIJ4gVcD3K6o14MJ72p5yRcE.jpg",
-      "releaseInfo": "2026",
-      "imdbRating": "6.2",
+      "description": "🎙️ PL audio prawdopodobne · 📺 Netflix, Amazon Prime Video, Disney Plus\n\nNa górskim szczycie, w ciemnej jaskini mieszka złośliwy Grinch, który nie cierpi świąt Bożego Narodzenia. Postanawia zepsuć je mieszkańcom leżącego w pobliżu miasteczka. Mała Cindy Lou chcę na własną rękę rozprawić się z Grinchem i jest got",
+      "poster": "https://image.tmdb.org/t/p/w500/zBQWTcFqiLimmLLUVR9SrRXQNF3.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/sy0vo1cmpKqwPRiMUiJ45jyLsX7.jpg",
+      "releaseInfo": "2000",
+      "imdbRating": "6.4",
       "genres": [
         "Familijny",
         "Komedia",
-        "Przygodowy",
-        "Fantasy",
-        "Animacja"
-      ]
-    },
-    {
-      "id": "tt4633694",
-      "type": "movie",
-      "name": "Spider-Man Uniwersum",
-      "posterShape": "poster",
-      "description": "📺 PL: Disney Plus, HBO Max, Polsat Box Go\n\nMiles Morales jest nastolatkiem, który odkrywa w sobie moce podobne do tych, jakimi posługuje się Spider-Man, podobnie zresztą jak on, jest superbohaterem; nazywany jest często Ultimate Spider-Man, działa w uniwersum zwanym Ziemia-1610. Jest nadzwyczajnie silny, potrafi wdrapywać się po ścianach, ma pajęczy zmysł i umiejętność paraliżowania wroga.",
-      "poster": "https://image.tmdb.org/t/p/w500/grU91DJPDzJv0sqDyEhzOEgwWEH.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/1ntePsIqeklfmrQJqZPncCydsqY.jpg",
-      "releaseInfo": "2018",
-      "imdbRating": "8.4",
-      "genres": [
-        "Animacja",
-        "Akcja",
-        "Przygodowy",
-        "Sci-Fi"
-      ]
-    },
-    {
-      "id": "tt9362722",
-      "type": "movie",
-      "name": "Spider-Man: Poprzez multiwersum",
-      "posterShape": "poster",
-      "description": "📺 PL: Polsat Box Go, Apple TV Store, YouTube\n\nZ Brooklynu Miles trafia do multiwersum. Razem z Gwen Stacy, spotykają innych Spider-Man’ów, którzy mają za zadanie ochronę świata przed zagrożeniami. Kiedy bohaterowie spierają się o to, jak poradzić sobie z nowymi niebezpieczeństwami, Miles musi na nowo zdefiniować, co to znaczy być bohaterem i jak ocalić ludzi, których kocha.",
-      "poster": "https://image.tmdb.org/t/p/w500/A01BJKPux9Bo1mbXuBl5Ejp9VgK.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/kVd3a9YeLGkoeR50jGEXM6EqseS.jpg",
-      "releaseInfo": "2023",
-      "imdbRating": "8.5",
-      "genres": [
-        "Animacja",
-        "Akcja",
-        "Przygodowy",
-        "Sci-Fi"
+        "Fantasy"
       ]
     },
     {
@@ -400,7 +277,7 @@
       "type": "movie",
       "name": "Zwierzogród 2",
       "posterShape": "poster",
-      "description": "📺 PL: Disney Plus, Apple TV Store, Player\n\nDetektywi Judy Hops i Nick Bajer depczą po piętach pewnemu nieuchwytnemu gadowi, który zjawia się w mieście ssaków i wywraca je do góry nogami. Aby rozgryźć tę sprawę, policjanci muszą buszować incognito po nieznanych im dzielnicach, których mroczne realia wystawią na próbę ich partnerski układ.",
+      "description": "🎙️ PL audio prawdopodobne · 📺 Disney Plus, Apple TV Store, Player\n\nDetektywi Judy Hops i Nick Bajer depczą po piętach pewnemu nieuchwytnemu gadowi, który zjawia się w mieście ssaków i wywraca je do góry nogami. Aby rozgryźć tę sprawę, policjanci muszą buszować incognito po nieznanych im dzielnicach, któryc",
       "poster": "https://image.tmdb.org/t/p/w500/udItqAGszUs9zFLfMmkshexTNiP.jpg",
       "background": "https://image.tmdb.org/t/p/w1280/lgotja3xMoJZbynwHfcQcJAEMWH.jpg",
       "releaseInfo": "2025",
@@ -414,20 +291,73 @@
       ]
     },
     {
-      "id": "tt22022452",
+      "id": "tt0114709",
       "type": "movie",
-      "name": "W głowie się nie mieści 2",
+      "name": "Toy Story",
       "posterShape": "poster",
-      "description": "📺 PL: Disney Plus, Apple TV Store, YouTube\n\nW głowie się nie mieści 2 to powrót do umysłu Riley, obecnie świeżo upieczonej nastolatki. Centrala sterowania przechodzi gruntowny remont, bo pojawiły się nowe Emocje! Radość, Smutek, Złość, Strach i Odraza, które dotąd z powodzeniem kierowały całym przedsięwzięciem, z pewnym wahaniem witają nowego przybysza: Niepewność. A to dopiero początek zmian.",
-      "poster": "https://image.tmdb.org/t/p/w500/qMOsTBu0FMqSLigMEvyxt6gU3nP.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/p5ozvmdgsmbWe0H8Xk7Rc8SCwAB.jpg",
-      "releaseInfo": "2024",
-      "imdbRating": "7.5",
+      "description": "🎙️ PL audio prawdopodobne · 📺 Disney Plus, Apple TV Store, YouTube\n\nW świecie zabawek Andy'ego, których niekwestionowanym liderem był dotychczas kowboj Chudy, pojawia się nowa zabawka - astronauta Buzz.",
+      "poster": "https://image.tmdb.org/t/p/w500/94tkkZYlr35UC4JzrtiACfpF6Ua.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/8AqWECiUHnz1Crj69uB9vhiK9Le.jpg",
+      "releaseInfo": "1995",
+      "imdbRating": "8.3",
+      "genres": [
+        "Familijny",
+        "Komedia",
+        "Animacja",
+        "Przygodowy"
+      ]
+    },
+    {
+      "id": "tt28650488",
+      "type": "movie",
+      "name": "Super Mario  Galaxy Film",
+      "posterShape": "poster",
+      "description": "🎙️ PL audio prawdopodobne · 📺 SkyShowtime, Sky Showtime Amazon Channel, Apple TV Store\n\nMario i Luigi spotykają i szybko zaprzyjaźniają się z Yoshim, po czym wyruszają wraz z Księżniczką Peach i Toadem na przygodę w kosmosie i całej galaktyce. Stają naprzeciwko syna Bowsera, Bowsera Juniora, i poznają Rosalinę.",
+      "poster": "https://image.tmdb.org/t/p/w500/e3D2CQcSbpYq2zswNKbiTxwqD92.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/kxQiIJ4gVcD3K6o14MJ72p5yRcE.jpg",
+      "releaseInfo": "2026",
+      "imdbRating": "6.2",
+      "genres": [
+        "Familijny",
+        "Komedia",
+        "Przygodowy",
+        "Fantasy",
+        "Animacja"
+      ]
+    },
+    {
+      "id": "tt0126029",
+      "type": "movie",
+      "name": "Shrek",
+      "posterShape": "poster",
+      "description": "🎙️ PL audio prawdopodobne · 📺 Netflix, Amazon Prime Video, SkyShowtime\n\nShrek – samotny ogr zostaje wciągnięty w konflikt z Lordem Farquaadem przez wygnane postaci z bajek. Shrek aby ratować swój spokój musi ocalić księżniczkę Fionę z rąk smoka. Towarzyszy mu napotkany przypadkiem gadający Osioł.",
+      "poster": "https://image.tmdb.org/t/p/w500/zscUsmzDJFZjUY8f8BQqMSWlmNQ.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/2Biv1mSzaaxWOqvcnDZn4GcYEAb.jpg",
+      "releaseInfo": "2001",
+      "imdbRating": "7.9",
       "genres": [
         "Animacja",
-        "Przygodowy",
         "Komedia",
+        "Fantasy",
+        "Przygodowy",
         "Familijny"
+      ]
+    },
+    {
+      "id": "tt2709692",
+      "type": "movie",
+      "name": "Grinch",
+      "posterShape": "poster",
+      "description": "🎙️ PL audio prawdopodobne · 📺 Netflix, Amazon Prime Video, Disney Plus\n\nGrinch znów powraca, by zepsuć wszystkim ten szczególny świąteczny czas. Mieszkańcy Ktosiowa z niecierpliwością oczekują Białego Bożego Narodzenia, najpiękniejszego czasu w roku. I tylko on, zielony stwór Grinch, nie znosi świąt i zrobi wsz",
+      "poster": "https://image.tmdb.org/t/p/w500/3YZVXqtyAF2L25LoyClRAslpC5g.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/5lWIYxYEqWi8j3ZloxXntw3ImBo.jpg",
+      "releaseInfo": "2018",
+      "imdbRating": "6.4",
+      "genres": [
+        "Animacja",
+        "Komedia",
+        "Familijny",
+        "Fantasy"
       ]
     },
     {
@@ -435,7 +365,7 @@
       "type": "movie",
       "name": "Zwierzogród",
       "posterShape": "poster",
-      "description": "📺 PL: Disney Plus, Apple TV Store, Player\n\nZwierzogrodu nie można pomylić z żadnym innym miastem. Jest to jedyna w swoim rodzaju współczesna metropolia zamieszkiwana wyłącznie przez zwierzęta. W Zwierzogrodzie nie jest ważne, jakim stworzeniem jesteś – czy to największym z lwów, czy może malutką ryjówką. Możesz tam zostać kimkolwiek chcesz. Ale nie wszystkie marzenia spełniają się od razu... Gdy do m",
+      "description": "🎙️ PL audio prawdopodobne · 📺 Disney Plus, Apple TV Store, Player\n\nZwierzogrodu nie można pomylić z żadnym innym miastem. Jest to jedyna w swoim rodzaju współczesna metropolia zamieszkiwana wyłącznie przez zwierzęta. W Zwierzogrodzie nie jest ważne, jakim stworzeniem jesteś – czy to największym z lwów, czy",
       "poster": "https://image.tmdb.org/t/p/w500/kTPaxxk7FlV0J77U2ztywjGf8Sb.jpg",
       "background": "https://image.tmdb.org/t/p/w1280/9tOkjBEiiGcaClgJFtwocStZvIT.jpg",
       "releaseInfo": "2016",
@@ -448,36 +378,208 @@
       ]
     },
     {
-      "id": "tt2380307",
+      "id": "tt6718170",
       "type": "movie",
-      "name": "Coco",
+      "name": "Super Mario Bros. Film",
       "posterShape": "poster",
-      "description": "📺 PL: Disney Plus, Apple TV Store, Player\n\nFilm opowiada o historii małego chłopca - Miguela, który próbuje rozwiązać pewną tajemnicę rodzinną. Za sprawą nieoczekiwanych wydarzeń dochodzi do spotkania chłopca i rodziny, żywej jak i martwej.",
-      "poster": "https://image.tmdb.org/t/p/w500/yMapvyFKryN8lgR1o0wD4tsCUw3.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/g7CHF8gTLGooTbP4GznIGwaqAGL.jpg",
-      "releaseInfo": "2017",
-      "imdbRating": "8.4",
+      "description": "🎙️ PL audio prawdopodobne · 📺 Apple TV Store, YouTube, Player\n\nPodczas pracy pod ziemią przy naprawie głównej rury wodociągowej, brooklyńscy hydraulicy i jednocześnie bracia Mario i Luigi zostają wciągnięci do tajemniczej rury i trafiają do magicznego, nieznanego świata. Gdy jednak zostają rozdzieleni,",
+      "poster": "https://image.tmdb.org/t/p/w500/sLE6bkOri1h0T2VFZAp5rDxyIUN.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/9n2tJBplPbgR2ca05hS5CKXwP2c.jpg",
+      "releaseInfo": "2023",
+      "imdbRating": "7.0",
       "genres": [
         "Familijny",
+        "Komedia",
+        "Przygodowy",
+        "Fantasy",
+        "Animacja"
+      ]
+    },
+    {
+      "id": "tt2096673",
+      "type": "movie",
+      "name": "W głowie się nie mieści",
+      "posterShape": "poster",
+      "description": "🎙️ PL audio prawdopodobne · 📺 Disney Plus, Apple TV Store, Player\n\nNajnowsza produkcja studia Disney/Pixar zabierze was w szaloną podróż w głąb umysłu. W Centrum dowodzenia, znajdującym się w głowie 11-letniej Riley, praca wre w najlepsze. Dziewczynką kieruje 5 pracujących w pocie czoła emocji pod dowództw",
+      "poster": "https://image.tmdb.org/t/p/w500/hf0z2LV69XedGf2RAGfOtgLaIo.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/jJKZaTBNenlFclQyjrnvzkRmvWE.jpg",
+      "releaseInfo": "2015",
+      "imdbRating": "8.1",
+      "genres": [
         "Animacja",
-        "Muzyczny",
+        "Familijny",
+        "Przygodowy",
+        "Dramat",
+        "Komedia"
+      ]
+    },
+    {
+      "id": "tt26443616",
+      "type": "movie",
+      "name": "Hopnięci",
+      "posterShape": "poster",
+      "description": "🎙️ PL audio prawdopodobne · 📺 Disney Plus, Apple TV Store, Player\n\nA gdybyśmy tak mogli rozmawiać ze zwierzętami i rozumieli, co mówią? Nowy film Disneya i Pixara \"Hopnięci\" opowiada historię naukowców, którzy wynaleźli hopnozę - technologię przeszczepiania ludzkiej świadomości zwierzętopodobnym robotom w",
+      "poster": "https://image.tmdb.org/t/p/w500/21O1zUHuxMoQQin78P14B8VYEbK.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/u53UYu5XG2hNgWGvs3xGhAVzypl.jpg",
+      "releaseInfo": "2026",
+      "imdbRating": "7.2",
+      "genres": [
+        "Animacja",
+        "Przygodowy",
+        "Komedia",
+        "Familijny",
+        "Sci-Fi"
+      ]
+    },
+    {
+      "id": "tt0198781",
+      "type": "movie",
+      "name": "Potwory i spółka",
+      "posterShape": "poster",
+      "description": "🎙️ PL audio prawdopodobne · 📺 Disney Plus, Apple TV Store, YouTube\n\nMonstropolis to miasto zamieszkane przez potwory. W jego centrum znajduje się fabryka strachu Potwory i Spółka, gdzie w pocie czoła pracują: prawdziwy mistrz straszenia, James P. Sullivan, zwany Sulley, oraz jego najlepszy przyjaciel i pomo",
+      "poster": "https://image.tmdb.org/t/p/w500/6Wm9FC1TuhD32hzogKik9rTbFZR.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/c7VbRPlev1bRfKvTxr98erw5T7B.jpg",
+      "releaseInfo": "2001",
+      "imdbRating": "8.1",
+      "genres": [
+        "Animacja",
+        "Komedia",
+        "Familijny",
+        "Fantasy"
+      ]
+    },
+    {
+      "id": "tt4633694",
+      "type": "movie",
+      "name": "Spider-Man Uniwersum",
+      "posterShape": "poster",
+      "description": "🎙️ PL audio prawdopodobne · 📺 Disney Plus, HBO Max, Polsat Box Go\n\nMiles Morales jest nastolatkiem, który odkrywa w sobie moce podobne do tych, jakimi posługuje się Spider-Man, podobnie zresztą jak on, jest superbohaterem; nazywany jest często Ultimate Spider-Man, działa w uniwersum zwanym Ziemia-1610. Jes",
+      "poster": "https://image.tmdb.org/t/p/w500/grU91DJPDzJv0sqDyEhzOEgwWEH.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/1ntePsIqeklfmrQJqZPncCydsqY.jpg",
+      "releaseInfo": "2018",
+      "imdbRating": "8.4",
+      "genres": [
+        "Animacja",
+        "Akcja",
+        "Przygodowy",
+        "Sci-Fi"
+      ]
+    },
+    {
+      "id": "tt0266543",
+      "type": "movie",
+      "name": "Gdzie jest Nemo",
+      "posterShape": "poster",
+      "description": "🎙️ PL audio prawdopodobne · 📺 Disney Plus, Apple TV Store, YouTube\n\nWielką Rafę Koralową zamieszkują kolorowe rybki zwane błazenkami. Jedną z nich o imieniu Marlin spotyka tragedia. Drapieżna ryba pożera mu żonę - Coral i prawie wszystkie jajeczka ikry, z których miały młode błazenki. Ocalał jedynie jeden m",
+      "poster": "https://image.tmdb.org/t/p/w500/81ULtY262mzmTR8PagVdNApcoHp.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/eCynaAOgYYiw5yN5lBwz3IxqvaW.jpg",
+      "releaseInfo": "2003",
+      "imdbRating": "8.2",
+      "genres": [
+        "Animacja",
+        "Familijny",
         "Przygodowy"
       ]
     },
     {
-      "id": "tt0435761",
+      "id": "tt2294629",
       "type": "movie",
-      "name": "Toy Story 3",
+      "name": "Kraina lodu",
       "posterShape": "poster",
-      "description": "📺 PL: Disney Plus, Apple TV Store, YouTube\n\nAndy stał się już dużym chłopcem i wybiera się na studia. Pragnie zabrać wraz ze sobą swą ulubioną zabawkę z dzieciństwa Kowboja Chudego, a resztę jego podopiecznych mama chłopca postanawia oddać do miejskiego przedszkola. W obawie o los swoich przyjaciół Chudy postanawia ich nie opuszczać. W przedszkolu zabawki nawiązują nowe znajomości, oraz napotykają na",
-      "poster": "https://image.tmdb.org/t/p/w500/WW8MbtmHDZg1g9uW3OsS4jUoJw.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/wE5JGzujfvDPMIfFjJyrhXFjZLc.jpg",
-      "releaseInfo": "2010",
-      "imdbRating": "8.3",
+      "description": "🎙️ PL audio prawdopodobne · 📺 Disney Plus, Apple TV Store, Player\n\nAnna wyrusza na wielką wyprawę, by odnaleźć swoją siostrę Elsę, której magiczna moc uwięziła królestwo Arendelle w okowach wiecznej zimy. W poszukiwaniach towarzyszy jej Kristoff, przed którym górskie szlaki nie kryją żadnych tajemnic i jeg",
+      "poster": "https://image.tmdb.org/t/p/w500/ydbRzsNjAbclgWYHDkZKlgaKZoR.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/rj58WQ9ImI0mYDptXdM7euX1Wjt.jpg",
+      "releaseInfo": "2013",
+      "imdbRating": "7.4",
       "genres": [
         "Animacja",
         "Familijny",
-        "Komedia"
+        "Przygodowy",
+        "Fantasy"
+      ]
+    },
+    {
+      "id": "tt22022452",
+      "type": "movie",
+      "name": "W głowie się nie mieści 2",
+      "posterShape": "poster",
+      "description": "🎙️ PL audio prawdopodobne · 📺 Disney Plus, Apple TV Store, YouTube\n\nW głowie się nie mieści 2 to powrót do umysłu Riley, obecnie świeżo upieczonej nastolatki. Centrala sterowania przechodzi gruntowny remont, bo pojawiły się nowe Emocje! Radość, Smutek, Złość, Strach i Odraza, które dotąd z powodzeniem kiero",
+      "poster": "https://image.tmdb.org/t/p/w500/qMOsTBu0FMqSLigMEvyxt6gU3nP.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/p5ozvmdgsmbWe0H8Xk7Rc8SCwAB.jpg",
+      "releaseInfo": "2024",
+      "imdbRating": "7.5",
+      "genres": [
+        "Animacja",
+        "Przygodowy",
+        "Komedia",
+        "Familijny"
+      ]
+    },
+    {
+      "id": "tt29552248",
+      "type": "movie",
+      "name": "W cudzej skórze",
+      "posterShape": "poster",
+      "description": "🎙️ PL audio prawdopodobne · 📺 Netflix\n\nMałe leśne stworzenie i majestatyczny ptak zamieniają się ciałami i muszą połączyć siły, aby przetrwać najbardziej zwariowaną przygodę swojego życia.",
+      "poster": "https://image.tmdb.org/t/p/w500/xzzgLNxuRlhVquhZE1wwFDLLarG.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/zMwhWailP1WY7sb6AoE6b8ugoy.jpg",
+      "releaseInfo": "2026",
+      "imdbRating": "7.2",
+      "genres": [
+        "Przygodowy",
+        "Animacja",
+        "Familijny",
+        "Fantasy"
+      ]
+    },
+    {
+      "id": "tt0382932",
+      "type": "movie",
+      "name": "Ratatuj",
+      "posterShape": "poster",
+      "description": "🎙️ PL audio prawdopodobne · 📺 Disney Plus, Apple TV Store, YouTube\n\nRemy marzy o karierze wielkiego kucharza. Dwie rzeczy stoją mu na przeszkodzie - niechętna rodzina i fakt, iż jest szczurem. Nasz bohater jednak się tym nie zraża i dzielnie dąży do realizacji celu. Zbieg okoliczności sprawia, że trafia on",
+      "poster": "https://image.tmdb.org/t/p/w500/v3otSJVt5jFZKhnlBGMoOfu2mo6.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/zeoaHdXRDd5IoUiMVsNhwTZm78B.jpg",
+      "releaseInfo": "2007",
+      "imdbRating": "8.1",
+      "genres": [
+        "Animacja",
+        "Komedia",
+        "Familijny",
+        "Fantasy"
+      ]
+    },
+    {
+      "id": "tt0363771",
+      "type": "movie",
+      "name": "Opowieści z Narnii: Lew, Czarownica i stara szafa",
+      "posterShape": "poster",
+      "description": "🎙️ PL audio prawdopodobne · 📺 Disney Plus, Apple TV Store, YouTube\n\nAdaptacja powieści C.S. Lewisa. Wiatr historii zmusza czwórkę rodzeństwa do zamieszkania w domu ekscentrycznego profesora. Wkrótce Łucja, Zuzanna, Edmund i Piotr odkrywają w starej szafie przejście do magicznej krainy zwanej Narnią.",
+      "poster": "https://image.tmdb.org/t/p/w500/vIkvSJYIY8b6ixX1DXFqzutSCju.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/tuDhEdza074bA497bO9WFEPs6O6.jpg",
+      "releaseInfo": "2005",
+      "imdbRating": "6.9",
+      "genres": [
+        "Przygodowy",
+        "Familijny",
+        "Fantasy"
+      ]
+    },
+    {
+      "id": "tt1049413",
+      "type": "movie",
+      "name": "Odlot",
+      "posterShape": "poster",
+      "description": "🎙️ PL audio prawdopodobne · 📺 Disney Plus, Apple TV Store, Player\n\nPewnego dnia Carl Fredricksen postanawia zrealizować marzenie swego życia i wyrusza w podróż do tajemniczej krainy w Ameryce Południowej. Nie byłoby w tym nic dziwnego, gdyby nie fakt, że Carl podróżuje we własnym domu unoszonym przez setki",
+      "poster": "https://image.tmdb.org/t/p/w500/j7SZNJiHi8tKPfuit1NLEBJUfeB.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/hGGC9gKo7CFE3fW07RA587e5kol.jpg",
+      "releaseInfo": "2009",
+      "imdbRating": "8.3",
+      "genres": [
+        "Animacja",
+        "Komedia",
+        "Familijny",
+        "Przygodowy"
       ]
     },
     {
@@ -485,7 +587,7 @@
       "type": "movie",
       "name": "Toy Story 2",
       "posterShape": "poster",
-      "description": "📺 PL: Disney Plus, Apple TV Store, Player\n\nKontynuacja opowieści sprzed kilku lat, zrealizowanej techniką komputerową. Akcja toczy się w domu chłopca, jego zabawki żyją własnym życiem. Jedna z figurek, kowboj, zostaje uszkodzona. Przez przypadek kowboj trafia na wyprzedaż rzeczy używanych.",
+      "description": "🎙️ PL audio prawdopodobne · 📺 Disney Plus, Apple TV Store, Player\n\nKontynuacja opowieści sprzed kilku lat, zrealizowanej techniką komputerową. Akcja toczy się w domu chłopca, jego zabawki żyją własnym życiem. Jedna z figurek, kowboj, zostaje uszkodzona. Przez przypadek kowboj trafia na wyprzedaż rzeczy uży",
       "poster": "https://image.tmdb.org/t/p/w500/156IFZshUqhYZLznowAd229QYkG.jpg",
       "background": "https://image.tmdb.org/t/p/w1280/nsfVr4QbbunUrHINN9N7JdVAMTf.jpg",
       "releaseInfo": "1999",
@@ -497,20 +599,188 @@
       ]
     },
     {
-      "id": "tt1979376",
+      "id": "tt1772341",
       "type": "movie",
-      "name": "Toy Story 4",
+      "name": "Ralph Demolka",
       "posterShape": "poster",
-      "description": "📺 PL: Disney Plus, Apple TV Store, Player\n\nChudy zawsze znał swoje miejsce na świecie. Jego życie, jak na prawdziwego szeryfa przystało, kręciło się wokół opieki nad Andym, a później Bonni. Gdy pewnego dnia w pokoju Bonni pojawia się nowa zabawka, Sztuciek, nikt nawet nie przypuszcza, że to początek zaskakującej podróży. Nieoczekiwana wyprawa pozwoli Chudemu przekonać się, jak wielki może być świat d",
-      "poster": "https://image.tmdb.org/t/p/w500/fT9rBJqGFTgKVCPFS113pBqqMrT.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/q62bpQ67qaXY0u6b2wFEnQYIbPd.jpg",
-      "releaseInfo": "2019",
-      "imdbRating": "7.6",
+      "description": "🎙️ PL audio prawdopodobne · 📺 Disney Plus, Apple TV Store, Player\n\nRalph na co dzień jest czarnym charakterem w grze komputerowej. Jednak w głębi duszy to miły i ciepły facet, mający po prostu dość swojej roboty, która nie zjednuje mu przyjaciół. Pewnego dnia postanawia udowodnić, że on też nadaje się na p",
+      "poster": "https://image.tmdb.org/t/p/w500/jipRzlspN2ntMB6ziOXIS3U7ezD.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/3IFRjBDwtk0DlIsDfJ2zEzLjUBi.jpg",
+      "releaseInfo": "2012",
+      "imdbRating": "7.7",
       "genres": [
         "Familijny",
-        "Komedia",
         "Animacja",
+        "Komedia",
         "Przygodowy"
+      ]
+    },
+    {
+      "id": "tt0319343",
+      "type": "movie",
+      "name": "Elf",
+      "posterShape": "poster",
+      "description": "🎙️ PL audio prawdopodobne · 📺 Amazon Prime Video, Disney Plus, Apple TV Store\n\nPodczas świąt Bożego Narodzenia Mikołaj tradycyjnie rozdaje prezenty w domach wszystkich dzieci. Nie zauważył jednak, że w jednym z mieszkań do jego worka wkrada się malutki chłopczyk, który odlatuje razem z nim. Chłopak szybko dorasta i pr",
+      "poster": "https://image.tmdb.org/t/p/w500/tVBP14d2hKS8SC9oLyTxMM4bqIc.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/5nhp41gx49vXjwXuDXJwQrRFsng.jpg",
+      "releaseInfo": "2003",
+      "imdbRating": "7.1",
+      "genres": [
+        "Komedia",
+        "Familijny",
+        "Fantasy"
+      ]
+    },
+    {
+      "id": "tt0338348",
+      "type": "movie",
+      "name": "Ekspres Polarny",
+      "posterShape": "poster",
+      "description": "🎙️ PL audio prawdopodobne · 📺 Netflix, Amazon Prime Video, Disney Plus\n\nHistoria 8-letniego chłopca, który zaczyna tracić wiarę w istnienie Świętego Mikołaja. W Wigilię Bożego Narodzenia zostaje obudzony przez nadjeżdżający pociąg. Osobliwy pan Konduktor zaprasza chłopca w niezwykłą podróż na sam Biegun Północn",
+      "poster": "https://image.tmdb.org/t/p/w500/eK41MZ2LOPqLXOvLh7zILRXs96c.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/jtOvTVlkF8TlaOq94oNXRc9u2yp.jpg",
+      "releaseInfo": "2004",
+      "imdbRating": "6.6",
+      "genres": [
+        "Przygodowy",
+        "Animacja",
+        "Familijny",
+        "Fantasy"
+      ]
+    },
+    {
+      "id": "tt14205554",
+      "type": "movie",
+      "name": "K-popowe łowczynie demonów",
+      "posterShape": "poster",
+      "description": "🎙️ PL audio prawdopodobne · 📺 Netflix\n\nGwiazdy K-popu Rumi, Mira i Zoey w przerwach między koncertami na pełnych stadionach bronią fanów przed nadnaturalnymi zagrożeniami, korzystając ze swoich tajemnych mocy.",
+      "poster": "https://image.tmdb.org/t/p/w500/guBpuzpNWk3U0omEeFk9qqL3hzH.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/w3Bi0wygeFQctn6AqFTwhGNXRwL.jpg",
+      "releaseInfo": "2025",
+      "imdbRating": "7.4",
+      "genres": [
+        "Fantasy",
+        "Muzyczny",
+        "Komedia",
+        "Animacja"
+      ]
+    },
+    {
+      "id": "tt0083866",
+      "type": "movie",
+      "name": "E.T.",
+      "posterShape": "poster",
+      "description": "🎙️ PL audio prawdopodobne · 📺 SkyShowtime, Sky Showtime Amazon Channel, Apple TV Store\n\nE.T. to historia wyjątkowej przyjaźni, która rozwija się między Elliottem, samotnym chłopcem żyjącym na jednym z kalifornijskich przedmieść, a mądrym przybyszem z obcej planety, który gubi się na Ziemi. Kiedy Elliott usiłuje pomóc przyjacie",
+      "poster": "https://image.tmdb.org/t/p/w500/ihqmwPkVp5z6rwlEfC1eU45rfFH.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/mXLVA0YL6tcXi6SJSuAh9ONXFj5.jpg",
+      "releaseInfo": "1982",
+      "imdbRating": "7.9",
+      "genres": [
+        "Przygodowy",
+        "Sci-Fi",
+        "Familijny"
+      ]
+    },
+    {
+      "id": "tt0107688",
+      "type": "movie",
+      "name": "Miasteczko Halloween",
+      "posterShape": "poster",
+      "description": "🎙️ PL audio prawdopodobne · 📺 Disney Plus, Apple TV Store, Player\n\nWzruszająco-przerażająca opowieść o Jacku Szkieletonie, Dyniowym Królu Halloween, który razem z upiornymi mieszkańcami miasteczka chce przejąć Boże Narodzenie i urządzić je po swojemu.",
+      "poster": "https://image.tmdb.org/t/p/w500/tRuNcKYde78DOGjpbkBZBwWeTYI.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/dSfrsjhqC6lYe7LYDYnzWeXZmEl.jpg",
+      "releaseInfo": "1993",
+      "imdbRating": "7.9",
+      "genres": [
+        "Fantasy",
+        "Animacja",
+        "Familijny"
+      ]
+    },
+    {
+      "id": "tt8097030",
+      "type": "movie",
+      "name": "To nie wypanda",
+      "posterShape": "poster",
+      "description": "🎙️ PL audio prawdopodobne · 📺 Disney Plus, Apple TV Store, Player\n\nBohaterką filmu jest Mei Lee, pewna siebie, choć trochę niezgrabna 13-latka, która przestaje być posłuszną córeczką mamusi i wkracza w burzliwy okres dorastania. Jej nadopiekuńcza matka, Ming, stara się nie odstępować córki – co Mei Lee nie",
+      "poster": "https://image.tmdb.org/t/p/w500/6Lb6gYg2a6Diz5c9MX5PnOaOMLR.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/fOy2Jurz9k6RnJnMUMRDAgBwru2.jpg",
+      "releaseInfo": "2022",
+      "imdbRating": "6.9",
+      "genres": [
+        "Animacja",
+        "Familijny",
+        "Komedia",
+        "Fantasy"
+      ]
+    },
+    {
+      "id": "tt4520988",
+      "type": "movie",
+      "name": "Kraina lodu II",
+      "posterShape": "poster",
+      "description": "🎙️ PL audio prawdopodobne · 📺 Disney Plus, Apple TV Store, Player\n\nDlaczego Elsa urodziła się obdarzona magiczną mocą? Odpowiedź na to pytanie nie daje jej spokoju i… zagraża całemu królestwu! Dlatego razem z Anną, Kristoffem, Olafem i Svenem wyruszają w niebezpieczną i niezwykłą podróż. Czy ta wyprawa odm",
+      "poster": "https://image.tmdb.org/t/p/w500/jVGafxdBZldAJfmgZujoDfBpVxd.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/AoSZyb37ljMAxw0RdeQEBHKtgcc.jpg",
+      "releaseInfo": "2019",
+      "imdbRating": "6.8",
+      "genres": [
+        "Familijny",
+        "Animacja",
+        "Przygodowy",
+        "Komedia",
+        "Fantasy"
+      ]
+    },
+    {
+      "id": "tt0268380",
+      "type": "movie",
+      "name": "Epoka lodowcowa",
+      "posterShape": "poster",
+      "description": "🎙️ PL audio prawdopodobne · 📺 Netflix, Disney Plus, Apple TV Store\n\nAkcja rozpoczyna się 20 000 lat temu w obliczu nadchodzącej epoki lodowcowej i wielkiej migracji zwierząt na południe. Samotny mamut Maniek i gadatliwy leniwiec Sid pomagają ludzkiemu dziecku powrócić do jego plemienia. Dołącza do nich tygr",
+      "poster": "https://image.tmdb.org/t/p/w500/wdJenM5i7mDqrI5WdaD4HbZVTx2.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/tyVAGH1vw9JDgxPyTUQPn91nIYc.jpg",
+      "releaseInfo": "2002",
+      "imdbRating": "7.5",
+      "genres": [
+        "Animacja",
+        "Komedia",
+        "Familijny",
+        "Przygodowy"
+      ]
+    },
+    {
+      "id": "tt1690953",
+      "type": "movie",
+      "name": "Minionki rozrabiają",
+      "posterShape": "poster",
+      "description": "🎙️ PL audio prawdopodobne · 📺 Amazon Prime Video, SkyShowtime, Sky Showtime Amazon Channel\n\nW domku na przedmieściu mieszka sobie Gru wraz z córeczkami i całą gromadką Minionków. Gru nie jest już superprzestępcą, lecz wytwórcą dżemów i żelek. Minionki dzielnie pomagają mu w pracy, objadając się galaretkami i innymi słodkościami. A",
+      "poster": "https://image.tmdb.org/t/p/w500/mJ82nEBXigTX9Uhh9atsKPfdWXo.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/uD267eSiACfWLxp47t3gYymOQRj.jpg",
+      "releaseInfo": "2013",
+      "imdbRating": "7.3",
+      "genres": [
+        "Animacja",
+        "Komedia",
+        "Familijny",
+        "Sci-Fi"
+      ]
+    },
+    {
+      "id": "tt3470600",
+      "type": "movie",
+      "name": "Sing",
+      "posterShape": "poster",
+      "description": "🎙️ PL audio prawdopodobne · 📺 Netflix, Amazon Prime Video, SkyShowtime\n\nW świecie zamieszkanym przez zwierzęta teatr prowadzony przez koalę Bustera Moona popada w tarapaty. Kochając teatr, zrobi on jednak wszystko, by go ocalić. Ostatnią szansą na przetrwanie jest wielki konkurs, który pomoże odnaleźć najpiękni",
+      "poster": "https://image.tmdb.org/t/p/w500/iCHOf96dI6ma6E7mpTgi0sc27xc.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/z9ft5HYHzWcasR6SGcgeluxTznB.jpg",
+      "releaseInfo": "2016",
+      "imdbRating": "7.1",
+      "genres": [
+        "Animacja",
+        "Komedia",
+        "Familijny",
+        "Muzyczny"
       ]
     },
     {
@@ -518,7 +788,7 @@
       "type": "movie",
       "name": "Jak wytresować smoka 2",
       "posterShape": "poster",
-      "description": "📺 PL: Netflix, Amazon Prime Video, SkyShowtime\n\nW drugim rozdziale porywającej trylogii JAK WYTRESOWAĆ SMOKA powracamy do fantastycznego świata Czkawki i Szczerbatka w pięć lat po tym, jak udało im się zjednoczyć smoki i wikingów na wyspie Berk. Podczas gdy Astrid i pozostali biorą udział w wyścigach smoków (nowy najpopularniejszy sport zespołowy na wyspie), nierozłączna para Czkawka i Szczerbatek przemie",
+      "description": "🎙️ PL audio prawdopodobne · 📺 Netflix, Amazon Prime Video, SkyShowtime\n\nW drugim rozdziale porywającej trylogii JAK WYTRESOWAĆ SMOKA powracamy do fantastycznego świata Czkawki i Szczerbatka w pięć lat po tym, jak udało im się zjednoczyć smoki i wikingów na wyspie Berk. Podczas gdy Astrid i pozostali biorą udzia",
       "poster": "https://image.tmdb.org/t/p/w500/7wtG5mCra9HoNu8PWb9cAukQ03f.jpg",
       "background": "https://image.tmdb.org/t/p/w1280/8AAuJtCzaibYkbE0QVHc8EBsELB.jpg",
       "releaseInfo": "2014",
@@ -532,70 +802,19 @@
       ]
     },
     {
-      "id": "tt2386490",
+      "id": "tt0398286",
       "type": "movie",
-      "name": "Jak wytresować smoka 3",
+      "name": "Zaplątani",
       "posterShape": "poster",
-      "description": "📺 PL: Netflix, Amazon Prime Video, SkyShowtime\n\nCo rozpoczęło się nietypową przyjaźnią między nastoletnim wikingiem a straszliwą Nocną Furią, stało się epicką trylogią, która odmieniła ich życie. W następnym rozdziale, Czkawka i Szczerbatek w końcu odkryją swoje prawdziwe przeznaczenia: wódz wioski jako władca Berk u boku Astrid, i smoczy przywódca swojej rasy. Z biegiem czasu najmroczniejsze zagrożenie,",
-      "poster": "https://image.tmdb.org/t/p/w500/i2bSSOVmhJjBJt0ymResCmKoHT9.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/h3KN24PrOheHVYs9ypuOIdFBEpX.jpg",
-      "releaseInfo": "2019",
-      "imdbRating": "7.4",
-      "genres": [
-        "Animacja",
-        "Familijny",
-        "Przygodowy"
-      ]
-    },
-    {
-      "id": "tt26743210",
-      "type": "movie",
-      "name": "Jak wytresować smoka",
-      "posterShape": "poster",
-      "description": "📺 PL: SkyShowtime, Sky Showtime Amazon Channel, Apple TV Store\n\nNa surowej wyspie Berk, gdzie wikingowie i smoki są zaciekłymi wrogami od pokoleń, Czkawka wyróżnia się, rzucając wyzwanie wiekom tradycji, gdy zaprzyjaźnia się z Szczerbatkiem, budzącym grozę smokiem Nocnej Furii. Ich nieprawdopodobna więź ujawnia prawdziwą naturę smoków, podważając same fundamenty społeczeństwa wikingów.",
-      "poster": "https://image.tmdb.org/t/p/w500/qzkgpqhSSJiJVCSXU2OwwCOUSqu.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/8J6UlIFcU7eZfq9iCLbgc8Auklg.jpg",
-      "releaseInfo": "2025",
+      "description": "🎙️ PL audio prawdopodobne · 📺 Disney Plus, Apple TV Store, Player\n\nPełna ciepła i humoru nowa wersja opowieści o Roszpunce. Uwięziona w wieży dziewczyna całe życie marzy o tym żeby zobaczyć coś poza widokiem ze swojego okna. Matka Gertruda ciągle ostrzega ją przed niebezpieczeństwami czyhającymi wśród ludz",
+      "poster": "https://image.tmdb.org/t/p/w500/jd2U3QMQUwLw47zmfreeRJRbbTy.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/cWczNud8Y8i8ab0Z4bxos4myWYO.jpg",
+      "releaseInfo": "2010",
       "imdbRating": "7.7",
       "genres": [
-        "Fantasy",
-        "Familijny",
-        "Akcja",
-        "Przygodowy"
-      ]
-    },
-    {
-      "id": "tt12412888",
-      "type": "movie",
-      "name": "Sonic 2. Szybki jak błyskawica",
-      "posterShape": "poster",
-      "description": "📺 PL: SkyShowtime, Sky Showtime Amazon Channel, Apple TV Store\n\nPo osiedleniu się w Green Hills, Sonic jest gotów na więcej swobody, a Tom i Maddie zgadzają się pozostawić go w domu, podczas gdy oni wybierają się na wakacje. Jednak zanim wyjadą, Doktor Robotnik powraca, tym razem ze swoim nowym pomocnikiem, Knucklesem, poszukując szmaragdu, który ma moc, aby zarówno budować jak i niszczyć cywilizacje. Sonic łączy siły ze",
-      "poster": "https://image.tmdb.org/t/p/w500/ssDzsnqKJivILrxoyQS3S1sfFaQ.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/xuLA0pii2IMJW2puT7EvJtgpg0H.jpg",
-      "releaseInfo": "2022",
-      "imdbRating": "6.5",
-      "genres": [
-        "Akcja",
-        "Przygodowy",
-        "Familijny",
-        "Komedia"
-      ]
-    },
-    {
-      "id": "tt0317705",
-      "type": "movie",
-      "name": "Iniemamocni",
-      "posterShape": "poster",
-      "description": "📺 PL: Disney Plus, Apple TV Store, YouTube\n\nPan Parr, kiedyś znany powszechnie jako \"Iniemamocny\", oraz jego żona Helen, prowadzą życie emerytowanej pary superbohaterów. Zostali zmuszeni do zaniechania swej działalności piętnaście lat wcześniej i dziś spokojnie mieszkają na przedmieściu. Ich dzieci nie wiedzą wszystkiego o dawnych zajęciach rodziców. Niespodziewanie jednak przed Iniemamocnym pojawia s",
-      "poster": "https://image.tmdb.org/t/p/w500/40JNHA9ACAimzP8fFoD8Lf80Eee.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/lxwzY9vNwjDgxWKt3zZ6zcU6rEJ.jpg",
-      "releaseInfo": "2004",
-      "imdbRating": "8.0",
-      "genres": [
-        "Akcja",
-        "Przygodowy",
         "Animacja",
-        "Familijny"
+        "Familijny",
+        "Przygodowy"
       ]
     },
     {
@@ -603,7 +822,7 @@
       "type": "movie",
       "name": "Kung Fu Panda",
       "posterShape": "poster",
-      "description": "📺 PL: Amazon Prime Video, SkyShowtime, Sky Showtime Amazon Channel\n\nOsadzona w legendarnym świecie starożytnych Chin, jest to opowieść o Po, bohaterze mimo woli, który wkracza w hermetyczny świat mistrzów sztuk walki ucząc się, że nie ma niczego niemożliwego, dla tego kto wierzy w sukces.",
+      "description": "🎙️ PL audio prawdopodobne · 📺 Amazon Prime Video, SkyShowtime, Sky Showtime Amazon Channel\n\nOsadzona w legendarnym świecie starożytnych Chin, jest to opowieść o Po, bohaterze mimo woli, który wkracza w hermetyczny świat mistrzów sztuk walki ucząc się, że nie ma niczego niemożliwego, dla tego kto wierzy w sukces.",
       "poster": "https://image.tmdb.org/t/p/w500/wWt4JYXTg5Wr3xBW2phBrMKgp3x.jpg",
       "background": "https://image.tmdb.org/t/p/w1280/qdthf9WrRDSaIkGVQGhhJ9pz1hn.jpg",
       "releaseInfo": "2008",
@@ -616,616 +835,50 @@
       ]
     },
     {
-      "id": "tt21692408",
+      "id": "tt1216475",
       "type": "movie",
-      "name": "Kung Fu Panda 4",
+      "name": "Auta 2",
       "posterShape": "poster",
-      "description": "📺 PL: Apple TV Store, YouTube, Player\n\nPo ostatnich niebezpiecznych przygodach, w których pokonał światowej klasy złoczyńców dzięki swojej niezrównanej odwadze i szalonym umiejętnościom sztuk walki, Po, Smoczy Wojownik zostaje wezwany przez przeznaczenie, aby... dać sobie już spokój. A dokładniej ma zostać duchowym przywódcą Doliny Spokoju, lecz gdy czarodziejka chce zdobyć jego laskę, wiąże się",
-      "poster": "https://image.tmdb.org/t/p/w500/kDp1vUBnMpe8ak4rjgl3cLELqjU.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/3ffPx9jqg0yj9y1KWeagT7D20CB.jpg",
-      "releaseInfo": "2024",
-      "imdbRating": "6.3",
-      "genres": [
-        "Animacja",
-        "Komedia",
-        "Przygodowy",
-        "Akcja",
-        "Familijny"
-      ]
-    },
-    {
-      "id": "tt1690953",
-      "type": "movie",
-      "name": "Minionki rozrabiają",
-      "posterShape": "poster",
-      "description": "📺 PL: Amazon Prime Video, SkyShowtime, Sky Showtime Amazon Channel\n\nW domku na przedmieściu mieszka sobie Gru wraz z córeczkami i całą gromadką Minionków. Gru nie jest już superprzestępcą, lecz wytwórcą dżemów i żelek. Minionki dzielnie pomagają mu w pracy, objadając się galaretkami i innymi słodkościami. Ale pewien tajemniczy złoczyńca chce je wykorzystać, by podbić świat. Specjalny eliksir zmienia dobre Minionki w paskudne",
-      "poster": "https://image.tmdb.org/t/p/w500/mJ82nEBXigTX9Uhh9atsKPfdWXo.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/uD267eSiACfWLxp47t3gYymOQRj.jpg",
-      "releaseInfo": "2013",
-      "imdbRating": "7.3",
-      "genres": [
-        "Animacja",
-        "Komedia",
-        "Familijny",
-        "Sci-Fi"
-      ]
-    },
-    {
-      "id": "tt7510222",
-      "type": "movie",
-      "name": "Gru i Minionki: Pod przykrywką",
-      "posterShape": "poster",
-      "description": "📺 PL: HBO Max, Apple TV Store, YouTube\n\nGru, ulubiony super-złoczyńca świata, powraca w ekscytującej, nowej odsłonie komedii animowanej „Gru i Minionki: Pod przykrywką”. Gru i Lucy oraz ich córeczki: – Margo , Edith i Agnes powitają nowego członka rodziny Gru juniora. Gru będzie musiał zmierzyć się z nowym nemezis w postaci Maxime’a Le Mala i jego femme fatale, Valentiny. Pełen nieprzerwanej akcji",
-      "poster": "https://image.tmdb.org/t/p/w500/92a2vvO8wysBryFlC8QgyX3CuJA.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/twsxsfao6ZOVvT8LfudH603MMi6.jpg",
-      "releaseInfo": "2024",
+      "description": "🎙️ PL audio prawdopodobne · 📺 Disney Plus, Apple TV Store, YouTube\n\nDruga część wielkiego hitu z 2006 roku. Samochód wyścigowy Zygzak McQueen po raz kolejny weźmie udział w wielkim wyścigu. Tym razem wyścig będzie obejmował trasę w Japonii, Austrii, Włoszech, Francji oraz Wielkiej Brytanii, jednak Zygzak wr",
+      "poster": "https://image.tmdb.org/t/p/w500/6OhJo3n9WnY540J7n8hUthnt6t8.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/robYRZk9LxJTwD7GlZCginji5k.jpg",
+      "releaseInfo": "2011",
       "imdbRating": "6.2",
       "genres": [
         "Animacja",
-        "Komedia",
-        "Akcja",
-        "Sci-Fi",
-        "Familijny"
-      ]
-    },
-    {
-      "id": "tt0363771",
-      "type": "movie",
-      "name": "Opowieści z Narnii: Lew, Czarownica i stara szafa",
-      "posterShape": "poster",
-      "description": "📺 PL: Disney Plus, Apple TV Store, YouTube\n\nAdaptacja powieści C.S. Lewisa. Wiatr historii zmusza czwórkę rodzeństwa do zamieszkania w domu ekscentrycznego profesora. Wkrótce Łucja, Zuzanna, Edmund i Piotr odkrywają w starej szafie przejście do magicznej krainy zwanej Narnią.",
-      "poster": "https://image.tmdb.org/t/p/w500/vIkvSJYIY8b6ixX1DXFqzutSCju.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/tuDhEdza074bA497bO9WFEPs6O6.jpg",
-      "releaseInfo": "2005",
-      "imdbRating": "6.9",
-      "genres": [
+        "Familijny",
         "Przygodowy",
-        "Familijny",
-        "Fantasy"
-      ]
-    },
-    {
-      "id": "tt0398286",
-      "type": "movie",
-      "name": "Zaplątani",
-      "posterShape": "poster",
-      "description": "📺 PL: Disney Plus, Apple TV Store, Player\n\nPełna ciepła i humoru nowa wersja opowieści o Roszpunce. Uwięziona w wieży dziewczyna całe życie marzy o tym żeby zobaczyć coś poza widokiem ze swojego okna. Matka Gertruda ciągle ostrzega ją przed niebezpieczeństwami czyhającymi wśród ludzi i groźbie utraty włosów o magicznej mocy. Zabrania jej opuszczać kryjówkę, a ona jest posłuszna... Sytuacja komplikuje",
-      "poster": "https://image.tmdb.org/t/p/w500/jd2U3QMQUwLw47zmfreeRJRbbTy.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/cWczNud8Y8i8ab0Z4bxos4myWYO.jpg",
-      "releaseInfo": "2010",
-      "imdbRating": "7.7",
-      "genres": [
-        "Animacja",
-        "Familijny",
-        "Przygodowy"
-      ]
-    },
-    {
-      "id": "tt5109280",
-      "type": "movie",
-      "name": "Raya i ostatni smok",
-      "posterShape": "poster",
-      "description": "📺 PL: Disney Plus, Player, Amazon Video\n\nNowy film Walt Disney Animation Studios – „Raya i ostatni smok” zabiera nas w podróż do mitycznej Kumandry, krainy, w której kiedyś, dawno, żyli obok siebie ludzie i smoki. Później, gdy światu zaczęła grozić zagłada, smoki poświęciły się dla ratowania ludzi. Po 500 latach te same złe moce powracają. Chcąc ocalić swój kraj i pogodzić zwaśnione ludy Kumandry,",
-      "poster": "https://image.tmdb.org/t/p/w500/2tGKWLmGfC7Y1Vy5a4mUgHEfsqj.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/zmX7ObPaRfiCmY6LMalUb1bJDKj.jpg",
-      "releaseInfo": "2021",
-      "imdbRating": "7.3",
-      "genres": [
-        "Animacja",
-        "Akcja",
-        "Przygodowy",
-        "Fantasy",
-        "Familijny"
-      ]
-    },
-    {
-      "id": "tt2953050",
-      "type": "movie",
-      "name": "Nasze magiczne Encanto",
-      "posterShape": "poster",
-      "description": "📺 PL: Disney Plus, Apple TV Store, Player\n\n„Nasze magiczne Encanto” opowiada historię niezwykłej rodziny Madrigal. Ich pełen magii dom znajduje się w tętniącym życiem mieście - w cudownym i urokliwym miejscu zwanym Encanto, ukrytym w górach Kolumbii. Magia Encanto sprawiła, że każde dziecko w rodzinie posiada wyjątkową moc uzdrawiania, z wyjątkiem Mirabel. Kiedy magia otaczająca Encanto jest w niebez",
-      "poster": "https://image.tmdb.org/t/p/w500/7W47YfXkbwFrctZa8K68sgjHyjU.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/3G1Q5xF40HkUBJXxt2DQgQzKTp5.jpg",
-      "releaseInfo": "2021",
-      "imdbRating": "7.2",
-      "genres": [
-        "Animacja",
-        "Komedia",
-        "Familijny",
-        "Fantasy"
-      ]
-    },
-    {
-      "id": "tt0120762",
-      "type": "movie",
-      "name": "Mulan",
-      "posterShape": "poster",
-      "description": "📺 PL: Disney Plus, Apple TV Store, YouTube\n\nPełna życia, wesoła Mulan nie bardzo potrafi sprostać wymogom tradycji. Gdy jej chory ojciec dostaje rozkaz wstąpienia do wojska i obrony kraju przed najazdem dzikich Hunów, Mulan decyduje się go zastąpić. Pod osłoną nocy, w męskim przebraniu wymyka się z domu. Jej niezwykły postępek sprawia, że do życia budzą się duchy przodków oraz maleńki smok Muszu. Przo",
-      "poster": "https://image.tmdb.org/t/p/w500/jAbexAtB0aSfP5Ay4TpWHARyVnG.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/mUYV0ZdsDEliGaQahcQH1F3grsP.jpg",
-      "releaseInfo": "1998",
-      "imdbRating": "7.7",
-      "genres": [
-        "Animacja",
-        "Familijny",
-        "Przygodowy"
-      ]
-    },
-    {
-      "id": "tt12801262",
-      "type": "movie",
-      "name": "Luca",
-      "posterShape": "poster",
-      "description": "📺 PL: Disney Plus, Player, Rakuten TV\n\n\"Luca\" to najnowsza animacja studia Disney/Pixar, której akcja rozgrywa się w pięknym nadmorskim miasteczku na Riwierze Włoskiej. Pełen niezwykłych przygód film opowiada o dorastaniu dwójki przyjaciół. Chłopcy wspólnie przeżywają niezapomniany letni czas, który upływa im na niekończących się przejażdżkach na skuterze i delektowaniu się lodami. Jednak ich bez",
-      "poster": "https://image.tmdb.org/t/p/w500/lDYIrLtHei2x5qW5jPNyNL4sS43.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/620hnMVLu6RSZW6a5rwO8gqpt0t.jpg",
-      "releaseInfo": "2021",
-      "imdbRating": "7.4",
-      "genres": [
-        "Animacja",
-        "Familijny",
-        "Fantasy",
-        "Dramat",
         "Komedia"
       ]
     },
     {
-      "id": "tt7146812",
+      "id": "tt0317705",
       "type": "movie",
-      "name": "Naprzód",
+      "name": "Iniemamocni",
       "posterShape": "poster",
-      "description": "📺 PL: Disney Plus, Apple TV Store, Player\n\nJanko i Bogdan, dwóch nastoletnich braci elfów postanawia zbadać, czy magia wciąż istnieje. Chłopcy otrzymują na 16. urodziny Janka zaklęcie, dzięki któremu będą mogli przywołać do życia swojego nieżyjącego tatę. Uda się im to jednak tylko połowicznie... Bracia mają 24 godziny, aby odnaleźć drugie pół ojca! Aby zaklęcie zadziałało w pełni będą musieli odszuk",
-      "poster": "https://image.tmdb.org/t/p/w500/osbGSM8bKwXuVkp5TDEcmNFy2BS.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/bcT8CaBIj086WVD7K529h78eujb.jpg",
-      "releaseInfo": "2020",
-      "imdbRating": "7.3",
+      "description": "🎙️ PL audio prawdopodobne · 📺 Disney Plus, Apple TV Store, YouTube\n\nPan Parr, kiedyś znany powszechnie jako \"Iniemamocny\", oraz jego żona Helen, prowadzą życie emerytowanej pary superbohaterów. Zostali zmuszeni do zaniechania swej działalności piętnaście lat wcześniej i dziś spokojnie mieszkają na przedmieś",
+      "poster": "https://image.tmdb.org/t/p/w500/40JNHA9ACAimzP8fFoD8Lf80Eee.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/lxwzY9vNwjDgxWKt3zZ6zcU6rEJ.jpg",
+      "releaseInfo": "2004",
+      "imdbRating": "8.0",
       "genres": [
+        "Akcja",
         "Przygodowy",
         "Animacja",
-        "Komedia",
-        "Familijny",
-        "Fantasy"
+        "Familijny"
       ]
     },
     {
-      "id": "tt0382932",
+      "id": "tt0435761",
       "type": "movie",
-      "name": "Ratatuj",
+      "name": "Toy Story 3",
       "posterShape": "poster",
-      "description": "📺 PL: Disney Plus, Apple TV Store, YouTube\n\nRemy marzy o karierze wielkiego kucharza. Dwie rzeczy stoją mu na przeszkodzie - niechętna rodzina i fakt, iż jest szczurem. Nasz bohater jednak się tym nie zraża i dzielnie dąży do realizacji celu. Zbieg okoliczności sprawia, że trafia on do kanałów mieszczących się dokładnie pod ekskluzywną paryską restauracją. Początkowo Remy nie jest w lokalu mile widzia",
-      "poster": "https://image.tmdb.org/t/p/w500/v3otSJVt5jFZKhnlBGMoOfu2mo6.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/zeoaHdXRDd5IoUiMVsNhwTZm78B.jpg",
-      "releaseInfo": "2007",
-      "imdbRating": "8.1",
-      "genres": [
-        "Animacja",
-        "Komedia",
-        "Familijny",
-        "Fantasy"
-      ]
-    },
-    {
-      "id": "tt1049413",
-      "type": "movie",
-      "name": "Odlot",
-      "posterShape": "poster",
-      "description": "📺 PL: Disney Plus, Apple TV Store, Player\n\nPewnego dnia Carl Fredricksen postanawia zrealizować marzenie swego życia i wyrusza w podróż do tajemniczej krainy w Ameryce Południowej. Nie byłoby w tym nic dziwnego, gdyby nie fakt, że Carl podróżuje we własnym domu unoszonym przez setki balonów, a w wyprawie przypadkowo towarzyszy mu pewien ośmiolatek. Jednak prawdziwe przygody zaczynają się dopiero po d",
-      "poster": "https://image.tmdb.org/t/p/w500/j7SZNJiHi8tKPfuit1NLEBJUfeB.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/hGGC9gKo7CFE3fW07RA587e5kol.jpg",
-      "releaseInfo": "2009",
+      "description": "🎙️ PL audio prawdopodobne · 📺 Disney Plus, Apple TV Store, YouTube\n\nAndy stał się już dużym chłopcem i wybiera się na studia. Pragnie zabrać wraz ze sobą swą ulubioną zabawkę z dzieciństwa Kowboja Chudego, a resztę jego podopiecznych mama chłopca postanawia oddać do miejskiego przedszkola. W obawie o los sw",
+      "poster": "https://image.tmdb.org/t/p/w500/WW8MbtmHDZg1g9uW3OsS4jUoJw.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/wE5JGzujfvDPMIfFjJyrhXFjZLc.jpg",
+      "releaseInfo": "2010",
       "imdbRating": "8.3",
       "genres": [
-        "Animacja",
-        "Komedia",
-        "Familijny",
-        "Przygodowy"
-      ]
-    },
-    {
-      "id": "tt0198781",
-      "type": "movie",
-      "name": "Potwory i spółka",
-      "posterShape": "poster",
-      "description": "📺 PL: Disney Plus, Apple TV Store, YouTube\n\nMonstropolis to miasto zamieszkane przez potwory. W jego centrum znajduje się fabryka strachu Potwory i Spółka, gdzie w pocie czoła pracują: prawdziwy mistrz straszenia, James P. Sullivan, zwany Sulley, oraz jego najlepszy przyjaciel i pomocnik Mike Wazowski. Sulley i Mike co noc otwierają szafy w dziecięcych pokojach, by straszyć maluchy i przetwarzać ich k",
-      "poster": "https://image.tmdb.org/t/p/w500/6Wm9FC1TuhD32hzogKik9rTbFZR.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/c7VbRPlev1bRfKvTxr98erw5T7B.jpg",
-      "releaseInfo": "2001",
-      "imdbRating": "8.1",
-      "genres": [
-        "Animacja",
-        "Komedia",
-        "Familijny",
-        "Fantasy"
-      ]
-    },
-    {
-      "id": "tt1453405",
-      "type": "movie",
-      "name": "Uniwersytet Potworny",
-      "posterShape": "poster",
-      "description": "📺 PL: Disney Plus, Apple TV Store, Player\n\nUlubieńcy kinowej publiczności, James P. Sullivan i Mike Wazowski, powracają na duży ekran w filmie \"Uniwersytet Potworny\" - prequelu oscarowego hitu wytwórni Disney/Pixar \"Potwory i spółka\". Film przenosi widzów w czasy, kiedy Sulley i Mike - studenci Uniwersytetu Potwornego - dopiero zgłębiali tajniki potwornego fachu. Zabawne perypetie bohaterów z okresu",
-      "poster": "https://image.tmdb.org/t/p/w500/xdUuO71kbexJUucnOLV4n25dDTC.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/mIpCxBWNz6SHCQBe2K2PFr5MB7f.jpg",
-      "releaseInfo": "2013",
-      "imdbRating": "7.2",
-      "genres": [
-        "Animacja",
-        "Familijny",
-        "Komedia",
-        "Fantasy"
-      ]
-    },
-    {
-      "id": "tt10298810",
-      "type": "movie",
-      "name": "Buzz Astral",
-      "posterShape": "poster",
-      "description": "📺 PL: Disney Plus, Apple TV Store, Player\n\nAnimowany film przygodowy science-fiction przedstawiający początki Buzza Astrala, bohatera, który zainspirował powstanie sławnej figurki. \"Buzz Astral\" śledzi losy legendarnego strażnika kosmosu, który wraz z komandor i załogą trafia na wrogą planetę odległą 4,2 mln lat świetlnych od Ziemi. Buzz próbuje odnaleźć drogę powrotną w przestrzeni i czasie, a towar",
-      "poster": "https://image.tmdb.org/t/p/w500/vWo7Z3zNOANQujHTrAGATmi60LQ.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/hwUxHPkuUleJeoick4uZsrKDXxF.jpg",
-      "releaseInfo": "2022",
-      "imdbRating": "6.1",
-      "genres": [
-        "Animacja",
-        "Sci-Fi",
-        "Familijny",
-        "Przygodowy"
-      ]
-    },
-    {
-      "id": "tt4900148",
-      "type": "movie",
-      "name": "Elio",
-      "posterShape": "poster",
-      "description": "📺 PL: Disney Plus, Apple TV Store, Player\n\nElio, słabszy zawodnik z bujną wyobraźnią, zostaje nieumyślnie przesłany do Komuny, międzyplanetarnej organizacji zrzeszającej przedstawicieli z odległych galaktyk. Elio, błędnie zidentyfikowany jako ambasador Ziemi w reszcie wszechświata i całkowicie nieprzygotowany na tego rodzaju presję, musi nawiązać nowe więzi z ekscentrycznymi obcymi formami życia, prz",
-      "poster": "https://image.tmdb.org/t/p/w500/wV8V92x1Tp1FDSMAHjRC6RGFiSn.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/ukPu5xYOBAnh5H46uK4aQOirW2b.jpg",
-      "releaseInfo": "2025",
-      "imdbRating": "6.6",
-      "genres": [
-        "Animacja",
-        "Przygodowy",
-        "Sci-Fi",
-        "Familijny",
-        "Komedia"
-      ]
-    },
-    {
-      "id": "tt0133240",
-      "type": "movie",
-      "name": "Planeta skarbów",
-      "posterShape": "poster",
-      "description": "📺 PL: Disney Plus, Player, Amazon Video\n\nW ręce 15-letniego Jima Hawkinsa wpada przypadkowo mapa wskazująca miejsce ukrycia legendarnego skarbu. Rozpoczynają się wielkie poszukiwania. Jim, jako chłopiec okrętowy, wyrusza w fantastyczną, międzygalaktyczną podróż na pokładzie kosmicznego galeonu, gdzie zaprzyjaźnia się z pokładowym kucharzem - cyborgiem (pół-człowiekiem, pół-maszyną) Johnem Silverem.",
-      "poster": "https://image.tmdb.org/t/p/w500/3JVR9A6NFF4mpnR22mgfRSwgM3b.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/f2opsSUSiMdEp6AiY2sbC8QPd8S.jpg",
-      "releaseInfo": "2002",
-      "imdbRating": "7.2",
-      "genres": [
-        "Sci-Fi",
-        "Przygodowy",
-        "Animacja",
-        "Familijny",
-        "Fantasy"
-      ]
-    },
-    {
-      "id": "tt6166392",
-      "type": "movie",
-      "name": "Wonka",
-      "posterShape": "poster",
-      "description": "📺 PL: Apple TV Store, YouTube, Amazon Video\n\nFilm opowiada o tym, jak największy na świecie wynalazca, magik i producent czekolady w nieprawdopodobny sposób stał się ukochanym Willy Wonką, którego znamy dzisiaj. To niezaprzeczalnie żywiołowe i pomysłowe wielkoekranowe widowisko z Timothée Chalametem w roli tytułowej pokazuje widzom młodego Willy'ego Wonkę, pełnego pomysłów i zdeterminowanego, by zmieni",
-      "poster": "https://image.tmdb.org/t/p/w500/zSZaIThxwoums2KPE6V6s94BAWj.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/uIk2g2bRkNwNywKZIhC5oIU94Kh.jpg",
-      "releaseInfo": "2023",
-      "imdbRating": "6.9",
-      "genres": [
-        "Komedia",
-        "Familijny",
-        "Fantasy"
-      ]
-    },
-    {
-      "id": "tt8097030",
-      "type": "movie",
-      "name": "To nie wypanda",
-      "posterShape": "poster",
-      "description": "📺 PL: Disney Plus, Apple TV Store, Player\n\nBohaterką filmu jest Mei Lee, pewna siebie, choć trochę niezgrabna 13-latka, która przestaje być posłuszną córeczką mamusi i wkracza w burzliwy okres dorastania. Jej nadopiekuńcza matka, Ming, stara się nie odstępować córki – co Mei Lee nie jest na rękę. Zmienia się ciało nastolatki, jej zainteresowania i towarzystwo, ale jakby tych zmian było mało – kiedy d",
-      "poster": "https://image.tmdb.org/t/p/w500/6Lb6gYg2a6Diz5c9MX5PnOaOMLR.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/fOy2Jurz9k6RnJnMUMRDAgBwru2.jpg",
-      "releaseInfo": "2022",
-      "imdbRating": "6.9",
-      "genres": [
-        "Animacja",
-        "Familijny",
-        "Komedia",
-        "Fantasy"
-      ]
-    },
-    {
-      "id": "tt0983193",
-      "type": "movie",
-      "name": "Przygody Tintina",
-      "posterShape": "poster",
-      "description": "📺 PL: Polsat Box Go, Apple TV Store, Amazon Video\n\nFilm zrealizowany na podstawie klasycznego komiksu frankońskiego wydrukowanego w ponad 200 milionów egzemplarzy, tłumaczonego na 50 języków. Nic nie jest w stanie powstrzymać śmiałego reportera śledczego TINTINA, młodego bohatera ponadczasowego komiksu, przed rozwiązaniem tajemnic świata. W pierwszym z trzech planowanych filmów ten nieustraszony reporter, je",
-      "poster": "https://image.tmdb.org/t/p/w500/aZkEQFFPhsZqGjzoLZvmH22IyW8.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/6mqgl2szMLRYj4lhlXOjju5Tpeo.jpg",
-      "releaseInfo": "2011",
-      "imdbRating": "7.3",
-      "genres": [
-        "Przygodowy",
-        "Animacja",
-        "Tajemnica"
-      ]
-    },
-    {
-      "id": "tt2543472",
-      "type": "movie",
-      "name": "Cudowny chłopak",
-      "posterShape": "poster",
-      "description": "📺 PL: Amazon Prime Video, CDA Premium, Player\n\nDla 10-letniego Auggiego nie ma niczego bardziej niezwykłego niż \"zwykły dzień w szkole\". Urodzony z licznymi deformacjami twarzy, dotąd uczył się w domu pod okiem mamy. Teraz jednak, zaczynając 5 klasę w normalnej szkole, ma nadzieję, że koledzy potraktują go jak zwyczajnego chłopca. Jego wygląd sprawia, że staje się szkolną sensacją, a dla wielu wręcz \"dzi",
-      "poster": "https://image.tmdb.org/t/p/w500/1O0u7eHpylSA3Yqp0wXAFS74O1e.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/b7xQ5fuyVO4c24igizCfPgF6n7q.jpg",
-      "releaseInfo": "2017",
-      "imdbRating": "7.9",
-      "genres": [
-        "Familijny",
-        "Dramat"
-      ]
-    },
-    {
-      "id": "tt0129167",
-      "type": "movie",
-      "name": "Stalowy gigant",
-      "posterShape": "poster",
-      "description": "📺 PL: Apple TV Store, YouTube, Player\n\nJest 1957 rok. Trwa zimna wojna. W małym miasteczku rybak opowiada o potężnym człowieku całym ze stali, który mieszka w morzu. Nikt poza pewnym chłopcem nie wierzy w bajania staruszka. I to jemu właśnie udaje się odnaleźć szesnastometrowego robota. Stalowy Gigant żywi się żelazem, jest łagodny i naiwny jak dziecko.",
-      "poster": "https://image.tmdb.org/t/p/w500/95QUGuG8XOiSRsG2gw4nTZj4jZC.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/gZ78dyRH9hXeH94ASjuvD9Vw4b5.jpg",
-      "releaseInfo": "1999",
-      "imdbRating": "8.1",
-      "genres": [
-        "Animacja",
-        "Dramat",
-        "Familijny",
-        "Sci-Fi",
-        "Przygodowy"
-      ]
-    },
-    {
-      "id": "tt3470600",
-      "type": "movie",
-      "name": "Sing",
-      "posterShape": "poster",
-      "description": "📺 PL: Netflix, Amazon Prime Video, SkyShowtime\n\nW świecie zamieszkanym przez zwierzęta teatr prowadzony przez koalę Bustera Moona popada w tarapaty. Kochając teatr, zrobi on jednak wszystko, by go ocalić. Ostatnią szansą na przetrwanie jest wielki konkurs, który pomoże odnaleźć najpiękniejszy głos świata. Głos, który ocali teatr. Do konkursu staną: nucąca cicho jak mysz pod miotłą Mysz, nieśmiała Słonica,",
-      "poster": "https://image.tmdb.org/t/p/w500/iCHOf96dI6ma6E7mpTgi0sc27xc.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/z9ft5HYHzWcasR6SGcgeluxTznB.jpg",
-      "releaseInfo": "2016",
-      "imdbRating": "7.1",
-      "genres": [
-        "Animacja",
-        "Komedia",
-        "Familijny",
-        "Muzyczny"
-      ]
-    },
-    {
-      "id": "tt6467266",
-      "type": "movie",
-      "name": "Sing 2",
-      "posterShape": "poster",
-      "description": "📺 PL: Netflix, Amazon Prime Video, SkyShowtime\n\nLegenda rocka, stary lew Clay, zaszył się w samotni. Grupa rozśpiewanych zwierzaków pragnie, by wrócił na scenę. Liczą, że we współpracy z Clayem zapracują na sukces nowego widowiska muzycznego, które zostanie wystawione na deskach teatru Crystal.",
-      "poster": "https://image.tmdb.org/t/p/w500/gbk4OB2AnlaYbXDzdbOzlpDs39M.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/ztiFxuG0gC6wQ8y7JZFYbCQyN4Y.jpg",
-      "releaseInfo": "2021",
-      "imdbRating": "7.3",
-      "genres": [
-        "Animacja",
-        "Komedia",
-        "Familijny",
-        "Muzyczny"
-      ]
-    },
-    {
-      "id": "tt0448694",
-      "type": "movie",
-      "name": "Kot w butach",
-      "posterShape": "poster",
-      "description": "📺 PL: Netflix, SkyShowtime, HBO Max\n\nPrzygody uwielbianego przez wszystkich kota… przyjaciela Shreka… Kot w Butach, który jako mistrz fechtunku organizuje napad, którego celem jest kradzież mitycznej gęsi znoszącej złote jaja. Główną rywalką Kota będzie Kitty Kociłapka. Zanim jednak Kot w Butach poznał zielonego ogra, był już znanym w okolicy zawadiaką. Znakomita rozrywka dla widzów w każdym wi",
-      "poster": "https://image.tmdb.org/t/p/w500/bAhcjn8JukfJ56OYdvds2d5EgEU.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/c5MCkebYhFuhmi32x760HfcvLIO.jpg",
-      "releaseInfo": "2011",
-      "imdbRating": "6.6",
-      "genres": [
-        "Akcja",
-        "Przygodowy",
-        "Animacja",
-        "Komedia",
-        "Familijny"
-      ]
-    },
-    {
-      "id": "tt1911658",
-      "type": "movie",
-      "name": "Pingwiny z Madagaskaru",
-      "posterShape": "poster",
-      "description": "📺 PL: SkyShowtime, Apple TV Store, YouTube\n\nAntarktyda. Skipper, Kowalski i Rico są pingwinami. Niespodziewanie im oczom ukazuje się jajko, z którego wykluwa się nowy, mały ptak-nielot, Szeregowy. Mija 10 lat, a światu zagraża niejaki dr Oktawiusz Mackiewicz przybierający postać ośmiornicy Dave'a. Nieloty wraz z pomocą zespołu Północny Wiatr łączą siły i postanawiają powstrzymać złowrogiego doktora. J",
-      "poster": "https://image.tmdb.org/t/p/w500/4q1xxLMY6IjTLVo1B4vL00wSyzz.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/msnknPOg9dx86b0YozXOFP8PgBI.jpg",
-      "releaseInfo": "2014",
-      "imdbRating": "6.7",
-      "genres": [
-        "Familijny",
-        "Animacja",
-        "Przygodowy",
-        "Komedia"
-      ]
-    },
-    {
-      "id": "tt0351283",
-      "type": "movie",
-      "name": "Madagaskar",
-      "posterShape": "poster",
-      "description": "📺 PL: Amazon Prime Video, SkyShowtime, Sky Showtime Amazon Channel\n\nFilm opowiada o paczce zgranych przyjaciół: lwie - Alexie, zebrze - Marty'm, hipopotamicy - Glorii i żyrafie - Melmanie. Ich przygody rozpoczynają się za sprawą Marty'ego, który postanawia wydostać się z ogrodu i odnaleźć ową mityczną dla niego \"Dzicz\". Sam uciekając z ogrodu pociąga za sobą przyjaciół, którzy chcąc go ratować, wpadają razem w niezłe tarapat",
-      "poster": "https://image.tmdb.org/t/p/w500/tl6xuTAug5YCZwtfj37MYWYv7a5.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/tPaurpIUskVji5vwV0dhy9pq4Vs.jpg",
-      "releaseInfo": "2005",
-      "imdbRating": "7.0",
-      "genres": [
-        "Przygodowy",
-        "Animacja",
-        "Komedia",
-        "Familijny"
-      ]
-    },
-    {
-      "id": "tt0479952",
-      "type": "movie",
-      "name": "Madagaskar 2",
-      "posterShape": "poster",
-      "description": "📺 PL: SkyShowtime, Sky Showtime Amazon Channel, Apple TV Store\n\nLew Alex, Zebra Marty, Żyrafa Melman, Hipopotamica Gloria, Król Julian, Maurice, Pingwiny i Szympansy wyrzucone na odległy brzeg Madagaskaru snują nowy szalony plan. W obliczu niesprzyjających okoliczności losu, mieszkańcy Manhattanu uknuli plan tak szalony, że może okazać się całkiem skuteczny. Z wojskową precyzją Pingwiny dokonały naprawy starego rozbitego",
-      "poster": "https://image.tmdb.org/t/p/w500/96OmRldC6WpojppqYmuQRgbDPZF.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/3yXLkSTrVhG66MIAr3X6C4gjccw.jpg",
-      "releaseInfo": "2008",
-      "imdbRating": "6.7",
-      "genres": [
-        "Przygodowy",
-        "Animacja",
-        "Komedia",
-        "Familijny"
-      ]
-    },
-    {
-      "id": "tt1277953",
-      "type": "movie",
-      "name": "Madagaskar 3",
-      "posterShape": "poster",
-      "description": "📺 PL: Amazon Prime Video, SkyShowtime, Sky Showtime Amazon Channel\n\nUwielbiane przez cale rodziny zwierzaki powrócą z nowymi przygodami. „Madagaskar 2” bił w 2009 roku w Polsce rekordy popularności (ponad 700 tys sprzedanych biletów w ciągu pierwszych 4 dni, a łącznie 2 240 000 widzów). W trzeciej części lew Alex i jego przyjaciele wciąż próbują wrócić do Nowego Jorku. Tym razem sprawy komplikują się, gdyż do przebycia jest",
-      "poster": "https://image.tmdb.org/t/p/w500/6KEQVYsxtx9YfZ3UzQM4T26Vbn5.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/uDR9UjSuykTL8g3N3bh3siZ4n3C.jpg",
-      "releaseInfo": "2012",
-      "imdbRating": "6.8",
-      "genres": [
-        "Animacja",
-        "Familijny",
-        "Komedia",
-        "Przygodowy"
-      ]
-    },
-    {
-      "id": "tt5220122",
-      "type": "movie",
-      "name": "Hotel Transylwania 3",
-      "posterShape": "poster",
-      "description": "📺 PL: Polsat Box Go, Apple TV Store, YouTube\n\nTym razem Paka Draka wybierze się na ekskluzywne wakacje. Będą podróżować luksusowym potwornym statkiem. W końcu od codziennej pracy w Hotelu Transylwania trzeba kiedyś odpocząć. Czas na spokojne żeglowanie i korzystanie ze wszystkich dobrodziejstw statku - od upiornych zawodów w siatkówkę przez egzotyczne wycieczki aż po relaksujące opalanie pod światłem ks",
-      "poster": "https://image.tmdb.org/t/p/w500/jttJYYQ8K7O74eW6AnuAyX1vflm.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/gvUYIHWzq7r3KuzAaKvly2h0SjM.jpg",
-      "releaseInfo": "2018",
-      "imdbRating": "6.3",
-      "genres": [
-        "Animacja",
-        "Komedia",
-        "Familijny",
-        "Fantasy"
-      ]
-    },
-    {
-      "id": "tt9848626",
-      "type": "movie",
-      "name": "Hotel Transylwania 4",
-      "posterShape": "poster",
-      "description": "📺 PL: Amazon Prime Video, Polsat Box Go, Apple TV Store\n\nOto przed Drackiem nowe zadanie. Kiedy tajemniczy wynalazek Van Helsinga - \"Monstryfikator\" nie działa poprawnie - Drac i jego przyjaciele zostają przemienieni w ludzi, a Johnny staje się potworem! W nowych, niedopasowanych ciałach: Drac jest pozbawiony swoich mocy, a żywiołowy Johnny kocha życie jako potwór. Zanim przemiany staną się trwałe i zanim doprowad",
-      "poster": "https://image.tmdb.org/t/p/w500/bIFJtPcTQ4ZcJwVEeoqJ4qYKk6p.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/7QabKu8tizoqy8qCZJXljdSpP4A.jpg",
-      "releaseInfo": "2022",
-      "imdbRating": "6.0",
-      "genres": [
-        "Animacja",
-        "Komedia",
-        "Familijny",
-        "Przygodowy",
-        "Fantasy"
-      ]
-    },
-    {
-      "id": "tt0481499",
-      "type": "movie",
-      "name": "Krudowie",
-      "posterShape": "poster",
-      "description": "📺 PL: Amazon Prime Video, SkyShowtime, Sky Showtime Amazon Channel\n\nW poszukiwaniu nowego domu staromodny jaskiniowiec musi przeprowadzić rodzinę przez prehistoryczne ziemie. Olbrzymich rozmiarów flora i fauna są sporym wyzwaniem, jednak prawdziwe komplikacje pojawią się w chwili, kiedy do rodziny dołączy jaskiniowiec zatrważająco nowoczesny. Jego poszukiwanie \"lepszego jutra\" zupełnie nie pasuje do poglądów naszego hołdując",
-      "poster": "https://image.tmdb.org/t/p/w500/jsaiJvYcww0x2sVFJql30TurlKL.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/wFN8llYh215M8i2fqWAcPV8CSyL.jpg",
-      "releaseInfo": "2013",
-      "imdbRating": "7.1",
-      "genres": [
-        "Animacja",
-        "Przygodowy",
-        "Familijny",
-        "Komedia"
-      ]
-    },
-    {
-      "id": "tt2850386",
-      "type": "movie",
-      "name": "Krudowie 2: Nowa era",
-      "posterShape": "poster",
-      "description": "📺 PL: Amazon Prime Video, SkyShowtime, Sky Showtime Amazon Channel\n\nPierwsza prehistoryczna rodzina jest gotowa na kolejną niezapomnianą przygodę! Krudowie przeżyli bestie z kłami, klęski żywiołowe, a nawet młodą miłość, jednak teraz muszą stawić czoła jeszcze większemu wyzwaniu: kolejnej rodzinie! W poszukiwaniu nowego domu Krudowie odkrywają otoczony murami raj stworzony przez rodzinę Bettermanów (z naciskiem na \"better\").",
-      "poster": "https://image.tmdb.org/t/p/w500/rbp1xIeKQGbocG5JR567sIDBAux.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/ytTQoYkdpsgtfDWrNFCei8Mfbxu.jpg",
-      "releaseInfo": "2020",
-      "imdbRating": "6.9",
-      "genres": [
-        "Animacja",
-        "Familijny",
-        "Przygodowy",
-        "Fantasy",
-        "Komedia"
-      ]
-    },
-    {
-      "id": "tt1436562",
-      "type": "movie",
-      "name": "Rio",
-      "posterShape": "poster",
-      "description": "📺 PL: Amazon Prime Video, Disney Plus, Apple TV Store\n\nPoczuj rytm...usłysz brzmienie... i uwolnij swojego ducha! Twórcy \"Epoki lodowcowej\" przedstawiają odlotową, animowaną komedię dla całej rodziny.  Blu to egzotyczny ptak, który wierzy, że jest ostatnim przedstawicielem swojego gatunku. Jednak kiedy jego właścicielka dowiaduje się o Jewel, samiczce tego samego gatunku, oboje wyruszają na spotkanie przygody ży",
-      "poster": "https://image.tmdb.org/t/p/w500/4nJxhUknKV8Gqdhov8pU1YWDYfb.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/yoyLhm534GHsWvx5cNBDhfZdTG7.jpg",
-      "releaseInfo": "2011",
-      "imdbRating": "6.9",
-      "genres": [
-        "Animacja",
-        "Przygodowy",
-        "Komedia",
-        "Familijny"
-      ]
-    },
-    {
-      "id": "tt0111070",
-      "type": "movie",
-      "name": "Śnięty Mikołaj",
-      "posterShape": "poster",
-      "description": "📺 PL: Disney Plus, Apple TV Store, YouTube\n\n35-letni, rozwiedziony businessman Scott Calvin (Tim Allen) spędza Wigilię wraz z synem Charliem. W nocy budzi ich niezwykły łoskot - to Święty Mikołaj spadł z dachu. Scott zmuszony jest go zastąpić. Nakłada jego magiczny, czerwony płaszcz i... przyjmuje na siebie wszystkie związane z tym obowiązki - gwałtownie tyje, na twarzy pojawia mu się śnieżno-biała br",
-      "poster": "https://image.tmdb.org/t/p/w500/mdCU7UI5gxtCWLAl1oomMJp9jJw.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/p89QeYRc2u0rX0eKKU4TLJStwHO.jpg",
-      "releaseInfo": "1994",
-      "imdbRating": "6.6",
-      "genres": [
-        "Fantasy",
-        "Dramat",
-        "Komedia",
-        "Familijny"
-      ]
-    },
-    {
-      "id": "tt1430607",
-      "type": "movie",
-      "name": "Artur ratuje Gwiazdkę",
-      "posterShape": "poster",
-      "description": "📺 PL: Polsat Box Go, Apple TV Store, Amazon Video\n\nKiedy dostawa prezentu do jednego z sześciuset milionów dzieci nie dochodzi do skutku, Mikołaj i jego uzdolniony syn Steve uznają to za \"dopuszczalny margines błędu\". Jednak Arthur Christmas, nieprzystosowany najmłodszy syn Mikołaja, nie może tego znieść. Rozpoczyna szaleńczą misję i wyrusza, aby dostarczyć ostatni prezent na dwie godziny przed świątecznym p",
-      "poster": "https://image.tmdb.org/t/p/w500/5vmkqmTc2vj1DDrGrxEeB5GWKGc.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/hwtYE4Gs0IsBnrJ0nTZItOXlz19.jpg",
-      "releaseInfo": "2011",
-      "imdbRating": "7.1",
-      "genres": [
-        "Dramat",
         "Animacja",
         "Familijny",
         "Komedia"
@@ -1236,7 +889,7 @@
       "type": "movie",
       "name": "To wspaniałe życie",
       "posterShape": "poster",
-      "description": "📺 PL: Apple TV Store, YouTube, Amazon Video\n\nGeorge Bailey (James Stewart) wraz ze swoim wujem (Thomas Mitchell) kieruje budowlaną kasą oszczędności w małym miasteczku. Niemal całkowicie poświęca się pracy, pomagając potrzebującym w uzyskaniu własnego mieszkania. Niestety, tuż przed Bożym Narodzeniem wuj gubi osiem tysięcy dolarów, co może doprowadzić do zamknięcia kasy. Bailey załamuje się nerwowo i p",
+      "description": "🎙️ PL audio prawdopodobne · 📺 Apple TV Store, YouTube, Amazon Video\n\nGeorge Bailey (James Stewart) wraz ze swoim wujem (Thomas Mitchell) kieruje budowlaną kasą oszczędności w małym miasteczku. Niemal całkowicie poświęca się pracy, pomagając potrzebującym w uzyskaniu własnego mieszkania. Niestety, tuż przed B",
       "poster": "https://image.tmdb.org/t/p/w500/5CkXMVRyqlyL1DsUz1CPH4hmFGK.jpg",
       "background": "https://image.tmdb.org/t/p/w1280/ch3lDc4xQ9MpsNEpnRhvR8PIxxK.jpg",
       "releaseInfo": "1946",
@@ -1248,93 +901,11 @@
       ]
     },
     {
-      "id": "tt0039628",
-      "type": "movie",
-      "name": "Cud na 34 ulicy",
-      "posterShape": "poster",
-      "description": "📺 PL: Disney Plus, CDA Premium, Apple TV Store\n\nSieć sklepów Macy'ego organizuje coroczną przedświąteczną paradę. Z powodu niedyspozycji zatrudnionego Św. Mikołaja, zaangażowany zostaje sympatyczny staruszek, Kris Kringle, który utrzymuje, że jest prawdziwym Świętym Mikołajem. Doris Walker, odpowiedzialna za marketing i promocję nowojorskiego sklepu Macy'ego, wychowuje córkę, Susan, w przekonaniu, że wszy",
-      "poster": "https://image.tmdb.org/t/p/w500/vehuIm3y6BeMI7mYjxzaA1H8M0k.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/rSnMQ82mFlpBLRt2UvohO6sgemd.jpg",
-      "releaseInfo": "1947",
-      "imdbRating": "7.9",
-      "genres": [
-        "Komedia",
-        "Dramat",
-        "Familijny"
-      ]
-    },
-    {
-      "id": "tt1067106",
-      "type": "movie",
-      "name": "Opowieść wigilijna",
-      "posterShape": "poster",
-      "description": "📺 PL: Disney Plus, Apple TV Store, Player\n\nAnimowana adaptacja klasycznej powieści Charlesa Dickensa o człowieku wziętym przez tajemnicze świąteczne istoty w specyficzną, wewnętrzną podróż. Duchy pokazują Scroogeowi jakim był kiedyś człowiekiem, jakim jest teraz i co się z nim stanie jeśli dalej będzie postępował tak, jak do tej pory.",
-      "poster": "https://image.tmdb.org/t/p/w500/zSzjFCvbCtImjk8llyI7rTpQtGJ.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/uocpNfrP0Vvnf2UxykXuIR1HNUd.jpg",
-      "releaseInfo": "2009",
-      "imdbRating": "6.8",
-      "genres": [
-        "Animacja",
-        "Familijny",
-        "Fantasy",
-        "Dramat"
-      ]
-    },
-    {
-      "id": "tt0104940",
-      "type": "movie",
-      "name": "Opowieść wigilijna Muppetów",
-      "posterShape": "poster",
-      "description": "📺 PL: Disney Plus, Amazon Video, Rakuten TV\n\nSkąpiec Ebenezer Scrooge nienawidzi Świąt Bożego Narodzenia. W noc wigilijną odwiedzają go trzy duchy: przeszłości, teraźniejszości i przyszłości.",
-      "poster": "https://image.tmdb.org/t/p/w500/ssrV29QSVVJuemBHho0Qx7pFYak.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/vB72692xGSputU8Dv4pvZNrdUf5.jpg",
-      "releaseInfo": "1992",
-      "imdbRating": "7.8",
-      "genres": [
-        "Muzyczny",
-        "Komedia",
-        "Familijny",
-        "Fantasy",
-        "Dramat"
-      ]
-    },
-    {
-      "id": "tt0110527",
-      "type": "movie",
-      "name": "Cud na 34. ulicy",
-      "posterShape": "poster",
-      "description": "📺 PL: Amazon Prime Video, Disney Plus, Amazon Video\n\nNowy Jork, Wigilia Bożego Narodzenia. Dorey Walker (Elizabeth Perkins) jest kierowniczką luksusowego sklepu z odzieżą i galanterią, zagrożonego przejęciem przez inną sieć. Kris Kringle (Richard Attenborough), zaangażowany w sklepie w charakterze Świętego Mikołaja, przyczynia się do podwojenia obrotów dzięki niekonwencjonalnym pomysłom. Mężczyzna utrzymuje, ż",
-      "poster": "https://image.tmdb.org/t/p/w500/l2xKK3BIS1N3U2PYApm8ohO1uK0.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/oU0lGpUukjNOgZeuIqueNM3QiBE.jpg",
-      "releaseInfo": "1994",
-      "imdbRating": "6.7",
-      "genres": [
-        "Fantasy",
-        "Dramat",
-        "Familijny"
-      ]
-    },
-    {
-      "id": "tt0085334",
-      "type": "movie",
-      "name": "Prezent pod choinkę",
-      "posterShape": "poster",
-      "description": "📺 PL: Apple TV Store, Amazon Video, CHILI\n\nRalphie Parker to młody chłopiec, dorastający w latach czterdziestych, którego wielkim marzeniem jest otrzymanie na gwiazdkę karabinka marki Red Rider. Dokłada wszelkich starań, aby zaskarbić sobie sympatię starszych i zasłużyć na prezent. Jednak wciąż spotyka się ze zdecydowanym sprzeciwem ze strony rodziców, nauczyciela, a nawet samego dobrodusznego Święte",
-      "poster": "https://image.tmdb.org/t/p/w500/34nSHYqmb7222tiqiuKqKJmZiQa.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/feCcRTZNGUop3LnWBLTToYhd03S.jpg",
-      "releaseInfo": "1983",
-      "imdbRating": "7.9",
-      "genres": [
-        "Komedia",
-        "Familijny"
-      ]
-    },
-    {
       "id": "tt2948372",
       "type": "movie",
       "name": "Co w duszy gra",
       "posterShape": "poster",
-      "description": "📺 PL: Disney Plus, Apple TV Store, Amazon Video\n\nJoe Gardner, nauczyciel muzyki w szkole, dostaje życiową szansę, aby zagrać w najlepszym jazzowym klubie w mieście. Ale jeden nieostrożny krok sprawia, że prosto z nowojorskiej ulicy dostaje się w Przedświaty - niezwykłe miejsce, gdzie nowe dusze, zanim zejdą na Ziemię, otrzymują osobowość, dziwactwa i pasje. Zdeterminowany, żeby odzyskać swoje życie, Joe za",
+      "description": "🎙️ PL audio prawdopodobne · 📺 Disney Plus, Apple TV Store, Amazon Video\n\nJoe Gardner, nauczyciel muzyki w szkole, dostaje życiową szansę, aby zagrać w najlepszym jazzowym klubie w mieście. Ale jeden nieostrożny krok sprawia, że prosto z nowojorskiej ulicy dostaje się w Przedświaty - niezwykłe miejsce, gdzie nowe",
       "poster": "https://image.tmdb.org/t/p/w500/Kam8jZe2hMd2IJ1JWvzxpgpI97.jpg",
       "background": "https://image.tmdb.org/t/p/w1280/rQaHA74pevnGsxcKGaoZVGWe9TC.jpg",
       "releaseInfo": "2020",
@@ -1348,252 +919,173 @@
       ]
     },
     {
-      "id": "tt0107688",
+      "id": "tt1979376",
       "type": "movie",
-      "name": "Miasteczko Halloween",
+      "name": "Toy Story 4",
       "posterShape": "poster",
-      "description": "📺 PL: Disney Plus, Apple TV Store, Player\n\nWzruszająco-przerażająca opowieść o Jacku Szkieletonie, Dyniowym Królu Halloween, który razem z upiornymi mieszkańcami miasteczka chce przejąć Boże Narodzenie i urządzić je po swojemu.",
-      "poster": "https://image.tmdb.org/t/p/w500/tRuNcKYde78DOGjpbkBZBwWeTYI.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/dSfrsjhqC6lYe7LYDYnzWeXZmEl.jpg",
-      "releaseInfo": "1993",
-      "imdbRating": "7.9",
-      "genres": [
-        "Fantasy",
-        "Animacja",
-        "Familijny"
-      ]
-    },
-    {
-      "id": "tt0317219",
-      "type": "movie",
-      "name": "Auta",
-      "posterShape": "poster",
-      "description": "📺 PL: Disney Plus, Apple TV Store, YouTube\n\nZygzak McQueen jest młodym i ambitnym samochodem wyścigowym, który marzy o olśniewających sukcesach i przygotowuje się do startu w wielkim wyścigu o Mistrzostwo Złotego Tłoka w Kalifornii. Zamiast na trasę wyścigu, trafia jednak do pustynnego miasteczka Chłodnica Górska przy autostradzie 66 i szybko poznaje jego ekscentrycznych mieszkańców. Są wśród nich: Sa",
-      "poster": "https://image.tmdb.org/t/p/w500/xTLUx4xnZSgn0AINCJC6vo3vqld.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/sd4xN5xi8tKRPrJOWwNiZEile7f.jpg",
-      "releaseInfo": "2006",
-      "imdbRating": "7.3",
-      "genres": [
-        "Animacja",
-        "Przygodowy",
-        "Komedia",
-        "Familijny"
-      ]
-    },
-    {
-      "id": "tt0083866",
-      "type": "movie",
-      "name": "E.T.",
-      "posterShape": "poster",
-      "description": "📺 PL: SkyShowtime, Sky Showtime Amazon Channel, Apple TV Store\n\nE.T. to historia wyjątkowej przyjaźni, która rozwija się między Elliottem, samotnym chłopcem żyjącym na jednym z kalifornijskich przedmieść, a mądrym przybyszem z obcej planety, który gubi się na Ziemi. Kiedy Elliott usiłuje pomóc przyjacielowi skontaktować się z jego planetą, obaj muszą unikać naukowców i agentów rządowych za wszelką cenę pragnących wykorzy",
-      "poster": "https://image.tmdb.org/t/p/w500/ihqmwPkVp5z6rwlEfC1eU45rfFH.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/mXLVA0YL6tcXi6SJSuAh9ONXFj5.jpg",
-      "releaseInfo": "1982",
-      "imdbRating": "7.9",
-      "genres": [
-        "Przygodowy",
-        "Sci-Fi",
-        "Familijny"
-      ]
-    },
-    {
-      "id": "tt12869464",
-      "type": "movie",
-      "name": "Skarbek i tajemnica magicznego sreberka",
-      "posterShape": "poster",
-      "description": "📺 PL: Player\n\nFilm opowiada historię 11-letniego Janka, który zamiast na obozie superbohaterów, wakacje spędza u Babci na Górnym Śląsku, gdzie dzięki swojemu Pradziadkowi odkrywa magiczny świat śląskich legend i wierzeń górniczych. Od tej pory, wszystkie drogi prowadzą na Śląsk. Wraz z kolegą Bartkiem przeżywa pełną zwrotów akcji przygodę, starając się odzyskać magiczne s",
-      "poster": "https://image.tmdb.org/t/p/w500/6Z8yo5tSNPWpxpizt1jlYBunY1R.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/eZjpjoSy4DfNg4AKxckuksPcQ7C.jpg",
-      "releaseInfo": "2025",
-      "imdbRating": "8.0",
+      "description": "🎙️ PL audio prawdopodobne · 📺 Disney Plus, Apple TV Store, Player\n\nChudy zawsze znał swoje miejsce na świecie. Jego życie, jak na prawdziwego szeryfa przystało, kręciło się wokół opieki nad Andym, a później Bonni. Gdy pewnego dnia w pokoju Bonni pojawia się nowa zabawka, Sztuciek, nikt nawet nie przypuszcz",
+      "poster": "https://image.tmdb.org/t/p/w500/fT9rBJqGFTgKVCPFS113pBqqMrT.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/q62bpQ67qaXY0u6b2wFEnQYIbPd.jpg",
+      "releaseInfo": "2019",
+      "imdbRating": "7.6",
       "genres": [
         "Familijny",
+        "Komedia",
+        "Animacja",
+        "Przygodowy"
+      ]
+    },
+    {
+      "id": "tt1080016",
+      "type": "movie",
+      "name": "Epoka Lodowcowa 3: Era Dinozaurów",
+      "posterShape": "poster",
+      "description": "🎙️ PL audio prawdopodobne · 📺 Netflix, Disney Plus, Apple TV Store\n\nKontynuacja jednego z największych przebojów kina animowanego ostatnich lat, w której poznamy dalsze przygody leniwca Sida, mamuta Manny’ego, tygrysa szablozębego o imieniu Diego i Scrata – wiewiórki, która przyczyniła się do nadejścia epok",
+      "poster": "https://image.tmdb.org/t/p/w500/unbKvc5P1Xpq3LxkrB2IQzy2Qr2.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/6Ybbh8TrO8bkEfQXDedekLwVDfA.jpg",
+      "releaseInfo": "2009",
+      "imdbRating": "6.9",
+      "genres": [
+        "Animacja",
+        "Komedia",
+        "Familijny",
+        "Przygodowy"
+      ]
+    },
+    {
+      "id": "tt1964418",
+      "type": "movie",
+      "name": "Kraina jutra",
+      "posterShape": "poster",
+      "description": "🎙️ PL audio prawdopodobne · 📺 Disney Plus, Apple TV Store, Player\n\nDwoje bohaterów: uznany w dzieciństwie za geniusza, a obecnie rozczarowany życiem Frank (George Clooney) oraz inteligentna nastolatka przepełniona zamiłowaniem do nauki Casey (Britt Robertson), wyrusza na niebezpieczną misję, której celem j",
+      "poster": "https://image.tmdb.org/t/p/w500/4DWL1PruoL14VJeCJ2gDxUS6bPG.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/udYOmbW1JEZjVd726PWHlmptxPi.jpg",
+      "releaseInfo": "2015",
+      "imdbRating": "6.4",
+      "genres": [
         "Przygodowy",
+        "Familijny",
+        "Tajemnica",
+        "Sci-Fi"
+      ]
+    },
+    {
+      "id": "tt13622970",
+      "type": "movie",
+      "name": "Vaiana 2",
+      "posterShape": "poster",
+      "description": "🎙️ PL audio prawdopodobne · 📺 Disney Plus, Apple TV Store, YouTube\n\nPo otrzymaniu nieoczekiwanego zaproszenia od przodków Moana wyrusza w podróż, która zabierze ją na niebezpieczne wody położone na skraju mórz wysp Pacyfiku. Tam przeżyje przygody, jakich nigdy wcześniej nie doświadczyła.",
+      "poster": "https://image.tmdb.org/t/p/w500/iX5FaZlzqyOfhHZSyb8RZljHS3f.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/vYqt6kb4lcF8wwqsMMaULkP9OEn.jpg",
+      "releaseInfo": "2024",
+      "imdbRating": "6.3",
+      "genres": [
+        "Przygodowy",
+        "Animacja",
+        "Komedia",
+        "Familijny",
         "Fantasy"
       ]
     },
     {
-      "id": "tt0087056",
+      "id": "tt0120762",
       "type": "movie",
-      "name": "Opowieść wigilijna",
+      "name": "Mulan",
       "posterShape": "poster",
-      "description": "📺 PL: Plex, Amazon Video, MovieMe\n\nTelewizyjna adaptacja książki angielskiego pisarza Charlesa Dickensa z 1843 roku. Baśniowa opowieść o chciwym człowieku, który odkrywa prawdziwe znaczenie Świąt Bożego Narodzenia dzięki interwencji z zaświatów. W jaki sposób trzej tajemniczy goście wpłyną na życie nikczemnika? Czy jest ratunek dla złego człowieka? Czy na pogrzebie przysłowiowej \"hieny\" może",
-      "poster": "https://image.tmdb.org/t/p/w500/m3T3iLdE6J5PrqvvP0XNHBvM2bm.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/1WQ4bHXzS7DpGppkS2PcpFvpY7T.jpg",
-      "releaseInfo": "1984",
-      "imdbRating": "7.8",
-      "genres": [
-        "Dramat",
-        "Fantasy",
-        "film TV",
-        "Familijny"
-      ]
-    },
-    {
-      "id": "tt14205554",
-      "type": "movie",
-      "name": "K-popowe łowczynie demonów",
-      "posterShape": "poster",
-      "description": "📺 PL: Netflix\n\nGwiazdy K-popu Rumi, Mira i Zoey w przerwach między koncertami na pełnych stadionach bronią fanów przed nadnaturalnymi zagrożeniami, korzystając ze swoich tajemnych mocy.",
-      "poster": "https://image.tmdb.org/t/p/w500/guBpuzpNWk3U0omEeFk9qqL3hzH.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/w3Bi0wygeFQctn6AqFTwhGNXRwL.jpg",
-      "releaseInfo": "2025",
-      "imdbRating": "7.4",
-      "genres": [
-        "Fantasy",
-        "Muzyczny",
-        "Komedia",
-        "Animacja"
-      ]
-    },
-    {
-      "id": "tt0166813",
-      "type": "movie",
-      "name": "Mustang z Dzikiej Doliny",
-      "posterShape": "poster",
-      "description": "📺 PL: Apple TV Store, YouTube, Amazon Video\n\nSpirit to nieujarzmiony mustang przemierzający prerie Dzikiego Zachodu. Napotykając na swojej drodze po raz pierwszy człowieka, Spirit buntuje się przeciwko zniewoleniu, co nie staje jednak na drodze jego przyjaźni z młodym Indianinem o mężnym sercu i imieniu Mały Strumyk z plemienia Lakota. Niezłomny rumak znajduje również szczęście w postaci pani swego ser",
-      "poster": "https://image.tmdb.org/t/p/w500/4OXL3CZyFf1b4eKtYtoHa3bPUjp.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/b8hPBW0NJmiIVzvQjT3CwIpAdzl.jpg",
-      "releaseInfo": "2002",
-      "imdbRating": "7.2",
-      "genres": [
-        "Przygodowy",
-        "Animacja",
-        "Dramat",
-        "Familijny",
-        "Western"
-      ]
-    },
-    {
-      "id": "tt1192628",
-      "type": "movie",
-      "name": "Rango",
-      "posterShape": "poster",
-      "description": "📺 PL: CDA Premium, Apple TV Store, YouTube\n\nKameleon Rango przechodzi swój trudny okres. Jego głównym zajęciem jest tułaczka po pustyni Mojave. Dochodzi on do pewnego miasteczka opanowanego przez bandytów i kryminalistów. Wkrótce postanawia zostać stróżem prawa w owej mieścinie, aby zwalczać złych, a pomagać dobrym.",
-      "poster": "https://image.tmdb.org/t/p/w500/A5MP1guV8pbruieG0tnpPIbaJtt.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/mOtKQlXdL5J4lwqcSFlkZmgmFeZ.jpg",
-      "releaseInfo": "2011",
-      "imdbRating": "7.3",
+      "description": "🎙️ PL audio prawdopodobne · 📺 Disney Plus, Apple TV Store, YouTube\n\nPełna życia, wesoła Mulan nie bardzo potrafi sprostać wymogom tradycji. Gdy jej chory ojciec dostaje rozkaz wstąpienia do wojska i obrony kraju przed najazdem dzikich Hunów, Mulan decyduje się go zastąpić. Pod osłoną nocy, w męskim przebran",
+      "poster": "https://image.tmdb.org/t/p/w500/jAbexAtB0aSfP5Ay4TpWHARyVnG.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/mUYV0ZdsDEliGaQahcQH1F3grsP.jpg",
+      "releaseInfo": "1998",
+      "imdbRating": "7.7",
       "genres": [
         "Animacja",
-        "Komedia",
-        "Familijny",
-        "Western",
-        "Przygodowy"
-      ]
-    },
-    {
-      "id": "tt0238414",
-      "type": "movie",
-      "name": "Mickey: Bajkowe święta",
-      "posterShape": "poster",
-      "description": "📺 PL: Disney Plus, Amazon Video, Rakuten TV\n\n3 historie których bohaterami są najsłynniejsze dineyowskie postacie. W dzień wigilii trójka siostrzeńców Hyzio, Dyzio i Zyzio życzy sobie by święta trwały cały rok. Jak się później okazuje ich życzenie stało się dla nich klątwą, bowiem cały czas przeżywają ten sam dzień. Dopiero okazanie szacunku dorosłym może sprawić by czas poszedł do przodu. Goofy i jego",
-      "poster": "https://image.tmdb.org/t/p/w500/jHl15NgLPBdUsXgIZzrgBB1QJcc.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/fYVfFDDBTkLYwsRsHhQ1nbpdHDE.jpg",
-      "releaseInfo": "1999",
-      "imdbRating": "7.1",
-      "genres": [
-        "Animacja",
-        "Familijny",
-        "Komedia"
-      ]
-    },
-    {
-      "id": "tt0069104",
-      "type": "movie",
-      "name": "Podróż za jeden uśmiech",
-      "posterShape": "poster",
-      "description": "📺 PL: CANAL+, Premiery Canal+\n\nDwójka chłopców wybiera się pociągiem nad morze. W wyniku zamieszania gubią gdzieś przeznaczone na podróż pieniądze. To ich jednak nie załamuje i rozpoczynają podróż z Krakowa (z Warszawy w książce) nad morze - podróż wszystkimi możliwymi środkami transportu - podróż za jeden uśmiech. Poldek i Duduś, główni bohaterowie podróżują autostopem, poznają przy tym",
-      "poster": "https://image.tmdb.org/t/p/w500/nHjwjlp2DgCINkknPknMAnszcND.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/4ukTKjIBGIa1nhq0PvAQRPxuzZy.jpg",
-      "releaseInfo": "1972",
-      "imdbRating": "7.4",
-      "genres": [
         "Familijny",
         "Przygodowy"
       ]
     },
     {
-      "id": "tt6105098",
+      "id": "tt5109280",
       "type": "movie",
-      "name": "Król Lew",
+      "name": "Raya i ostatni smok",
       "posterShape": "poster",
-      "description": "📺 PL: Disney Plus, Apple TV Store, Player\n\nSimba jest młodym, prawowitym następcą tronu po swoim ojcu – królu Mufasie. Jednak nie wszyscy mieszkańcy królestwa cieszą się z jego narodzin. Następcą Mufasy był bowiem dotąd jego brat – Skaza, który nie zamierza tak łatwo oddać władzy. Knując spisek i posuwając się do zdrady, doprowadza do tragedii, w wyniku której to jemu przypada w udziale tron. Simba z",
-      "poster": "https://image.tmdb.org/t/p/w500/panEA8OJdijhfRjO9wPYISvoG7m.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/1TUg5pO1VZ4B0Q1amk3OlXvlpXV.jpg",
-      "releaseInfo": "2019",
-      "imdbRating": "6.8",
-      "genres": [
-        "Przygodowy",
-        "Dramat",
-        "Familijny",
-        "Animacja"
-      ]
-    },
-    {
-      "id": "tt0116583",
-      "type": "movie",
-      "name": "Dzwonnik z Notre Dame",
-      "posterShape": "poster",
-      "description": "📺 PL: Disney Plus, Apple TV Store, YouTube\n\nNad średniowiecznym Paryżem góruje katedra Notre Dame. Lalkarz Clopin śpiewa piosenkę o losach Quasimodo, tajemniczego dzwonnika z Notre Dame. Quasimodo jest dzieckiem cyganki, która zgineła z ręki okrutnego sędziego, opętanego ideą oczyszczenia miasta z wyrzutków. Kaleka znalazł schronienie w katedrze, ale jego opiekun zabronił mu ją opuszczać. Młody chłopa",
-      "poster": "https://image.tmdb.org/t/p/w500/ovoMoEQG50KtECc0SrJ25C6rdkr.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/k4HIk81b03lLeNo7I0dHxD3VPKD.jpg",
-      "releaseInfo": "1996",
-      "imdbRating": "7.0",
-      "genres": [
-        "Dramat",
-        "Animacja",
-        "Familijny"
-      ]
-    },
-    {
-      "id": "tt14534352",
-      "type": "movie",
-      "name": "1970",
-      "posterShape": "poster",
-      "description": "📺 PL: TVP\n\nPolska, 1970 rok. Kiedy na ulicach wybuchają protesty społeczne z powodu rosnących cen, komunistyczny rząd organizuje sztab kryzysowy. Wkrótce potem policja używa swoich pałek, a następnie broni palnej. Historia buntu z punktu widzenia ciemiężców.",
-      "poster": "https://image.tmdb.org/t/p/w500/pQsA3dWYVLRVNyBnPcuHonyy72d.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/l5AWpBhYrN87ncEKKenznTRWUr6.jpg",
+      "description": "🎙️ PL audio prawdopodobne · 📺 Disney Plus, Player, Amazon Video\n\nNowy film Walt Disney Animation Studios – „Raya i ostatni smok” zabiera nas w podróż do mitycznej Kumandry, krainy, w której kiedyś, dawno, żyli obok siebie ludzie i smoki. Później, gdy światu zaczęła grozić zagłada, smoki poświęciły się dl",
+      "poster": "https://image.tmdb.org/t/p/w500/2tGKWLmGfC7Y1Vy5a4mUgHEfsqj.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/zmX7ObPaRfiCmY6LMalUb1bJDKj.jpg",
       "releaseInfo": "2021",
       "imdbRating": "7.3",
       "genres": [
-        "Dokumentalny",
         "Animacja",
-        "Historyczny"
-      ]
-    },
-    {
-      "id": "tt14855468",
-      "type": "movie",
-      "name": "Tamte święta",
-      "posterShape": "poster",
-      "description": "📺 PL: Netflix\n\nMieszkańcy Wellington-on-Sea przeżywają pamiętne święta, gdy śnieżyca stulecia zakłóca wszystkim plany — także Świętemu Mikołajowi.",
-      "poster": "https://image.tmdb.org/t/p/w500/eUYhAzvIstKIQfGWdsr3wS4kAPM.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/1rpyQcniNIJgsE0wKLOqPk2n7b7.jpg",
-      "releaseInfo": "2024",
-      "imdbRating": "6.8",
-      "genres": [
-        "Animacja",
-        "Komedia",
-        "Familijny",
+        "Akcja",
+        "Przygodowy",
         "Fantasy",
-        "Przygodowy"
+        "Familijny"
       ]
     },
     {
-      "id": "tt2347285",
+      "id": "tt0039628",
       "type": "movie",
-      "name": "Jasełka wszech czasów",
+      "name": "Cud na 34 ulicy",
       "posterShape": "poster",
-      "description": "📺 PL: Netflix, Apple TV Store, YouTube\n\nDzieciaki Herdmanów to niezaprzeczalnie najgorsze dzieciaki w historii świata. Kłamią, kradną, oszukują, znęcają się i terroryzują swoją małą społeczność. Ale w te Święta Bożego Narodzenia przejmują kontrolę nad lokalnym przedstawieniem kościelnym - i mogą nieświadomie nauczyć zszokowane małe miasteczko prawdziwego znaczenia Bożego Narodzenia.",
-      "poster": "https://image.tmdb.org/t/p/w500/clwSMEyLKwgpE4LRJTRhhIC79Rk.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/1AIwhOIMktmgesIqNcwUsQWYLl5.jpg",
-      "releaseInfo": "2024",
-      "imdbRating": "6.8",
+      "description": "🎙️ PL audio prawdopodobne · 📺 Disney Plus, CDA Premium, Apple TV Store\n\nSieć sklepów Macy'ego organizuje coroczną przedświąteczną paradę. Z powodu niedyspozycji zatrudnionego Św. Mikołaja, zaangażowany zostaje sympatyczny staruszek, Kris Kringle, który utrzymuje, że jest prawdziwym Świętym Mikołajem. Doris Walk",
+      "poster": "https://image.tmdb.org/t/p/w500/vehuIm3y6BeMI7mYjxzaA1H8M0k.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/rSnMQ82mFlpBLRt2UvohO6sgemd.jpg",
+      "releaseInfo": "1947",
+      "imdbRating": "7.9",
       "genres": [
         "Komedia",
         "Dramat",
         "Familijny"
+      ]
+    },
+    {
+      "id": "tt0351283",
+      "type": "movie",
+      "name": "Madagaskar",
+      "posterShape": "poster",
+      "description": "🎙️ PL audio prawdopodobne · 📺 Amazon Prime Video, SkyShowtime, Sky Showtime Amazon Channel\n\nFilm opowiada o paczce zgranych przyjaciół: lwie - Alexie, zebrze - Marty'm, hipopotamicy - Glorii i żyrafie - Melmanie. Ich przygody rozpoczynają się za sprawą Marty'ego, który postanawia wydostać się z ogrodu i odnaleźć ową mityczną dla n",
+      "poster": "https://image.tmdb.org/t/p/w500/tl6xuTAug5YCZwtfj37MYWYv7a5.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/tPaurpIUskVji5vwV0dhy9pq4Vs.jpg",
+      "releaseInfo": "2005",
+      "imdbRating": "7.0",
+      "genres": [
+        "Przygodowy",
+        "Animacja",
+        "Komedia",
+        "Familijny"
+      ]
+    },
+    {
+      "id": "tt2953050",
+      "type": "movie",
+      "name": "Nasze magiczne Encanto",
+      "posterShape": "poster",
+      "description": "🎙️ PL audio prawdopodobne · 📺 Disney Plus, Apple TV Store, Player\n\n„Nasze magiczne Encanto” opowiada historię niezwykłej rodziny Madrigal. Ich pełen magii dom znajduje się w tętniącym życiem mieście - w cudownym i urokliwym miejscu zwanym Encanto, ukrytym w górach Kolumbii. Magia Encanto sprawiła, że każde",
+      "poster": "https://image.tmdb.org/t/p/w500/7W47YfXkbwFrctZa8K68sgjHyjU.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/3G1Q5xF40HkUBJXxt2DQgQzKTp5.jpg",
+      "releaseInfo": "2021",
+      "imdbRating": "7.2",
+      "genres": [
+        "Animacja",
+        "Komedia",
+        "Familijny",
+        "Fantasy"
+      ]
+    },
+    {
+      "id": "tt1067106",
+      "type": "movie",
+      "name": "Opowieść wigilijna",
+      "posterShape": "poster",
+      "description": "🎙️ PL audio prawdopodobne · 📺 Disney Plus, Apple TV Store, Player\n\nAnimowana adaptacja klasycznej powieści Charlesa Dickensa o człowieku wziętym przez tajemnicze świąteczne istoty w specyficzną, wewnętrzną podróż. Duchy pokazują Scroogeowi jakim był kiedyś człowiekiem, jakim jest teraz i co się z nim stani",
+      "poster": "https://image.tmdb.org/t/p/w500/zSzjFCvbCtImjk8llyI7rTpQtGJ.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/uocpNfrP0Vvnf2UxykXuIR1HNUd.jpg",
+      "releaseInfo": "2009",
+      "imdbRating": "6.8",
+      "genres": [
+        "Animacja",
+        "Familijny",
+        "Fantasy",
+        "Dramat"
       ]
     },
     {
@@ -1601,7 +1093,7 @@
       "type": "movie",
       "name": "Charlie i fabryka czekolady",
       "posterShape": "poster",
-      "description": "📺 PL: Apple TV Store, YouTube, Player\n\nWiększość kolacji w domu Bucketów to cienki kapuśniak, którym mały Charlie z radością dzieli się ze swoją matką, ojcem i wszystkimi dziadkami. Ich dom jest mały, pochylony i niezbyt ładny, lecz z całą pewnością nie brakuje w nim miłości. Każdego wieczora, ostatnią rzeczą, jaką Charlie widzi przez swoje okno, jest wielka fabryka. Zasypia marząc o tym, co może",
+      "description": "🎙️ PL audio prawdopodobne · 📺 Apple TV Store, YouTube, Player\n\nWiększość kolacji w domu Bucketów to cienki kapuśniak, którym mały Charlie z radością dzieli się ze swoją matką, ojcem i wszystkimi dziadkami. Ich dom jest mały, pochylony i niezbyt ładny, lecz z całą pewnością nie brakuje w nim miłości. Ka",
       "poster": "https://image.tmdb.org/t/p/w500/2z3qWqn05VjzJM6vUVCtB9rEoLu.jpg",
       "background": "https://image.tmdb.org/t/p/w1280/atoIgfAk2Ig2HFJLD0VUnjiPWEz.jpg",
       "releaseInfo": "2005",
@@ -1614,83 +1106,599 @@
       ]
     },
     {
-      "id": "tt0778749",
+      "id": "tt26743210",
       "type": "movie",
-      "name": "Jasminum",
+      "name": "Jak wytresować smoka",
       "posterShape": "poster",
-      "description": "📺 PL: Amazon Prime Video, CDA Premium\n\nDziejące się współcześnie \"Jasminum\" (łacińska nazwa jaśminu) opowiada historię tajemniczą i magiczną, pełną zmysłowych zapachów, wypełnioną szczególnym światłem jakie roztacza wokół siebie miłość. Klasztor, w którym toczy się akcja filmu, nie różniłby się od innych, gdyby nie fakt, że trzech mieszkających tam zakonników posiada pewną niezwykłą cechę. Każdy",
-      "poster": "https://image.tmdb.org/t/p/w500/efwj4GntvKV0lqoehKu9NrCJuh0.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/7OrhgpFH8dLXDGpj8TtnjCrfA1O.jpg",
-      "releaseInfo": "2006",
-      "imdbRating": "6.9",
+      "description": "🎙️ PL audio prawdopodobne · 📺 SkyShowtime, Sky Showtime Amazon Channel, Apple TV Store\n\nNa surowej wyspie Berk, gdzie wikingowie i smoki są zaciekłymi wrogami od pokoleń, Czkawka wyróżnia się, rzucając wyzwanie wiekom tradycji, gdy zaprzyjaźnia się z Szczerbatkiem, budzącym grozę smokiem Nocnej Furii. Ich nieprawdopodobna więź",
+      "poster": "https://image.tmdb.org/t/p/w500/qzkgpqhSSJiJVCSXU2OwwCOUSqu.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/8J6UlIFcU7eZfq9iCLbgc8Auklg.jpg",
+      "releaseInfo": "2025",
+      "imdbRating": "7.7",
       "genres": [
+        "Fantasy",
+        "Familijny",
+        "Akcja",
+        "Przygodowy"
+      ]
+    },
+    {
+      "id": "tt6105098",
+      "type": "movie",
+      "name": "Król Lew",
+      "posterShape": "poster",
+      "description": "🎙️ PL audio prawdopodobne · 📺 Disney Plus, Apple TV Store, Player\n\nSimba jest młodym, prawowitym następcą tronu po swoim ojcu – królu Mufasie. Jednak nie wszyscy mieszkańcy królestwa cieszą się z jego narodzin. Następcą Mufasy był bowiem dotąd jego brat – Skaza, który nie zamierza tak łatwo oddać władzy. K",
+      "poster": "https://image.tmdb.org/t/p/w500/panEA8OJdijhfRjO9wPYISvoG7m.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/1TUg5pO1VZ4B0Q1amk3OlXvlpXV.jpg",
+      "releaseInfo": "2019",
+      "imdbRating": "6.8",
+      "genres": [
+        "Przygodowy",
+        "Dramat",
+        "Familijny",
+        "Animacja"
+      ]
+    },
+    {
+      "id": "tt0120917",
+      "type": "movie",
+      "name": "Nowe szaty króla",
+      "posterShape": "poster",
+      "description": "🎙️ PL audio prawdopodobne · 📺 Disney Plus, Apple TV Store, YouTube\n\nArogancki i wyniosły król Cuzco zostaje zamieniony w lamę przez swą przebiegłą doradczynię Yzmę i jej giermka Kronka, którzy chcą pozbawić go tronu i sami przejąć rządy nad królestwem. Teraz król, który wcześniej miał wszystko jest uzależni",
+      "poster": "https://image.tmdb.org/t/p/w500/tXbXosTijXbK4k1BRPczFVMIOQN.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/mZj8EUr6F1x2PWZjKPxaeYd5WRw.jpg",
+      "releaseInfo": "2000",
+      "imdbRating": "7.4",
+      "genres": [
+        "Przygodowy",
+        "Animacja",
+        "Komedia",
+        "Familijny",
+        "Fantasy"
+      ]
+    },
+    {
+      "id": "tt1667889",
+      "type": "movie",
+      "name": "Epoka Lodowcowa 4: Wędrówka Kontynentów",
+      "posterShape": "poster",
+      "description": "🎙️ PL audio prawdopodobne · 📺 Netflix, Disney Plus, Apple TV Store\n\nBohaterowie ”Epoki lodowcowej” powracają w cyfrowej wersji 3D, by stawić czoła kolejnym wyzwaniom, w tym wędrówce kontynentów, która może zagrozić przyszłości ich świata.",
+      "poster": "https://image.tmdb.org/t/p/w500/AkPWzZpbNRyFS0kr91Q7CTob6Cn.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/scLQDnf1m2AqEEQSjAEdMRD6K9I.jpg",
+      "releaseInfo": "2012",
+      "imdbRating": "6.5",
+      "genres": [
+        "Animacja",
+        "Komedia",
+        "Przygodowy",
+        "Familijny"
+      ]
+    },
+    {
+      "id": "tt2386490",
+      "type": "movie",
+      "name": "Jak wytresować smoka 3",
+      "posterShape": "poster",
+      "description": "🎙️ PL audio prawdopodobne · 📺 Netflix, Amazon Prime Video, SkyShowtime\n\nCo rozpoczęło się nietypową przyjaźnią między nastoletnim wikingiem a straszliwą Nocną Furią, stało się epicką trylogią, która odmieniła ich życie. W następnym rozdziale, Czkawka i Szczerbatek w końcu odkryją swoje prawdziwe przeznaczenia:",
+      "poster": "https://image.tmdb.org/t/p/w500/i2bSSOVmhJjBJt0ymResCmKoHT9.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/h3KN24PrOheHVYs9ypuOIdFBEpX.jpg",
+      "releaseInfo": "2019",
+      "imdbRating": "7.4",
+      "genres": [
+        "Animacja",
+        "Familijny",
+        "Przygodowy"
+      ]
+    },
+    {
+      "id": "tt27613895",
+      "type": "movie",
+      "name": "Wielka mała koza",
+      "posterShape": "poster",
+      "description": "🎙️ PL audio prawdopodobne · 📺 HBO Max, Polsat Box Go, Apple TV Store\n\nFabuła opowiada o kozie o imieniu Will z wielkimi marzeniami. Will otrzymuje jedyną w życiu szansę, by dołączyć do profesjonalistów i zagrać w rykokosza. To mieszany sport kontaktowy, w którym walczą najszybsze i najgroźniejsze zwierzęta św",
+      "poster": "https://image.tmdb.org/t/p/w500/jjrl3S03IYneESg8O5eMJBBmO70.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/vcM0CWnMGdOo6ty1iyt7zE1jtd6.jpg",
+      "releaseInfo": "2026",
+      "imdbRating": "6.6",
+      "genres": [
+        "Animacja",
         "Komedia",
         "Familijny"
       ]
     },
     {
-      "id": "tt1216475",
+      "id": "tt7510222",
       "type": "movie",
-      "name": "Auta 2",
+      "name": "Gru i Minionki: Pod przykrywką",
       "posterShape": "poster",
-      "description": "📺 PL: Disney Plus, Apple TV Store, YouTube\n\nDruga część wielkiego hitu z 2006 roku. Samochód wyścigowy Zygzak McQueen po raz kolejny weźmie udział w wielkim wyścigu. Tym razem wyścig będzie obejmował trasę w Japonii, Austrii, Włoszech, Francji oraz Wielkiej Brytanii, jednak Zygzak wraz z swoim wiernym towarzyszem Złomkiem zostanie wplątany w między narodową intrygę szpiegowską.",
-      "poster": "https://image.tmdb.org/t/p/w500/6OhJo3n9WnY540J7n8hUthnt6t8.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/robYRZk9LxJTwD7GlZCginji5k.jpg",
-      "releaseInfo": "2011",
+      "description": "🎙️ PL audio prawdopodobne · 📺 HBO Max, Apple TV Store, YouTube\n\nGru, ulubiony super-złoczyńca świata, powraca w ekscytującej, nowej odsłonie komedii animowanej „Gru i Minionki: Pod przykrywką”. Gru i Lucy oraz ich córeczki: – Margo , Edith i Agnes powitają nowego członka rodziny Gru juniora. Gru będzie",
+      "poster": "https://image.tmdb.org/t/p/w500/92a2vvO8wysBryFlC8QgyX3CuJA.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/twsxsfao6ZOVvT8LfudH603MMi6.jpg",
+      "releaseInfo": "2024",
       "imdbRating": "6.2",
       "genres": [
         "Animacja",
+        "Komedia",
+        "Akcja",
+        "Sci-Fi",
+        "Familijny"
+      ]
+    },
+    {
+      "id": "tt0032138",
+      "type": "movie",
+      "name": "Czarnoksiężnik z Oz",
+      "posterShape": "poster",
+      "description": "🎙️ PL audio prawdopodobne · 📺 Apple TV Store, YouTube, Amazon Video\n\nTornado przenosi małą Dorotkę i dom jej wujostwa do czarodziejskiej krainy Oz. Przez przypadek jedna z czarownic zostaje przygnieciona przez lądujący budynek. Jej siostra przysięga dziewczynce zemstę. By jej uniknąć, Dorotka musi dotrzeć do",
+      "poster": "https://image.tmdb.org/t/p/w500/adAH2gVRCfik2Xe5s2l7UGnD1Ph.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/g1OvTd1eF346vmx8qsJnjaiooZ6.jpg",
+      "releaseInfo": "1939",
+      "imdbRating": "8.1",
+      "genres": [
+        "Przygodowy",
+        "Fantasy",
+        "Familijny"
+      ]
+    },
+    {
+      "id": "tt0837562",
+      "type": "movie",
+      "name": "Hotel Transylwania",
+      "posterShape": "poster",
+      "description": "🎙️ PL audio prawdopodobne · 📺 Apple TV Store, YouTube, Player\n\nW Hotelu Transylvania potwory mogą odpocząć z daleka od ciekawskich ludzkich oczu. Gospodarzami hotelu są Hrabia Dracula oraz jego 118-letnia córka Mavis, zachowująca się dokładnie tak, jak inne nastolatki. Kiedy Mavis łamie świętą zasadę p",
+      "poster": "https://image.tmdb.org/t/p/w500/eJGvzGrsfe2sqTUPv5IwLWXjVuR.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/5rARlA8beRAVXPYzSaF2NoS8Ry5.jpg",
+      "releaseInfo": "2012",
+      "imdbRating": "7.1",
+      "genres": [
+        "Animacja",
+        "Komedia",
+        "Familijny",
+        "Fantasy"
+      ]
+    },
+    {
+      "id": "tt0120623",
+      "type": "movie",
+      "name": "Dawno temu w trawie",
+      "posterShape": "poster",
+      "description": "🎙️ PL audio prawdopodobne · 📺 Disney Plus, Apple TV Store, Player\n\n\"Dawno temu w trawie\" to nowy film wytwórni Walta Disneya. Bohaterami tej opowieści są mrówki, koniki polne i wiele różnych owadów żyjących w gęstwinie traw. Mróweczki, które mieszkają na Mrówczej Wyspie, mają wiele problemów z gangiem koni",
+      "poster": "https://image.tmdb.org/t/p/w500/okpV31KV57FfXJglyiHMmOGmOOW.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/hwwFyowfcbLRVmRBOkvnABBNIOs.jpg",
+      "releaseInfo": "1998",
+      "imdbRating": "7.2",
+      "genres": [
+        "Przygodowy",
+        "Animacja",
+        "Komedia",
+        "Familijny"
+      ]
+    },
+    {
+      "id": "tt11655566",
+      "type": "movie",
+      "name": "Lilo i Stich",
+      "posterShape": "poster",
+      "description": "🎙️ PL audio prawdopodobne · 📺 Disney Plus, Apple TV Store, Player\n\nSzalenie zabawna i wzruszająca historia samotnej dziewczyny z Hawajów i zbiegłego kosmity, który pomaga jej pojednać się z rozbitą rodziną.",
+      "poster": "https://image.tmdb.org/t/p/w500/bsvtqtXdlO5i7sdt0igQyu40OqF.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/7Zx3wDG5bBtcfk8lcnCWDOLM4Y4.jpg",
+      "releaseInfo": "2025",
+      "imdbRating": "6.7",
+      "genres": [
+        "Familijny",
+        "Sci-Fi",
+        "Komedia"
+      ]
+    },
+    {
+      "id": "tt5848272",
+      "type": "movie",
+      "name": "Ralph Demolka w internecie",
+      "posterShape": "poster",
+      "description": "🎙️ PL audio prawdopodobne · 📺 Disney Plus, Apple TV Store, Player\n\nRalph, czarny charakter gry wideo wraz z przyjaciółką Wandelopą von Cuks stawiają wszystko na jedną kartę i wyruszają na tułaczkę po sieci w poszukiwaniu części zamiennej, która uratuje grę Wandelopy. Zagubieni w nieznanym świecie bohaterow",
+      "poster": "https://image.tmdb.org/t/p/w500/phf7JTcjKbBJeGNrXX5FhBTtArc.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/qDQEQbgP3v7B9IYLAUcYexNrVYP.jpg",
+      "releaseInfo": "2018",
+      "imdbRating": "7.0",
+      "genres": [
+        "Animacja",
+        "Komedia",
+        "Przygodowy",
+        "Sci-Fi",
+        "Familijny"
+      ]
+    },
+    {
+      "id": "tt0438097",
+      "type": "movie",
+      "name": "Epoka Lodowcowa 2: Odwilż",
+      "posterShape": "poster",
+      "description": "🎙️ PL audio prawdopodobne · 📺 Netflix, Disney Plus, Apple TV Store\n\nEpoka lodowcowa ma się ku końcowi. Bezkresne przestrzenie skute lodem zmieniają się w zielone łąki. Wiosenna aura tylko pozornie jest przyjemna. W rzeczywistości jest śmiertelnie niebezpieczna: topniejące lody grożą zalaniem doliny.",
+      "poster": "https://image.tmdb.org/t/p/w500/58UizmlGXzTGyzeJNCiB8tvXM7K.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/o1jr0UqVjxIZ1JnFzuVLN4ulWey.jpg",
+      "releaseInfo": "2006",
+      "imdbRating": "6.8",
+      "genres": [
+        "Animacja",
+        "Familijny",
+        "Komedia",
+        "Przygodowy"
+      ]
+    },
+    {
+      "id": "tt0892791",
+      "type": "movie",
+      "name": "Shrek Forever",
+      "posterShape": "poster",
+      "description": "🎙️ PL audio prawdopodobne · 📺 Netflix, Amazon Prime Video, SkyShowtime\n\nCzym zajmują się ogry, kiedy już rozprawią się ze straszliwym smokiem, poślubią piękną królewnę i ocalą królestwo teścia? Shrek został pantoflarzem. Małorolni nie uciekają już przed nim z krzykiem. Dziś proszą, żeby podpisał im się na widła",
+      "poster": "https://image.tmdb.org/t/p/w500/mAn7hsIH0HgVVQOylvldl1HzySE.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/uzzTystB8lL0mRDII5Sfs5HxgkI.jpg",
+      "releaseInfo": "2010",
+      "imdbRating": "6.4",
+      "genres": [
+        "Komedia",
+        "Przygodowy",
+        "Fantasy",
+        "Animacja",
+        "Familijny"
+      ]
+    },
+    {
+      "id": "tt3606752",
+      "type": "movie",
+      "name": "Auta 3",
+      "posterShape": "poster",
+      "description": "🎙️ PL audio prawdopodobne · 📺 Disney Plus, Apple TV Store, Player\n\nLegenda sportu motorowego, Zygzak McQueen, zostaje zepchnięty na boczny tor przez nową generację ultraszybkich aut. Wrócić do gry pomoże mu młoda, pełna zapału mechaniczka, która obmyśla autorski plan zwycięstwa. I choć na swojej drodze Zyg",
+      "poster": "https://image.tmdb.org/t/p/w500/eDhmKpPw8qo0GgVoJY8oNiwckrE.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/wvBO5vBrFQtQpJPWx83JYuysr4f.jpg",
+      "releaseInfo": "2017",
+      "imdbRating": "6.7",
+      "genres": [
+        "Animacja",
+        "Dramat",
         "Familijny",
         "Przygodowy",
         "Komedia"
       ]
     },
     {
-      "id": "tt13282160",
+      "id": "tt1217209",
       "type": "movie",
-      "name": "Kapitan Bomba - Zemsta Faraona",
+      "name": "Merida Waleczna",
       "posterShape": "poster",
-      "description": "📺 PL: CDA Premium\n\nTym razem dzielny, międzygalaktyczny wojak będzie musiał się zmierzyć ze starożytnymi wojownikami i spróbować ocalić ludzkość!  Kapitan Bomba wraz ze swoją flotą dostaje niebezpieczną misję. Musi dowiedzieć się co stało się z ekipą archeologów. Zaczynają się kłopoty. Czy rasa ludzka przetrwa starcie ze starożytnymi wojownikami? Czy Sułtan Kosmitów otruje Kap",
-      "poster": "https://image.tmdb.org/t/p/w500/d0aQYcQwLUCGMkDHF8X9tzkbvTe.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/f5ZMsR9pCzw4XUjn3cwyy4F6j6Y.jpg",
+      "description": "🎙️ PL audio prawdopodobne · 📺 Disney Plus, Apple TV Store, Player\n\nDoskonała łuczniczka Merida jest porywczą córką króla Fergusa i królowej Elinor. Niezależna i zdecydowana iść własną drogą, postępuje wbrew prastarym zwyczajom, narażając się na krytykę rodziców i dworu. Czyny księżniczki przypadkowo sprowa",
+      "poster": "https://image.tmdb.org/t/p/w500/s79T8R2LJo6XVlgOoIgoXfXaxSL.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/qx9ts2hBYJrkIQxhryitxnLlm2u.jpg",
       "releaseInfo": "2012",
       "imdbRating": "7.1",
       "genres": [
+        "Przygodowy",
         "Animacja",
+        "Familijny",
+        "Fantasy"
+      ]
+    },
+    {
+      "id": "tt0413267",
+      "type": "movie",
+      "name": "Shrek Trzeci",
+      "posterShape": "poster",
+      "description": "🎙️ PL audio prawdopodobne · 📺 Netflix, Amazon Prime Video, SkyShowtime\n\nHistorii zielonego ogra ciąg dalszy. Ojciec Fiony zaakceptował ostatecznie swojego zięcia, zdecydował nawet, że Shrek i Fiona mają pełnić obowiązki panującej pary królewskiej. Oboje nie czują jednak się w tej roli najlepiej, a Shrek z miłą",
+      "poster": "https://image.tmdb.org/t/p/w500/AglSZv6IMzWHozdzsndKMvpsI0b.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/wvXxKpFGXvQJRB0nvvfURhRD3C0.jpg",
+      "releaseInfo": "2007",
+      "imdbRating": "6.1",
+      "genres": [
+        "Fantasy",
+        "Przygodowy",
+        "Animacja",
+        "Komedia",
+        "Familijny"
+      ]
+    },
+    {
+      "id": "tt21692408",
+      "type": "movie",
+      "name": "Kung Fu Panda 4",
+      "posterShape": "poster",
+      "description": "🎙️ PL audio prawdopodobne · 📺 Apple TV Store, YouTube, Player\n\nPo ostatnich niebezpiecznych przygodach, w których pokonał światowej klasy złoczyńców dzięki swojej niezrównanej odwadze i szalonym umiejętnościom sztuk walki, Po, Smoczy Wojownik zostaje wezwany przez przeznaczenie, aby... dać sobie już sp",
+      "poster": "https://image.tmdb.org/t/p/w500/kDp1vUBnMpe8ak4rjgl3cLELqjU.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/3ffPx9jqg0yj9y1KWeagT7D20CB.jpg",
+      "releaseInfo": "2024",
+      "imdbRating": "6.3",
+      "genres": [
+        "Animacja",
+        "Komedia",
+        "Przygodowy",
+        "Akcja",
+        "Familijny"
+      ]
+    },
+    {
+      "id": "tt0448694",
+      "type": "movie",
+      "name": "Kot w butach",
+      "posterShape": "poster",
+      "description": "🎙️ PL audio prawdopodobne · 📺 Netflix, SkyShowtime, HBO Max\n\nPrzygody uwielbianego przez wszystkich kota… przyjaciela Shreka… Kot w Butach, który jako mistrz fechtunku organizuje napad, którego celem jest kradzież mitycznej gęsi znoszącej złote jaja. Główną rywalką Kota będzie Kitty Kociłapka. Zanim",
+      "poster": "https://image.tmdb.org/t/p/w500/bAhcjn8JukfJ56OYdvds2d5EgEU.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/c5MCkebYhFuhmi32x760HfcvLIO.jpg",
+      "releaseInfo": "2011",
+      "imdbRating": "6.6",
+      "genres": [
+        "Akcja",
+        "Przygodowy",
+        "Animacja",
+        "Komedia",
+        "Familijny"
+      ]
+    },
+    {
+      "id": "tt6166392",
+      "type": "movie",
+      "name": "Wonka",
+      "posterShape": "poster",
+      "description": "🎙️ PL audio prawdopodobne · 📺 Apple TV Store, YouTube, Amazon Video\n\nFilm opowiada o tym, jak największy na świecie wynalazca, magik i producent czekolady w nieprawdopodobny sposób stał się ukochanym Willy Wonką, którego znamy dzisiaj. To niezaprzeczalnie żywiołowe i pomysłowe wielkoekranowe widowisko z Timo",
+      "poster": "https://image.tmdb.org/t/p/w500/zSZaIThxwoums2KPE6V6s94BAWj.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/uIk2g2bRkNwNywKZIhC5oIU94Kh.jpg",
+      "releaseInfo": "2023",
+      "imdbRating": "6.9",
+      "genres": [
+        "Komedia",
+        "Familijny",
+        "Fantasy"
+      ]
+    },
+    {
+      "id": "tt1979388",
+      "type": "movie",
+      "name": "Dobry dinozaur",
+      "posterShape": "poster",
+      "description": "🎙️ PL audio prawdopodobne · 📺 Disney Plus, Apple TV Store, Player\n\nCo by było, gdyby asteroida, której potężne uderzenie miliony lat temu doprowadziło do zagłady dinozaurów, jednak nie uderzyła w Ziemię? W alternatywnej historii, w której dinozaury nie wymarły, młody apatozaur Arlo wpada do rzeki i zostaje",
+      "poster": "https://image.tmdb.org/t/p/w500/dErLxN7F3km3Ju8znUMtkGsgUW9.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/cF3H9pyUF6dsvqlYUcH0TyBAMTG.jpg",
+      "releaseInfo": "2015",
+      "imdbRating": "6.7",
+      "genres": [
+        "Przygodowy",
+        "Animacja",
+        "Familijny"
+      ]
+    },
+    {
+      "id": "tt0097757",
+      "type": "movie",
+      "name": "Mała Syrenka",
+      "posterShape": "poster",
+      "description": "🎙️ PL audio prawdopodobne · 📺 Disney Plus, Apple TV Store, Player\n\nDisneyowska wersja \"Małej Syrenki\" przedstawia przygody niezależnej syrenki o imieniu Ariel, która za wszelką cenę chce trafić do świata ludzi. Działając pod wpływem emocji zawiera więc układ ze złą czarownicą morską Urszulą oddając swój gł",
+      "poster": "https://image.tmdb.org/t/p/w500/qtmZIbsiOuvs6KKGnSKU2ECXRjR.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/qGZXYHvWR1TYOU9raCaEABrj9m7.jpg",
+      "releaseInfo": "1989",
+      "imdbRating": "7.6",
+      "genres": [
+        "Animacja",
+        "Familijny",
+        "Fantasy"
+      ]
+    },
+    {
+      "id": "tt0029583",
+      "type": "movie",
+      "name": "Królewna Śnieżka i siedmiu krasnoludków",
+      "posterShape": "poster",
+      "description": "🎙️ PL audio prawdopodobne · 📺 Disney Plus, Amazon Video, Rakuten TV\n\n\"Dawno, dawno temu ...\" tak rozpoczyna się czarowna baśń o ślicznej Królewnie Śnieżce, której beztroskie życie zmieniło się za sprawą złej macochy - czarownicy. Zazdrosna o urodę dziewczynki - magiczne zwierciadełko uznało Śnieżkę za najpię",
+      "poster": "https://image.tmdb.org/t/p/w500/X5FFkfGVxEvjYT6zL2g3UMQYXC.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/4yWayBvwl9gHXaWrDrAslxjL7mh.jpg",
+      "releaseInfo": "1938",
+      "imdbRating": "7.6",
+      "genres": [
+        "Fantasy",
+        "Animacja",
+        "Familijny"
+      ]
+    },
+    {
+      "id": "tt0479952",
+      "type": "movie",
+      "name": "Madagaskar 2",
+      "posterShape": "poster",
+      "description": "🎙️ PL audio prawdopodobne · 📺 SkyShowtime, Sky Showtime Amazon Channel, Apple TV Store\n\nLew Alex, Zebra Marty, Żyrafa Melman, Hipopotamica Gloria, Król Julian, Maurice, Pingwiny i Szympansy wyrzucone na odległy brzeg Madagaskaru snują nowy szalony plan. W obliczu niesprzyjających okoliczności losu, mieszkańcy Manhattanu uknuli",
+      "poster": "https://image.tmdb.org/t/p/w500/96OmRldC6WpojppqYmuQRgbDPZF.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/3yXLkSTrVhG66MIAr3X6C4gjccw.jpg",
+      "releaseInfo": "2008",
+      "imdbRating": "6.7",
+      "genres": [
+        "Przygodowy",
+        "Animacja",
+        "Komedia",
+        "Familijny"
+      ]
+    },
+    {
+      "id": "tt1911658",
+      "type": "movie",
+      "name": "Pingwiny z Madagaskaru",
+      "posterShape": "poster",
+      "description": "🎙️ PL audio prawdopodobne · 📺 SkyShowtime, Apple TV Store, YouTube\n\nAntarktyda. Skipper, Kowalski i Rico są pingwinami. Niespodziewanie im oczom ukazuje się jajko, z którego wykluwa się nowy, mały ptak-nielot, Szeregowy. Mija 10 lat, a światu zagraża niejaki dr Oktawiusz Mackiewicz przybierający postać ośmi",
+      "poster": "https://image.tmdb.org/t/p/w500/4q1xxLMY6IjTLVo1B4vL00wSyzz.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/msnknPOg9dx86b0YozXOFP8PgBI.jpg",
+      "releaseInfo": "2014",
+      "imdbRating": "6.7",
+      "genres": [
+        "Familijny",
+        "Animacja",
+        "Przygodowy",
+        "Komedia"
+      ]
+    },
+    {
+      "id": "tt3606756",
+      "type": "movie",
+      "name": "Iniemamocni 2",
+      "posterShape": "poster",
+      "description": "🎙️ PL audio prawdopodobne · 📺 Disney Plus, Apple TV Store, Player\n\nW rodzinie Iniemamocnych przyszła kolej na zmiany! Podczas gdy Helen rozwija swoją karierę zawodową, jej mąż Bob zostaje w domu z dziećmi realizując się w zaciszu domowych pieleszy. Ta nowa sytuacja jest trudna dla wszystkich, a pączkujące",
+      "poster": "https://image.tmdb.org/t/p/w500/xmLadOFQEibY0XFQ28NGf7AP76a.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/mabuNsGJgRuCTuGqjFkWe1xdu19.jpg",
+      "releaseInfo": "2018",
+      "imdbRating": "7.5",
+      "genres": [
+        "Akcja",
+        "Przygodowy",
+        "Animacja",
+        "Familijny"
+      ]
+    },
+    {
+      "id": "tt0104940",
+      "type": "movie",
+      "name": "Opowieść wigilijna Muppetów",
+      "posterShape": "poster",
+      "description": "🎙️ PL audio prawdopodobne · 📺 Disney Plus, Amazon Video, Rakuten TV\n\nSkąpiec Ebenezer Scrooge nienawidzi Świąt Bożego Narodzenia. W noc wigilijną odwiedzają go trzy duchy: przeszłości, teraźniejszości i przyszłości.",
+      "poster": "https://image.tmdb.org/t/p/w500/ssrV29QSVVJuemBHho0Qx7pFYak.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/vB72692xGSputU8Dv4pvZNrdUf5.jpg",
+      "releaseInfo": "1992",
+      "imdbRating": "7.8",
+      "genres": [
+        "Muzyczny",
+        "Komedia",
+        "Familijny",
+        "Fantasy",
+        "Dramat"
+      ]
+    },
+    {
+      "id": "tt0307453",
+      "type": "movie",
+      "name": "Rybki z ferajny",
+      "posterShape": "poster",
+      "description": "🎙️ PL audio prawdopodobne · 📺 SkyShowtime, Sky Showtime Amazon Channel, Apple TV Store\n\nOscar jest małą, gadatliwą rybką, która marzy o wielkiej sławie. Jednak marzenia zaczynają przysparzać mu sporych kłopotów, kiedy to z pozoru niewinne kłamstewko czyni z niego nieoczekiwanego bohatera. Początkowo zaprzyjaźnione rybki dają s",
+      "poster": "https://image.tmdb.org/t/p/w500/plqjPg4vdTSrPufOXLOvJEBIfHa.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/7ZmZxar3bYORcl0TPA4oceyxcaE.jpg",
+      "releaseInfo": "2004",
+      "imdbRating": "6.0",
+      "genres": [
+        "Animacja",
+        "Akcja",
+        "Komedia",
+        "Familijny"
+      ]
+    },
+    {
+      "id": "tt0275847",
+      "type": "movie",
+      "name": "Lilo i Stich",
+      "posterShape": "poster",
+      "description": "🎙️ PL audio prawdopodobne · 📺 Disney Plus, Apple TV Store, Player\n\nW wspaniałej scenerii egzotycznych wysp hawajskich, Lilo - samotna mała dziewczynka marzy by poznać prawdziwego przyjaciela. Spotyka Sticha. Lilo nie zdaje sobie sprawy, że wyglądający jak dziwny piesek Stich jest w rzeczywistości niebezpie",
+      "poster": "https://image.tmdb.org/t/p/w500/7bsPTzDJ7WcDZdS2MH2owSCAJow.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/AcxbOWUbwtIEDisfuhNGHQNfnMK.jpg",
+      "releaseInfo": "2002",
+      "imdbRating": "7.4",
+      "genres": [
+        "Animacja",
+        "Familijny",
         "Komedia",
         "Sci-Fi"
       ]
     },
     {
-      "id": "tt10187208",
+      "id": "tt0120855",
       "type": "movie",
-      "name": "Chłopiec zwany Gwiazdką",
+      "name": "Tarzan",
       "posterShape": "poster",
-      "description": "📺 PL: Netflix\n\nChłopiec o imieniu Nikolas wyrusza na zaśnieżoną Północ, aby odnaleźć swojego ojca, który szuka legendarnej wioski elfów. Towarzyszą mu uparty renifer i udomowiona myszka. W tej magicznej, zabawnej i wzruszającej opowieści, która dowodzi, że nie ma rzeczy niemożliwych, Nikolas znajduje swoje przeznaczenie.",
-      "poster": "https://image.tmdb.org/t/p/w500/1sRejtiHOZGggZd9RcmdqbapLM5.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/7CBGl97hbCHsXlP0HyawszajJQo.jpg",
-      "releaseInfo": "2021",
-      "imdbRating": "6.7",
+      "description": "🎙️ PL audio prawdopodobne · 📺 Disney Plus, Apple TV Store, YouTube\n\nFilm opowiada o losach chłopca, który wraz z rodzicami po pożarze statku wylądował na wyspie, a potem jego rodziców pożarła pantera, której bała się cała dżungla. W domku na drzewie znalazła go samica goryla Kala i przygarnęła jak swoje dzi",
+      "poster": "https://image.tmdb.org/t/p/w500/7CBHl2EaIbeUlNqnjR4Du3bx394.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/a0E1mbejev56Ii51hCnYUDj4tZS.jpg",
+      "releaseInfo": "1999",
+      "imdbRating": "7.3",
       "genres": [
+        "Animacja",
         "Familijny",
-        "Przygodowy",
-        "Fantasy"
+        "Przygodowy"
       ]
     },
     {
-      "id": "tt0170016",
+      "id": "tt6467266",
       "type": "movie",
-      "name": "Grinch: Świąt nie będzie",
+      "name": "Sing 2",
       "posterShape": "poster",
-      "description": "📺 PL: Netflix, Amazon Prime Video, Disney Plus\n\nNa górskim szczycie, w ciemnej jaskini mieszka złośliwy Grinch, który nie cierpi świąt Bożego Narodzenia. Postanawia zepsuć je mieszkańcom leżącego w pobliżu miasteczka. Mała Cindy Lou chcę na własną rękę rozprawić się z Grinchem i jest gotowa zrobić wszystko, aby i on pokochał święta.",
-      "poster": "https://image.tmdb.org/t/p/w500/zBQWTcFqiLimmLLUVR9SrRXQNF3.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/sy0vo1cmpKqwPRiMUiJ45jyLsX7.jpg",
-      "releaseInfo": "2000",
-      "imdbRating": "6.4",
+      "description": "🎙️ PL audio prawdopodobne · 📺 Netflix, Amazon Prime Video, SkyShowtime\n\nLegenda rocka, stary lew Clay, zaszył się w samotni. Grupa rozśpiewanych zwierzaków pragnie, by wrócił na scenę. Liczą, że we współpracy z Clayem zapracują na sukces nowego widowiska muzycznego, które zostanie wystawione na deskach teatru C",
+      "poster": "https://image.tmdb.org/t/p/w500/gbk4OB2AnlaYbXDzdbOzlpDs39M.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/ztiFxuG0gC6wQ8y7JZFYbCQyN4Y.jpg",
+      "releaseInfo": "2021",
+      "imdbRating": "7.3",
       "genres": [
-        "Familijny",
+        "Animacja",
         "Komedia",
-        "Fantasy"
+        "Familijny",
+        "Muzyczny"
+      ]
+    },
+    {
+      "id": "tt4900148",
+      "type": "movie",
+      "name": "Elio",
+      "posterShape": "poster",
+      "description": "🎙️ PL audio prawdopodobne · 📺 Disney Plus, Apple TV Store, Player\n\nElio, słabszy zawodnik z bujną wyobraźnią, zostaje nieumyślnie przesłany do Komuny, międzyplanetarnej organizacji zrzeszającej przedstawicieli z odległych galaktyk. Elio, błędnie zidentyfikowany jako ambasador Ziemi w reszcie wszechświata i",
+      "poster": "https://image.tmdb.org/t/p/w500/wV8V92x1Tp1FDSMAHjRC6RGFiSn.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/ukPu5xYOBAnh5H46uK4aQOirW2b.jpg",
+      "releaseInfo": "2025",
+      "imdbRating": "6.6",
+      "genres": [
+        "Animacja",
+        "Przygodowy",
+        "Sci-Fi",
+        "Familijny",
+        "Komedia"
+      ]
+    },
+    {
+      "id": "tt10298810",
+      "type": "movie",
+      "name": "Buzz Astral",
+      "posterShape": "poster",
+      "description": "🎙️ PL audio prawdopodobne · 📺 Disney Plus, Apple TV Store, Player\n\nAnimowany film przygodowy science-fiction przedstawiający początki Buzza Astrala, bohatera, który zainspirował powstanie sławnej figurki. \"Buzz Astral\" śledzi losy legendarnego strażnika kosmosu, który wraz z komandor i załogą trafia na wro",
+      "poster": "https://image.tmdb.org/t/p/w500/vWo7Z3zNOANQujHTrAGATmi60LQ.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/hwUxHPkuUleJeoick4uZsrKDXxF.jpg",
+      "releaseInfo": "2022",
+      "imdbRating": "6.1",
+      "genres": [
+        "Animacja",
+        "Sci-Fi",
+        "Familijny",
+        "Przygodowy"
+      ]
+    },
+    {
+      "id": "tt0129167",
+      "type": "movie",
+      "name": "Stalowy gigant",
+      "posterShape": "poster",
+      "description": "🎙️ PL audio prawdopodobne · 📺 Apple TV Store, YouTube, Player\n\nJest 1957 rok. Trwa zimna wojna. W małym miasteczku rybak opowiada o potężnym człowieku całym ze stali, który mieszka w morzu. Nikt poza pewnym chłopcem nie wierzy w bajania staruszka. I to jemu właśnie udaje się odnaleźć szesnastometrowego",
+      "poster": "https://image.tmdb.org/t/p/w500/95QUGuG8XOiSRsG2gw4nTZj4jZC.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/gZ78dyRH9hXeH94ASjuvD9Vw4b5.jpg",
+      "releaseInfo": "1999",
+      "imdbRating": "8.1",
+      "genres": [
+        "Animacja",
+        "Dramat",
+        "Familijny",
+        "Sci-Fi",
+        "Przygodowy"
+      ]
+    },
+    {
+      "id": "tt13186482",
+      "type": "movie",
+      "name": "Mufasa: Król Lew",
+      "posterShape": "poster",
+      "description": "🎙️ PL audio prawdopodobne · 📺 Disney Plus, Apple TV Store, YouTube\n\nPoznaj niezwykłe losy ukochanego władcy lwiej ojczyzny. Oddzielony od stada Mufasa błąka się sam w dziczy, a potem poznaje Takę, następcę tronu z innego lwiego rodu. Razem ruszają w pełną przygód podróż, a prawdziwą próbą dla łączącej ich w",
+      "poster": "https://image.tmdb.org/t/p/w500/qeBl1XFXDEYKIOUDPT3tLnCEsV1.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/1w8kutrRucTd3wlYyu5QlUDMiG1.jpg",
+      "releaseInfo": "2024",
+      "imdbRating": "6.6",
+      "genres": [
+        "Przygodowy",
+        "Familijny",
+        "Animacja"
       ]
     }
   ]

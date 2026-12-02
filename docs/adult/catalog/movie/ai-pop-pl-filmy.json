@@ -1,27 +1,11 @@
 {
   "metas": [
     {
-      "id": "tt15398776",
-      "type": "movie",
-      "name": "Oppenheimer",
-      "posterShape": "poster",
-      "description": "✨ AI Pick: Bezapelacyjny hit biograficzny o tworzeniu bomby atomowej, idealnie wpisujący się w historyczno-społeczny gust widza.\n\n📌 Z Twojej listy Do Obejrzenia\n\nOppenheimer w czasie II Wojny Światowej był dyrektorem programu rozwoju broni jądrowej \"Manhattan\".  Poza działalnością związaną z bronią atomową Oppenheimer miał ogromne osiągnięcia w innych dziedzinach fizyki, między innymi w badaniach czarnych dziur oraz promieniowania kosmicznego. Resztę życia po opracowaniu bomby atomowej poświęcił na działalność na rze",
-      "poster": "https://image.tmdb.org/t/p/w500/gBrW3l0GsN7fvrn6A7ofaw90qj4.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/neeNHeXjMF5fXoCJRsOmkNGC7q.jpg",
-      "releaseInfo": "2023",
-      "imdbRating": "8.2",
-      "genres": [
-        "Dramat",
-        "Historyczny",
-        "Wojenny"
-      ]
-    },
-    {
       "id": "tt0111161",
       "type": "movie",
       "name": "Skazani na Shawshank",
       "posterShape": "poster",
-      "description": "✨ AI Pick: Ponadczasowy dramat więzienny o niezłomności ludzkiego ducha, potężny ładunek emocjonalny.\n\nAdaptacja powieści Stephena Kinga. Nominowany  Andy Dufresne w 1995 roku do Oscara w 7 kategoriach!  Andy Dufresne jest młodym, obiecującym bankierem. Jego życie zmienia się drastycznie, kiedy zostaje niesłusznie oskarżony o zamordowanie swojej żony i jej kochanka. Skazany na dożywocie, trafia do więzienia Shawshank, gdzie rządy sprawują sadystyczni strażnic",
+      "description": "✨ AI Pick: Ponadczasowy dramat o niezłomności ludzkiego ducha w brutalnych realiach więziennych.\n\nAdaptacja powieści Stephena Kinga. Nominowany  Andy Dufresne w 1995 roku do Oscara w 7 kategoriach!  Andy Dufresne jest młodym, obiecującym bankierem. Jego życie zmienia się drastycznie, kiedy zostaje niesłusznie oskarżony o zamordowanie sw",
       "poster": "https://image.tmdb.org/t/p/w500/u7ZPMXKASlgW0TOonZlP8PAt7Oi.jpg",
       "background": "https://image.tmdb.org/t/p/w1280/v8xVDqt8uCul3c3mgx4VpGCwxJC.jpg",
       "releaseInfo": "1994",
@@ -36,7 +20,7 @@
       "type": "movie",
       "name": "Ojciec chrzestny",
       "posterShape": "poster",
-      "description": "✨ AI Pick: Arcydzieło mafijnego kina gangsterskiego o głębokich, złożonych motywacjach postaci.\n\nAkcja filmu toczy się pod koniec II wojny światowej w Ameryce. Don Vito Corleone jest głową jednej z pięciu mafijnych rodzin w Nowym Jorku. Wraz z pomocą synów Sonny'ego i Freda oraz Toma Hagena -który oferuje swoje usługi w zakresie prawnym - cieszą się uznaniem wśród wielu znanych i ważnych osobistości. Wszystko zaczyna się komplikować, gdy Don Vito odmawi",
+      "description": "✨ AI Pick: Monumentalne, genialne arcydzieło o mechanizmach mafijnej władzy i moralnym rozpadzie.\n\nAkcja filmu toczy się pod koniec II wojny światowej w Ameryce. Don Vito Corleone jest głową jednej z pięciu mafijnych rodzin w Nowym Jorku. Wraz z pomocą synów Sonny'ego i Freda oraz Toma Hagena -który oferuje swoje usługi w zakresie prawny",
       "poster": "https://image.tmdb.org/t/p/w500/g1BqW6xfiztwUVSQY9hevjtYyMr.jpg",
       "background": "https://image.tmdb.org/t/p/w1280/ejdD20cdHNFAYAN2DlqPToXKyzx.jpg",
       "releaseInfo": "1972",
@@ -47,11 +31,27 @@
       ]
     },
     {
+      "id": "tt1877830",
+      "type": "movie",
+      "name": "Batman",
+      "posterShape": "poster",
+      "description": "✨ AI Pick: Mroczny, brudny i realistyczny kryminał noir z silnym zacięciem śledczym.\n\nDwa lata pod postacią Batmana i strach w sercach kryminalistów sprawiły, że Bruce Wayne ujrzał najmroczniejsze oblicze Gotham City. Mając u boku jedynie garstkę zaufanych sojuszników - w tym Alfreda Pennywortha i porucznika Jamesa Gordona -",
+      "poster": "https://image.tmdb.org/t/p/w500/qpqCvFzHH8GfAteK4pkuT4Hwlhi.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/rvtdN5XkWAfGX6xDuPL6yYS2seK.jpg",
+      "releaseInfo": "2022",
+      "imdbRating": "7.8",
+      "genres": [
+        "Kryminał",
+        "Tajemnica",
+        "Thriller"
+      ]
+    },
+    {
       "id": "tt0137523",
       "type": "movie",
       "name": "Podziemny krąg",
       "posterShape": "poster",
-      "description": "✨ AI Pick: Kultowy, bezkompromisowy thriller psychologiczny obnażający konsumpcyjny styl życia.\n\nCierpiący na bezsenność mężczyzna poznaje gardzącego konsumpcyjnym stylem życia Tylera Durdena, który jest jego zupełnym przeciwieństwem.",
+      "description": "✨ AI Pick: Bezwzględna satyra i gęsty thriller psychologiczny obnażający absurdy konsumpcjonizmu.\n\nCierpiący na bezsenność mężczyzna poznaje gardzącego konsumpcyjnym stylem życia Tylera Durdena, który jest jego zupełnym przeciwieństwem.",
       "poster": "https://image.tmdb.org/t/p/w500/efBb4gjjKneUoBVgfFOUu2OwihS.jpg",
       "background": "https://image.tmdb.org/t/p/w1280/c6OLXfKAk5BKeR6broC8pYiCquX.jpg",
       "releaseInfo": "1999",
@@ -62,28 +62,11 @@
       ]
     },
     {
-      "id": "tt0299977",
-      "type": "movie",
-      "name": "Hero",
-      "posterShape": "poster",
-      "description": "✨ AI Pick: Mroczny, deszczowy klasyk noir z gęstym, dusznym klimatem science fiction.\n\nAkcja rozgrywa się w Chinach dwa tysiące lat temu, podczas trwania wojny domowej. Troje doskonałych zabójców \"Śnieżynka\" (Maggie Cheung), \"Złamany Miecz\" (Tony Leung) i \"Niebo\" (Donnie Yen) usiłują dokonać zamachu na władcę próbującego zjednoczyć kraj. Władca w obawie o swoje życie, wyznacza wysoką nagrodę za pokonanie zamachowców. Do Cesarza przychodzi wojo",
-      "poster": "https://image.tmdb.org/t/p/w500/faHvMujqv5MFDWkjRiSsWZx43x8.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/jDz6RYN3nKYtlo7J9IMvGoJit7B.jpg",
-      "releaseInfo": "2002",
-      "imdbRating": "7.9",
-      "genres": [
-        "Dramat",
-        "Przygodowy",
-        "Akcja",
-        "Historyczny"
-      ]
-    },
-    {
       "id": "tt0114369",
       "type": "movie",
       "name": "Siedem",
       "posterShape": "poster",
-      "description": "✨ AI Pick: Mrożący krew w żyłach, ponury thriller śledczy o seryjnym mordercy.\n\nOdchodzący na emeryturę stary policyjny wyga William Somerset ma przekazać swoje obowiązki młodemu detektywowi Davidovi Millsowi. Różni ich wszystko: spokój, rozsądek, zmęczenie życiem i zawodem Somerseta kontrastuje z energią, porywczością i młodzieńczym optymizmem Millsa. Współpraca nie układa się więc najlepiej, ale niestety jest konieczna. Miastem wstrzą",
+      "description": "✨ AI Pick: Kultowy, duszny thriller detektywistyczny oparty na moralnym ciężarze siedmiu grzechów.\n\nOdchodzący na emeryturę stary policyjny wyga William Somerset ma przekazać swoje obowiązki młodemu detektywowi Davidovi Millsowi. Różni ich wszystko: spokój, rozsądek, zmęczenie życiem i zawodem Somerseta kontrastuje z energią, porywczością",
       "poster": "https://image.tmdb.org/t/p/w500/jKstsinBR4nXRzmOItLjmpt9CQ4.jpg",
       "background": "https://image.tmdb.org/t/p/w1280/jwBs4djVIe9Kz3Vu9rsI9aEEKWU.jpg",
       "releaseInfo": "1995",
@@ -95,11 +78,119 @@
       ]
     },
     {
+      "id": "tt0110912",
+      "type": "movie",
+      "name": "Pulp Fiction",
+      "posterShape": "poster",
+      "description": "✨ AI Pick: Bezlitosne, bezkompromisowe kino kryminalne o poszatkowanej, surowej narracji.\n\nPłatni mordercy, Jules i Vincent, dostają zlecenie, by odzyskać z rąk przypadkowych rabusiów tajemniczą walizkę bossa mafii. Nie dość tego, Vincent dostaje kolejną robotę - na czas nieobecności gangstera w mieście ma zaopiekować się jego po",
+      "poster": "https://image.tmdb.org/t/p/w500/5Whi9po8MTPyUTxAioXfyXGHNQE.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/suaEOtk1N1sgg2MTM7oZd2cfVp3.jpg",
+      "releaseInfo": "1994",
+      "imdbRating": "8.8",
+      "genres": [
+        "Thriller",
+        "Kryminał",
+        "Komedia"
+      ]
+    },
+    {
+      "id": "tt0050083",
+      "type": "movie",
+      "name": "12 gniewnych ludzi",
+      "posterShape": "poster",
+      "description": "✨ AI Pick: Klasyczny, potężny dramat psychologiczny oparty na dynamice ludzkich przekonań.\n\nTuż po zakończonej rozprawie sądowej zaczyna się zebranie przysięgłych. Mają oni rozstrzygnąć o losie jednego imigranta, który rzekomo dopuścił się morderstwa na swoim ojcu. Obradom przewodniczy Przysięgły nr 1. Pierwsze głosowanie dla wiel",
+      "poster": "https://image.tmdb.org/t/p/w500/zASEq60XYKIPZ4kHOzP9f1pC06P.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/qqHQsStV6exghCM7zbObuYBiYxw.jpg",
+      "releaseInfo": "1957",
+      "imdbRating": "9.0",
+      "genres": [
+        "Dramat"
+      ]
+    },
+    {
+      "id": "tt0407887",
+      "type": "movie",
+      "name": "Infiltracja",
+      "posterShape": "poster",
+      "description": "✨ AI Pick: Gęsty, cyniczny thriller szpiegowsko-kryminalny o korupcji w bostońskiej policji.\n\nAkcja filmu rozgrywa się w południowym Bostonie, gdzie policja stanowa toczy zażartą walkę z przestępczością zorganizowaną. Młody tajny agent policji, Billy Costigan, otrzymuje od przełożonego Olivera Queenana rozkaz przeniknięcia do strukt",
+      "poster": "https://image.tmdb.org/t/p/w500/fENeo92FAaDPngxfI4CF4h1V0UA.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/6WRrGYalXXveItfpnipYdayFkQB.jpg",
+      "releaseInfo": "2006",
+      "imdbRating": "8.5",
+      "genres": [
+        "Dramat",
+        "Thriller",
+        "Kryminał"
+      ]
+    },
+    {
+      "id": "tt0114814",
+      "type": "movie",
+      "name": "Podejrzani",
+      "posterShape": "poster",
+      "description": "✨ AI Pick: Mistrzowski kryminał z zagadką tożsamości i genialnie skonstruowaną intrygą.\n\nTytułowi \"Podejrzani\" to pięciu kryminalistów – Dean Keaton (Byrne), McManus (Baldwin), Todd Hockney (Pollak), Fenster (Del Toro) i Verbal Kint (Spacey). Są zamieszani w eksplozję statku, w wyniku której zginęło 27 osób i zniknęła kokaina o",
+      "poster": "https://image.tmdb.org/t/p/w500/mRRSlwhEXnmj3e8RNdd1202ZfwB.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/hy0Hx9fMPk2fmw26Li60z1S2giU.jpg",
+      "releaseInfo": "1995",
+      "imdbRating": "8.5",
+      "genres": [
+        "Dramat",
+        "Kryminał",
+        "Thriller"
+      ]
+    },
+    {
+      "id": "tt0075314",
+      "type": "movie",
+      "name": "Taksówkarz",
+      "posterShape": "poster",
+      "description": "✨ AI Pick: Mroczne, samotne studium psychologiczne weterana w nowojorskim rynsztoku.\n\nTravis, weteran wojny w Wietnamie cierpiący na bezsenność, zatrudnia się jako taksówkarz na nocnej zmianie. Jeżdżąc wieczorami po Nowym Jorku, styka się z najbardziej podejrzanymi i niebezpiecznymi ludźmi i zdaje sobie sprawę, ile otacza go",
+      "poster": "https://image.tmdb.org/t/p/w500/6vEoplgvAqgwh3TnYj8kjFsaxXu.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/9uddYYTNcLWpzUkl5iw1RUYhLhY.jpg",
+      "releaseInfo": "1976",
+      "imdbRating": "8.2",
+      "genres": [
+        "Kryminał",
+        "Dramat"
+      ]
+    },
+    {
+      "id": "tt0317248",
+      "type": "movie",
+      "name": "Miasto Boga",
+      "posterShape": "poster",
+      "description": "✨ AI Pick: Surowy, potężny realizmem i bezkompromisowością brazylijski dramat o dorastaniu w fawelach.\n\nRakietę ma 10 lat. Jego brat, noszący ksywkę Kaczor, należy do bandy o osobliwej nazwie Trio Czułość. Przez jakiś czas trio rządzi osiedlem, budząc podziw młodszych dzieciaków. O dorównaniu im marzy zwłaszcza Kostka, najbliższy przyjaciel B",
+      "poster": "https://image.tmdb.org/t/p/w500/19HfNrUgf0Qe7NG7NZOEFEE8z9q.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/uvitbjFU4JqvMwIkMWHp69bmUzG.jpg",
+      "releaseInfo": "2002",
+      "imdbRating": "8.6",
+      "genres": [
+        "Dramat",
+        "Kryminał"
+      ]
+    },
+    {
+      "id": "tt0361748",
+      "type": "movie",
+      "name": "Bękarty wojny",
+      "posterShape": "poster",
+      "description": "✨ AI Pick: Bezwzględna, cyniczna wariacja Tarantino na temat okrucieństw i paradoksów wojny.\n\nAkcja filmu rozpoczyna się w okupowanej Francji podczas egzekucji rodziny Shosanny Dreyfus, której dziewczyna jest świadkiem. Egzekucji dokonuje nazistowski pułkownik Hans Landa. Shosannie udaje się uciec i wyjechać do Paryża, gdzie, jako w",
+      "poster": "https://image.tmdb.org/t/p/w500/xYoYYRo0vZNa0VJAOvXtfRPCi3S.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/bMJxwgLyD47CDQ6BFCT2AMMlID7.jpg",
+      "releaseInfo": "2009",
+      "imdbRating": "8.4",
+      "genres": [
+        "Dramat",
+        "Thriller",
+        "Wojenny"
+      ]
+    },
+    {
       "id": "tt7286456",
       "type": "movie",
       "name": "Joker",
       "posterShape": "poster",
-      "description": "✨ AI Pick: Głęboko realistyczne, surowe studium rozpadu jednostki i buntu społecznego.\n\nHistoria jednego z cieszących się najgorszą sławą super-przestępców uniwersum DC — Jokera po raz pierwszy na wielkim ekranie. Przedstawiony przez Phillipsa obraz kultowego czarnego charakteru, Arthura Flecka, człowieka zepchniętego na margines, to nie tylko kontrowersyjne studium postaci, ale także opowieść ku przestrodze w szerszym kontekście.",
+      "description": "✨ AI Pick: Przytłaczający, realistyczny portret społecznego odrzucenia i narodzin zła.\n\nHistoria jednego z cieszących się najgorszą sławą super-przestępców uniwersum DC — Jokera po raz pierwszy na wielkim ekranie. Przedstawiony przez Phillipsa obraz kultowego czarnego charakteru, Arthura Flecka, człowieka zepchniętego na margi",
       "poster": "https://image.tmdb.org/t/p/w500/opwCl56Zi8mextLETtM3d0ryVFU.jpg",
       "background": "https://image.tmdb.org/t/p/w1280/rlay2M5QYvi6igbGcFjq8jxeusY.jpg",
       "releaseInfo": "2019",
@@ -111,58 +202,11 @@
       ]
     },
     {
-      "id": "tt0078748",
-      "type": "movie",
-      "name": "Obcy: 8 pasażer Nostromo",
-      "posterShape": "poster",
-      "description": "✨ AI Pick: Kamień milowy mrocznego sci-fi horroru o przetrwaniu w klaustrofobicznej przestrzeni.\n\nW pierwszym rozdziale przerażającej sagi \"Obcy\", załoga statku Nostromo odpowiada na sygnał wołania o pomoc pochodzący z opustoszałej planety i odkrywa śmiercionośną formę życia, która wykorzystuje ludzkie ciało do swego rozwoju. Teraz wszyscy na pokładzie muszą walczyć nie tylko o życie, lecz także o przetrwanie całego gatunku ludzkiego.",
-      "poster": "https://image.tmdb.org/t/p/w500/nJmcM3Kw0vOeaErYu9pIzKs9ZRW.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/gZbcm1ADEXuxs1TsBVOBdk4heGI.jpg",
-      "releaseInfo": "1979",
-      "imdbRating": "8.4",
-      "genres": [
-        "Horror",
-        "Sci-Fi"
-      ]
-    },
-    {
-      "id": "tt0167404",
-      "type": "movie",
-      "name": "Szósty zmysł",
-      "posterShape": "poster",
-      "description": "✨ AI Pick: Inteligentny thriller z duszną atmosferą i niesamowitym zwrotem akcji.\n\nDo domu mieszkającego w Filadelfii psychiatry, dr. Malcolma Crowe’a (Bruce Willis), i jego żony Anny (Olivia Williams) włamuje się niezrównoważony psychicznie pacjent Vincent Gray (Donnie Wahlberg), który oskarża doktora o to, że nie potrafił udzielić mu pomocy. Strzela do niego, po czym odbiera sobie życie… Malcolm powoli dochodzi do siebie po zamachu. Jego",
-      "poster": "https://image.tmdb.org/t/p/w500/8TIFz8j24cvDwptHJiacjCx25gT.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/6TjllWT3cGrPFyqDXurVZ3L8bBi.jpg",
-      "releaseInfo": "1999",
-      "imdbRating": "8.2",
-      "genres": [
-        "Tajemnica",
-        "Thriller",
-        "Dramat"
-      ]
-    },
-    {
-      "id": "tt2582802",
-      "type": "movie",
-      "name": "Whiplash",
-      "posterShape": "poster",
-      "description": "✨ AI Pick: Bezwzględny dramat o obsesyjnej dążności do perfekcji i toksycznej relacji.\n\nAndrew (Miles Teller) jest utalentowanym młodym perkusistą, uczniem konserwatorium muzycznego na Manhattanie. Chłopak marzy o wielkiej karierze. Aby zrealizować plany, postanawia dołączyć do szkolnej orkiestry jazzowej prowadzonej przez okrutnego nauczyciela Terence'a Fletchera (J.K. Simmons), który często wyładowuje swoje frustracje na uczniach. Pod kierunk",
-      "poster": "https://image.tmdb.org/t/p/w500/4Twi6WFaiGHc0SrIhdtZRNt45xg.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/fRGxZuo7jJUWQsVg9PREb98Aclp.jpg",
-      "releaseInfo": "2014",
-      "imdbRating": "8.5",
-      "genres": [
-        "Dramat",
-        "Muzyczny",
-        "Thriller"
-      ]
-    },
-    {
       "id": "tt0099685",
       "type": "movie",
       "name": "Chłopcy z ferajny",
       "posterShape": "poster",
-      "description": "✨ AI Pick: Surowy i bezkompromisowy obraz nowojorskiego światka przestępczego.\n\nW filmie \"Chłopcy z ferajny\" w formie epizodów opowiedziana zostaje autentyczna historia kariery nowojorskiego mafiozo, Henry'ego Hilla (Ray Liotta), który w ciągu 30 lat, od popełniającego małe przestępstwa gangstera, dochodzi do kierowniczego stanowiska w mafijnej hierarchii. Na podstawie relacji jednego z wtajemniczonych w sprawy mafii, film pokazuje komp",
+      "description": "✨ AI Pick: Autentyczna, surowa kronika mafijnego życia bez moralizatorstwa.\n\nW filmie \"Chłopcy z ferajny\" w formie epizodów opowiedziana zostaje autentyczna historia kariery nowojorskiego mafiozo, Henry'ego Hilla (Ray Liotta), który w ciągu 30 lat, od popełniającego małe przestępstwa gangstera, dochodzi do kierownic",
       "poster": "https://image.tmdb.org/t/p/w500/m9taboMOrt6h7sTLkGfOBSqp3qr.jpg",
       "background": "https://image.tmdb.org/t/p/w1280/6qgSKYgkHLL0vAVbsqRfo8KmZgL.jpg",
       "releaseInfo": "1990",
@@ -177,7 +221,7 @@
       "type": "movie",
       "name": "Lśnienie",
       "posterShape": "poster",
-      "description": "✨ AI Pick: Klasyczny, duszny horror psychologiczny pełen napięcia i obłędu.\n\nJack Torrance (Jack Nicholson) pracuje jako dozorca hotelu Panorama w górach stanu Kolorado. Pensjonat jest zamknięty na zimę, więc Jack z rodziną są jedynymi mieszkańcami budynku. Kiedy burze śnieżne blokują familię Torrance'ów w hotelu, Danny (Danny Lloyd), syn Jacka, który ma nadprzyrodzone, telepatyczne zdolności odkrywa, że pensjonat jest nawiedzony i d",
+      "description": "✨ AI Pick: Klasyczny, klaustrofobiczny horror psychologiczny o popadaniu w obłęd w odciętym hotelu.\n\nJack Torrance (Jack Nicholson) pracuje jako dozorca hotelu Panorama w górach stanu Kolorado. Pensjonat jest zamknięty na zimę, więc Jack z rodziną są jedynymi mieszkańcami budynku. Kiedy burze śnieżne blokują familię Torrance'ów w hotelu, D",
       "poster": "https://image.tmdb.org/t/p/w500/lMniGq1BYnHOdhEiLOQxGYAKATC.jpg",
       "background": "https://image.tmdb.org/t/p/w1280/AdKA2F1SzYPhSZdEbjH1Zh75UVQ.jpg",
       "releaseInfo": "1980",
@@ -188,112 +232,18 @@
       ]
     },
     {
-      "id": "tt0172495",
+      "id": "tt1160419",
       "type": "movie",
-      "name": "Gladiator",
+      "name": "Diuna",
       "posterShape": "poster",
-      "description": "✨ AI Pick: Rozjemczy dramat historyczny o zemście, honorze i brutalnych realiach Rzymu.\n\nGenerał Maximus zakończył kolejną udaną wyprawę wojenną. Zmuszony do ucieczki przez zazdrosnego o jego wpływy u Cesarza dziedzica tronu Commodusa, Maximus trafia do niewoli i zostaje gladiatorem. Powraca do Rzymu z zamiarem pomszczenia śmierci syna i żony. Wie, że jedyną siłą potężniejszą od samego Cesarza jest wola ludu, może dokonać swej zemsty, zostając n",
-      "poster": "https://image.tmdb.org/t/p/w500/1f0U34P6OFPXvfQta556VfXZqiC.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/Ar7QuJ7sJEiC0oP3I8fKBKIQD9u.jpg",
-      "releaseInfo": "2000",
-      "imdbRating": "8.5",
+      "description": "Diuna opowiada historię niezwykłej, pełnej przygód i emocji podróży Paula Atreidesa (Timothée Chalamet). Temu genialnemu i utalentowanemu młodemu człowiekowi pisane jest wspaniałe przeznaczenie, którego on sam nie jest w stanie pojąć. Najpi",
+      "poster": "https://image.tmdb.org/t/p/w500/4L3Dkdujbrq5EKcrVdWEdTEvhtb.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/xS0g3s4blsiPmtpjjb7chFjI1ip.jpg",
+      "releaseInfo": "2021",
+      "imdbRating": "8.0",
       "genres": [
-        "Akcja",
-        "Dramat",
-        "Przygodowy"
-      ]
-    },
-    {
-      "id": "tt32261958",
-      "type": "movie",
-      "name": "Verity. Coraz większy mrok",
-      "posterShape": "poster",
-      "description": "✨ AI Pick: Gęsty, pełen mroku thriller psychologiczny oparty na tajemnicach.\n\nLowen Ashleigh, początkująca pisarka, zostaje zatrudniona w tajemniczych okolicznościach jako ghostwriterka Verity Crawford. Zlecenie przybiera mroczny obrót po odkryciu przerażających notatek autobiograficznych, a dodatkowo jej relacje z Jeremym, mężem mocodawczyni, stają się coraz bardziej niejednoznaczne. W obliczu serii śmiertelnie niebezpiecznych rodzin",
-      "poster": "https://image.tmdb.org/t/p/w500/sKrVmUkFZhBVf4NdTZTm1Nti3eI.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/cKetrF2dAnQ0AMV5i4BMOs41I5P.jpg",
-      "releaseInfo": "2026",
-      "imdbRating": "6.0",
-      "genres": [
-        "Tajemnica",
-        "Thriller"
-      ]
-    },
-    {
-      "id": "tt0110912",
-      "type": "movie",
-      "name": "Pulp Fiction",
-      "posterShape": "poster",
-      "description": "✨ AI Pick: Kultowy, brutalny i inteligentny kryminał o specyficznym klimacie.\n\nPłatni mordercy, Jules i Vincent, dostają zlecenie, by odzyskać z rąk przypadkowych rabusiów tajemniczą walizkę bossa mafii. Nie dość tego, Vincent dostaje kolejną robotę - na czas nieobecności gangstera w mieście ma zaopiekować się jego poszukującą wrażeń żoną Mią. Vincent i Jules niespodziewanie wpadają po uszy, gdy przypadkowo zabijają zakładnika. Kłopoty",
-      "poster": "https://image.tmdb.org/t/p/w500/5Whi9po8MTPyUTxAioXfyXGHNQE.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/suaEOtk1N1sgg2MTM7oZd2cfVp3.jpg",
-      "releaseInfo": "1994",
-      "imdbRating": "8.8",
-      "genres": [
-        "Thriller",
-        "Kryminał",
-        "Komedia"
-      ]
-    },
-    {
-      "id": "tt1877830",
-      "type": "movie",
-      "name": "Batman",
-      "posterShape": "poster",
-      "description": "Dwa lata pod postacią Batmana i strach w sercach kryminalistów sprawiły, że Bruce Wayne ujrzał najmroczniejsze oblicze Gotham City. Mając u boku jedynie garstkę zaufanych sojuszników - w tym Alfreda Pennywortha i porucznika Jamesa Gordona - i występując przeciwko sitwie skorumpowanych urzędników oraz osobistości, samotny mściciel stał się w mniemaniu obywate",
-      "poster": "https://image.tmdb.org/t/p/w500/qpqCvFzHH8GfAteK4pkuT4Hwlhi.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/rvtdN5XkWAfGX6xDuPL6yYS2seK.jpg",
-      "releaseInfo": "2022",
-      "imdbRating": "7.8",
-      "genres": [
-        "Kryminał",
-        "Tajemnica",
-        "Thriller"
-      ]
-    },
-    {
-      "id": "tt0209144",
-      "type": "movie",
-      "name": "Memento",
-      "posterShape": "poster",
-      "description": "Mieszkający w San Francisco detektyw ubezpieczeniowy, Leonard Shelby, w wyniku wypadku traci tzw. pamięć krótkotrwałą. Wie, kim jest i pamięta wszystko sprzed wypadku, ale błyskawicznie zapomina o tym, co wydarzyło się przed chwilą. Nie wie gdzie był, co robił i planował. Przy dłuższej rozmowie zapomina od czego się zaczęła. Powracające wspomnienia śmierci ż",
-      "poster": "https://image.tmdb.org/t/p/w500/cOTgIhUEmaaNu10PuaYMI7WTvfa.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/7Wev9JMo6R5XAfz2KDvXb7oPMmy.jpg",
-      "releaseInfo": "2000",
-      "imdbRating": "8.4",
-      "genres": [
-        "Tajemnica",
-        "Thriller"
-      ]
-    },
-    {
-      "id": "tt2543164",
-      "type": "movie",
-      "name": "Nowy początek",
-      "posterShape": "poster",
-      "description": "Wybitna lingwistka Louise Banks (Amy Adams) zostaje wezwana przez siły obronne kraju, by spróbować porozumieć się z wysłannikami innej cywilizacji po tym, jak gigantyczny obiekt zawisł nieruchomo tuż nad Ziemią. Nikt tak naprawdę nie wie, czy obcy przybyli na Ziemię w celach pokojowych czy może są zwiastunem inwazji. W zespole badawczym wspomagają ją pułkown",
-      "poster": "https://image.tmdb.org/t/p/w500/evHCf9GuBDc42KvW9DRhY7pKx11.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/8MUZz7oPXQftFTslZpRP3CVMOoq.jpg",
-      "releaseInfo": "2016",
-      "imdbRating": "7.9",
-      "genres": [
-        "Dramat",
         "Sci-Fi",
-        "Tajemnica"
-      ]
-    },
-    {
-      "id": "tt0133093",
-      "type": "movie",
-      "name": "Matrix",
-      "posterShape": "poster",
-      "description": "Thomas Anderson wiedzie podwójne życie - na co dzień pracuje w koncernie Meta Cortechs jako programista, prywatnie jest genialnym hackerem, działającym pod nickiem Neo. Pewnego dnia nawiązuje z nim kontakt tajemniczy Morfeusz - człowiek, który obiecuje mu odkryć prawdę o rzeczywistości, w jakiej żyją. Prawdę o Matriksie. Prawdę o dwóch światach: prawdziwym i",
-      "poster": "https://image.tmdb.org/t/p/w500/xiCMLkZOVlxFbvWJMHuf4FJvnuX.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/tlm8UkiQsitc8rSuIAscQDCnP8d.jpg",
-      "releaseInfo": "1999",
-      "imdbRating": "8.7",
-      "genres": [
-        "Akcja",
-        "Sci-Fi"
+        "Przygodowy"
       ]
     },
     {
@@ -301,7 +251,7 @@
       "type": "movie",
       "name": "Incepcja",
       "posterShape": "poster",
-      "description": "Dom Cobb jest niezwykle sprawnym złodziejem, mistrzem w wydobywaniu wartościowych sekretów ukrytych głęboko w świadomości podczas fazy snu, kiedy umysł jest najbardziej wrażliwy. Wyjątkowe umiejętności Cobba uczyniły z niego ważnego gracza w świecie szpiegostwa przemysłowego, ale i najbardziej poszukiwanego zbiega, a za swoją pozycję zapłacił utratą wszystki",
+      "description": "Dom Cobb jest niezwykle sprawnym złodziejem, mistrzem w wydobywaniu wartościowych sekretów ukrytych głęboko w świadomości podczas fazy snu, kiedy umysł jest najbardziej wrażliwy. Wyjątkowe umiejętności Cobba uczyniły z niego ważnego gracza",
       "poster": "https://image.tmdb.org/t/p/w500/efvcvRgOAZgFC2hrPUa6YqrE1KG.jpg",
       "background": "https://image.tmdb.org/t/p/w1280/8ZTVqvKDQ8emSGUEMjsS4yHAwrp.jpg",
       "releaseInfo": "2010",
@@ -313,19 +263,50 @@
       ]
     },
     {
-      "id": "tt0120689",
+      "id": "tt0133093",
       "type": "movie",
-      "name": "Zielona mila",
+      "name": "Matrix",
       "posterShape": "poster",
-      "description": "Paul Edgecomb jest pensjonariuszem domu starców. Kiedy pewnego razu ogląda w telewizji przedwojenny film, wzrusza się i przypomina sobie dawne czasy. Ze wspomnień zwierza się koleżance, opowiadając historię ze swojej młodości, kiedy jako strażnik bloku śmierci w 1935 roku odprowadzał więźniów na krzesło elektryczne. Ostatnia droga skazańców wiodła przez kory",
-      "poster": "https://image.tmdb.org/t/p/w500/9Kew65xM3Ne96vjLaoOPcNqb6Rw.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/amZavErrjrdgDwhsIdpWxHNenIx.jpg",
+      "description": "Thomas Anderson wiedzie podwójne życie - na co dzień pracuje w koncernie Meta Cortechs jako programista, prywatnie jest genialnym hackerem, działającym pod nickiem Neo. Pewnego dnia nawiązuje z nim kontakt tajemniczy Morfeusz - człowiek, kt",
+      "poster": "https://image.tmdb.org/t/p/w500/xiCMLkZOVlxFbvWJMHuf4FJvnuX.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/tlm8UkiQsitc8rSuIAscQDCnP8d.jpg",
       "releaseInfo": "1999",
+      "imdbRating": "8.7",
+      "genres": [
+        "Akcja",
+        "Sci-Fi"
+      ]
+    },
+    {
+      "id": "tt2582802",
+      "type": "movie",
+      "name": "Whiplash",
+      "posterShape": "poster",
+      "description": "Andrew (Miles Teller) jest utalentowanym młodym perkusistą, uczniem konserwatorium muzycznego na Manhattanie. Chłopak marzy o wielkiej karierze. Aby zrealizować plany, postanawia dołączyć do szkolnej orkiestry jazzowej prowadzonej przez okr",
+      "poster": "https://image.tmdb.org/t/p/w500/4Twi6WFaiGHc0SrIhdtZRNt45xg.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/fRGxZuo7jJUWQsVg9PREb98Aclp.jpg",
+      "releaseInfo": "2014",
+      "imdbRating": "8.5",
+      "genres": [
+        "Dramat",
+        "Muzyczny",
+        "Thriller"
+      ]
+    },
+    {
+      "id": "tt0076759",
+      "type": "movie",
+      "name": "Gwiezdne wojny",
+      "posterShape": "poster",
+      "description": "Gwiezdne wojny: Część IV - Nowa nadzieja  Rycerze Jedi zostali wytępieni, a Imperium żelazną ręka sprawuje rządy nad całą galaktyką. Mała grupa Rebeliantów podejmuje walkę kradnąc tajne plany najpotężniejszej broni Imperium - tzw. Gwiazdy Ś",
+      "poster": "https://image.tmdb.org/t/p/w500/A9GSgK58GgzllTIi7eZ2BjqvOwF.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/zqkmTXzjkAgXmEWLRsY4UpTWCeo.jpg",
+      "releaseInfo": "1977",
       "imdbRating": "8.6",
       "genres": [
-        "Fantasy",
-        "Dramat",
-        "Kryminał"
+        "Przygodowy",
+        "Akcja",
+        "Sci-Fi"
       ]
     },
     {
@@ -333,7 +314,7 @@
       "type": "movie",
       "name": "Forrest Gump",
       "posterShape": "poster",
-      "description": "W ciągu trzech burzliwych dekad, Forrest zmienia się z lekceważonego inwalidy w gwiazdę amerykańskiego futbolu; z bohatera wojny w Wietnamie staje się królem krewetek; od honorów Białego Domu przechodzi w ramiona ukochanej. Jest odzwierciedleniem naszej epoki, ostatnim niewinnym w czasach, kiedy Ameryka utraciła swą niewinność. Serce podpowiada mu w sprawach",
+      "description": "W ciągu trzech burzliwych dekad, Forrest zmienia się z lekceważonego inwalidy w gwiazdę amerykańskiego futbolu; z bohatera wojny w Wietnamie staje się królem krewetek; od honorów Białego Domu przechodzi w ramiona ukochanej. Jest odzwiercied",
       "poster": "https://image.tmdb.org/t/p/w500/iixrNXX79OR7knBx1i9S51PfVlz.jpg",
       "background": "https://image.tmdb.org/t/p/w1280/66Kn4XWhkuPkJxOJyPEx4U2CUfN.jpg",
       "releaseInfo": "1994",
@@ -345,11 +326,27 @@
       ]
     },
     {
+      "id": "tt0120689",
+      "type": "movie",
+      "name": "Zielona mila",
+      "posterShape": "poster",
+      "description": "Paul Edgecomb jest pensjonariuszem domu starców. Kiedy pewnego razu ogląda w telewizji przedwojenny film, wzrusza się i przypomina sobie dawne czasy. Ze wspomnień zwierza się koleżance, opowiadając historię ze swojej młodości, kiedy jako st",
+      "poster": "https://image.tmdb.org/t/p/w500/9Kew65xM3Ne96vjLaoOPcNqb6Rw.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/amZavErrjrdgDwhsIdpWxHNenIx.jpg",
+      "releaseInfo": "1999",
+      "imdbRating": "8.6",
+      "genres": [
+        "Fantasy",
+        "Dramat",
+        "Kryminał"
+      ]
+    },
+    {
       "id": "tt0372784",
       "type": "movie",
       "name": "Batman - Początek",
       "posterShape": "poster",
-      "description": "\"Batman Początek\", dzieło cenionego reżysera Christophera Nolana, odkrywa tajemnicę narodzin legendarnego Mrocznego Rycerza. Po tragicznej śmierci rodziców, rozczarowany życiem spadkobierca fortuny Wayne'ów, Bruce (Christian Bale), podróżuje po świecie szukając środków do walki z niesprawiedliwością po to, aby obrócić strach przeciw tym, którzy go sieją. Z p",
+      "description": "\"Batman Początek\", dzieło cenionego reżysera Christophera Nolana, odkrywa tajemnicę narodzin legendarnego Mrocznego Rycerza. Po tragicznej śmierci rodziców, rozczarowany życiem spadkobierca fortuny Wayne'ów, Bruce (Christian Bale), podróżuj",
       "poster": "https://image.tmdb.org/t/p/w500/cub46jQ4bLQYYbpbSL9Q24wofS2.jpg",
       "background": "https://image.tmdb.org/t/p/w1280/9IIBboV7MCT0bTxzXHmWK1Hq558.jpg",
       "releaseInfo": "2005",
@@ -361,33 +358,407 @@
       ]
     },
     {
-      "id": "tt0120737",
+      "id": "tt0088763",
       "type": "movie",
-      "name": "Władca Pierścieni: Drużyna Pierścienia",
+      "name": "Powrót do przyszłości",
       "posterShape": "poster",
-      "description": "Ekranizacja pierwszej części trylogii Tolkiena, \"Drużyna Pierścienia\" zapoznaje widzów z czarodziejskim światem Śródziemia i jego mieszkańcami - ludźmi, hobbitami, elfami, krasnoludami, czarodziejami, trollami i orkami. W tej części trylogii młody i nieśmiały hobbit Frodo Baggins (Elijah Wood) odziedzicza pierścień - Jedyny Pierścień, narzędzie władzy absolu",
-      "poster": "https://image.tmdb.org/t/p/w500/bjWRzhXUXTNPnwptBkXQzCflVBE.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/oiwc338EoBgS4sEI2ixAny4KQKg.jpg",
-      "releaseInfo": "2001",
-      "imdbRating": "8.9",
+      "description": "Połowa lat 80, miasteczko Hill Valley... Młody, sympatyczny Marty (Michael J. Fox) przyjaźni się z pewnym osobliwym, starszym człowiekiem, doktorem Emmetem Brownem (Christopher Lloyd). Kiedy Marty przenosi się w czasie za pomocą wehikułu cz",
+      "poster": "https://image.tmdb.org/t/p/w500/2fEoQxuMRzebtqwHICuyM6B0HTH.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/5bzPWQ2dFUl2aZKkp7ILJVVkRed.jpg",
+      "releaseInfo": "1985",
+      "imdbRating": "8.5",
       "genres": [
         "Przygodowy",
-        "Fantasy",
+        "Komedia",
+        "Sci-Fi"
+      ]
+    },
+    {
+      "id": "tt0083658",
+      "type": "movie",
+      "name": "Łowca androidów",
+      "posterShape": "poster",
+      "description": "\"Blade Runner\" opowiada o historii jednego z Łowców Androidów, Ricka Deckarda. Replikanci, bo tak nazwano tych androidów, byli używani do niebezpiecznych badań i kolonizacji innych planet. Po krwawym buncie zespołu androidów na pozaziemskie",
+      "poster": "https://image.tmdb.org/t/p/w500/ulibbSdDYniRyx110vhrJyNd3GL.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/2spEHYDcyE9r9mS7AFEscfKVDzO.jpg",
+      "releaseInfo": "1982",
+      "imdbRating": "8.1",
+      "genres": [
+        "Sci-Fi",
+        "Dramat",
+        "Thriller"
+      ]
+    },
+    {
+      "id": "tt0172495",
+      "type": "movie",
+      "name": "Gladiator",
+      "posterShape": "poster",
+      "description": "Generał Maximus zakończył kolejną udaną wyprawę wojenną. Zmuszony do ucieczki przez zazdrosnego o jego wpływy u Cesarza dziedzica tronu Commodusa, Maximus trafia do niewoli i zostaje gladiatorem. Powraca do Rzymu z zamiarem pomszczenia śmie",
+      "poster": "https://image.tmdb.org/t/p/w500/1f0U34P6OFPXvfQta556VfXZqiC.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/Ar7QuJ7sJEiC0oP3I8fKBKIQD9u.jpg",
+      "releaseInfo": "2000",
+      "imdbRating": "8.5",
+      "genres": [
+        "Akcja",
+        "Dramat",
+        "Przygodowy"
+      ]
+    },
+    {
+      "id": "tt3659388",
+      "type": "movie",
+      "name": "Marsjanin",
+      "posterShape": "poster",
+      "description": "Potężna burza piaskowa sprawia, że sześcioosobowa marsjańska ekspedycja, w której skład wchodzi Mark Watney (Matt Damon), musi ratować się ucieczką z Czerwonej Planety. Kiedy ciężko ranny Mark odzyskuje przytomność, stwierdza, że został na",
+      "poster": "https://image.tmdb.org/t/p/w500/qS3n6AJD302spmHx5TSs88ICAMo.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/lzMS0CI3FLQYC5EgJoWeIaEt0lm.jpg",
+      "releaseInfo": "2015",
+      "imdbRating": "8.0",
+      "genres": [
+        "Sci-Fi",
+        "Dramat",
+        "Przygodowy"
+      ]
+    },
+    {
+      "id": "tt0209144",
+      "type": "movie",
+      "name": "Memento",
+      "posterShape": "poster",
+      "description": "Mieszkający w San Francisco detektyw ubezpieczeniowy, Leonard Shelby, w wyniku wypadku traci tzw. pamięć krótkotrwałą. Wie, kim jest i pamięta wszystko sprzed wypadku, ale błyskawicznie zapomina o tym, co wydarzyło się przed chwilą. Nie wie",
+      "poster": "https://image.tmdb.org/t/p/w500/cOTgIhUEmaaNu10PuaYMI7WTvfa.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/7Wev9JMo6R5XAfz2KDvXb7oPMmy.jpg",
+      "releaseInfo": "2000",
+      "imdbRating": "8.4",
+      "genres": [
+        "Tajemnica",
+        "Thriller"
+      ]
+    },
+    {
+      "id": "tt0095016",
+      "type": "movie",
+      "name": "Szklana pułapka",
+      "posterShape": "poster",
+      "description": "Nakatomi Plaza, Los Angeles. Trwa gwiazdkowe przyjęcie dla pracowników Nakatomi Corporation. Radosny nastrój zmienia się w paraliżujący strach, kiedy w ciągu kilku minut budynek zostaje opanowany przez grupę terrorystów z Hansem Gruberem (A",
+      "poster": "https://image.tmdb.org/t/p/w500/qGQYMBuC3A6s6Jp3tHuDUCk09ZC.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/bvk2AAH64lP2YZs02Q3jskfHT8j.jpg",
+      "releaseInfo": "1988",
+      "imdbRating": "8.2",
+      "genres": [
+        "Akcja",
+        "Thriller"
+      ]
+    },
+    {
+      "id": "tt2543164",
+      "type": "movie",
+      "name": "Nowy początek",
+      "posterShape": "poster",
+      "description": "Wybitna lingwistka Louise Banks (Amy Adams) zostaje wezwana przez siły obronne kraju, by spróbować porozumieć się z wysłannikami innej cywilizacji po tym, jak gigantyczny obiekt zawisł nieruchomo tuż nad Ziemią. Nikt tak naprawdę nie wie, c",
+      "poster": "https://image.tmdb.org/t/p/w500/evHCf9GuBDc42KvW9DRhY7pKx11.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/8MUZz7oPXQftFTslZpRP3CVMOoq.jpg",
+      "releaseInfo": "2016",
+      "imdbRating": "7.9",
+      "genres": [
+        "Dramat",
+        "Sci-Fi",
+        "Tajemnica"
+      ]
+    },
+    {
+      "id": "tt0482571",
+      "type": "movie",
+      "name": "Prestiż",
+      "posterShape": "poster",
+      "description": "Tajemnicza opowieść o dwóch iluzjonistach między którymi rodzi się zażarta rywalizacja, która przeradza się w wojnę na sztuczki i nieposkromione pragnienie odkrycia tajemnic zawodowych rywala. Gdy nadchodzi chwila konfrontacji obu bohaterów",
+      "poster": "https://image.tmdb.org/t/p/w500/osBXpsFTRtpXpnxo81XRceymWNj.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/yaExZh6qE2cfyK3o4kAMEq0mkgy.jpg",
+      "releaseInfo": "2006",
+      "imdbRating": "8.5",
+      "genres": [
+        "Dramat",
+        "Tajemnica",
+        "Sci-Fi"
+      ]
+    },
+    {
+      "id": "tt0119217",
+      "type": "movie",
+      "name": "Buntownik z wyboru",
+      "posterShape": "poster",
+      "description": "Will Hunting to \"skłócony z życiem\" młody chłopak. Nie ma większych ambicji, niewiele oczekuje od losu. Pracuje dorywczo, a wieczorami włóczy się po okolicznych barach... do czasu! Zwrot w jego życiu następuje, gdy nieoczekiwanie odkryte zo",
+      "poster": "https://image.tmdb.org/t/p/w500/8SYT3PE0vT3IvEDY9xuQ9c4P5EW.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/xj1Sv1xm4Y0ydBueGuf10Y9qM0O.jpg",
+      "releaseInfo": "1997",
+      "imdbRating": "8.4",
+      "genres": [
+        "Dramat"
+      ]
+    },
+    {
+      "id": "tt6710474",
+      "type": "movie",
+      "name": "Wszystko wszędzie naraz",
+      "posterShape": "poster",
+      "description": "Evelyn Wang, borykająca się z trudami codzienności mama w średnim wieku, natrafia na klucz do „multiwersum”: sieci przecinających się ze sobą światów, gdzie może zbadać wszystkie drogi życiowe, którymi nie poszła: począwszy od gwiazdy filmo",
+      "poster": "https://image.tmdb.org/t/p/w500/jBJJVeYcfEQPTn9nEL3kv4jgd2D.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/fIwiFha3WPu5nHkBeMQ4GzEk0Hv.jpg",
+      "releaseInfo": "2022",
+      "imdbRating": "7.7",
+      "genres": [
+        "Akcja",
+        "Przygodowy",
+        "Sci-Fi"
+      ]
+    },
+    {
+      "id": "tt6644200",
+      "type": "movie",
+      "name": "Ciche miejsce",
+      "posterShape": "poster",
+      "description": "\"WSTRZĄSAJĄCY, ELEKTRYZUJĄCY\" thriller, o rodzinie, która zmuszona jest wieść życie w całkowitej ciszy, by uniknąć ataku tajemniczych, krwiożerczych stworzeń. Zdając sobie sprawę, że każdy, nawet najlżejszy dźwięk, szept, odgłos kroków może",
+      "poster": "https://image.tmdb.org/t/p/w500/1YupNOLZYJzzcyKXAiDEVIHAZzi.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/nHRUtBwFNnNN70vcQ7lAsjc2T6S.jpg",
+      "releaseInfo": "2018",
+      "imdbRating": "7.5",
+      "genres": [
+        "Horror",
+        "Dramat",
+        "Sci-Fi"
+      ]
+    },
+    {
+      "id": "tt1457767",
+      "type": "movie",
+      "name": "Obecność",
+      "posterShape": "poster",
+      "description": "Prawdziwą historia Eda i Lorraine Warrenów, światowej sławy badaczy zjawisk paranormalnych, którzy zostali wezwani przez rodzinę terroryzowaną na odludnej farmie przez mroczną zjawę. Zmuszeni do konfrontacji z potężnym demonem, Warrenowie s",
+      "poster": "https://image.tmdb.org/t/p/w500/ymB7nzBRhjeVvOoONJbGuhWqXDQ.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/ecKQlAEG95k62SMGhvX83oEqANK.jpg",
+      "releaseInfo": "2013",
+      "imdbRating": "7.5",
+      "genres": [
+        "Horror",
+        "Thriller"
+      ]
+    },
+    {
+      "id": "tt6723592",
+      "type": "movie",
+      "name": "Tenet",
+      "posterShape": "poster",
+      "description": "Agent CIA (John David Washington) zwany Protagonistą, pewnego dnia zostaje zwerbowany do tajemniczej organizacji Tenet. Jego głównym zadaniem staje się wytropienie niebezpiecznych ludzi powiązanych z technologią służącą do manipulacji czase",
+      "poster": "https://image.tmdb.org/t/p/w500/IveefzhRc6Zdd5gzQw3VFjitZP.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/mQOUyqDybTqxl73hO5LujCZsM1o.jpg",
+      "releaseInfo": "2020",
+      "imdbRating": "7.3",
+      "genres": [
+        "Akcja",
+        "Thriller",
+        "Sci-Fi"
+      ]
+    },
+    {
+      "id": "tt0120382",
+      "type": "movie",
+      "name": "Truman Show",
+      "posterShape": "poster",
+      "description": "Truman Burbank mieszka w uroczym nadmorskim miasteczku i wiedzie przeciętne, raczej szczęśliwe życie u boku kochającej żony Meryl. To, co dla wielu byłoby nieziszczalnym marzeniem, Truman otrzymał bez specjalnego wysiłku. Właśnie - otrzymał",
+      "poster": "https://image.tmdb.org/t/p/w500/4BuOoIULkVhVYMKGg0JISxgl34f.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/rmiG2uwcNoGFmBKMoa1pIcf514L.jpg",
+      "releaseInfo": "1998",
+      "imdbRating": "8.2",
+      "genres": [
+        "Komedia",
+        "Dramat"
+      ]
+    },
+    {
+      "id": "tt0167404",
+      "type": "movie",
+      "name": "Szósty zmysł",
+      "posterShape": "poster",
+      "description": "Do domu mieszkającego w Filadelfii psychiatry, dr. Malcolma Crowe’a (Bruce Willis), i jego żony Anny (Olivia Williams) włamuje się niezrównoważony psychicznie pacjent Vincent Gray (Donnie Wahlberg), który oskarża doktora o to, że nie potraf",
+      "poster": "https://image.tmdb.org/t/p/w500/8TIFz8j24cvDwptHJiacjCx25gT.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/6TjllWT3cGrPFyqDXurVZ3L8bBi.jpg",
+      "releaseInfo": "1999",
+      "imdbRating": "8.2",
+      "genres": [
+        "Tajemnica",
+        "Thriller",
+        "Dramat"
+      ]
+    },
+    {
+      "id": "tt0060196",
+      "type": "movie",
+      "name": "Dobry, zły i brzydki",
+      "posterShape": "poster",
+      "description": "Obraz ten jest ostatnią częścią \"dolarowej\" trylogii Sergia Leone. Bohaterami filmu są trzej mężczyźni: Zły - bezwzględny łowca nagród, Brzydki - wielokrotny przestępca, Dobry - łowca głów z zasadami. Wszyscy trzej usiłują dotrzeć do ukryte",
+      "poster": "https://image.tmdb.org/t/p/w500/48UDOsbi1D47Iu0h2JnkZU2GXna.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/x4biAVdPVCghBlsVIzB6NmbghIz.jpg",
+      "releaseInfo": "1966",
+      "imdbRating": "8.8",
+      "genres": [
+        "Western"
+      ]
+    },
+    {
+      "id": "tt0062622",
+      "type": "movie",
+      "name": "2001: Odyseja kosmiczna",
+      "posterShape": "poster",
+      "description": "\"2001: Odyseja kosmiczna\" to wyprawa w krainę jutra, mapa ludzkiego przeznaczenia, droga do nieskończoności i fascynująca opowieść o starciu człowieka z maszyną - arcydzieło sztuki filmowej, które wyróżniono Oscarem za efekty specjalne. Ins",
+      "poster": "https://image.tmdb.org/t/p/w500/z5m9wsdN9qDP3zrxAiB76Zmui1q.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/w5IDXtifKntw0ajv2co7jFlTQDM.jpg",
+      "releaseInfo": "1968",
+      "imdbRating": "8.3",
+      "genres": [
+        "Sci-Fi",
+        "Tajemnica",
+        "Przygodowy"
+      ]
+    },
+    {
+      "id": "tt0075148",
+      "type": "movie",
+      "name": "Rocky",
+      "posterShape": "poster",
+      "description": "Rocky (Sylvester Stallone) jest zawodnikiem klubu z Filadelfii, który nie ma na koncie żadnych większych sukcesów, jednak, przewrotność losu sprawia, że to właśnie jego wybiera mistrz świata wagi ciężkiej Apollo Creed (Carl Weathers) na swe",
+      "poster": "https://image.tmdb.org/t/p/w500/cLPpUmrgNukKILlxmlR8c5jfPkk.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/bacOuUnRBoAO1NjMfsAGX2EKRrS.jpg",
+      "releaseInfo": "1976",
+      "imdbRating": "8.1",
+      "genres": [
+        "Dramat"
+      ]
+    },
+    {
+      "id": "tt0113277",
+      "type": "movie",
+      "name": "Gorączka",
+      "posterShape": "poster",
+      "description": "Kiedy Al Pacino i Robert De Niro wyrównują rachunki, \"Gorączka\" gwałtownie wzrasta. Film w reżyserii i na podstawie scenariusza Michaela Manna składa się z niesamowitych ujęć, w których scenę napadu na bank Mike Clark z \"USA Today\" nazwał \"",
+      "poster": "https://image.tmdb.org/t/p/w500/ksc8jAUScgrtXomBPnoXLlktEV.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/uI22JkEMediWyiRqhllNqeeGtW0.jpg",
+      "releaseInfo": "1995",
+      "imdbRating": "8.3",
+      "genres": [
+        "Kryminał",
+        "Dramat",
         "Akcja"
       ]
     },
     {
-      "id": "tt12042730",
+      "id": "tt0096163",
       "type": "movie",
-      "name": "Projekt Hail Mary",
+      "name": "Zniknięcie",
       "posterShape": "poster",
-      "description": "📌 Z Twojej listy Do Obejrzenia\n\nNauczyciel nauk ścisłych Ryland Grace budzi się na statku kosmicznym lata świetlne od domu, nie pamiętając, kim jest ani jak się tam znalazł. Gdy wraca mu pamięć, zaczyna odkrywać swoją misję: rozwiązać zagadkę tajemniczej substancji powodującej wygaśnięcie słońca. Musi wykorzystać swoją wiedzę naukową i niekonwencjonalne pomysły, aby ocalić wszystko na Ziem",
-      "poster": "https://image.tmdb.org/t/p/w500/sQWgdoo3qM6dMLdpfXD804XZhwY.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/2I1OFQJ0L9T0dpU6FobKFWV2PxX.jpg",
-      "releaseInfo": "2026",
-      "imdbRating": "8.2",
+      "description": "Para młodych kochanków - Rex i Saskia wybrali się za miasto, by cieszyć się sobą i latem, by spędzić razem kilka dni. Gdy zatrzymali się na krótki odpoczynek na parkingu przydrożnego baru, nieopodal przystanku autobusowego, Saskia niezauważ",
+      "poster": "https://image.tmdb.org/t/p/w500/mhjbVeMb3nEw4H2VWakU62BRhsu.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/gcXbxHjkUwLV4HrE2oJcbP7UGTA.jpg",
+      "releaseInfo": "1988",
+      "imdbRating": "7.6",
+      "genres": [
+        "Thriller",
+        "Tajemnica"
+      ]
+    },
+    {
+      "id": "tt0064505",
+      "type": "movie",
+      "name": "Włoska robota",
+      "posterShape": "poster",
+      "description": "Charlie Croker, któremu złodziejski fach zawsze wydawał się najlepszym sposobem na zdobywanie pieniędzy, trafia do więzienia. Gdy opuszcza zakład, przyjaciel zdradza mu plan skoku stulecia. Akcja ma być przeprowadzona we Włoszech z pomocą z",
+      "poster": "https://image.tmdb.org/t/p/w500/8NOw3HPHkcBndJW2K6ofbcSb7WD.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/jkYdRAhshaRwiRAB4KdDz1Ocj4e.jpg",
+      "releaseInfo": "1969",
+      "imdbRating": "7.2",
+      "genres": [
+        "Kryminał",
+        "Komedia",
+        "Thriller"
+      ]
+    },
+    {
+      "id": "tt2084970",
+      "type": "movie",
+      "name": "Gra tajemnic",
+      "posterShape": "poster",
+      "description": "Nieprzeciętnie utalentowany brytyjski matematyk Alan Turing w kluczowym momencie II wojny światowej łamie niemiecki kod Enigmy. Po wojnie prowadzi badania, których efektem jest powstanie komputera. Mimo ogromnych zasług geniusz staje się of",
+      "poster": "https://image.tmdb.org/t/p/w500/2gh7XNJXzM0dWpQ6dMrm0T1HXuP.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/8FCHJ21JBQOgATY2WI8vwYAiXg8.jpg",
+      "releaseInfo": "2014",
+      "imdbRating": "8.0",
+      "genres": [
+        "Historyczny",
+        "Dramat",
+        "Thriller",
+        "Wojenny"
+      ]
+    },
+    {
+      "id": "tt0338013",
+      "type": "movie",
+      "name": "Zakochany bez pamięci",
+      "posterShape": "poster",
+      "description": "Joel odkrywa, że jego wieloletnia dziewczyna Clementine, po rozpadnięciu się ich związku poddała się eksperymentalnej operacji doktora Howarda Mierzwiaka, polegającej na wymazaniu z pamięci wszelkich wspomnień o swoim byłym ukochanym. Sfrus",
+      "poster": "https://image.tmdb.org/t/p/w500/n6QrMP8FjQyWOfdfJnaemhNrp6a.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/95qi5TJMIBI5VzWHia88Pbrye7Z.jpg",
+      "releaseInfo": "2004",
+      "imdbRating": "8.3",
       "genres": [
         "Sci-Fi",
+        "Dramat",
+        "Romans"
+      ]
+    },
+    {
+      "id": "tt8946378",
+      "type": "movie",
+      "name": "Na noże",
+      "posterShape": "poster",
+      "description": "Słynny autor powieści kryminalnych Harlan Trombley zostaje znaleziony martwy w swej posiadłości dzień po 85-tych urodzinach. Śledztwo prowadzi równie elegancki, co dociekliwy detektyw Benoit Blanc. Dzień przed fatalnym zejściem Trombleya w",
+      "poster": "https://image.tmdb.org/t/p/w500/fIcDjkeKcLcKuADQHK0MKl5uag2.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/4HWAQu28e2yaWrtupFPGFkdNU7V.jpg",
+      "releaseInfo": "2019",
+      "imdbRating": "7.9",
+      "genres": [
+        "Komedia",
+        "Kryminał",
+        "Tajemnica"
+      ]
+    },
+    {
+      "id": "tt0047396",
+      "type": "movie",
+      "name": "Okno na podwórze",
+      "posterShape": "poster",
+      "description": "Kiedy fotograf J.B. „Jeff” Jeffries łamie nogę i zostaje przykuty do wózka inwalidzkiego, jego obsesją staje się obserwowanie życia prywatnego sąsiadów. Podejrzewając pewnego sprzedawcę o zamordowanie żony, Jeffries prosi swoją przyjaciółkę",
+      "poster": "https://image.tmdb.org/t/p/w500/oQVvQbwMa4Td1rWWYZCjIUMgyv4.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/5bN06p5OwRUEqcfrtNs5egV16yb.jpg",
+      "releaseInfo": "1954",
+      "imdbRating": "8.4",
+      "genres": [
+        "Thriller",
+        "Tajemnica",
+        "Dramat"
+      ]
+    },
+    {
+      "id": "tt0332452",
+      "type": "movie",
+      "name": "Troja",
+      "posterShape": "poster",
+      "description": "Ludzie walczą od stuleci. Niektórzy ze względu na władzę, inni z powodu chwały lub honoru, niektórzy zaś z miłości. W starożytnej Grecji namiętność, jaka połączyła parę najbardziej znanych kochanków w literaturze świata - Parysa, księcia Tr",
+      "poster": "https://image.tmdb.org/t/p/w500/zXfcFQCjNWACKfkhwYpAIcQbG7k.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/ZPcC5hJh21QiW0jmhMQhZeSoGu.jpg",
+      "releaseInfo": "2004",
+      "imdbRating": "7.3",
+      "genres": [
+        "Akcja",
         "Przygodowy"
       ]
     },
@@ -407,243 +778,11 @@
       ]
     },
     {
-      "id": "tt7526136",
-      "type": "movie",
-      "name": "W sercu dziczy",
-      "posterShape": "poster",
-      "description": "Po tragicznej katastrofie lotniczej, oficer sił specjalnych James Belmont i jego pies bojowy Odin znajdują się w samym sercu alaskańskiej dziczy. Razem są zmuszeni do brutalnej walki o przetrwanie w obliczu żywiołów.",
-      "poster": "https://image.tmdb.org/t/p/w500/eGRIWQswCb5Jz1KHrT4ir1dXxDD.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/yE766yhgg98tKwTKd8CyNvAtmn6.jpg",
-      "releaseInfo": "2026",
-      "imdbRating": "7.1",
-      "genres": [
-        "Przygodowy",
-        "Thriller"
-      ]
-    },
-    {
-      "id": "tt28535715",
-      "type": "movie",
-      "name": "Upadek wieloryba",
-      "posterShape": "poster",
-      "description": "Po śmierci ojca Jay Gardiner nurkuje u wybrzeży Kalifornii, próbując odnaleźć jego szczątki. Gdy niespodziewanie zostaje połknięty przez ogromnego kaszalota, jego misja zamienia się w desperacką walkę o przetrwanie. Uwięziony we wnętrzu wieloryba, dysponując zapasem tlenu na zaledwie godzinę, Jay musi wykorzystać wszystko, czego nauczył go ojciec, by zachowa",
-      "poster": "https://image.tmdb.org/t/p/w500/hilQ76Y9EdwFMUeOHrkrS4KXMCa.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/uCA9Uz9Iq7PxCc21S5cRrjyEn2x.jpg",
-      "releaseInfo": "2026",
-      "imdbRating": "6.5",
-      "genres": [
-        "Thriller"
-      ]
-    },
-    {
-      "id": "tt37287335",
-      "type": "movie",
-      "name": "Obsesja",
-      "posterShape": "poster",
-      "description": "Bear platonicznie zakochany w swojej przyjaciółce Nikki, chce zdobyć serce ukochanej i postanawia spełnić swoje marzenie za pomocą taniej zabawki spełniające życzenia \"One Wish Willow\". Zabawka naprawdę działa i chłopak otrzymuje dokładnie to, o co prosił, ale wkrótce odkrywa, że niektóre pragnienia mają mroczną, złowrogą cenę.",
-      "poster": "https://image.tmdb.org/t/p/w500/yLMbHFNQ900b5M7kXujcJ5tkGrv.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/5lTZyuBTNOfawsfPT8Q0cIg6qAF.jpg",
-      "releaseInfo": "2026",
-      "imdbRating": "7.8",
-      "genres": [
-        "Horror",
-        "Thriller"
-      ]
-    },
-    {
-      "id": "tt27165187",
-      "type": "movie",
-      "name": "Koniec ulicy Dębowej",
-      "posterShape": "poster",
-      "description": "Gdy kosmiczne zjawisko przenosi całe podmiejskie osiedle w nieznane miejsce, rodzina Plattów jednoczy siły, aby przetrwać w nowej rzeczywistości.",
-      "poster": "https://image.tmdb.org/t/p/w500/8deNRbzUW7Zh5RGiFIdwEbVtNjC.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/w9AiymbmQGt3jdtsm78HdfKkChy.jpg",
-      "releaseInfo": "2026",
-      "imdbRating": "6.1",
-      "genres": [
-        "Sci-Fi",
-        "Tajemnica",
-        "Thriller"
-      ]
-    },
-    {
-      "id": "tt21285562",
-      "type": "movie",
-      "name": "Gwiazdozbiór Psa",
-      "posterShape": "poster",
-      "description": "Akcja rozgrywa się w Kolorado po pandemii grypy, która zabiła większość ludzkości, gdzie obserwujemy poczynania garstki ocalałych. Cywilny pilot o imieniu Hig mieszka w hangarze lotniczym ze swoim psem i towarzyszy im były żołnierz Bangley, pełniący rolę ich ochroniarza. Podczas walki o przetrwanie przyjdzie im nagle odebrać tajemniczą wiadomość, a ich życie",
-      "poster": "https://image.tmdb.org/t/p/w500/kywmjGFWDlOsmQEyPq63fJFcBXy.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/3k7GzxOdLZkN3eZsuhLi2eRzkXO.jpg",
-      "releaseInfo": "2026",
-      "imdbRating": "6.2",
-      "genres": [
-        "Akcja",
-        "Thriller",
-        "Sci-Fi"
-      ]
-    },
-    {
-      "id": "tt26657236",
-      "type": "movie",
-      "name": "Backrooms. Bez wyjścia",
-      "posterShape": "poster",
-      "description": "Clark natrafia w podziemiach swojego sklepu na przejście do niepokojącej, na pierwszy rzut oka pustej plątaniny niekończących się korytarzy. Kiedy opowiada o tym swojej terapeutce, kobieta uznaje, że mogą to być omamy zapowiadające pogorszenie jego stanu psychicznego. Sytuacja zmienia się, gdy Clark przestaje przychodzić na wizyty — zaniepokojona terapeutka",
-      "poster": "https://image.tmdb.org/t/p/w500/3E9KVlHelP6E0MGVvhV9Hp7yXEi.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/QNE9Ihuas4duMHJYGQgAcuRtXz.jpg",
-      "releaseInfo": "2026",
-      "imdbRating": "6.7",
-      "genres": [
-        "Horror",
-        "Tajemnica",
-        "Sci-Fi"
-      ]
-    },
-    {
-      "id": "tt15047880",
-      "type": "movie",
-      "name": "Dzień objawienia",
-      "posterShape": "poster",
-      "description": "Ekspert ds. cyberbezpieczeństwa wpada na trop globalnego spisku. Potężna korporacja Wardex od lat ukrywa informacje o kontakcie z pozaziemską inteligencją. Następuje wyścig z czasem o ujawnienie prawdy, zanim potężne siły zdołają ją stłumić. Jak świat zareaguje na szokujący fakt, że ludzkość może nie być sama we wszechświecie?",
-      "poster": "https://image.tmdb.org/t/p/w500/AsTNDKxTltcNuNjn9COdl9dz4OG.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/1e0KDRYKRPHiVNj8yQKYuU2jVyQ.jpg",
-      "releaseInfo": "2026",
-      "imdbRating": "6.4",
-      "genres": [
-        "Sci-Fi",
-        "Thriller"
-      ]
-    },
-    {
-      "id": "tt27543632",
-      "type": "movie",
-      "name": "Pomoc domowa",
-      "posterShape": "poster",
-      "description": "Milli ma za sobą niełatwą przeszłość, więc to czego dziś szuka, to spokojna przystań z dala od zgiełku i potencjalnych kłopotów. Chętnie więc zatrudnia się jako pomoc domowa w wielkim domu bogatego małżeństwa Winchesterów. Sprząta, gotuje, odbiera ze szkoły córkę swych pracodawców, a wolne chwile spędza samotnie w małym pokoju na poddaszu. Choć zachowania do",
-      "poster": "https://image.tmdb.org/t/p/w500/dBrHjS0OyjuYX09EqVxGTzVe2LV.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/zTnAnYIn0Iv3cn0ZHlzLhou3ybm.jpg",
-      "releaseInfo": "2025",
-      "imdbRating": "6.7",
-      "genres": [
-        "Tajemnica",
-        "Thriller"
-      ]
-    },
-    {
-      "id": "tt31193180",
-      "type": "movie",
-      "name": "Grzesznicy",
-      "posterShape": "poster",
-      "description": "Chcąc zostawić za sobą burzliwą przeszłość, bracia bliźniacy wracają do rodzinnego miasta, żeby zacząć życie od nowa. Na miejscu przekonują się, że czeka na nich jeszcze gorsze zło.",
-      "poster": "https://image.tmdb.org/t/p/w500/xX737WktKAaCfPMTPVZMqyQna2Y.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/sqkSVOijtdqP1yPQ8vZidxXFauQ.jpg",
-      "releaseInfo": "2025",
-      "imdbRating": "7.5",
-      "genres": [
-        "Horror",
-        "Akcja",
-        "Thriller"
-      ]
-    },
-    {
-      "id": "tt26581740",
-      "type": "movie",
-      "name": "Zniknięcia",
-      "posterShape": "poster",
-      "description": "Dzieci z jednej klasy, poza jednym chłopcem, tajemniczo przepadają bez wieści tej samej nocy. Rozpoczyna się śledztwo, które szybko odmienia życie ich nauczycielki, Justine Gandy w koszmar. Społeczność miasteczka odwraca się od niej, a dyrektor szkoły zawiesza ją w obowiązkach. Nękana niepokojącymi snami i coraz bardziej zdesperowana, postanawia na własną rę",
-      "poster": "https://image.tmdb.org/t/p/w500/fr5qImekooiYvI3VYijy6cRvcPF.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/8VyTWJrNEyV2MTWvniDVp0MpOAe.jpg",
-      "releaseInfo": "2025",
-      "imdbRating": "7.4",
-      "genres": [
-        "Horror",
-        "Tajemnica"
-      ]
-    },
-    {
-      "id": "tt31349844",
-      "type": "movie",
-      "name": "Runner",
-      "posterShape": "poster",
-      "description": "Hank Malone, były żołnierz przyzwyczajony do realizowania najtrudniejszych zadań, otrzymuje pozornie prostą misję: dostarczyć zdrową wątrobę potrzebną do pilnego przeszczepu siedmioletniej dziewczynki. Wraz z nieoczekiwanym partnerem Benem Bishopem wyrusza w drogę, która szybko zamienia się w desperacki wyścig z czasem.",
-      "poster": "https://image.tmdb.org/t/p/w500/fIwdJQM6xKnKPi0TeN3ubtqHJCS.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/npXZNWjOEYrqdMDPQ11SGBrXqAG.jpg",
-      "releaseInfo": "2026",
-      "imdbRating": "6.2",
-      "genres": [
-        "Akcja",
-        "Komedia",
-        "Thriller"
-      ]
-    },
-    {
-      "id": "tt1160419",
-      "type": "movie",
-      "name": "Diuna",
-      "posterShape": "poster",
-      "description": "Diuna opowiada historię niezwykłej, pełnej przygód i emocji podróży Paula Atreidesa (Timothée Chalamet). Temu genialnemu i utalentowanemu młodemu człowiekowi pisane jest wspaniałe przeznaczenie, którego on sam nie jest w stanie pojąć. Najpierw jednak Paul musi się udać na najbardziej niebezpieczną planetę we wszechświecie, żeby ratować rodzinę i rodaków. Na",
-      "poster": "https://image.tmdb.org/t/p/w500/4L3Dkdujbrq5EKcrVdWEdTEvhtb.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/8xNrXo8qmAeW3thE0pbvEnoHJYj.jpg",
-      "releaseInfo": "2021",
-      "imdbRating": "8.0",
-      "genres": [
-        "Sci-Fi",
-        "Przygodowy"
-      ]
-    },
-    {
-      "id": "tt6644200",
-      "type": "movie",
-      "name": "Ciche miejsce",
-      "posterShape": "poster",
-      "description": "\"WSTRZĄSAJĄCY, ELEKTRYZUJĄCY\" thriller, o rodzinie, która zmuszona jest wieść życie w całkowitej ciszy, by uniknąć ataku tajemniczych, krwiożerczych stworzeń. Zdając sobie sprawę, że każdy, nawet najlżejszy dźwięk, szept, odgłos kroków może sprowadzić na nich śmierć, Evelyn i Lee starają się za wszelką cenę ochronić swe dzieci i znaleźć sposób na pokonanie p",
-      "poster": "https://image.tmdb.org/t/p/w500/1YupNOLZYJzzcyKXAiDEVIHAZzi.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/nHRUtBwFNnNN70vcQ7lAsjc2T6S.jpg",
-      "releaseInfo": "2018",
-      "imdbRating": "7.5",
-      "genres": [
-        "Horror",
-        "Dramat",
-        "Sci-Fi"
-      ]
-    },
-    {
-      "id": "tt5052448",
-      "type": "movie",
-      "name": "Uciekaj!",
-      "posterShape": "poster",
-      "description": "Wstrząsający thriller \"Uciekaj!\" to historia młodego czarnoskórego chłopaka, Chrisa Washingtona (Daniel Kaluuya), który wybiera się z zapoznawczą wizytą do posiadłości rodziców jego białej dziewczyny, Rose Armitage (Allison Williams). Szybko orientuje się, że atmosfera domu jest, mówiąc delikatnie, dziwna. Nie spodziewa się jednak, że powodem zaproszenia nie",
-      "poster": "https://image.tmdb.org/t/p/w500/lnvWEZcADx3UvoMW6LVfDMRLv8y.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/bBQHALHRAaaORlPNXv7fNcRXYdx.jpg",
-      "releaseInfo": "2017",
-      "imdbRating": "7.8",
-      "genres": [
-        "Tajemnica",
-        "Thriller",
-        "Horror"
-      ]
-    },
-    {
-      "id": "tt3659388",
-      "type": "movie",
-      "name": "Marsjanin",
-      "posterShape": "poster",
-      "description": "Potężna burza piaskowa sprawia, że sześcioosobowa marsjańska ekspedycja, w której skład wchodzi Mark Watney (Matt Damon), musi ratować się ucieczką z Czerwonej Planety. Kiedy ciężko ranny Mark odzyskuje przytomność, stwierdza, że został na Marsie sam w zdewastowanym przez wichurę obozie, z minimalnymi zapasami powietrza i żywności, a na dodatek bez łączności",
-      "poster": "https://image.tmdb.org/t/p/w500/qS3n6AJD302spmHx5TSs88ICAMo.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/lzMS0CI3FLQYC5EgJoWeIaEt0lm.jpg",
-      "releaseInfo": "2015",
-      "imdbRating": "8.0",
-      "genres": [
-        "Sci-Fi",
-        "Dramat",
-        "Przygodowy"
-      ]
-    },
-    {
       "id": "tt30144839",
       "type": "movie",
       "name": "Jedna bitwa po drugiej",
       "posterShape": "poster",
-      "description": "Po 16 latach od udanego ataku na więzienie, przeprowadzonego na zlecenie grupy rewolucjonistów, ich były lider Bob Ferguson ukrywa się na pustyni, starając się uciec przed swoim śmiertelnym wrogiem - pułkownikiem Stevenem Lockjawem. Gdy jego córka, Willa Ferguson, zostaje porwana, na jaw wychodzą nieoczekiwane sojusze, a pomocą służy mu dawny mentor - Sensei",
+      "description": "Po 16 latach od udanego ataku na więzienie, przeprowadzonego na zlecenie grupy rewolucjonistów, ich były lider Bob Ferguson ukrywa się na pustyni, starając się uciec przed swoim śmiertelnym wrogiem - pułkownikiem Stevenem Lockjawem. Gdy jeg",
       "poster": "https://image.tmdb.org/t/p/w500/iOyZtndmwT80IRt1esLpisXPDy.jpg",
       "background": "https://image.tmdb.org/t/p/w1280/hiazLNa1UXuX35OTnMQRKOx3eTk.jpg",
       "releaseInfo": "2025",
@@ -655,19 +794,49 @@
       ]
     },
     {
-      "id": "tt31450459",
+      "id": "tt0371746",
       "type": "movie",
-      "name": "Digger",
+      "name": "Iron Man",
       "posterShape": "poster",
-      "description": "Najpotężniejszy człowiek na świecie wyrusza na desperacką misję, by udowodnić, że jest wybawcą ludzkości zanim katastrofa, którą sam wywołał, zniszczy wszystko.",
-      "poster": "https://image.tmdb.org/t/p/w500/2aN8UGVhTSGYP6EggPkzoAelDmJ.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/rrII8v7ExyX9KzyHopW6B9mfrOD.jpg",
+      "description": "\"Iron Man\" to historia miliardera, przemysłowca i genialnego wynalazcy Tony’ego Starka (Robert Downey Jr.), szefa Stark Industries, głównego dostawcy broni dla rządu USA. Beztroski styl życia Tony’ego zmienia się na zawsze, kiedy po testach",
+      "poster": "https://image.tmdb.org/t/p/w500/78lPtwv72eTNqFW9COBYI0dWDJa.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/cKvDv2LpwVEqbdXWoQl4XgGN6le.jpg",
+      "releaseInfo": "2008",
+      "imdbRating": "7.9",
+      "genres": [
+        "Akcja",
+        "Sci-Fi",
+        "Przygodowy"
+      ]
+    },
+    {
+      "id": "tt37287335",
+      "type": "movie",
+      "name": "Obsesja",
+      "posterShape": "poster",
+      "description": "Bear platonicznie zakochany w swojej przyjaciółce Nikki, chce zdobyć serce ukochanej i postanawia spełnić swoje marzenie za pomocą taniej zabawki spełniające życzenia \"One Wish Willow\". Zabawka naprawdę działa i chłopak otrzymuje dokładnie",
+      "poster": "https://image.tmdb.org/t/p/w500/yLMbHFNQ900b5M7kXujcJ5tkGrv.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/5lTZyuBTNOfawsfPT8Q0cIg6qAF.jpg",
       "releaseInfo": "2026",
-      "imdbRating": "7.5",
+      "imdbRating": "7.8",
+      "genres": [
+        "Horror",
+        "Thriller"
+      ]
+    },
+    {
+      "id": "tt0058580",
+      "type": "movie",
+      "name": "Samotna dziewczyna i seks",
+      "posterShape": "poster",
+      "description": "Bob Weston (Tony Curtis) zatwardziały kawaler i \"koneser\" kobiet jest reporterem pracującym dla jednego z poczytnych magazynów. Jako kolejne zlecenie dostaje napisanie artykułu na temat prywatnego życia autorki poradnika dla kobiet, pani ps",
+      "poster": "https://image.tmdb.org/t/p/w500/eGGj9foBY4jonHskGq7ysgf2ESR.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/rPHvIqO4KuVPxlfwbsnROFbCzQB.jpg",
+      "releaseInfo": "1964",
+      "imdbRating": "6.4",
       "genres": [
         "Komedia",
-        "Dramat",
-        "Sci-Fi"
+        "Romans"
       ]
     },
     {
@@ -675,7 +844,7 @@
       "type": "movie",
       "name": "Igrzyska śmierci",
       "posterShape": "poster",
-      "description": "Katniss pochodzi z Dwunastego Dystryktu, jednego z najbiedniejszych regionów w państwie Panem. Kiedy jej młodsza siostra zostaje wylosowana do udziału w Głodowych Igrzyskach, corocznym turnieju organizowanym przez bezwzględne władze, Katniss zgłasza się by zająć jej miejsce. Musi opuścić nie tylko rodzinę, której jest żywicielką, ale i Gale’a, który zdaje si",
+      "description": "Katniss pochodzi z Dwunastego Dystryktu, jednego z najbiedniejszych regionów w państwie Panem. Kiedy jej młodsza siostra zostaje wylosowana do udziału w Głodowych Igrzyskach, corocznym turnieju organizowanym przez bezwzględne władze, Katnis",
       "poster": "https://image.tmdb.org/t/p/w500/kstugEPWNFAYucCpia16nA9vwKv.jpg",
       "background": "https://image.tmdb.org/t/p/w1280/eVYChqJavS1DCXFeJE2lzVUMLKp.jpg",
       "releaseInfo": "2012",
@@ -692,7 +861,7 @@
       "type": "movie",
       "name": "Igrzyska śmierci: Ballada ptaków i węży",
       "posterShape": "poster",
-      "description": "Dziesiąte Głodowe Igrzyska. Osiemnastoletni Coriolanus Snow chce skorzystać z szansy, jaką daje rola mentora. Jego potężny niegdyś ród podupadł i przyszłość chłopaka zależy od tego, czy zdoła pokonać konkurentów. Tyle że fortuna mu nie sprzyja. Zostaje mentorem Lucy Gray Baird, dziewczyny z Dystryktu Dwunastego, najbiedniejszego z biednych. Ich losy będą od",
+      "description": "Dziesiąte Głodowe Igrzyska. Osiemnastoletni Coriolanus Snow chce skorzystać z szansy, jaką daje rola mentora. Jego potężny niegdyś ród podupadł i przyszłość chłopaka zależy od tego, czy zdoła pokonać konkurentów. Tyle że fortuna mu nie sprz",
       "poster": "https://image.tmdb.org/t/p/w500/hTm3t6aSH4EC5Woisnwp8wjcEKQ.jpg",
       "background": "https://image.tmdb.org/t/p/w1280/bk1TitfD4YIGrM6AvljonMCtfnl.jpg",
       "releaseInfo": "2023",
@@ -704,319 +873,11 @@
       ]
     },
     {
-      "id": "tt0076759",
-      "type": "movie",
-      "name": "Gwiezdne wojny",
-      "posterShape": "poster",
-      "description": "Gwiezdne wojny: Część IV - Nowa nadzieja  Rycerze Jedi zostali wytępieni, a Imperium żelazną ręka sprawuje rządy nad całą galaktyką. Mała grupa Rebeliantów podejmuje walkę kradnąc tajne plany najpotężniejszej broni Imperium - tzw. Gwiazdy Śmierci. Najbardziej zaufany sługa Imperatora - Darth Vader musi odzyskać plany i odnaleźć ukrytą bazę buntowników. Księż",
-      "poster": "https://image.tmdb.org/t/p/w500/A9GSgK58GgzllTIi7eZ2BjqvOwF.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/zqkmTXzjkAgXmEWLRsY4UpTWCeo.jpg",
-      "releaseInfo": "1977",
-      "imdbRating": "8.6",
-      "genres": [
-        "Przygodowy",
-        "Akcja",
-        "Sci-Fi"
-      ]
-    },
-    {
-      "id": "tt0088763",
-      "type": "movie",
-      "name": "Powrót do przyszłości",
-      "posterShape": "poster",
-      "description": "Połowa lat 80, miasteczko Hill Valley... Młody, sympatyczny Marty (Michael J. Fox) przyjaźni się z pewnym osobliwym, starszym człowiekiem, doktorem Emmetem Brownem (Christopher Lloyd). Kiedy Marty przenosi się w czasie za pomocą wehikułu czasu skonstruowanego przez doktora, z przerażeniem odkrywa, że cofnął się o 30 lat wstecz... Na dodatek, zaraz po przybyc",
-      "poster": "https://image.tmdb.org/t/p/w500/2fEoQxuMRzebtqwHICuyM6B0HTH.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/5bzPWQ2dFUl2aZKkp7ILJVVkRed.jpg",
-      "releaseInfo": "1985",
-      "imdbRating": "8.5",
-      "genres": [
-        "Przygodowy",
-        "Komedia",
-        "Sci-Fi"
-      ]
-    },
-    {
-      "id": "tt1790864",
-      "type": "movie",
-      "name": "Więzień labiryntu",
-      "posterShape": "poster",
-      "description": "Thriller science fiction, którego akcja toczy się w świecie dotkniętym wielkim kataklizmem. Thomas (Dylan O'Brien) budzi się w windzie, która powoli jedzie w górę. Kiedy w końcu się zatrzymuje i otwierają właz, dowiaduje się, że trafił do Strefy zamieszkałej przez Streferów. To ogromna polana ogrodzona wysokim, betonowym murem. Chłopak niczego nie pamięta –",
-      "poster": "https://image.tmdb.org/t/p/w500/wtX28KahKyNcLddLZhDGiHylcKy.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/eTlcNXGv32zkVI7ZDHhfeaKHXKQ.jpg",
-      "releaseInfo": "2014",
-      "imdbRating": "6.8",
-      "genres": [
-        "Akcja",
-        "Tajemnica",
-        "Sci-Fi",
-        "Thriller"
-      ]
-    },
-    {
-      "id": "tt7131622",
-      "type": "movie",
-      "name": "Pewnego razu… w Hollywood",
-      "posterShape": "poster",
-      "description": "Pełna anegdot i elektryzujących dygresji historia aktora grającego w westernach, który próbuje wrócić na szczyt, oraz jego wiernego dublera. W tle czasy kontestacji, ruch hipisów, zmierzch epoki klasycznego Hollywoodu i złotej ery telewizji. Poza tym Steve McQueen, Bruce Lee, spaghetti westerny, a także piękna Sharon Tate i Roman Polański po wielkim sukcesie",
-      "poster": "https://image.tmdb.org/t/p/w500/uqYoGbriYgNOKKAYSqnF3JndrMT.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/kKTPv9LKKs5L3oO1y5FNObxAPWI.jpg",
-      "releaseInfo": "2019",
-      "imdbRating": "7.6",
-      "genres": [
-        "Komedia",
-        "Dramat",
-        "Thriller"
-      ]
-    },
-    {
-      "id": "tt13609648",
-      "type": "movie",
-      "name": "Rozważna i romantyczna",
-      "posterShape": "poster",
-      "description": "Urocza, dowcipna i głęboko poruszająca opowieść o miłości i siostrzeństwie.",
-      "poster": "https://image.tmdb.org/t/p/w500/gmt2pP075Gz7mIEmU89vvGoTRTW.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/tIcONOFK9D3F89ETK8DBS1hIwVF.jpg",
-      "releaseInfo": "2026",
-      "imdbRating": "7.1",
-      "genres": [
-        "Dramat",
-        "Romans"
-      ]
-    },
-    {
-      "id": "tt14173636",
-      "type": "movie",
-      "name": "Zaproszenie",
-      "posterShape": "poster",
-      "description": "Małżeństwo Joe i Angeli wisi na włosku. Kiedy zapraszają na kolację swoich tajemniczych sąsiadów z mieszkania powyżej, wieczór przybiera zupełnie nieoczekiwany obrót. Czy na nowo rozpalili między sobą iskrę, czy też zapalili lont, który doprowadzi do całkowitego rozpadu ich małżeństwa?",
-      "poster": "https://image.tmdb.org/t/p/w500/a1ZdjJ5fG8XVOPUI9639X3L6OkJ.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/lEwqBGNR65KZv6Ej5ufcmhZu2y2.jpg",
-      "releaseInfo": "2026",
-      "imdbRating": "7.4",
-      "genres": [
-        "Komedia",
-        "Dramat",
-        "Romans"
-      ]
-    },
-    {
-      "id": "tt0241527",
-      "type": "movie",
-      "name": "Harry Potter i Kamień Filozoficzny",
-      "posterShape": "poster",
-      "description": "Harry Potter dowiaduje się, w dniu swoich 11-tych urodzin, że jest osieroconym dzieckiem dwojga potężnych czarodziejów i sam posiada magiczne zdolności. W Szkole Magii i Czarodziejstwa w Hogwarcie przeżywa największą przygodę swojego życia. Uczy się latania na miotle i różnych pożytecznych zaklęć. Przeżywa także chwile grozy rozwiązując zagadkę tajemniczego",
-      "poster": "https://image.tmdb.org/t/p/w500/wNRk1vec98vfAQa2YdZOt7h0DGe.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/lvOLivVeX3DVVcwfVkxKf0R22D8.jpg",
-      "releaseInfo": "2001",
-      "imdbRating": "7.7",
-      "genres": [
-        "Przygodowy",
-        "Fantasy"
-      ]
-    },
-    {
-      "id": "tt0903624",
-      "type": "movie",
-      "name": "Hobbit: Niezwykła podróż",
-      "posterShape": "poster",
-      "description": "Akcja rozgrywa się na 77 lat przed wydarzeniami z \"Władcy Pierścieni\", opowiada historię niziołka Bilba Bagginsa, który za namową czarodzieja Gandalfa i krasnoluda Thorina Dębowej Tarczy wyrusza, aby pomóc w znalezieniu Arcykamienia Thraina, starożytnego skarbu krasnoludzkich władców. Towarzyszy im kompania Thorina składająca się z dwunastu przedstawicieli j",
-      "poster": "https://image.tmdb.org/t/p/w500/z8QVNWqPxJQtOUIz5zEZBIJ28cF.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/xyXmtuvsoM5J3yNad0nvcetpBdY.jpg",
-      "releaseInfo": "2012",
-      "imdbRating": "7.8",
-      "genres": [
-        "Przygodowy",
-        "Fantasy",
-        "Akcja"
-      ]
-    },
-    {
-      "id": "tt36413910",
-      "type": "movie",
-      "name": "The Mosquito Bowl",
-      "posterShape": "poster",
-      "description": "Po ataku na Pearl Harbor czterech gwiazdorów futbolu uniwersyteckiego wstępuje do piechoty morskiej i poznaje siłę braterstwa oraz cenę, jaką płaci się za wojnę.",
-      "poster": "https://image.tmdb.org/t/p/w500/wf5oOf7Em9bBoXniXiXvnGtZ6qs.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/nfcXn5yvBejpbljQIBrTlOMQZoC.jpg",
-      "releaseInfo": "2026",
-      "imdbRating": "6.7",
-      "genres": [
-        "Wojenny",
-        "Dramat"
-      ]
-    },
-    {
-      "id": "tt32213169",
-      "type": "movie",
-      "name": "Droga wojowniczego dzieciaka",
-      "posterShape": "poster",
-      "description": "Jake, kontuzjowany komandos Navy SEAL, zostaje mentorem swojego nieśmiałego, borykającego się z trudnościami siostrzeńca Marca. Bazując na swoim wojskowym szkoleniu, Jake uczy Marca, który wkrótce rozpocznie naukę w liceum, jak być wojowniczym dzieciakiem.",
-      "poster": "https://image.tmdb.org/t/p/w500/lZhG2dkxUEUjMRpMJPWp3MapRrz.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/vOByLZRhCIIItlSlCT7bYbI9MYL.jpg",
-      "releaseInfo": "2026",
-      "imdbRating": "6.4",
-      "genres": [
-        "Dramat"
-      ]
-    },
-    {
-      "id": "tt37267166",
-      "type": "movie",
-      "name": "Quasimodo, duch Paryża",
-      "posterShape": "poster",
-      "description": "Paryż, rok 1830. Miastu grozi epidemia cholery, a nieszczęśliwe zakochany Quasimodo, poszukiwany do eksperymentów medycznych, trafia w sam środek politycznego chaosu.",
-      "poster": "https://image.tmdb.org/t/p/w500/23OMujPNisTu0fL23MBwGYiEJLZ.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/7bsFkCxWM2Dx3vv7ollsGDLdlWn.jpg",
-      "releaseInfo": "2026",
-      "imdbRating": "6.0",
-      "genres": [
-        "Dramat"
-      ]
-    },
-    {
-      "id": "tt9213874",
-      "type": "movie",
-      "name": "Hodowla",
-      "posterShape": "poster",
-      "description": "HodowlaRussell to młody naukowiec ze świetnymi pomysłami na ratowanie populacji pszczół i tragicznym stanem konta – nikt nie chce finansować ani jego badań, ani też jego utrzymania. Do czasu. Pewnego dnia do Russella zgłasza się Patti (znana z \"Glee\" Dot-Marie Jones), ekscentryczna właścicielka hodowli pudli, która ma dla niego intratną propozycję. Russell m",
-      "poster": "https://image.tmdb.org/t/p/w500/k7lUJOVMwE6xJs8DnYI9Hca4qYN.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/jUZPTTNTlom7VaSesvAZpnL4IGe.jpg",
-      "releaseInfo": "2026",
-      "imdbRating": "6.1",
-      "genres": [
-        "Horror",
-        "Thriller"
-      ]
-    },
-    {
-      "id": "tt6611324",
-      "type": "movie",
-      "name": "W te święta mam cię na oku",
-      "posterShape": "poster",
-      "description": "Kiedy bezkompromisowy ochroniarz zostaje przydzielony do ochrony uroczej gwiazdy filmów akcji, szybko zaczyna między nimi iskrzyć, na jaw wychodzą sekrety, a święta stają się o wiele bardziej skomplikowane.",
-      "poster": "https://image.tmdb.org/t/p/w500/fNp5a5ipYDZrveetzywa9k5Sv2P.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/qHvap0vpfTBIbv7cnR0OyBRqQHG.jpg",
-      "releaseInfo": "2026",
-      "imdbRating": "6.1",
-      "genres": [
-        "Romans",
-        "Komedia"
-      ]
-    },
-    {
-      "id": "tt29611136",
-      "type": "movie",
-      "name": "Wiklinowy mąż",
-      "posterShape": "poster",
-      "description": "Wykluczona przez społeczność rybaczka zleca miejscowemu koszykarzowi wyplecenie dla niej męża. Gdy jednak wiklinowy człowiek okazuje się kimś niezwykłym, jego pojawienie się wywołuje zazdrość i chaos, które zagrażają spokojowi całej wioski.",
-      "poster": "https://image.tmdb.org/t/p/w500/l8gbeIft14iCQKLrVZNmCgNe3sA.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/9vVJCgiUJXbUSFOz1P4QOxHYnUU.jpg",
-      "releaseInfo": "2026",
-      "imdbRating": "7.3",
-      "genres": [
-        "Romans",
-        "Fantasy",
-        "Komedia"
-      ]
-    },
-    {
-      "id": "tt0058580",
-      "type": "movie",
-      "name": "Samotna dziewczyna i seks",
-      "posterShape": "poster",
-      "description": "Bob Weston (Tony Curtis) zatwardziały kawaler i \"koneser\" kobiet jest reporterem pracującym dla jednego z poczytnych magazynów. Jako kolejne zlecenie dostaje napisanie artykułu na temat prywatnego życia autorki poradnika dla kobiet, pani psycholog Helen Gurley Brown (Natalie Wood). Aby zebrać niezbędne materiały, przybiera fałszywą tożsamość i nawiązuje z ni",
-      "poster": "https://image.tmdb.org/t/p/w500/eGGj9foBY4jonHskGq7ysgf2ESR.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/rPHvIqO4KuVPxlfwbsnROFbCzQB.jpg",
-      "releaseInfo": "1964",
-      "imdbRating": "6.4",
-      "genres": [
-        "Komedia",
-        "Romans"
-      ]
-    },
-    {
-      "id": "tt38515310",
-      "type": "movie",
-      "name": "O psie, który uratował święta",
-      "posterShape": "poster",
-      "description": "Gdy problem zdrowotny rozdziela rodzinę Gossów, zdeterminowany pies Winstead robi wszystko, aby połączyć swoich ludzi przed Wigilią.",
-      "poster": "https://image.tmdb.org/t/p/w500/zvsNAohDHRWcGvbPSD7r3WojpKb.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/hhQT0TySg3LXCE8BEPpfPJ5zJA2.jpg",
-      "releaseInfo": "2026",
-      "imdbRating": "6.5",
-      "genres": [
-        "Komedia",
-        "Dramat"
-      ]
-    },
-    {
-      "id": "tt0104431",
-      "type": "movie",
-      "name": "Kevin sam w Nowym Jorku",
-      "posterShape": "poster",
-      "description": "Druga część przygód małego Kevina (Macaulay Culkin). Tym razem rodzina McCallisterów wybiera się na Florydę. Podczas zamieszania na lotnisku, nasz bohater traci z oczu swoich bliskich i przez pomyłkę wsiada do niewłaściwego samolotu... Tym sposobem trafia do Nowego Jorku. Mały Kevin musi tutaj radzić sobie sam. Z odpowiednią ilością gotówki i kart kredytowyc",
-      "poster": "https://image.tmdb.org/t/p/w500/nml7EGnUFNYeWyZtGDQfyrS5xjB.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/8fnYJPoXxwAN4valDLgz2whMGTH.jpg",
-      "releaseInfo": "1992",
-      "imdbRating": "6.9",
-      "genres": [
-        "Komedia",
-        "Familijny",
-        "Przygodowy"
-      ]
-    },
-    {
-      "id": "tt0170016",
-      "type": "movie",
-      "name": "Grinch: Świąt nie będzie",
-      "posterShape": "poster",
-      "description": "Na górskim szczycie, w ciemnej jaskini mieszka złośliwy Grinch, który nie cierpi świąt Bożego Narodzenia. Postanawia zepsuć je mieszkańcom leżącego w pobliżu miasteczka. Mała Cindy Lou chcę na własną rękę rozprawić się z Grinchem i jest gotowa zrobić wszystko, aby i on pokochał święta.",
-      "poster": "https://image.tmdb.org/t/p/w500/zBQWTcFqiLimmLLUVR9SrRXQNF3.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/sy0vo1cmpKqwPRiMUiJ45jyLsX7.jpg",
-      "releaseInfo": "2000",
-      "imdbRating": "6.4",
-      "genres": [
-        "Familijny",
-        "Komedia",
-        "Fantasy"
-      ]
-    },
-    {
-      "id": "tt45368240",
-      "type": "movie",
-      "name": "Zobaczysz wszystko",
-      "posterShape": "poster",
-      "description": "Na trzydzieści cztery dni przed rozpoczęciem odsiadki w więzieniu, owiana złą sławą założycielka firmy z Doliny Krzemowej, Elizabeth Holmes, zaprasza sceptycznie nastawioną ekipę filmową, by dokumentowała każdy jej krok. To, co zaczyna się jako kameralny portret zagadkowej przestępczyni, przeradza się w zdumiewającą, trzyletnią podróż w otchłań.",
-      "poster": "https://image.tmdb.org/t/p/w500/jIW5nxjWLcfZvYBLNTiGi5me3Vw.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/fnIcdPVaO4JAzfLhv8OVEqFK6a7.jpg",
-      "releaseInfo": "2026",
-      "imdbRating": "8.8",
-      "genres": [
-        "Dokumentalny"
-      ]
-    },
-    {
-      "id": "tt33764258",
-      "type": "movie",
-      "name": "Odyseja",
-      "posterShape": "poster",
-      "description": "Odyseusz, legendarny grecki król Itaki, po wojnie trojańskiej wyrusza w długą i niebezpieczną podróż do domu, opisując swoje spotkania z mitycznymi istotami, takimi jak cyklop Polifem, syreny i czarownica-bogini Circe.",
-      "poster": "https://image.tmdb.org/t/p/w500/1g2v4Gg8kVe6P1p5Tz5IA69BPBN.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/c7btGYblBnfAaw713WvFM0Kimc7.jpg",
-      "releaseInfo": "2026",
-      "imdbRating": "8.3",
-      "genres": [
-        "Przygodowy",
-        "Akcja",
-        "Fantasy"
-      ]
-    },
-    {
       "id": "tt0848228",
       "type": "movie",
       "name": "Avengers",
       "posterShape": "poster",
-      "description": "W obliczu globalnego zagrożenia Nick Fury, szef międzynarodowej agencji S.H.I.E.L.D. czuwającej nad światowym bezpieczeństwem, musi skompletować niezwykłą drużynę, która będzie potrafiła stawić czoła bezwzględnemu wrogowi. Iron Man, Thor, Kapitan Ameryka, Hulk, Sokole Oko i Czarna Wdowa po raz pierwszy w historii łączą siły, żeby ochronić Ziemię przed inwazj",
+      "description": "W obliczu globalnego zagrożenia Nick Fury, szef międzynarodowej agencji S.H.I.E.L.D. czuwającej nad światowym bezpieczeństwem, musi skompletować niezwykłą drużynę, która będzie potrafiła stawić czoła bezwzględnemu wrogowi. Iron Man, Thor, K",
       "poster": "https://image.tmdb.org/t/p/w500/RYMX2wcKCBAr24UyPD7xwmjaTn.jpg",
       "background": "https://image.tmdb.org/t/p/w1280/9BBTo63ANSmhC4e6r62OJFuK2GL.jpg",
       "releaseInfo": "2012",
@@ -1028,145 +889,34 @@
       ]
     },
     {
-      "id": "tt0371746",
+      "id": "tt0241527",
       "type": "movie",
-      "name": "Iron Man",
+      "name": "Harry Potter i Kamień Filozoficzny",
       "posterShape": "poster",
-      "description": "\"Iron Man\" to historia miliardera, przemysłowca i genialnego wynalazcy Tony’ego Starka (Robert Downey Jr.), szefa Stark Industries, głównego dostawcy broni dla rządu USA. Beztroski styl życia Tony’ego zmienia się na zawsze, kiedy po testach przeprowadzanych z nową bronią, jego konwój zostaje zaatakowany, a on sam porwany przez rebeliantów. Ranny od pocisku,",
-      "poster": "https://image.tmdb.org/t/p/w500/78lPtwv72eTNqFW9COBYI0dWDJa.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/cKvDv2LpwVEqbdXWoQl4XgGN6le.jpg",
-      "releaseInfo": "2008",
-      "imdbRating": "7.9",
+      "description": "Harry Potter dowiaduje się, w dniu swoich 11-tych urodzin, że jest osieroconym dzieckiem dwojga potężnych czarodziejów i sam posiada magiczne zdolności. W Szkole Magii i Czarodziejstwa w Hogwarcie przeżywa największą przygodę swojego życia.",
+      "poster": "https://image.tmdb.org/t/p/w500/wNRk1vec98vfAQa2YdZOt7h0DGe.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/lvOLivVeX3DVVcwfVkxKf0R22D8.jpg",
+      "releaseInfo": "2001",
+      "imdbRating": "7.7",
       "genres": [
-        "Akcja",
-        "Sci-Fi",
-        "Przygodowy"
-      ]
-    },
-    {
-      "id": "tt0083658",
-      "type": "movie",
-      "name": "Łowca androidów",
-      "posterShape": "poster",
-      "description": "\"Blade Runner\" opowiada o historii jednego z Łowców Androidów, Ricka Deckarda. Replikanci, bo tak nazwano tych androidów, byli używani do niebezpiecznych badań i kolonizacji innych planet. Po krwawym buncie zespołu androidów na pozaziemskiej kolonii, Replikanci nie mogli przebywać legalnie na Ziemi. Są oni owładnięci panicznym strachem przed nieuchronną śmie",
-      "poster": "https://image.tmdb.org/t/p/w500/ulibbSdDYniRyx110vhrJyNd3GL.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/2spEHYDcyE9r9mS7AFEscfKVDzO.jpg",
-      "releaseInfo": "1982",
-      "imdbRating": "8.1",
-      "genres": [
-        "Sci-Fi",
-        "Dramat",
-        "Thriller"
-      ]
-    },
-    {
-      "id": "tt0499549",
-      "type": "movie",
-      "name": "Avatar",
-      "posterShape": "poster",
-      "description": "Rok 2154. Jake Sully, sparaliżowany były żołnierz piechoty morskiej, otrzymuje szansę odzyskania zdrowego ciała. Musi jednak wziąć udział w specjalnym programie militarnym. Ma trafić na Pandorę, planetę zamieszkiwaną przez Na'vi - człekopodobną, pokrytą niebieską skórą rasę. Pandora, księżyc planety Polyphemus w układzie Alfa-Centauri, jest bogata w złoża ni",
-      "poster": "https://image.tmdb.org/t/p/w500/6DfNtptjkIrevq4mDAB0XDXT0NO.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/vL5LR6WdxWPjLPFRLe133jXWsh5.jpg",
-      "releaseInfo": "2009",
-      "imdbRating": "7.9",
-      "genres": [
-        "Sci-Fi",
-        "Akcja",
-        "Przygodowy"
-      ]
-    },
-    {
-      "id": "tt0083866",
-      "type": "movie",
-      "name": "E.T.",
-      "posterShape": "poster",
-      "description": "E.T. to historia wyjątkowej przyjaźni, która rozwija się między Elliottem, samotnym chłopcem żyjącym na jednym z kalifornijskich przedmieść, a mądrym przybyszem z obcej planety, który gubi się na Ziemi. Kiedy Elliott usiłuje pomóc przyjacielowi skontaktować się z jego planetą, obaj muszą unikać naukowców i agentów rządowych za wszelką cenę pragnących wykorzy",
-      "poster": "https://image.tmdb.org/t/p/w500/ihqmwPkVp5z6rwlEfC1eU45rfFH.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/mXLVA0YL6tcXi6SJSuAh9ONXFj5.jpg",
-      "releaseInfo": "1982",
-      "imdbRating": "7.9",
-      "genres": [
-        "Przygodowy",
-        "Sci-Fi",
-        "Familijny"
-      ]
-    },
-    {
-      "id": "tt35538033",
-      "type": "movie",
-      "name": "Resident Evil",
-      "posterShape": "poster",
-      "description": "Bryan pracuje jako kurier medyczny, przewożąc organy między szpitalami na potrzeby przeszczepów. Późną zimową nocą otrzymuje zlecenie dostarczenia pojemnika do szpitala Raccoon General Hospital w Raccoon City w Kolorado. Podczas jazdy przez góry rozprasza się i potrąca kobietę. Gdy próbuje zawieźć ją do szpitala, odkrywa, że mieszkańcy miasta zaczynają przem",
-      "poster": "https://image.tmdb.org/t/p/w500/gAgWJhUSQWCgtKR8170nMkYlBda.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/vqNSvCFknXObgqn7nOFrJVEeGht.jpg",
-      "releaseInfo": "2026",
-      "imdbRating": "7.4",
-      "genres": [
-        "Horror",
-        "Sci-Fi",
-        "Przygodowy"
-      ]
-    },
-    {
-      "id": "tt0145487",
-      "type": "movie",
-      "name": "Spider-Man",
-      "posterShape": "poster",
-      "description": "Przeciętny nastolatek, Peter Parker (Tobey Maguire) przeistacza się w superbohatera pod wpływem ukąszenia przez radioaktywnego pająka. Kiedy jego ukochany wuj zostaje brutalnie zamordowany przez włamywaczy, Peter przysięga sobie, że użyje swoich niezwykłych sił, aby pomścić jego śmierć. Znany odtąd jako \"Spider-Man\", Peter rozpoczyna walkę ze zbrodnią, co pr",
-      "poster": "https://image.tmdb.org/t/p/w500/or6XJBVpcEbIkma0V9zshnbEtx4.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/jHxCeXnSchAuwHnmVatTgqMYdX8.jpg",
-      "releaseInfo": "2002",
-      "imdbRating": "7.5",
-      "genres": [
-        "Akcja",
-        "Sci-Fi"
-      ]
-    },
-    {
-      "id": "tt2250912",
-      "type": "movie",
-      "name": "Spider-Man: Homecoming",
-      "posterShape": "poster",
-      "description": "Młody Peter Parker / Spider-Man (Tom Holland), który zadebiutował w filmie \"Kapitan Ameryka: Wojna bohaterów\", zaczyna rozumieć i kontrolować nowo odkrytą tożsamość super bohatera. Po wstrząsających doświadczeniach z Avengersami, Peter wraca do domu do cioci May (Marisa Tomei) i pod czujne oko swego nowego mentora Tony'ego Starka (Robert Downey Jr.). Mimo że",
-      "poster": "https://image.tmdb.org/t/p/w500/2lY3hLaHnMhsOSZxOhefzyhcE7x.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/fn4n6uOYcB6Uh89nbNPoU2w80RV.jpg",
-      "releaseInfo": "2017",
-      "imdbRating": "7.4",
-      "genres": [
-        "Akcja",
-        "Przygodowy",
-        "Sci-Fi"
-      ]
-    },
-    {
-      "id": "tt9376612",
-      "type": "movie",
-      "name": "Shang-Chi i legenda dziesięciu pierścieni",
-      "posterShape": "poster",
-      "description": "Wywodzący się z legendarnego rodu 14-letni Shang-Chi (Simu Liu) po traumatycznych wydarzeniach z dzieciństwa ucieka do San Francisco, by tam zacząć z dala od swojej rodziny nowe, zwyczajne życie. Przeszłość jednak nie chce o nim zapomnieć. Jako dorosły mężczyzna, Shang musi zmierzyć się z trudną do zaakceptowania przeszłością i stanąć oko w oko ze swoim okru",
-      "poster": "https://image.tmdb.org/t/p/w500/aNRsP3d6UYrbO1XxGE0zYBZUihq.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/r7K6Xt0RX4Mw0cAbZVw5cyb1Tux.jpg",
-      "releaseInfo": "2021",
-      "imdbRating": "7.3",
-      "genres": [
-        "Akcja",
         "Przygodowy",
         "Fantasy"
       ]
     },
     {
-      "id": "tt11378946",
+      "id": "tt0120737",
       "type": "movie",
-      "name": "Michael",
+      "name": "Władca Pierścieni: Drużyna Pierścienia",
       "posterShape": "poster",
-      "description": "Film pokazuje historię Michaela Jacksona nie tylko przez pryzmat jego muzyki - od momentu, gdy został odkryty jako wokalista Jackson Five, aż po czasy, gdy stał się wizjonerem i dążył do tego, by zostać największym artystą rozrywkowym na świecie. Oprócz życia prywatnego, film przywołuje też jego najsłynniejsze występy z początków solowej kariery, dając widzo",
-      "poster": "https://image.tmdb.org/t/p/w500/dueFqKLvjftnELZaGYwY7xinfaI.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/ufSwlnECLoUbBjPrFqEQcWBzHwc.jpg",
-      "releaseInfo": "2026",
-      "imdbRating": "7.3",
+      "description": "Ekranizacja pierwszej części trylogii Tolkiena, \"Drużyna Pierścienia\" zapoznaje widzów z czarodziejskim światem Śródziemia i jego mieszkańcami - ludźmi, hobbitami, elfami, krasnoludami, czarodziejami, trollami i orkami. W tej części trylogi",
+      "poster": "https://image.tmdb.org/t/p/w500/bjWRzhXUXTNPnwptBkXQzCflVBE.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/oiwc338EoBgS4sEI2ixAny4KQKg.jpg",
+      "releaseInfo": "2001",
+      "imdbRating": "8.9",
       "genres": [
-        "Muzyczny",
-        "Dramat"
+        "Przygodowy",
+        "Fantasy",
+        "Akcja"
       ]
     },
     {
@@ -1174,7 +924,7 @@
       "type": "movie",
       "name": "Fantastyczna 4: Pierwsze kroki",
       "posterShape": "poster",
-      "description": "Na tle tętniącego życiem, retrofuturystycznego świata inspirowanego latami 60. XX wieku, Pierwsza Rodzina Marvela jest zmuszona pogodzić rolę bohaterów z siłą więzi rodzinnych, broniąc jednocześnie Ziemi przed żarłocznym bogiem kosmosu o imieniu Galactus i jego tajemniczym Heroldem, Srebrnym Surferem.",
+      "description": "Na tle tętniącego życiem, retrofuturystycznego świata inspirowanego latami 60. XX wieku, Pierwsza Rodzina Marvela jest zmuszona pogodzić rolę bohaterów z siłą więzi rodzinnych, broniąc jednocześnie Ziemi przed żarłocznym bogiem kosmosu o im",
       "poster": "https://image.tmdb.org/t/p/w500/A22uCKwag8Yve79Hwc46nXWXHFw.jpg",
       "background": "https://image.tmdb.org/t/p/w1280/s94NjfKkcSczZ1FembwmQZwsuwY.jpg",
       "releaseInfo": "2025",
@@ -1202,6 +952,209 @@
       ]
     },
     {
+      "id": "tt26657236",
+      "type": "movie",
+      "name": "Backrooms. Bez wyjścia",
+      "posterShape": "poster",
+      "description": "Clark natrafia w podziemiach swojego sklepu na przejście do niepokojącej, na pierwszy rzut oka pustej plątaniny niekończących się korytarzy. Kiedy opowiada o tym swojej terapeutce, kobieta uznaje, że mogą to być omamy zapowiadające pogorsze",
+      "poster": "https://image.tmdb.org/t/p/w500/3E9KVlHelP6E0MGVvhV9Hp7yXEi.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/QNE9Ihuas4duMHJYGQgAcuRtXz.jpg",
+      "releaseInfo": "2026",
+      "imdbRating": "6.7",
+      "genres": [
+        "Horror",
+        "Tajemnica",
+        "Sci-Fi"
+      ]
+    },
+    {
+      "id": "tt11378946",
+      "type": "movie",
+      "name": "Michael",
+      "posterShape": "poster",
+      "description": "Film pokazuje historię Michaela Jacksona nie tylko przez pryzmat jego muzyki - od momentu, gdy został odkryty jako wokalista Jackson Five, aż po czasy, gdy stał się wizjonerem i dążył do tego, by zostać największym artystą rozrywkowym na św",
+      "poster": "https://image.tmdb.org/t/p/w500/dueFqKLvjftnELZaGYwY7xinfaI.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/ufSwlnECLoUbBjPrFqEQcWBzHwc.jpg",
+      "releaseInfo": "2026",
+      "imdbRating": "7.3",
+      "genres": [
+        "Muzyczny",
+        "Dramat"
+      ]
+    },
+    {
+      "id": "tt0499549",
+      "type": "movie",
+      "name": "Avatar",
+      "posterShape": "poster",
+      "description": "Rok 2154. Jake Sully, sparaliżowany były żołnierz piechoty morskiej, otrzymuje szansę odzyskania zdrowego ciała. Musi jednak wziąć udział w specjalnym programie militarnym. Ma trafić na Pandorę, planetę zamieszkiwaną przez Na'vi - człekopod",
+      "poster": "https://image.tmdb.org/t/p/w500/6DfNtptjkIrevq4mDAB0XDXT0NO.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/vL5LR6WdxWPjLPFRLe133jXWsh5.jpg",
+      "releaseInfo": "2009",
+      "imdbRating": "7.9",
+      "genres": [
+        "Sci-Fi",
+        "Akcja",
+        "Przygodowy"
+      ]
+    },
+    {
+      "id": "tt0170016",
+      "type": "movie",
+      "name": "Grinch: Świąt nie będzie",
+      "posterShape": "poster",
+      "description": "Na górskim szczycie, w ciemnej jaskini mieszka złośliwy Grinch, który nie cierpi świąt Bożego Narodzenia. Postanawia zepsuć je mieszkańcom leżącego w pobliżu miasteczka. Mała Cindy Lou chcę na własną rękę rozprawić się z Grinchem i jest got",
+      "poster": "https://image.tmdb.org/t/p/w500/zBQWTcFqiLimmLLUVR9SrRXQNF3.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/sy0vo1cmpKqwPRiMUiJ45jyLsX7.jpg",
+      "releaseInfo": "2000",
+      "imdbRating": "6.4",
+      "genres": [
+        "Familijny",
+        "Komedia",
+        "Fantasy"
+      ]
+    },
+    {
+      "id": "tt0145487",
+      "type": "movie",
+      "name": "Spider-Man",
+      "posterShape": "poster",
+      "description": "Przeciętny nastolatek, Peter Parker (Tobey Maguire) przeistacza się w superbohatera pod wpływem ukąszenia przez radioaktywnego pająka. Kiedy jego ukochany wuj zostaje brutalnie zamordowany przez włamywaczy, Peter przysięga sobie, że użyje s",
+      "poster": "https://image.tmdb.org/t/p/w500/or6XJBVpcEbIkma0V9zshnbEtx4.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/jHxCeXnSchAuwHnmVatTgqMYdX8.jpg",
+      "releaseInfo": "2002",
+      "imdbRating": "7.5",
+      "genres": [
+        "Akcja",
+        "Sci-Fi"
+      ]
+    },
+    {
+      "id": "tt9376612",
+      "type": "movie",
+      "name": "Shang-Chi i legenda dziesięciu pierścieni",
+      "posterShape": "poster",
+      "description": "Wywodzący się z legendarnego rodu 14-letni Shang-Chi (Simu Liu) po traumatycznych wydarzeniach z dzieciństwa ucieka do San Francisco, by tam zacząć z dala od swojej rodziny nowe, zwyczajne życie. Przeszłość jednak nie chce o nim zapomnieć.",
+      "poster": "https://image.tmdb.org/t/p/w500/aNRsP3d6UYrbO1XxGE0zYBZUihq.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/r7K6Xt0RX4Mw0cAbZVw5cyb1Tux.jpg",
+      "releaseInfo": "2021",
+      "imdbRating": "7.3",
+      "genres": [
+        "Akcja",
+        "Przygodowy",
+        "Fantasy"
+      ]
+    },
+    {
+      "id": "tt27543632",
+      "type": "movie",
+      "name": "Pomoc domowa",
+      "posterShape": "poster",
+      "description": "Milli ma za sobą niełatwą przeszłość, więc to czego dziś szuka, to spokojna przystań z dala od zgiełku i potencjalnych kłopotów. Chętnie więc zatrudnia się jako pomoc domowa w wielkim domu bogatego małżeństwa Winchesterów. Sprząta, gotuje,",
+      "poster": "https://image.tmdb.org/t/p/w500/dBrHjS0OyjuYX09EqVxGTzVe2LV.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/zTnAnYIn0Iv3cn0ZHlzLhou3ybm.jpg",
+      "releaseInfo": "2025",
+      "imdbRating": "6.7",
+      "genres": [
+        "Tajemnica",
+        "Thriller"
+      ]
+    },
+    {
+      "id": "tt13560574",
+      "type": "movie",
+      "name": "X",
+      "posterShape": "poster",
+      "description": "W 1979 roku grupa młodych filmowców postanowiła nakręcić film dla dorosłych na odludziu w Teksasie, ale kiedy ich starsi, ekscentryczni gospodarze przyłapują ich na gorącym uczynku, aktorzy walczą o życie.",
+      "poster": "https://image.tmdb.org/t/p/w500/xMLjTneoTi8vuRaCZxq3HvoldZ3.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/o375tDNib7tihlkWdtLW1fQhNL1.jpg",
+      "releaseInfo": "2022",
+      "imdbRating": "6.5",
+      "genres": [
+        "Horror"
+      ]
+    },
+    {
+      "id": "tt0903624",
+      "type": "movie",
+      "name": "Hobbit: Niezwykła podróż",
+      "posterShape": "poster",
+      "description": "Akcja rozgrywa się na 77 lat przed wydarzeniami z \"Władcy Pierścieni\", opowiada historię niziołka Bilba Bagginsa, który za namową czarodzieja Gandalfa i krasnoluda Thorina Dębowej Tarczy wyrusza, aby pomóc w znalezieniu Arcykamienia Thraina",
+      "poster": "https://image.tmdb.org/t/p/w500/z8QVNWqPxJQtOUIz5zEZBIJ28cF.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/xyXmtuvsoM5J3yNad0nvcetpBdY.jpg",
+      "releaseInfo": "2012",
+      "imdbRating": "7.8",
+      "genres": [
+        "Przygodowy",
+        "Fantasy",
+        "Akcja"
+      ]
+    },
+    {
+      "id": "tt31193180",
+      "type": "movie",
+      "name": "Grzesznicy",
+      "posterShape": "poster",
+      "description": "Chcąc zostawić za sobą burzliwą przeszłość, bracia bliźniacy wracają do rodzinnego miasta, żeby zacząć życie od nowa. Na miejscu przekonują się, że czeka na nich jeszcze gorsze zło.",
+      "poster": "https://image.tmdb.org/t/p/w500/xX737WktKAaCfPMTPVZMqyQna2Y.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/sqkSVOijtdqP1yPQ8vZidxXFauQ.jpg",
+      "releaseInfo": "2025",
+      "imdbRating": "7.5",
+      "genres": [
+        "Horror",
+        "Akcja",
+        "Thriller"
+      ]
+    },
+    {
+      "id": "tt2250912",
+      "type": "movie",
+      "name": "Spider-Man: Homecoming",
+      "posterShape": "poster",
+      "description": "Młody Peter Parker / Spider-Man (Tom Holland), który zadebiutował w filmie \"Kapitan Ameryka: Wojna bohaterów\", zaczyna rozumieć i kontrolować nowo odkrytą tożsamość super bohatera. Po wstrząsających doświadczeniach z Avengersami, Peter wrac",
+      "poster": "https://image.tmdb.org/t/p/w500/2lY3hLaHnMhsOSZxOhefzyhcE7x.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/fn4n6uOYcB6Uh89nbNPoU2w80RV.jpg",
+      "releaseInfo": "2017",
+      "imdbRating": "7.4",
+      "genres": [
+        "Akcja",
+        "Przygodowy",
+        "Sci-Fi"
+      ]
+    },
+    {
+      "id": "tt26581740",
+      "type": "movie",
+      "name": "Zniknięcia",
+      "posterShape": "poster",
+      "description": "Dzieci z jednej klasy, poza jednym chłopcem, tajemniczo przepadają bez wieści tej samej nocy. Rozpoczyna się śledztwo, które szybko odmienia życie ich nauczycielki, Justine Gandy w koszmar. Społeczność miasteczka odwraca się od niej, a dyre",
+      "poster": "https://image.tmdb.org/t/p/w500/fr5qImekooiYvI3VYijy6cRvcPF.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/8VyTWJrNEyV2MTWvniDVp0MpOAe.jpg",
+      "releaseInfo": "2025",
+      "imdbRating": "7.4",
+      "genres": [
+        "Horror",
+        "Tajemnica"
+      ]
+    },
+    {
+      "id": "tt4633694",
+      "type": "movie",
+      "name": "Spider-Man Uniwersum",
+      "posterShape": "poster",
+      "description": "Miles Morales jest nastolatkiem, który odkrywa w sobie moce podobne do tych, jakimi posługuje się Spider-Man, podobnie zresztą jak on, jest superbohaterem; nazywany jest często Ultimate Spider-Man, działa w uniwersum zwanym Ziemia-1610. Jes",
+      "poster": "https://image.tmdb.org/t/p/w500/grU91DJPDzJv0sqDyEhzOEgwWEH.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/1ntePsIqeklfmrQJqZPncCydsqY.jpg",
+      "releaseInfo": "2018",
+      "imdbRating": "8.4",
+      "genres": [
+        "Animacja",
+        "Akcja",
+        "Przygodowy",
+        "Sci-Fi"
+      ]
+    },
+    {
       "id": "tt5950044",
       "type": "movie",
       "name": "Superman",
@@ -1222,7 +1175,7 @@
       "type": "movie",
       "name": "Barbie",
       "posterShape": "poster",
-      "description": "Barbieland to bajkowa kraina, w której każda Barbie odnosi niesamowite sukcesy, wiodąc bajkowe życie pełne zabawy, brokatu i pięknych kreacji! Nieodłącznym elementem codzienności każdej lalki jest radość i tocząca się dookoła niej egzystencja w cukierkowym świecie pozbawionym zmartwień. Wszystko zmienia się kiedy stereotypowa Barbie doświadcza pierwszych sen",
+      "description": "Barbieland to bajkowa kraina, w której każda Barbie odnosi niesamowite sukcesy, wiodąc bajkowe życie pełne zabawy, brokatu i pięknych kreacji! Nieodłącznym elementem codzienności każdej lalki jest radość i tocząca się dookoła niej egzystenc",
       "poster": "https://image.tmdb.org/t/p/w500/iuFNMS8U5cb6xfzi51Dbkovj7vM.jpg",
       "background": "https://image.tmdb.org/t/p/w1280/1esAE8sLJRWWFsLLeh5r3g2WanI.jpg",
       "releaseInfo": "2023",
@@ -1234,33 +1187,380 @@
       ]
     },
     {
-      "id": "tt37281055",
+      "id": "tt5052448",
       "type": "movie",
-      "name": "Buddy",
+      "name": "Uciekaj!",
       "posterShape": "poster",
-      "description": "Grupa dzieci zostaje uwięziona w surrealistycznym serialu dla dzieci.",
-      "poster": "https://image.tmdb.org/t/p/w500/1BdZbNvl1SfrrX8J9X5tQzN6Ivu.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/ytoLEl5yDaxB8AtZ52uKWjaQ9ql.jpg",
-      "releaseInfo": "2026",
-      "imdbRating": "6.6",
+      "description": "Wstrząsający thriller \"Uciekaj!\" to historia młodego czarnoskórego chłopaka, Chrisa Washingtona (Daniel Kaluuya), który wybiera się z zapoznawczą wizytą do posiadłości rodziców jego białej dziewczyny, Rose Armitage (Allison Williams). Szybk",
+      "poster": "https://image.tmdb.org/t/p/w500/lnvWEZcADx3UvoMW6LVfDMRLv8y.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/bBQHALHRAaaORlPNXv7fNcRXYdx.jpg",
+      "releaseInfo": "2017",
+      "imdbRating": "7.8",
       "genres": [
-        "Horror",
-        "Komedia",
+        "Tajemnica",
+        "Thriller",
+        "Horror"
+      ]
+    },
+    {
+      "id": "tt0363771",
+      "type": "movie",
+      "name": "Opowieści z Narnii: Lew, Czarownica i stara szafa",
+      "posterShape": "poster",
+      "description": "Adaptacja powieści C.S. Lewisa. Wiatr historii zmusza czwórkę rodzeństwa do zamieszkania w domu ekscentrycznego profesora. Wkrótce Łucja, Zuzanna, Edmund i Piotr odkrywają w starej szafie przejście do magicznej krainy zwanej Narnią.",
+      "poster": "https://image.tmdb.org/t/p/w500/vIkvSJYIY8b6ixX1DXFqzutSCju.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/tuDhEdza074bA497bO9WFEPs6O6.jpg",
+      "releaseInfo": "2005",
+      "imdbRating": "6.9",
+      "genres": [
+        "Przygodowy",
+        "Familijny",
         "Fantasy"
       ]
     },
     {
-      "id": "tt13560574",
+      "id": "tt7131622",
       "type": "movie",
-      "name": "X",
+      "name": "Pewnego razu… w Hollywood",
       "posterShape": "poster",
-      "description": "W 1979 roku grupa młodych filmowców postanowiła nakręcić film dla dorosłych na odludziu w Teksasie, ale kiedy ich starsi, ekscentryczni gospodarze przyłapują ich na gorącym uczynku, aktorzy walczą o życie.",
-      "poster": "https://image.tmdb.org/t/p/w500/xMLjTneoTi8vuRaCZxq3HvoldZ3.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/o375tDNib7tihlkWdtLW1fQhNL1.jpg",
-      "releaseInfo": "2022",
-      "imdbRating": "6.5",
+      "description": "Pełna anegdot i elektryzujących dygresji historia aktora grającego w westernach, który próbuje wrócić na szczyt, oraz jego wiernego dublera. W tle czasy kontestacji, ruch hipisów, zmierzch epoki klasycznego Hollywoodu i złotej ery telewizji",
+      "poster": "https://image.tmdb.org/t/p/w500/uqYoGbriYgNOKKAYSqnF3JndrMT.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/kKTPv9LKKs5L3oO1y5FNObxAPWI.jpg",
+      "releaseInfo": "2019",
+      "imdbRating": "7.6",
       "genres": [
-        "Horror"
+        "Komedia",
+        "Dramat",
+        "Thriller"
+      ]
+    },
+    {
+      "id": "tt30825738",
+      "type": "movie",
+      "name": "Gwiezdne wojny: Mandalorian i Grogu",
+      "posterShape": "poster",
+      "description": "Złowieszcze Imperium upadło, a imperialni watażkowie rozpierzchli się po Galaktyce. Kiełkująca Nowa Republika pragnie ochronić wszystko, o co walczyła Rebelia. Werbuje więc legendarnego łowcę nagród, Mandalorianina Din Djarina i jego młodeg",
+      "poster": "https://image.tmdb.org/t/p/w500/ftHUyDqg1LGQhcvj4mWKuXnXpZO.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/ysLlsAxwgNSxBWHCgTKJrmjxpRQ.jpg",
+      "releaseInfo": "2026",
+      "imdbRating": "6.7",
+      "genres": [
+        "Akcja",
+        "Przygodowy",
+        "Sci-Fi"
+      ]
+    },
+    {
+      "id": "tt0078748",
+      "type": "movie",
+      "name": "Obcy: 8 pasażer Nostromo",
+      "posterShape": "poster",
+      "description": "W pierwszym rozdziale przerażającej sagi \"Obcy\", załoga statku Nostromo odpowiada na sygnał wołania o pomoc pochodzący z opustoszałej planety i odkrywa śmiercionośną formę życia, która wykorzystuje ludzkie ciało do swego rozwoju. Teraz wszy",
+      "poster": "https://image.tmdb.org/t/p/w500/nJmcM3Kw0vOeaErYu9pIzKs9ZRW.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/gZbcm1ADEXuxs1TsBVOBdk4heGI.jpg",
+      "releaseInfo": "1979",
+      "imdbRating": "8.4",
+      "genres": [
+        "Horror",
+        "Sci-Fi"
+      ]
+    },
+    {
+      "id": "tt0332280",
+      "type": "movie",
+      "name": "Pamiętnik",
+      "posterShape": "poster",
+      "description": "Film jest kroniką dwojga młodych kochanków, Allie Nelson i Noah Calhoun, którzy spotkali się pewnego wieczoru podczas karnawału gdzieś w Karolinie Północnej. Allie i Noah pochodzili z dwóch różnych środowisk i po zakończeniu II Wojny Świato",
+      "poster": "https://image.tmdb.org/t/p/w500/yMNEfj72auMEBBeke57qrKRnmCq.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/zdXnJqBaGFVtLoPNuMeKfEYUViZ.jpg",
+      "releaseInfo": "2004",
+      "imdbRating": "7.8",
+      "genres": [
+        "Romans",
+        "Dramat"
+      ]
+    },
+    {
+      "id": "tt0325980",
+      "type": "movie",
+      "name": "Piraci z Karaibów. Klątwa Czarnej Perły",
+      "posterShape": "poster",
+      "description": "Karaiby, wiek XVIII. Beztroskie, wręcz idylliczne, pirackie życie pełnego zawadiackiego wdzięku Kapitana Jacka Sparrowa (Johnny Depp), wali się w gruzy, gdy dosięga go ręka Nemesis w osobie przebiegłego i podstępnego Kapitana Barbossy (Geof",
+      "poster": "https://image.tmdb.org/t/p/w500/uqReraSvOaQXLkFp3TjqQQT2daf.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/uRNgkJSkNBFbbn9fPsEjDIy8Sh3.jpg",
+      "releaseInfo": "2003",
+      "imdbRating": "8.1",
+      "genres": [
+        "Przygodowy",
+        "Fantasy",
+        "Akcja"
+      ]
+    },
+    {
+      "id": "tt0458352",
+      "type": "movie",
+      "name": "Diabeł ubiera się u Prady",
+      "posterShape": "poster",
+      "description": "Młoda dziewczyna zdobywa upragnioną pracę w jednym z najbardziej prestiżowych nowojorskich magazynów poświęconych modzie, mając nadzieję, że otworzy jej to drogę do wielkiej kariery. Pech w tym, że jej bezwzględna szefowa to kobieta z piekł",
+      "poster": "https://image.tmdb.org/t/p/w500/8PLZbXClHZog3aAEkesGp5K8dUs.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/gkh6Nt8DtY1XT4gQsyFq9XAVJlJ.jpg",
+      "releaseInfo": "2006",
+      "imdbRating": "7.0",
+      "genres": [
+        "Dramat",
+        "Komedia"
+      ]
+    },
+    {
+      "id": "tt14205554",
+      "type": "movie",
+      "name": "K-popowe łowczynie demonów",
+      "posterShape": "poster",
+      "description": "Gwiazdy K-popu Rumi, Mira i Zoey w przerwach między koncertami na pełnych stadionach bronią fanów przed nadnaturalnymi zagrożeniami, korzystając ze swoich tajemnych mocy.",
+      "poster": "https://image.tmdb.org/t/p/w500/guBpuzpNWk3U0omEeFk9qqL3hzH.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/w3Bi0wygeFQctn6AqFTwhGNXRwL.jpg",
+      "releaseInfo": "2025",
+      "imdbRating": "7.4",
+      "genres": [
+        "Fantasy",
+        "Muzyczny",
+        "Komedia",
+        "Animacja"
+      ]
+    },
+    {
+      "id": "tt3480822",
+      "type": "movie",
+      "name": "Czarna Wdowa",
+      "posterShape": "poster",
+      "description": "\"Czarna Wdowa\" to szpiegowski thriller od Marvel Studios. Tytułowa bohaterka, Natasza Romanow (Scarlett Johansson), musi się zmierzyć z dawną traumą, gdy złowroga organizacja znów wkracza w jej życie. Ścigana przez potężnych, bezwzględnych",
+      "poster": "https://image.tmdb.org/t/p/w500/1nRyZsPtfqhkk7KboSOT1XA0Ep7.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/keIxh0wPr2Ymj0Btjh4gW7JJ89e.jpg",
+      "releaseInfo": "2021",
+      "imdbRating": "6.6",
+      "genres": [
+        "Akcja",
+        "Przygodowy",
+        "Sci-Fi"
+      ]
+    },
+    {
+      "id": "tt0083866",
+      "type": "movie",
+      "name": "E.T.",
+      "posterShape": "poster",
+      "description": "E.T. to historia wyjątkowej przyjaźni, która rozwija się między Elliottem, samotnym chłopcem żyjącym na jednym z kalifornijskich przedmieść, a mądrym przybyszem z obcej planety, który gubi się na Ziemi. Kiedy Elliott usiłuje pomóc przyjacie",
+      "poster": "https://image.tmdb.org/t/p/w500/ihqmwPkVp5z6rwlEfC1eU45rfFH.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/mXLVA0YL6tcXi6SJSuAh9ONXFj5.jpg",
+      "releaseInfo": "1982",
+      "imdbRating": "7.9",
+      "genres": [
+        "Przygodowy",
+        "Sci-Fi",
+        "Familijny"
+      ]
+    },
+    {
+      "id": "tt5040012",
+      "type": "movie",
+      "name": "Nosferatu",
+      "posterShape": "poster",
+      "description": "Niemcy, XIX wiek. Młoda udręczona kobieta staje się obiektem obsesji starożytnego transylwańskiego wampira, który zaczyna ją prześladować. Wprowadza do jej życia niewypowiedziany horror.",
+      "poster": "https://image.tmdb.org/t/p/w500/d0B8xDdqBZlzlPEzES8lu5LlNQn.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/2gAStVyyv9C3BSEKhP0a1aM3Qy9.jpg",
+      "releaseInfo": "2024",
+      "imdbRating": "7.1",
+      "genres": [
+        "Horror",
+        "Fantasy"
+      ]
+    },
+    {
+      "id": "tt21909764",
+      "type": "movie",
+      "name": "Moja wina",
+      "posterShape": "poster",
+      "description": "Noah musi zostawić miasto, chłopaka oraz przyjaciół i zamieszkać w posiadłości nowego męża mamy. Poznaje tam swego przyrodniego brata, Nicka i od razu dochodzi między nimi do konfliktu osobowości. Jednak wzajemny pociąg zaowocuje zakazaną r",
+      "poster": "https://image.tmdb.org/t/p/w500/tZAcTHuMN9TJR6LcoIoZwypEWiN.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/oz4U9eA6ilYf1tyiVuGmkftdLac.jpg",
+      "releaseInfo": "2023",
+      "imdbRating": "6.1",
+      "genres": [
+        "Dramat",
+        "Romans",
+        "Thriller"
+      ]
+    },
+    {
+      "id": "tt1825683",
+      "type": "movie",
+      "name": "Czarna Pantera",
+      "posterShape": "poster",
+      "description": "T’Challa (Chadwick Boseman) po śmierci swojego ojca, króla Wakandy, wraca do rodzinnego kraju, by objąć tron. Wkrótce Wakanda zostaje napadnięta przez dawnego wroga. W obliczu niebezpieczeństwa młody władca zbiera sojuszników i robi wszystk",
+      "poster": "https://image.tmdb.org/t/p/w500/hHR6hcnt4UQIH2306R6gYKPG6Y4.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/b6ZJZHUdMEFECvGiDpJjlfUWela.jpg",
+      "releaseInfo": "2018",
+      "imdbRating": "7.3",
+      "genres": [
+        "Akcja",
+        "Przygodowy",
+        "Sci-Fi"
+      ]
+    },
+    {
+      "id": "tt3783958",
+      "type": "movie",
+      "name": "La La Land",
+      "posterShape": "poster",
+      "description": "Mia jest początkującą aktorką, która w oczekiwaniu na szansę pracuje jako kelnerka. Sebastian to muzyk jazzowy, który zamiast nagrywać płyty, gra do kotleta w podrzędnej knajpce. Gdy drogi tych dwojga przetną się, połączy ich wspólne pragni",
+      "poster": "https://image.tmdb.org/t/p/w500/uDO8zWDhfWwoFdKS4fzkUJt0Rf0.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/nlPCdZlHtRNcF6C9hzUH4ebmV1w.jpg",
+      "releaseInfo": "2016",
+      "imdbRating": "8.0",
+      "genres": [
+        "Komedia",
+        "Dramat",
+        "Romans"
+      ]
+    },
+    {
+      "id": "tt0088247",
+      "type": "movie",
+      "name": "Elektroniczny morderca",
+      "posterShape": "poster",
+      "description": "W roku 2029 Ziemię opanowują gigantyczne super-komputery dążące do zagłady całego rodzaju ludzkiego. Wysyłają w przeszłość niezniszczalnego cyborga, - Terminatora, - by zabił Sarę Connor, kobietę której nienarodzony jeszcze syn ma stać się",
+      "poster": "https://image.tmdb.org/t/p/w500/ipUwhiE1gR2vZ6wmUyWd8PSWtY5.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/ffdqHMWkh1h9MABwIfbfRJhgFW6.jpg",
+      "releaseInfo": "1984",
+      "imdbRating": "8.1",
+      "genres": [
+        "Akcja",
+        "Thriller",
+        "Sci-Fi"
+      ]
+    },
+    {
+      "id": "tt0097165",
+      "type": "movie",
+      "name": "Stowarzyszenie Umarłych Poetów",
+      "posterShape": "poster",
+      "description": "Charyzmatyczny anglista John Keating rozpoczyna pracę w ekskluzywnej szkole dla chłopców. Jego niekonwencjonalne metody nauczania wnoszą powiew świeżości do konserwatywnego programu uczelni. Niezwykły profesor rozbudza w swoich podopiecznyc",
+      "poster": "https://image.tmdb.org/t/p/w500/obsiUYvbLORzV3PihvgyCf5fij5.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/lFIXZpwwlF9hg8NM3RazaIJDuaj.jpg",
+      "releaseInfo": "1989",
+      "imdbRating": "8.1",
+      "genres": [
+        "Dramat"
+      ]
+    },
+    {
+      "id": "tt0314331",
+      "type": "movie",
+      "name": "To właśnie miłość",
+      "posterShape": "poster",
+      "description": "Nadchodzi Boże Narodzenie w Londynie. Były gwiazdor rocka Billy Mack nagrywa swój przebój w bożonarodzeniowej wersji. Jamie dowiaduje się, że jego dziewczyna ma romans z jego bratem. Peter i Juliet właśnie wzięli ślub, jednak Juliet nie umi",
+      "poster": "https://image.tmdb.org/t/p/w500/oYhZ8GAf9jaB1yDJh8YjJFoxZId.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/xUWf5xX0AnZgAnYXAMk03zTbsef.jpg",
+      "releaseInfo": "2003",
+      "imdbRating": "7.5",
+      "genres": [
+        "Komedia",
+        "Romans",
+        "Dramat"
+      ]
+    },
+    {
+      "id": "tt0319343",
+      "type": "movie",
+      "name": "Elf",
+      "posterShape": "poster",
+      "description": "Podczas świąt Bożego Narodzenia Mikołaj tradycyjnie rozdaje prezenty w domach wszystkich dzieci. Nie zauważył jednak, że w jednym z mieszkań do jego worka wkrada się malutki chłopczyk, który odlatuje razem z nim. Chłopak szybko dorasta i pr",
+      "poster": "https://image.tmdb.org/t/p/w500/tVBP14d2hKS8SC9oLyTxMM4bqIc.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/5nhp41gx49vXjwXuDXJwQrRFsng.jpg",
+      "releaseInfo": "2003",
+      "imdbRating": "7.1",
+      "genres": [
+        "Komedia",
+        "Familijny",
+        "Fantasy"
+      ]
+    },
+    {
+      "id": "tt3281548",
+      "type": "movie",
+      "name": "Małe kobietki",
+      "posterShape": "poster",
+      "description": "Najnowsza ekranizacja klasycznej powieści Louisy May Alcott. Ameryka, lata sześćdziesiąte XIX wieku. Pod nieobecność ojca walczącego w wojnie secesyjnej opiekę nad czterema córkami - stateczną Meg, mającą artystyczną duszę Jo, uzdolnioną mu",
+      "poster": "https://image.tmdb.org/t/p/w500/8LRUcb5ameH5X9IULScDpsjM88e.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/A8EzeMnCrQfnNZVpULItCbYlK7C.jpg",
+      "releaseInfo": "2019",
+      "imdbRating": "7.7",
+      "genres": [
+        "Dramat",
+        "Romans"
+      ]
+    },
+    {
+      "id": "tt7784604",
+      "type": "movie",
+      "name": "Dziedzictwo. Hereditary",
+      "posterShape": "poster",
+      "description": "Śmierć Ellen, seniorki rodziny Grahamów, nie mogła być dla nikogo zaskoczeniem. Natomiast to, co nastąpiło po niej, dla wszystkich było szokiem. Rodzina Annie, córki Ellen, wkrótce po pogrzebie zaczyna doświadczać niepokojących zjawisk. Poc",
+      "poster": "https://image.tmdb.org/t/p/w500/22VMhUvw9D9GDVOEh1yBTemPQuy.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/pS9Aub8MPyQbENblGD8mHeaqMuv.jpg",
+      "releaseInfo": "2018",
+      "imdbRating": "7.3",
+      "genres": [
+        "Horror",
+        "Tajemnica",
+        "Thriller"
+      ]
+    },
+    {
+      "id": "tt12593682",
+      "type": "movie",
+      "name": "Bullet Train",
+      "posterShape": "poster",
+      "description": "Płatny zabójca, działający pod pseudonimem Ladybug, przyjmuje różne zlecenia i ma za sobą kilka nieudanych prób, jednak chce w końcu spokojnie wykonywać swoją pracę. W superszybkim pociągu jadącym z Tokio do Morioki musi zmierzyć się ze śmi",
+      "poster": "https://image.tmdb.org/t/p/w500/hh8KE9FZlnYmkILoZj2fraIN3yx.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/y2Ca1neKke2mGPMaHzlCNDVZqsK.jpg",
+      "releaseInfo": "2022",
+      "imdbRating": "7.3",
+      "genres": [
+        "Akcja",
+        "Komedia",
+        "Thriller"
+      ]
+    },
+    {
+      "id": "tt1431045",
+      "type": "movie",
+      "name": "Deadpool",
+      "posterShape": "poster",
+      "description": "Wade Wilson (Ryan Reynolds) - niegdyś agent służb specjalnych, a obecnie najemnik - poddany zostaje nielegalnemu eksperymentowi, w wyniku którego nabywa niezwykłych mocy samouzdrawiania. Odtąd staje się znany jako \"Deadpool\" i wyposażony w",
+      "poster": "https://image.tmdb.org/t/p/w500/3E53WEZJqP6aM84D8CckXx4pIHw.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/en971MEXui9diirXlogOrPKmsEn.jpg",
+      "releaseInfo": "2016",
+      "imdbRating": "8.0",
+      "genres": [
+        "Akcja",
+        "Przygodowy",
+        "Komedia"
+      ]
+    },
+    {
+      "id": "tt17526714",
+      "type": "movie",
+      "name": "Substancja",
+      "posterShape": "poster",
+      "description": "Zanikająca gwiazda decyduje się na zażycie narkotyku dostępnego na czarnym rynku – substancji replikującej komórki, która tymczasowo pozwala jej stać się młodszą, lepszą wersją siebie.",
+      "poster": "https://image.tmdb.org/t/p/w500/eDghsNBgWC5AtJ3BQ5ghQXKqXUC.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/9Whl7RAzes0oMaFAeSqD8ttN3fl.jpg",
+      "releaseInfo": "2024",
+      "imdbRating": "7.2",
+      "genres": [
+        "Horror",
+        "Sci-Fi"
       ]
     }
   ]

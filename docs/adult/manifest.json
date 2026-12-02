@@ -1,8 +1,8 @@
 {
-  "id": "community.nuvio.ai.simkl.pl.v7.adult",
-  "version": "7.0.0",
+  "id": "community.nuvio.ai.simkl.pl.v9.adult",
+  "version": "9.0.0",
   "name": "AI Polecane (SIMKL) — Dorośli",
-  "description": "13 osobnych katalogów: Nowości 6 mies. VOD/HD, Top 5 lat, Popularne w Polsce, Dokumentalne 2 lata (Świat + Polskie; bez JP/KR/IN/Anime).",
+  "description": "15 osobnych katalogów bez powtórzeń (Do Obejrzenia, Nowości 6 mies. VOD/HD, Top 5 lat, Popularne w Polsce, Dokumentalne 2 lata; bez JP/KR/IN/Anime).",
   "resources": [
     "catalog"
   ],
@@ -14,6 +14,16 @@
     "tt"
   ],
   "catalogs": [
+    {
+      "type": "movie",
+      "id": "ai-ptw-filmy",
+      "name": "Z Twojej listy Do Obejrzenia — Filmy"
+    },
+    {
+      "type": "series",
+      "id": "ai-ptw-seriale",
+      "name": "Z Twojej listy Do Obejrzenia — Seriale"
+    },
     {
       "type": "movie",
       "id": "ai-nowosci-filmy",
