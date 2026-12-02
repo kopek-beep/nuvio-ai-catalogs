@@ -1,27 +1,31 @@
 #!/usr/bin/env python3
 """
-Nuvio ARC + SIMKL High-Speed, Crash-Proof Self-Improving AI Engine (v7).
+Nuvio ARC + SIMKL Ultra-Fast, Zero-Duplicate, Crash-Proof AI Engine (v9).
 
-New in v7 (on top of all v6 quality & anti-503 upgrades):
-1. Hard Regional Exclusion (ALL 21 catalogs):
-   - Unconditionally blocks Japan (JP/ja), South/North Korea (KR/KP/ko), and India (IN/Indian langs),
-     plus all Anime, across TMDB pools, AI prompts, and final verification.
-2. Adult High-Rated Recent Documentaries:
-   - New dedicated catalog: "Dokumentalne Filmy (do 2 lat)" (TMDB >= 7.0, IMDb >= 7.0, VOD/HD verified,
-     runtime >= 55m, excluding concerts/stand-ups/making-of), curated to your SIMKL taste profile.
-3. Kids (9-year-old Boys) Upgrades:
-   - Tailored specifically for 9-year-old boys (adventure, football, science, space, robots, dinosaurs,
-     nature, inventions, smart family comedies; avoids girly/princess/doll franchises & toddler shows).
-   - 2 new dedicated Kids catalogs:
-     * "Przyroda, Eksperymenty i Piłka — Filmy (9 lat)"
-     * "Przyroda, Eksperymenty i Piłka — Seriale (9 lat)"
-     combining TMDB nature/wildlife/science/experiment/football keyword discovery + targeted search for
-     famous footballers (Ronaldinho, Lamine Yamal, Messi, Lewandowski, Ronaldo, Pelé, Mbappé, Haaland)
-     and iconic science/nature series (Planet Earth, Our Planet, Prehistoric Planet, MythBusters,
-     Brain Games, Było sobie życie, etc.) — while strictly blocking true-crime/war/adult documentaries.
-4. Strictly 2 Nuvio ARC Manifests:
-   - /adult/manifest.json (13 separate adult catalogs)
-   - /kids/manifest.json  (8 separate kids catalogs)
+Upgrades in v9 (drop-in 2-file upgrade: config.json + src/recommend.py):
+1. Batched Gemini Curation (6 total LLM calls instead of 24 -> ~3-4x faster & 75% fewer 503/429 hits):
+   - Call 1: Adult Taste Profile calibration
+   - Call 2: Adult Plan-to-Watch (Movies & Series) + Adult International Movies (5 catalogs in 1 call)
+   - Call 3: Adult International Series (3 catalogs in 1 call)
+   - Call 4: Adult Polish Movies & Series (6 catalogs in 1 call)
+   - Call 5: Kids General Movies & Series (6 catalogs in 1 call)
+   - Call 6: Kids Live-Action Nature, Experiments & Football Movies & Series (2 catalogs in 1 call)
+2. Dedicated "Z Twojej listy Do Obejrzenia" (Plan to Watch) Catalogs at Top of /adult/manifest.json:
+   - "Z Twojej listy Do Obejrzenia — Filmy" & "Z Twojej listy Do Obejrzenia — Seriale"
+   - Ranks your saved SIMKL Plan-to-Watch items by predicted fit + IMDb rating + series status.
+3. Polish Ghost-Release Filter ("Polskie Nowości"):
+   - Prevents unreleased festival-only or zero-stream Polish shows/movies from appearing until they
+     either arrive on Polish VOD (`in_pl_vod`) or mature >=21 days with real votes.
+4. Deterministic Weekly Rotation on Top-Rated Lists ("Najlepiej Oceniane"):
+   - Rotates the top 35 AI-curated picks by ISO calendar week so the first TV screens stay fresh every
+     Monday while preserving quality across all 100 items.
+5. Polish Audio (Dubbing/Lektor) vs Subtitles-Only Detection for 9-Year-Old Boys:
+   - Inspects TMDB Polish translations, Polish VOD providers, release era, and format to prioritize
+     likely Polish-dubbed/voiced titles first and display clear badges (`🎙️ PL audio prawdopodobne`
+     vs `📝 Możliwe tylko napisy PL`).
+6. Ultra-Lean Compact Cache in `state/memory.json` (Prevents Git Repo Bloat):
+   - Stores compact records (path suffixes, short keys, 14-day unused pruning) keeping `memory.json`
+     ~5x smaller on disk with zero changes required to GitHub Actions workflow YAML.
 """
 
 from __future__ import annotations
@@ -52,7 +56,7 @@ logging.basicConfig(
     level=logging.INFO,
     format="%(asctime)s [%(levelname)s] %(message)s",
 )
-log = logging.getLogger("nuvio-ai-v7")
+log = logging.getLogger("nuvio-ai-v9")
 
 ROOT_DIR = Path(__file__).resolve().parent.parent
 CONFIG_PATH = ROOT_DIR / "config.json"
@@ -64,9 +68,9 @@ TMDB_API = "https://api.themoviedb.org/3"
 IMDB_RATINGS_URL = "https://datasets.imdbws.com/title.ratings.tsv.gz"
 TMDB_IMG_POSTER = "https://image.tmdb.org/t/p/w500"
 TMDB_IMG_BACKDROP = "https://image.tmdb.org/t/p/w1280"
-USER_AGENT = "nuvio-ai-catalogs/7.0"
+USER_AGENT = "nuvio-ai-catalogs/9.0"
 
-CACHE_SCHEMA_VERSION = 7
+CACHE_SCHEMA_VERSION = 9
 TMDB_ANIME_KEYWORD_ID = "210024"
 TMDB_CHRISTMAS_KEYWORD_ID = "207317"
 
@@ -80,9 +84,40 @@ TMDB_GENRE_MAP: dict[int, str] = {
     10768: "Wojna i Polityka",
 }
 
+# Scarcity-First allocation priority (tightest lists claim titles first -> 0 duplicates per manifest)
+DEDUP_PRIORITY_ORDER: dict[str, int] = {
+    # Adult Movies
+    "ptw_movies": 5,
+    "pl_new_movies": 10,
+    "doc_2y_movies": 20,
+    "new_movies": 30,
+    "pl_top5_movies": 40,
+    "pl_pop_movies": 50,
+    "pop_pl_movies": 60,
+    "top5_movies": 70,
+    # Adult Series
+    "ptw_series": 5,
+    "pl_new_series": 10,
+    "new_series": 20,
+    "pl_top5_series": 30,
+    "pl_pop_series": 40,
+    "pop_pl_series": 50,
+    "top5_series": 60,
+    # Kids Movies
+    "kids_new_movies": 10,
+    "kids_edu_sport_movies": 20,
+    "kids_pop_movies": 30,
+    "kids_top_movies": 40,
+    # Kids Series
+    "kids_new_series": 10,
+    "kids_edu_sport_series": 20,
+    "kids_pop_series": 30,
+    "kids_top_series": 40,
+}
+
 
 # ---------------------------------------------------------------------------
-# Pydantic Schemas
+# Pydantic Schemas (Multi-Catalog Batched Structured Outputs)
 # ---------------------------------------------------------------------------
 
 class TasteProfileResponse(BaseModel):
@@ -95,29 +130,37 @@ class TasteProfileResponse(BaseModel):
 
 
 class HeroPick(BaseModel):
-    tmdb_id: int = Field(description="Exact TMDB ID from the provided candidate list.")
+    tmdb_id: int = Field(description="Exact TMDB ID from that catalog's candidate list.")
     reason: str = Field(description="Crisp 1-sentence personalized pitch (max 140 chars).")
 
 
-class FastCatalogCuration(BaseModel):
+class SingleCatalogPlan(BaseModel):
+    catalog_key: str = Field(description="Exact `catalog_key` string provided in the input.")
     hero_picks: list[HeroPick] = Field(
-        description="Top 20 best-fitting titles ranked #1 to #20 with crisp 1-sentence pitches."
+        description="Top 15 best-fitting titles ranked #1 to #15 with crisp 1-sentence pitches."
     )
     ranked_ids: list[int] = Field(
-        description="Up to 90 additional good-fitting tmdb_id integers from the pool, ordered best to worst (no duplicates with hero_picks)."
+        description="Up to 85 additional good-fitting tmdb_id integers from that catalog's pool, ordered best to worst."
     )
     reject_ids: list[int] = Field(
-        description="Any tmdb_id integers from the pool that strongly conflict with the profile, are from Japan/Korea/India, are Anime, or violate kids 9yo-boy/safety rules."
+        description="Any tmdb_id integers from that catalog's pool that violate rules or strongly clash with taste."
+    )
+
+
+class BatchCatalogCuration(BaseModel):
+    catalogs: list[SingleCatalogPlan] = Field(
+        description="One curation plan for each requested `catalog_key` in the batch."
     )
 
 
 TasteProfileResponse.model_rebuild()
 HeroPick.model_rebuild()
-FastCatalogCuration.model_rebuild()
+SingleCatalogPlan.model_rebuild()
+BatchCatalogCuration.model_rebuild()
 
 
 # ---------------------------------------------------------------------------
-# Helpers & Global Guards (Hard JP/KR/IN Block + Anime + Digital + Kids Safety)
+# Helpers & Global Guards
 # ---------------------------------------------------------------------------
 
 def utc_now() -> dt.datetime:
@@ -206,19 +249,28 @@ def is_anime(item: dict[str, Any]) -> bool:
     return lang == "ja" or "JP" in countries or "anime" in keywords
 
 
+def is_animated(item: dict[str, Any], anim_keywords: set[str] | None = None) -> bool:
+    gids = {int(g) for g in (item.get("genre_ids") or [])}
+    if 16 in gids:
+        return True
+    if anim_keywords:
+        kws = {str(k).lower() for k in (item.get("keywords") or [])}
+        if kws.intersection(anim_keywords):
+            return True
+    return False
+
+
 def is_blocked_region(
     item: dict[str, Any],
     blocked_countries: set[str],
     blocked_languages: set[str],
 ) -> bool:
-    """Hard unconditional blocker for Japan, Korea, and India (all movies & series)."""
     lang = (item.get("original_language") or "").lower()
     if lang and lang in blocked_languages:
         return True
     origins = {str(c).upper() for c in (item.get("origin_country") or [])}
     if origins.intersection(blocked_countries):
         return True
-    # Fallback for older TMDB movie records where origin_country is empty: check sole production_country
     if not origins:
         prod = {str(c).upper() for c in (item.get("production_countries") or [])}
         if prod and prod.issubset(blocked_countries):
@@ -247,11 +299,35 @@ def is_digital_available(details: dict[str, Any], q_cfg: dict[str, Any], is_poli
     return True
 
 
+def is_polish_new_streamable(details: dict[str, Any], q_cfg: dict[str, Any]) -> bool:
+    """Prevent unreleased festival-only or zero-stream Polish releases from appearing in Polskie Nowości."""
+    if not q_cfg.get("polish_new_require_vod_or_mature", True):
+        return True
+    if details.get("in_pl_vod") or details.get("has_digital_release"):
+        return True
+    rdate = details.get("release_date") or ""
+    if len(rdate) < 10:
+        return False
+    try:
+        rel_dt = dt.date.fromisoformat(rdate[:10])
+        age_days = (utc_now().date() - rel_dt).days
+        min_days = int(q_cfg.get("polish_new_mature_days", 21))
+        min_votes = int(
+            q_cfg.get("polish_new_mature_min_votes_movie", 4)
+            if details["type"] == "movie"
+            else q_cfg.get("polish_new_mature_min_votes_series", 2)
+        )
+        return age_days >= min_days and int(details.get("vote_count") or 0) >= min_votes
+    except ValueError:
+        return False
+
+
 def passes_format_and_runtime(
     details: dict[str, Any],
     q_cfg: dict[str, Any],
     is_kids: bool,
     is_doc: bool = False,
+    is_edu_sport: bool = False,
 ) -> bool:
     kws = {str(k).lower() for k in (details.get("keywords") or [])}
     blocked_kws = {str(k).lower() for k in (q_cfg.get("blocked_format_keywords") or [])}
@@ -259,7 +335,9 @@ def passes_format_and_runtime(
         return False
     if details["type"] == "movie":
         runtime = safe_int(details.get("runtime"))
-        if is_kids:
+        if is_edu_sport:
+            min_rt = int(q_cfg.get("min_movie_runtime_edu_sport", 40))
+        elif is_kids:
             min_rt = int(q_cfg.get("min_movie_runtime_kids", 50))
         elif is_doc:
             min_rt = int(q_cfg.get("min_movie_runtime_doc", 55))
@@ -275,12 +353,19 @@ def is_safe_for_kids(
     kids_cfg: dict[str, Any],
     block_anime: bool = True,
     allow_edu_doc: bool = False,
+    forbid_animation: bool = False,
 ) -> bool:
-    """Multi-layer age-9 safety gate supporting both Family/Animation and verified Nature/Science/Football Docs."""
     if details.get("adult"):
         return False
     if block_anime and is_anime(details):
         return False
+
+    if forbid_animation:
+        anim_kws = {str(k).lower() for k in (kids_cfg.get("edu_sport_blocked_animation_keywords") or [
+            "animation", "animated", "cartoon", "stop motion", "computer animation", "3d animation", "2d animation"
+        ])}
+        if is_animated(details, anim_kws):
+            return False
 
     gids = {int(g) for g in (details.get("genre_ids") or [])}
     blocked_gids = {int(g) for g in (kids_cfg.get("blocked_genre_ids") or [27, 53, 80, 10749, 10763, 10764, 10766, 10767, 10768])}
@@ -290,22 +375,22 @@ def is_safe_for_kids(
     req_key = "required_any_genre_ids_movie" if details["type"] == "movie" else "required_any_genre_ids_series"
     req_gids = {int(g) for g in (kids_cfg.get(req_key) or ([10751, 16] if details["type"] == "movie" else [10762, 10751, 16]))}
     if allow_edu_doc:
-        # In the dedicated Nature/Experiments/Football catalog, allow Documentary (99) + Sports/Adventure/Sci-Fi/Family
-        req_gids = req_gids.union({99, 12})
+        req_gids = (req_gids.union({99, 12})) - ({16} if forbid_animation else set())
     if req_gids and not gids.intersection(req_gids):
         return False
 
-    # Keyword safety (blocks preschool/toddler, gore, true crime, war, girly doll franchises)
     kws = {str(k).lower() for k in (details.get("keywords") or [])}
     title_low = (details.get("title") or "").lower()
     blocked_kws = {str(k).lower() for k in (kids_cfg.get("blocked_keywords") or [])}
     if kws.intersection(blocked_kws):
         return False
-    for girly_brand in ("barbie", "monster high", "bratz", "polly pocket", "winx club", "my little pony", "rainbow high", "peppa pig", "świnka peppa", "cocomelon"):
+    for girly_brand in (
+        "barbie", "monster high", "bratz", "polly pocket", "winx club",
+        "my little pony", "rainbow high", "peppa pig", "świnka peppa", "cocomelon",
+    ):
         if girly_brand in title_low:
             return False
 
-    # Multi-country European + US age certification check
     blocked_global = {c.upper() for c in (kids_cfg.get("blocked_certs_global") or [
         "PG-13", "R", "NC-17", "TV-14", "TV-MA", "15", "15+", "16", "16+", "18", "18+", "R18", "MA15+", "X", "AO"
     ])}
@@ -324,6 +409,33 @@ def is_safe_for_kids(
             return False
 
     return True
+
+
+def classify_polish_audio_likelihood(details: dict[str, Any]) -> tuple[int, str]:
+    """
+    Estimate Polish audio (dubbing/voiceover) vs subtitles-only for 9-year-old boys.
+    Returns (priority_tier, Polish_badge_label):
+      tier 2 -> Original Polish OR strong dubbing/voiceover confidence
+      tier 1 -> In Polish VOD / localized, likely subtitles or older live-action
+      tier 0 -> Unverified Polish localization
+    """
+    lang = (details.get("original_language") or "").lower()
+    if lang == "pl":
+        return 2, "🎙️ Polski oryginał"
+
+    gids = {int(g) for g in (details.get("genre_ids") or [])}
+    year_int = safe_int(details.get("year")) or 2000
+    in_vod = bool(details.get("in_pl_vod"))
+    has_pl_loc = bool(details.get("has_pl_localization") or details.get("has_pl_translation"))
+    is_anim_or_kids = bool(gids.intersection({16, 10762}))
+
+    if in_vod and has_pl_loc and (is_anim_or_kids or year_int >= 2005 or 10751 in gids):
+        return 2, "🎙️ PL audio prawdopodobne"
+    if has_pl_loc and is_anim_or_kids:
+        return 2, "🎙️ PL audio prawdopodobne"
+    if in_vod or has_pl_loc:
+        return 1, "📝 Możliwe tylko napisy PL"
+    return 0, ""
 
 
 def format_series_status_tag(details: dict[str, Any]) -> str:
@@ -347,6 +459,25 @@ def format_series_status_tag(details: dict[str, Any]) -> str:
         s_part = f" · {seasons} sez." if seasons else ""
         return f"[Anulowany{s_part}]"
     return ""
+
+
+def apply_weekly_rotation(items: list[dict[str, Any]], pool_size: int = 35, now: dt.datetime | None = None) -> list[dict[str, Any]]:
+    """Deterministically rotate the top N approved picks each ISO week so top-rated TV rows stay fresh."""
+    if len(items) < 12:
+        return items
+    head_n = min(pool_size, len(items))
+    head = list(items[:head_n])
+    tail = items[head_n:]
+    iso_cal = (now or utc_now()).isocalendar()
+    seed_val = iso_cal[0] * 100 + iso_cal[1]
+    rng = random.Random(seed_val)
+    # Keep #1-#2 anchored for quality stability, shuffle positions #3..#head_n weekly
+    if len(head) > 4:
+        anchors = head[:2]
+        rotatable = head[2:]
+        rng.shuffle(rotatable)
+        head = anchors + rotatable
+    return head + tail
 
 
 # ---------------------------------------------------------------------------
@@ -401,7 +532,7 @@ class ImdbRatingsStore:
 
 
 # ---------------------------------------------------------------------------
-# SIMKL AUTH V2 Client
+# SIMKL AUTH V2 Client (Exclusions + Rich Plan-to-Watch Items + #kids Memos)
 # ---------------------------------------------------------------------------
 
 class SimklClient:
@@ -462,7 +593,7 @@ class SimklClient:
         )
 
     def _get(self, path: str, params: dict[str, Any] | None = None) -> Any:
-        q = {"client_id": self.client_id, "app-name": "nuvio-ai-catalogs", "app-version": "7.0"}
+        q = {"client_id": self.client_id, "app-name": "nuvio-ai-catalogs", "app-version": "9.0"}
         if params:
             q.update(params)
         resp = self.session.get(f"{SIMKL_API}{path}", params=q, timeout=30)
@@ -473,6 +604,7 @@ class SimklClient:
 
     def fetch_library(self, block_anime: bool = True) -> dict[str, Any]:
         all_items: dict[str, list[dict[str, Any]]] = {"movie": [], "series": []}
+        plantowatch_items: dict[str, list[dict[str, Any]]] = {"movie": [], "series": []}
         exclusion_imdb: set[str] = set()
         exclusion_tmdb: dict[str, set[int]] = {"movie": set(), "series": set()}
         plantowatch_imdb: set[str] = set()
@@ -537,8 +669,10 @@ class SimklClient:
                     memo = (entry.get("memo") or "").strip()
                     memo_low = memo.lower()
                     is_kids_tagged = ("#kids" in memo_low) or ("#dzieci" in memo_low)
+                    title_str = media.get("title") or "Unknown"
 
-                    if status == "plantowatch" and (rating is None or rating > 5):
+                    is_ptw = status == "plantowatch" and (rating is None or rating > 5)
+                    if is_ptw:
                         if imdb_id:
                             plantowatch_imdb.add(imdb_id)
                         if tmdb_id:
@@ -549,7 +683,6 @@ class SimklClient:
                         if tmdb_id:
                             exclusion_tmdb[media_type].add(tmdb_id)
 
-                    title_str = media.get("title") or "Unknown"
                     if is_kids_tagged:
                         if status in {"dropped", "notinteresting"} or (rating is not None and rating <= 5):
                             kids_memo_disliked.append(title_str)
@@ -565,7 +698,7 @@ class SimklClient:
                     if simkl_id:
                         seen_simkl.add((media_type, simkl_id))
 
-                    all_items[media_type].append({
+                    rec = {
                         "type": media_type,
                         "title": title_str,
                         "year": safe_int(media.get("year")),
@@ -576,10 +709,14 @@ class SimklClient:
                         "rating": rating,
                         "last_watched_at": entry.get("last_watched_at") or entry.get("added_to_watchlist_at") or "",
                         "memo": memo,
-                    })
+                    }
+                    all_items[media_type].append(rec)
+                    if is_ptw:
+                        plantowatch_items[media_type].append(rec)
 
         return {
             "items": all_items,
+            "plantowatch_items": plantowatch_items,
             "exclusion_imdb": exclusion_imdb,
             "exclusion_tmdb": exclusion_tmdb,
             "plantowatch_imdb": plantowatch_imdb,
@@ -590,8 +727,109 @@ class SimklClient:
 
 
 # ---------------------------------------------------------------------------
-# High-Speed Parallel & Cached TMDB Client
+# Ultra-Lean Compact & Cached TMDB Client (Anti-Git-Bloat + Polish Translations)
 # ---------------------------------------------------------------------------
+
+def _expand_cached_details(raw: dict[str, Any]) -> dict[str, Any]:
+    """Hydrate compact on-disk cache record into full runtime details dict."""
+    poster_p = raw.get("pp")
+    bg_p = raw.get("bp")
+    return {
+        "v": raw.get("v"),
+        "tmdb_id": raw["id"],
+        "imdb_id": raw.get("im"),
+        "type": raw["tp"],
+        "title": raw.get("t") or "Unknown",
+        "year": raw.get("y") or "",
+        "release_date": raw.get("rd") or "",
+        "overview": raw.get("ov") or "",
+        "has_pl_localization": bool(raw.get("pl_loc")),
+        "has_pl_translation": bool(raw.get("pl_tr")),
+        "pl_providers": list(raw.get("prov") or []),
+        "in_pl_vod": bool(raw.get("prov")),
+        "genres": list(raw.get("gn") or []),
+        "genre_ids": list(raw.get("gi") or []),
+        "keywords": list(raw.get("kw") or []),
+        "origin_country": list(raw.get("oc") or []),
+        "production_countries": list(raw.get("pc") or []),
+        "adult": bool(raw.get("ad")),
+        "certifications": list(raw.get("cf") or []),
+        "certs_by_country": dict(raw.get("cc") or {}),
+        "has_digital_release": bool(raw.get("dig")),
+        "runtime": raw.get("rt"),
+        "status": raw.get("st") or "",
+        "series_type": raw.get("stp") or "",
+        "number_of_seasons": raw.get("ns"),
+        "number_of_episodes": raw.get("ne"),
+        "collection_id": raw.get("cid"),
+        "vote_average": raw.get("va", 0.0),
+        "vote_count": raw.get("vc", 0),
+        "popularity": raw.get("pop", 0.0),
+        "original_language": raw.get("ol") or "",
+        "poster": f"{TMDB_IMG_POSTER}{poster_p}" if poster_p else None,
+        "background": f"{TMDB_IMG_BACKDROP}{bg_p}" if bg_p else None,
+        "cached_at": raw.get("ca"),
+        "last_used": raw.get("lu"),
+    }
+
+
+def _compact_for_disk(det: dict[str, Any], poster_path: str | None, bg_path: str | None) -> dict[str, Any]:
+    """Store ultra-lean cache record (~4-5x smaller in state/memory.json)."""
+    rec: dict[str, Any] = {
+        "v": CACHE_SCHEMA_VERSION,
+        "id": det["tmdb_id"],
+        "im": det["imdb_id"],
+        "tp": det["type"],
+        "t": det["title"],
+        "y": det["year"],
+        "rd": det["release_date"],
+        "ov": (det.get("overview") or "")[:240],
+        "gn": det.get("genres") or [],
+        "gi": det.get("genre_ids") or [],
+        "va": det.get("vote_average", 0.0),
+        "vc": det.get("vote_count", 0),
+        "pop": det.get("popularity", 0.0),
+        "ol": det.get("original_language") or "",
+        "pp": poster_path,
+        "ca": det.get("cached_at"),
+        "lu": det.get("last_used"),
+    }
+    if bg_path:
+        rec["bp"] = bg_path
+    if det.get("has_pl_localization"):
+        rec["pl_loc"] = 1
+    if det.get("has_pl_translation"):
+        rec["pl_tr"] = 1
+    if det.get("pl_providers"):
+        rec["prov"] = det["pl_providers"]
+    if det.get("keywords"):
+        rec["kw"] = det["keywords"][:14]
+    if det.get("origin_country"):
+        rec["oc"] = det["origin_country"]
+    if det.get("production_countries"):
+        rec["pc"] = det["production_countries"]
+    if det.get("adult"):
+        rec["ad"] = 1
+    if det.get("certifications"):
+        rec["cf"] = det["certifications"]
+    if det.get("certs_by_country"):
+        rec["cc"] = det["certs_by_country"]
+    if det.get("has_digital_release"):
+        rec["dig"] = 1
+    if det.get("runtime"):
+        rec["rt"] = det["runtime"]
+    if det.get("status"):
+        rec["st"] = det["status"]
+    if det.get("series_type"):
+        rec["stp"] = det["series_type"]
+    if det.get("number_of_seasons"):
+        rec["ns"] = det["number_of_seasons"]
+    if det.get("number_of_episodes"):
+        rec["ne"] = det["number_of_episodes"]
+    if det.get("collection_id"):
+        rec["cid"] = det["collection_id"]
+    return rec
+
 
 class TmdbClient:
     def __init__(
@@ -603,13 +841,15 @@ class TmdbClient:
         keyword_cache: dict[str, int] | None = None,
         collection_cache: dict[str, list[dict[str, Any]]] | None = None,
         creator_cache: dict[str, dict[str, Any]] | None = None,
-        cache_ttl_days: int = 30,
+        cache_ttl_days: int = 21,
+        prune_unused_days: int = 14,
         max_workers: int = 12,
     ):
         self.api_key = api_key
         self.language = language
         self.use_query_key = len(api_key) <= 60
         self.cache_ttl_days = cache_ttl_days
+        self.prune_unused_days = prune_unused_days
         self.max_workers = max(1, min(max_workers, 15))
         self._local = threading.local()
         self._lock = threading.Lock()
@@ -713,9 +953,8 @@ class TmdbClient:
         self,
         media_type: Literal["movie", "series"],
         queries: list[str],
-        boost: int = 9,
+        boost: int = 11,
     ) -> list[tuple[dict[str, Any], int]]:
-        """Run targeted TMDB /search queries in parallel (e.g. Ronaldinho, Lamine Yamal, Planet Earth)."""
         ep = self._ep(media_type)
 
         def _search(q_text: str) -> list[tuple[dict[str, Any], int]]:
@@ -855,10 +1094,19 @@ class TmdbClient:
                     names.append(pname)
         return names[:5]
 
+    @staticmethod
+    def _has_polish_translation(data: dict[str, Any]) -> bool:
+        for tr in ((data.get("translations") or {}).get("translations") or []):
+            if (tr.get("iso_639_1") or "").lower() == "pl":
+                tdata = tr.get("data") or {}
+                if (tdata.get("title") or tdata.get("name") or tdata.get("overview") or "").strip():
+                    return True
+        return False
+
     def _is_cache_fresh(self, entry: dict[str, Any]) -> bool:
         if entry.get("v") != CACHE_SCHEMA_VERSION:
             return False
-        ts = entry.get("cached_at")
+        ts = entry.get("ca")
         if not ts:
             return False
         try:
@@ -873,14 +1121,14 @@ class TmdbClient:
             cached = self.disk_cache.get(ckey)
             if cached and self._is_cache_fresh(cached):
                 self._cache_hits += 1
-                cached["last_used"] = iso_now()
-                return cached
+                cached["lu"] = iso_now()
+                return _expand_cached_details(cached)
 
         ep = self._ep(media_type)
         append = (
-            "external_ids,release_dates,keywords,watch/providers"
+            "external_ids,release_dates,keywords,watch/providers,translations"
             if media_type == "movie"
-            else "external_ids,content_ratings,keywords,watch/providers"
+            else "external_ids,content_ratings,keywords,watch/providers,translations"
         )
         data = self._get(f"/{ep}/{tmdb_id}", {"language": self.language, "append_to_response": append})
         if not data or not data.get("id"):
@@ -888,6 +1136,7 @@ class TmdbClient:
 
         pl_overview = (data.get("overview") or "").strip()
         has_pl_localization = bool(pl_overview)
+        has_pl_translation = self._has_polish_translation(data)
         overview = pl_overview
         if not overview and self.language != "en-US":
             en_data = self._get(f"/{ep}/{tmdb_id}", {"language": "en-US"})
@@ -912,7 +1161,7 @@ class TmdbClient:
 
         kw_block = data.get("keywords") or {}
         kw_list = kw_block.get("keywords") if media_type == "movie" else kw_block.get("results")
-        keywords = [str(k["name"]).lower() for k in (kw_list or []) if k.get("name")][:20]
+        keywords = [str(k["name"]).lower() for k in (kw_list or []) if k.get("name")][:16]
 
         certs_by_country, flat_certs, has_digital = self._extract_certs_and_digital(media_type, data)
         pl_providers = self._extract_pl_providers(data)
@@ -929,8 +1178,11 @@ class TmdbClient:
             else None
         )
 
+        poster_path = data.get("poster_path")
+        bg_path = data.get("backdrop_path")
         now_str = iso_now()
-        parsed = {
+
+        full = {
             "v": CACHE_SCHEMA_VERSION,
             "tmdb_id": int(data["id"]),
             "imdb_id": imdb_id,
@@ -938,8 +1190,9 @@ class TmdbClient:
             "title": title or "Unknown",
             "year": year,
             "release_date": release_date,
-            "overview": overview[:360],
+            "overview": overview[:240],
             "has_pl_localization": has_pl_localization,
+            "has_pl_translation": has_pl_translation,
             "pl_providers": pl_providers,
             "in_pl_vod": bool(pl_providers),
             "genres": genres,
@@ -961,15 +1214,16 @@ class TmdbClient:
             "vote_count": int(data.get("vote_count") or 0),
             "popularity": round(float(data.get("popularity") or 0.0), 1),
             "original_language": (data.get("original_language") or "").lower(),
-            "poster": f"{TMDB_IMG_POSTER}{data['poster_path']}" if data.get("poster_path") else None,
-            "background": f"{TMDB_IMG_BACKDROP}{data['backdrop_path']}" if data.get("backdrop_path") else None,
+            "poster": f"{TMDB_IMG_POSTER}{poster_path}" if poster_path else None,
+            "background": f"{TMDB_IMG_BACKDROP}{bg_path}" if bg_path else None,
             "cached_at": now_str,
             "last_used": now_str,
         }
+        compact_rec = _compact_for_disk(full, poster_path, bg_path)
         with self._lock:
             self._cache_misses += 1
-            self.disk_cache[ckey] = parsed
-        return parsed
+            self.disk_cache[ckey] = compact_rec
+        return full
 
     def batch_get_details(
         self,
@@ -1065,15 +1319,25 @@ class TmdbClient:
                 out.extend(fut.result())
         return out
 
-    def pruned_cache(self, max_entries: int = 5500) -> dict[str, Any]:
-        if len(self.disk_cache) <= max_entries:
-            return self.disk_cache
-        ordered = sorted(
-            self.disk_cache.items(),
-            key=lambda kv: kv[1].get("last_used") or kv[1].get("cached_at") or "",
-            reverse=True,
-        )
-        return dict(ordered[:max_entries])
+    def pruned_cache(self, max_entries: int = 4200) -> dict[str, Any]:
+        """Evict old schema versions and entries unused for > prune_unused_days to prevent git bloat."""
+        now = utc_now()
+        fresh: list[tuple[str, dict[str, Any]]] = []
+        for k, entry in self.disk_cache.items():
+            if entry.get("v") != CACHE_SCHEMA_VERSION:
+                continue
+            lu = entry.get("lu") or entry.get("ca")
+            if not lu:
+                continue
+            try:
+                dt_val = dt.datetime.fromisoformat(lu.replace("Z", "+00:00"))
+                if (now - dt_val).days <= self.prune_unused_days:
+                    fresh.append((k, entry))
+            except ValueError:
+                continue
+
+        fresh.sort(key=lambda kv: kv[1].get("lu") or kv[1].get("ca") or "", reverse=True)
+        return dict(fresh[:max_entries])
 
     @staticmethod
     def compact_raw(media_type: Literal["movie", "series"], item: dict[str, Any], boost: int = 0) -> dict[str, Any]:
@@ -1099,8 +1363,45 @@ class TmdbClient:
 
 
 # ---------------------------------------------------------------------------
-# Candidate Pool Builders (Adult, Adult Docs 2y, Kids, Kids Nature/Science/Football)
+# Candidate Pool Builders (Including Dedicated Plan-to-Watch Pool)
 # ---------------------------------------------------------------------------
+
+def build_ptw_pool(
+    tmdb: TmdbClient,
+    media_type: Literal["movie", "series"],
+    ptw_records: list[dict[str, Any]],
+) -> list[dict[str, Any]]:
+    """Resolve user's SIMKL Plan-to-Watch items into TMDB candidate entries."""
+    unresolved = [r for r in ptw_records if not r.get("tmdb_id") and r.get("imdb_id")]
+    resolved_map: dict[str, int] = {}
+    if unresolved:
+        def _res(r: dict[str, Any]) -> tuple[str, int | None]:
+            return r["imdb_id"], tmdb.find_tmdb_id_by_imdb(r["imdb_id"], media_type)
+
+        with ThreadPoolExecutor(max_workers=tmdb.max_workers) as ex:
+            for fut in as_completed([ex.submit(_res, r) for r in unresolved[:80]]):
+                iid, tid = fut.result()
+                if tid:
+                    resolved_map[iid] = tid
+
+    pool: list[dict[str, Any]] = []
+    seen: set[int] = set()
+    for idx, r in enumerate(ptw_records):
+        tid = safe_int(r.get("tmdb_id")) or (resolved_map.get(r["imdb_id"]) if r.get("imdb_id") else None)
+        if not tid or tid in seen:
+            continue
+        seen.add(tid)
+        # Slightly boost items added more recently
+        recency_boost = max(1, 10 - (idx // 10))
+        pool.append({
+            "tmdb_id": tid,
+            "title": r.get("title") or "Unknown",
+            "year": str(r.get("year") or ""),
+            "boost": recency_boost,
+            "in_ptw": True,
+        })
+    return pool[:140]
+
 
 def build_adult_pool(
     tmdb: TmdbClient,
@@ -1118,7 +1419,6 @@ def build_adult_pool(
     exclusion_tmdb: set[int],
     cooldown_tmdb: set[int],
     block_anime: bool = True,
-    max_pool: int = 210,
 ) -> list[dict[str, Any]]:
     today_str = utc_now().strftime("%Y-%m-%d")
     min_date = ""
@@ -1127,6 +1427,7 @@ def build_adult_pool(
     elif mode == "top5":
         min_date = years_ago_str(int(cfg.get("lookback_years", 5)))
 
+    max_pool = 320 if mode in {"top5", "pop_pl"} else 200
     min_rating = float(cfg.get("min_tmdb_rating", 6.0))
     min_votes = int(cfg.get("min_tmdb_votes_movies" if media_type == "movie" else "min_tmdb_votes_series", 20))
     excl_langs = {l.lower() for l in (cfg.get("exclude_original_languages") or [])}
@@ -1160,19 +1461,20 @@ def build_adult_pool(
             "with_watch_monetization_types": "flatrate|free|ads|rent|buy",
             "sort_by": "popularity.desc",
         }
-        specs: list[tuple[dict[str, Any], int, int]] = [(pl_stream_base, 8, 6)]
+        specs: list[tuple[dict[str, Any], int, int]] = [(pl_stream_base, 12, 6)]
         if polish_only:
-            specs.append(({**base, "sort_by": "popularity.desc"}, 6, 3))
+            specs.append(({**base, "sort_by": "popularity.desc"}, 10, 4))
+            specs.append(({**base, "sort_by": "vote_count.desc"}, 6, 3))
         raw_rows.extend(tmdb.parallel_discover(media_type, specs, block_anime=block_anime))
 
         if not polish_only:
             ep = tmdb._ep(media_type)
-            extra_eps: list[tuple[str, dict[str, Any], int, int]] = [(f"/trending/{ep}/week", {}, 4, 8)]
+            extra_eps: list[tuple[str, dict[str, Any], int, int]] = [(f"/trending/{ep}/week", {}, 5, 8)]
             if media_type == "movie":
-                extra_eps.append(("/movie/popular", {"region": "PL"}, 4, 7))
+                extra_eps.append(("/movie/popular", {"region": "PL"}, 6, 7))
             else:
-                extra_eps.append(("/tv/popular", {}, 3, 5))
-                extra_eps.append(("/tv/on_the_air", {}, 2, 5))
+                extra_eps.append(("/tv/popular", {}, 5, 5))
+                extra_eps.append(("/tv/on_the_air", {}, 3, 5))
             raw_rows.extend(tmdb.parallel_endpoints(extra_eps))
     elif mode == "new":
         specs = [
@@ -1198,8 +1500,9 @@ def build_adult_pool(
             raw_rows.append((s_item, 6))
     else:  # top5
         specs = [
-            ({**base, "sort_by": "vote_average.desc"}, 8, 4),
-            ({**base, "sort_by": "popularity.desc"}, 5, 2),
+            ({**base, "sort_by": "vote_average.desc"}, 12, 4),
+            ({**base, "sort_by": "popularity.desc"}, 8, 2),
+            ({**base, "sort_by": "vote_count.desc"}, 6, 3),
         ]
         if creator_people and not polish_only:
             specs.append(({**base, "with_people": "|".join(str(p) for p in creator_people), "sort_by": "vote_average.desc"}, 2, 8))
@@ -1240,7 +1543,7 @@ def build_adult_pool(
         if media_type == "movie" and 10751 in gids and 16 in gids and not polish_only:
             continue
 
-        ptw_bonus = 8 if cid in plantowatch_tmdb else 0
+        ptw_bonus = 6 if cid in plantowatch_tmdb else 0
         if cid in pool:
             pool[cid]["boost"] += boost
         else:
@@ -1279,9 +1582,8 @@ def build_adult_doc_pool(
     exclusion_tmdb: set[int],
     cooldown_tmdb: set[int],
     block_anime: bool = True,
-    max_pool: int = 210,
+    max_pool: int = 230,
 ) -> list[dict[str, Any]]:
-    """Build pool of high-rated documentary movies released in the last 2 years (international + Polish)."""
     today_str = utc_now().strftime("%Y-%m-%d")
     min_date = years_ago_str(int(cfg.get("lookback_years", 2)))
     min_rating = float(cfg.get("min_tmdb_rating", 7.0))
@@ -1298,10 +1600,9 @@ def build_adult_doc_pool(
         "vote_count.gte": min_votes,
     }
     specs: list[tuple[dict[str, Any], int, int]] = [
-        ({**base, "sort_by": "vote_average.desc"}, 6, 5),
+        ({**base, "sort_by": "vote_average.desc"}, 7, 5),
         ({**base, "sort_by": "popularity.desc"}, 6, 4),
         ({**base, "watch_region": "PL", "with_watch_monetization_types": "flatrate|free|ads|rent|buy", "sort_by": "popularity.desc"}, 5, 7),
-        # Also include high-rated Polish documentaries from last 2 years
         ({
             "with_genres": "99",
             "with_original_language": "pl",
@@ -1342,7 +1643,7 @@ def build_adult_doc_pool(
         if 99 not in set(item.get("genre_ids") or []):
             continue
 
-        ptw_bonus = 8 if cid in plantowatch_tmdb else 0
+        ptw_bonus = 6 if cid in plantowatch_tmdb else 0
         if cid in pool:
             pool[cid]["boost"] += boost
         else:
@@ -1370,7 +1671,6 @@ def build_kids_pool(
     exclusion_tmdb: set[int],
     cooldown_tmdb: set[int],
     block_anime: bool = True,
-    max_pool: int = 230,
 ) -> list[dict[str, Any]]:
     today_str = utc_now().strftime("%Y-%m-%d")
     min_date = ""
@@ -1379,6 +1679,7 @@ def build_kids_pool(
     elif mode == "top":
         min_date = f"{int(kids_cfg.get('top_min_year', 1980))}-01-01"
 
+    max_pool = 340 if mode in {"top", "pop_pl"} else 200
     min_rating_key = {"new": "min_tmdb_rating_new", "top": "min_tmdb_rating_top", "pop_pl": "min_tmdb_rating_pop"}[mode]
     min_rating = float(kids_cfg.get(min_rating_key, 6.0))
     votes_suffix = {"new": "new", "top": "top", "pop_pl": "pop"}[mode]
@@ -1409,12 +1710,12 @@ def build_kids_pool(
             if media_type == "movie":
                 q["certification_country"] = "US"
                 q["certification.lte"] = kids_cfg.get("max_us_movie_cert", "PG")
-            specs.append((q, 6, 7))
+            specs.append((q, 8, 7))
             q2 = {**base_common, "with_genres": gq, "vote_count.gte": min_votes, "sort_by": "popularity.desc"}
             if media_type == "movie":
                 q2["certification_country"] = "US"
                 q2["certification.lte"] = kids_cfg.get("max_us_movie_cert", "PG")
-            specs.append((q2, 3, 4))
+            specs.append((q2, 4, 4))
 
         if kids_cfg.get("enable_seasonality", True) and season_ctx.get("tmdb_keywords") and media_type == "movie":
             sq = {
@@ -1432,14 +1733,14 @@ def build_kids_pool(
         specs.append((
             {**base_common, **pl_watch, "with_original_language": "pl", "with_genres": pl_genres,
              "vote_average.gte": max(5.4, min_rating - 0.6), "vote_count.gte": pl_min_votes, "sort_by": "popularity.desc"},
-            3, 8
+            4, 8
         ))
         raw_rows.extend(tmdb.parallel_discover(media_type, specs, block_anime=block_anime))
 
         ep = tmdb._ep(media_type)
         extra_eps: list[tuple[str, dict[str, Any], int, int]] = [(f"/trending/{ep}/week", {}, 4, 8)]
         if media_type == "movie":
-            extra_eps.append(("/movie/popular", {"region": "PL"}, 4, 7))
+            extra_eps.append(("/movie/popular", {"region": "PL"}, 5, 7))
         raw_rows.extend(tmdb.parallel_endpoints(extra_eps))
     else:
         if studio_ids:
@@ -1448,9 +1749,9 @@ def build_kids_pool(
             if media_type == "movie":
                 st_base["certification_country"] = "US"
                 st_base["certification.lte"] = kids_cfg.get("max_us_movie_cert", "PG")
-            specs.append(({**st_base, **pl_watch, "sort_by": "vote_average.desc"}, 4, 10))
-            specs.append(({**st_base, "sort_by": "vote_average.desc"}, 3, 7))
-            specs.append(({**st_base, "sort_by": "popularity.desc"}, 2, 5))
+            specs.append(({**st_base, **pl_watch, "sort_by": "vote_average.desc"}, 6, 10))
+            specs.append(({**st_base, "sort_by": "vote_average.desc"}, 5, 7))
+            specs.append(({**st_base, "sort_by": "popularity.desc"}, 3, 5))
 
         pl_genres = "10751|16" if media_type == "movie" else "10762|10751|16"
         pl_base = {
@@ -1460,18 +1761,19 @@ def build_kids_pool(
             "vote_average.gte": max(5.2, min_rating - 0.8),
             "vote_count.gte": pl_min_votes,
         }
-        specs.append(({**pl_base, "sort_by": "popularity.desc"}, 3, 8))
-        specs.append(({**pl_base, "sort_by": "vote_average.desc"}, 3, 8))
+        specs.append(({**pl_base, "sort_by": "popularity.desc"}, 4, 8))
+        specs.append(({**pl_base, "sort_by": "vote_average.desc"}, 4, 8))
 
         gen_genres = ["10751", "16"] if media_type == "movie" else ["10762", "10751", "16"]
+        pages_top = 7 if mode == "top" else 4
         for gq in gen_genres:
             g_base = {**base_common, "with_genres": gq, "vote_count.gte": min_votes}
             if media_type == "movie":
                 g_base["certification_country"] = "US"
                 g_base["certification.lte"] = kids_cfg.get("max_us_movie_cert", "PG")
-            specs.append(({**g_base, **pl_watch, "sort_by": "vote_average.desc"}, 4, 6))
-            specs.append(({**g_base, **pl_watch, "sort_by": "popularity.desc"}, 4, 5))
-            specs.append(({**g_base, "sort_by": "vote_average.desc"}, 3, 2))
+            specs.append(({**g_base, **pl_watch, "sort_by": "vote_average.desc"}, pages_top, 6))
+            specs.append(({**g_base, **pl_watch, "sort_by": "popularity.desc"}, 5, 5))
+            specs.append(({**g_base, "sort_by": "vote_average.desc"}, 5, 2))
 
         raw_rows.extend(tmdb.parallel_discover(media_type, specs, block_anime=block_anime))
 
@@ -1537,20 +1839,23 @@ def build_kids_edu_sport_pool(
     media_type: Literal["movie", "series"],
     kids_cfg: dict[str, Any],
     edu_kw_ids: list[int],
-    studio_ids: list[int],
+    edu_studio_ids: list[int],
     blocked_countries_hard: set[str],
     blocked_languages_hard: set[str],
     exclusion_tmdb: set[int],
     cooldown_tmdb: set[int],
     block_anime: bool = True,
-    max_pool: int = 230,
+    max_pool: int = 300,
 ) -> list[dict[str, Any]]:
-    """Build dedicated Nature, Science/Experiments & Football/Footballers pool for 9-year-old boys."""
     today_str = utc_now().strftime("%Y-%m-%d")
     min_date = f"{int(kids_cfg.get('edu_sport_min_year', 1995))}-01-01"
-    min_rating = float(kids_cfg.get("min_tmdb_rating_edu_sport", 6.3))
-    min_votes = int(kids_cfg.get(f"min_tmdb_votes_{'movies' if media_type == 'movie' else 'series'}_edu_sport", 8))
+    min_rating = float(kids_cfg.get("min_tmdb_rating_edu_sport", 6.2))
+    min_votes = int(kids_cfg.get(f"min_tmdb_votes_{'movies' if media_type == 'movie' else 'series'}_edu_sport", 6))
+    forbid_anim = bool(kids_cfg.get("edu_sport_forbid_animation", True))
+
     blocked_gids = {int(g) for g in (kids_cfg.get("blocked_genre_ids") or [27, 53, 80, 10749, 10763, 10764, 10766, 10767, 10768])}
+    if forbid_anim:
+        blocked_gids.add(16)
     without_g = ",".join(str(g) for g in sorted(blocked_gids))
 
     date_gte = "primary_release_date.gte" if media_type == "movie" else "first_air_date.gte"
@@ -1565,34 +1870,33 @@ def build_kids_edu_sport_pool(
     }
     specs: list[tuple[dict[str, Any], int, int]] = []
 
-    # 1. Nature / Science / Experiments / Football keyword discover (Documentary + Family/Kids)
     if edu_kw_ids:
         kw_param = "|".join(str(k) for k in edu_kw_ids)
-        specs.append(({**base, **pl_watch, "with_genres": "99", "with_keywords": kw_param, "vote_count.gte": min_votes, "sort_by": "popularity.desc"}, 4, 9))
-        specs.append(({**base, "with_genres": "99", "with_keywords": kw_param, "vote_count.gte": min_votes, "sort_by": "vote_average.desc"}, 4, 8))
-        fam_g = "10751|16" if media_type == "movie" else "10762|10751|16"
-        specs.append(({**base, "with_genres": fam_g, "with_keywords": kw_param, "vote_count.gte": min_votes, "sort_by": "vote_average.desc"}, 4, 7))
-        # Polish nature/science/football docs
+        specs.append(({**base, **pl_watch, "with_genres": "99", "with_keywords": kw_param, "vote_count.gte": min_votes, "sort_by": "popularity.desc"}, 6, 9))
+        specs.append(({**base, "with_genres": "99", "with_keywords": kw_param, "vote_count.gte": min_votes, "sort_by": "vote_average.desc"}, 6, 8))
+        fam_g = "10751" if media_type == "movie" else "10762|10751"
+        specs.append(({**base, "with_genres": fam_g, "with_keywords": kw_param, "vote_count.gte": min_votes, "sort_by": "vote_average.desc"}, 5, 7))
         specs.append(({
             **base, "with_original_language": "pl", "with_genres": "99|10751", "with_keywords": kw_param,
             "vote_average.gte": 5.5, "vote_count.gte": 2, "sort_by": "popularity.desc"
-        }, 2, 9))
+        }, 3, 9))
 
-    # 2. Disneynature / BBC Natural History / National Geographic studios
-    if studio_ids:
-        st_param = "|".join(str(s) for s in studio_ids)
-        specs.append(({**base, "with_genres": "99", "with_companies": st_param, "vote_count.gte": 5, "sort_by": "vote_average.desc"}, 3, 9))
+    if edu_studio_ids:
+        st_param = "|".join(str(s) for s in edu_studio_ids)
+        specs.append(({**base, "with_genres": "99", "with_companies": st_param, "vote_count.gte": 5, "sort_by": "vote_average.desc"}, 5, 10))
+        specs.append(({**base, "with_genres": "99", "with_companies": st_param, "vote_count.gte": 5, "sort_by": "popularity.desc"}, 4, 8))
 
     raw_rows = tmdb.parallel_discover(media_type, specs, block_anime=block_anime)
 
-    # 3. Targeted search for famous footballers (Ronaldinho, Lamine Yamal, Messi, Lewandowski...) & iconic edu shows
     special_queries = list(kids_cfg.get("kids_special_queries") or [])
     if special_queries:
         raw_rows.extend(tmdb.parallel_search_queries(media_type, special_queries, boost=11))
 
-    allowed_any = {99, 10751, 16, 12} if media_type == "movie" else {99, 10762, 10751, 16, 12}
-    pool: dict[int, dict[str, Any]] = {}
+    allowed_any = {99, 10751, 12} if media_type == "movie" else {99, 10762, 10751, 12}
+    if not forbid_anim:
+        allowed_any.add(16)
 
+    pool: dict[int, dict[str, Any]] = {}
     for item, boost in raw_rows:
         cid = safe_int(item.get("id"))
         if not cid or cid in exclusion_tmdb or cid in cooldown_tmdb or not item.get("poster_path"):
@@ -1600,6 +1904,8 @@ def build_kids_edu_sport_pool(
         if item.get("adult"):
             continue
         if block_anime and is_anime(item):
+            continue
+        if forbid_anim and is_animated(item):
             continue
         if is_blocked_region(item, blocked_countries_hard, blocked_languages_hard):
             continue
@@ -1609,7 +1915,6 @@ def build_kids_edu_sport_pool(
         rdate = (item.get("release_date") if media_type == "movie" else item.get("first_air_date")) or ""
         if not rdate or rdate > today_str:
             continue
-        # Allow targeted footballer/iconic hits (boost >= 11) even with lower vote counts (e.g. brand new Yamal doc)
         v_avg = float(item.get("vote_average") or 0.0)
         v_cnt = int(item.get("vote_count") or 0)
         if boost >= 11:
@@ -1728,7 +2033,7 @@ def reconcile_feedback(
 
 
 # ---------------------------------------------------------------------------
-# Crash-Proof Gemini Curator
+# Batched Crash-Proof Gemini Curator (6 Calls Total Instead of 24)
 # ---------------------------------------------------------------------------
 
 class GeminiCurator:
@@ -1737,8 +2042,8 @@ class GeminiCurator:
         api_key: str,
         models: list[str],
         reason_language: str = "Polish",
-        hero_count: int = 20,
-        call_delay_sec: float = 1.5,
+        hero_count: int = 15,
+        call_delay_sec: float = 1.2,
         max_rounds: int = 3,
         model_cooldown_sec: float = 45.0,
     ):
@@ -1883,147 +2188,315 @@ MISSES:
                 avoid_traits=["Anime", "Japonia", "Korea", "Indie", "Odrzucone w SIMKL"],
             )
 
-    def curate_adult_fast(
+    def curate_adult_batch(
         self,
-        catalog_label: str,
-        media_type: Literal["movie", "series"],
-        is_polish: bool,
-        mode: Literal["new", "top5", "pop_pl", "doc_2y"],
+        batch_label: str,
         taste_profile: TasteProfileResponse,
-        candidates: list[dict[str, Any]],
-        target_size: int,
-    ) -> FastCatalogCuration:
-        if not candidates:
-            return FastCatalogCuration(hero_picks=[], ranked_ids=[], reject_ids=[])
+        batch_items: list[tuple[dict[str, Any], list[dict[str, Any]]]],
+    ) -> dict[str, SingleCatalogPlan]:
+        """Curate multiple pre-deduplicated adult catalogs in a single structured Gemini call."""
+        active = [(j, cands) for j, cands in batch_items if cands]
+        if not active:
+            return {}
 
-        compact = [
-            {
-                "id": c["tmdb_id"],
-                "t": c["title"],
-                "y": c["year"],
-                "g": c["genres"][:3],
-                "r": c["vote_average"],
-                "ptw": bool(c.get("in_ptw")),
-                "o": c["overview"][:120],
-            }
-            for c in candidates[:150]
-        ]
-        hero_n = min(self.hero_count, len(compact))
-        tail_n = max(0, min(target_size - hero_n, len(compact) - hero_n))
-        mode_desc = {
-            "new": "NEW RELEASES (LAST 6 MONTHS, VOD/HD)",
-            "top5": "TOP RATED (LAST 5 YEARS)",
-            "pop_pl": "TRENDING & POPULAR RIGHT NOW IN POLAND",
-            "doc_2y": "HIGH-RATED DOCUMENTARY FILMS RELEASED IN THE LAST 2 YEARS (science, sports, crime/mystery, society, history, nature — NO concerts/making-of)",
-        }[mode]
+        sections: list[str] = []
+        per_pool_cap = 115 if len(active) >= 4 else 135
+        for job, cands in active:
+            compact = [
+                {
+                    "id": c["tmdb_id"],
+                    "t": c["title"],
+                    "y": c["year"],
+                    "g": c["genres"][:3],
+                    "r": c["display_rating"],
+                    "o": (c.get("overview") or "")[:95],
+                }
+                for c in cands[:per_pool_cap]
+            ]
+            hero_n = min(self.hero_count, len(compact))
+            tail_n = max(0, min(job["target_size"] - hero_n, len(compact) - hero_n))
+            sections.append(
+                f"=== CATALOG catalog_key=\"{job['key']}\" | Name: \"{job['name']}\" | Type: {job['type']} | "
+                f"Need hero_picks={hero_n}, ranked_ids up to {tail_n} ===\n"
+                f"{json.dumps(compact, ensure_ascii=False)}"
+            )
 
-        prompt = f"""Curate the catalog "{catalog_label}" ({'Polish' if is_polish else 'International'} {mode_desc} {'MOVIES' if media_type == 'movie' else 'TV SERIES'}).
+        prompt = f"""Curate {len(active)} adult catalogs ({batch_label}) in ONE response.
 
-TASTE PROFILE:
+VIEWER TASTE PROFILE:
 {taste_profile.summary}
 Preferred: {", ".join(taste_profile.preferred_traits)}
 Avoid: {", ".join(taste_profile.avoid_traits)}
 HARD RULE: NEVER include Anime or ANY title from Japan, South Korea, or India — put them into `reject_ids`.
-BONUS: Items with `"ptw": true` are on the viewer's Plan-to-Watch list — boost them if they fit!
+Note: For `ptw_movies` / `ptw_series` (Plan-to-Watch), rank the user's own saved titles by best fit for tonight.
 
-CANDIDATE POOL (use exact `id` values):
-{json.dumps(compact, ensure_ascii=False)}
+CATALOG POOLS (use ONLY `id` numbers from each catalog's own pool):
+{chr(10).join(sections)}
 
-TASK:
-1. `hero_picks`: Select and rank the TOP {hero_n} best-fitting titles with a sharp 1-sentence reason in {self.reason_language} (<=140 chars).
-2. `ranked_ids`: Return up to {tail_n} additional good-fitting `id` integers from the pool, ordered best to worst (no duplicates with hero_picks).
-3. `reject_ids`: List `id` integers from the pool that are from Japan/Korea/India, Anime, clash with dealbreakers, or are filler.
+INSTRUCTIONS:
+Return a `catalogs` list with one object per `catalog_key` above:
+1. `hero_picks`: Top picks for that catalog with a crisp 1-sentence pitch in {self.reason_language} (<=135 chars).
+2. `ranked_ids`: Remaining good-fitting `id` integers from that catalog's pool ordered best to worst (no duplicates with `hero_picks`).
+3. `reject_ids`: Any `id` integers from that pool that are Japan/Korea/India, Anime, clash with dealbreakers, or are filler.
 """
         try:
-            res = self._generate_structured(prompt, FastCatalogCuration, temperature=0.55)
+            resp = self._generate_structured(prompt, BatchCatalogCuration, temperature=0.55)
             self.ai_ok_count += 1
-            return res
+            return {plan.catalog_key: plan for plan in resp.catalogs}
         except Exception as exc:
             self.ai_fallback_count += 1
-            log.warning("Gemini failed for [%s] (%s) — using deterministic fallback!", catalog_label, exc)
-            return FastCatalogCuration(hero_picks=[], ranked_ids=[], reject_ids=[])
+            log.warning("Gemini batch [%s] failed (%s) — using deterministic IMDb+TMDB+SIMKL fallback!", batch_label, exc)
+            return {}
 
-    def curate_kids_fast(
+    def curate_kids_batch(
         self,
-        catalog_label: str,
-        media_type: Literal["movie", "series"],
-        mode: Literal["new", "top", "pop_pl", "edu_sport"],
+        batch_label: str,
+        is_edu_sport_batch: bool,
         kids_cfg: dict[str, Any],
         kids_loved: list[str],
         kids_disliked: list[str],
         season_ctx: dict[str, Any],
-        candidates: list[dict[str, Any]],
-        target_size: int,
-    ) -> FastCatalogCuration:
-        if not candidates:
-            return FastCatalogCuration(hero_picks=[], ranked_ids=[], reject_ids=[])
+        batch_items: list[tuple[dict[str, Any], list[dict[str, Any]]]],
+    ) -> dict[str, SingleCatalogPlan]:
+        """Curate multiple pre-deduplicated kids (9yo boys) catalogs in a single structured Gemini call."""
+        active = [(j, cands) for j, cands in batch_items if cands]
+        if not active:
+            return {}
 
-        compact = [
-            {
-                "id": c["tmdb_id"],
-                "t": c["title"],
-                "y": c["year"],
-                "l": c["original_language"],
-                "g": c["genres"][:3],
-                "r": c["vote_average"],
-                "o": c["overview"][:120],
-            }
-            for c in candidates[:160]
-        ]
+        sections: list[str] = []
+        per_pool_cap = 115 if len(active) >= 4 else 145
+        for job, cands in active:
+            compact = [
+                {
+                    "id": c["tmdb_id"],
+                    "t": c["title"],
+                    "y": c["year"],
+                    "l": c["original_language"],
+                    "pl": c.get("pl_audio_tier", 0),
+                    "g": c["genres"][:3],
+                    "r": c["display_rating"],
+                    "o": (c.get("overview") or "")[:95],
+                }
+                for c in cands[:per_pool_cap]
+            ]
+            hero_n = min(self.hero_count, len(compact))
+            tail_n = max(0, min(job["target_size"] - hero_n, len(compact) - hero_n))
+            sections.append(
+                f"=== CATALOG catalog_key=\"{job['key']}\" | Name: \"{job['name']}\" | Type: {job['type']} | "
+                f"Need hero_picks={hero_n}, ranked_ids up to {tail_n} ===\n"
+                f"{json.dumps(compact, ensure_ascii=False)}"
+            )
+
         age = int(kids_cfg.get("target_age", 9))
         guidance = kids_cfg.get("kids_style_guidance") or "Calm, wise, educational productions for 9-year-old boys."
-        hero_n = min(self.hero_count, len(compact))
-        tail_n = max(0, min(target_size - hero_n, len(compact) - hero_n))
-        mode_hint = {
-            "new": "NEW RELEASES (LAST 6 MONTHS) FOR 9-YEAR-OLD BOYS",
-            "top": "ALL-TIME TOP RATED FOR 9-YEAR-OLD BOYS",
-            "pop_pl": "POPULAR RIGHT NOW IN POLAND FOR 9-YEAR-OLD BOYS (include beloved family classics when in pool)",
-            "edu_sport": (
-                "NATURE, SCIENCE EXPERIMENTS & FOOTBALL / FAMOUS FOOTBALLERS (Ronaldinho, Lamine Yamal, Messi, "
-                "Lewandowski, Ronaldo, Pelé, Planet Earth, Our Planet, Prehistoric Planet, MythBusters, Brain Games, "
-                "Było sobie życie, LEGO, space/robots/dinosaurs) — strictly age-appropriate for 9-year-old boys! "
-                "REJECT any true crime, dark history, war, politics, or adult-oriented documentaries!"
-            ),
-        }[mode]
-        season_line = f"\nSEASONALITY: {season_ctx['prompt_hint']}" if (season_ctx.get("prompt_hint") and mode != "edu_sport") else ""
-        loved_line = f"\nBOYS LOVED TITLES: {', '.join(kids_loved[:25])}" if kids_loved else ""
+        loved_line = f"\nBOYS LOVED BENCHMARKS: {', '.join(kids_loved[:25])}" if kids_loved else ""
         disliked_line = f"\nBOYS DISLIKED TITLES: {', '.join(kids_disliked[:25])}" if kids_disliked else ""
+        season_line = f"\nSEASONALITY: {season_ctx['prompt_hint']}" if (season_ctx.get("prompt_hint") and not is_edu_sport_batch) else ""
+        live_only_rule = (
+            "\nSTRICT LIVE-ACTION ONLY RULE: These catalogs must contain ZERO animation and ZERO cartoons! "
+            "Put ANY animated film/series, true-crime, war, or adult documentary into `reject_ids`. "
+            "Highlight football/famous footballers (Ronaldinho, Lamine Yamal, Messi, Lewandowski, Ronaldo, Pelé), "
+            "nature/wildlife (Planet Earth, Our Planet, Prehistoric Planet), and science experiments (MythBusters, Brain Games, Cosmos)."
+            if is_edu_sport_batch
+            else "\nNote: Prefer items with `\"pl\": 2` (Polish original or likely Polish audio) near the top."
+        )
 
-        prompt = f"""Curate the kid-safe catalog "{catalog_label}" ({mode_hint}, {'MOVIES' if media_type == 'movie' else 'TV SERIES'} for {age}-year-old BOYS in Poland).
+        prompt = f"""Curate {len(active)} kid-safe catalogs ({batch_label}) for {age}-year-old BOYS in Poland in ONE response.
 
 GUIDELINES (STRICT):
-- {guidance}{season_line}{loved_line}{disliked_line}
-- Prioritize calm, inspiring, smart, boy-friendly picks (adventure, football, nature, experiments, space, robots, Pixar/Disney/DreamWorks/Aardman/Laika/Cartoon Saloon, AND Polish hits `l == "pl"`).
+- {guidance}{loved_line}{disliked_line}{season_line}{live_only_rule}
 - Put ALL titles from Japan/Korea/India, ALL Anime, overly girly princess/doll/fashion titles (Barbie, Winx, Bratz, My Little Pony, Monster High), toddler shows (2-5yo), brainrot cartoons, and scary/violent/mature titles into `reject_ids`!
 
-CANDIDATE POOL (use exact `id` values):
-{json.dumps(compact, ensure_ascii=False)}
+CATALOG POOLS (use ONLY `id` numbers from each catalog's own pool):
+{chr(10).join(sections)}
 
-TASK:
-1. `hero_picks`: Select and rank the TOP {hero_n} safe, exciting picks for 9-year-old boys with a warm 1-sentence reason in {self.reason_language} (<=140 chars).
-2. `ranked_ids`: Return up to {tail_n} additional strong, safe `id` integers from the pool ordered best to worst (no duplicates with hero_picks).
-3. `reject_ids`: List all `id` integers from the pool that violate any rule above.
+INSTRUCTIONS:
+Return a `catalogs` list with one object per `catalog_key` above:
+1. `hero_picks`: Top exciting, age-safe picks for 9-year-old boys with a warm 1-sentence reason in {self.reason_language} (<=135 chars).
+2. `ranked_ids`: Remaining good-fitting `id` integers from that catalog's pool ordered best to worst (no duplicates with `hero_picks`).
+3. `reject_ids`: Any `id` integers from that pool that violate any rule above.
 """
         try:
-            res = self._generate_structured(prompt, FastCatalogCuration, temperature=0.5)
+            resp = self._generate_structured(prompt, BatchCatalogCuration, temperature=0.5)
             self.ai_ok_count += 1
-            return res
+            return {plan.catalog_key: plan for plan in resp.catalogs}
         except Exception as exc:
             self.ai_fallback_count += 1
-            log.warning("Gemini failed for kids [%s] (%s) — using deterministic age-safe fallback!", catalog_label, exc)
-            return FastCatalogCuration(hero_picks=[], ranked_ids=[], reject_ids=[])
+            log.warning("Gemini kids batch [%s] failed (%s) — using deterministic age-safe fallback!", batch_label, exc)
+            return {}
 
 
 # ---------------------------------------------------------------------------
-# Assembly
+# Pre-Filter + Zero-Duplicate Scarcity-First Assembly
 # ---------------------------------------------------------------------------
+
+def is_unwatched_sequel(
+    details: dict[str, Any],
+    tmdb: TmdbClient,
+    exclusion_tmdb_movies: set[int],
+) -> bool:
+    cid = details.get("collection_id")
+    if details["type"] != "movie" or not cid:
+        return False
+    parts = tmdb.get_collection_parts(cid)
+    if len(parts) < 2:
+        return False
+    first_part_id = parts[0]["id"]
+    if details["tmdb_id"] == first_part_id:
+        return False
+    return first_part_id not in exclusion_tmdb_movies
+
+
+def prefilter_verified_candidates(
+    job: dict[str, Any],
+    details_map: dict[int, dict[str, Any]],
+    tmdb: TmdbClient,
+    imdb_store: ImdbRatingsStore,
+    q_cfg: dict[str, Any],
+    kids_cfg: dict[str, Any],
+    blocked_countries_hard: set[str],
+    blocked_languages_hard: set[str],
+    exclusion_imdb: set[str],
+    exclusion_tmdb: set[int],
+    exclusion_tmdb_movies: set[int],
+    cooldown_imdb: set[str],
+    plantowatch_imdb: set[str],
+    block_anime: bool = True,
+) -> list[dict[str, Any]]:
+    media_type = job["type"]
+    mode = job["mode"]
+    is_polish = job["is_polish"]
+    is_kids = job["is_kids"]
+    is_ptw_mode = mode == "ptw"
+    is_doc_mode = mode == "doc_2y"
+    is_edu_sport = is_kids and mode == "edu_sport"
+    forbid_anim = is_edu_sport and bool(kids_cfg.get("edu_sport_forbid_animation", True))
+
+    if is_doc_mode:
+        min_imdb_votes = int(q_cfg.get("min_imdb_votes_doc", 150))
+        min_imdb_floor = float(q_cfg.get("min_imdb_rating_doc", 7.0))
+    else:
+        min_imdb_votes = int(q_cfg.get("min_imdb_votes_for_filter", 300))
+        min_imdb_floor = float(
+            q_cfg.get("min_imdb_rating_top5", 6.8)
+            if (mode == "top5" and not is_polish and not is_kids)
+            else q_cfg.get("min_imdb_rating_intl", 6.0)
+        )
+
+    prior_m = 150 if (is_polish or is_kids or is_doc_mode) else 1200
+    pref_kws = {k.lower() for k in (kids_cfg.get("preferred_keywords") or [])}
+
+    buckets: dict[int, list[dict[str, Any]]] = {2: [], 1: [], 0: []}
+    seen_imdb: set[str] = set()
+
+    for cand in job["pool"]:
+        tid = cand["tmdb_id"]
+        det = details_map.get(tid)
+        if not det or not det.get("imdb_id") or not det.get("poster"):
+            continue
+        iid = det["imdb_id"]
+        if iid in exclusion_imdb or tid in exclusion_tmdb or iid in seen_imdb:
+            continue
+        if not is_ptw_mode and iid in cooldown_imdb:
+            continue
+        if block_anime and is_anime(det):
+            continue
+        if is_blocked_region(det, blocked_countries_hard, blocked_languages_hard):
+            continue
+        if is_polish and det.get("original_language") != "pl":
+            continue
+
+        # Polish ghost-release guard (blocks unreleased/unstreamable Polskie Nowości)
+        if is_polish and mode == "new" and not is_polish_new_streamable(det, q_cfg):
+            continue
+
+        if not is_ptw_mode:
+            if not passes_format_and_runtime(det, q_cfg, is_kids=is_kids, is_doc=is_doc_mode, is_edu_sport=is_edu_sport):
+                continue
+            if not is_digital_available(det, q_cfg, is_polish=is_polish):
+                continue
+
+            imdb_entry = imdb_store.get(iid)
+            if not is_polish and imdb_entry and imdb_entry[1] >= min_imdb_votes and imdb_entry[0] < min_imdb_floor:
+                continue
+
+            if not is_kids:
+                if (
+                    media_type == "series"
+                    and mode == "top5"
+                    and q_cfg.get("exclude_canceled_single_season_top5", True)
+                    and (det.get("status") or "").lower() == "canceled"
+                    and (safe_int(det.get("number_of_seasons")) or 0) <= 1
+                ):
+                    continue
+                if (
+                    media_type == "movie"
+                    and not is_doc_mode
+                    and q_cfg.get("exclude_unwatched_sequels_adult", True)
+                    and is_unwatched_sequel(det, tmdb, exclusion_tmdb_movies)
+                ):
+                    continue
+            else:
+                if not is_safe_for_kids(det, kids_cfg, block_anime=block_anime, allow_edu_doc=is_edu_sport, forbid_animation=forbid_anim):
+                    continue
+        else:
+            imdb_entry = imdb_store.get(iid)
+
+        seen_imdb.add(iid)
+        b_score = imdb_store.bayesian_score(iid, fallback_tmdb=det["vote_average"], min_votes_weight=prior_m)
+        bonus = 0.0
+        in_ptw = (not is_kids) and (iid in plantowatch_imdb or is_ptw_mode)
+        pl_tier = 2
+        pl_badge = ""
+
+        if is_kids:
+            pl_tier, pl_badge = classify_polish_audio_likelihood(det)
+            if pl_tier == 2:
+                bonus += 0.9
+            elif pl_tier == 1:
+                bonus += 0.35
+            kws = set(det.get("keywords") or [])
+            bonus += 0.15 * len(kws.intersection(pref_kws))
+            rt = safe_int(det.get("runtime"))
+            if media_type == "series" and rt and int(kids_cfg.get("preferred_episode_runtime_min", 10)) <= rt <= int(kids_cfg.get("preferred_episode_runtime_max", 45)):
+                bonus += 0.25
+
+        enriched = dict(det)
+        enriched["in_ptw"] = in_ptw
+        enriched["pl_audio_tier"] = pl_tier
+        enriched["pl_audio_badge"] = pl_badge
+        enriched["pool_boost"] = cand.get("boost", 0)
+        enriched["display_rating"] = imdb_entry[0] if imdb_entry else det["vote_average"]
+        enriched["quality_score"] = (
+            (det["popularity"] * 0.02 + b_score + bonus + min(cand.get("boost", 0), 15) * 0.08)
+            if mode == "pop_pl"
+            else (b_score + bonus + min(cand.get("boost", 0), 15) * 0.06)
+        )
+
+        if is_kids and kids_cfg.get("prioritize_pl_vod_and_dubbing", True):
+            buckets[pl_tier].append(enriched)
+        else:
+            buckets[2].append(enriched)
+
+    if mode == "pop_pl":
+        key_fn = lambda x: (x["popularity"] * (1.0 + min(x["pool_boost"], 15) * 0.05), x["quality_score"])
+    elif mode == "new":
+        key_fn = lambda x: (x["release_date"][:7], x["quality_score"], x["popularity"])
+    else:
+        key_fn = lambda x: (x["quality_score"], x["popularity"])
+
+    for t in (2, 1, 0):
+        buckets[t].sort(key=key_fn, reverse=True)
+
+    return buckets[2] + buckets[1] + buckets[0]
+
 
 def build_stremio_meta(
     details: dict[str, Any],
     imdb_store: ImdbRatingsStore,
     reason: str = "",
     in_ptw: bool = False,
-    show_pl_providers: bool = False,
+    show_kids_badges: bool = False,
 ) -> dict[str, Any]:
     overview = details.get("overview") or ""
     header_bits: list[str] = []
@@ -2032,8 +2505,11 @@ def build_stremio_meta(
     status_tag = format_series_status_tag(details)
     if status_tag:
         header_bits.append(status_tag)
-    if show_pl_providers and details.get("pl_providers"):
-        header_bits.append(f"📺 PL: {', '.join(details['pl_providers'][:3])}")
+    if show_kids_badges:
+        if details.get("pl_audio_badge"):
+            header_bits.append(details["pl_audio_badge"])
+        if details.get("pl_providers"):
+            header_bits.append(f"📺 {', '.join(details['pl_providers'][:3])}")
 
     lines: list[str] = []
     if reason.strip():
@@ -2066,179 +2542,57 @@ def build_stremio_meta(
     return meta
 
 
-def is_unwatched_sequel(
-    details: dict[str, Any],
-    tmdb: TmdbClient,
-    exclusion_tmdb_movies: set[int],
-) -> bool:
-    cid = details.get("collection_id")
-    if details["type"] != "movie" or not cid:
-        return False
-    parts = tmdb.get_collection_parts(cid)
-    if len(parts) < 2:
-        return False
-    first_part_id = parts[0]["id"]
-    if details["tmdb_id"] == first_part_id:
-        return False
-    return first_part_id not in exclusion_tmdb_movies
-
-
-def assemble_catalog(
-    media_type: Literal["movie", "series"],
-    mode: str,
-    is_polish: bool,
-    is_kids: bool,
-    candidates: list[dict[str, Any]],
-    curation: FastCatalogCuration,
-    details_map: dict[int, dict[str, Any]],
-    tmdb: TmdbClient,
+def finalize_from_verified(
+    verified_unique: list[dict[str, Any]],
+    plan: SingleCatalogPlan | None,
     imdb_store: ImdbRatingsStore,
     q_cfg: dict[str, Any],
-    kids_cfg: dict[str, Any],
-    blocked_countries_hard: set[str],
-    blocked_languages_hard: set[str],
-    exclusion_imdb: set[str],
-    exclusion_tmdb: set[int],
-    exclusion_tmdb_movies: set[int],
-    cooldown_imdb: set[str],
-    plantowatch_imdb: set[str],
-    dedup_against_imdb: set[str] | None,
+    is_kids: bool,
+    mode: str,
     target_size: int,
-    block_anime: bool = True,
 ) -> list[dict[str, Any]]:
-    reject_set = set(curation.reject_ids or [])
+    by_tid = {c["tmdb_id"]: c for c in verified_unique}
+    reject_set = set(plan.reject_ids or []) if plan else set()
     reason_by_tid: dict[int, str] = {}
-    base_rank_tids: list[int] = []
-    seen_tids: set[int] = set()
+    ordered: list[dict[str, Any]] = []
+    seen_imdb: set[str] = set()
 
-    for hp in curation.hero_picks:
-        if hp.tmdb_id in reject_set or hp.tmdb_id in seen_tids:
-            continue
-        seen_tids.add(hp.tmdb_id)
-        reason_by_tid[hp.tmdb_id] = hp.reason
-        base_rank_tids.append(hp.tmdb_id)
-
-    for tid in curation.ranked_ids:
-        if tid in reject_set or tid in seen_tids:
-            continue
-        seen_tids.add(tid)
-        base_rank_tids.append(tid)
-
-    is_doc_mode = mode == "doc_2y"
-    is_kids_edu_sport = is_kids and mode == "edu_sport"
-
-    fallback_cands = [c for c in candidates if c["tmdb_id"] not in reject_set and c["tmdb_id"] not in seen_tids]
-    prior_m = 150 if (is_polish or is_kids or is_doc_mode) else 1200
-
-    def _fallback_key(c: dict[str, Any]) -> tuple[float, float]:
-        det = details_map.get(c["tmdb_id"])
-        iid = det.get("imdb_id") if det else None
-        b_score = imdb_store.bayesian_score(iid, fallback_tmdb=c["vote_average"], min_votes_weight=prior_m)
-        bonus = 0.0
-        if det and is_kids:
-            if det.get("in_pl_vod"):
-                bonus += 0.7
-            if det.get("has_pl_localization"):
-                bonus += 0.4
-            kws = set(det.get("keywords") or [])
-            pref_kws = {k.lower() for k in (kids_cfg.get("preferred_keywords") or [])}
-            bonus += 0.15 * len(kws.intersection(pref_kws))
-            rt = safe_int(det.get("runtime"))
-            if media_type == "series" and rt and int(kids_cfg.get("preferred_episode_runtime_min", 10)) <= rt <= int(kids_cfg.get("preferred_episode_runtime_max", 45)):
-                bonus += 0.25
-        if det and not is_kids and iid and iid in plantowatch_imdb:
-            bonus += 0.8
-        return (b_score + bonus + min(c.get("boost", 0), 14) * 0.06, c.get("popularity", 0.0))
-
-    fallback_cands.sort(key=_fallback_key, reverse=True)
-    for c in fallback_cands:
-        base_rank_tids.append(c["tmdb_id"])
-
-    primary_items: list[tuple[dict[str, Any], str]] = []
-    secondary_items: list[tuple[dict[str, Any], str]] = []
-    used_imdb: set[str] = set()
-
-    if is_doc_mode:
-        min_imdb_votes = int(q_cfg.get("min_imdb_votes_doc", 150))
-        min_imdb_floor = float(q_cfg.get("min_imdb_rating_doc", 7.0))
-    else:
-        min_imdb_votes = int(q_cfg.get("min_imdb_votes_for_filter", 300))
-        min_imdb_floor = float(
-            q_cfg.get("min_imdb_rating_top5", 6.8)
-            if (mode == "top5" and not is_polish and not is_kids)
-            else q_cfg.get("min_imdb_rating_intl", 6.0)
-        )
-
-    for tid in base_rank_tids:
-        det = details_map.get(tid)
-        if not det or not det.get("imdb_id") or not det.get("poster"):
-            continue
+    def _add(tid: int) -> None:
+        if tid in reject_set or tid not in by_tid:
+            return
+        det = by_tid[tid]
         iid = det["imdb_id"]
-        if iid in exclusion_imdb or tid in exclusion_tmdb or iid in cooldown_imdb or iid in used_imdb:
-            continue
-        if dedup_against_imdb is not None and iid in dedup_against_imdb:
-            continue
-        if block_anime and is_anime(det):
-            continue
-        if is_blocked_region(det, blocked_countries_hard, blocked_languages_hard):
-            continue
-        if is_polish and det.get("original_language") != "pl":
-            continue
-        if not passes_format_and_runtime(det, q_cfg, is_kids=is_kids, is_doc=is_doc_mode):
-            continue
-        if not is_digital_available(det, q_cfg, is_polish=is_polish):
-            continue
+        if iid in seen_imdb:
+            return
+        seen_imdb.add(iid)
+        ordered.append(det)
 
-        if not is_polish:
-            imdb_entry = imdb_store.get(iid)
-            if imdb_entry and imdb_entry[1] >= min_imdb_votes and imdb_entry[0] < min_imdb_floor:
-                continue
+    if plan:
+        for hp in plan.hero_picks:
+            reason_by_tid[hp.tmdb_id] = hp.reason
+            _add(hp.tmdb_id)
+        for tid in plan.ranked_ids:
+            _add(tid)
 
-        if not is_kids:
-            if (
-                media_type == "series"
-                and mode == "top5"
-                and q_cfg.get("exclude_canceled_single_season_top5", True)
-                and (det.get("status") or "").lower() == "canceled"
-                and (safe_int(det.get("number_of_seasons")) or 0) <= 1
-            ):
-                continue
-            if (
-                media_type == "movie"
-                and not is_doc_mode
-                and q_cfg.get("exclude_unwatched_sequels_adult", True)
-                and is_unwatched_sequel(det, tmdb, exclusion_tmdb_movies)
-            ):
-                continue
+    for c in verified_unique:
+        if len(ordered) >= target_size:
+            break
+        _add(c["tmdb_id"])
 
-        if is_kids:
-            if not is_safe_for_kids(det, kids_cfg, block_anime=block_anime, allow_edu_doc=is_kids_edu_sport):
-                continue
-            has_pl_ready = bool(det.get("in_pl_vod") or det.get("has_pl_localization") or det.get("original_language") == "pl")
-            used_imdb.add(iid)
-            if has_pl_ready or not kids_cfg.get("prioritize_pl_vod_and_dubbing", True):
-                primary_items.append((det, reason_by_tid.get(tid, "")))
-            else:
-                secondary_items.append((det, reason_by_tid.get(tid, "")))
-        else:
-            used_imdb.add(iid)
-            primary_items.append((det, reason_by_tid.get(tid, "")))
-
-    if is_kids and mode in {"top", "pop_pl"} and kids_cfg.get("require_pl_vod_or_localization_top_pop", True):
-        ordered_final = primary_items + (secondary_items if len(primary_items) < target_size else [])
-    else:
-        ordered_final = primary_items + secondary_items
+    # Weekly rotation on Top-Rated lists so first 2 TV screens stay fresh every Monday
+    if q_cfg.get("weekly_rotation_top_lists", True) and mode in {"top5", "top"}:
+        ordered = apply_weekly_rotation(ordered, pool_size=int(q_cfg.get("weekly_rotation_pool_size", 35)))
 
     metas: list[dict[str, Any]] = []
-    for det, reason in ordered_final[:target_size]:
-        in_ptw = (not is_kids) and bool(q_cfg.get("prioritize_plantowatch", True)) and (det["imdb_id"] in plantowatch_imdb)
+    for det in ordered[:target_size]:
+        in_ptw = (not is_kids) and (mode == "ptw" or bool(det.get("in_ptw")))
         metas.append(
             build_stremio_meta(
                 details=det,
                 imdb_store=imdb_store,
-                reason=reason,
+                reason=reason_by_tid.get(det["tmdb_id"], ""),
                 in_ptw=in_ptw,
-                show_pl_providers=is_kids,
+                show_kids_badges=is_kids,
             )
         )
     return metas
@@ -2258,7 +2612,7 @@ def write_addon_bundle(
 
     manifest = {
         "id": addon_id,
-        "version": "7.0.0",
+        "version": "9.0.0",
         "name": addon_name,
         "description": addon_desc,
         "resources": ["catalog"],
@@ -2278,6 +2632,7 @@ def build_status_page(
     ai_ok: int,
     ai_fallback: int,
     imdb_loaded: int,
+    dedup_skipped_total: int,
 ) -> str:
     hits_n = len((memory.get("feedback_log") or {}).get("hits") or [])
     misses_n = len((memory.get("feedback_log") or {}).get("misses") or [])
@@ -2294,7 +2649,7 @@ def build_status_page(
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>{html.escape(addon_name)} — Nuvio ARC (v7)</title>
+<title>{html.escape(addon_name)} — Nuvio ARC (v9)</title>
 <style>
   body {{ font-family: system-ui, -apple-system, sans-serif; background: #0d1117; color: #e6edf3; max-width: 860px; margin: 2rem auto; padding: 0 1.25rem; line-height: 1.55; }}
   h1 {{ font-size: 1.7rem; margin-bottom: 0.25rem; }}
@@ -2313,23 +2668,23 @@ def build_status_page(
 </style>
 </head>
 <body>
-  <h1>{html.escape(addon_name)} (v7 · 21 list · Bez JP/KR/IN/Anime)</h1>
-  <div class="muted">Aktualizacja: {html.escape(memory.get("last_run_utc") or "Nigdy")} · Czas: {elapsed_sec:.0f}s · AI OK: {ai_ok} · Fallback: {ai_fallback} · IMDb: {imdb_loaded:,} · Trafienia: {hits_n} · Pudła: {misses_n} · Cooldown: {cooldown_n}</div>
+  <h1>{html.escape(addon_name)} (v9 · Fast Batch AI · 23 listy · Zero Duplikatów)</h1>
+  <div class="muted">Aktualizacja: {html.escape(memory.get("last_run_utc") or "Nigdy")} · Czas: {elapsed_sec:.0f}s · AI Batches OK: {ai_ok} · Fallback: {ai_fallback} · Usunięte duplikaty: {dedup_skipped_total} · IMDb: {imdb_loaded:,} · Trafienia: {hits_n} · Pudła: {misses_n} · Cooldown: {cooldown_n}</div>
 
   <div class="card">
     <strong>Podłącz do Nuvio ARC (2 osobne pliki manifest.json)</strong>
     <div class="url-row">
-      <div class="url-label">1. Dorośli — 13 osobnych list (Świat + Polskie + Dokumentalne 2 lata):</div>
+      <div class="url-label">1. Dorośli — 15 osobnych list bez powtórzeń (w tym Do Obejrzenia Filmy/Seriale + Świat + Polskie + Dokumentalne):</div>
       <div class="url-box"><input id="urlAdult" readonly><button onclick="copyField('urlAdult', this)">Kopiuj</button></div>
     </div>
     <div class="url-row">
-      <div class="url-label">2. Dzieci / Chłopcy (9 lat) — 8 osobnych list (w tym Przyroda, Eksperymenty i Piłka):</div>
+      <div class="url-label">2. Dzieci / Chłopcy (9 lat) — 8 osobnych list bez powtórzeń (PL audio badge + Przyroda/Eksperymenty/Piłka BEZ animacji):</div>
       <div class="url-box"><input id="urlKids" readonly><button onclick="copyField('urlKids', this)">Kopiuj</button></div>
     </div>
   </div>
 
   <div class="card">
-    <strong>Aktywne katalogi (21 osobnych list: Filmy i Seriale oddzielnie)</strong>
+    <strong>Aktywne katalogi (23 osobne listy: Filmy i Seriale oddzielnie)</strong>
     <ul>{rows_html}</ul>
   </div>
 
@@ -2378,9 +2733,10 @@ def compute_blocked_languages(
     for item in positives[:40]:
         tid = item.get("tmdb_id")
         if tid:
-            det = tmdb.disk_cache.get(f"{item['type']}:{tid}")
-            if det and det.get("original_language"):
-                lang_counts[det["original_language"].lower()] += 1
+            raw = tmdb.disk_cache.get(f"{item['type']}:{tid}")
+            ol = (raw.get("ol") or raw.get("original_language") or "").lower() if raw else ""
+            if ol:
+                lang_counts[ol] += 1
     for lang, cnt in lang_counts.items():
         if cnt >= 2:
             blocked.discard(lang)
@@ -2410,10 +2766,10 @@ def main() -> None:
     perf = config.get("performance") or {}
     q_cfg = config.get("quality_guards") or {}
     tmdb_workers = int(perf.get("tmdb_workers", 12))
-    gemini_workers = int(perf.get("gemini_workers", 1))
-    hero_count = int(perf.get("hero_picks_with_reason", 20))
-    cache_ttl_days = int(perf.get("cache_ttl_days", 30))
-    max_cache_entries = int(perf.get("max_cache_entries", 5500))
+    hero_count = int(perf.get("hero_picks_per_catalog", 15))
+    cache_ttl_days = int(perf.get("cache_ttl_days", 21))
+    prune_unused_days = int(perf.get("cache_prune_unused_days", 14))
+    max_cache_entries = int(perf.get("max_cache_entries", 4200))
 
     simkl_client_id = os.environ["SIMKL_CLIENT_ID"].strip()
     simkl_refresh = os.getenv("SIMKL_REFRESH_TOKEN", "").strip() or None
@@ -2429,11 +2785,13 @@ def main() -> None:
     simkl.authenticate()
     library = simkl.fetch_library(block_anime=block_anime)
     log.info(
-        "Loaded SIMKL: %d movies, %d series, %d hard-excluded IMDb IDs, %d Plan-to-Watch.",
+        "Loaded SIMKL: %d movies, %d series, %d hard-excluded IMDb IDs, %d Plan-to-Watch (%dM / %dS).",
         len(library["items"]["movie"]),
         len(library["items"]["series"]),
         len(library["exclusion_imdb"]),
         len(library["plantowatch_imdb"]),
+        len(library["plantowatch_items"]["movie"]),
+        len(library["plantowatch_items"]["series"]),
     )
 
     # 3. Reconcile learning feedback loop
@@ -2446,7 +2804,7 @@ def main() -> None:
     )
     cooldown_imdb = set((memory.get("cooldown") or {}).keys())
 
-    # 4. Initialize cached parallel TMDB + crash-proof Gemini curator
+    # 4. Initialize ultra-lean cached TMDB + batched crash-proof Gemini curator
     tmdb = TmdbClient(
         api_key=tmdb_api_key,
         language=config.get("catalog_language", "pl-PL"),
@@ -2456,6 +2814,7 @@ def main() -> None:
         collection_cache=memory.get("collection_cache") or {},
         creator_cache=memory.get("creator_cache") or {},
         cache_ttl_days=cache_ttl_days,
+        prune_unused_days=prune_unused_days,
         max_workers=tmdb_workers,
     )
     curator = GeminiCurator(
@@ -2463,12 +2822,12 @@ def main() -> None:
         models=config.get("gemini_models") or ["gemini-3.5-flash-lite", "gemini-3.6-flash"],
         reason_language=config.get("reason_language", "Polish"),
         hero_count=hero_count,
-        call_delay_sec=float(perf.get("gemini_call_delay_sec", 1.5)),
+        call_delay_sec=float(perf.get("gemini_call_delay_sec", 1.2)),
         max_rounds=int(perf.get("gemini_max_rounds", 3)),
         model_cooldown_sec=float(perf.get("gemini_model_cooldown_sec", 45.0)),
     )
 
-    # 5. Update adult taste profile
+    # 5. Call 1/6: Update adult taste profile
     all_items_flat = library["items"]["movie"] + library["items"]["series"]
     positives = sorted(
         [x for x in all_items_flat if (x["rating"] is not None and x["rating"] >= 8) or (x["status"] == "completed" and x["rating"] is None)],
@@ -2488,7 +2847,7 @@ def main() -> None:
     )
     memory["taste_profile"] = taste_profile.summary
 
-    # 6. Resolve cooldown IDs, SIMKL seeds, Creator Graph, Kids studios, Edu/Sport keywords & Seasonality
+    # 6. Resolve cooldown IDs, SIMKL seeds, Creator Graph, Kids studios, Edu/Sport studios & keywords, Seasonality
     filters = config.get("filters") or {}
     kids_cfg = filters.get("kids") or {}
     seed_count = int(fb_cfg.get("seed_count_per_type", 12))
@@ -2503,6 +2862,7 @@ def main() -> None:
                 cooldown_tmdb[mtype].add(tid)
 
     studio_ids = tmdb.resolve_company_ids(kids_cfg.get("preferred_studios") or [])
+    edu_studio_ids = tmdb.resolve_company_ids(kids_cfg.get("edu_sport_studios") or ["Disneynature", "BBC Natural History Unit", "National Geographic"])
     edu_kw_ids = tmdb.resolve_keyword_ids(kids_cfg.get("edu_sport_discover_keywords") or [])
     movie_seed_recs = tmdb.parallel_seed_recs("movie", movie_seeds)
     series_seed_recs = tmdb.parallel_seed_recs("series", series_seeds)
@@ -2519,11 +2879,11 @@ def main() -> None:
     kids_loved = sorted(set((kids_cfg.get("kids_loved_titles") or []) + library["kids_memo_loved"]))
     kids_disliked = sorted(set((kids_cfg.get("kids_disliked_titles") or []) + library["kids_memo_disliked"]))
     log.info(
-        "Context ready: %d kids studios, %d edu/sport keywords, season=%s, hard-blocked countries=%s.",
-        len(studio_ids), len(edu_kw_ids), season_ctx["season"], sorted(blocked_countries_hard),
+        "Context ready: %d kids studios, %d live-action edu studios, %d edu/sport keywords, season=%s.",
+        len(studio_ids), len(edu_studio_ids), len(edu_kw_ids), season_ctx["season"],
     )
 
-    # 7. Build all 21 candidate pools
+    # 7. Build all 23 candidate pools in display order
     names = config.get("catalog_names") or {}
     sizes = config.get("catalog_sizes") or {}
     gen_new_cfg = filters.get("general_new") or {}
@@ -2542,138 +2902,89 @@ def main() -> None:
     ptw_s = library["plantowatch_tmdb"]["series"]
 
     catalog_jobs: list[dict[str, Any]] = [
+        # --- Adult Plan-to-Watch (2 separate lists at top of /adult/manifest.json) ---
+        {"key": "ptw_movies", "id": "ai-ptw-filmy", "type": "movie", "group": "adult_intl", "batch": "adult_intl_movies", "is_polish": False, "mode": "ptw", "is_kids": False,
+         "pool": build_ptw_pool(tmdb, "movie", library["plantowatch_items"]["movie"])},
+        {"key": "ptw_series", "id": "ai-ptw-seriale", "type": "series", "group": "adult_intl", "batch": "adult_intl_series", "is_polish": False, "mode": "ptw", "is_kids": False,
+         "pool": build_ptw_pool(tmdb, "series", library["plantowatch_items"]["series"])},
+
         # --- Adult International + Documentaries (7) ---
-        {"key": "new_movies", "id": "ai-nowosci-filmy", "type": "movie", "group": "adult_intl", "is_polish": False, "mode": "new", "is_kids": False,
+        {"key": "new_movies", "id": "ai-nowosci-filmy", "type": "movie", "group": "adult_intl", "batch": "adult_intl_movies", "is_polish": False, "mode": "new", "is_kids": False,
          "pool": build_adult_pool(tmdb, "movie", "new", False, gen_new_cfg, movie_seed_recs, movie_people, movie_kws, ptw_m, blocked_langs_soft, blocked_countries_hard, blocked_languages_hard, ex_m, cd_m, block_anime)},
-        {"key": "new_series", "id": "ai-nowosci-seriale", "type": "series", "group": "adult_intl", "is_polish": False, "mode": "new", "is_kids": False,
+        {"key": "new_series", "id": "ai-nowosci-seriale", "type": "series", "group": "adult_intl", "batch": "adult_intl_series", "is_polish": False, "mode": "new", "is_kids": False,
          "pool": build_adult_pool(tmdb, "series", "new", False, gen_new_cfg, series_seed_recs, series_people, series_kws, ptw_s, blocked_langs_soft, blocked_countries_hard, blocked_languages_hard, ex_s, cd_s, block_anime)},
-        {"key": "top5_movies", "id": "ai-top5-filmy", "type": "movie", "group": "adult_intl", "is_polish": False, "mode": "top5", "is_kids": False,
+        {"key": "top5_movies", "id": "ai-top5-filmy", "type": "movie", "group": "adult_intl", "batch": "adult_intl_movies", "is_polish": False, "mode": "top5", "is_kids": False,
          "pool": build_adult_pool(tmdb, "movie", "top5", False, gen_top5_cfg, movie_seed_recs, movie_people, movie_kws, ptw_m, blocked_langs_soft, blocked_countries_hard, blocked_languages_hard, ex_m, cd_m, block_anime)},
-        {"key": "top5_series", "id": "ai-top5-seriale", "type": "series", "group": "adult_intl", "is_polish": False, "mode": "top5", "is_kids": False,
+        {"key": "top5_series", "id": "ai-top5-seriale", "type": "series", "group": "adult_intl", "batch": "adult_intl_series", "is_polish": False, "mode": "top5", "is_kids": False,
          "pool": build_adult_pool(tmdb, "series", "top5", False, gen_top5_cfg, series_seed_recs, series_people, series_kws, ptw_s, blocked_langs_soft, blocked_countries_hard, blocked_languages_hard, ex_s, cd_s, block_anime)},
-        {"key": "pop_pl_movies", "id": "ai-pop-pl-filmy", "type": "movie", "group": "adult_intl", "is_polish": False, "mode": "pop_pl", "is_kids": False,
+        {"key": "pop_pl_movies", "id": "ai-pop-pl-filmy", "type": "movie", "group": "adult_intl", "batch": "adult_intl_movies", "is_polish": False, "mode": "pop_pl", "is_kids": False,
          "pool": build_adult_pool(tmdb, "movie", "pop_pl", False, gen_pop_cfg, [], [], [], ptw_m, blocked_langs_soft, blocked_countries_hard, blocked_languages_hard, ex_m, cd_m, block_anime)},
-        {"key": "pop_pl_series", "id": "ai-pop-pl-seriale", "type": "series", "group": "adult_intl", "is_polish": False, "mode": "pop_pl", "is_kids": False,
+        {"key": "pop_pl_series", "id": "ai-pop-pl-seriale", "type": "series", "group": "adult_intl", "batch": "adult_intl_series", "is_polish": False, "mode": "pop_pl", "is_kids": False,
          "pool": build_adult_pool(tmdb, "series", "pop_pl", False, gen_pop_cfg, [], [], [], ptw_s, blocked_langs_soft, blocked_countries_hard, blocked_languages_hard, ex_s, cd_s, block_anime)},
-        {"key": "doc_2y_movies", "id": "ai-dokumentalne-filmy", "type": "movie", "group": "adult_intl", "is_polish": False, "mode": "doc_2y", "is_kids": False,
+        {"key": "doc_2y_movies", "id": "ai-dokumentalne-filmy", "type": "movie", "group": "adult_intl", "batch": "adult_intl_movies", "is_polish": False, "mode": "doc_2y", "is_kids": False,
          "pool": build_adult_doc_pool(tmdb, doc_2y_cfg, ptw_m, blocked_langs_soft, blocked_countries_hard, blocked_languages_hard, ex_m, cd_m, block_anime)},
 
         # --- Adult Polish (6) ---
-        {"key": "pl_new_movies", "id": "ai-pl-nowosci-filmy", "type": "movie", "group": "adult_pl", "is_polish": True, "mode": "new", "is_kids": False,
+        {"key": "pl_new_movies", "id": "ai-pl-nowosci-filmy", "type": "movie", "group": "adult_pl", "batch": "adult_polish", "is_polish": True, "mode": "new", "is_kids": False,
          "pool": build_adult_pool(tmdb, "movie", "new", True, pl_new_cfg, movie_seed_recs, [], [], ptw_m, set(), blocked_countries_hard, blocked_languages_hard, ex_m, cd_m, block_anime)},
-        {"key": "pl_new_series", "id": "ai-pl-nowosci-seriale", "type": "series", "group": "adult_pl", "is_polish": True, "mode": "new", "is_kids": False,
+        {"key": "pl_new_series", "id": "ai-pl-nowosci-seriale", "type": "series", "group": "adult_pl", "batch": "adult_polish", "is_polish": True, "mode": "new", "is_kids": False,
          "pool": build_adult_pool(tmdb, "series", "new", True, pl_new_cfg, series_seed_recs, [], [], ptw_s, set(), blocked_countries_hard, blocked_languages_hard, ex_s, cd_s, block_anime)},
-        {"key": "pl_top5_movies", "id": "ai-pl-top5-filmy", "type": "movie", "group": "adult_pl", "is_polish": True, "mode": "top5", "is_kids": False,
+        {"key": "pl_top5_movies", "id": "ai-pl-top5-filmy", "type": "movie", "group": "adult_pl", "batch": "adult_polish", "is_polish": True, "mode": "top5", "is_kids": False,
          "pool": build_adult_pool(tmdb, "movie", "top5", True, pl_top5_cfg, movie_seed_recs, [], [], ptw_m, set(), blocked_countries_hard, blocked_languages_hard, ex_m, cd_m, block_anime)},
-        {"key": "pl_top5_series", "id": "ai-pl-top5-seriale", "type": "series", "group": "adult_pl", "is_polish": True, "mode": "top5", "is_kids": False,
+        {"key": "pl_top5_series", "id": "ai-pl-top5-seriale", "type": "series", "group": "adult_pl", "batch": "adult_polish", "is_polish": True, "mode": "top5", "is_kids": False,
          "pool": build_adult_pool(tmdb, "series", "top5", True, pl_top5_cfg, series_seed_recs, [], [], ptw_s, set(), blocked_countries_hard, blocked_languages_hard, ex_s, cd_s, block_anime)},
-        {"key": "pl_pop_movies", "id": "ai-polskie-pop-filmy", "type": "movie", "group": "adult_pl", "is_polish": True, "mode": "pop_pl", "is_kids": False,
+        {"key": "pl_pop_movies", "id": "ai-polskie-pop-filmy", "type": "movie", "group": "adult_pl", "batch": "adult_polish", "is_polish": True, "mode": "pop_pl", "is_kids": False,
          "pool": build_adult_pool(tmdb, "movie", "pop_pl", True, pl_pop_cfg, [], [], [], ptw_m, set(), blocked_countries_hard, blocked_languages_hard, ex_m, cd_m, block_anime)},
-        {"key": "pl_pop_series", "id": "ai-polskie-pop-seriale", "type": "series", "group": "adult_pl", "is_polish": True, "mode": "pop_pl", "is_kids": False,
+        {"key": "pl_pop_series", "id": "ai-polskie-pop-seriale", "type": "series", "group": "adult_pl", "batch": "adult_polish", "is_polish": True, "mode": "pop_pl", "is_kids": False,
          "pool": build_adult_pool(tmdb, "series", "pop_pl", True, pl_pop_cfg, [], [], [], ptw_s, set(), blocked_countries_hard, blocked_languages_hard, ex_s, cd_s, block_anime)},
 
         # --- Kids / Boys 9 lat (8) ---
-        {"key": "kids_new_movies", "id": "ai-kids-nowe-filmy", "type": "movie", "group": "kids", "is_polish": False, "mode": "new", "is_kids": True,
+        {"key": "kids_new_movies", "id": "ai-kids-nowe-filmy", "type": "movie", "group": "kids", "batch": "kids_general", "is_polish": False, "mode": "new", "is_kids": True,
          "pool": build_kids_pool(tmdb, "movie", "new", kids_cfg, studio_ids, season_ctx, blocked_countries_hard, blocked_languages_hard, ex_m, cd_m, block_anime)},
-        {"key": "kids_new_series", "id": "ai-kids-nowe-seriale", "type": "series", "group": "kids", "is_polish": False, "mode": "new", "is_kids": True,
+        {"key": "kids_new_series", "id": "ai-kids-nowe-seriale", "type": "series", "group": "kids", "batch": "kids_general", "is_polish": False, "mode": "new", "is_kids": True,
          "pool": build_kids_pool(tmdb, "series", "new", kids_cfg, studio_ids, season_ctx, blocked_countries_hard, blocked_languages_hard, ex_s, cd_s, block_anime)},
-        {"key": "kids_top_movies", "id": "ai-kids-top-filmy", "type": "movie", "group": "kids", "is_polish": False, "mode": "top", "is_kids": True,
+        {"key": "kids_top_movies", "id": "ai-kids-top-filmy", "type": "movie", "group": "kids", "batch": "kids_general", "is_polish": False, "mode": "top", "is_kids": True,
          "pool": build_kids_pool(tmdb, "movie", "top", kids_cfg, studio_ids, season_ctx, blocked_countries_hard, blocked_languages_hard, ex_m, cd_m, block_anime)},
-        {"key": "kids_top_series", "id": "ai-kids-top-seriale", "type": "series", "group": "kids", "is_polish": False, "mode": "top", "is_kids": True,
+        {"key": "kids_top_series", "id": "ai-kids-top-seriale", "type": "series", "group": "kids", "batch": "kids_general", "is_polish": False, "mode": "top", "is_kids": True,
          "pool": build_kids_pool(tmdb, "series", "top", kids_cfg, studio_ids, season_ctx, blocked_countries_hard, blocked_languages_hard, ex_s, cd_s, block_anime)},
-        {"key": "kids_pop_movies", "id": "ai-kids-pop-filmy", "type": "movie", "group": "kids", "is_polish": False, "mode": "pop_pl", "is_kids": True,
+        {"key": "kids_pop_movies", "id": "ai-kids-pop-filmy", "type": "movie", "group": "kids", "batch": "kids_general", "is_polish": False, "mode": "pop_pl", "is_kids": True,
          "pool": build_kids_pool(tmdb, "movie", "pop_pl", kids_cfg, studio_ids, season_ctx, blocked_countries_hard, blocked_languages_hard, ex_m, cd_m, block_anime)},
-        {"key": "kids_pop_series", "id": "ai-kids-pop-seriale", "type": "series", "group": "kids", "is_polish": False, "mode": "pop_pl", "is_kids": True,
+        {"key": "kids_pop_series", "id": "ai-kids-pop-seriale", "type": "series", "group": "kids", "batch": "kids_general", "is_polish": False, "mode": "pop_pl", "is_kids": True,
          "pool": build_kids_pool(tmdb, "series", "pop_pl", kids_cfg, studio_ids, season_ctx, blocked_countries_hard, blocked_languages_hard, ex_s, cd_s, block_anime)},
-        {"key": "kids_edu_sport_movies", "id": "ai-kids-przyroda-pilka-filmy", "type": "movie", "group": "kids", "is_polish": False, "mode": "edu_sport", "is_kids": True,
-         "pool": build_kids_edu_sport_pool(tmdb, "movie", kids_cfg, edu_kw_ids, studio_ids, blocked_countries_hard, blocked_languages_hard, ex_m, cd_m, block_anime)},
-        {"key": "kids_edu_sport_series", "id": "ai-kids-przyroda-pilka-seriale", "type": "series", "group": "kids", "is_polish": False, "mode": "edu_sport", "is_kids": True,
-         "pool": build_kids_edu_sport_pool(tmdb, "series", kids_cfg, edu_kw_ids, studio_ids, blocked_countries_hard, blocked_languages_hard, ex_s, cd_s, block_anime)},
+        {"key": "kids_edu_sport_movies", "id": "ai-kids-przyroda-pilka-filmy", "type": "movie", "group": "kids", "batch": "kids_edu_sport", "is_polish": False, "mode": "edu_sport", "is_kids": True,
+         "pool": build_kids_edu_sport_pool(tmdb, "movie", kids_cfg, edu_kw_ids, edu_studio_ids, blocked_countries_hard, blocked_languages_hard, ex_m, cd_m, block_anime)},
+        {"key": "kids_edu_sport_series", "id": "ai-kids-przyroda-pilka-seriale", "type": "series", "group": "kids", "batch": "kids_edu_sport", "is_polish": False, "mode": "edu_sport", "is_kids": True,
+         "pool": build_kids_edu_sport_pool(tmdb, "series", kids_cfg, edu_kw_ids, edu_studio_ids, blocked_countries_hard, blocked_languages_hard, ex_s, cd_s, block_anime)},
     ]
 
     for job in catalog_jobs:
         job["name"] = names.get(job["key"], job["key"])
         job["target_size"] = int(sizes.get(job["key"], 100))
-        log.info("Pool ready [%s]: %d candidates", job["name"], len(job["pool"]))
+        log.info("Raw pool [%s]: %d candidates", job["name"], len(job["pool"]))
 
-    # 8. Curate all 21 catalogs
-    def _curate_one(job: dict[str, Any]) -> tuple[str, FastCatalogCuration]:
-        if job["is_kids"]:
-            res = curator.curate_kids_fast(
-                job["name"], job["type"], job["mode"], kids_cfg, kids_loved, kids_disliked, season_ctx, job["pool"], job["target_size"]
-            )
-        else:
-            res = curator.curate_adult_fast(
-                job["name"], job["type"], job["is_polish"], job["mode"], taste_profile, job["pool"], job["target_size"]
-            )
-        return job["key"], res
-
-    curations: dict[str, FastCatalogCuration] = {}
-    if gemini_workers <= 1:
-        for j in catalog_jobs:
-            k, c = _curate_one(j)
-            curations[k] = c
-    else:
-        with ThreadPoolExecutor(max_workers=gemini_workers) as ex:
-            for fut in as_completed([ex.submit(_curate_one, j) for j in catalog_jobs]):
-                k, c = fut.result()
-                curations[k] = c
-
-    # 9. Batch-enrich all needed TMDB IDs in parallel
-    needed_ids: dict[str, list[int]] = {"movie": [], "series": []}
+    # 8. Batch-enrich ALL candidate TMDB details FIRST
+    all_raw_ids: dict[str, list[int]] = {"movie": [], "series": []}
     for job in catalog_jobs:
-        cur = curations[job["key"]]
-        rej = set(cur.reject_ids or [])
-        mtype = job["type"]
-        cand_ids = [hp.tmdb_id for hp in cur.hero_picks] + list(cur.ranked_ids) + [c["tmdb_id"] for c in job["pool"]]
-        picked: list[int] = []
-        seen_local: set[int] = set()
-        for tid in cand_ids:
-            if tid in rej or tid in seen_local:
-                continue
-            seen_local.add(tid)
-            picked.append(tid)
-            if len(picked) >= job["target_size"] + 65:
-                break
-        needed_ids[mtype].extend(picked)
+        all_raw_ids[job["type"]].extend(c["tmdb_id"] for c in job["pool"])
 
     log.info(
-        "Batch-enriching %d unique movies and %d unique series on TMDB (workers=%d)...",
-        len(set(needed_ids["movie"])),
-        len(set(needed_ids["series"])),
+        "Pre-enriching %d unique movies and %d unique series on TMDB (workers=%d)...",
+        len(set(all_raw_ids["movie"])),
+        len(set(all_raw_ids["series"])),
         tmdb_workers,
     )
     details_by_type = {
-        "movie": tmdb.batch_get_details("movie", needed_ids["movie"]),
-        "series": tmdb.batch_get_details("series", needed_ids["series"]),
+        "movie": tmdb.batch_get_details("movie", all_raw_ids["movie"]),
+        "series": tmdb.batch_get_details("series", all_raw_ids["series"]),
     }
     log.info("TMDB cache stats: %d hits, %d fresh API fetches.", tmdb._cache_hits, tmdb._cache_misses)
 
-    # 10. Assemble all 21 catalogs
-    built_by_group: dict[str, list[tuple[str, str, str, list[dict[str, Any]]]]] = {
-        "adult_intl": [],
-        "adult_pl": [],
-        "kids": [],
-    }
-    new_used_by_group_type: dict[tuple[str, str], set[str]] = {}
-    dedup_new_top = bool(q_cfg.get("deduplicate_new_vs_top5", True))
-    catalog_counts: list[tuple[str, str, int]] = []
-    now_iso = iso_now()
-    shown_history = dict(memory.get("shown_history") or {})
-
+    # 9. Pre-filter every catalog's candidates
+    verified_by_key: dict[str, list[dict[str, Any]]] = {}
     for job in catalog_jobs:
         mtype = job["type"]
-        dedup_set: set[str] | None = None
-        if dedup_new_top and job["mode"] in {"top5", "top"}:
-            dedup_set = new_used_by_group_type.get((job["group"], mtype), set())
-
-        metas = assemble_catalog(
-            media_type=mtype,
-            mode=job["mode"],
-            is_polish=job["is_polish"],
-            is_kids=job["is_kids"],
-            candidates=job["pool"],
-            curation=curations[job["key"]],
+        verified = prefilter_verified_candidates(
+            job=job,
             details_map=details_by_type[mtype],
             tmdb=tmdb,
             imdb_store=imdb_store,
@@ -2686,18 +2997,76 @@ def main() -> None:
             exclusion_tmdb_movies=ex_m,
             cooldown_imdb=cooldown_imdb,
             plantowatch_imdb=library["plantowatch_imdb"],
-            dedup_against_imdb=dedup_set,
-            target_size=job["target_size"],
             block_anime=block_anime,
         )
-        if job["mode"] == "new":
-            new_used_by_group_type[(job["group"], mtype)] = {m["id"] for m in metas}
+        verified_by_key[job["key"]] = verified
+        log.info("Verified pool [%s]: %d valid candidates", job["name"], len(verified))
 
+    # 10. Scarcity-First Zero-Duplicate Claiming BEFORE Gemini Batch Curation
+    dedup_manifest = bool(q_cfg.get("deduplicate_across_manifest", True))
+    claimed_imdb: dict[tuple[str, str], set[str]] = {}
+    unique_candidates_by_key: dict[str, list[dict[str, Any]]] = {}
+    dedup_skipped_total = 0
+
+    processing_order = sorted(
+        catalog_jobs,
+        key=lambda j: (0 if not j["is_kids"] else 1, j["type"], DEDUP_PRIORITY_ORDER.get(j["key"], 99)),
+    )
+
+    for job in processing_order:
+        scope = ("kids" if job["is_kids"] else "adult", job["type"])
+        claimed_set = claimed_imdb.setdefault(scope, set())
+        all_verified = verified_by_key[job["key"]]
+
+        if dedup_manifest:
+            unique_verified = [c for c in all_verified if c["imdb_id"] not in claimed_set]
+            dedup_skipped_total += len(all_verified) - len(unique_verified)
+        else:
+            unique_verified = all_verified
+
+        unique_candidates_by_key[job["key"]] = unique_verified
+        # Reserve the top `target_size` IMDb IDs for this catalog so downstream pools receive strictly disjoint candidates
+        if dedup_manifest:
+            claimed_set.update(c["imdb_id"] for c in unique_verified[:job["target_size"]])
+
+    # 11. Batched Gemini Curation (Only 5 batch calls for all 23 catalogs!)
+    jobs_by_batch: dict[str, list[tuple[dict[str, Any], list[dict[str, Any]]]]] = {}
+    for job in catalog_jobs:
+        jobs_by_batch.setdefault(job["batch"], []).append((job, unique_candidates_by_key[job["key"]]))
+
+    plans_by_key: dict[str, SingleCatalogPlan] = {}
+    plans_by_key.update(curator.curate_adult_batch("Adult International Movies + Plan-to-Watch", taste_profile, jobs_by_batch.get("adult_intl_movies", [])))
+    plans_by_key.update(curator.curate_adult_batch("Adult International Series + Plan-to-Watch", taste_profile, jobs_by_batch.get("adult_intl_series", [])))
+    plans_by_key.update(curator.curate_adult_batch("Adult Polish Movies & Series", taste_profile, jobs_by_batch.get("adult_polish", [])))
+    plans_by_key.update(curator.curate_kids_batch("Kids (9yo Boys) General Movies & Series", False, kids_cfg, kids_loved, kids_disliked, season_ctx, jobs_by_batch.get("kids_general", [])))
+    plans_by_key.update(curator.curate_kids_batch("Kids (9yo Boys) Live-Action Nature, Experiments & Football", True, kids_cfg, kids_loved, kids_disliked, season_ctx, jobs_by_batch.get("kids_edu_sport", [])))
+
+    # 12. Finalize all 23 catalogs in display order & update shown_history
+    built_by_group: dict[str, list[tuple[str, str, str, list[dict[str, Any]]]]] = {
+        "adult_intl": [],
+        "adult_pl": [],
+        "kids": [],
+    }
+    catalog_counts: list[tuple[str, str, int]] = []
+    now_iso = iso_now()
+    shown_history = dict(memory.get("shown_history") or {})
+
+    for job in catalog_jobs:
+        mtype = job["type"]
+        metas = finalize_from_verified(
+            verified_unique=unique_candidates_by_key[job["key"]],
+            plan=plans_by_key.get(job["key"]),
+            imdb_store=imdb_store,
+            q_cfg=q_cfg,
+            is_kids=job["is_kids"],
+            mode=job["mode"],
+            target_size=job["target_size"],
+        )
         built_by_group[job["group"]].append((mtype, job["id"], job["name"], metas))
         catalog_counts.append(("Filmy" if mtype == "movie" else "Seriale", job["name"], len(metas)))
-        log.info("Finalized [%s]: %d titles", job["name"], len(metas))
+        log.info("Finalized [%s]: %d unique titles", job["name"], len(metas))
 
-        if job["mode"] != "pop_pl":
+        if job["mode"] not in {"pop_pl", "ptw"}:
             for m in metas[:30]:
                 iid = m["id"]
                 if iid not in shown_history:
@@ -2710,12 +3079,12 @@ def main() -> None:
                 else:
                     shown_history[iid]["last_seen"] = now_iso
 
-    # 11. Clean docs/ and publish STRICTLY 2 manifests: adult (13) & kids (8)
+    # 13. Clean docs/ and publish STRICTLY 2 manifests: adult (15) & kids (8)
     if DOCS_DIR.exists():
         shutil.rmtree(DOCS_DIR)
     DOCS_DIR.mkdir(parents=True, exist_ok=True)
 
-    base_id = config.get("addon_id", "community.nuvio.ai.simkl.pl.v7")
+    base_id = config.get("addon_id", "community.nuvio.ai.simkl.pl.v9")
     base_name = config.get("addon_name", "AI Polecane (SIMKL)")
 
     adult_all = built_by_group["adult_intl"] + built_by_group["adult_pl"]
@@ -2725,18 +3094,18 @@ def main() -> None:
         DOCS_DIR / "adult",
         f"{base_id}.adult",
         f"{base_name} — Dorośli",
-        "13 osobnych katalogów: Nowości 6 mies. VOD/HD, Top 5 lat, Popularne w Polsce, Dokumentalne 2 lata (Świat + Polskie; bez JP/KR/IN/Anime).",
+        "15 osobnych katalogów bez powtórzeń (Do Obejrzenia, Nowości 6 mies. VOD/HD, Top 5 lat, Popularne w Polsce, Dokumentalne 2 lata; bez JP/KR/IN/Anime).",
         adult_all,
     )
     write_addon_bundle(
         DOCS_DIR / "kids",
         f"{base_id}.kids",
         "AI Dla Dzieci (Chłopcy 9 lat)",
-        "8 osobnych katalogów dla 9-letnich chłopców: Spokojne, przygoda, Przyroda/Eksperymenty/Piłka (Ronaldinho, Yamal...), PL VOD (bez JP/KR/IN/Anime).",
+        "8 osobnych katalogów bez powtórzeń dla 9-letnich chłopców (PL audio badge + Przyroda/Eksperymenty/Piłka BEZ animacji; bez JP/KR/IN/Anime).",
         kids_only,
     )
 
-    # 12. Persist memory, caches & dashboard
+    # 14. Persist ultra-lean memory, pruned caches & dashboard
     elapsed = time.monotonic() - t0
     memory["shown_history"] = shown_history
     memory["last_run_utc"] = now_iso
@@ -2756,12 +3125,13 @@ def main() -> None:
         curator.ai_ok_count,
         curator.ai_fallback_count,
         len(imdb_store.ratings),
+        dedup_skipped_total,
     )
     (DOCS_DIR / "index.html").write_text(index_html, encoding="utf-8")
     (DOCS_DIR / ".nojekyll").write_text("", encoding="utf-8")
     log.info(
-        "ALL DONE in %.1fs! Published 21 catalogs across 2 manifests (AI OK=%d, Fallback=%d).",
-        elapsed, curator.ai_ok_count, curator.ai_fallback_count,
+        "ALL DONE in %.1fs! Published 23 zero-duplicate catalogs across 2 manifests (AI Batches OK=%d, Fallback=%d, Deduped=%d).",
+        elapsed, curator.ai_ok_count, curator.ai_fallback_count, dedup_skipped_total,
     )
 
 
