@@ -1,8 +1,8 @@
 {
-  "id": "community.nuvio.ai.simkl.pl.v5.adult",
-  "version": "5.0.0",
+  "id": "community.nuvio.ai.simkl.pl.v7.adult",
+  "version": "7.0.0",
   "name": "AI Polecane (SIMKL) — Dorośli",
-  "description": "12 osobnych katalogów: Nowości (6 mies.), Top 5 lat i Popularne teraz w Polsce (Świat + Polskie, bez Anime).",
+  "description": "13 osobnych katalogów: Nowości 6 mies. VOD/HD, Top 5 lat, Popularne w Polsce, Dokumentalne 2 lata (Świat + Polskie; bez JP/KR/IN/Anime).",
   "resources": [
     "catalog"
   ],
@@ -43,6 +43,11 @@
       "type": "series",
       "id": "ai-pop-pl-seriale",
       "name": "Seriale Popularne teraz w Polsce"
+    },
+    {
+      "type": "movie",
+      "id": "ai-dokumentalne-filmy",
+      "name": "Dokumentalne Filmy (do 2 lat)"
     },
     {
       "type": "movie",

@@ -1,8 +1,8 @@
 {
-  "id": "community.nuvio.ai.simkl.pl.v5.kids",
-  "version": "5.0.0",
-  "name": "AI Dla Dzieci (9 lat)",
-  "description": "6 osobnych katalogów: Spokojne, pouczające (Nowe 6 mies., Top, Popularne w Polsce + klasyki, bez Anime).",
+  "id": "community.nuvio.ai.simkl.pl.v7.kids",
+  "version": "7.0.0",
+  "name": "AI Dla Dzieci (Chłopcy 9 lat)",
+  "description": "8 osobnych katalogów dla 9-letnich chłopców: Spokojne, przygoda, Przyroda/Eksperymenty/Piłka (Ronaldinho, Yamal...), PL VOD (bez JP/KR/IN/Anime).",
   "resources": [
     "catalog"
   ],
@@ -43,6 +43,16 @@
       "type": "series",
       "id": "ai-kids-pop-seriale",
       "name": "Seriale dla Dzieci Popularne teraz w Polsce"
+    },
+    {
+      "type": "movie",
+      "id": "ai-kids-przyroda-pilka-filmy",
+      "name": "Przyroda, Eksperymenty i Piłka — Filmy (9 lat)"
+    },
+    {
+      "type": "series",
+      "id": "ai-kids-przyroda-pilka-seriale",
+      "name": "Przyroda, Eksperymenty i Piłka — Seriale (9 lat)"
     }
   ]
 }
