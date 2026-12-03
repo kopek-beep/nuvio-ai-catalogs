@@ -192,14 +192,23 @@ def parse_simkl_memo(raw_memo: Any) -> str:
 def get_season_context(now: dt.datetime | None = None) -> dict[str, Any]:
     m = (now or utc_now()).month
     if m in {11, 12}:
-        return {"season": "winter_christmas", "tmdb_keywords": [TMDB_CHRISTMAS_KEYWORD_ID],
-                "prompt_hint": "November/December (Christmas & Winter in Poland) — welcome beloved Christmas/winter classics (Home Alone, Klaus, Polar Express, Paddington) when present."}
+        return {
+            "season": "winter_christmas",
+            "tmdb_keywords": [TMDB_CHRISTMAS_KEYWORD_ID],
+            "prompt_hint": "November/December (Christmas & Winter in Poland) — welcome beloved Christmas/winter classics (Home Alone, Klaus, Polar Express, Paddington) when present.",
+        }
     if m == 10:
-        return {"season": "autumn_friendly", "tmdb_keywords": [],
-                "prompt_hint": "October (Autumn) — welcome friendly-magic, non-scary family picks (Coco, Paddington), never real horror."}
+        return {
+            "season": "autumn_friendly",
+            "tmdb_keywords": [],
+            "prompt_hint": "October (Autumn) — welcome friendly-magic, non-scary family picks (Coco, Paddington), never real horror.",
+        }
     if m in {6, 7, 8}:
-        return {"season": "summer_adventure", "tmdb_keywords": [],
-                "prompt_hint": "Summer holidays — favor outdoor adventures, nature, sports, football, travel, and upbeat stories for 9-year-old boys."}
+        return {
+            "season": "summer_adventure",
+            "tmdb_keywords": [],
+            "prompt_hint": "Summer holidays — favor outdoor adventures, nature, sports, football, travel, and upbeat stories for 9-year-old boys.",
+        }
     return {"season": "standard", "tmdb_keywords": [], "prompt_hint": ""}
 
 
@@ -273,7 +282,14 @@ def passes_format_and_runtime(details: dict[str, Any], q_cfg: dict[str, Any], is
         return False
     if details["type"] == "movie":
         rt = safe_int(details.get("runtime"))
-        min_rt = int(q_cfg.get("min_movie_runtime_edu_sport", 38) if is_edu_sport else (q_cfg.get("min_movie_runtime_kids", 50) if is_kids else (q_cfg.get("min_movie_runtime_doc", 55) if is_doc else q_cfg.get("min_movie_runtime_adult", 75))))
+        if is_edu_sport:
+            min_rt = int(q_cfg.get("min_movie_runtime_edu_sport", 38))
+        elif is_kids:
+            min_rt = int(q_cfg.get("min_movie_runtime_kids", 50))
+        elif is_doc:
+            min_rt = int(q_cfg.get("min_movie_runtime_doc", 55))
+        else:
+            min_rt = int(q_cfg.get("min_movie_runtime_adult", 75))
         if rt is not None and 0 < rt < min_rt:
             return False
     return True
@@ -385,14 +401,16 @@ def format_series_status_tag(details: dict[str, Any]) -> str:
         return ""
     st, stp = (details.get("status") or "").lower(), (details.get("series_type") or "").lower()
     ns, ne = safe_int(details.get("number_of_seasons")) or 0, safe_int(details.get("number_of_episodes")) or 0
+    ep_s = f" · {ne} odc." if ne else ""
+    se_s = f" · {ns} sez." if ns else ""
     if stp == "miniseries" or (st == "ended" and ns == 1 and 2 <= ne <= 10):
-        return f"[Miniserial{f' · {ne} odc.' if ne else ''}]"
+        return f"[Miniserial{ep_s}]"
     if st == "ended":
-        return f"[Zakończony{f' · {ns} sez.' if ns else ''}]"
+        return f"[Zakończony{se_s}]"
     if st == "returning series":
-        return f"[W trakcie{f' · {ns} sez.' if ns else ''}]"
+        return f"[W trakcie{se_s}]"
     if st == "canceled":
-        return f"[Anulowany{f' · {ns} sez.' if ns else ''}]"
+        return f"[Anulowany{se_s}]"
     return ""
 
 
@@ -519,15 +537,19 @@ class SimklClient:
             return entry
         if not isinstance(entry, dict):
             return None
-        if isinstance((n := entry.get(item_key)), dict) and (sid := safe_int((n.get("ids") or {}).get("simkl") or n.get("simkl"))):
-            return sid
+        nested = entry.get(item_key)
+        if isinstance(nested, dict):
+            sid = safe_int((nested.get("ids") or {}).get("simkl") or nested.get("simkl"))
+            if sid:
+                return sid
         return safe_int((entry.get("ids") or {}).get("simkl") or entry.get("simkl"))
 
     @staticmethod
     def _normalize_entry(simkl_type: str, item_key: str, entry: dict[str, Any]) -> dict[str, Any] | None:
         media = entry.get(item_key) or {}
         ids = media.get("ids") or {}
-        if not (sid := safe_int(ids.get("simkl"))):
+        sid = safe_int(ids.get("simkl"))
+        if not sid:
             return None
         at = (entry.get("anime_type") or "").lower() if simkl_type == "anime" else ""
         mt = "movie" if (simkl_type == "movies" or (simkl_type == "anime" and at == "movie")) else "series"
@@ -718,7 +740,8 @@ class TmdbClient:
         self._cache_hits = self._cache_misses = 0
 
     def _session(self) -> requests.Session:
-        if (sess := getattr(self._local, "session", None)) is None:
+        sess = getattr(self._local, "session", None)
+        if sess is None:
             sess = requests.Session()
             sess.headers.update({"User-Agent": USER_AGENT})
             if not self.use_query_key:
@@ -768,7 +791,8 @@ class TmdbClient:
                 ids.append(self.company_cache[k])
                 continue
             res = (self._get("/search/company", {"query": name, "page": 1}) or {}).get("results") or []
-            if (ch := next((safe_int(r.get("id")) for r in res if (r.get("name") or "").strip().lower() == k), None) or (safe_int(res[0].get("id")) if res else None)):
+            ch = next((safe_int(r.get("id")) for r in res if (r.get("name") or "").strip().lower() == k), None) or (safe_int(res[0].get("id")) if res else None)
+            if ch:
                 self.company_cache[k] = ch
                 ids.append(ch)
         return sorted(set(ids))
@@ -783,7 +807,8 @@ class TmdbClient:
                 ids.append(self.keyword_cache[k])
                 continue
             res = (self._get("/search/keyword", {"query": name, "page": 1}) or {}).get("results") or []
-            if (ch := next((safe_int(r.get("id")) for r in res if (r.get("name") or "").strip().lower() == k), None) or (safe_int(res[0].get("id")) if res else None)):
+            ch = next((safe_int(r.get("id")) for r in res if (r.get("name") or "").strip().lower() == k), None) or (safe_int(res[0].get("id")) if res else None)
+            if ch:
                 self.keyword_cache[k] = ch
                 ids.append(ch)
         return sorted(set(ids))
@@ -799,8 +824,9 @@ class TmdbClient:
     def get_collection_parts(self, collection_id: int) -> list[dict[str, Any]]:
         k = str(collection_id)
         with self._lock:
-            if self._is_aux_fresh(c := self.collection_cache.get(k)):
-                return list(c.get("parts") or [])
+            cached = self.collection_cache.get(k)
+            if self._is_aux_fresh(cached):
+                return list(cached.get("parts") or [])
         d = self._get(f"/collection/{collection_id}", {"language": "en-US"})
         parts = sorted([{"id": pid, "release_date": p.get("release_date") or "9999-12-31"} for p in (d.get("parts") or []) if (pid := safe_int(p.get("id")))], key=lambda x: x["release_date"])
         with self._lock:
@@ -852,16 +878,20 @@ class TmdbClient:
                             th_date = rdt
                         if iso == "PL":
                             pl_th = True
-                    if iso in self.cert_countries and (c := normalize_cert(rd.get("certification"))) not in UNRATED_CERT_MARKERS:
-                        cbc.setdefault(iso, []).append(c)
-                        flat.add(c)
+                    if iso in self.cert_countries:
+                        c = normalize_cert(rd.get("certification"))
+                        if c not in UNRATED_CERT_MARKERS:
+                            cbc.setdefault(iso, []).append(c)
+                            flat.add(c)
         else:
             has_dig = True
             for cr in (data.get("content_ratings") or {}).get("results") or []:
                 iso = (cr.get("iso_3166_1") or "").upper()
-                if iso in self.cert_countries and (r := normalize_cert(cr.get("rating"))) not in UNRATED_CERT_MARKERS:
-                    cbc.setdefault(iso, []).append(r)
-                    flat.add(r)
+                if iso in self.cert_countries:
+                    r = normalize_cert(cr.get("rating"))
+                    if r not in UNRATED_CERT_MARKERS:
+                        cbc.setdefault(iso, []).append(r)
+                        flat.add(r)
         return {k: sorted(set(v)) for k, v in cbc.items()}, sorted(flat), has_dig, th_date, pl_th
 
     @staticmethod
@@ -870,12 +900,14 @@ class TmdbClient:
         flat, tvod, seen = [], [], set()
         for b in ("flatrate", "free", "ads"):
             for p in pl_b.get(b) or []:
-                if (pn := (p.get("provider_name") or "").strip()) and pn.lower() not in seen:
+                pn = (p.get("provider_name") or "").strip()
+                if pn and pn.lower() not in seen:
                     seen.add(pn.lower())
                     flat.append(pn)
         for b in ("rent", "buy"):
             for p in pl_b.get(b) or []:
-                if (pn := (p.get("provider_name") or "").strip()) and pn.lower() not in seen:
+                pn = (p.get("provider_name") or "").strip()
+                if pn and pn.lower() not in seen:
                     seen.add(pn.lower())
                     tvod.append(pn)
         return flat[:4], tvod[:3]
@@ -904,10 +936,11 @@ class TmdbClient:
     def get_details(self, mt: Literal["movie", "series"], tmdb_id: int) -> dict[str, Any] | None:
         ck = f"{mt}:{tmdb_id}"
         with self._lock:
-            if (c := self.disk_cache.get(ck)) and self._is_cache_fresh(c):
+            cached = self.disk_cache.get(ck)
+            if cached and self._is_cache_fresh(cached):
                 self._cache_hits += 1
-                c["lu"] = iso_now()
-                return _expand_cached_details(c)
+                cached["lu"] = iso_now()
+                return _expand_cached_details(cached)
         ep = self._ep(mt)
         app = "external_ids,release_dates,keywords,watch/providers,translations" if mt == "movie" else "external_ids,content_ratings,keywords,watch/providers,translations"
         data = self._get(f"/{ep}/{tmdb_id}", {"language": self.language, "append_to_response": app})
@@ -924,7 +957,8 @@ class TmdbClient:
         cos, sc = [], set()
         for src in ((data.get("production_companies") or [])[:6], (data.get("networks") or [])[:4]):
             for co in src:
-                if (cn := (co.get("name") or "").strip()) and cn.lower() not in sc:
+                cn = (co.get("name") or "").strip()
+                if cn and cn.lower() not in sc:
                     sc.add(cn.lower())
                     cos.append(cn)
         cbc, fc, dig, thd, pl_th = self._extract_certs_and_releases(mt, data)
@@ -993,26 +1027,41 @@ class TmdbClient:
                 src, p, w, items = fut.result()
                 wts[src] = w
                 by_src.setdefault(src, []).append((p, items))
-        return [(s, wts[s], merged) for s, pr in by_src.items() if (merged := [it for _, its in sorted(pr) for it in its])]
+        out = []
+        for s, pr in by_src.items():
+            merged = [it for _, its in sorted(pr) for it in its]
+            if merged:
+                out.append((s, wts[s], merged))
+        return out
 
     def parallel_discover_rrf(self, mt: Literal["movie", "series"], qspecs: list[tuple[dict[str, Any], int, float, str]], block_anime: bool = True):
         ep = self._ep(mt)
-        return self.parallel_ranked_endpoints([
-            (f"/discover/{ep}", {**bp, "include_adult": "false", **({"without_keywords": f"{bp.get('without_keywords', '')},{TMDB_ANIME_KEYWORD_ID}".strip(",")} if block_anime else {})}, pg, w, sn)
-            for bp, pg, w, sn in qspecs
-        ])
+        ep_specs = []
+        for bp, pg, w, sn in qspecs:
+            q = {**bp, "include_adult": "false"}
+            if block_anime:
+                existing_kw = q.get("without_keywords", "")
+                q["without_keywords"] = f"{existing_kw},{TMDB_ANIME_KEYWORD_ID}".strip(",")
+            ep_specs.append((f"/discover/{ep}", q, pg, w, sn))
+        return self.parallel_ranked_endpoints(ep_specs)
 
     def parallel_search_queries_rrf(self, mt: Literal["movie", "series"], queries: list[str], weight: float = 2.2):
         ep = self._ep(mt)
 
         def _s(qt: str):
             try:
-                return f"search:{qt}", weight, list((self._get(f"/search/{ep}", {"query": qt, "include_adult": "false", "language": self.language, "page": 1}) or {}).get("results") or [])[:5]
+                data = self._get(f"/search/{ep}", {"query": qt, "include_adult": "false", "language": self.language, "page": 1})
+                return f"search:{qt}", weight, list((data or {}).get("results") or [])[:5]
             except Exception:
                 return f"search:{qt}", weight, []
 
+        out = []
         with ThreadPoolExecutor(max_workers=self.max_workers) as ex:
-            return [r for fut in as_completed([ex.submit(_s, q) for q in queries if q.strip()]) if (r := fut.result())[2]]
+            for fut in as_completed([ex.submit(_s, q) for q in queries if q.strip()]):
+                res = fut.result()
+                if res[2]:
+                    out.append(res)
+        return out
 
     def parallel_seed_recs_rrf(self, mt: Literal["movie", "series"], seeds: list[dict[str, Any]], weight: float = 1.6):
         ep = self._ep(mt)
@@ -1022,17 +1071,24 @@ class TmdbClient:
             if not tid:
                 return "", weight, []
             try:
-                return f"seed:{tid}", weight, list((self._get(f"/{ep}/{tid}/recommendations", {"page": 1, "language": self.language}) or {}).get("results") or [])
+                data = self._get(f"/{ep}/{tid}/recommendations", {"page": 1, "language": self.language})
+                return f"seed:{tid}", weight, list((data or {}).get("results") or [])
             except Exception:
                 return f"seed:{tid}", weight, []
 
+        out = []
         with ThreadPoolExecutor(max_workers=self.max_workers) as ex:
-            return [r for fut in as_completed([ex.submit(_r, s) for s in seeds]) if (r := fut.result())[0] and r[2]]
+            for fut in as_completed([ex.submit(_r, s) for s in seeds]):
+                res = fut.result()
+                if res[0] and res[2]:
+                    out.append(res)
+        return out
 
     def pruned_cache(self, max_entries: int = 4200) -> dict[str, Any]:
         now, fresh = utc_now(), []
         for k, e in self.disk_cache.items():
-            if e.get("v") != CACHE_SCHEMA_VERSION or not (lu := e.get("lu") or e.get("ca")):
+            lu = e.get("lu") or e.get("ca")
+            if e.get("v") != CACHE_SCHEMA_VERSION or not lu:
                 continue
             try:
                 if (now - dt.datetime.fromisoformat(str(lu).replace("Z", "+00:00"))).days <= self.prune_unused_days:
@@ -1083,13 +1139,17 @@ def _decode_int8_b64(b64_str: str) -> list[float]:
 
 
 def build_semantic_text(det: dict[str, Any]) -> str:
-    return " | ".join(p for p in (
-        f"{det.get('title', '')} ({det.get('original_title', '')}) {det.get('year', '')}".strip(),
-        f"Genres: {', '.join(det.get('genres') or [])}" if det.get("genres") else "",
-        f"Keywords: {', '.join((det.get('keywords') or [])[:10])}" if det.get("keywords") else "",
-        f"Studios: {', '.join((det.get('companies') or [])[:5])}" if det.get("companies") else "",
-        f"Overview: {(det.get('overview') or '')[:220]}" if det.get("overview") else "",
-    ) if p)
+    t_line = f"{det.get('title', '')} ({det.get('original_title', '')}) {det.get('year', '')}".strip()
+    parts = [t_line]
+    if det.get("genres"):
+        parts.append("Genres: " + ", ".join(det["genres"]))
+    if det.get("keywords"):
+        parts.append("Keywords: " + ", ".join(det["keywords"][:10]))
+    if det.get("companies"):
+        parts.append("Studios: " + ", ".join(det["companies"][:5]))
+    if det.get("overview"):
+        parts.append("Overview: " + det["overview"][:220])
+    return " | ".join(p for p in parts if p)
 
 
 class SemanticEngine:
@@ -1113,9 +1173,11 @@ class SemanticEngine:
     def get_vector(self, key: str) -> list[float] | None:
         if key in self._mem_vecs:
             return self._mem_vecs[key]
-        if (raw := self.disk_cache.get(key)) and raw.get("v"):
+        raw = self.disk_cache.get(key)
+        if raw and raw.get("v"):
             try:
-                if len(vec := _decode_int8_b64(raw["v"])) == self.dim:
+                vec = _decode_int8_b64(raw["v"])
+                if len(vec) == self.dim:
                     raw["lu"] = iso_now()
                     self._mem_vecs[key] = vec
                     return vec
@@ -1131,13 +1193,15 @@ class SemanticEngine:
             if k and t and k not in seen and self.get_vector(k) is None:
                 seen.add(k)
                 missing.append((k, t[:600]))
-        if not (to_embed := missing[: max(0, self.max_new_per_run - self.embedded_new_count)]):
+        to_embed = missing[: max(0, self.max_new_per_run - self.embedded_new_count)]
+        if not to_embed:
             return
         log.info("Embedding %d new records via %s (dim=%d)...", len(to_embed), self.active_model, self.dim)
         now_s = iso_now()
         for i in range(0, len(to_embed), self.batch_size):
             batch = to_embed[i : i + self.batch_size]
-            if (vecs := self._call_embed_api([t for _, t in batch])) is None:
+            vecs = self._call_embed_api([t for _, t in batch])
+            if vecs is None:
                 self.api_failed = True
                 log.warning("Gemini embeddings unavailable; falling back to local TF-IDF.")
                 return
@@ -1150,13 +1214,17 @@ class SemanticEngine:
 
     def _call_embed_api(self, texts: list[str]) -> list[list[float]] | None:
         assert self.client is not None
-        models = [self.active_model] + ([self.fallback_model] if self.active_model == self.primary_model and self.fallback_model and self.fallback_model != self.primary_model else [])
+        models = [self.active_model]
+        if self.active_model == self.primary_model and self.fallback_model and self.fallback_model != self.primary_model:
+            models.append(self.fallback_model)
         for m in models:
             hard_fail = False
             for attempt in range(3):
                 for use_tt in (True, False):
                     try:
-                        kw: dict[str, Any] = {"output_dimensionality": self.dim, **({"task_type": "SEMANTIC_SIMILARITY"} if use_tt else {})}
+                        kw: dict[str, Any] = {"output_dimensionality": self.dim}
+                        if use_tt:
+                            kw["task_type"] = "SEMANTIC_SIMILARITY"
                         resp = self.client.models.embed_content(model=m, contents=texts, config=types.EmbedContentConfig(**kw))
                         vecs = [list(e.values) for e in (resp.embeddings or [])]
                         if len(vecs) == len(texts):
@@ -1206,12 +1274,14 @@ class SemanticEngine:
         return cents
 
     def score_dense(self, key: str, pos_c: list[list[float]], neg_c: list[float] | None) -> float | None:
-        if (v := self.get_vector(key)) is None or not pos_c:
+        v = self.get_vector(key)
+        if v is None or not pos_c:
             return None
         return max(_dot(v, c) for c in pos_c) - self.neg_alpha * max(0.0, _dot(v, neg_c) if neg_c else 0.0)
 
     def pair_similarity(self, ka: str, da: dict[str, Any], kb: str, db: dict[str, Any]) -> float:
-        if (va := self.get_vector(ka)) is not None and (vb := self.get_vector(kb)) is not None:
+        va, vb = self.get_vector(ka), self.get_vector(kb)
+        if va is not None and vb is not None:
             return max(0.0, _dot(va, vb))
         sa = set(da.get("genre_ids") or []) | set((da.get("keywords") or [])[:8]) | set((da.get("companies") or [])[:3])
         sb = set(db.get("genre_ids") or []) | set((db.get("keywords") or [])[:8]) | set((db.get("companies") or [])[:3])
@@ -1220,7 +1290,8 @@ class SemanticEngine:
     def pruned_cache(self) -> dict[str, dict[str, Any]]:
         now, fresh = utc_now(), []
         for k, e in self.disk_cache.items():
-            if not (lu := e.get("lu")):
+            lu = e.get("lu")
+            if not lu:
                 continue
             try:
                 if (now - dt.datetime.fromisoformat(str(lu).replace("Z", "+00:00"))).days <= self.prune_unused_days:
@@ -1243,7 +1314,8 @@ class LocalTfidfScorer:
         self.neg_p = self._merge([(d, 1.0) for d in neg_docs]) if neg_docs else {}
 
     def _vec(self, text: str) -> dict[str, float]:
-        if not (toks := _tokenize_tfidf(text)):
+        toks = _tokenize_tfidf(text)
+        if not toks:
             return {}
         v = {t: (1.0 + math.log(c)) * self.idf.get(t, 1.0) for t, c in Counter(toks).items()}
         n = math.sqrt(sum(x * x for x in v.values()))
@@ -1266,7 +1338,10 @@ class LocalTfidfScorer:
         return sum(v * b[k] for k, v in a.items() if k in b)
 
     def score(self, text: str) -> float:
-        return (self._sdot(sv, self.pos_p) - self.neg_alpha * self._sdot(sv, self.neg_p)) if (self.pos_p and (sv := self._vec(text))) else 0.0
+        if not self.pos_p:
+            return 0.0
+        sv = self._vec(text)
+        return (self._sdot(sv, self.pos_p) - self.neg_alpha * self._sdot(sv, self.neg_p)) if sv else 0.0
 
 
 def _fuse_rrf(ranked_lists: list[tuple[str, float, list[dict[str, Any]]]], rrf_k: int = 60):
@@ -1274,7 +1349,8 @@ def _fuse_rrf(ranked_lists: list[tuple[str, float, list[dict[str, Any]]]], rrf_k
     for _, w, items in ranked_lists:
         seen, rank = set(), 0
         for it in items:
-            if not (cid := safe_int(it.get("id"))) or cid in seen:
+            cid = safe_int(it.get("id"))
+            if not cid or cid in seen:
                 continue
             seen.add(cid)
             rank += 1
@@ -1290,11 +1366,13 @@ def build_ptw_pool(tmdb: TmdbClient, mt: Literal["movie", "series"], recs: list[
         with ThreadPoolExecutor(max_workers=tmdb.max_workers) as ex:
             futs = {ex.submit(tmdb.find_tmdb_id_by_imdb, r["imdb_id"], mt): r["imdb_id"] for r in unres[:80]}
             for f in as_completed(futs):
-                if (tid := f.result()):
+                tid = f.result()
+                if tid:
                     rmap[futs[f]] = tid
     pool, seen = [], set()
     for i, r in enumerate(recs):
-        if not (tid := safe_int(r.get("tmdb_id")) or (rmap.get(r["imdb_id"]) if r.get("imdb_id") else None)) or tid in seen:
+        tid = safe_int(r.get("tmdb_id")) or (rmap.get(r["imdb_id"]) if r.get("imdb_id") else None)
+        if not tid or tid in seen:
             continue
         seen.add(tid)
         pool.append({"tmdb_id": tid, "title": r.get("title") or "Unknown", "year": str(r.get("year") or ""), "rrf_score": round(1.5 / (60 + i + 1), 6), "in_ptw": True})
@@ -1310,12 +1388,19 @@ def build_adult_pool(
     min_d = months_ago_str(int(cfg.get("lookback_months", 6))) if mode == "new" else (years_ago_str(int(cfg.get("lookback_years", 5))) if mode == "top5" else "")
     vod_min_d = months_ago_str(int(q_cfg.get("new_movie_vod_primary_lookback_months", 15))) if mode == "new" else ""
     max_p = 340 if mode in {"top5", "pop_pl"} else 220
-    min_r, min_v = float(cfg.get("min_tmdb_rating", 6.0)), int(cfg.get("min_tmdb_votes_movies" if mt == "movie" else "min_tmdb_votes_series", 20))
+    min_r = float(cfg.get("min_tmdb_rating", 6.0))
+    min_v = int(cfg.get("min_tmdb_votes_movies" if mt == "movie" else "min_tmdb_votes_series", 20))
     excl_l = {l.lower() for l in (cfg.get("exclude_original_languages") or [])} | (set() if polish_only else bl_soft) | bl_hard
     excl_tv = {int(g) for g in (cfg.get("exclude_tv_genre_ids") or [10762, 10763, 10764, 10766, 10767])}
 
     dgte, dlte = ("primary_release_date.gte", "primary_release_date.lte") if mt == "movie" else ("first_air_date.gte", "first_air_date.lte")
-    base = {dlte: today, "vote_average.gte": min_r, "vote_count.gte": min_v, **({dgte: min_d} if min_d else {}), **({"with_original_language": "pl"} if polish_only else {}), **({"without_genres": ",".join(str(g) for g in excl_tv)} if mt == "series" else {})}
+    base: dict[str, Any] = {dlte: today, "vote_average.gte": min_r, "vote_count.gte": min_v}
+    if min_d:
+        base[dgte] = min_d
+    if polish_only:
+        base["with_original_language"] = "pl"
+    if mt == "series":
+        base["without_genres"] = ",".join(str(g) for g in excl_tv)
 
     rlists, vod_ids = [], set()
     if mode == "pop_pl":
@@ -1325,7 +1410,9 @@ def build_adult_pool(
         rlists += tmdb.parallel_discover_rrf(mt, specs, block_anime)
         if not polish_only:
             ep = tmdb._ep(mt)
-            ex_ep = [(f"/trending/{ep}/week", {}, 5, 2.5, "tr"), ("/movie/popular", {"region": "PL"}, 6, 2.2, "mp") if mt == "movie" else ("/tv/popular", {}, 5, 1.6, "tp")] + ([("/tv/on_the_air", {}, 3, 1.7, "oa")] if mt == "series" else [])
+            ex_ep = [(f"/trending/{ep}/week", {}, 5, 2.5, "tr"), ("/movie/popular", {"region": "PL"}, 6, 2.2, "mp") if mt == "movie" else ("/tv/popular", {}, 5, 1.6, "tp")]
+            if mt == "series":
+                ex_ep.append(("/tv/on_the_air", {}, 3, 1.7, "oa"))
             rlists += tmdb.parallel_ranked_endpoints(ex_ep)
     elif mode == "new":
         specs = [({**base, "sort_by": "popularity.desc"}, 6, 1.4, "np"), ({**base, "sort_by": "vote_average.desc"}, 5, 1.5, "nt"), ({**base, "sort_by": "primary_release_date.desc" if mt == "movie" else "first_air_date.desc"}, 3, 1.0, "nd")]
@@ -1333,7 +1420,10 @@ def build_adult_pool(
             vq = {**{k: v for k, v in base.items() if k != "primary_release_date.gte"}, "primary_release_date.gte": vod_min_d, "with_release_type": "4|5", "release_date.gte": min_d, "release_date.lte": today, "sort_by": "popularity.desc"}
             vres = tmdb.parallel_discover_rrf(mt, [(vq, 6, 2.2, "fvod")], block_anime)
             for _, _, vits in vres:
-                vod_ids.update(vid for vi in vits if (vid := safe_int(vi.get("id"))))
+                for vi in vits:
+                    vid = safe_int(vi.get("id"))
+                    if vid:
+                        vod_ids.add(vid)
             rlists += vres
         if c_people and not polish_only:
             specs.append(({**base, "with_people": "|".join(map(str, c_people)), "sort_by": "vote_average.desc"}, 2, 2.4, "cp"))
@@ -1407,14 +1497,20 @@ def build_kids_pool(
     bc_hard: set[str], bl_hard: set[str], ex_tmdb: set[int], cd_tmdb: set[int], rrf_k: int = 60, block_anime: bool = True,
 ) -> list[dict[str, Any]]:
     today = utc_now().strftime("%Y-%m-%d")
-    min_d = months_ago_str(int(kids_cfg.get("new_lookback_months", 6))) if mode == "new" else (f"{int(kids_cfg.get('top_min_year', 1980))}-01-01" if mode == "top" else "")
+    top_yr = int(kids_cfg.get("top_min_year", 1980))
+    min_d = months_ago_str(int(kids_cfg.get("new_lookback_months", 6))) if mode == "new" else (f"{top_yr}-01-01" if mode == "top" else "")
     max_p = 360 if mode in {"top", "pop_pl"} else 220
-    min_r = float(kids_cfg.get({"new": "min_tmdb_rating_new", "top": "min_tmdb_rating_top", "pop_pl": "min_tmdb_rating_pop"}[mode], 6.0))
-    min_v = int(kids_cfg.get(f"min_tmdb_votes_{'movies' if mt == 'movie' else 'series'}_{{'new':'new','top':'top','pop_pl':'pop'}[mode]}", 20))
+    rating_key = {"new": "min_tmdb_rating_new", "top": "min_tmdb_rating_top", "pop_pl": "min_tmdb_rating_pop"}[mode]
+    min_r = float(kids_cfg.get(rating_key, 6.0))
+    m_plural = "movies" if mt == "movie" else "series"
+    mode_sfx = {"new": "new", "top": "top", "pop_pl": "pop"}[mode]
+    min_v = int(kids_cfg.get(f"min_tmdb_votes_{m_plural}_{mode_sfx}", 20))
     pl_v = int(kids_cfg.get("polish_min_votes", 2))
     bgids = {int(g) for g in (kids_cfg.get("blocked_genre_ids") or [27, 53, 80, 10749, 10752, 10763, 10764, 10766, 10767, 10768])}
     dgte, dlte = ("primary_release_date.gte", "primary_release_date.lte") if mt == "movie" else ("first_air_date.gte", "first_air_date.lte")
-    base = {dlte: today, "without_genres": ",".join(map(str, sorted(bgids))), "vote_average.gte": min_r, **({dgte: min_d} if min_d else {})}
+    base: dict[str, Any] = {dlte: today, "without_genres": ",".join(map(str, sorted(bgids))), "vote_average.gte": min_r}
+    if min_d:
+        base[dgte] = min_d
     plw = {"watch_region": "PL", "with_watch_monetization_types": "flatrate|free|ads|rent|buy"}
     cert_m = {"certification_country": "US", "certification.lte": kids_cfg.get("max_us_movie_cert", "PG")} if mt == "movie" else {}
     gen_g = ["10751", "16,10751"] if mt == "movie" else ["10762", "10751", "16,10762", "16,10751"]
@@ -1429,7 +1525,10 @@ def build_kids_pool(
         specs.append(({**base, **plw, "with_original_language": "pl", "with_genres": pl_g, "vote_average.gte": max(5.4, min_r - 0.6), "vote_count.gte": pl_v, "sort_by": "popularity.desc"}, 4, 2.2, "kplo"))
         rlists += tmdb.parallel_discover_rrf(mt, specs, block_anime)
         ep = tmdb._ep(mt)
-        rlists += tmdb.parallel_ranked_endpoints([(f"/trending/{ep}/week", {}, 4, 2.0, "kt")] + ([("/movie/popular", {"region": "PL"}, 5, 1.9, "kmp")] if mt == "movie" else []))
+        ep_list = [(f"/trending/{ep}/week", {}, 4, 2.0, "kt")]
+        if mt == "movie":
+            ep_list.append(("/movie/popular", {"region": "PL"}, 5, 1.9, "kmp"))
+        rlists += tmdb.parallel_ranked_endpoints(ep_list)
     else:
         if studio_ids:
             sb = {**base, **cert_m, "with_companies": "|".join(map(str, studio_ids)), "vote_count.gte": max(5, min_v // 3)}
@@ -1463,9 +1562,12 @@ def build_kids_edu_sport_pool(
     edu_kw_ids: list[int], edu_st_ids: list[int], bc_hard: set[str], bl_hard: set[str],
     ex_tmdb: set[int], cd_tmdb: set[int], rrf_k: int = 60, block_anime: bool = True, max_pool: int = 340,
 ) -> list[dict[str, Any]]:
-    today, min_d = utc_now().strftime("%Y-%m-%d"), f"{int(kids_cfg.get('edu_sport_min_year', 1978))}-01-01"
+    today = utc_now().strftime("%Y-%m-%d")
+    edu_yr = int(kids_cfg.get("edu_sport_min_year", 1978))
+    min_d = f"{edu_yr}-01-01"
     min_r = float(kids_cfg.get("min_tmdb_rating_edu_sport", 6.2))
-    min_v = int(kids_cfg.get(f"min_tmdb_votes_{'movies' if mt == 'movie' else 'series'}_edu_sport", 6))
+    m_plural = "movies" if mt == "movie" else "series"
+    min_v = int(kids_cfg.get(f"min_tmdb_votes_{m_plural}_edu_sport", 6))
     bgids = {int(g) for g in (kids_cfg.get("blocked_genre_ids") or [27, 53, 80, 10749, 10752, 10763, 10764, 10766, 10767, 10768])}
     dgte, dlte = ("primary_release_date.gte", "primary_release_date.lte") if mt == "movie" else ("first_air_date.gte", "first_air_date.lte")
     plw = {"watch_region": "PL", "with_watch_monetization_types": "flatrate|free|ads|rent|buy"}
@@ -1487,7 +1589,11 @@ def build_kids_edu_sport_pool(
         stp = "|".join(map(str, edu_st_ids))
         specs += [({**base, "with_companies": stp, "vote_count.gte": 5, "sort_by": "vote_average.desc"}, 5, 2.5, "est"), ({**base, "with_companies": stp, "vote_count.gte": 5, "sort_by": "popularity.desc"}, 4, 2.0, "esp")]
 
-    rlists = tmdb.parallel_discover_rrf(mt, specs, block_anime) + (tmdb.parallel_search_queries_rrf(mt, list(kids_cfg.get("kids_special_queries") or []), 2.2) if kids_cfg.get("kids_special_queries") else [])
+    rlists = tmdb.parallel_discover_rrf(mt, specs, block_anime)
+    special_q = list(kids_cfg.get("kids_special_queries") or [])
+    if special_q:
+        rlists += tmdb.parallel_search_queries_rrf(mt, special_q, 2.2)
+
     by_id, rrf = _fuse_rrf(rlists, rrf_k)
     allow_g, bco, pool = ({99, 10751, 16, 12} if mt == "movie" else {99, 10762, 10751, 16, 12}), bool(q_cfg.get("block_co_production_with_blocked_country", True)), []
     for cid, it in by_id.items():
@@ -1523,7 +1629,8 @@ def reconcile_feedback(memory: dict[str, Any], library: dict[str, Any], stale_af
     for iid, rec in shown.items():
         cid = rec.get("catalog") or ""
         is_k = "kids" in cid
-        if (si := st_by_imdb.get(iid)):
+        si = st_by_imdb.get(iid)
+        if si:
             st, rtg = si["status"], si.get("rating")
             if st in {"dropped", "notinteresting"} or (rtg is not None and rtg <= 5):
                 if not is_k and iid not in mids:
@@ -1581,8 +1688,9 @@ class GeminiCurator:
     def _pace(self) -> None:
         if self.call_delay_sec > 0:
             with self._lock:
-                if (w := self.call_delay_sec - (time.monotonic() - self._last_ts)) > 0:
-                    time.sleep(w)
+                wait = self.call_delay_sec - (time.monotonic() - self._last_ts)
+                if wait > 0:
+                    time.sleep(wait)
                 self._last_ts = time.monotonic()
 
     @staticmethod
@@ -1636,7 +1744,16 @@ class GeminiCurator:
         nl = [f"- {x['title']} ({x.get('year') or '?'}) [{x['type']}] {x['status']}" + (f" {x['rating']}/10" if x.get("rating") else "") for x in neg[:40]]
         hl = [f"- {h['title']} ({h['type']}) -> {h['status']} {h.get('rating')}" for h in (fb.get("hits") or [])[-20:]]
         ml = [f"- {m['title']} ({m['type']}) -> {m['status']} {m.get('rating')}" for m in (fb.get("misses") or [])[-20:]]
-        prompt = f"Analyze this adult viewer's watch history & feedback. Hard dislikes: ZERO Anime, ZERO Japan/South Korea/India titles. Write summary & traits in {self.reason_language}.\n\nPREVIOUS:\n{prev or '(None)'}\n\nPOSITIVES:\n{chr(10).join(pl) or '(None)'}\n\nNEGATIVES:\n{chr(10).join(nl) or '(None)'}\n\nHITS:\n{chr(10).join(hl) or '(None)'}\n\nMISSES:\n{chr(10).join(ml) or '(None)'}"
+        p_txt = "\n".join(pl) or "(None)"
+        n_txt = "\n".join(nl) or "(None)"
+        h_txt = "\n".join(hl) or "(None)"
+        m_txt = "\n".join(ml) or "(None)"
+        prev_txt = prev or "(None)"
+        prompt = (
+            f"Analyze this adult viewer's watch history & feedback. Hard dislikes: ZERO Anime, ZERO Japan/South Korea/India titles. "
+            f"Write summary & traits in {self.reason_language}.\n\n"
+            f"PREVIOUS:\n{prev_txt}\n\nPOSITIVES:\n{p_txt}\n\nNEGATIVES:\n{n_txt}\n\nHITS:\n{h_txt}\n\nMISSES:\n{m_txt}"
+        )
         try:
             res = self._gen(prompt, TasteProfileResponse, 0.4, self.thinking_profile)
             self.ai_ok_count += 1
@@ -1657,12 +1774,24 @@ class GeminiCurator:
             sl = list(cs[: self.top_k])
             rng.shuffle(sl)
             comp = [{"id": c["tmdb_id"], "t": c["title"], "ot": c["original_title"] if c["original_title"] != c["title"] else "", "y": c["year"], "g": c["genres"][:3], "r": c["display_rating"], "o": (c.get("overview") or "")[:115]} for c in sl]
-            secs.append(f"=== CATALOG catalog_key=\"{j['key']}\" | Name: \"{j['name']}\" | Type: {j['type']} ===\n{json.dumps(comp, ensure_ascii=False)}")
-        prompt = f"Score & audit {len(active)} adult catalogs ({label}). Shortlists are shuffled — judge strictly on merits!\n\nTASTE PROFILE:\n{tp.summary}\nPreferred: {', '.join(tp.preferred_traits)}\nAvoid: {', '.join(tp.avoid_traits)}\nHARD RULE: Set `reject=true` for ANY Anime or Japan/South Korea/India title or dealbreaker.\n\nSHORTLISTS:\n{chr(10).join(secs)}\n\nReturn one object per `catalog_key` with `assessments`: calibrated `fit_score` (1.0-10.0), `reject`, and 1-sentence {self.reason_language} `reason` (<=135 chars) ONLY for top {self.hero_count} picks (`\"\"` for others)."
+            comp_json = json.dumps(comp, ensure_ascii=False)
+            secs.append(f'=== CATALOG catalog_key="{j["key"]}" | Name: "{j["name"]}" | Type: {j["type"]} ===\n{comp_json}')
+        pref_s = ", ".join(tp.preferred_traits)
+        avoid_s = ", ".join(tp.avoid_traits)
+        secs_s = "\n".join(secs)
+        prompt = (
+            f"Score & audit {len(active)} adult catalogs ({label}). Shortlists are shuffled — judge strictly on merits!\n\n"
+            f"TASTE PROFILE:\n{tp.summary}\nPreferred: {pref_s}\nAvoid: {avoid_s}\n"
+            f"HARD RULE: Set `reject=true` for ANY Anime or Japan/South Korea/India title or dealbreaker.\n\n"
+            f"SHORTLISTS:\n{secs_s}\n\n"
+            f"Return one object per `catalog_key` with `assessments`: calibrated `fit_score` (1.0-10.0), `reject`, "
+            f"and 1-sentence {self.reason_language} `reason` (<=135 chars) ONLY for top {self.hero_count} picks (empty string for others)."
+        )
         try:
             resp = self._gen(prompt, BatchRerankResponse, 0.45, self.thinking_rerank)
             plans = {p.catalog_key: p for p in resp.catalogs}
-            if (miss := [j["key"] for j, _ in active if j["key"] not in plans]):
+            miss = [j["key"] for j, _ in active if j["key"] not in plans]
+            if miss:
                 log.warning("Gemini adult batch [%s] omitted keys: %s", label, miss)
                 self.ai_fallback_count += len(miss)
             self.ai_ok_count += 1
@@ -1683,13 +1812,32 @@ class GeminiCurator:
             sl = list(cs[: self.top_k])
             rng.shuffle(sl)
             comp = [{"id": c["tmdb_id"], "t": c["title"], "ot": c["original_title"] if c["original_title"] != c["title"] else "", "y": c["year"], "l": c["original_language"], "pl_aud": c.get("pl_audio_tier", 0), "g": c["genres"][:3], "r": c["display_rating"], "o": (c.get("overview") or "")[:115]} for c in sl]
-            secs.append(f"=== CATALOG catalog_key=\"{j['key']}\" | Name: \"{j['name']}\" | Type: {j['type']} ===\n{json.dumps(comp, ensure_ascii=False)}")
-        extra = "BOTH live-action AND quality non-anime animations are WELCOMED! Set `topic` to 'nature', 'science', 'football', or 'adventure'. Reject true-crime, war, scandal, dark adult docs, adult animation." if is_edu else "`pl_aud`: 3=Polish original, 2=likely dubbing, 1=likely lektor, 0=subtitles-only. Both dubbing & lektor welcome; gently favor 3>2>1>0."
-        prompt = f"Score & safety-audit {len(active)} kid-safe catalogs ({label}) for {int(kcfg.get('target_age', 9))}-year-old BOYS in Poland. Shortlists are shuffled!\n\nGUIDELINES:\n- {kcfg.get('kids_style_guidance') or ''}\n- Loved: {', '.join(loved[:25])}\n- Disliked: {', '.join(disliked[:25])}\n- {sctx.get('prompt_hint') if not is_edu else ''}\n- {extra}\n- Set `reject=true` for ALL JP/KR/IN titles, Anime, adult animation, toddler/preschool (2-5yo), girly doll/princess franchises, scary/violent/war/mature (13+/PG-13/TV-14/R).\n\nSHORTLISTS:\n{chr(10).join(secs)}\n\nReturn one object per `catalog_key` with `assessments`: calibrated `fit_score` (1.0-10.0), `reject`, `topic`, and warm 1-sentence {self.reason_language} `reason` (<=135 chars) ONLY for top {self.hero_count} picks (`\"\"` for others)."
+            comp_json = json.dumps(comp, ensure_ascii=False)
+            secs.append(f'=== CATALOG catalog_key="{j["key"]}" | Name: "{j["name"]}" | Type: {j["type"]} ===\n{comp_json}')
+        age = int(kcfg.get("target_age", 9))
+        guid = kcfg.get("kids_style_guidance") or ""
+        loved_s = ", ".join(loved[:25])
+        disliked_s = ", ".join(disliked[:25])
+        season_s = sctx.get("prompt_hint") if not is_edu else ""
+        secs_s = "\n".join(secs)
+        extra = (
+            "BOTH live-action AND quality non-anime animations are WELCOMED! Set `topic` to 'nature', 'science', 'football', or 'adventure'. Reject true-crime, war, scandal, dark adult docs, adult animation."
+            if is_edu
+            else "`pl_aud`: 3=Polish original, 2=likely dubbing, 1=likely lektor, 0=subtitles-only. Both dubbing & lektor welcome; gently favor 3>2>1>0."
+        )
+        prompt = (
+            f"Score & safety-audit {len(active)} kid-safe catalogs ({label}) for {age}-year-old BOYS in Poland. Shortlists are shuffled!\n\n"
+            f"GUIDELINES:\n- {guid}\n- Loved: {loved_s}\n- Disliked: {disliked_s}\n- {season_s}\n- {extra}\n"
+            f"- Set `reject=true` for ALL JP/KR/IN titles, Anime, adult animation, toddler/preschool (2-5yo), girly doll/princess franchises, scary/violent/war/mature (13+/PG-13/TV-14/R).\n\n"
+            f"SHORTLISTS:\n{secs_s}\n\n"
+            f"Return one object per `catalog_key` with `assessments`: calibrated `fit_score` (1.0-10.0), `reject`, `topic`, "
+            f"and warm 1-sentence {self.reason_language} `reason` (<=135 chars) ONLY for top {self.hero_count} picks (empty string for others)."
+        )
         try:
             resp = self._gen(prompt, BatchRerankResponse, 0.4, self.thinking_rerank)
             plans = {p.catalog_key: p for p in resp.catalogs}
-            if (miss := [j["key"] for j, _ in active if j["key"] not in plans]):
+            miss = [j["key"] for j, _ in active if j["key"] not in plans]
+            if miss:
                 log.warning("Gemini kids batch [%s] omitted keys: %s", label, miss)
                 self.ai_fallback_count += len(miss)
             self.ai_ok_count += 1
@@ -1701,7 +1849,8 @@ class GeminiCurator:
 
 
 def is_unwatched_sequel(det: dict[str, Any], tmdb: TmdbClient, ex_movies: set[int]) -> bool:
-    if det["type"] != "movie" or not (cid := det.get("collection_id")):
+    cid = det.get("collection_id")
+    if det["type"] != "movie" or not cid:
         return False
     parts = tmdb.get_collection_parts(cid)
     return len(parts) >= 2 and det["tmdb_id"] != parts[0]["id"] and parts[0]["id"] not in ex_movies
@@ -1709,7 +1858,13 @@ def is_unwatched_sequel(det: dict[str, Any], tmdb: TmdbClient, ex_movies: set[in
 
 def _matches_excl_ty(det: dict[str, Any], excl_ty: set[tuple[str, int]]) -> bool:
     yi = safe_int(det.get("year"))
-    return bool(excl_ty and yi and any((nt := normalize_text(rt)) and (nt, yi) in excl_ty for rt in (det.get("title"), det.get("original_title"))))
+    if not excl_ty or not yi:
+        return False
+    for rt in (det.get("title"), det.get("original_title")):
+        nt = normalize_text(rt)
+        if nt and (nt, yi) in excl_ty:
+            return True
+    return False
 
 
 def prefilter_verified_candidates(
@@ -1730,8 +1885,9 @@ def prefilter_verified_candidates(
 
     for c in job["pool"]:
         det = details_map.get(c["tmdb_id"])
-        if not det or not (iid := det.get("imdb_id")) or not det.get("poster"):
+        if not det or not det.get("imdb_id") or not det.get("poster"):
             continue
+        iid = det["imdb_id"]
         if iid in ex_imdb or c["tmdb_id"] in ex_tmdb or iid in seen or _matches_excl_ty(det, ex_ty) or (not is_ptw and iid in cd_imdb):
             continue
         if (block_anime and is_anime(det)) or is_blocked_region(det, bc_hard, bl_hard, bco) or (is_pl and det.get("original_language") != "pl"):
@@ -1761,9 +1917,15 @@ def prefilter_verified_candidates(
             if kids_cfg.get("prioritize_pl_audio", True):
                 bonus += {3: 1.15, 2: 0.95, 1: 0.55, 0: 0.0}.get(pl_tier, 0.0)
             bonus += min(0.6, 0.15 * len(set(det.get("keywords") or []).intersection(pkws)))
-            if mt == "series" and (rt := safe_int(det.get("runtime"))) and int(kids_cfg.get("preferred_episode_runtime_min", 10)) <= rt <= int(kids_cfg.get("preferred_episode_runtime_max", 45)):
+            rt = safe_int(det.get("runtime"))
+            if mt == "series" and rt and int(kids_cfg.get("preferred_episode_runtime_min", 10)) <= rt <= int(kids_cfg.get("preferred_episode_runtime_max", 45)):
                 bonus += 0.25
-        decay = decay_gamma * math.log1p(int(sh["days_exposed"])) if (not is_k and mode not in {"pop_pl", "ptw"} and (sh := shown_hist.get(iid)) and int(sh.get("days_exposed") or 0) > 0) else 0.0
+
+        decay = 0.0
+        if not is_k and mode not in {"pop_pl", "ptw"}:
+            sh = shown_hist.get(iid)
+            if sh and int(sh.get("days_exposed") or 0) > 0:
+                decay = decay_gamma * math.log1p(int(sh["days_exposed"]))
 
         verified.append({
             **det, "in_ptw": (not is_k) and (iid in ptw_imdb or is_ptw), "pl_audio_tier": pl_tier, "pl_audio_badge": pl_badge,
@@ -1820,23 +1982,32 @@ def _select_mmr_calibrated(
     for pos in range(cap):
         if not rem:
             break
-        if pos in exp_pos and (gems := [c for c in rem[:70] if c["display_rating"] >= 7.3 and 150 <= c["imdb_votes"] <= 35000 and c.get("sem_norm", 0.5) >= 0.55]):
-            bg = max(gems, key=lambda g: g["_rn"] + 0.25 * g.get("sem_norm", 0.0))
-            sel.append(bg)
-            rem.remove(bg)
-            if pos < 20 and bg.get("collection_id"):
-                col20[int(bg["collection_id"])] += 1
-            bcnt.update(dext(bg))
-            continue
+        if pos in exp_pos:
+            gems = [c for c in rem[:70] if c["display_rating"] >= 7.3 and 150 <= c["imdb_votes"] <= 35000 and c.get("sem_norm", 0.5) >= 0.55]
+            if gems:
+                bg = max(gems, key=lambda g: g["_rn"] + 0.25 * g.get("sem_norm", 0.0))
+                sel.append(bg)
+                rem.remove(bg)
+                if pos < 20 and bg.get("collection_id"):
+                    col20[int(bg["collection_id"])] += 1
+                bcnt.update(dext(bg))
+                continue
 
         best, bval = None, -1e9
         for cand in rem[: min(55, len(rem))]:
-            if pos < 20 and (cid := cand.get("collection_id")) and col20[int(cid)] >= max_col20:
+            cid = cand.get("collection_id")
+            if pos < 20 and cid and col20[int(cid)] >= max_col20:
                 continue
             mmr = cand["_rn"] if not sel else (lam * cand["_rn"] - (1.0 - lam) * max(sem.pair_similarity(cand["sem_key"], cand, s["sem_key"], s) for s in sel[-14:]))
-            cal = (cal_w * max(tdist.get(b, 0.0) - (bcnt[b] / (sum(bcnt.values()) + 1.0)) for b in cb)) if (tdist and cal_w > 0 and (cb := dext(cand))) else 0.0
-            if (v := mmr + cal) > bval:
-                bval, best = v, cand
+            cal = 0.0
+            if tdist and cal_w > 0:
+                cb = dext(cand)
+                if cb:
+                    total_b = sum(bcnt.values()) + 1.0
+                    cal = cal_w * max(tdist.get(b, 0.0) - (bcnt[b] / total_b) for b in cb)
+            val = mmr + cal
+            if val > bval:
+                bval, best = val, cand
         best = best or rem[0]
         sel.append(best)
         rem.remove(best)
@@ -1847,13 +2018,25 @@ def _select_mmr_calibrated(
 
 
 def build_stremio_meta(det: dict[str, Any], imdb: ImdbRatingsStore, reason: str = "", in_ptw: bool = False, show_kids_badges: bool = False) -> dict[str, Any]:
-    bits = (["📌 Z Twojej listy Do Obejrzenia"] if in_ptw else []) + ([st] if (st := format_series_status_tag(det)) else [])
+    bits = []
+    if in_ptw:
+        bits.append("📌 Z Twojej listy Do Obejrzenia")
+    st_tag = format_series_status_tag(det)
+    if st_tag:
+        bits.append(st_tag)
     if show_kids_badges:
         if det.get("pl_audio_badge"):
             bits.append(det["pl_audio_badge"])
         if det.get("pl_providers"):
-            bits.append(f"📺 {', '.join(det['pl_providers'][:3])}")
-    lines = ([f"✨ AI Pick: {reason.strip()}"] if reason.strip() else []) + ([" · ".join(bits)] if bits else []) + ([det["overview"]] if det.get("overview") else [])
+            provs = ", ".join(det["pl_providers"][:3])
+            bits.append(f"📺 {provs}")
+    lines = []
+    if reason.strip():
+        lines.append(f"✨ AI Pick: {reason.strip()}")
+    if bits:
+        lines.append(" · ".join(bits))
+    if det.get("overview"):
+        lines.append(det["overview"])
     ie = imdb.get(det["imdb_id"])
     rtg = str(ie[0]) if ie else (str(det["vote_average"]) if det.get("vote_average") else None)
     meta = {"id": det["imdb_id"], "type": det["type"], "name": det["title"], "posterShape": "poster", "description": "\n\n".join(lines).strip()}
@@ -1889,22 +2072,27 @@ def build_status_page(name: str, tp: TasteProfileResponse, counts: list[tuple[st
     rows = "".join(f"<li><strong>{html.escape(n)}</strong> <span class='muted'>({html.escape(mt)})</span>: <strong>{c}</strong> tytułów</li>" for mt, n, c in counts)
     tr = "".join(f"<span class='tag pos'>{html.escape(t)}</span>" for t in tp.preferred_traits)
     av = "".join(f"<span class='tag neg'>{html.escape(t)}</span>" for t in tp.avoid_traits)
+    esc_name = html.escape(name)
+    esc_run = html.escape(mem.get("last_run_utc") or "Nigdy")
+    esc_em = html.escape(em)
+    esc_sum = html.escape(tp.summary)
+    cd_n = len(mem.get("cooldown") or {})
     return f"""<!DOCTYPE html><html lang="pl"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
-<title>{html.escape(name)} — Nuvio ARC (v10)</title><style>
+<title>{esc_name} — Nuvio ARC (v10)</title><style>
 body{{font-family:system-ui,-apple-system,sans-serif;background:#0d1117;color:#e6edf3;max-width:860px;margin:2rem auto;padding:0 1.25rem;line-height:1.55}}
 .muted{{color:#8b949e;font-size:.9rem}}.card{{background:#161b22;border:1px solid #30363d;border-radius:12px;padding:1.25rem;margin:1.25rem 0}}
 .url-row{{margin-top:.85rem}}.url-label{{font-size:.85rem;color:#c9d1d9;margin-bottom:.25rem;font-weight:600}}.url-box{{display:flex;gap:.5rem}}
 input{{flex:1;background:#0d1117;color:#58a6ff;border:1px solid #30363d;border-radius:8px;padding:.55rem .75rem;font-family:monospace;font-size:.84rem}}
 button{{background:#238636;color:#fff;border:none;border-radius:8px;padding:.55rem .9rem;font-weight:600;cursor:pointer}}
 .tag{{display:inline-block;padding:.2rem .6rem;border-radius:999px;font-size:.8rem;margin:.2rem .25rem .2rem 0}}.pos{{background:#1b3a2b;color:#7ee787;border:1px solid #2ea043}}.neg{{background:#3b1c20;color:#ffa198;border:1px solid #f85149}}
-</style></head><body><h1>{html.escape(name)} (v10 · Hybrid AI · Zero Duplikatów)</h1>
-<div class="muted">Aktualizacja: {html.escape(mem.get("last_run_utc") or "Nigdy")} · Czas: {sec:.0f}s · AI OK: {ok} · Fallback: {fb} · Emb ({html.escape(em)}): {ec} · Dedup: {dedup_n} · IMDb: {imdb_n:,} · Cooldown: {len(mem.get("cooldown") or {})}</div>
+</style></head><body><h1>{esc_name} (v10 · Hybrid AI · Zero Duplikatów)</h1>
+<div class="muted">Aktualizacja: {esc_run} · Czas: {sec:.0f}s · AI OK: {ok} · Fallback: {fb} · Emb ({esc_em}): {ec} · Dedup: {dedup_n} · IMDb: {imdb_n:,} · Cooldown: {cd_n}</div>
 <div class="card"><strong>Podłącz do Nuvio ARC</strong>
 <div class="url-row"><div class="url-label">1. Dorośli (15 list bez powtórzeń):</div><div class="url-box"><input id="uA" readonly><button onclick="cp('uA',this)">Kopiuj</button></div></div>
 <div class="url-row"><div class="url-label">2. Dzieci / Chłopcy 9 lat (8 list bez powtórzeń):</div><div class="url-box"><input id="uK" readonly><button onclick="cp('uK',this)">Kopiuj</button></div></div></div>
 <div class="card"><strong>Aktywne katalogi (23)</strong><ul>{rows}</ul></div>
-<div class="card"><strong>Profil gustu AI</strong><p>{html.escape(tp.summary)}</p><div>{tr}</div><div style="margin-top:.5rem">{av}</div></div>
-<script>uA.value=new URL('adult/manifest.json',location.href).href;uK.value=new URL('kids/manifest.json',location.href).href;
+<div class="card"><strong>Profil gustu AI</strong><p>{esc_sum}</p><div>{tr}</div><div style="margin-top:.5rem">{av}</div></div>
+<script>document.getElementById('uA').value=new URL('adult/manifest.json',location.href).href;document.getElementById('uK').value=new URL('kids/manifest.json',location.href).href;
 function cp(i,b){{navigator.clipboard.writeText(document.getElementById(i).value);b.textContent='Skopiowano!';setTimeout(()=>b.textContent='Kopiuj',1500)}}</script></body></html>"""
 
 
@@ -1915,7 +2103,15 @@ def select_seeds(items: list[dict[str, Any]], n: int) -> list[dict[str, Any]]:
 
 def compute_blocked_languages(tmdb: TmdbClient, pos: list[dict[str, Any]], q_cfg: dict[str, Any]) -> set[str]:
     bl = {l.lower() for l in (q_cfg.get("blocked_languages_unless_liked") or [])}
-    lc = Counter(ol for it in pos[:40] if (tid := it.get("tmdb_id")) and (r := tmdb.disk_cache.get(f"{it['type']}:{tid}")) and (ol := (r.get("ol") or r.get("original_language") or "").lower()))
+    lc: Counter[str] = Counter()
+    for it in pos[:40]:
+        tid = it.get("tmdb_id")
+        if tid:
+            r = tmdb.disk_cache.get(f"{it['type']}:{tid}")
+            if r:
+                ol = (r.get("ol") or r.get("original_language") or "").lower()
+                if ol:
+                    lc[ol] += 1
     return {l for l in bl if lc[l] < 2}
 
 
@@ -1951,7 +2147,8 @@ def main() -> None:
     lib, new_sync = simkl.fetch_library(mem.get("simkl_sync"), block_anime)
     log.info("SIMKL[adult]: %dM/%dS, %d excl, %d paused, %d PTW.", len(lib["items"]["movie"]), len(lib["items"]["series"]), len(lib["exclusion_imdb"]), lib["paused_count"], len(lib["plantowatch_imdb"]))
 
-    if (kids_rt := os.getenv("SIMKL_KIDS_REFRESH_TOKEN", "").strip()):
+    kids_rt = os.getenv("SIMKL_KIDS_REFRESH_TOKEN", "").strip()
+    if kids_rt:
         ksimkl = SimklClient(cid, kids_rt, secret_name="SIMKL_KIDS_REFRESH_TOKEN", label="kids")
         ksimkl.authenticate()
         klib, new_ksync = ksimkl.fetch_library(mem.get("simkl_kids_sync"), block_anime)
@@ -2091,11 +2288,16 @@ def main() -> None:
     eq = [(k, t) for k, t, _ in apos_p] + aneg_p + [(k, t) for k, t, _ in kpos_p] + kneg_p + [(c["sem_key"], c["sem_text"]) for j in jobs for c in verified[j["key"]][:55]]
     sem.ensure_embeddings(eq)
 
-    ac = sem.build_clusters([(v, w) for k, _, w in apos_p if (v := sem.get_vector(k)) is not None])
-    anc = sem._weighted_mean(av) if (av := [(v, 1.0) for k, _ in aneg_p if (v := sem.get_vector(k)) is not None]) else None
+    apv = [(v, w) for k, _, w in apos_p if (v := sem.get_vector(k)) is not None]
+    anv = [(v, 1.0) for k, _ in aneg_p if (v := sem.get_vector(k)) is not None]
+    ac = sem.build_clusters(apv)
+    anc = sem._weighted_mean(anv) if anv else None
     atf = LocalTfidfScorer(apos_d, aneg_d, sem.neg_alpha)
-    kc = sem.build_clusters(kpv := [(v, w) for k, _, w in kpos_p if (v := sem.get_vector(k)) is not None], k=len(kpv) or 1)
-    knc = sem._weighted_mean(knv) if (knv := [(v, 1.0) for k, _ in kneg_p if (v := sem.get_vector(k)) is not None]) else None
+
+    kpv = [(v, w) for k, _, w in kpos_p if (v := sem.get_vector(k)) is not None]
+    knv = [(v, 1.0) for k, _ in kneg_p if (v := sem.get_vector(k)) is not None]
+    kc = sem.build_clusters(kpv, k=len(kpv) or 1)
+    knc = sem._weighted_mean(knv) if knv else None
     ktf = LocalTfidfScorer([(t, 1.0) for t in kpos_a], kneg_a, sem.neg_alpha)
 
     for j in jobs:
