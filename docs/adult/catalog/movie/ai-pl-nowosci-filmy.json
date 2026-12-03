@@ -1,11 +1,26 @@
 {
   "metas": [
     {
+      "id": "tt39384300",
+      "type": "movie",
+      "name": "Mniej obcy",
+      "posterShape": "poster",
+      "description": "Polska, 1983 rok. Lider zespołu Lady Pank, Jan Borysewicz, wchodzi na scenę wbrew zakazowi komunistycznej milicji, która chce ocenzurować jego utwór. Koncert zostaje przerwany, a muzycy aresztowani. Akcja cofa się w czasie, by pokazać, jak",
+      "poster": "https://image.tmdb.org/t/p/w500/hQaLRcJhByvqQhGw4DaTZuJCzej.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/kKoviQTDH6p9a37CfNoKscxMg4Z.jpg",
+      "releaseInfo": "2026",
+      "imdbRating": "6.2",
+      "genres": [
+        "Dramat",
+        "Muzyczny"
+      ]
+    },
+    {
       "id": "tt37304295",
       "type": "movie",
       "name": "Ojczyzna",
       "posterShape": "poster",
-      "description": "✨ AI Pick: Poruszająca podróż Thomasa Manna przez zrujnowaną Europę oferuje głęboki, historyczny dramat, którego szuka ten dojrzały widz.\n\nThomas Mann i jego córka - Erika - wyruszają w wymagającą i emocjonalną podróż przez zrujnowane Niemcy, od zdominowanego przez USA Frankfurtu po kontrolowany przez ZSRR Weimar. Po raz pierwszy od zakończenia wojny Mann wraca do swojej ojczy",
+      "description": "Thomas Mann i jego córka - Erika - wyruszają w wymagającą i emocjonalną podróż przez zrujnowane Niemcy, od zdominowanego przez USA Frankfurtu po kontrolowany przez ZSRR Weimar. Po raz pierwszy od zakończenia wojny Mann wraca do swojej ojczy",
       "poster": "https://image.tmdb.org/t/p/w500/7VjwmvDG5mksJBXMcmK6PudqH88.jpg",
       "background": "https://image.tmdb.org/t/p/w1280/zKoBjLggS4v22a9ZiCvmLaZrht7.jpg",
       "releaseInfo": "2026",
@@ -16,33 +31,98 @@
       ]
     },
     {
-      "id": "tt37082105",
+      "id": "tt38413474",
       "type": "movie",
-      "name": "Lalka",
+      "name": "Zapiski śmiertelnika",
       "posterShape": "poster",
-      "description": "✨ AI Pick: Klasyczny polski dramat XIX-wiecznej Warszawy o obsesyjnej miłości idealnie trafia w bezkompromisowy gust kinowy.\n\nWarszawa końca XIX wieku. Serce Stanisława Wokulskiego owładnięte jest szaloną miłością do Izabeli Łęckiej. Dzięki fortunie zdobytej na wojnie, powraca do kraju i postanawia wejść do świata wyższych sfer, aby zdobyć rękę ukochanej. Wkracza",
-      "poster": "https://image.tmdb.org/t/p/w500/6vN4ppExgYQXuCeyXkrEfnvTqIT.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/cT0Beeme1WVc4udpfg9t0stX05s.jpg",
+      "description": "Do nadmorskiego kurortu przyjeżdża pięćdziesięcioletni F.P. Chce popełnić samobójstwo. Ma rodzinę, pieniądze i mimo to narastającą niechęć do życia. Kiedy rozpoczyna pisanie pożegnalnego listu do żony, pojawia się duch ojca, który popełnił",
+      "poster": "https://image.tmdb.org/t/p/w500/y5wILsSTSFVBy1ptpYMOuVWANd4.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/jwmhATeQazW1P7pjZDBFs36hGu5.jpg",
       "releaseInfo": "2026",
-      "imdbRating": "7.7",
+      "imdbRating": "5.4",
       "genres": [
-        "Romans",
+        "Dramat",
+        "Komedia",
+        "Fantasy"
+      ]
+    },
+    {
+      "id": "tt29930430",
+      "type": "movie",
+      "name": "Brat",
+      "posterShape": "poster",
+      "description": "Młody zawodnik judo walczy o utrzymanie rodziny w całości po tym, jak jego ojciec trafił do więzienia. 14-letni Dawid mógłby pewnego dnia zostać mistrzem judo - gdyby nie jego wybuchowy temperament i agresja, nad którymi trudno mu zapanować",
+      "poster": "https://image.tmdb.org/t/p/w500/fhrJYQ1EuPGXqG4B4lqnUYP0TFZ.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/xlDLKxpVBja48g4jRuMkzKkF4Jn.jpg",
+      "releaseInfo": "2025",
+      "imdbRating": "6.5",
+      "genres": [
         "Dramat"
       ]
     },
     {
-      "id": "tt39384300",
+      "id": "tt33295270",
       "type": "movie",
-      "name": "Mniej obcy",
+      "name": "Wielka Warszawska",
       "posterShape": "poster",
-      "description": "✨ AI Pick: Surowy obraz realiów stanu wojennego i zespołu Lady Pank w PRL-u dostarcza silnych emocji i historycznego zakorzenienia.\n\nPolska, 1983 rok. Lider zespołu Lady Pank, Jan Borysewicz, wchodzi na scenę wbrew zakazowi komunistycznej milicji, która chce ocenzurować jego utwór. Koncert zostaje przerwany, a muzycy aresztowani. Akcja cofa się w czasie, by pokazać, jak",
-      "poster": "https://image.tmdb.org/t/p/w500/hQaLRcJhByvqQhGw4DaTZuJCzej.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/kKoviQTDH6p9a37CfNoKscxMg4Z.jpg",
+      "description": "Młody dżokej, Krzysiek, marzy o udziale w najważniejszej gonitwie w Polsce - Wielkiej Warszawskiej. Chłopak wkracza w środowisko wyścigów konnych z naiwnością nowicjusza. Szybko jednak orientuje się, że gonitwy to siatka zależności, potężny",
+      "poster": "https://image.tmdb.org/t/p/w500/xDMbJgTDPKwrBCPJMSVLmmsCiQ6.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/bTwRR2MvBlzDuaCrN5gMb4HkhxD.jpg",
       "releaseInfo": "2026",
-      "imdbRating": "6.2",
+      "imdbRating": "5.7",
       "genres": [
         "Dramat",
-        "Muzyczny"
+        "Historyczny",
+        "Kryminał"
+      ]
+    },
+    {
+      "id": "tt37592728",
+      "type": "movie",
+      "name": "Nie ma duchów w mieszkaniu na Dobrej",
+      "posterShape": "poster",
+      "description": "Czwórka rodzeństwa, będąca u progu dorosłości, próbuje zbudować swoje niezależne życie, nie tracąc przy tym łączących ich więzi.",
+      "poster": "https://image.tmdb.org/t/p/w500/nwX5SrfP3GPg2nATCIC5A0hrS1Q.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/gTnTZwDIPyd1EVPknYd11DPey89.jpg",
+      "releaseInfo": "2026",
+      "imdbRating": "6.3",
+      "genres": [
+        "Dramat",
+        "Komedia",
+        "Fantasy"
+      ]
+    },
+    {
+      "id": "tt22037070",
+      "type": "movie",
+      "name": "Orzełek Iggy",
+      "posterShape": "poster",
+      "description": "Every night, a young eagle named Iggy dreams of flying alongside his imaginary brother, Felix. In reality, Iggy lives in a technically advanced society of birds so civilized, they all forgot how to fly. Iggy is being raised by his highly re",
+      "poster": "https://image.tmdb.org/t/p/w500/4wOTgngSZt4KVWoDbvU3H9JtPt9.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/2A51MovXoi6atL6kmTVDv4bowQO.jpg",
+      "releaseInfo": "2026",
+      "imdbRating": "6.5",
+      "genres": [
+        "Animacja",
+        "Familijny",
+        "Przygodowy",
+        "Sci-Fi",
+        "Fantasy"
+      ]
+    },
+    {
+      "id": "tt14330326",
+      "type": "movie",
+      "name": "Król dopalaczy",
+      "posterShape": "poster",
+      "description": "Inspirowana prawdziwymi wydarzeniami historia zawrotnej kariery zwykłego chłopaka, który zbudował imperium legalnych narkotyków i z dnia na dzień został milionerem.",
+      "poster": "https://image.tmdb.org/t/p/w500/6jwAELgRnjCzttA4E9kT6Y5hZJg.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/wo17fhgQsnW62UEfDHDsUUmPInm.jpg",
+      "releaseInfo": "2026",
+      "imdbRating": "4.8",
+      "genres": [
+        "Thriller",
+        "Kryminał"
       ]
     }
   ]
