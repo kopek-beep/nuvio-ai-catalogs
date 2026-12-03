@@ -1696,7 +1696,7 @@ class GeminiCurator:
     @staticmethod
     def _cfg(schema: type[BaseModel], temp: float, th: str | None) -> types.GenerateContentConfig:
         kw: dict[str, Any] = {"response_mime_type": "application/json", "response_schema": schema, "temperature": temp, "max_output_tokens": 8192}
-        if th:
+        if th and th != "NONE":
             try:
                 kw["thinking_config"] = types.ThinkingConfig(thinking_level=th)
             except Exception:
@@ -1729,6 +1729,10 @@ class GeminiCurator:
                             with self._lock:
                                 self._cd_until[m] = time.monotonic() + self.model_cooldown_sec + 20.0
                             time.sleep(2.5 + random.uniform(0.5, 1.5))
+                        elif "404" in es or "NOT_FOUND" in es:
+                            log.warning("%s not found; disabling for this run.", m)
+                            with self._lock:
+                                self._cd_until[m] = time.monotonic() + 3600.0
                         elif "503" in es or "UNAVAILABLE" in es or "500" in es:
                             with self._lock:
                                 self._cd_until[m] = time.monotonic() + self.model_cooldown_sec
@@ -2244,7 +2248,7 @@ def main() -> None:
 
     raw_ids: dict[str, list[int]] = {"movie": [], "series": []}
     for j in jobs:
-        raw_ids[j["type"]].extend(c["tmdb_id"] for c in j["pool"])
+        raw_ids[j["type"]].extend(c["tmdb_id"] for c in j["pool"][:140])
     for hi in (pos[:45] + neg[:25]):
         if hi.get("tmdb_id"):
             raw_ids[hi["type"]].append(int(hi["tmdb_id"]))
@@ -2308,10 +2312,24 @@ def main() -> None:
     for j in jobs:
         jbb.setdefault(j["batch"], []).append((j, verified[j["key"]]))
     plans: dict[str, CatalogRerankPlan] = {}
-    for bk, bl in (("adult_ptw", "Adult PTW"), ("adult_intl_movies_a", "Adult New Movies & Docs"), ("adult_intl_movies_b", "Adult Top-5 & Pop Movies"), ("adult_intl_series", "Adult Intl Series"), ("adult_pl_movies", "Adult Polish Movies"), ("adult_pl_series", "Adult Polish Series")):
-        plans.update(curator.rerank_adult_batch(bl, tp, jbb.get(bk, [])))
-    for bk, bl, ie in (("kids_movies", "Kids Movies", False), ("kids_series", "Kids Series", False), ("kids_edu_sport", "Kids Nature/Science/Football", True)):
-        plans.update(curator.rerank_kids_batch(bl, ie, kcfg, kloved, kdisliked, sctx, jbb.get(bk, [])))
+    adult_batches = (
+        ("adult_ptw", "Adult PTW"),
+        ("adult_intl_movies_a", "Adult New Movies & Docs"),
+        ("adult_intl_movies_b", "Adult Top-5 & Pop Movies"),
+        ("adult_intl_series", "Adult Intl Series"),
+        ("adult_pl_movies", "Adult Polish Movies"),
+        ("adult_pl_series", "Adult Polish Series"),
+    )
+    kids_batches = (
+        ("kids_movies", "Kids Movies", False),
+        ("kids_series", "Kids Series", False),
+        ("kids_edu_sport", "Kids Nature/Science/Football", True),
+    )
+    with ThreadPoolExecutor(max_workers=3) as ex:
+        futs = [ex.submit(curator.rerank_adult_batch, bl, tp, jbb.get(bk, [])) for bk, bl in adult_batches]
+        futs += [ex.submit(curator.rerank_kids_batch, bl, ie, kcfg, kloved, kdisliked, sctx, jbb.get(bk, [])) for bk, bl, ie in kids_batches]
+        for fut in as_completed(futs):
+            plans.update(fut.result())
 
     dedup = bool(q_cfg.get("deduplicate_across_manifest", True))
     alloc: dict[tuple[str, str], set[str]] = {}
