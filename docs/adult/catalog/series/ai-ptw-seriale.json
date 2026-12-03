@@ -1,21 +1,6 @@
 {
   "metas": [
     {
-      "id": "tt2356777",
-      "type": "series",
-      "name": "Detektyw",
-      "posterShape": "poster",
-      "description": "📌 Z Twojej listy Do Obejrzenia · [W trakcie · 5 sez.]\n\nSerialowa antologia, w której każda historia przedstawia zawiłe zagadki kryminalne, skorumpowaną władzę oraz psychologiczne problemy stróży prawa.",
-      "poster": "https://image.tmdb.org/t/p/w500/gjllCbLghhhMTGapz3eQ7aFFQvI.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/v8YFr8BbU9qsO8PYIulzTeM6Qk.jpg",
-      "releaseInfo": "2014",
-      "imdbRating": "8.8",
-      "genres": [
-        "Dramat",
-        "Tajemnica"
-      ]
-    },
-    {
       "id": "tt3428912",
       "type": "series",
       "name": "Happy Valley",
@@ -44,6 +29,21 @@
       "genres": [
         "Dramat",
         "Kryminał",
+        "Tajemnica"
+      ]
+    },
+    {
+      "id": "tt2356777",
+      "type": "series",
+      "name": "Detektyw",
+      "posterShape": "poster",
+      "description": "📌 Z Twojej listy Do Obejrzenia · [W trakcie · 5 sez.]\n\nSerialowa antologia, w której każda historia przedstawia zawiłe zagadki kryminalne, skorumpowaną władzę oraz psychologiczne problemy stróży prawa.",
+      "poster": "https://image.tmdb.org/t/p/w500/gjllCbLghhhMTGapz3eQ7aFFQvI.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/v8YFr8BbU9qsO8PYIulzTeM6Qk.jpg",
+      "releaseInfo": "2014",
+      "imdbRating": "8.8",
+      "genres": [
+        "Dramat",
         "Tajemnica"
       ]
     },
