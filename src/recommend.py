@@ -6,7 +6,7 @@ Key capabilities:
 - SIMKL Two-Phase Sync (/sync/activities) + /sync/playback exclusions + optional Custom Lists steering.
 - Zero watched leaks: excludes all rated (1-10), watched/watching/hold/dropped, partial/rated plantowatch,
   parallel TMDB /find (IMDb+TVDB) resolution, and Polish ł/Ł-aware normalized (title, year) fallback.
-- Safe SIMKL memo object parser (dict["text"] or str).
+- Safe SIMKL memo object parser (dict["text"] or str) + legacy memory.json cache sanitization.
 - Hardened Kids (9yo boys) safety gate: Animations ALLOWED everywhere (blocking adult animation & Anime),
   11-country certifications, B/O whitelist, TV-Y/War/13+ blocks, conditional 12+ rule (Home Alone safe),
   trusted-studio check for unrated items, and word-boundary regex for blocked title phrases.
@@ -372,11 +372,9 @@ def is_safe_for_kids(
 
     us_certs = {c.upper() for c in (certs_by_country.get("US") or [])}
     if all_certs.intersection(cond_12):
-        # Allow 12/12A/FSK 12 ONLY if explicitly US G/PG with Family (or Doc in Edu/Sport) — keeps Home Alone safe
         if not (us_certs.intersection({"G", "PG"}) and (10751 in gids or (is_edu_sport and 99 in gids))):
             return False
 
-    # Unrated protection: non-Polish titles with zero certifications must come from a trusted studio
     if kids_cfg.get("require_cert_or_trusted_studio", True):
         is_pl = (details.get("original_language") or "").lower() == "pl"
         has_safe_cert = bool(all_certs.intersection(safe_whitelist))
@@ -632,10 +630,16 @@ class SimklClient:
 
     def fetch_library(self, block_anime: bool, simkl_cfg: dict[str, Any], memory: dict[str, Any]) -> dict[str, Any]:
         activities = self.get_activities() if simkl_cfg.get("use_activities_cache", True) else {}
-        prev_act = memory.get("simkl_activities") or {}
-        prev_snap = memory.get("simkl_snapshot") or {}
+        prev_act = memory.get("simkl_activities") if isinstance(memory.get("simkl_activities"), dict) else {}
+        prev_snap = memory.get("simkl_snapshot") if isinstance(memory.get("simkl_snapshot"), dict) else {}
+        req_snap_keys = {
+            "fetched_at", "items", "plantowatch_items", "completed_fav_series",
+            "exclusion_imdb", "exclusion_tmdb", "exclusion_title_keys",
+            "unresolved_exclusions", "plantowatch_imdb", "plantowatch_tmdb",
+            "kids_memo_loved", "kids_memo_disliked",
+        }
         snap_fresh = False
-        if activities and prev_act and prev_snap and activities.get("all") and activities.get("all") == prev_act.get("all"):
+        if activities and prev_act and req_snap_keys.issubset(prev_snap.keys()) and activities.get("all") and activities.get("all") == prev_act.get("all"):
             ts = prev_snap.get("fetched_at")
             if ts:
                 try:
@@ -653,7 +657,7 @@ class SimklClient:
                 "exclusion_imdb": set(prev_snap["exclusion_imdb"]),
                 "exclusion_tmdb": {"movie": set(prev_snap["exclusion_tmdb"]["movie"]), "series": set(prev_snap["exclusion_tmdb"]["series"])},
                 "exclusion_title_keys": {"movie": set(prev_snap["exclusion_title_keys"]["movie"]), "series": set(prev_snap["exclusion_title_keys"]["series"])},
-                "unresolved_exclusions": prev_snap["unresolved_exclusions"],
+                "unresolved_exclusions": list(prev_snap["unresolved_exclusions"]),
                 "plantowatch_imdb": set(prev_snap["plantowatch_imdb"]),
                 "plantowatch_tmdb": {"movie": set(prev_snap["plantowatch_tmdb"]["movie"]), "series": set(prev_snap["plantowatch_tmdb"]["series"])},
                 "kids_memo_loved": list(prev_snap["kids_memo_loved"]),
@@ -919,14 +923,28 @@ class TmdbClient:
         self.max_workers = max(1, min(max_workers, 15))
         self._local = threading.local()
         self._lock = threading.Lock()
-        self.disk_cache: dict[str, Any] = dict(disk_cache or {})
-        self.company_cache: dict[str, int] = dict(company_cache or {})
-        self.keyword_cache: dict[str, int] = dict(keyword_cache or {})
-        self.collection_cache: dict[str, list[dict[str, Any]]] = dict(collection_cache or {})
-        self.find_cache: dict[str, int | None] = dict(find_cache or {})
+        # Sanitize legacy cache schemas from older versions of state/memory.json
+        self.disk_cache: dict[str, Any] = {
+            k: v for k, v in (disk_cache or {}).items() if isinstance(v, dict)
+        }
+        self.company_cache: dict[str, int] = {
+            k: int(v) for k, v in (company_cache or {}).items() if isinstance(v, int)
+        }
+        self.keyword_cache: dict[str, int] = {
+            k: int(v) for k, v in (keyword_cache or {}).items() if isinstance(v, int)
+        }
+        self.collection_cache: dict[str, list[dict[str, Any]]] = {
+            k: v for k, v in (collection_cache or {}).items()
+            if isinstance(v, list) and all(isinstance(p, dict) and "id" in p for p in v)
+        }
+        self.find_cache: dict[str, int | None] = {
+            k: (int(v) if isinstance(v, int) else None)
+            for k, v in (find_cache or {}).items()
+            if v is None or isinstance(v, int)
+        }
         self._imdb_to_tmdb: dict[str, int] = {}
         for rec in self.disk_cache.values():
-            if rec.get("im") and rec.get("id"):
+            if rec.get("tp") and rec.get("im") and rec.get("id"):
                 self._imdb_to_tmdb[f"{rec['tp']}:{rec['im']}"] = int(rec["id"])
         self._cache_hits = 0
         self._cache_misses = 0
@@ -1086,8 +1104,9 @@ class TmdbClient:
     def get_collection_parts(self, collection_id: int) -> list[dict[str, Any]]:
         key = str(collection_id)
         with self._lock:
-            if key in self.collection_cache:
-                return self.collection_cache[key]
+            cached = self.collection_cache.get(key)
+            if isinstance(cached, list) and all(isinstance(p, dict) and "id" in p for p in cached):
+                return cached
         data = self._get(f"/collection/{collection_id}", {"language": "en-US"})
         parts = [
             {"id": int(p["id"]), "release_date": p.get("release_date") or "9999-12-31"}
@@ -1103,8 +1122,15 @@ class TmdbClient:
         missing = [cid for cid in collection_ids if str(cid) not in self.collection_cache]
         if not missing:
             return
+
+        def _safe_fetch(cid: int) -> None:
+            try:
+                self.get_collection_parts(cid)
+            except Exception:
+                pass
+
         with ThreadPoolExecutor(max_workers=self.max_workers) as ex:
-            list(ex.map(self.get_collection_parts, missing))
+            list(ex.map(_safe_fetch, missing))
 
     def _extract_certs_and_digital(self, media_type: Literal["movie", "series"], data: dict[str, Any]) -> tuple[dict[str, list[str]], list[str], bool]:
         today_str = utc_now().strftime("%Y-%m-%d")
@@ -1789,7 +1815,6 @@ def build_kids_pool(
     blocked_gids = {int(g) for g in (kids_cfg.get("blocked_genre_ids") or [27, 53, 80, 10749, 10752, 10763, 10764, 10766, 10767, 10768])}
     without_g = ",".join(str(g) for g in sorted(blocked_gids))
 
-    # Animations ARE allowed, but NEVER queried standalone without Family(10751) or Kids(10762)
     req_gids = {int(g) for g in (kids_cfg.get("required_any_genre_ids_movie" if media_type == "movie" else "required_any_genre_ids_series") or ([10751] if media_type == "movie" else [10762, 10751]))}
     gen_genres = ["10751", "10751,16"] if media_type == "movie" else ["10762", "10751", "10762,16", "10751,16"]
 
@@ -1952,21 +1977,24 @@ def reconcile_feedback(memory: dict[str, Any], library: dict[str, Any], stale_af
     status_by_imdb = {item["imdb_id"]: item for mtype in ("movie", "series") for item in library["items"][mtype] if item.get("imdb_id")}
 
     cooldown: dict[str, str] = {}
-    for imdb_id, exp_str in (memory.get("cooldown") or {}).items():
+    raw_cd = memory.get("cooldown") if isinstance(memory.get("cooldown"), dict) else {}
+    for imdb_id, exp_str in raw_cd.items():
         try:
-            if dt.datetime.fromisoformat(exp_str.replace("Z", "+00:00")) > now:
-                cooldown[imdb_id] = exp_str
+            if dt.datetime.fromisoformat(str(exp_str).replace("Z", "+00:00")) > now:
+                cooldown[imdb_id] = str(exp_str)
         except ValueError:
             continue
 
-    hits = list((memory.get("feedback_log") or {}).get("hits") or [])
-    misses = list((memory.get("feedback_log") or {}).get("misses") or [])
-    hit_ids, miss_ids = {h["imdb_id"] for h in hits}, {m["imdb_id"] for m in misses}
-    shown_history = dict(memory.get("shown_history") or {})
+    fb_log = memory.get("feedback_log") if isinstance(memory.get("feedback_log"), dict) else {}
+    hits = list(fb_log.get("hits") or [])
+    misses = list(fb_log.get("misses") or [])
+    hit_ids, miss_ids = {h["imdb_id"] for h in hits if isinstance(h, dict) and "imdb_id" in h}, {m["imdb_id"] for m in misses if isinstance(m, dict) and "imdb_id" in m}
+    raw_sh = memory.get("shown_history") if isinstance(memory.get("shown_history"), dict) else {}
+    shown_history = dict(raw_sh)
     to_remove: list[str] = []
 
     for imdb_id, rec in shown_history.items():
-        if "kids" in (rec.get("catalog") or ""):
+        if not isinstance(rec, dict) or "kids" in (rec.get("catalog") or ""):
             to_remove.append(imdb_id)
             continue
 
@@ -1990,7 +2018,7 @@ def reconcile_feedback(memory: dict[str, Any], library: dict[str, Any], stale_af
 
         if rec.get("first_seen"):
             try:
-                if (now - dt.datetime.fromisoformat(rec["first_seen"].replace("Z", "+00:00"))).days >= stale_after_days:
+                if (now - dt.datetime.fromisoformat(str(rec["first_seen"]).replace("Z", "+00:00"))).days >= stale_after_days:
                     cooldown[imdb_id] = (now + dt.timedelta(days=cooldown_days)).strftime("%Y-%m-%dT%H:%M:%SZ")
                     to_remove.append(imdb_id)
             except ValueError:
@@ -2190,8 +2218,13 @@ def is_unwatched_sequel(det: dict[str, Any], tmdb: TmdbClient, exclusion_tmdb_mo
     cid = det.get("collection_id")
     if det["type"] != "movie" or not cid:
         return False
-    parts = tmdb.get_collection_parts(cid)
-    if len(parts) < 2 or det["tmdb_id"] == parts[0]["id"]:
+    try:
+        parts = tmdb.get_collection_parts(cid)
+    except Exception:
+        return False
+    if not isinstance(parts, list) or len(parts) < 2 or not isinstance(parts[0], dict) or "id" not in parts[0]:
+        return False
+    if det["tmdb_id"] == parts[0]["id"]:
         return False
     return parts[0]["id"] not in exclusion_tmdb_movies
 
