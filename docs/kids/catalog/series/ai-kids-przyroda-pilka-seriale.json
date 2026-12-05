@@ -5,7 +5,7 @@
       "type": "series",
       "name": "Nasza planeta",
       "posterShape": "poster",
-      "description": "✨ AI Pick: Spektakularny serial przyrodniczy BBC z narracją Davida Attenborough, idealny dla małych odkrywców.\n\n[Zakończony · 2 sez.] · 🔊 Lektor / Audio PL prawdopodobne · 📺 Netflix\n\nPoznaj piękno świata przyrody i dowiedz się, jak zmiany klimatyczne wpływają na życie na Ziemi. Oto spektakularny i ambitny serial dokumentalny.",
+      "description": "✨ AI Pick: Absolutny majstersztyk przyrodniczy, który zachwyca każdego młodego odkrywcę.\n\n[Zakończony · 2 sez.] · 🔊 Lektor / Audio PL prawdopodobne · 📺 Netflix\n\nPoznaj piękno świata przyrody i dowiedz się, jak zmiany klimatyczne wpływają na życie na Ziemi. Oto spektakularny i ambitny serial dokumentalny.",
       "poster": "https://image.tmdb.org/t/p/w500/2Lto0LxkiZm2RI3lN6NiWmcTUzM.jpg",
       "background": "https://image.tmdb.org/t/p/w1280/p8EUX6MPSNLxVwqO3fCYTi896Ro.jpg",
       "releaseInfo": "2019",
@@ -20,7 +20,7 @@
       "type": "series",
       "name": "Pogromcy mitów",
       "posterShape": "poster",
-      "description": "✨ AI Pick: Kultowy program naukowy, który w zabawny sposób sprawdza popularne mity i prawa fizyki.\n\n[Zakończony · 16 sez.] · 🔊 Lektor / Audio PL prawdopodobne · 📺 Player\n\nZapraszamy na serię spotkań z pogromcami mitów, którzy z niestrudzoną energią będą poszukiwać prawdy w niesamowitych opowieściach i legendach. Jamie Hyneman i Adam Savage, razem ze swoimi współpracownikami: Kari Byron, Grantem Imaharą i Tor",
+      "description": "[Zakończony · 16 sez.] · 🔊 Lektor / Audio PL prawdopodobne · 📺 Player\n\nZapraszamy na serię spotkań z pogromcami mitów, którzy z niestrudzoną energią będą poszukiwać prawdy w niesamowitych opowieściach i legendach. Jamie Hyneman i Adam Savage, razem ze swoimi współpracownikami: Kari Byron, Grantem Imaharą i Tor",
       "poster": "https://image.tmdb.org/t/p/w500/lvRnMu00NLGiTPijGZg9CRF3nuY.jpg",
       "background": "https://image.tmdb.org/t/p/w1280/hjtCNgiDAChuDNtXdy8aSGvAg7.jpg",
       "releaseInfo": "2003",
@@ -30,11 +30,25 @@
       ]
     },
     {
+      "id": "tt10324164",
+      "type": "series",
+      "name": "Prehistoryczna planeta",
+      "posterShape": "poster",
+      "description": "[W trakcie · 3 sez.] · 🔊 Lektor / Audio PL prawdopodobne · 📺 Apple TV, Apple TV Amazon Channel\n\nTen niezwykły serial dokumentalny Jona Favreau i producentów „Zielonej planety” pozwala w nowatorski sposób podziwiać cuda natury. Przenieś się 66 milionów lat wstecz, gdy dostojne dinozaury i inne niesamowite stworzenia chodziły, pływały i",
+      "poster": "https://image.tmdb.org/t/p/w500/frFwoMpUp0Y5Wmg3QQ2Kk45SRVI.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/6EmuYBkQnCcf5dB9iuz0SmjEt5s.jpg",
+      "releaseInfo": "2022",
+      "imdbRating": "8.4",
+      "genres": [
+        "Dokumentalny"
+      ]
+    },
+    {
       "id": "tt13624052",
       "type": "series",
       "name": "Niepokonani",
       "posterShape": "poster",
-      "description": "✨ AI Pick: Ciepła i wciągająca animacja o sporcie, grupie dzieciaków i emocjonującym finale.\n\n[Miniserial · 8 odc.] · 🎙️ Dubbing PL prawdopodobny · 📺 Disney Plus, Player\n\nFinałowy mecz wprowadza spore zamieszanie w życiu ośmiorga bohaterów.",
+      "description": "✨ AI Pick: Wciągająca opowieść o sporcie i emocjach towarzyszących finałowemu meczowi.\n\n[Miniserial · 8 odc.] · 🎙️ Dubbing PL prawdopodobny · 📺 Disney Plus, Player\n\nFinałowy mecz wprowadza spore zamieszanie w życiu ośmiorga bohaterów.",
       "poster": "https://image.tmdb.org/t/p/w500/wQK7H0q41U7CmHyJlOsgtIm1x54.jpg",
       "background": "https://image.tmdb.org/t/p/w1280/l3RyxkgMEm6E4D1uZDwQfi0P9TK.jpg",
       "releaseInfo": "2025",
@@ -47,15 +61,29 @@
       ]
     },
     {
-      "id": "tt10324164",
+      "id": "tt28550655",
       "type": "series",
-      "name": "Prehistoryczna planeta",
+      "name": "Bertie Gregory: Dzika przyroda z bliska",
       "posterShape": "poster",
-      "description": "✨ AI Pick: Niezwykły serial o dinozaurach stworzony z użyciem najnowszych technologii.\n\n[W trakcie · 3 sez.] · 🔊 Lektor / Audio PL prawdopodobne · 📺 Apple TV, Apple TV Amazon Channel\n\nTen niezwykły serial dokumentalny Jona Favreau i producentów „Zielonej planety” pozwala w nowatorski sposób podziwiać cuda natury. Przenieś się 66 milionów lat wstecz, gdy dostojne dinozaury i inne niesamowite stworzenia chodziły, pływały i",
-      "poster": "https://image.tmdb.org/t/p/w500/frFwoMpUp0Y5Wmg3QQ2Kk45SRVI.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/6EmuYBkQnCcf5dB9iuz0SmjEt5s.jpg",
-      "releaseInfo": "2022",
-      "imdbRating": "8.4",
+      "description": "✨ AI Pick: Bliskie i niesamowite spotkania z dzikimi zwierzętami w ich naturalnym środowisku.\n\n[Miniserial · 6 odc.] · 🔊 Lektor / Audio PL prawdopodobne · 📺 Disney Plus\n\nBertie Gregory podróżuje po świecie, aby przedstawić życie zwierząt jak nigdy dotąd.",
+      "poster": "https://image.tmdb.org/t/p/w500/4xbGqi1r8zlQGZe1mZu7dVbCShj.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/tra0QBeAH7wsQMHDsMTOgSHIttc.jpg",
+      "releaseInfo": "2023",
+      "imdbRating": "8.6",
+      "genres": [
+        "Dokumentalny"
+      ]
+    },
+    {
+      "id": "tt10394800",
+      "type": "series",
+      "name": "Planety",
+      "posterShape": "poster",
+      "description": "✨ AI Pick: Niewiarygodna podróż po całym Układzie Słonecznym dla fanów kosmicznych odkryć.\n\n[Miniserial · 5 odc.] · 🔊 Lektor / Audio PL prawdopodobne · 📺 CDA Premium, BBC Player Amazon Channel\n\nTwórcy serii zabierają widzów w zapierającą dech w piersiach podróż po Układzie Słonecznym, ukazując za pomocą niesamowitych efektów wizualnych, jak narodziły się i ewoluowały poszczególne planety. Każdy z odcinków poświęcony jest konkretne",
+      "poster": "https://image.tmdb.org/t/p/w500/oA0MnA2KMbWIWM03Jis0t8oCdW0.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/cZsMCIlXegPjUwZbkDubRhP6Bfc.jpg",
+      "releaseInfo": "2019",
+      "imdbRating": "9.0",
       "genres": [
         "Dokumentalny"
       ]
@@ -76,43 +104,15 @@
       ]
     },
     {
-      "id": "tt10394800",
-      "type": "series",
-      "name": "Planety",
-      "posterShape": "poster",
-      "description": "[Miniserial · 5 odc.] · 🔊 Lektor / Audio PL prawdopodobne · 📺 CDA Premium, BBC Player Amazon Channel\n\nTwórcy serii zabierają widzów w zapierającą dech w piersiach podróż po Układzie Słonecznym, ukazując za pomocą niesamowitych efektów wizualnych, jak narodziły się i ewoluowały poszczególne planety. Każdy z odcinków poświęcony jest konkretne",
-      "poster": "https://image.tmdb.org/t/p/w500/oA0MnA2KMbWIWM03Jis0t8oCdW0.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/cZsMCIlXegPjUwZbkDubRhP6Bfc.jpg",
-      "releaseInfo": "2019",
-      "imdbRating": "9.0",
-      "genres": [
-        "Dokumentalny"
-      ]
-    },
-    {
       "id": "tt23181388",
       "type": "series",
       "name": "Życie na planecie Ziemia",
       "posterShape": "poster",
-      "description": "[Miniserial · 8 odc.] · 🔊 Lektor / Audio PL prawdopodobne · 📺 Netflix\n\nPrzełomowy przyrodniczy serial dokumentalny prezentujący trwającą na Ziemi od miliardów lat walkę o miejsce do życia, adaptację do otoczenia i przetrwanie.",
+      "description": "✨ AI Pick: Epicka i wciągająca opowieść o wielkiej walce o przetrwanie na naszej planecie.\n\n[Miniserial · 8 odc.] · 🔊 Lektor / Audio PL prawdopodobne · 📺 Netflix\n\nPrzełomowy przyrodniczy serial dokumentalny prezentujący trwającą na Ziemi od miliardów lat walkę o miejsce do życia, adaptację do otoczenia i przetrwanie.",
       "poster": "https://image.tmdb.org/t/p/w500/xli64UUAmxX1ZAQGvBjEDrcBc3k.jpg",
       "background": "https://image.tmdb.org/t/p/w1280/gJZ20Zn9UmZA4NZHd9JQMJ6spPP.jpg",
       "releaseInfo": "2023",
       "imdbRating": "8.1",
-      "genres": [
-        "Dokumentalny"
-      ]
-    },
-    {
-      "id": "tt28550655",
-      "type": "series",
-      "name": "Bertie Gregory: Dzika przyroda z bliska",
-      "posterShape": "poster",
-      "description": "[Miniserial · 6 odc.] · 🔊 Lektor / Audio PL prawdopodobne · 📺 Disney Plus\n\nBertie Gregory podróżuje po świecie, aby przedstawić życie zwierząt jak nigdy dotąd.",
-      "poster": "https://image.tmdb.org/t/p/w500/4xbGqi1r8zlQGZe1mZu7dVbCShj.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/tra0QBeAH7wsQMHDsMTOgSHIttc.jpg",
-      "releaseInfo": "2023",
-      "imdbRating": "8.6",
       "genres": [
         "Dokumentalny"
       ]
@@ -136,7 +136,7 @@
       "type": "series",
       "name": "Planeta Ziemia I",
       "posterShape": "poster",
-      "description": "✨ AI Pick: Absolutny klasyk dokumentu przyrodniczego, który zachwyca rozmachem i pięknem.\n\n[Miniserial · 11 odc.] · 📝 Możliwe tylko napisy PL\n\nNiesamowity serial wykorzystujący wyjątkowe, opracowane specjalnie na jego potrzeby, techniki filmowania. „Planeta Ziemia” zabiera nas w miejsca, jakich nigdy dotąd nie odwiedzaliśmy, w świat widoków i dźwięków, jakich prawdopodobnie nigdy",
+      "description": "[Miniserial · 11 odc.] · 📝 Możliwe tylko napisy PL\n\nNiesamowity serial wykorzystujący wyjątkowe, opracowane specjalnie na jego potrzeby, techniki filmowania. „Planeta Ziemia” zabiera nas w miejsca, jakich nigdy dotąd nie odwiedzaliśmy, w świat widoków i dźwięków, jakich prawdopodobnie nigdy",
       "poster": "https://image.tmdb.org/t/p/w500/9nPF9frkllsotbdx7lQtlk9lylP.jpg",
       "background": "https://image.tmdb.org/t/p/w1280/rsQDFOcMvmX93MNot0bwLaRi9hK.jpg",
       "releaseInfo": "2006",
@@ -175,22 +175,6 @@
       ]
     },
     {
-      "id": "tt7697062",
-      "type": "series",
-      "name": "Glitch Tech",
-      "posterShape": "poster",
-      "description": "[Anulowany · 2 sez.] · 🎙️ Dubbing PL prawdopodobny · 📺 Netflix\n\nPara nastolatków pracuje w sklepie z grami wideo, który służy za przykrywkę dla ich prawdziwego zajęcia: łapania potworów z gier, które wkradły się do naszego świata.",
-      "poster": "https://image.tmdb.org/t/p/w500/ptaLIPlXnWcGtOaY7YwmPBUWABN.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/rnv1s6xdivTspAoACuIpCYWEwql.jpg",
-      "releaseInfo": "2020",
-      "imdbRating": "7.6",
-      "genres": [
-        "Animacja",
-        "Sci-Fi & Fantasy",
-        "Kids"
-      ]
-    },
-    {
       "id": "tt12824750",
       "type": "series",
       "name": "Tajemniczy świat waleni",
@@ -202,6 +186,21 @@
       "imdbRating": "8.4",
       "genres": [
         "Dokumentalny"
+      ]
+    },
+    {
+      "id": "tt10687464",
+      "type": "series",
+      "name": "Emily's Wonder Lab",
+      "posterShape": "poster",
+      "description": "✨ AI Pick: Świetne, proste eksperymenty naukowe do samodzielnego powtórzenia w domu.\n\n[W trakcie · 1 sez.] · 🎙️ Dubbing PL prawdopodobny · 📺 Netflix\n\nScience-loving host Emily Calandrelli makes STEAM fun with activities, demonstrations and at-home experiments that'll make you think — and blow your mind!",
+      "poster": "https://image.tmdb.org/t/p/w500/5iEyWTmcOSqmVVzPOAN02g9CrLI.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/8KKDW7ntknPWYcf3NppmmynCnfC.jpg",
+      "releaseInfo": "2020",
+      "imdbRating": "8.5",
+      "genres": [
+        "Familijny",
+        "Kids"
       ]
     },
     {
@@ -219,50 +218,50 @@
       ]
     },
     {
-      "id": "tt0835010",
+      "id": "tt5580664",
       "type": "series",
-      "name": "Jak to jest zrobione",
+      "name": "Voltron: Legendarny obrońca",
       "posterShape": "poster",
-      "description": "✨ AI Pick: Uwielbiany przez dzieci program pokazujący od podszewki, jak powstają codzienne przedmioty.\n\n[Anulowany · 32 sez.] · 🔊 Lektor / Audio PL prawdopodobne · 📺 Player\n\nCzy zastanawiałeś się kiedyś, jak powstają produkty, których używasz na co dzień? Film „Jak to jest zrobione” przeprowadzi Cię przez proces powstawania produktów codziennego użytku, takich jak sok jabłkowy, deskorolki, silniki, soczewki kon",
-      "poster": "https://image.tmdb.org/t/p/w500/jO3DKZyiEWQsEE6ji7IXwobDnl8.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/yCkgkwI20f4P5HJ0tJf4sjfw07q.jpg",
-      "releaseInfo": "2001",
-      "imdbRating": "7.8",
+      "description": "[Zakończony · 8 sez.] · 🎙️ Dubbing PL prawdopodobny · 📺 SkyShowtime\n\nPięcioro niczego nieświadomych nastolatków trafia z Ziemi wprost w sam środek olbrzymiej międzygalaktycznej wojny. Zostają pilotami pięciu lwów-robotów w bitwie, która ma powstrzymać inwazję zła we wszechświecie, i muszą połączyć siły, aby",
+      "poster": "https://image.tmdb.org/t/p/w500/yWAGNuPuUWJT9gIQmGdZiTGJWzh.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/A7zBjRDFh1TXG3Buhi55mmS1qSr.jpg",
+      "releaseInfo": "2016",
+      "imdbRating": "8.0",
+      "genres": [
+        "Animacja",
+        "Akcja i Przygoda",
+        "Sci-Fi & Fantasy",
+        "Familijny"
+      ]
+    },
+    {
+      "id": "tt5350276",
+      "type": "series",
+      "name": "Tales by Light",
+      "posterShape": "poster",
+      "description": "✨ AI Pick: Połączenie pasji fotografowania z odkrywaniem najdzikszych zakątków świata.\n\n[Zakończony · 3 sez.] · 🔊 Lektor / Audio PL prawdopodobne · 📺 Netflix\n\nBehind every powerful image is a powerful story. Uniting exploration, photography and the natural world, Tales By Light follows photographers from Australia and around the world as they push the limits of their craft.",
+      "poster": "https://image.tmdb.org/t/p/w500/ox7D4DIe5jW1MzMzn43yc3OE6ES.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/jIoLV8aT6E2uglJ8jEd0WKJ3pYr.jpg",
+      "releaseInfo": "2015",
+      "imdbRating": "8.2",
       "genres": [
         "Dokumentalny"
       ]
     },
     {
-      "id": "tt0284738",
+      "id": "tt7697062",
       "type": "series",
-      "name": "Byli sobie podróżnicy",
+      "name": "Glitch Tech",
       "posterShape": "poster",
-      "description": "[Zakończony · 1 sez.] · 🎙️ Dubbing PL prawdopodobny · 📺 CDA Premium, Polsat Box Go\n\nTrudno uwierzyć, ale zaledwie kilka wieków temu nasza Ziemia stanowiła dla swych mieszkańców, nieznaną, niezbadaną i pełną tajemnic przestrzeń... \"Byli sobie podróżnicy\" to pasjonująca opowieść o wielkich odkryciach geograficznych i ludziac",
-      "poster": "https://image.tmdb.org/t/p/w500/3xqGd64b3fmyxaJ8THPtoOjxyfV.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/u7NsbWhqnGCo1ErIXOzcuXXwfFS.jpg",
-      "releaseInfo": "1996",
-      "imdbRating": "7.5",
-      "genres": [
-        "Animacja",
-        "Dokumentalny",
-        "Familijny"
-      ]
-    },
-    {
-      "id": "tt10436228",
-      "type": "series",
-      "name": "Park Jurajski: Obóz Kredowy",
-      "posterShape": "poster",
-      "description": "[Zakończony · 5 sez.] · 🎙️ Dubbing PL prawdopodobny · 📺 Netflix\n\nSzóstka nastolatków spędzających wakacje na obozie na wyspie Isla Nublar walczy o przetrwanie, gdy zamieszkujące ją dinozaury wydostają się na wolność.",
-      "poster": "https://image.tmdb.org/t/p/w500/vCaKTuMoWTtSD5nLIO7I7D7Q5tL.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/4WIglfr4lDFVjCEcXzCeu6cJsOh.jpg",
+      "description": "[Anulowany · 2 sez.] · 🎙️ Dubbing PL prawdopodobny · 📺 Netflix\n\nPara nastolatków pracuje w sklepie z grami wideo, który służy za przykrywkę dla ich prawdziwego zajęcia: łapania potworów z gier, które wkradły się do naszego świata.",
+      "poster": "https://image.tmdb.org/t/p/w500/ptaLIPlXnWcGtOaY7YwmPBUWABN.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/rnv1s6xdivTspAoACuIpCYWEwql.jpg",
       "releaseInfo": "2020",
-      "imdbRating": "7.5",
+      "imdbRating": "7.6",
       "genres": [
         "Animacja",
-        "Kids",
-        "Akcja i Przygoda",
-        "Familijny"
+        "Sci-Fi & Fantasy",
+        "Kids"
       ]
     },
     {
@@ -280,6 +279,49 @@
       ]
     },
     {
+      "id": "tt38848632",
+      "type": "series",
+      "name": "Królestwo zwierząt",
+      "posterShape": "poster",
+      "description": "✨ AI Pick: Drapieżne koty i hieny walczące o przetrwanie w sercu dzikiej Zambii.\n\n[Miniserial · 6 odc.] · 🔊 Lektor / Audio PL prawdopodobne · 📺 CDA Premium, BBC Player Amazon Channel\n\nW sercu Zambii lamparty, hieny, likaony oraz lwy walczą o terytorium i pożywienie. Dokument przedstawia losy ich rodzin na przestrzeni pięciu lat.",
+      "poster": "https://image.tmdb.org/t/p/w500/oxN05le220A7gdLhlom0PW4ZEll.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/8yzl3OCiASqbvimgpdepao43IqX.jpg",
+      "releaseInfo": "2025",
+      "imdbRating": "8.7",
+      "genres": [
+        "Dokumentalny"
+      ]
+    },
+    {
+      "id": "tt33679603",
+      "type": "series",
+      "name": "Solar System",
+      "posterShape": "poster",
+      "description": "[Miniserial · 5 odc.] · 🔊 Lektor / Audio PL prawdopodobne · 📺 Curiosity Stream, CDA Premium\n\nVoyage across the solar system with Professor Brian Cox and explore the new discoveries, natural wonders and strange mysteries on the diverse worlds that orbit the sun.",
+      "poster": "https://image.tmdb.org/t/p/w500/5ufpE2uTV0GKRKlgY70n67G3z3K.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/8QUYNGTVjeasE6FfwLfvn8HyLw0.jpg",
+      "releaseInfo": "2024",
+      "imdbRating": "8.8",
+      "genres": [
+        "Dokumentalny"
+      ]
+    },
+    {
+      "id": "tt10659366",
+      "type": "series",
+      "name": "Snoopy w kosmosie: W poszukiwaniu życia",
+      "posterShape": "poster",
+      "description": "✨ AI Pick: Sympatyczny Snoopy rusza na podbój kosmosu w pełnej przygód animacji.\n\n[Zakończony · 2 sez.] · 🎙️ Dubbing PL prawdopodobny · 📺 Apple TV, Apple TV Amazon Channel\n\nDołącz do Snoopy'ego w podboju nowych terenów – tym razem będzie to kosmos! Snoopy wybiera się w pełną przygód, międzygwiezdną podróż pełną eksploracji i odkryć, a towarzyszyć mu będą Charlie Brown, Woodstock i reszta fistaszkowej ekipy.",
+      "poster": "https://image.tmdb.org/t/p/w500/pBg7Tqp4KAwTuefoHyXc0UzU0yO.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/rKAMgHfUpT7Xc5jFMOuG9G6jumG.jpg",
+      "releaseInfo": "2019",
+      "imdbRating": "7.5",
+      "genres": [
+        "Animacja",
+        "Kids"
+      ]
+    },
+    {
       "id": "tt32493765",
       "type": "series",
       "name": "Czego nie wiemy o dinozaurach",
@@ -294,54 +336,11 @@
       ]
     },
     {
-      "id": "tt33679603",
-      "type": "series",
-      "name": "Solar System",
-      "posterShape": "poster",
-      "description": "✨ AI Pick: Fascynująca podróż po Układzie Słonecznym z prof. Brianem Coxem, pełna nowych odkryć i cudów.\n\n[Miniserial · 5 odc.] · 🔊 Lektor / Audio PL prawdopodobne · 📺 Curiosity Stream, CDA Premium\n\nVoyage across the solar system with Professor Brian Cox and explore the new discoveries, natural wonders and strange mysteries on the diverse worlds that orbit the sun.",
-      "poster": "https://image.tmdb.org/t/p/w500/5ufpE2uTV0GKRKlgY70n67G3z3K.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/8QUYNGTVjeasE6FfwLfvn8HyLw0.jpg",
-      "releaseInfo": "2024",
-      "imdbRating": "8.8",
-      "genres": [
-        "Dokumentalny"
-      ]
-    },
-    {
-      "id": "tt5350276",
-      "type": "series",
-      "name": "Tales by Light",
-      "posterShape": "poster",
-      "description": "[Zakończony · 3 sez.] · 🔊 Lektor / Audio PL prawdopodobne · 📺 Netflix\n\nBehind every powerful image is a powerful story. Uniting exploration, photography and the natural world, Tales By Light follows photographers from Australia and around the world as they push the limits of their craft.",
-      "poster": "https://image.tmdb.org/t/p/w500/ox7D4DIe5jW1MzMzn43yc3OE6ES.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/jIoLV8aT6E2uglJ8jEd0WKJ3pYr.jpg",
-      "releaseInfo": "2015",
-      "imdbRating": "8.2",
-      "genres": [
-        "Dokumentalny"
-      ]
-    },
-    {
-      "id": "tt10659366",
-      "type": "series",
-      "name": "Snoopy w kosmosie: W poszukiwaniu życia",
-      "posterShape": "poster",
-      "description": "[Zakończony · 2 sez.] · 🎙️ Dubbing PL prawdopodobny · 📺 Apple TV, Apple TV Amazon Channel\n\nDołącz do Snoopy'ego w podboju nowych terenów – tym razem będzie to kosmos! Snoopy wybiera się w pełną przygód, międzygwiezdną podróż pełną eksploracji i odkryć, a towarzyszyć mu będą Charlie Brown, Woodstock i reszta fistaszkowej ekipy.",
-      "poster": "https://image.tmdb.org/t/p/w500/pBg7Tqp4KAwTuefoHyXc0UzU0yO.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/rKAMgHfUpT7Xc5jFMOuG9G6jumG.jpg",
-      "releaseInfo": "2019",
-      "imdbRating": "7.5",
-      "genres": [
-        "Animacja",
-        "Kids"
-      ]
-    },
-    {
       "id": "tt23181400",
       "type": "series",
       "name": "Nasze oceany",
       "posterShape": "poster",
-      "description": "[Miniserial · 5 odc.] · 🔊 Lektor / Audio PL prawdopodobne · 📺 Netflix\n\nOdkryj świat skrywający się pod powierzchnią wody. Ten widowiskowy przyrodniczy serial dokumentalny odsłania tajemnice pięciu ziemskich oceanów.",
+      "description": "✨ AI Pick: Widowiskowa podróż w głąb nieznanych tajemnic oceanów i mórz.\n\n[Miniserial · 5 odc.] · 🔊 Lektor / Audio PL prawdopodobne · 📺 Netflix\n\nOdkryj świat skrywający się pod powierzchnią wody. Ten widowiskowy przyrodniczy serial dokumentalny odsłania tajemnice pięciu ziemskich oceanów.",
       "poster": "https://image.tmdb.org/t/p/w500/5S1xVcfCXPzBeAluiTWKGqwMmRz.jpg",
       "background": "https://image.tmdb.org/t/p/w1280/79uppyAh8ZvQrm5DSdRsi9gQj9V.jpg",
       "releaseInfo": "2024",
@@ -365,17 +364,50 @@
       ]
     },
     {
-      "id": "tt0175394",
+      "id": "tt0284738",
       "type": "series",
-      "name": "The Life of Birds",
+      "name": "Byli sobie podróżnicy",
       "posterShape": "poster",
-      "description": "[Miniserial · 10 odc.]\n\nIn the documentary series produced by the BBC, The Life of Birds, Sir David Attenborough unveils a new investigation into the behaviour of birds, perfectly adapted animals that conquer the air. This ten-part series reveals the secret of the",
-      "poster": "https://image.tmdb.org/t/p/w500/vZ8jprJrmd9c4RZl1AjHzGraZaB.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/tojqnnZHVW5uMT4cZzjINUMysEL.jpg",
-      "releaseInfo": "1998",
-      "imdbRating": "8.9",
+      "description": "✨ AI Pick: Edukacyjna klasyka o wielkich podróżnikach, która uczy historii i geografii.\n\n[Zakończony · 1 sez.] · 🎙️ Dubbing PL prawdopodobny · 📺 CDA Premium, Polsat Box Go\n\nTrudno uwierzyć, ale zaledwie kilka wieków temu nasza Ziemia stanowiła dla swych mieszkańców, nieznaną, niezbadaną i pełną tajemnic przestrzeń... \"Byli sobie podróżnicy\" to pasjonująca opowieść o wielkich odkryciach geograficznych i ludziac",
+      "poster": "https://image.tmdb.org/t/p/w500/3xqGd64b3fmyxaJ8THPtoOjxyfV.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/u7NsbWhqnGCo1ErIXOzcuXXwfFS.jpg",
+      "releaseInfo": "1996",
+      "imdbRating": "7.5",
+      "genres": [
+        "Animacja",
+        "Dokumentalny",
+        "Familijny"
+      ]
+    },
+    {
+      "id": "tt26351133",
+      "type": "series",
+      "name": "Sekretne życie pszczół",
+      "posterShape": "poster",
+      "description": "✨ AI Pick: Bertie Gregory zabiera widzów w fascynujący świat niezwykle ważnych dla Ziemi pszczół.\n\n[Miniserial · 2 odc.] · 🔊 Lektor / Audio PL prawdopodobne · 📺 Disney Plus\n\nOdkrywca National Geographic, Bertie Gregory, bada niezwykłe życie pszczół, które należą do najważniejszych zwierząt na Ziemi. Przez trzy lata specjalne kamery pozwalały zajrzeć do wnętrza jednego ula i poznać jego ukryty świat. Ponad 20 00",
+      "poster": "https://image.tmdb.org/t/p/w500/k2snA5sP2zXtrwKcN0s7gBNeTbl.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/5jybpfzbMbBu1QTPkWKYHkwrJhY.jpg",
+      "releaseInfo": "2026",
+      "imdbRating": "8.6",
       "genres": [
         "Dokumentalny"
+      ]
+    },
+    {
+      "id": "tt10436228",
+      "type": "series",
+      "name": "Park Jurajski: Obóz Kredowy",
+      "posterShape": "poster",
+      "description": "[Zakończony · 5 sez.] · 🎙️ Dubbing PL prawdopodobny · 📺 Netflix\n\nSzóstka nastolatków spędzających wakacje na obozie na wyspie Isla Nublar walczy o przetrwanie, gdy zamieszkujące ją dinozaury wydostają się na wolność.",
+      "poster": "https://image.tmdb.org/t/p/w500/vCaKTuMoWTtSD5nLIO7I7D7Q5tL.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/4WIglfr4lDFVjCEcXzCeu6cJsOh.jpg",
+      "releaseInfo": "2020",
+      "imdbRating": "7.5",
+      "genres": [
+        "Animacja",
+        "Kids",
+        "Akcja i Przygoda",
+        "Familijny"
       ]
     },
     {
@@ -407,15 +439,29 @@
       ]
     },
     {
-      "id": "tt26351133",
+      "id": "tt32869282",
       "type": "series",
-      "name": "Sekretne życie pszczół",
+      "name": "Asia",
       "posterShape": "poster",
-      "description": "[Miniserial · 2 odc.] · 🔊 Lektor / Audio PL prawdopodobne · 📺 Disney Plus\n\nOdkrywca National Geographic, Bertie Gregory, bada niezwykłe życie pszczół, które należą do najważniejszych zwierząt na Ziemi. Przez trzy lata specjalne kamery pozwalały zajrzeć do wnętrza jednego ula i poznać jego ukryty świat. Ponad 20 00",
-      "poster": "https://image.tmdb.org/t/p/w500/k2snA5sP2zXtrwKcN0s7gBNeTbl.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/5jybpfzbMbBu1QTPkWKYHkwrJhY.jpg",
+      "description": "[Miniserial · 7 odc.]\n\nFrom the vast Gobi Desert to the jungles of Borneo, and from the polar wilderness of Siberia to the coral seas of the Indian Ocean, showcasing the breath-taking variety of Asia's wildest places.",
+      "poster": "https://image.tmdb.org/t/p/w500/fptzChafa6fRXWiXTliyhFFi7y8.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/5N7LKCbo6nyo6imeqCyNeVuZQgN.jpg",
+      "releaseInfo": "2024",
+      "imdbRating": "8.7",
+      "genres": [
+        "Dokumentalny"
+      ]
+    },
+    {
+      "id": "tt41266262",
+      "type": "series",
+      "name": "Sekretne życie ogrodu",
+      "posterShape": "poster",
+      "description": "[Miniserial · 5 odc.] · 🔊 Lektor / Audio PL prawdopodobne · 📺 BBC Player Amazon Channel\n\nW Krainie Jezior Chris i Liz prowadzą wiejski ogród, który staje się przystanią dla wielu dzikich zwierząt. Wśród roślin i rabat mieszkają m.in. myszy, krety i traszki, a w powietrzu latają jaskółki.",
+      "poster": "https://image.tmdb.org/t/p/w500/lubP63j91vlNLuEPrl0EnUCN7wj.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/vtlfRVBoBuWqLAhQnMksm4aW4vN.jpg",
       "releaseInfo": "2026",
-      "imdbRating": "8.6",
+      "imdbRating": "8.4",
       "genres": [
         "Dokumentalny"
       ]
@@ -438,52 +484,6 @@
       ]
     },
     {
-      "id": "tt27739990",
-      "type": "series",
-      "name": "The Americas",
-      "posterShape": "poster",
-      "description": "[W trakcie · 1 sez.]\n\nA showcase of the wonders, secrets and fragilities of the Americas, narrated by Tom Hanks.",
-      "poster": "https://image.tmdb.org/t/p/w500/r1cGlSbdDBRFWvS4Q33b4XLC5XN.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/8a7OtM7LUovKIzb0Mj2wsFFIibs.jpg",
-      "releaseInfo": "2025",
-      "imdbRating": "8.4",
-      "genres": [
-        "Dokumentalny"
-      ]
-    },
-    {
-      "id": "tt29899148",
-      "type": "series",
-      "name": "Park Jurajski: Teoria chaosu",
-      "posterShape": "poster",
-      "description": "[Zakończony · 4 sez.] · 🎙️ Dubbing PL prawdopodobny · 📺 Netflix\n\nEkipa z Obozu Kredowego próbuje rozwiązać trudną zagadkę po odkryciu globalnego spisku, który zagraża dinozaurom — oraz im samym.",
-      "poster": "https://image.tmdb.org/t/p/w500/cAMrd9FUHOTuUPwgNu1naIAMLht.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/qjPC0KYEhdWAIPmCtAkg0j1iJXC.jpg",
-      "releaseInfo": "2024",
-      "imdbRating": "7.6",
-      "genres": [
-        "Animacja",
-        "Akcja i Przygoda",
-        "Sci-Fi & Fantasy",
-        "Kids",
-        "Familijny"
-      ]
-    },
-    {
-      "id": "tt27205918",
-      "type": "series",
-      "name": "Imperium szympansów",
-      "posterShape": "poster",
-      "description": "[Miniserial · 4 odc.] · 🔊 Lektor / Audio PL prawdopodobne · 📺 Netflix\n\nŻycie prężnej społeczności szympansów zamieszkujących las w Ugandzie toczy się w rytm złożonych układów społecznych, relacji rodzinnych i gwałtownych sporów o terytorium.",
-      "poster": "https://image.tmdb.org/t/p/w500/fBs6Z1QOmZSOnm1PzMjE571tQBs.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/zghH6YyQT8Fglu7ilYy1a9A5gko.jpg",
-      "releaseInfo": "2023",
-      "imdbRating": "8.2",
-      "genres": [
-        "Dokumentalny"
-      ]
-    },
-    {
       "id": "tt13276218",
       "type": "series",
       "name": "Dźwięki Ziemi",
@@ -498,15 +498,15 @@
       ]
     },
     {
-      "id": "tt32869282",
+      "id": "tt0175394",
       "type": "series",
-      "name": "Asia",
+      "name": "The Life of Birds",
       "posterShape": "poster",
-      "description": "[Miniserial · 7 odc.]\n\nFrom the vast Gobi Desert to the jungles of Borneo, and from the polar wilderness of Siberia to the coral seas of the Indian Ocean, showcasing the breath-taking variety of Asia's wildest places.",
-      "poster": "https://image.tmdb.org/t/p/w500/fptzChafa6fRXWiXTliyhFFi7y8.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/5N7LKCbo6nyo6imeqCyNeVuZQgN.jpg",
-      "releaseInfo": "2024",
-      "imdbRating": "8.7",
+      "description": "[Miniserial · 10 odc.]\n\nIn the documentary series produced by the BBC, The Life of Birds, Sir David Attenborough unveils a new investigation into the behaviour of birds, perfectly adapted animals that conquer the air. This ten-part series reveals the secret of the",
+      "poster": "https://image.tmdb.org/t/p/w500/vZ8jprJrmd9c4RZl1AjHzGraZaB.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/tojqnnZHVW5uMT4cZzjINUMysEL.jpg",
+      "releaseInfo": "1998",
+      "imdbRating": "8.9",
       "genres": [
         "Dokumentalny"
       ]
@@ -526,17 +526,49 @@
       ]
     },
     {
-      "id": "tt8390274",
+      "id": "tt27205918",
       "type": "series",
-      "name": "Hostile Planet",
+      "name": "Imperium szympansów",
       "posterShape": "poster",
-      "description": "[Miniserial · 6 odc.] · 🔊 Lektor / Audio PL prawdopodobne · 📺 Disney Plus\n\nThis six part documentary draws attention to the most extraordinary — almost supernatural — accounts of animals that have adapted to the cruelest evolutionary curveballs.",
-      "poster": "https://image.tmdb.org/t/p/w500/kCTpidYdyXg9r4KcaWLUQZdsCbo.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/rzBrHnZpHktR7TDTor7nOD5y2hN.jpg",
-      "releaseInfo": "2019",
+      "description": "[Miniserial · 4 odc.] · 🔊 Lektor / Audio PL prawdopodobne · 📺 Netflix\n\nŻycie prężnej społeczności szympansów zamieszkujących las w Ugandzie toczy się w rytm złożonych układów społecznych, relacji rodzinnych i gwałtownych sporów o terytorium.",
+      "poster": "https://image.tmdb.org/t/p/w500/fBs6Z1QOmZSOnm1PzMjE571tQBs.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/zghH6YyQT8Fglu7ilYy1a9A5gko.jpg",
+      "releaseInfo": "2023",
       "imdbRating": "8.2",
       "genres": [
         "Dokumentalny"
+      ]
+    },
+    {
+      "id": "tt40002142",
+      "type": "series",
+      "name": "Blue Planet III",
+      "posterShape": "poster",
+      "description": "[Miniserial · 6 odc.]\n\nThe third series of this nature documentary uses the very latest in underwater filming techniques to reveal brand new and untold stories from magical underwater worlds focusing on five major underwater habitats: the tropical seas, temperate",
+      "poster": "https://image.tmdb.org/t/p/w500/3K7dHJvcGy8RJNh46xZJcLmwfSJ.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/bx0rz8YsuZtNXiv6DDzkA9cPaeY.jpg",
+      "releaseInfo": "2026",
+      "imdbRating": "9.2",
+      "genres": [
+        "Dokumentalny"
+      ]
+    },
+    {
+      "id": "tt29899148",
+      "type": "series",
+      "name": "Park Jurajski: Teoria chaosu",
+      "posterShape": "poster",
+      "description": "✨ AI Pick: Emocjonujące przygody z dinozaurami w tle dla miłośników dawnych gadów.\n\n[Zakończony · 4 sez.] · 🎙️ Dubbing PL prawdopodobny · 📺 Netflix\n\nEkipa z Obozu Kredowego próbuje rozwiązać trudną zagadkę po odkryciu globalnego spisku, który zagraża dinozaurom — oraz im samym.",
+      "poster": "https://image.tmdb.org/t/p/w500/cAMrd9FUHOTuUPwgNu1naIAMLht.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/qjPC0KYEhdWAIPmCtAkg0j1iJXC.jpg",
+      "releaseInfo": "2024",
+      "imdbRating": "7.6",
+      "genres": [
+        "Animacja",
+        "Akcja i Przygoda",
+        "Sci-Fi & Fantasy",
+        "Kids",
+        "Familijny"
       ]
     },
     {
@@ -554,42 +586,14 @@
       ]
     },
     {
-      "id": "tt22180926",
+      "id": "tt27739990",
       "type": "series",
-      "name": "Wilki z wyspy Vancouver",
+      "name": "The Americas",
       "posterShape": "poster",
-      "description": "[Miniserial · 3 odc.] · 🔊 Lektor / Audio PL prawdopodobne · 📺 Netflix\n\nWybierz się na dziką i cudowną wyspę Vancouver, gdzie ocean daje życie przeróżnym stworzeniom — od łowiących ryby bielików po pływające w lodowatej wodzie wilki.",
-      "poster": "https://image.tmdb.org/t/p/w500/czorJe5tld7NUBwZubwxDZksxrL.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/vXfTNHU5oBYjatT5oP7v5nV9M2Y.jpg",
-      "releaseInfo": "2022",
-      "imdbRating": "7.8",
-      "genres": [
-        "Dokumentalny"
-      ]
-    },
-    {
-      "id": "tt38848632",
-      "type": "series",
-      "name": "Królestwo zwierząt",
-      "posterShape": "poster",
-      "description": "[Miniserial · 6 odc.] · 🔊 Lektor / Audio PL prawdopodobne · 📺 CDA Premium, BBC Player Amazon Channel\n\nW sercu Zambii lamparty, hieny, likaony oraz lwy walczą o terytorium i pożywienie. Dokument przedstawia losy ich rodzin na przestrzeni pięciu lat.",
-      "poster": "https://image.tmdb.org/t/p/w500/oxN05le220A7gdLhlom0PW4ZEll.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/8yzl3OCiASqbvimgpdepao43IqX.jpg",
+      "description": "[W trakcie · 1 sez.]\n\nA showcase of the wonders, secrets and fragilities of the Americas, narrated by Tom Hanks.",
+      "poster": "https://image.tmdb.org/t/p/w500/r1cGlSbdDBRFWvS4Q33b4XLC5XN.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/8a7OtM7LUovKIzb0Mj2wsFFIibs.jpg",
       "releaseInfo": "2025",
-      "imdbRating": "8.7",
-      "genres": [
-        "Dokumentalny"
-      ]
-    },
-    {
-      "id": "tt41266262",
-      "type": "series",
-      "name": "Sekretne życie ogrodu",
-      "posterShape": "poster",
-      "description": "[Miniserial · 5 odc.] · 🔊 Lektor / Audio PL prawdopodobne · 📺 BBC Player Amazon Channel\n\nW Krainie Jezior Chris i Liz prowadzą wiejski ogród, który staje się przystanią dla wielu dzikich zwierząt. Wśród roślin i rabat mieszkają m.in. myszy, krety i traszki, a w powietrzu latają jaskółki.",
-      "poster": "https://image.tmdb.org/t/p/w500/lubP63j91vlNLuEPrl0EnUCN7wj.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/vtlfRVBoBuWqLAhQnMksm4aW4vN.jpg",
-      "releaseInfo": "2026",
       "imdbRating": "8.4",
       "genres": [
         "Dokumentalny"
@@ -614,7 +618,7 @@
       "type": "series",
       "name": "Galapagos 3D with David Attenborough",
       "posterShape": "poster",
-      "description": "[Miniserial · 3 odc.]\n\nDavid Attenborough uses pioneering 3D-techniques and technology to explore the unique environments and species of the Galapagos.",
+      "description": "✨ AI Pick: Unikalne gatunki z Galapagos pokazane w nowoczesnej technologii 3D.\n\n[Miniserial · 3 odc.]\n\nDavid Attenborough uses pioneering 3D-techniques and technology to explore the unique environments and species of the Galapagos.",
       "poster": "https://image.tmdb.org/t/p/w500/ixG5kPBfFZ848RtgiTJHSWTUjwP.jpg",
       "background": "https://image.tmdb.org/t/p/w1280/mffkGESHpkYgNpETY2RvMnFNpYB.jpg",
       "releaseInfo": "2013",
@@ -628,7 +632,7 @@
       "type": "series",
       "name": "Ziemia nocą",
       "posterShape": "poster",
-      "description": "[Miniserial · 6 odc.] · 🔊 Lektor / Audio PL prawdopodobne · 📺 Netflix\n\nDzięki zastosowaniu nowej technologii twórcy tego serialu przyrodniczego unoszą zasłonę nocy, odsłaniając ukryte życie natury — od polujących lwów po latające nietoperze.",
+      "description": "✨ AI Pick: Nowoczesna technologia pozwala zajrzeć w tajemnicze życie zwierzątaktywne po zmroku.\n\n[Miniserial · 6 odc.] · 🔊 Lektor / Audio PL prawdopodobne · 📺 Netflix\n\nDzięki zastosowaniu nowej technologii twórcy tego serialu przyrodniczego unoszą zasłonę nocy, odsłaniając ukryte życie natury — od polujących lwów po latające nietoperze.",
       "poster": "https://image.tmdb.org/t/p/w500/dKrX0hF1CqLWlCXnksd7jvrb7tw.jpg",
       "background": "https://image.tmdb.org/t/p/w1280/bIerlT4nsDmjzOAe8k1zfIIWouW.jpg",
       "releaseInfo": "2020",
@@ -647,6 +651,34 @@
       "background": "https://image.tmdb.org/t/p/w1280/zLDuCtG8ADavnWUVs5fjCzWaIIR.jpg",
       "releaseInfo": "2008",
       "imdbRating": "8.4",
+      "genres": [
+        "Dokumentalny"
+      ]
+    },
+    {
+      "id": "tt0835010",
+      "type": "series",
+      "name": "Jak to jest zrobione",
+      "posterShape": "poster",
+      "description": "[Anulowany · 32 sez.] · 🔊 Lektor / Audio PL prawdopodobne · 📺 Player\n\nCzy zastanawiałeś się kiedyś, jak powstają produkty, których używasz na co dzień? Film „Jak to jest zrobione” przeprowadzi Cię przez proces powstawania produktów codziennego użytku, takich jak sok jabłkowy, deskorolki, silniki, soczewki kon",
+      "poster": "https://image.tmdb.org/t/p/w500/jO3DKZyiEWQsEE6ji7IXwobDnl8.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/yCkgkwI20f4P5HJ0tJf4sjfw07q.jpg",
+      "releaseInfo": "2001",
+      "imdbRating": "7.8",
+      "genres": [
+        "Dokumentalny"
+      ]
+    },
+    {
+      "id": "tt30443317",
+      "type": "series",
+      "name": "Tucci in Italy",
+      "posterShape": "poster",
+      "description": "[Zakończony · 2 sez.] · 🔊 Lektor / Audio PL prawdopodobne · 📺 Disney Plus\n\nFollow Stanley Tucci as he returns to Italy for more food-based adventures, seeking out the essence of each region and its people through the food they eat.",
+      "poster": "https://image.tmdb.org/t/p/w500/9tqS5Ojx9b2JNToMidaDxm4WPV4.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/yk2HxQvgIMjGUfxxbpnYnbqgdR3.jpg",
+      "releaseInfo": "2025",
+      "imdbRating": "8.1",
       "genres": [
         "Dokumentalny"
       ]
@@ -679,20 +711,6 @@
       "background": "https://image.tmdb.org/t/p/w1280/hHB80EyHDhkFsvXgRxHQsBI1J8v.jpg",
       "releaseInfo": "2020",
       "imdbRating": "7.8",
-      "genres": [
-        "Dokumentalny"
-      ]
-    },
-    {
-      "id": "tt30443317",
-      "type": "series",
-      "name": "Tucci in Italy",
-      "posterShape": "poster",
-      "description": "[Zakończony · 2 sez.] · 🔊 Lektor / Audio PL prawdopodobne · 📺 Disney Plus\n\nFollow Stanley Tucci as he returns to Italy for more food-based adventures, seeking out the essence of each region and its people through the food they eat.",
-      "poster": "https://image.tmdb.org/t/p/w500/9tqS5Ojx9b2JNToMidaDxm4WPV4.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/yk2HxQvgIMjGUfxxbpnYnbqgdR3.jpg",
-      "releaseInfo": "2025",
-      "imdbRating": "8.1",
       "genres": [
         "Dokumentalny"
       ]
@@ -758,6 +776,20 @@
       ]
     },
     {
+      "id": "tt30644285",
+      "type": "series",
+      "name": "Big Cats 24/7",
+      "posterShape": "poster",
+      "description": "[W trakcie · 2 sez.] · 🔊 Lektor / Audio PL prawdopodobne · 📺 CDA Premium, BBC Player Amazon Channel\n\nFollow the lives of lions, cheetahs and leopards in the Okavango Delta, Botswana, a place described as one of Africa's last wildernesses.",
+      "poster": "https://image.tmdb.org/t/p/w500/hkds6NP0te5WYodROfUNelpAHi3.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/ykQhWImwa6lImrpRjrRHR0t84P6.jpg",
+      "releaseInfo": "2024",
+      "imdbRating": "8.3",
+      "genres": [
+        "Dokumentalny"
+      ]
+    },
+    {
       "id": "tt34688214",
       "type": "series",
       "name": "Pompeje: podróż w czasie z Tomem Hiddlestonem",
@@ -787,15 +819,15 @@
       ]
     },
     {
-      "id": "tt30644285",
+      "id": "tt22180926",
       "type": "series",
-      "name": "Big Cats 24/7",
+      "name": "Wilki z wyspy Vancouver",
       "posterShape": "poster",
-      "description": "[W trakcie · 2 sez.] · 🔊 Lektor / Audio PL prawdopodobne · 📺 CDA Premium, BBC Player Amazon Channel\n\nFollow the lives of lions, cheetahs and leopards in the Okavango Delta, Botswana, a place described as one of Africa's last wildernesses.",
-      "poster": "https://image.tmdb.org/t/p/w500/hkds6NP0te5WYodROfUNelpAHi3.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/ykQhWImwa6lImrpRjrRHR0t84P6.jpg",
-      "releaseInfo": "2024",
-      "imdbRating": "8.3",
+      "description": "[Miniserial · 3 odc.] · 🔊 Lektor / Audio PL prawdopodobne · 📺 Netflix\n\nWybierz się na dziką i cudowną wyspę Vancouver, gdzie ocean daje życie przeróżnym stworzeniom — od łowiących ryby bielików po pływające w lodowatej wodzie wilki.",
+      "poster": "https://image.tmdb.org/t/p/w500/czorJe5tld7NUBwZubwxDZksxrL.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/vXfTNHU5oBYjatT5oP7v5nV9M2Y.jpg",
+      "releaseInfo": "2022",
+      "imdbRating": "7.8",
       "genres": [
         "Dokumentalny"
       ]
@@ -815,19 +847,6 @@
       ]
     },
     {
-      "id": "tt0330958",
-      "type": "series",
-      "name": "Taboo",
-      "posterShape": "poster",
-      "description": "[Zakończony · 10 sez.]\n\nTaboo is a documentary television series that premiered in 2002 on the National Geographic Channel. The program is an educational look into \"taboo\" rituals and traditions practiced in some societies, yet forbidden and illegal in others.\n\nEa",
-      "poster": "https://image.tmdb.org/t/p/w500/uQM4XljBoUVElIPYEint654GktE.jpg",
-      "releaseInfo": "2002",
-      "imdbRating": "7.9",
-      "genres": [
-        "Dokumentalny"
-      ]
-    },
-    {
       "id": "tt45584297",
       "type": "series",
       "name": "Afryka: dom dzikiej przyrody",
@@ -836,7 +855,7 @@
       "poster": "https://image.tmdb.org/t/p/w500/qSAXay3lNgGmzW7C1l7TFZxNKL1.jpg",
       "background": "https://image.tmdb.org/t/p/w1280/17ZgS7G4tVvJsuMfMxkFMHumXog.jpg",
       "releaseInfo": "2026",
-      "imdbRating": "8.1",
+      "imdbRating": "8.2",
       "genres": [
         "Dokumentalny"
       ]
@@ -856,15 +875,15 @@
       ]
     },
     {
-      "id": "tt4706496",
+      "id": "tt8390274",
       "type": "series",
-      "name": "Shark",
+      "name": "Hostile Planet",
       "posterShape": "poster",
-      "description": "[Miniserial · 3 odc.]\n\nA major wildlife series on the sharks of the world with over thirty species filmed, showing how they hunt, intricate social lives, courtship, growing up and the threats they face.",
-      "poster": "https://image.tmdb.org/t/p/w500/gsP6XfyRu0b3RqxN3rt09Yc9S74.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/ifQyrspUy0PYvZujGcHNfdvo7It.jpg",
-      "releaseInfo": "2015",
-      "imdbRating": "8.3",
+      "description": "[Miniserial · 6 odc.] · 🔊 Lektor / Audio PL prawdopodobne · 📺 Disney Plus\n\nThis six part documentary draws attention to the most extraordinary — almost supernatural — accounts of animals that have adapted to the cruelest evolutionary curveballs.",
+      "poster": "https://image.tmdb.org/t/p/w500/kCTpidYdyXg9r4KcaWLUQZdsCbo.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/rzBrHnZpHktR7TDTor7nOD5y2hN.jpg",
+      "releaseInfo": "2019",
+      "imdbRating": "8.2",
       "genres": [
         "Dokumentalny"
       ]
@@ -893,6 +912,20 @@
       "background": "https://image.tmdb.org/t/p/w1280/ri8tlHlor8HnNUbKGySIzfwvLNW.jpg",
       "releaseInfo": "2018",
       "imdbRating": "8.5",
+      "genres": [
+        "Dokumentalny"
+      ]
+    },
+    {
+      "id": "tt4706496",
+      "type": "series",
+      "name": "Shark",
+      "posterShape": "poster",
+      "description": "[Miniserial · 3 odc.]\n\nA major wildlife series on the sharks of the world with over thirty species filmed, showing how they hunt, intricate social lives, courtship, growing up and the threats they face.",
+      "poster": "https://image.tmdb.org/t/p/w500/gsP6XfyRu0b3RqxN3rt09Yc9S74.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/ifQyrspUy0PYvZujGcHNfdvo7It.jpg",
+      "releaseInfo": "2015",
+      "imdbRating": "8.3",
       "genres": [
         "Dokumentalny"
       ]
@@ -985,6 +1018,19 @@
       ]
     },
     {
+      "id": "tt0330958",
+      "type": "series",
+      "name": "Taboo",
+      "posterShape": "poster",
+      "description": "[Zakończony · 10 sez.]\n\nTaboo is a documentary television series that premiered in 2002 on the National Geographic Channel. The program is an educational look into \"taboo\" rituals and traditions practiced in some societies, yet forbidden and illegal in others.\n\nEa",
+      "poster": "https://image.tmdb.org/t/p/w500/uQM4XljBoUVElIPYEint654GktE.jpg",
+      "releaseInfo": "2002",
+      "imdbRating": "7.9",
+      "genres": [
+        "Dokumentalny"
+      ]
+    },
+    {
       "id": "tt4622750",
       "type": "series",
       "name": "The Big Picture with Kal Penn",
@@ -999,20 +1045,6 @@
       ]
     },
     {
-      "id": "tt5581730",
-      "type": "series",
-      "name": "Life in the Air",
-      "posterShape": "poster",
-      "description": "[Miniserial · 3 odc.]\n\nExamining the extraordinary physiology of animals who launch themselves into the air - whether winged or wingless; bearing feathers, fur, or scales; by day or night. Shot both in the field and on controlled sets, the series reveals the minu",
-      "poster": "https://image.tmdb.org/t/p/w500/nJQpkrrPxAITk8cWi4FWln2Fs4z.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/2mzczMeoLPPirhyhM39tC3xjKxM.jpg",
-      "releaseInfo": "2016",
-      "imdbRating": "7.9",
-      "genres": [
-        "Dokumentalny"
-      ]
-    },
-    {
       "id": "tt1015518",
       "type": "series",
       "name": "Ancient Megastructures",
@@ -1022,20 +1054,6 @@
       "background": "https://image.tmdb.org/t/p/w1280/bPf13sBriWnkLN6hr9mqmXD3MRx.jpg",
       "releaseInfo": "2011",
       "imdbRating": "7.3",
-      "genres": [
-        "Dokumentalny"
-      ]
-    },
-    {
-      "id": "tt32564124",
-      "type": "series",
-      "name": "Wędrówki z dinozaurami",
-      "posterShape": "poster",
-      "description": "[Miniserial · 6 odc.] · 🔊 Lektor / Audio PL prawdopodobne · 📺 CDA Premium, BBC Player Amazon Channel\n\nW sześciu odcinkach ujrzymy szereg gatunków dinozaurów na tle dawnej przyrody. Wśród nich znajdą się m.in. spinozaur – największy mięsożerny dinozaur, jaki kiedykolwiek kroczył po Ziemi, skrywająca się w subtropikalnych lasach Ameryki Półno",
-      "poster": "https://image.tmdb.org/t/p/w500/fqlU0VJAP6ykh674NBtHMDRPy4Q.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/fAajTNXueNHK60gC2nGsNW4dBoz.jpg",
-      "releaseInfo": "2025",
-      "imdbRating": "6.0",
       "genres": [
         "Dokumentalny"
       ]
