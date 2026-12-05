@@ -1,8 +1,8 @@
 {
   "id": "community.nuvio.ai.simkl.pl.v10_1.kids",
-  "version": "10.0.0",
+  "version": "10.1.0",
   "name": "AI Dla Dzieci (Chłopcy 9 lat)",
-  "description": "8 osobnych katalogów bez powtórzeń dla 9-letnich chłopców (Dubbing > Lektor > Napisy PL; Przyroda/Eksperymenty/Piłka z animacjami; bez JP/KR/IN/Anime).",
+  "description": "8 katalogów dla 9-letnich chłopców (Animacje + Live-action, PL dubbing/lektor, 11-krajowe certyfikaty; bez JP/KR/IN/Anime).",
   "resources": [
     "catalog"
   ],
@@ -27,32 +27,123 @@
     {
       "type": "movie",
       "id": "ai-kids-top-filmy",
-      "name": "Najlepiej Oceniane Filmy dla Dzieci (9 lat)"
+      "name": "Najlepiej Oceniane Filmy dla Dzieci (9 lat)",
+      "extra": [
+        {
+          "name": "genre",
+          "options": [
+            "Familijny",
+            "Animacja",
+            "Przygodowy",
+            "Komedia",
+            "Fantasy",
+            "Dramat",
+            "Tajemnica",
+            "Sci-Fi"
+          ],
+          "isRequired": false
+        }
+      ]
     },
     {
       "type": "series",
       "id": "ai-kids-top-seriale",
-      "name": "Najlepiej Oceniane Seriale dla Dzieci (9 lat)"
+      "name": "Najlepiej Oceniane Seriale dla Dzieci (9 lat)",
+      "extra": [
+        {
+          "name": "genre",
+          "options": [
+            "Familijny",
+            "Animacja",
+            "Komedia",
+            "Kids",
+            "Sci-Fi & Fantasy",
+            "Akcja i Przygoda"
+          ],
+          "isRequired": false
+        }
+      ]
     },
     {
       "type": "movie",
       "id": "ai-kids-pop-filmy",
-      "name": "Filmy dla Dzieci Popularne teraz w Polsce"
+      "name": "Filmy dla Dzieci Popularne teraz w Polsce",
+      "extra": [
+        {
+          "name": "genre",
+          "options": [
+            "Familijny",
+            "Animacja",
+            "Komedia",
+            "Przygodowy",
+            "Fantasy",
+            "Dramat",
+            "Akcja",
+            "Sci-Fi"
+          ],
+          "isRequired": false
+        }
+      ]
     },
     {
       "type": "series",
       "id": "ai-kids-pop-seriale",
-      "name": "Seriale dla Dzieci Popularne teraz w Polsce"
+      "name": "Seriale dla Dzieci Popularne teraz w Polsce",
+      "extra": [
+        {
+          "name": "genre",
+          "options": [
+            "Animacja",
+            "Komedia",
+            "Kids",
+            "Familijny",
+            "Sci-Fi & Fantasy",
+            "Akcja i Przygoda"
+          ],
+          "isRequired": false
+        }
+      ]
     },
     {
       "type": "movie",
       "id": "ai-kids-przyroda-pilka-filmy",
-      "name": "Przyroda, Eksperymenty i Piłka — Filmy (9 lat)"
+      "name": "Przyroda, Eksperymenty i Piłka — Filmy (9 lat)",
+      "extra": [
+        {
+          "name": "genre",
+          "options": [
+            "Familijny",
+            "Dokumentalny",
+            "Animacja",
+            "Przygodowy",
+            "Komedia",
+            "Sci-Fi",
+            "Fantasy",
+            "Dramat"
+          ],
+          "isRequired": false
+        }
+      ]
     },
     {
       "type": "series",
       "id": "ai-kids-przyroda-pilka-seriale",
-      "name": "Przyroda, Eksperymenty i Piłka — Seriale (9 lat)"
+      "name": "Przyroda, Eksperymenty i Piłka — Seriale (9 lat)",
+      "extra": [
+        {
+          "name": "genre",
+          "options": [
+            "Dokumentalny",
+            "Animacja",
+            "Kids",
+            "Familijny",
+            "Sci-Fi & Fantasy",
+            "Akcja i Przygoda",
+            "Komedia"
+          ],
+          "isRequired": false
+        }
+      ]
     }
   ]
 }

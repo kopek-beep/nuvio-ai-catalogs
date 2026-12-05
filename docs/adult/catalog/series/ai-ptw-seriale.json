@@ -5,7 +5,7 @@
       "type": "series",
       "name": "Detektyw",
       "posterShape": "poster",
-      "description": "✨ AI Pick: Mroczny, genialny thriller psychologiczny z najwyższej półki, pełen gęstej atmosfery i głębi.\n\n📌 Z Twojej listy Do Obejrzenia · [W trakcie · 5 sez.]\n\nSerialowa antologia, w której każda historia przedstawia zawiłe zagadki kryminalne, skorumpowaną władzę oraz psychologiczne problemy stróży prawa.",
+      "description": "✨ AI Pick: Gęsta, mroczna atmosfera, metodyczne śledztwo i psychologiczna wiarygodność na najwyższym poziomie.\n\n📌 Z Twojej listy Do Obejrzenia · [W trakcie · 5 sez.]\n\nSerialowa antologia, w której każda historia przedstawia zawiłe zagadki kryminalne, skorumpowaną władzę oraz psychologiczne problemy stróży prawa.",
       "poster": "https://image.tmdb.org/t/p/w500/gjllCbLghhhMTGapz3eQ7aFFQvI.jpg",
       "background": "https://image.tmdb.org/t/p/w1280/v8YFr8BbU9qsO8PYIulzTeM6Qk.jpg",
       "releaseInfo": "2014",
@@ -20,7 +20,7 @@
       "type": "series",
       "name": "Zaginiony",
       "posterShape": "poster",
-      "description": "✨ AI Pick: Brytyjski serial śledczy o druzgocącym dramacie ludzkim i niezwykle mrocznej, ciężkiej atmosferze.\n\n📌 Z Twojej listy Do Obejrzenia · [Zakończony · 2 sez.]\n\nFabuła opowiada o zdruzgotanym mężczyźnie - Tonym (James Nesbitt), którego syn został porwany przez nieznanych sprawców podczas rodzinnych wakacji we Francji. Główny bohater nie potrafi pogodzić się z faktem, że jego syn może już nie żyć, i",
+      "description": "✨ AI Pick: Brytyjski dramat kryminalny z ciężkim, bezkompromisowym śledztwem i emocjonalną głębią.\n\n📌 Z Twojej listy Do Obejrzenia · [Zakończony · 2 sez.]\n\nFabuła opowiada o zdruzgotanym mężczyźnie - Tonym (James Nesbitt), którego syn został porwany przez nieznanych sprawców podczas rodzinnych wakacji we Francji. Główny bohater nie potrafi pogodzić się z faktem, że jego syn może już nie żyć, i",
       "poster": "https://image.tmdb.org/t/p/w500/yZnR6EccMv4Evcady5M8MSzAmuq.jpg",
       "background": "https://image.tmdb.org/t/p/w1280/6LNiGx7KfdTPrIkkl6MjAXaDHmJ.jpg",
       "releaseInfo": "2014",
@@ -32,27 +32,11 @@
       ]
     },
     {
-      "id": "tt26598805",
-      "type": "series",
-      "name": "Ukryte w ciemności",
-      "posterShape": "poster",
-      "description": "✨ AI Pick: Mroczna opowieść kryminalna z intrygującym rysem psychologicznym i śledczym.\n\n📌 Z Twojej listy Do Obejrzenia · [W trakcie · 1 sez.]\n\nGdy jedna z ofiar seryjnego zabójcy Jurka Waltera niespodziewanie okazuje się żywa, detektyw Jonah Lynn rozpoczyzna wyścig z czasem, by odnaleźć drugą zaginioną osobę. Jego podopieczna Saga Bauer działa tymczasem pod przykrywką, by wyciągną",
-      "poster": "https://image.tmdb.org/t/p/w500/iB5PVhe5T6nDxtN6D6cUTPZXT9M.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/614k6C9doThoMe6GyH0nTnGgLXt.jpg",
-      "releaseInfo": "2026",
-      "imdbRating": "7.4",
-      "genres": [
-        "Kryminał",
-        "Dramat",
-        "Tajemnica"
-      ]
-    },
-    {
       "id": "tt4179452",
       "type": "series",
       "name": "Upadek królestwa",
       "posterShape": "poster",
-      "description": "✨ AI Pick: Surowe i monumentalne kino historyczne z wyrazistym osadzeniem w realiach dawnych epok.\n\n📌 Z Twojej listy Do Obejrzenia · [Zakończony · 5 sez.]\n\nOsierocony i wychowany przez Wikingów Uhtred z Bebbanburga walczy pod wodzą króla Alfreda Wielkiego, próbując odzyskać ziemie swoich przodków oraz zjednoczyć lud Wysp Brytyjskich.",
+      "description": "✨ AI Pick: Monumentalne, historyczne widowisko o surowych realiach i bezwzględnej walce.\n\n📌 Z Twojej listy Do Obejrzenia · [Zakończony · 5 sez.]\n\nOsierocony i wychowany przez Wikingów Uhtred z Bebbanburga walczy pod wodzą króla Alfreda Wielkiego, próbując odzyskać ziemie swoich przodków oraz zjednoczyć lud Wysp Brytyjskich.",
       "poster": "https://image.tmdb.org/t/p/w500/8eJf0hxgIhE6QSxbtuNCekTddy1.jpg",
       "background": "https://image.tmdb.org/t/p/w1280/QbtctI8EzlhsyFDMUMyG3fli8B.jpg",
       "releaseInfo": "2015",
@@ -61,6 +45,22 @@
         "Akcja i Przygoda",
         "Dramat",
         "War & Politics"
+      ]
+    },
+    {
+      "id": "tt26598805",
+      "type": "series",
+      "name": "Ukryte w ciemności",
+      "posterShape": "poster",
+      "description": "✨ AI Pick: Mroczny i gęsty kryminał z zagadką seryjnego zabójcy w policyjnych realiach.\n\n📌 Z Twojej listy Do Obejrzenia · [W trakcie · 1 sez.]\n\nGdy jedna z ofiar seryjnego zabójcy Jurka Waltera niespodziewanie okazuje się żywa, detektyw Jonah Lynn rozpoczyzna wyścig z czasem, by odnaleźć drugą zaginioną osobę. Jego podopieczna Saga Bauer działa tymczasem pod przykrywką, by wyciągną",
+      "poster": "https://image.tmdb.org/t/p/w500/iB5PVhe5T6nDxtN6D6cUTPZXT9M.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/614k6C9doThoMe6GyH0nTnGgLXt.jpg",
+      "releaseInfo": "2026",
+      "imdbRating": "7.4",
+      "genres": [
+        "Kryminał",
+        "Dramat",
+        "Tajemnica"
       ]
     }
   ]

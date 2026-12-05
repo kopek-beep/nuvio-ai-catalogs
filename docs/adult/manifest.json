@@ -1,8 +1,8 @@
 {
   "id": "community.nuvio.ai.simkl.pl.v10_1.adult",
-  "version": "10.0.0",
+  "version": "10.1.0",
   "name": "AI Polecane (SIMKL) — Dorośli",
-  "description": "15 osobnych katalogów bez powtórzeń (Do Obejrzenia, Nowości 6m VOD/HD, Top 5 lat, Popularne w Polsce, Dokumentalne 2 lata; bez JP/KR/IN/Anime).",
+  "description": "Katalogi AI bez powtórzeń (Nowe Sezony, Do Obejrzenia, Nowości 6m VOD/HD, Top 5 lat, Popularne w Polsce, Dokumentalne; bez JP/KR/IN/Anime).",
   "resources": [
     "catalog"
   ],
@@ -27,37 +27,144 @@
     {
       "type": "movie",
       "id": "ai-nowosci-filmy",
-      "name": "Nowości Filmy"
+      "name": "Nowości Filmy",
+      "extra": [
+        {
+          "name": "genre",
+          "options": [
+            "Dramat",
+            "Thriller",
+            "Komedia",
+            "Romans",
+            "Kryminał",
+            "Akcja",
+            "Horror",
+            "Historyczny"
+          ],
+          "isRequired": false
+        }
+      ]
     },
     {
       "type": "series",
       "id": "ai-nowosci-seriale",
-      "name": "Nowości Seriale"
+      "name": "Nowości Seriale",
+      "extra": [
+        {
+          "name": "genre",
+          "options": [
+            "Dramat",
+            "Kryminał",
+            "Tajemnica",
+            "Komedia",
+            "Sci-Fi & Fantasy",
+            "Dokumentalny",
+            "Familijny",
+            "Animacja"
+          ],
+          "isRequired": false
+        }
+      ]
     },
     {
       "type": "movie",
       "id": "ai-top5-filmy",
-      "name": "Najlepiej Oceniane Filmy (do 5 lat)"
+      "name": "Najlepiej Oceniane Filmy (do 5 lat)",
+      "extra": [
+        {
+          "name": "genre",
+          "options": [
+            "Dramat",
+            "Historyczny",
+            "Komedia",
+            "Thriller",
+            "Akcja",
+            "Dokumentalny",
+            "Wojenny",
+            "Horror"
+          ],
+          "isRequired": false
+        }
+      ]
     },
     {
       "type": "series",
       "id": "ai-top5-seriale",
-      "name": "Najlepiej Oceniane Seriale (do 5 lat)"
+      "name": "Najlepiej Oceniane Seriale (do 5 lat)",
+      "extra": [
+        {
+          "name": "genre",
+          "options": [
+            "Dramat",
+            "Kryminał",
+            "Komedia",
+            "Tajemnica",
+            "Sci-Fi & Fantasy",
+            "Akcja i Przygoda",
+            "Animacja",
+            "War & Politics"
+          ],
+          "isRequired": false
+        }
+      ]
     },
     {
       "type": "movie",
       "id": "ai-pop-pl-filmy",
-      "name": "Filmy Popularne teraz w Polsce"
+      "name": "Filmy Popularne teraz w Polsce",
+      "extra": [
+        {
+          "name": "genre",
+          "options": [
+            "Dramat",
+            "Akcja",
+            "Thriller",
+            "Sci-Fi",
+            "Przygodowy",
+            "Komedia",
+            "Kryminał",
+            "Romans"
+          ],
+          "isRequired": false
+        }
+      ]
     },
     {
       "type": "series",
       "id": "ai-pop-pl-seriale",
-      "name": "Seriale Popularne teraz w Polsce"
+      "name": "Seriale Popularne teraz w Polsce",
+      "extra": [
+        {
+          "name": "genre",
+          "options": [
+            "Dramat",
+            "Komedia",
+            "Kryminał",
+            "Tajemnica",
+            "Sci-Fi & Fantasy",
+            "Akcja i Przygoda",
+            "Animacja",
+            "Familijny"
+          ],
+          "isRequired": false
+        }
+      ]
     },
     {
       "type": "movie",
       "id": "ai-dokumentalne-filmy",
-      "name": "Dokumentalne Filmy (do 2 lat)"
+      "name": "Dokumentalne Filmy (do 2 lat)",
+      "extra": [
+        {
+          "name": "genre",
+          "options": [
+            "Dokumentalny",
+            "Muzyczny",
+            "Historyczny"
+          ],
+          "isRequired": false
+        }
+      ]
     },
     {
       "type": "movie",
@@ -77,17 +184,62 @@
     {
       "type": "series",
       "id": "ai-pl-top5-seriale",
-      "name": "Polskie Najlepiej Oceniane Seriale (do 5 lat)"
+      "name": "Polskie Najlepiej Oceniane Seriale (do 5 lat)",
+      "extra": [
+        {
+          "name": "genre",
+          "options": [
+            "Dramat",
+            "Kryminał",
+            "Tajemnica",
+            "Komedia",
+            "Akcja i Przygoda"
+          ],
+          "isRequired": false
+        }
+      ]
     },
     {
       "type": "movie",
       "id": "ai-polskie-pop-filmy",
-      "name": "Filmy Polskie Popularne teraz w Polsce"
+      "name": "Filmy Polskie Popularne teraz w Polsce",
+      "extra": [
+        {
+          "name": "genre",
+          "options": [
+            "Dramat",
+            "Historyczny",
+            "Thriller",
+            "Komedia",
+            "Kryminał",
+            "Wojenny",
+            "Romans",
+            "Akcja"
+          ],
+          "isRequired": false
+        }
+      ]
     },
     {
       "type": "series",
       "id": "ai-polskie-pop-seriale",
-      "name": "Seriale Polskie Popularne teraz w Polsce"
+      "name": "Seriale Polskie Popularne teraz w Polsce",
+      "extra": [
+        {
+          "name": "genre",
+          "options": [
+            "Dramat",
+            "Komedia",
+            "Kryminał",
+            "Akcja i Przygoda",
+            "War & Politics",
+            "Sci-Fi & Fantasy",
+            "Tajemnica",
+            "Animacja"
+          ],
+          "isRequired": false
+        }
+      ]
     }
   ]
 }
