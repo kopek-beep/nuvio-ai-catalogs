@@ -1,6 +1,37 @@
 {
   "metas": [
     {
+      "id": "tt36150957",
+      "type": "movie",
+      "name": "Oasis: Don't Look Back in Anger",
+      "posterShape": "poster",
+      "description": "Experience the meteoric rise of Oasis through rare footage and untold stories as the band reunites for Oasis Live '25, chronicling their journey from Manchester streets to global rock stardom.",
+      "poster": "https://image.tmdb.org/t/p/w500/5XoHhKZ1IROW6f5UlRpADHnTL2l.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/7Ud7QIJo21odjCaev6V4md9sK16.jpg",
+      "releaseInfo": "2026",
+      "imdbRating": "7.9",
+      "genres": [
+        "Dokumentalny",
+        "Muzyczny"
+      ]
+    },
+    {
+      "id": "tt35076584",
+      "type": "movie",
+      "name": "Ladies & Gentlemen... 50 Years of SNL Music",
+      "posterShape": "poster",
+      "description": "Untold stories behind the culture-defining and newsmaking musical performances, sketches and cameos of the past 50 years.",
+      "poster": "https://image.tmdb.org/t/p/w500/wiIfy2MXau1VPdi6z0Z0oYYT7ne.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/bq9JVp1Bt7paCXWbDwLntQBHAKP.jpg",
+      "releaseInfo": "2025",
+      "imdbRating": "8.1",
+      "genres": [
+        "Muzyczny",
+        "Dokumentalny",
+        "film TV"
+      ]
+    },
+    {
       "id": "tt34966650",
       "type": "movie",
       "name": "It's Never Over, Jeff Buckley",
@@ -16,15 +47,30 @@
       ]
     },
     {
-      "id": "tt36150957",
+      "id": "tt35003538",
       "type": "movie",
-      "name": "Oasis: Don't Look Back in Anger",
+      "name": "EPiC: Elvis Presley in Concert",
       "posterShape": "poster",
-      "description": "Experience the meteoric rise of Oasis through rare footage and untold stories as the band reunites for Oasis Live '25, chronicling their journey from Manchester streets to global rock stardom.",
-      "poster": "https://image.tmdb.org/t/p/w500/5XoHhKZ1IROW6f5UlRpADHnTL2l.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/7Ud7QIJo21odjCaev6V4md9sK16.jpg",
+      "description": "Połączenie filmu dokumentalnego i koncertowego, zrealizowane z wykorzystaniem niewykorzystanych fragmentów filmu „Elvis: That's the Way It Is”, filmu z legendarnego Letniego Festiwalu Elvisa w Las Vegas z 1970 roku oraz filmu z trasy koncer",
+      "poster": "https://image.tmdb.org/t/p/w500/2K2NH5dforjT9kLcUC0eeBpdZkC.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/ttOBvac1oW0OCCfFzZlXh3NeKyl.jpg",
       "releaseInfo": "2026",
-      "imdbRating": "7.9",
+      "imdbRating": "8.0",
+      "genres": [
+        "Muzyczny",
+        "Dokumentalny"
+      ]
+    },
+    {
+      "id": "tt32150684",
+      "type": "movie",
+      "name": "Liza: A Truly Terrific Absolutely True Story",
+      "posterShape": "poster",
+      "description": "Rich with archival gems and Liza Minnelli’s own point of view, Bruce David Klein's luminous documentary celebrates a young entertainer full of boundless raw talent and the deep, creative relationships with her mentors and influences.",
+      "poster": "https://image.tmdb.org/t/p/w500/xQG9oxaSe7BVOIlp4MvAgqyGW7p.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/sTQjMTGFJzRDyajlqjIMpiEL8TU.jpg",
+      "releaseInfo": "2025",
+      "imdbRating": "7.4",
       "genres": [
         "Dokumentalny",
         "Muzyczny"
@@ -46,6 +92,21 @@
       ]
     },
     {
+      "id": "tt26424928",
+      "type": "movie",
+      "name": "Sly wciąż żywy",
+      "posterShape": "poster",
+      "description": "Studium życia i spuścizny Sly & The Family Stone – nowatorskiego zespołu dowodzonego przez charyzmatycznego Slya Stone'a – które ukazuje czasy panowania zespołu, rzucając jednocześnie światło na brzemię, które towarzyszy sukcesowi czarnoskó",
+      "poster": "https://image.tmdb.org/t/p/w500/ayfw8kdAhcW16zH2Dj8ZuzxyVua.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/47tZ5EDrUEePs5DzQ30YsXecmk5.jpg",
+      "releaseInfo": "2025",
+      "imdbRating": "7.6",
+      "genres": [
+        "Dokumentalny",
+        "Muzyczny"
+      ]
+    },
+    {
       "id": "tt26931594",
       "type": "movie",
       "name": "Paul McCartney: Man on the Run",
@@ -55,6 +116,21 @@
       "background": "https://image.tmdb.org/t/p/w1280/mA03GgESjKMCUAiCywyx6I7kSZx.jpg",
       "releaseInfo": "2026",
       "imdbRating": "7.5",
+      "genres": [
+        "Dokumentalny",
+        "Muzyczny"
+      ]
+    },
+    {
+      "id": "tt34963797",
+      "type": "movie",
+      "name": "Selena y Los Dinos: Historia rodzinna",
+      "posterShape": "poster",
+      "description": "Nieznane dotąd materiały i szczere rozmowy składają się na opowieść o życiu i dorobku meksykańsko-amerykańskiej piosenkarki Seleny Quintanilli i jej rodzinnego zespołu.",
+      "poster": "https://image.tmdb.org/t/p/w500/9dNDTnc2KsX7g73V5l1D0YCAQqa.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/wOXCi4Kp3c2YkvPPIonTlsjkMfP.jpg",
+      "releaseInfo": "2025",
+      "imdbRating": "7.9",
       "genres": [
         "Dokumentalny",
         "Muzyczny"
@@ -91,21 +167,6 @@
       ]
     },
     {
-      "id": "tt26424928",
-      "type": "movie",
-      "name": "Sly wciąż żywy",
-      "posterShape": "poster",
-      "description": "Studium życia i spuścizny Sly & The Family Stone – nowatorskiego zespołu dowodzonego przez charyzmatycznego Slya Stone'a – które ukazuje czasy panowania zespołu, rzucając jednocześnie światło na brzemię, które towarzyszy sukcesowi czarnoskó",
-      "poster": "https://image.tmdb.org/t/p/w500/ayfw8kdAhcW16zH2Dj8ZuzxyVua.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/47tZ5EDrUEePs5DzQ30YsXecmk5.jpg",
-      "releaseInfo": "2025",
-      "imdbRating": "7.6",
-      "genres": [
-        "Dokumentalny",
-        "Muzyczny"
-      ]
-    },
-    {
       "id": "tt36971084",
       "type": "movie",
       "name": "Historia Red Hot Chilli Peppers: Nasz brat, Hillel",
@@ -115,67 +176,6 @@
       "background": "https://image.tmdb.org/t/p/w1280/eUDjpW2wQg2fvSFDohhkIZkjnFw.jpg",
       "releaseInfo": "2026",
       "imdbRating": "7.5",
-      "genres": [
-        "Dokumentalny",
-        "Muzyczny"
-      ]
-    },
-    {
-      "id": "tt35076584",
-      "type": "movie",
-      "name": "Ladies & Gentlemen... 50 Years of SNL Music",
-      "posterShape": "poster",
-      "description": "Untold stories behind the culture-defining and newsmaking musical performances, sketches and cameos of the past 50 years.",
-      "poster": "https://image.tmdb.org/t/p/w500/wiIfy2MXau1VPdi6z0Z0oYYT7ne.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/bq9JVp1Bt7paCXWbDwLntQBHAKP.jpg",
-      "releaseInfo": "2025",
-      "imdbRating": "8.1",
-      "genres": [
-        "Muzyczny",
-        "Dokumentalny",
-        "film TV"
-      ]
-    },
-    {
-      "id": "tt34963797",
-      "type": "movie",
-      "name": "Selena y Los Dinos: Historia rodzinna",
-      "posterShape": "poster",
-      "description": "Nieznane dotąd materiały i szczere rozmowy składają się na opowieść o życiu i dorobku meksykańsko-amerykańskiej piosenkarki Seleny Quintanilli i jej rodzinnego zespołu.",
-      "poster": "https://image.tmdb.org/t/p/w500/9dNDTnc2KsX7g73V5l1D0YCAQqa.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/wOXCi4Kp3c2YkvPPIonTlsjkMfP.jpg",
-      "releaseInfo": "2025",
-      "imdbRating": "7.9",
-      "genres": [
-        "Dokumentalny",
-        "Muzyczny"
-      ]
-    },
-    {
-      "id": "tt35003538",
-      "type": "movie",
-      "name": "EPiC: Elvis Presley in Concert",
-      "posterShape": "poster",
-      "description": "Połączenie filmu dokumentalnego i koncertowego, zrealizowane z wykorzystaniem niewykorzystanych fragmentów filmu „Elvis: That's the Way It Is”, filmu z legendarnego Letniego Festiwalu Elvisa w Las Vegas z 1970 roku oraz filmu z trasy koncer",
-      "poster": "https://image.tmdb.org/t/p/w500/2K2NH5dforjT9kLcUC0eeBpdZkC.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/ttOBvac1oW0OCCfFzZlXh3NeKyl.jpg",
-      "releaseInfo": "2026",
-      "imdbRating": "8.0",
-      "genres": [
-        "Muzyczny",
-        "Dokumentalny"
-      ]
-    },
-    {
-      "id": "tt32150684",
-      "type": "movie",
-      "name": "Liza: A Truly Terrific Absolutely True Story",
-      "posterShape": "poster",
-      "description": "Rich with archival gems and Liza Minnelli’s own point of view, Bruce David Klein's luminous documentary celebrates a young entertainer full of boundless raw talent and the deep, creative relationships with her mentors and influences.",
-      "poster": "https://image.tmdb.org/t/p/w500/xQG9oxaSe7BVOIlp4MvAgqyGW7p.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/sTQjMTGFJzRDyajlqjIMpiEL8TU.jpg",
-      "releaseInfo": "2025",
-      "imdbRating": "7.4",
       "genres": [
         "Dokumentalny",
         "Muzyczny"

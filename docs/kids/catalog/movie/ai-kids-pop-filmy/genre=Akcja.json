@@ -5,7 +5,7 @@
       "type": "movie",
       "name": "Iniemamocni",
       "posterShape": "poster",
-      "description": "✨ AI Pick: Akcja i świetny humor w historii o rodzinie superbohaterów.\n\n🔊 PL dubbing lub lektor\n\nPan Parr, kiedyś znany powszechnie jako \"Iniemamocny\", oraz jego żona Helen, prowadzą życie emerytowanej pary superbohaterów. Zostali zmuszeni do zaniechania swej działalności piętnaście lat wcześniej i dziś spokojnie mieszkają na przedmieś",
+      "description": "✨ AI Pick: Rodzina superbohaterów w akcji pełnej humoru i energii.\n\n🔊 PL dubbing lub lektor\n\nPan Parr, kiedyś znany powszechnie jako \"Iniemamocny\", oraz jego żona Helen, prowadzą życie emerytowanej pary superbohaterów. Zostali zmuszeni do zaniechania swej działalności piętnaście lat wcześniej i dziś spokojnie mieszkają na przedmieś",
       "poster": "https://image.tmdb.org/t/p/w500/40JNHA9ACAimzP8fFoD8Lf80Eee.jpg",
       "background": "https://image.tmdb.org/t/p/w1280/lxwzY9vNwjDgxWKt3zZ6zcU6rEJ.jpg",
       "releaseInfo": "2004",
@@ -14,6 +14,23 @@
         "Akcja",
         "Przygodowy",
         "Animacja",
+        "Familijny"
+      ]
+    },
+    {
+      "id": "tt0441773",
+      "type": "movie",
+      "name": "Kung Fu Panda",
+      "posterShape": "poster",
+      "description": "✨ AI Pick: Niezgrabny panda Po zostaje mistrzem sztuk walki w Chinach.\n\n🔊 PL dubbing lub lektor\n\nOsadzona w legendarnym świecie starożytnych Chin, jest to opowieść o Po, bohaterze mimo woli, który wkracza w hermetyczny świat mistrzów sztuk walki ucząc się, że nie ma niczego niemożliwego, dla tego kto wierzy w sukces.",
+      "poster": "https://image.tmdb.org/t/p/w500/wWt4JYXTg5Wr3xBW2phBrMKgp3x.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/qdthf9WrRDSaIkGVQGhhJ9pz1hn.jpg",
+      "releaseInfo": "2008",
+      "imdbRating": "7.6",
+      "genres": [
+        "Akcja",
+        "Animacja",
+        "Komedia",
         "Familijny"
       ]
     },
@@ -32,23 +49,6 @@
         "Akcja",
         "Przygodowy",
         "Animacja",
-        "Familijny"
-      ]
-    },
-    {
-      "id": "tt0441773",
-      "type": "movie",
-      "name": "Kung Fu Panda",
-      "posterShape": "poster",
-      "description": "🔊 PL dubbing lub lektor\n\nOsadzona w legendarnym świecie starożytnych Chin, jest to opowieść o Po, bohaterze mimo woli, który wkracza w hermetyczny świat mistrzów sztuk walki ucząc się, że nie ma niczego niemożliwego, dla tego kto wierzy w sukces.",
-      "poster": "https://image.tmdb.org/t/p/w500/wWt4JYXTg5Wr3xBW2phBrMKgp3x.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/qdthf9WrRDSaIkGVQGhhJ9pz1hn.jpg",
-      "releaseInfo": "2008",
-      "imdbRating": "7.6",
-      "genres": [
-        "Akcja",
-        "Animacja",
-        "Komedia",
         "Familijny"
       ]
     },

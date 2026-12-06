@@ -5,7 +5,7 @@
       "type": "series",
       "name": "LEGO City: Miejskie Przygody",
       "posterShape": "poster",
-      "description": "✨ AI Pick: Dynamiczne akcje policjantów i strażaków z LEGO City w walce o porządek w mieście.\n\n[Zakończony · 4 sez.] · 🎙️ PL dubbing prawdopodobny · 📺 Netflix\n\nEkipa niesztampowych policjantów i strażaków ma ręce pełne roboty, starając się zachować porządek w ich pełnym zabawy, przyjaźni i zwariowanych psikusów mieście.",
+      "description": "✨ AI Pick: Dynamiczne przygody strażaków i policjantów w świecie z klocków LEGO City.\n\n[Zakończony · 4 sez.] · 🎙️ PL dubbing prawdopodobny · 📺 Netflix\n\nEkipa niesztampowych policjantów i strażaków ma ręce pełne roboty, starając się zachować porządek w ich pełnym zabawy, przyjaźni i zwariowanych psikusów mieście.",
       "poster": "https://image.tmdb.org/t/p/w500/6fBhyepVUkIxka9vLGtb3kH6QGf.jpg",
       "background": "https://image.tmdb.org/t/p/w1280/mZW1kOVgsKvkna2f3rE4LiDit6A.jpg",
       "releaseInfo": "2019",
@@ -23,7 +23,7 @@
       "type": "series",
       "name": "Epoka lodowcowa: Przygody Scrata",
       "posterShape": "poster",
-      "description": "✨ AI Pick: Przeabawne perypetie pechowej wiewiórki Scrata ze świata Epoki Lodowcowej.\n\n[Miniserial · 6 odc.] · 🔊 PL dubbing lub lektor\n\nSześć całkiem nowych animowanych przygód ze świata \"Epoki lodowcowej\". Scrat, pechowa wiewiórka szablastozębna, poznaje jasne i ciemne strony rodzicielstwa, przywiązując się do uroczego, choć niesfornego Scrata Juniora, a jednocześnie rywal",
+      "description": "✨ AI Pick: Przeabawne gagi z pechową wiewiórką Scratem ze świata Epoki Lodowcowej.\n\n[Miniserial · 6 odc.] · 🔊 PL dubbing lub lektor\n\nSześć całkiem nowych animowanych przygód ze świata \"Epoki lodowcowej\". Scrat, pechowa wiewiórka szablastozębna, poznaje jasne i ciemne strony rodzicielstwa, przywiązując się do uroczego, choć niesfornego Scrata Juniora, a jednocześnie rywal",
       "poster": "https://image.tmdb.org/t/p/w500/wu0t9v1cWCchKZiLZAgZPSNd791.jpg",
       "background": "https://image.tmdb.org/t/p/w1280/d6bd55iIpEd5iuTSxJNvW4ATdwq.jpg",
       "releaseInfo": "2022",
@@ -36,11 +36,79 @@
       ]
     },
     {
+      "id": "tt13634444",
+      "type": "series",
+      "name": "Pixar Popcorn",
+      "posterShape": "poster",
+      "description": "✨ AI Pick: Krótkie i niezwykle zabawne animacje z ulubionymi bohaterami filmów Pixara.\n\n[Miniserial · 10 odc.] · 🔊 PL dubbing lub lektor\n\nPixarowa przekąska! Oto nowa seria animacji z ulubionymi bohaterami.",
+      "poster": "https://image.tmdb.org/t/p/w500/pRpwcEKPvsj0WKbhrowQbyy4bIg.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/20vaL9s1GfZqgA7Ty1JrDqK58qX.jpg",
+      "releaseInfo": "2021",
+      "imdbRating": "6.5",
+      "genres": [
+        "Animacja",
+        "Komedia",
+        "Familijny"
+      ]
+    },
+    {
+      "id": "tt2746404",
+      "type": "series",
+      "name": "Baranek Shaun: Sportowiec",
+      "posterShape": "poster",
+      "description": "✨ AI Pick: Sportowe zmagania Baranka Shauna i jego przyjaciół na wiejskiej farmie.\n\n[Zakończony · 1 sez.] · 🔊 PL dubbing lub lektor\n\nShaun and friends are abuzz with sporting excitement and decide to stage their own competition on the farm. As tenacious and imaginative as ever, Shaun and friends perform a series of spectacular sporting events in their very own, self-buil",
+      "poster": "https://image.tmdb.org/t/p/w500/zUhpRAYVdYNeRHkJBqkoVY26WUM.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/lOEeQrPlSciLTme3A52wMbqQATw.jpg",
+      "releaseInfo": "2012",
+      "imdbRating": "7.2",
+      "genres": [
+        "Animacja",
+        "Familijny",
+        "Komedia"
+      ]
+    },
+    {
+      "id": "tt12415378",
+      "type": "series",
+      "name": "Monkie Kid",
+      "posterShape": "poster",
+      "description": "✨ AI Pick: Ekscytująca chińska animacja akcji inspirowana legendą o Królu Małp.\n\n[Zakończony · 5 sez.] · 🔊 PL dubbing lub lektor\n\nMK to zwykły chłopak, który dostarcza jedzenie z knajpy Pigsy’ego. Ma jedną pasję: uwielbia stare legendy! Zaprowadziły go one do kryjówki, gdzie znalazł magiczne przybory potężnego Króla Małp. Wtedy przyłapał dwójkę złoczyńców na uwalniani",
+      "poster": "https://image.tmdb.org/t/p/w500/rd0lSOPWdVXFjMlfWod8bA2insc.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/xN9waTugj6Kn9sTrFw2buEUyply.jpg",
+      "releaseInfo": "2020",
+      "imdbRating": "7.5",
+      "genres": [
+        "Animacja",
+        "Akcja i Przygoda",
+        "Sci-Fi & Fantasy",
+        "Komedia",
+        "Familijny"
+      ]
+    },
+    {
+      "id": "tt3952746",
+      "type": "series",
+      "name": "Dodaj magii",
+      "posterShape": "poster",
+      "description": "✨ AI Pick: Tajemnicza książka kucharska skrywa magiczne przepisy pełne niespodzianek.\n\n[Zakończony · 3 sez.] · 🎙️ PL dubbing prawdopodobny · 📺 Amazon Prime Video\n\nKelly i jej przyjaciółki natrafiają na tajemniczą książkę kucharską i odkrywają, że zawarte w niej przepisy są całkiem niezwykłe, a nawet magiczne! Starając się wykorzystać magię książki aby uwolnić babcię Kelly od potężnej klątwy, dziewczę",
+      "poster": "https://image.tmdb.org/t/p/w500/v7olj5StoSFVsgkBhOihDaR56eJ.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/fPksNJggRWtEvgcaKccYMZEYrug.jpg",
+      "releaseInfo": "2016",
+      "imdbRating": "8.3",
+      "genres": [
+        "Familijny",
+        "Kids",
+        "Sci-Fi & Fantasy",
+        "Komedia",
+        "Tajemnica"
+      ]
+    },
+    {
       "id": "tt0312109",
       "type": "series",
       "name": "Kryptonim: Klan na drzewie",
       "posterShape": "poster",
-      "description": "✨ AI Pick: Zakręcona ekipa dzieciaków z tajnego klanu na drzewie walczy z nudą i dorosłymi.\n\n[Zakończony · 6 sez.] · 🔊 PL dubbing lub lektor\n\nPiątka mocno zakręconych dzieciaków tworzy sekretną drużynę znaną pod kryptonimem Klan Na Drzewie. Ich zadaniem jest ochrona małolatów przed bezwzględnym światem dorosłych. Numer 1, Nigel Uno, jest charyzmatycznym przywódcą bandy i mistrzem",
+      "description": "✨ AI Pick: Szalona ekipa dzieciaków z tajnej drużyny na drzewie ratuje świat przed nudą.\n\n[Zakończony · 6 sez.] · 🔊 PL dubbing lub lektor\n\nPiątka mocno zakręconych dzieciaków tworzy sekretną drużynę znaną pod kryptonimem Klan Na Drzewie. Ich zadaniem jest ochrona małolatów przed bezwzględnym światem dorosłych. Numer 1, Nigel Uno, jest charyzmatycznym przywódcą bandy i mistrzem",
       "poster": "https://image.tmdb.org/t/p/w500/9oTedS82oVnrjHp3BHIpHefuBCG.jpg",
       "background": "https://image.tmdb.org/t/p/w1280/h7rHu5pt9Wzkb7vLGKrA5XD63ge.jpg",
       "releaseInfo": "2002",
@@ -59,7 +127,7 @@
       "type": "series",
       "name": "Aladyn",
       "posterShape": "poster",
-      "description": "✨ AI Pick: Klasyczne, pełne magii i akcji przygody Aladyna i dżina w świecie Disneya.\n\n[Zakończony · 3 sez.] · 🔊 PL dubbing lub lektor\n\nAnimowany serial Disneya oparty na filmie o tym samym tytule. Aladyn i Dżasmina, wraz z Dżinem, sułtanem, papugą Jago i małpką Abu, tworzą zgraną paczkę, która przeciwstawia się siłom zła panoszącym się na ziemiach Agrabahu. Każdy ich dzień",
+      "description": "✨ AI Pick: Klasyczne, pełne magii i dynamicznej akcji przygody Aladyna i dżina.\n\n[Zakończony · 3 sez.] · 🔊 PL dubbing lub lektor\n\nAnimowany serial Disneya oparty na filmie o tym samym tytule. Aladyn i Dżasmina, wraz z Dżinem, sułtanem, papugą Jago i małpką Abu, tworzą zgraną paczkę, która przeciwstawia się siłom zła panoszącym się na ziemiach Agrabahu. Każdy ich dzień",
       "poster": "https://image.tmdb.org/t/p/w500/nlaiczW81kY46GBdfIcTrBIqr8I.jpg",
       "background": "https://image.tmdb.org/t/p/w1280/jPyKuRjloYkjVWNPtXCrYxtg3Bu.jpg",
       "releaseInfo": "1994",
@@ -73,11 +141,27 @@
       ]
     },
     {
+      "id": "tt13624054",
+      "type": "series",
+      "name": "Szalone przygody Asa",
+      "posterShape": "poster",
+      "description": "✨ AI Pick: Przesympatyczny pies Dug odkrywa nowe uroki życia na przedmieściach.\n\n[Miniserial · 5 odc.] · 🔊 PL dubbing lub lektor\n\nPrzygody psa Duga, który odkrywa uroki mieszkania na przedmieściach.",
+      "poster": "https://image.tmdb.org/t/p/w500/mLXD6YmOusAnBatFIBLYMSKjDRI.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/pgWgB8AfFOtwKSSoGYbmWsO5Mfq.jpg",
+      "releaseInfo": "2021",
+      "imdbRating": "7.9",
+      "genres": [
+        "Animacja",
+        "Komedia",
+        "Familijny"
+      ]
+    },
+    {
       "id": "tt33088401",
       "type": "series",
       "name": "Wytwórnia filmowa Śpioch",
       "posterShape": "poster",
-      "description": "✨ AI Pick: Emocje dorastania Riley i jej ekipy w świetnym sequelu z uniwersum Pixara.\n\n[Miniserial · 4 odc.] · 🔊 PL dubbing lub lektor\n\nRiley dorasta i jej wspomnienia wymagają dodatkowej obróbki, więc Radość i reszta emocji wysyłają je do wytwórni snów. A tam znana reżyserka Paula Persimmon stawia czoło koszmarowi: musi nakręcić hit, za prawą rękę mając Xeniego, zadufanego",
+      "description": "✨ AI Pick: Kreatywne przygody w głowie dorastającej Riley z uwielbianego uniwersum Pixara.\n\n[Miniserial · 4 odc.] · 🔊 PL dubbing lub lektor\n\nRiley dorasta i jej wspomnienia wymagają dodatkowej obróbki, więc Radość i reszta emocji wysyłają je do wytwórni snów. A tam znana reżyserka Paula Persimmon stawia czoło koszmarowi: musi nakręcić hit, za prawą rękę mając Xeniego, zadufanego",
       "poster": "https://image.tmdb.org/t/p/w500/8oM6MKlW4xtMFkZaghgDBzVSSLF.jpg",
       "background": "https://image.tmdb.org/t/p/w1280/6sHfXN6sCzCcIJa3wwXPIJqFtuI.jpg",
       "releaseInfo": "2024",
@@ -90,126 +174,6 @@
       ]
     },
     {
-      "id": "tt2746404",
-      "type": "series",
-      "name": "Baranek Shaun: Sportowiec",
-      "posterShape": "poster",
-      "description": "✨ AI Pick: Baranek Shaun i jego przyjaciele organizują szalone sportowe igrzyska na farmie.\n\n[Zakończony · 1 sez.] · 🔊 PL dubbing lub lektor\n\nShaun and friends are abuzz with sporting excitement and decide to stage their own competition on the farm. As tenacious and imaginative as ever, Shaun and friends perform a series of spectacular sporting events in their very own, self-buil",
-      "poster": "https://image.tmdb.org/t/p/w500/zUhpRAYVdYNeRHkJBqkoVY26WUM.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/lOEeQrPlSciLTme3A52wMbqQATw.jpg",
-      "releaseInfo": "2012",
-      "imdbRating": "7.2",
-      "genres": [
-        "Animacja",
-        "Familijny",
-        "Komedia"
-      ]
-    },
-    {
-      "id": "tt13624054",
-      "type": "series",
-      "name": "Szalone przygody Asa",
-      "posterShape": "poster",
-      "description": "✨ AI Pick: Przesympatyczny pies Dug odkrywa uroki życia na przedmieściach w świetnej animacji.\n\n[Miniserial · 5 odc.] · 🔊 PL dubbing lub lektor\n\nPrzygody psa Duga, który odkrywa uroki mieszkania na przedmieściach.",
-      "poster": "https://image.tmdb.org/t/p/w500/mLXD6YmOusAnBatFIBLYMSKjDRI.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/pgWgB8AfFOtwKSSoGYbmWsO5Mfq.jpg",
-      "releaseInfo": "2021",
-      "imdbRating": "7.9",
-      "genres": [
-        "Animacja",
-        "Komedia",
-        "Familijny"
-      ]
-    },
-    {
-      "id": "tt0165019",
-      "type": "series",
-      "name": "Goście",
-      "posterShape": "poster",
-      "description": "[Miniserial · 15 odc.] · 🔊 PL dubbing lub lektor · 📺 CDA Premium\n\nW roku 2484 Ziemi grozi zagłada - w stronę naszej planety pędzi meteoryt. Pomysłów na zatrzymanie zniszczenia jest wiele, a jednak żaden z nich nie ma większych szans powodzenia. W końcu przyjęta zostaje koncepcja prof. Richarda, wyznawcy i",
-      "poster": "https://image.tmdb.org/t/p/w500/dY0e2zKHhgwOmp21QlGOAu8YgFu.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/aM8wGH0RDVEQZKR0QiPyuOPy42i.jpg",
-      "releaseInfo": "1983",
-      "imdbRating": "8.2",
-      "genres": [
-        "Sci-Fi & Fantasy",
-        "Familijny",
-        "Komedia"
-      ]
-    },
-    {
-      "id": "tt12415378",
-      "type": "series",
-      "name": "Monkie Kid",
-      "posterShape": "poster",
-      "description": "[Zakończony · 5 sez.] · 🔊 PL dubbing lub lektor\n\nMK to zwykły chłopak, który dostarcza jedzenie z knajpy Pigsy’ego. Ma jedną pasję: uwielbia stare legendy! Zaprowadziły go one do kryjówki, gdzie znalazł magiczne przybory potężnego Króla Małp. Wtedy przyłapał dwójkę złoczyńców na uwalniani",
-      "poster": "https://image.tmdb.org/t/p/w500/rd0lSOPWdVXFjMlfWod8bA2insc.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/xN9waTugj6Kn9sTrFw2buEUyply.jpg",
-      "releaseInfo": "2020",
-      "imdbRating": "7.5",
-      "genres": [
-        "Animacja",
-        "Akcja i Przygoda",
-        "Sci-Fi & Fantasy",
-        "Komedia",
-        "Familijny"
-      ]
-    },
-    {
-      "id": "tt6965802",
-      "type": "series",
-      "name": "OK K.O.! Po prostu walcz",
-      "posterShape": "poster",
-      "description": "[Zakończony · 3 sez.] · 🔊 PL dubbing lub lektor\n\nLakewood Plaza to miasteczko, w którym mieszkają prawie wyłącznie superbohaterowie. Jest również domem chłopca o imieniu K.O., pragnącego stać się najlepszym herosem na świecie. W tym celu stara się on codziennie doskonalić swoje umiejętnoś",
-      "poster": "https://image.tmdb.org/t/p/w500/bIFnNqZGdahoiGnk6MRkXLbZufS.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/sdYoyoGDqonny18r7drUEJirgSG.jpg",
-      "releaseInfo": "2017",
-      "imdbRating": "6.9",
-      "genres": [
-        "Animacja",
-        "Komedia",
-        "Akcja i Przygoda",
-        "Familijny",
-        "Kids",
-        "Sci-Fi & Fantasy"
-      ]
-    },
-    {
-      "id": "tt11569530",
-      "type": "series",
-      "name": "Dodaj magii: Miasto tajemnic",
-      "posterShape": "poster",
-      "description": "[Miniserial · 10 odc.] · 🎙️ PL dubbing prawdopodobny · 📺 Amazon Prime Video\n\nW telewizyjnej wersji znanego serialu Dodaj magii magiczna książka kucharska zabiera nas do Bay City, gdzie znajduje trójkę nowych opiekunów: przyrodnie rodzeństwo Zoe i Leo oraz ich sąsiadkę z góry – Ish. Każde z nich zaprezentuje wyjątkow",
-      "poster": "https://image.tmdb.org/t/p/w500/qyxOHsLpn6ktH9gFngCV3AHvG9c.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/iuSBGQAW0SvVl8fXNefxK6LwCek.jpg",
-      "releaseInfo": "2020",
-      "imdbRating": "7.2",
-      "genres": [
-        "Kids",
-        "Sci-Fi & Fantasy",
-        "Komedia",
-        "Familijny"
-      ]
-    },
-    {
-      "id": "tt3952746",
-      "type": "series",
-      "name": "Dodaj magii",
-      "posterShape": "poster",
-      "description": "[Zakończony · 3 sez.] · 🎙️ PL dubbing prawdopodobny · 📺 Amazon Prime Video\n\nKelly i jej przyjaciółki natrafiają na tajemniczą książkę kucharską i odkrywają, że zawarte w niej przepisy są całkiem niezwykłe, a nawet magiczne! Starając się wykorzystać magię książki aby uwolnić babcię Kelly od potężnej klątwy, dziewczę",
-      "poster": "https://image.tmdb.org/t/p/w500/v7olj5StoSFVsgkBhOihDaR56eJ.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/fPksNJggRWtEvgcaKccYMZEYrug.jpg",
-      "releaseInfo": "2016",
-      "imdbRating": "8.3",
-      "genres": [
-        "Familijny",
-        "Kids",
-        "Sci-Fi & Fantasy",
-        "Komedia",
-        "Tajemnica"
-      ]
-    },
-    {
       "id": "tt0433735",
       "type": "series",
       "name": "Rodzina zastępcza Plus",
@@ -219,37 +183,6 @@
       "background": "https://image.tmdb.org/t/p/w1280/ep464sCEgTB39Atp0jBet7GE6yM.jpg",
       "releaseInfo": "2004",
       "imdbRating": "5.5",
-      "genres": [
-        "Komedia",
-        "Familijny"
-      ]
-    },
-    {
-      "id": "tt0175381",
-      "type": "series",
-      "name": "Arabela",
-      "posterShape": "poster",
-      "description": "[Zakończony · 1 sez.] · 🔊 PL dubbing lub lektor · 📺 CDA Premium\n\nKról krainy bajek ma kłopoty - zły czarodziej Rumburak chce zawładnąć jego królestwem i pojąć za żonę ukochaną córkę - Arabelę.\n\nNiespodziewanie z pomocą przychodzą dzieci ze świata realnego.\n\nKarel Majer (Vladimír Menšík) znajduje dzwonecz",
-      "poster": "https://image.tmdb.org/t/p/w500/cLkUjcx2T1bvIPzKBMiGN3b2d1L.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/hMT4V9rFObxGWePM1FBIV96aYRA.jpg",
-      "releaseInfo": "1980",
-      "imdbRating": "8.4",
-      "genres": [
-        "Sci-Fi & Fantasy",
-        "Komedia",
-        "Familijny"
-      ]
-    },
-    {
-      "id": "tt4488724",
-      "type": "series",
-      "name": "Rodzinka od środka",
-      "posterShape": "poster",
-      "description": "[Zakończony · 3 sez.] · 🔊 PL dubbing lub lektor · 📺 Disney Plus\n\nHarley Diaz pochodzi z wielodzietnej rodziny, ma sześcioro rodzeństwa. Dziewczynka jest tym środkowym. Zdeterminowana, by znaleźć pomysłowe sposoby, by się wyróżnić, musi nauczyć się radzić sobie z wyzwaniami swojej niezbyt przeciętnej rodz",
-      "poster": "https://image.tmdb.org/t/p/w500/oxz82JDldYVTDxLlF2BlWThP9IL.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/4yFC6KpX7bq45qNulUgP57wWP3r.jpg",
-      "releaseInfo": "2016",
-      "imdbRating": "6.4",
       "genres": [
         "Komedia",
         "Familijny"
@@ -272,6 +205,73 @@
       ]
     },
     {
+      "id": "tt4488724",
+      "type": "series",
+      "name": "Rodzinka od środka",
+      "posterShape": "poster",
+      "description": "[Zakończony · 3 sez.] · 🔊 PL dubbing lub lektor · 📺 Disney Plus\n\nHarley Diaz pochodzi z wielodzietnej rodziny, ma sześcioro rodzeństwa. Dziewczynka jest tym środkowym. Zdeterminowana, by znaleźć pomysłowe sposoby, by się wyróżnić, musi nauczyć się radzić sobie z wyzwaniami swojej niezbyt przeciętnej rodz",
+      "poster": "https://image.tmdb.org/t/p/w500/oxz82JDldYVTDxLlF2BlWThP9IL.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/4yFC6KpX7bq45qNulUgP57wWP3r.jpg",
+      "releaseInfo": "2016",
+      "imdbRating": "6.4",
+      "genres": [
+        "Komedia",
+        "Familijny"
+      ]
+    },
+    {
+      "id": "tt11569530",
+      "type": "series",
+      "name": "Dodaj magii: Miasto tajemnic",
+      "posterShape": "poster",
+      "description": "[Miniserial · 10 odc.] · 🎙️ PL dubbing prawdopodobny · 📺 Amazon Prime Video\n\nW telewizyjnej wersji znanego serialu Dodaj magii magiczna książka kucharska zabiera nas do Bay City, gdzie znajduje trójkę nowych opiekunów: przyrodnie rodzeństwo Zoe i Leo oraz ich sąsiadkę z góry – Ish. Każde z nich zaprezentuje wyjątkow",
+      "poster": "https://image.tmdb.org/t/p/w500/qyxOHsLpn6ktH9gFngCV3AHvG9c.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/iuSBGQAW0SvVl8fXNefxK6LwCek.jpg",
+      "releaseInfo": "2020",
+      "imdbRating": "7.2",
+      "genres": [
+        "Kids",
+        "Sci-Fi & Fantasy",
+        "Komedia",
+        "Familijny"
+      ]
+    },
+    {
+      "id": "tt0165019",
+      "type": "series",
+      "name": "Goście",
+      "posterShape": "poster",
+      "description": "[Miniserial · 15 odc.] · 🔊 PL dubbing lub lektor · 📺 CDA Premium\n\nW roku 2484 Ziemi grozi zagłada - w stronę naszej planety pędzi meteoryt. Pomysłów na zatrzymanie zniszczenia jest wiele, a jednak żaden z nich nie ma większych szans powodzenia. W końcu przyjęta zostaje koncepcja prof. Richarda, wyznawcy i",
+      "poster": "https://image.tmdb.org/t/p/w500/dY0e2zKHhgwOmp21QlGOAu8YgFu.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/aM8wGH0RDVEQZKR0QiPyuOPy42i.jpg",
+      "releaseInfo": "1983",
+      "imdbRating": "8.2",
+      "genres": [
+        "Sci-Fi & Fantasy",
+        "Familijny",
+        "Komedia"
+      ]
+    },
+    {
+      "id": "tt6965802",
+      "type": "series",
+      "name": "OK K.O.! Po prostu walcz",
+      "posterShape": "poster",
+      "description": "[Zakończony · 3 sez.] · 🔊 PL dubbing lub lektor\n\nLakewood Plaza to miasteczko, w którym mieszkają prawie wyłącznie superbohaterowie. Jest również domem chłopca o imieniu K.O., pragnącego stać się najlepszym herosem na świecie. W tym celu stara się on codziennie doskonalić swoje umiejętnoś",
+      "poster": "https://image.tmdb.org/t/p/w500/bIFnNqZGdahoiGnk6MRkXLbZufS.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/sdYoyoGDqonny18r7drUEJirgSG.jpg",
+      "releaseInfo": "2017",
+      "imdbRating": "6.9",
+      "genres": [
+        "Animacja",
+        "Komedia",
+        "Akcja i Przygoda",
+        "Familijny",
+        "Kids",
+        "Sci-Fi & Fantasy"
+      ]
+    },
+    {
       "id": "tt1140100",
       "type": "series",
       "name": "Chowder",
@@ -288,48 +288,35 @@
       ]
     },
     {
-      "id": "tt13634444",
+      "id": "tt8050740",
       "type": "series",
-      "name": "Pixar Popcorn",
+      "name": "Płazowyż",
       "posterShape": "poster",
-      "description": "[Miniserial · 10 odc.] · 🔊 PL dubbing lub lektor\n\nPixarowa przekąska! Oto nowa seria animacji z ulubionymi bohaterami.",
-      "poster": "https://image.tmdb.org/t/p/w500/pRpwcEKPvsj0WKbhrowQbyy4bIg.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/20vaL9s1GfZqgA7Ty1JrDqK58qX.jpg",
-      "releaseInfo": "2021",
-      "imdbRating": "6.5",
+      "description": "[Zakończony · 3 sez.] · 🔊 PL dubbing lub lektor\n\nPrzygody trzynastoletniej Anny Zaradnej, która zostaje w magiczny sposób przeniesiona do dzikiej, bagiennej krainy, w której mieszkają gadające żaby.",
+      "poster": "https://image.tmdb.org/t/p/w500/zvtSA6N05tuzv70oQVRtBV69VMR.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/jSTglzkXYPMOI6sNdXGqGM02AP2.jpg",
+      "releaseInfo": "2019",
+      "imdbRating": "8.3",
       "genres": [
         "Animacja",
+        "Akcja i Przygoda",
         "Komedia",
+        "Sci-Fi & Fantasy",
         "Familijny"
       ]
     },
     {
-      "id": "tt5118450",
+      "id": "tt0175381",
       "type": "series",
-      "name": "Szczury laboratoryjne: Jednostka elitarna",
+      "name": "Arabela",
       "posterShape": "poster",
-      "description": "[Anulowany · 1 sez.] · 🎙️ PL dubbing prawdopodobny · 📺 Disney Plus\n\nPo tym jak diaboliczny android Marcus Davenport zostaje pokonany na Bionicznej Wyspie Island, Donald wyznacza Chase'owi i Bree nowe zadanie. Szpital Superbohaterów został zniszczony przez dwóch kształtozmieniaczy z zemsty na superbohaterach",
-      "poster": "https://image.tmdb.org/t/p/w500/g5zm08nb0SRS7Pra4iImrQiROzk.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/vh5IfyhVPnsXCQ5wA19pPzQNtYC.jpg",
-      "releaseInfo": "2016",
-      "imdbRating": "6.2",
+      "description": "[Zakończony · 1 sez.] · 🔊 PL dubbing lub lektor · 📺 CDA Premium\n\nKról krainy bajek ma kłopoty - zły czarodziej Rumburak chce zawładnąć jego królestwem i pojąć za żonę ukochaną córkę - Arabelę.\n\nNiespodziewanie z pomocą przychodzą dzieci ze świata realnego.\n\nKarel Majer (Vladimír Menšík) znajduje dzwonecz",
+      "poster": "https://image.tmdb.org/t/p/w500/cLkUjcx2T1bvIPzKBMiGN3b2d1L.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/hMT4V9rFObxGWePM1FBIV96aYRA.jpg",
+      "releaseInfo": "1980",
+      "imdbRating": "8.4",
       "genres": [
-        "Komedia",
-        "Kids",
-        "Sci-Fi & Fantasy"
-      ]
-    },
-    {
-      "id": "tt0106080",
-      "type": "series",
-      "name": "Pomoc domowa",
-      "posterShape": "poster",
-      "description": "[Zakończony · 6 sez.] · 📝 PL lektor lub napisy\n\nPorzucona przez narzeczonego była pracownica salonu sukien ślubnych zostaje nianią w domu znanego producenta filmowego.",
-      "poster": "https://image.tmdb.org/t/p/w500/ueQTLxbslmzkdml2KG3c1yZqH44.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/hCUOckGQ4WnYRoCPFSTdxxErnr7.jpg",
-      "releaseInfo": "1993",
-      "imdbRating": "7.2",
-      "genres": [
+        "Sci-Fi & Fantasy",
         "Komedia",
         "Familijny"
       ]
@@ -347,6 +334,22 @@
       "genres": [
         "Familijny",
         "Komedia",
+        "Sci-Fi & Fantasy"
+      ]
+    },
+    {
+      "id": "tt5118450",
+      "type": "series",
+      "name": "Szczury laboratoryjne: Jednostka elitarna",
+      "posterShape": "poster",
+      "description": "[Anulowany · 1 sez.] · 🎙️ PL dubbing prawdopodobny · 📺 Disney Plus\n\nPo tym jak diaboliczny android Marcus Davenport zostaje pokonany na Bionicznej Wyspie Island, Donald wyznacza Chase'owi i Bree nowe zadanie. Szpital Superbohaterów został zniszczony przez dwóch kształtozmieniaczy z zemsty na superbohaterach",
+      "poster": "https://image.tmdb.org/t/p/w500/g5zm08nb0SRS7Pra4iImrQiROzk.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/vh5IfyhVPnsXCQ5wA19pPzQNtYC.jpg",
+      "releaseInfo": "2016",
+      "imdbRating": "6.2",
+      "genres": [
+        "Komedia",
+        "Kids",
         "Sci-Fi & Fantasy"
       ]
     },

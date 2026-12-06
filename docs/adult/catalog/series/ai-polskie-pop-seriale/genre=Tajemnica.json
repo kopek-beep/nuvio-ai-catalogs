@@ -5,7 +5,7 @@
       "type": "series",
       "name": "Rojst",
       "posterShape": "poster",
-      "description": "✨ AI Pick: Duszna, mroczna atmosfera polskiej prowincji lat 80. i metodyczne śledztwo dziennikarskie.\n\n[Zakończony · 3 sez.]\n\nMiasteczkiem wstrząsa podwójne morderstwo. Gazeta „Kurier wieczorny\" przekazuje sprawę dwóm dziennikarzom, Witoldowi Wanyczowi oraz Piotrowi Zarzyckiemu. Dziennikarze rozpoczynają śledztwo na własną rękę.",
+      "description": "✨ AI Pick: Mroczny, duszny kryminał z epoki transformacji ustrojowej.\n\n[Zakończony · 3 sez.]\n\nMiasteczkiem wstrząsa podwójne morderstwo. Gazeta „Kurier wieczorny\" przekazuje sprawę dwóm dziennikarzom, Witoldowi Wanyczowi oraz Piotrowi Zarzyckiemu. Dziennikarze rozpoczynają śledztwo na własną rękę.",
       "poster": "https://image.tmdb.org/t/p/w500/1AdqTJuBldsmHo7wHdW7gj8hA29.jpg",
       "background": "https://image.tmdb.org/t/p/w1280/4s2fWx42djw8qtYPbk9whNukpg0.jpg",
       "releaseInfo": "2018",
@@ -21,7 +21,7 @@
       "type": "series",
       "name": "Belfer",
       "posterShape": "poster",
-      "description": "✨ AI Pick: Gęsty, prowincjonalny kryminał śledczy z wyrazistym tłem społecznym i tajemnicą.\n\n[Zakończony · 3 sez.]\n\nŚmierć dziewczyny wstrząsa lokalną społecznością Dobrowic. W tym samym czasie zjawia się tam nauczyciel z renomowanej warszawskiej szkoły, Paweł Zawadzki. Rozpoczyna własne śledztwo. Chociaż wszyscy mieszkańcy się znają i wiedzą o sobie wsz",
+      "description": "✨ AI Pick: Klaustrofobiczny, skomplikowany moralnie kryminał z prowincjonalnej szkoły.\n\n[Zakończony · 3 sez.]\n\nŚmierć dziewczyny wstrząsa lokalną społecznością Dobrowic. W tym samym czasie zjawia się tam nauczyciel z renomowanej warszawskiej szkoły, Paweł Zawadzki. Rozpoczyna własne śledztwo. Chociaż wszyscy mieszkańcy się znają i wiedzą o sobie wsz",
       "poster": "https://image.tmdb.org/t/p/w500/4CuWPAIg13n4SXc0JcS8HZ0x1iN.jpg",
       "background": "https://image.tmdb.org/t/p/w1280/atmVvDAIpXMZcwZ8bYeQkTia2Ob.jpg",
       "releaseInfo": "2016",
@@ -37,7 +37,7 @@
       "type": "series",
       "name": "Pakt",
       "posterShape": "poster",
-      "description": "✨ AI Pick: Mroczny thriller śledczy odsłaniający korupcję i bezwzględne powiązania na szczytach władzy.\n\n[Zakończony · 2 sez.]\n\nNieustępliwy dziennikarz śledczy wpada na trop powiązań na najwyższych szczeblach władzy.",
+      "description": "[Zakończony · 2 sez.]\n\nNieustępliwy dziennikarz śledczy wpada na trop powiązań na najwyższych szczeblach władzy.",
       "poster": "https://image.tmdb.org/t/p/w500/b3v62ueEmrr9026OhyiKmJ11s0r.jpg",
       "background": "https://image.tmdb.org/t/p/w1280/fMwxffFMr2CW2qrSTLOPEJLCPkB.jpg",
       "releaseInfo": "2015",
@@ -65,22 +65,6 @@
       ]
     },
     {
-      "id": "tt26732848",
-      "type": "series",
-      "name": "#BringBackAlice",
-      "posterShape": "poster",
-      "description": "[Miniserial · 6 odc.]\n\nZaginiona w tajemniczych okolicznościach influencerka Alicja niespodziewania wraca po roku. Powrót 18-latki zmienia życie jej paczki przyjaciół. Na drodze Alicji pojawia się chłopak, który twierdzi, że tego samego dnia zaginęła też jego sio",
-      "poster": "https://image.tmdb.org/t/p/w500/nu6IXJDBhsLnatm5gRRdJXr85LR.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/sqnGbOY5zzvQl75bK80yWmAsOaQ.jpg",
-      "releaseInfo": "2023",
-      "imdbRating": "5.8",
-      "genres": [
-        "Tajemnica",
-        "Dramat",
-        "Kryminał"
-      ]
-    },
-    {
       "id": "tt13263104",
       "type": "series",
       "name": "Układ",
@@ -91,6 +75,22 @@
       "releaseInfo": "2021",
       "imdbRating": "6.4",
       "genres": [
+        "Kryminał",
+        "Tajemnica"
+      ]
+    },
+    {
+      "id": "tt14831240",
+      "type": "series",
+      "name": "Pajęczyna",
+      "posterShape": "poster",
+      "description": "[Miniserial · 7 odc.]\n\nPełen napięcia thriller, którego akcja toczy się równolegle w dwóch czasach: w 1978 oraz w 2010 roku.",
+      "poster": "https://image.tmdb.org/t/p/w500/A8xArv1Pw72Wkoi1O8cECKEAYiR.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/9yGtENGLzUfQqsvw4RNNsaiZwz1.jpg",
+      "releaseInfo": "2021",
+      "imdbRating": "6.9",
+      "genres": [
+        "Dramat",
         "Kryminał",
         "Tajemnica"
       ]
@@ -109,22 +109,6 @@
         "Sci-Fi & Fantasy",
         "Tajemnica",
         "Dramat"
-      ]
-    },
-    {
-      "id": "tt14831240",
-      "type": "series",
-      "name": "Pajęczyna",
-      "posterShape": "poster",
-      "description": "[Miniserial · 7 odc.]\n\nPełen napięcia thriller, którego akcja toczy się równolegle w dwóch czasach: w 1978 oraz w 2010 roku.",
-      "poster": "https://image.tmdb.org/t/p/w500/A8xArv1Pw72Wkoi1O8cECKEAYiR.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/9yGtENGLzUfQqsvw4RNNsaiZwz1.jpg",
-      "releaseInfo": "2021",
-      "imdbRating": "6.9",
-      "genres": [
-        "Dramat",
-        "Kryminał",
-        "Tajemnica"
       ]
     }
   ]

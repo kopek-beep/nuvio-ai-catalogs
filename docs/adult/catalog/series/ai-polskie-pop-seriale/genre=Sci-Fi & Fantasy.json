@@ -33,24 +33,6 @@
       ]
     },
     {
-      "id": "tt13979288",
-      "type": "series",
-      "name": "Kajko i Kokosz",
-      "posterShape": "poster",
-      "description": "[W trakcie · 3 sez.]\n\nSprytny Kajko i potężny, lecz lękliwy Kokosz to dwaj słowiańscy wojowie, którzy na co dzień dbają o bezpieczeństwo grodu Mirmiłowo. Spokój osady nieustannie zakłócają Zbójcerze – bezwzględny, choć niezwykle pechowy zakon militarny pod wodzą",
-      "poster": "https://image.tmdb.org/t/p/w500/gCaXyDxZrPXKw2nP2x5JpkMEOTb.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/2huUTK4yuwnkZValk3XVGt6ukHm.jpg",
-      "releaseInfo": "2021",
-      "imdbRating": "6.3",
-      "genres": [
-        "Animacja",
-        "Familijny",
-        "Sci-Fi & Fantasy",
-        "Komedia",
-        "Akcja i Przygoda"
-      ]
-    },
-    {
       "id": "tt13624584",
       "type": "series",
       "name": "Bogdan Boner: Egzorcysta",
@@ -65,20 +47,6 @@
         "Komedia",
         "Sci-Fi & Fantasy",
         "Akcja i Przygoda"
-      ]
-    },
-    {
-      "id": "tt15096836",
-      "type": "series",
-      "name": "Krakowskie potwory",
-      "posterShape": "poster",
-      "description": "[Miniserial · 8 odc.]\n\nDręczona przeszłością młoda kobieta dołącza do tajemniczego profesora i grupy utalentowanych studentów, którzy badają zjawiska paranormalne i walczą z demonami.",
-      "poster": "https://image.tmdb.org/t/p/w500/qXyXwA33hCK9WKTdUYWdTAguAkV.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/gllWAJDTMg83D2KtxtHGV8XFdZo.jpg",
-      "releaseInfo": "2022",
-      "imdbRating": "5.6",
-      "genres": [
-        "Sci-Fi & Fantasy"
       ]
     },
     {
@@ -113,6 +81,24 @@
       ]
     },
     {
+      "id": "tt13979288",
+      "type": "series",
+      "name": "Kajko i Kokosz",
+      "posterShape": "poster",
+      "description": "[W trakcie · 3 sez.]\n\nSprytny Kajko i potężny, lecz lękliwy Kokosz to dwaj słowiańscy wojowie, którzy na co dzień dbają o bezpieczeństwo grodu Mirmiłowo. Spokój osady nieustannie zakłócają Zbójcerze – bezwzględny, choć niezwykle pechowy zakon militarny pod wodzą",
+      "poster": "https://image.tmdb.org/t/p/w500/gCaXyDxZrPXKw2nP2x5JpkMEOTb.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/2huUTK4yuwnkZValk3XVGt6ukHm.jpg",
+      "releaseInfo": "2021",
+      "imdbRating": "6.3",
+      "genres": [
+        "Animacja",
+        "Familijny",
+        "Sci-Fi & Fantasy",
+        "Komedia",
+        "Akcja i Przygoda"
+      ]
+    },
+    {
       "id": "tt13495314",
       "type": "series",
       "name": "Otwórz oczy",
@@ -129,21 +115,6 @@
       ]
     },
     {
-      "id": "tt0251510",
-      "type": "series",
-      "name": "Tajemnica Sagali",
-      "posterShape": "poster",
-      "description": "[Zakończony · 1 sez.]\n\nBohaterami filmu są dwaj bracia mieszkający w Warszawie: Kuba i Jacek. Muszą odnaleźć siedem części tajemniczego kamienia nazywanego Sagalą. Sagala to obdarzony potężną mocą kamień, który spadł z kosmosu. Przed wiekami, gdy ziemia była raje",
-      "poster": "https://image.tmdb.org/t/p/w500/8812tDBRzSc54OP0jbXECfdSyQg.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/bx6ZdtDSzH9BMq0H2bpzeuZGYlT.jpg",
-      "releaseInfo": "1997",
-      "imdbRating": "6.8",
-      "genres": [
-        "Sci-Fi & Fantasy",
-        "Familijny"
-      ]
-    },
-    {
       "id": "tt1070742",
       "type": "series",
       "name": "Wiedźmin",
@@ -157,6 +128,21 @@
         "Dramat",
         "Akcja i Przygoda",
         "Sci-Fi & Fantasy"
+      ]
+    },
+    {
+      "id": "tt0251510",
+      "type": "series",
+      "name": "Tajemnica Sagali",
+      "posterShape": "poster",
+      "description": "[Zakończony · 1 sez.]\n\nBohaterami filmu są dwaj bracia mieszkający w Warszawie: Kuba i Jacek. Muszą odnaleźć siedem części tajemniczego kamienia nazywanego Sagalą. Sagala to obdarzony potężną mocą kamień, który spadł z kosmosu. Przed wiekami, gdy ziemia była raje",
+      "poster": "https://image.tmdb.org/t/p/w500/8812tDBRzSc54OP0jbXECfdSyQg.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/bx6ZdtDSzH9BMq0H2bpzeuZGYlT.jpg",
+      "releaseInfo": "1997",
+      "imdbRating": "6.8",
+      "genres": [
+        "Sci-Fi & Fantasy",
+        "Familijny"
       ]
     }
   ]

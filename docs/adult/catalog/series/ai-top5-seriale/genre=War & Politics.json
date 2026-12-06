@@ -5,7 +5,7 @@
       "type": "series",
       "name": "Gwiezdne wojny: Andor",
       "posterShape": "poster",
-      "description": "✨ AI Pick: Surowy i bezkompromisowy dramat polityczno-wojenny o walce z tyranią.\n\n[Zakończony · 2 sez.]\n\nW niebezpiecznych czasach, pełnych intryg i zdrady, Cassian Andor przystępuje do walki z tyranią Imperium Galaktycznego. Wkrótce staje się bohaterem Rebelii.",
+      "description": "✨ AI Pick: Bezwzględny realizm polityczny i surowa walka z imperium.\n\n[Zakończony · 2 sez.]\n\nW niebezpiecznych czasach, pełnych intryg i zdrady, Cassian Andor przystępuje do walki z tyranią Imperium Galaktycznego. Wkrótce staje się bohaterem Rebelii.",
       "poster": "https://image.tmdb.org/t/p/w500/xtFRHGrFbCjWgEmpHAcdhDUbC3L.jpg",
       "background": "https://image.tmdb.org/t/p/w1280/ajztm40qDPqMONaSJhQ2PaNe2Xd.jpg",
       "releaseInfo": "2022",
@@ -13,6 +13,21 @@
       "genres": [
         "Sci-Fi & Fantasy",
         "Akcja i Przygoda",
+        "War & Politics"
+      ]
+    },
+    {
+      "id": "tt2788316",
+      "type": "series",
+      "name": "Szogun",
+      "posterShape": "poster",
+      "description": "✨ AI Pick: Monumentalne, bezkompromisowe dzieło historyczne o dawnej Japonii.\n\n[W trakcie · 1 sez.]\n\nKiedy w 1600 roku w Japonii Lord Yoshii Toranaga walczy o życie ze sprzymierzonymi przeciwko niemu wrogami z Rady Regentów, w pobliskiej wiosce rybackiej odnaleziony zostaje tajemniczy europejski okręt.",
+      "poster": "https://image.tmdb.org/t/p/w500/oo8GNFa3B39bGHGMg6XXjejrHzy.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/bwSmgmd90hCWwqOKQYTEraeOZhJ.jpg",
+      "releaseInfo": "2024",
+      "imdbRating": "8.6",
+      "genres": [
+        "Dramat",
         "War & Politics"
       ]
     },
@@ -47,21 +62,6 @@
       ]
     },
     {
-      "id": "tt17491088",
-      "type": "series",
-      "name": "Dyplomatka",
-      "posterShape": "poster",
-      "description": "[W trakcie · 4 sez.]\n\nPośród kryzysu międzynarodowego amerykańska dyplomatka próbuje odnaleźć się w roli ambasadorki USA w Wielkiej Brytanii i niełatwym małżeństwie z gwiazdą polityki.",
-      "poster": "https://image.tmdb.org/t/p/w500/cUy0ZYme43lop08nOtbQLWL0dX.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/hzznrBI07C2chXivlLYvEmQESP7.jpg",
-      "releaseInfo": "2023",
-      "imdbRating": "8.1",
-      "genres": [
-        "Dramat",
-        "War & Politics"
-      ]
-    },
-    {
       "id": "tt28756878",
       "type": "series",
       "name": "II wojna światowa: Historie z frontu",
@@ -73,6 +73,21 @@
       "imdbRating": "8.2",
       "genres": [
         "Dokumentalny",
+        "War & Politics"
+      ]
+    },
+    {
+      "id": "tt17491088",
+      "type": "series",
+      "name": "Dyplomatka",
+      "posterShape": "poster",
+      "description": "[W trakcie · 4 sez.]\n\nPośród kryzysu międzynarodowego amerykańska dyplomatka próbuje odnaleźć się w roli ambasadorki USA w Wielkiej Brytanii i niełatwym małżeństwie z gwiazdą polityki.",
+      "poster": "https://image.tmdb.org/t/p/w500/cUy0ZYme43lop08nOtbQLWL0dX.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/hzznrBI07C2chXivlLYvEmQESP7.jpg",
+      "releaseInfo": "2023",
+      "imdbRating": "8.1",
+      "genres": [
+        "Dramat",
         "War & Politics"
       ]
     },

@@ -18,22 +18,6 @@
       ]
     },
     {
-      "id": "tt0149460",
-      "type": "series",
-      "name": "Futurama",
-      "posterShape": "poster",
-      "description": "[Zakończony · 11 sez.]\n\nPhilip J. Fry przez przypadek hibernuje się i budzi w odległej przyszłości, gdzie poznaje krewnego, profesora Hubert J. Farnswortha, który postanawia zatrudnić chłopaka jako kuriera.",
-      "poster": "https://image.tmdb.org/t/p/w500/eM8bbTn8C8vUwwS6upzzm7gX31u.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/4xKG4S1IyLIglHbCYGJDsptgQNh.jpg",
-      "releaseInfo": "1999",
-      "imdbRating": "8.5",
-      "genres": [
-        "Animacja",
-        "Komedia",
-        "Sci-Fi & Fantasy"
-      ]
-    },
-    {
       "id": "tt0852863",
       "type": "series",
       "name": "Fineasz i Ferb",
@@ -47,6 +31,22 @@
         "Animacja",
         "Komedia",
         "Familijny",
+        "Sci-Fi & Fantasy"
+      ]
+    },
+    {
+      "id": "tt0149460",
+      "type": "series",
+      "name": "Futurama",
+      "posterShape": "poster",
+      "description": "[Zakończony · 11 sez.]\n\nPhilip J. Fry przez przypadek hibernuje się i budzi w odległej przyszłości, gdzie poznaje krewnego, profesora Hubert J. Farnswortha, który postanawia zatrudnić chłopaka jako kuriera.",
+      "poster": "https://image.tmdb.org/t/p/w500/eM8bbTn8C8vUwwS6upzzm7gX31u.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/4xKG4S1IyLIglHbCYGJDsptgQNh.jpg",
+      "releaseInfo": "1999",
+      "imdbRating": "8.5",
+      "genres": [
+        "Animacja",
+        "Komedia",
         "Sci-Fi & Fantasy"
       ]
     },
@@ -98,6 +98,22 @@
       ]
     },
     {
+      "id": "tt6741278",
+      "type": "series",
+      "name": "NIEZWYCIĘŻONY",
+      "posterShape": "poster",
+      "description": "[W trakcie · 5 sez.]\n\nKiedy 17-letni Mark Grayson odziedzicza po ojcu supermoce, dołącza do niego w gronie najpotężniejszych superbohaterów na Ziemi. To spełnienie jego największych marzeń – ale wszystko zmienia się po pewnym wstrząsającym wydarzeniu.",
+      "poster": "https://image.tmdb.org/t/p/w500/lqUV2HyORKA4zdPCl7sGzgL9jXA.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/o5QLdLh4SDkY4yDncW0qTZXETdD.jpg",
+      "releaseInfo": "2021",
+      "imdbRating": "8.7",
+      "genres": [
+        "Animacja",
+        "Sci-Fi & Fantasy",
+        "Akcja i Przygoda"
+      ]
+    },
+    {
       "id": "tt1561755",
       "type": "series",
       "name": "Bob's Burgers",
@@ -107,21 +123,6 @@
       "background": "https://image.tmdb.org/t/p/w1280/2AVPwdHJsF044jT39akgLxxv2zx.jpg",
       "releaseInfo": "2011",
       "imdbRating": "8.2",
-      "genres": [
-        "Animacja",
-        "Komedia"
-      ]
-    },
-    {
-      "id": "tt0118375",
-      "type": "series",
-      "name": "Bobby kontra wapniaki",
-      "posterShape": "poster",
-      "description": "[W trakcie · 15 sez.]\n\nSerial przedstawia życie i czasy Hanka Hilla oraz jego rodziny i sąsiadów zamieszkujących przedmieścia fikcyjnego miasteczka Arlen. Hank jest pracowitym, oddanym rodzinie mężczyzną, który pracuje na stanowisku zastępcy kierownika w firmie S",
-      "poster": "https://image.tmdb.org/t/p/w500/c0ZcXh05uWbIwbghZyNFfyLvBY0.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/4CSdS9p0AhLhxCo1hGuQINiE2Sa.jpg",
-      "releaseInfo": "1997",
-      "imdbRating": "7.6",
       "genres": [
         "Animacja",
         "Komedia"
@@ -158,6 +159,21 @@
         "Animacja",
         "Komedia",
         "Familijny"
+      ]
+    },
+    {
+      "id": "tt0118375",
+      "type": "series",
+      "name": "Bobby kontra wapniaki",
+      "posterShape": "poster",
+      "description": "[W trakcie · 15 sez.]\n\nSerial przedstawia życie i czasy Hanka Hilla oraz jego rodziny i sąsiadów zamieszkujących przedmieścia fikcyjnego miasteczka Arlen. Hank jest pracowitym, oddanym rodzinie mężczyzną, który pracuje na stanowisku zastępcy kierownika w firmie S",
+      "poster": "https://image.tmdb.org/t/p/w500/c0ZcXh05uWbIwbghZyNFfyLvBY0.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/4CSdS9p0AhLhxCo1hGuQINiE2Sa.jpg",
+      "releaseInfo": "1997",
+      "imdbRating": "7.6",
+      "genres": [
+        "Animacja",
+        "Komedia"
       ]
     }
   ]

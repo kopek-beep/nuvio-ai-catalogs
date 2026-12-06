@@ -5,7 +5,7 @@
       "type": "series",
       "name": "Gwiezdne wojny: Andor",
       "posterShape": "poster",
-      "description": "✨ AI Pick: Surowy i bezkompromisowy dramat polityczno-wojenny o walce z tyranią.\n\n[Zakończony · 2 sez.]\n\nW niebezpiecznych czasach, pełnych intryg i zdrady, Cassian Andor przystępuje do walki z tyranią Imperium Galaktycznego. Wkrótce staje się bohaterem Rebelii.",
+      "description": "✨ AI Pick: Bezwzględny realizm polityczny i surowa walka z imperium.\n\n[Zakończony · 2 sez.]\n\nW niebezpiecznych czasach, pełnych intryg i zdrady, Cassian Andor przystępuje do walki z tyranią Imperium Galaktycznego. Wkrótce staje się bohaterem Rebelii.",
       "poster": "https://image.tmdb.org/t/p/w500/xtFRHGrFbCjWgEmpHAcdhDUbC3L.jpg",
       "background": "https://image.tmdb.org/t/p/w1280/ajztm40qDPqMONaSJhQ2PaNe2Xd.jpg",
       "releaseInfo": "2022",
@@ -21,7 +21,7 @@
       "type": "series",
       "name": "Sto lat samotności",
       "posterShape": "poster",
-      "description": "✨ AI Pick: Monumentalna saga o wielu pokoleniach poszukujących prawdy i zapomnienia.\n\n[Zakończony · 2 sez.]\n\nW ponadczasowym miasteczku Macondo siedem pokoleń rodziny Buendía szuka miłości i zapomnienia, bezskutecznie próbując uciec od przeszłości — i swojego przeznaczenia.",
+      "description": "✨ AI Pick: Monumentalna, magiczna saga rodzinna o miłości, losu i zapomnieniu.\n\n[Zakończony · 2 sez.]\n\nW ponadczasowym miasteczku Macondo siedem pokoleń rodziny Buendía szuka miłości i zapomnienia, bezskutecznie próbując uciec od przeszłości — i swojego przeznaczenia.",
       "poster": "https://image.tmdb.org/t/p/w500/2wPv8nJmXJRkG0qOGUZuDpvIgeT.jpg",
       "background": "https://image.tmdb.org/t/p/w1280/5mcc7J07f680Q88xeLClf5SIZtt.jpg",
       "releaseInfo": "2024",
@@ -29,39 +29,6 @@
       "genres": [
         "Dramat",
         "Sci-Fi & Fantasy"
-      ]
-    },
-    {
-      "id": "tt36985473",
-      "type": "series",
-      "name": "Cudownie dziwny świat Gumballa",
-      "posterShape": "poster",
-      "description": "[W trakcie · 2 sez.]\n\nNadszedł czas na powrót do Elmore – miasta, w którym prawa rzeczywistości to tylko żart, a życie rodzinne wymyka się wszelkim schematom. Gumball Watterson wciąga w wir przygód swojego brata Darwina, siostrę Anais i resztę ekscentrycznych mi",
-      "poster": "https://image.tmdb.org/t/p/w500/trI8cgk65G63ecmjnL5Nxrrllmj.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/xkhniKa1PGj78h3T9xDuV9jG8ZB.jpg",
-      "releaseInfo": "2025",
-      "imdbRating": "8.5",
-      "genres": [
-        "Animacja",
-        "Familijny",
-        "Komedia",
-        "Sci-Fi & Fantasy"
-      ]
-    },
-    {
-      "id": "tt12637874",
-      "type": "series",
-      "name": "Fallout",
-      "posterShape": "poster",
-      "description": "[W trakcie · 2 sez.]\n\nOpowieść o bogactwie i nędzy w świecie, w którym nie ma już prawie nic do posiadania. 200 lat po jądrowej apokalipsie łagodni mieszkańcy luksusowych schronów przeciwatomowych zmuszeni są powrócić do napromieniowanego piekła, które pozostawi",
-      "poster": "https://image.tmdb.org/t/p/w500/c15BtJxCXMrISLVmysdsnZUPQft.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/coaPCIqQBPUZsOnJcWZxhaORcDT.jpg",
-      "releaseInfo": "2024",
-      "imdbRating": "8.3",
-      "genres": [
-        "Akcja i Przygoda",
-        "Sci-Fi & Fantasy",
-        "Dramat"
       ]
     },
     {
@@ -78,6 +45,23 @@
         "Akcja i Przygoda",
         "Sci-Fi & Fantasy",
         "Komedia"
+      ]
+    },
+    {
+      "id": "tt7216636",
+      "type": "series",
+      "name": "Hazbin Hotel",
+      "posterShape": "poster",
+      "description": "[W trakcie · 5 sez.]\n\nCharlie Gwiazda Zaranna, księżniczka Piekieł, próbuje przekonać anioły i demony, że dusze da się odkupić. Śpiewaj i przeklinaj do wtóru tej animowanej muzycznej komedii dla dorosłych, która opowiada o drugiej szansie.",
+      "poster": "https://image.tmdb.org/t/p/w500/aVYHMW8pdzJ9qG1OGRMKyGy9xor.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/9K6QtLqyocVHgIZe4yqCIl1q2ZR.jpg",
+      "releaseInfo": "2024",
+      "imdbRating": "7.6",
+      "genres": [
+        "Animacja",
+        "Komedia",
+        "Dramat",
+        "Sci-Fi & Fantasy"
       ]
     },
     {
@@ -114,20 +98,19 @@
       ]
     },
     {
-      "id": "tt7216636",
+      "id": "tt12637874",
       "type": "series",
-      "name": "Hazbin Hotel",
+      "name": "Fallout",
       "posterShape": "poster",
-      "description": "[W trakcie · 5 sez.]\n\nCharlie Gwiazda Zaranna, księżniczka Piekieł, próbuje przekonać anioły i demony, że dusze da się odkupić. Śpiewaj i przeklinaj do wtóru tej animowanej muzycznej komedii dla dorosłych, która opowiada o drugiej szansie.",
-      "poster": "https://image.tmdb.org/t/p/w500/aVYHMW8pdzJ9qG1OGRMKyGy9xor.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/9K6QtLqyocVHgIZe4yqCIl1q2ZR.jpg",
+      "description": "[W trakcie · 2 sez.]\n\nOpowieść o bogactwie i nędzy w świecie, w którym nie ma już prawie nic do posiadania. 200 lat po jądrowej apokalipsie łagodni mieszkańcy luksusowych schronów przeciwatomowych zmuszeni są powrócić do napromieniowanego piekła, które pozostawi",
+      "poster": "https://image.tmdb.org/t/p/w500/c15BtJxCXMrISLVmysdsnZUPQft.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/coaPCIqQBPUZsOnJcWZxhaORcDT.jpg",
       "releaseInfo": "2024",
-      "imdbRating": "7.6",
+      "imdbRating": "8.3",
       "genres": [
-        "Animacja",
-        "Komedia",
-        "Dramat",
-        "Sci-Fi & Fantasy"
+        "Akcja i Przygoda",
+        "Sci-Fi & Fantasy",
+        "Dramat"
       ]
     },
     {
@@ -177,6 +160,22 @@
       ]
     },
     {
+      "id": "tt27610198",
+      "type": "series",
+      "name": "Obłędny Cyfrowy Cyrk",
+      "posterShape": "poster",
+      "description": "[Miniserial · 9 odc.]\n\nKobieta zostaje uwięziona w dziwacznym wirtualnym świecie wraz z pięcioma innymi osobami. Wszyscy są zdani na łaskę i niełaskę szalonej sztucznej inteligencji.",
+      "poster": "https://image.tmdb.org/t/p/w500/seZBGduFbzhXORFufwf2Woo2ug2.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/3fQPswQc7mT3Q3tSNqnZtyUpEgN.jpg",
+      "releaseInfo": "2023",
+      "imdbRating": "8.1",
+      "genres": [
+        "Animacja",
+        "Komedia",
+        "Sci-Fi & Fantasy"
+      ]
+    },
+    {
       "id": "tt12327578",
       "type": "series",
       "name": "Star Trek: Nieznane nowe światy",
@@ -192,18 +191,19 @@
       ]
     },
     {
-      "id": "tt27610198",
+      "id": "tt28230655",
       "type": "series",
-      "name": "Obłędny Cyfrowy Cyrk",
+      "name": "Among Us",
       "posterShape": "poster",
-      "description": "[Miniserial · 9 odc.]\n\nKobieta zostaje uwięziona w dziwacznym wirtualnym świecie wraz z pięcioma innymi osobami. Wszyscy są zdani na łaskę i niełaskę szalonej sztucznej inteligencji.",
-      "poster": "https://image.tmdb.org/t/p/w500/seZBGduFbzhXORFufwf2Woo2ug2.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/3fQPswQc7mT3Q3tSNqnZtyUpEgN.jpg",
-      "releaseInfo": "2023",
-      "imdbRating": "8.1",
+      "description": "[W trakcie · 1 sez.]\n\nEccentric, monochromatic crewmates of a ship transporting junk across the galaxy must root out an Impostor in their midst before they fall victim to its villainous designs.",
+      "poster": "https://image.tmdb.org/t/p/w500/ourBbG4B1dAjfFUCzuUYEZpR101.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/zoa11EvyuasC3j7PmH1QGftrSvf.jpg",
+      "releaseInfo": "2026",
+      "imdbRating": "7.2",
       "genres": [
         "Animacja",
         "Komedia",
+        "Tajemnica",
         "Sci-Fi & Fantasy"
       ]
     },
@@ -221,23 +221,6 @@
         "Animacja",
         "Komedia",
         "Akcja i Przygoda",
-        "Sci-Fi & Fantasy"
-      ]
-    },
-    {
-      "id": "tt28230655",
-      "type": "series",
-      "name": "Among Us",
-      "posterShape": "poster",
-      "description": "[W trakcie · 1 sez.]\n\nEccentric, monochromatic crewmates of a ship transporting junk across the galaxy must root out an Impostor in their midst before they fall victim to its villainous designs.",
-      "poster": "https://image.tmdb.org/t/p/w500/ourBbG4B1dAjfFUCzuUYEZpR101.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/zoa11EvyuasC3j7PmH1QGftrSvf.jpg",
-      "releaseInfo": "2026",
-      "imdbRating": "7.2",
-      "genres": [
-        "Animacja",
-        "Komedia",
-        "Tajemnica",
         "Sci-Fi & Fantasy"
       ]
     },

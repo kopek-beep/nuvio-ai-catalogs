@@ -1,28 +1,11 @@
 {
   "metas": [
     {
-      "id": "tt5198068",
-      "type": "movie",
-      "name": "Sekret wilczej gromady",
-      "posterShape": "poster",
-      "description": "✨ AI Pick: Magiczna i wciągająca animacja o młodej łowczyni i wilczej watahcie.\n\n🔊 PL dubbing lub lektor\n\nMłoda łowczyni wyrusza wraz z ojcem do Irlandii, by zapolować na ostatnią wilczą watahę. Wkrótce zaprzyjaźnia się jednak z ceniącą wolność dziewczynką z tajemniczego plemienia, którego członkowie podobno zamieniają się nocą w wilki.",
-      "poster": "https://image.tmdb.org/t/p/w500/7lrVOCC3mW6nki4Tjb1THtHhcch.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/3zTbERSBLh7waK9811RTKGAcG86.jpg",
-      "releaseInfo": "2020",
-      "imdbRating": "8.0",
-      "genres": [
-        "Animacja",
-        "Familijny",
-        "Przygodowy",
-        "Fantasy"
-      ]
-    },
-    {
       "id": "tt4302938",
       "type": "movie",
       "name": "Kubo i dwie struny",
       "posterShape": "poster",
-      "description": "✨ AI Pick: Niesamowite arcydzieło stop-motion pełne epickich przygód i magii.\n\n🔊 PL dubbing lub lektor\n\nKubo jest dobrym, pokornym chłopcem, który u boku matki mieszka w skromnej wiosce na końcu świata. Każdy dzień toczy się tym samym spokojnym rytmem - do czasu, kiedy chłopca odwiedza duch przeszłości, który zmienia jego przeznaczenie. Aby p",
+      "description": "✨ AI Pick: Magiczna i widowiskowa opowieść o odważnym chłopcu i jego przygodach.\n\n🔊 PL dubbing lub lektor\n\nKubo jest dobrym, pokornym chłopcem, który u boku matki mieszka w skromnej wiosce na końcu świata. Każdy dzień toczy się tym samym spokojnym rytmem - do czasu, kiedy chłopca odwiedza duch przeszłości, który zmienia jego przeznaczenie. Aby p",
       "poster": "https://image.tmdb.org/t/p/w500/ihuSgCnL2bqOZRhiecdmehfNLHj.jpg",
       "background": "https://image.tmdb.org/t/p/w1280/bhspYsRMHgMqzUlxiVpIY8OrqMt.jpg",
       "releaseInfo": "2016",
@@ -38,7 +21,7 @@
       "type": "movie",
       "name": "Naprzód",
       "posterShape": "poster",
-      "description": "✨ AI Pick: Dwaj bracia elfów wyruszają w poszukiwaniu dawnej magii.\n\n🔊 PL dubbing lub lektor\n\nJanko i Bogdan, dwóch nastoletnich braci elfów postanawia zbadać, czy magia wciąż istnieje. Chłopcy otrzymują na 16. urodziny Janka zaklęcie, dzięki któremu będą mogli przywołać do życia swojego nieżyjącego tatę. Uda się im to jednak tylko",
+      "description": "✨ AI Pick: Dwaj bracia elfy wyruszają w niezwykłą podróż, by odkryć magię.\n\n🔊 PL dubbing lub lektor\n\nJanko i Bogdan, dwóch nastoletnich braci elfów postanawia zbadać, czy magia wciąż istnieje. Chłopcy otrzymują na 16. urodziny Janka zaklęcie, dzięki któremu będą mogli przywołać do życia swojego nieżyjącego tatę. Uda się im to jednak tylko",
       "poster": "https://image.tmdb.org/t/p/w500/osbGSM8bKwXuVkp5TDEcmNFy2BS.jpg",
       "background": "https://image.tmdb.org/t/p/w1280/bcT8CaBIj086WVD7K529h78eujb.jpg",
       "releaseInfo": "2020",
@@ -52,20 +35,38 @@
       ]
     },
     {
-      "id": "tt0120794",
+      "id": "tt1754656",
       "type": "movie",
-      "name": "Książę Egiptu",
+      "name": "Mały Książę",
       "posterShape": "poster",
-      "description": "✨ AI Pick: Klasyczna animowana historia o wielkiej przygodzie i odwadze.\n\n🎙️ PL dubbing prawdopodobny · 📺 Apple TV Store, Amazon Video, CHILI\n\nFilm animowany podejmujący tematykę biblijną. Historia dwu młodych ludzi, którzy wychowywali  się razem, przekonani o tym, że są braćmi. Stopniowo ich drogi się rozchodzą: jeden zostaje faraonem, drugi - przywódcą Żydów w Egipcie.",
-      "poster": "https://image.tmdb.org/t/p/w500/xwrii4JHvurF41StfcIswKZNv2J.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/565DYYXgdRYMiETLi2EDx4p7s92.jpg",
-      "releaseInfo": "1998",
-      "imdbRating": "7.3",
+      "description": "✨ AI Pick: Poruszająca i mądra opowieść oparta na klasycznej książce.\n\n🎙️ PL dubbing prawdopodobny · 📺 Player, Amazon Video, Premiery Canal+\n\nMała Dziewczynka zaprzyjaźnia się z ekscentrycznym staruszkiem z sąsiedztwa, który przedstawia się jako Pilot. Nowy znajomy opowiada jej o niezwykłym świecie, gdzie wszystko jest możliwe. Świecie, do którego dawno temu zaprosił go przyjacie",
+      "poster": "https://image.tmdb.org/t/p/w500/lWEr6yIKZe4iVNDyHqyKbDhWG9V.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/ackk6QMSECnqWC2H73lKXs8J5iY.jpg",
+      "releaseInfo": "2015",
+      "imdbRating": "7.6",
       "genres": [
         "Przygodowy",
         "Animacja",
-        "Dramat",
+        "Fantasy",
         "Familijny"
+      ]
+    },
+    {
+      "id": "tt15339456",
+      "type": "movie",
+      "name": "Marcel Muszelka w różowych bucikach",
+      "posterShape": "poster",
+      "description": "✨ AI Pick: Urocza, pełna optymizmu opowieść o małej muszelce.\n\n🎙️ PL dubbing prawdopodobny · 📺 Apple TV Store, Amazon Video, Rakuten TV\n\nMarcel to urocza muszelka o wzroście jednego cala, która wiedzie barwne życie ze swoją babcią Connie i ich ulubieńcem Alanem. Kiedyś byli częścią całej społeczności muszelek, teraz żyją samotnie jako jedyni ocalali z tajemniczej tragedii. A",
+      "poster": "https://image.tmdb.org/t/p/w500/ynzqRYXPcllkgYyaKqUl2hgYGI8.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/9BdKWHQP9bmWnAhziBAX7IUT9Gi.jpg",
+      "releaseInfo": "2022",
+      "imdbRating": "7.6",
+      "genres": [
+        "Animacja",
+        "Komedia",
+        "Dramat",
+        "Familijny",
+        "Fantasy"
       ]
     },
     {
@@ -73,7 +74,7 @@
       "type": "movie",
       "name": "Krudowie 2: Nowa era",
       "posterShape": "poster",
-      "description": "✨ AI Pick: Prehistoryczna rodzina odkrywa zupełnie nowy, zwariowany świat.\n\n🔊 PL dubbing lub lektor\n\nPierwsza prehistoryczna rodzina jest gotowa na kolejną niezapomnianą przygodę! Krudowie przeżyli bestie z kłami, klęski żywiołowe, a nawet młodą miłość, jednak teraz muszą stawić czoła jeszcze większemu wyzwaniu: kolejnej rodzinie! W poszuk",
+      "description": "✨ AI Pick: Prehistoryczna rodzina stawia czoła nowym, zabawnym wyzwaniom.\n\n🔊 PL dubbing lub lektor\n\nPierwsza prehistoryczna rodzina jest gotowa na kolejną niezapomnianą przygodę! Krudowie przeżyli bestie z kłami, klęski żywiołowe, a nawet młodą miłość, jednak teraz muszą stawić czoła jeszcze większemu wyzwaniu: kolejnej rodzinie! W poszuk",
       "poster": "https://image.tmdb.org/t/p/w500/rbp1xIeKQGbocG5JR567sIDBAux.jpg",
       "background": "https://image.tmdb.org/t/p/w1280/ytTQoYkdpsgtfDWrNFCei8Mfbxu.jpg",
       "releaseInfo": "2020",
@@ -87,68 +88,71 @@
       ]
     },
     {
-      "id": "tt2262227",
+      "id": "tt2277860",
       "type": "movie",
-      "name": "Księga życia",
+      "name": "Gdzie jest Dory",
       "posterShape": "poster",
-      "description": "✨ AI Pick: Barwna, meksykańska podróż przez krainę zmarłych pełna muzyki.\n\n🎙️ PL dubbing prawdopodobny · 📺 Disney Plus, Apple TV Store, YouTube\n\nDwóch potężnych magów zakłada się o to, czy ludzie są istotami o czystych sercach. Wśród ludzi poddanych próbie są dwaj bohaterowie filmu: Manolo - młody matador, który marzy, by zostać muzykiem i Joaquin - sportowiec i duma rodzinnego mias",
-      "poster": "https://image.tmdb.org/t/p/w500/2zelrN7sUycekAm5Z357oatEsnr.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/b0XkgWgCBurkCZdNXp7kEZdgxEi.jpg",
-      "releaseInfo": "2014",
+      "description": "✨ AI Pick: Barwna podwodna wyprawa w poszukiwaniu zapomnianej rodziny Dory.\n\n🎙️ PL dubbing prawdopodobny · 📺 Disney Plus, Apple TV Store, Player\n\nDory jest uroczą rybką, którą cierpi na pewną przypadłość - brak pamięci krótkotrwałej. Gdy była mała, kochający rodzice z całych sił starali się ustrzec ją przed niebezpieczeństwem. Pewnego dnia jednak Dory wpadła w prąd oceaniczny, który",
+      "poster": "https://image.tmdb.org/t/p/w500/4dUrWFhJKnMOCxlo9Hgy2Z4mmGr.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/wijltj1toRcicHlCn8Cpsp4yPXe.jpg",
+      "releaseInfo": "2016",
       "imdbRating": "7.2",
+      "genres": [
+        "Przygodowy",
+        "Animacja",
+        "Familijny"
+      ]
+    },
+    {
+      "id": "tt5198068",
+      "type": "movie",
+      "name": "Sekret wilczej gromady",
+      "posterShape": "poster",
+      "description": "✨ AI Pick: Wciągająca animacja pełna tajemnic i dzikiej przyrody.\n\n🔊 PL dubbing lub lektor\n\nMłoda łowczyni wyrusza wraz z ojcem do Irlandii, by zapolować na ostatnią wilczą watahę. Wkrótce zaprzyjaźnia się jednak z ceniącą wolność dziewczynką z tajemniczego plemienia, którego członkowie podobno zamieniają się nocą w wilki.",
+      "poster": "https://image.tmdb.org/t/p/w500/7lrVOCC3mW6nki4Tjb1THtHhcch.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/3zTbERSBLh7waK9811RTKGAcG86.jpg",
+      "releaseInfo": "2020",
+      "imdbRating": "8.0",
       "genres": [
         "Animacja",
         "Familijny",
+        "Przygodowy",
         "Fantasy"
       ]
     },
     {
-      "id": "tt0118617",
+      "id": "tt5257726",
       "type": "movie",
-      "name": "Anastazja",
+      "name": "Hej Arnold! W dżungli",
       "posterShape": "poster",
-      "description": "✨ AI Pick: Porywająca opowieść o tajemniczej księżniczce i jej poszukiwaniu.\n\n🎙️ PL dubbing prawdopodobny · 📺 Disney Plus, Apple TV Store, YouTube\n\nRok 1913. Dynastia Romanowów przygotowuje się do uroczystych obchodów 300. rocznicy objęcia władzy nad Rosją. Niekwestionowaną królową wydanego z tej okazji wspaniałego balu jest młoda księżniczka Anastazja. Anastazję zasmuca fakt, że jej u",
-      "poster": "https://image.tmdb.org/t/p/w500/ksg6uG5W67wygHwaZIHiPUXx8yd.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/h6VshReCGaGQoaGZwT2wqiqrcZW.jpg",
-      "releaseInfo": "1997",
-      "imdbRating": "7.2",
+      "description": "✨ AI Pick: Arnold i jego klasa ruszają na wielką wycieczkę do dżungli.\n\n🎙️ PL dubbing prawdopodobny · 📺 SkyShowtime, Sky Showtime Amazon Channel\n\nKlasa Arnolda Niedużego wyrusza na wycieczkę samolotem do San Lorenzo. W pewnym momencie chłopiec orientuje się, że uczestnikom wyprawy grozi niebezpieczeństwo. Jedyna szansa na szczęśliwy powrót do domu wiąże się rozwiązaniem zagadki tajem",
+      "poster": "https://image.tmdb.org/t/p/w500/asBhWDiqGxelve0DtMfMFIzR0Jm.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/eWMHecmPAbOCqALSrq45Jqj4BhF.jpg",
+      "releaseInfo": "2018",
+      "imdbRating": "7.4",
       "genres": [
+        "Familijny",
+        "Komedia",
         "Animacja",
-        "Familijny",
-        "Fantasy",
-        "Przygodowy"
-      ]
-    },
-    {
-      "id": "tt6737834",
-      "type": "movie",
-      "name": "Tarapaty",
-      "posterShape": "poster",
-      "description": "✨ AI Pick: Polska, dynamiczna komedia kryminalna pełna zagadek dla dzieci.\n\n🎙️ Polski oryginał\n\nPrzyjaźń to wcale nie jest taka prosta sprawa i Julka dobrze o tym wie. Ma 12 lat, chodzi do szkoły z internatem i jeszcze nigdy nie miała prawdziwej przyjaciółki. Zaczynają się wakacje, a razem z nimi kłopoty. Julka zamiast do rodziców w K",
-      "poster": "https://image.tmdb.org/t/p/w500/pkl9utbampLzGGjNpathxy3XAah.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/xWmbQHAu2gyEy5wDImz7mNc7ORG.jpg",
-      "releaseInfo": "2017",
-      "imdbRating": "5.5",
-      "genres": [
-        "Familijny",
-        "Przygodowy"
-      ]
-    },
-    {
-      "id": "tt1754656",
-      "type": "movie",
-      "name": "Mały Książę",
-      "posterShape": "poster",
-      "description": "✨ AI Pick: Piękna adaptacja poetyckiej i pouczającej baśni dla każdego.\n\n🎙️ PL dubbing prawdopodobny · 📺 Player, Amazon Video, Premiery Canal+\n\nMała Dziewczynka zaprzyjaźnia się z ekscentrycznym staruszkiem z sąsiedztwa, który przedstawia się jako Pilot. Nowy znajomy opowiada jej o niezwykłym świecie, gdzie wszystko jest możliwe. Świecie, do którego dawno temu zaprosił go przyjacie",
-      "poster": "https://image.tmdb.org/t/p/w500/lWEr6yIKZe4iVNDyHqyKbDhWG9V.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/ackk6QMSECnqWC2H73lKXs8J5iY.jpg",
-      "releaseInfo": "2015",
-      "imdbRating": "7.6",
-      "genres": [
         "Przygodowy",
+        "film TV",
+        "Fantasy"
+      ]
+    },
+    {
+      "id": "tt5851904",
+      "type": "movie",
+      "name": "Wielki zły lis i inne opowieści",
+      "posterShape": "poster",
+      "description": "✨ AI Pick: Trzy zabawne i urocze historie ze życia zwierząt gospodarskich.\n\n🎙️ PL dubbing prawdopodobny · 📺 CDA Premium, Polsat Box Go\n\nTrzy historie, w których zwierzęta gospodarcze przeżywają niezwykle przygody.",
+      "poster": "https://image.tmdb.org/t/p/w500/opduaXaTUpekvNUkLE7ccXfYmBb.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/xte6dUGLvFss0ZJIau9avtrfTQR.jpg",
+      "releaseInfo": "2017",
+      "imdbRating": "7.4",
+      "genres": [
+        "Familijny",
         "Animacja",
-        "Fantasy",
-        "Familijny"
+        "Komedia"
       ]
     },
     {
@@ -156,7 +160,7 @@
       "type": "movie",
       "name": "Zima w Dolinie Muminków",
       "posterShape": "poster",
-      "description": "✨ AI Pick: Klimatyczna, zimowa opowieść z ukochanymi Muminkami.\n\n🎙️ Polski oryginał\n\nFilm opowiada o przygotowaniach rodziny Muminków do zimy oraz ich zimowym śnie, przerywanym jednak niespodziewanymi wydarzeniami: pojawieniem się niesfornego Gryzilepka, odwiedzinami u Tutki, mieszkającej nad morzem, przygodami małej Mir, u",
+      "description": "✨ AI Pick: Ciepła, zimowa opowieść idealna na chłodne grudniowe wieczory.\n\n🎙️ Polski oryginał\n\nFilm opowiada o przygotowaniach rodziny Muminków do zimy oraz ich zimowym śnie, przerywanym jednak niespodziewanymi wydarzeniami: pojawieniem się niesfornego Gryzilepka, odwiedzinami u Tutki, mieszkającej nad morzem, przygodami małej Mir, u",
       "poster": "https://image.tmdb.org/t/p/w500/i1L5EdgObyLPEjRe0MV1GEJY4u3.jpg",
       "background": "https://image.tmdb.org/t/p/w1280/p0TpovlSFovv37dTxb3B75DT0mt.jpg",
       "releaseInfo": "1987",
@@ -169,11 +173,60 @@
       ]
     },
     {
+      "id": "tt1028532",
+      "type": "movie",
+      "name": "Mój przyjaciel Hachiko",
+      "posterShape": "poster",
+      "description": "✨ AI Pick: Niezwykle poruszająca historia o wiernej przyjaźni psa i człowieka.\n\n🔊 PL dubbing lub lektor · 📺 CDA Premium, Player, Amazon Video\n\nFilm jest oparty na prawdziwych wydarzeniach. Profesor Parker Wilson za namową córki przyjmuje pod swój dach szczeniaka. Od tej pory psa i człowieka łączy niezwykła więź. Pies Hachiko codziennie odprowadza swego pana o tej samej godzinie na",
+      "poster": "https://image.tmdb.org/t/p/w500/20DvzWdvFC2if2K01I8hag0sUX4.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/gOeSj4YzwxZb6FgcYPRK2hEzTdt.jpg",
+      "releaseInfo": "2009",
+      "imdbRating": "8.1",
+      "genres": [
+        "Dramat",
+        "Familijny"
+      ]
+    },
+    {
+      "id": "tt0120794",
+      "type": "movie",
+      "name": "Książę Egiptu",
+      "posterShape": "poster",
+      "description": "✨ AI Pick: Wspaniała, epicka animacja o przyjaźni i wielkich wyzwaniach.\n\n🎙️ PL dubbing prawdopodobny · 📺 Apple TV Store, Amazon Video, CHILI\n\nFilm animowany podejmujący tematykę biblijną. Historia dwu młodych ludzi, którzy wychowywali  się razem, przekonani o tym, że są braćmi. Stopniowo ich drogi się rozchodzą: jeden zostaje faraonem, drugi - przywódcą Żydów w Egipcie.",
+      "poster": "https://image.tmdb.org/t/p/w500/xwrii4JHvurF41StfcIswKZNv2J.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/565DYYXgdRYMiETLi2EDx4p7s92.jpg",
+      "releaseInfo": "1998",
+      "imdbRating": "7.3",
+      "genres": [
+        "Przygodowy",
+        "Animacja",
+        "Dramat",
+        "Familijny"
+      ]
+    },
+    {
+      "id": "tt0088216",
+      "type": "movie",
+      "name": "Szczęśliwe dni Muminków",
+      "posterShape": "poster",
+      "description": "✨ AI Pick: Klasyczne, pełne uroku przygody kochanych Muminków.\n\n🎙️ Polski oryginał\n\nMuminki wspominają najmilsze chwile swego życia. Tatuś - swoje dzieciństwo, Muminek - jak z Ryjkiem i Włóczykijem wyruszyli, by dowiedzieć się, czy rzeczywiście Ziemi zagraża kometa, Mamusia - niesamowitą wizytę przybyszów z kosmosu...",
+      "poster": "https://image.tmdb.org/t/p/w500/sdFD9t8UKz17NXYcbToMUXWNbgJ.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/7V93CmSMs4tpjzSupLl9DGY1Eye.jpg",
+      "releaseInfo": "1985",
+      "imdbRating": "10.0",
+      "genres": [
+        "Animacja",
+        "Fantasy",
+        "Przygodowy",
+        "Familijny"
+      ]
+    },
+    {
       "id": "tt13701202",
       "type": "movie",
       "name": "Świat Miraculum: Londyn, na krawędzi czasu",
       "posterShape": "poster",
-      "description": "✨ AI Pick: Superbohaterowie w emocjonującej podróży w czasie po Londynie.\n\n🎙️ PL dubbing prawdopodobny · 📺 Disney Plus\n\nAby ocalić przyszłość przed straszliwym losem, Marinette staje się Chronodronką i wraz z Królix próbuje pokonać tajemniczego podróżnika w czasie. Kim jest nowy superzłoczyńca i dlaczego ma obsesję na punkcie ujawnienia sekretnej tożsamości",
+      "description": "✨ AI Pick: Superbohaterska akcja i podróże w czasie z uwielbianymi bohaterami.\n\n🎙️ PL dubbing prawdopodobny · 📺 Disney Plus\n\nAby ocalić przyszłość przed straszliwym losem, Marinette staje się Chronodronką i wraz z Królix próbuje pokonać tajemniczego podróżnika w czasie. Kim jest nowy superzłoczyńca i dlaczego ma obsesję na punkcie ujawnienia sekretnej tożsamości",
       "poster": "https://image.tmdb.org/t/p/w500/mafWH3DOwJkLgzEn2nhoP7zNzbv.jpg",
       "background": "https://image.tmdb.org/t/p/w1280/cBTwQKMd7Vn6rGTGBtoFLIfj7uM.jpg",
       "releaseInfo": "2024",
@@ -187,43 +240,11 @@
       ]
     },
     {
-      "id": "tt5851904",
-      "type": "movie",
-      "name": "Wielki zły lis i inne opowieści",
-      "posterShape": "poster",
-      "description": "✨ AI Pick: Urocze i pełne humoru krótkie opowieści o życiu na wsi.\n\n🎙️ PL dubbing prawdopodobny · 📺 CDA Premium, Polsat Box Go\n\nTrzy historie, w których zwierzęta gospodarcze przeżywają niezwykle przygody.",
-      "poster": "https://image.tmdb.org/t/p/w500/opduaXaTUpekvNUkLE7ccXfYmBb.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/xte6dUGLvFss0ZJIau9avtrfTQR.jpg",
-      "releaseInfo": "2017",
-      "imdbRating": "7.4",
-      "genres": [
-        "Familijny",
-        "Animacja",
-        "Komedia"
-      ]
-    },
-    {
-      "id": "tt2277860",
-      "type": "movie",
-      "name": "Gdzie jest Dory",
-      "posterShape": "poster",
-      "description": "✨ AI Pick: Zabawna i wzruszająca podwodna wyprawa w poszukiwaniu zapomnienia.\n\n🎙️ PL dubbing prawdopodobny · 📺 Disney Plus, Apple TV Store, Player\n\nDory jest uroczą rybką, którą cierpi na pewną przypadłość - brak pamięci krótkotrwałej. Gdy była mała, kochający rodzice z całych sił starali się ustrzec ją przed niebezpieczeństwem. Pewnego dnia jednak Dory wpadła w prąd oceaniczny, który",
-      "poster": "https://image.tmdb.org/t/p/w500/4dUrWFhJKnMOCxlo9Hgy2Z4mmGr.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/wijltj1toRcicHlCn8Cpsp4yPXe.jpg",
-      "releaseInfo": "2016",
-      "imdbRating": "7.2",
-      "genres": [
-        "Przygodowy",
-        "Animacja",
-        "Familijny"
-      ]
-    },
-    {
       "id": "tt6324278",
       "type": "movie",
       "name": "O Yeti!",
       "posterShape": "poster",
-      "description": "✨ AI Pick: Ciepła opowieść o przyjaźni dzieci z niezwykłym stworem Yeti.\n\n🎙️ PL dubbing prawdopodobny · 📺 Netflix, SkyShowtime, Sky Showtime Amazon Channel\n\nPrzed nami niezwykła przygoda – wprost z tłocznych ulic Szanghaju trafimy w zapierające dech w piersiach krajobrazy Himalajów. Kiedy nastolatka Yi spotyka młodego Yeti na dachu apartamentowca, w którym mieszka, ona i jej psotni przyjaciele",
+      "description": "✨ AI Pick: Niezwykła wyprawa z uroczym stworkiem prosto z Szanghaju.\n\n🎙️ PL dubbing prawdopodobny · 📺 Netflix, SkyShowtime, Sky Showtime Amazon Channel\n\nPrzed nami niezwykła przygoda – wprost z tłocznych ulic Szanghaju trafimy w zapierające dech w piersiach krajobrazy Himalajów. Kiedy nastolatka Yi spotyka młodego Yeti na dachu apartamentowca, w którym mieszka, ona i jej psotni przyjaciele",
       "poster": "https://image.tmdb.org/t/p/w500/6mdnM4KKEQkzqa7cl3q3E3cEO6Y.jpg",
       "background": "https://image.tmdb.org/t/p/w1280/jXk3ZMq7n4ugOqKYq0CtMn3gia8.jpg",
       "releaseInfo": "2019",
@@ -233,6 +254,208 @@
         "Animacja",
         "Przygodowy",
         "Komedia",
+        "Fantasy"
+      ]
+    },
+    {
+      "id": "tt0088727",
+      "type": "movie",
+      "name": "Ania z Zielonego Wzgórza",
+      "posterShape": "poster",
+      "description": "📝 PL lektor lub napisy\n\nFilm opowiada o młodej, osieroconej dziewczynie Ani Shirley. Na co dzień zmaga się ona z otaczającym ją cierpieniem, a jednak nie poddaje się mu i zatapia w lepszym świecie - świecie wyobraźni. Pewnego dnia los się do niej uśmiecha - zostaj",
+      "poster": "https://image.tmdb.org/t/p/w500/s1tAR1rcFRbccmYxbkitcgGN9E3.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/6xAusbYT757s3Nm4z7Xc6JJ5gRN.jpg",
+      "releaseInfo": "1985",
+      "imdbRating": "8.6",
+      "genres": [
+        "Familijny",
+        "Dramat"
+      ]
+    },
+    {
+      "id": "tt0102278",
+      "type": "movie",
+      "name": "Latające machiny kontra Pan Samochodzik",
+      "posterShape": "poster",
+      "description": "🎙️ Polski oryginał\n\nPolski film fabularny dla młodzieży, w którego scenariuszu zostały wykorzystane niektóre wątki zawarte w powieści Zbigniewa Nienackiego Pan Samochodzik i złota rękawica.",
+      "poster": "https://image.tmdb.org/t/p/w500/meNVNTW6nihEbgNGltVQMuEPlvY.jpg",
+      "releaseInfo": "1991",
+      "imdbRating": "4.3",
+      "genres": [
+        "Familijny",
+        "Przygodowy",
+        "Akcja"
+      ]
+    },
+    {
+      "id": "tt39288671",
+      "type": "movie",
+      "name": "Psoty",
+      "posterShape": "poster",
+      "description": "🎙️ Polski oryginał\n\nNastolatka mieszkająca z wiecznie zapracowanymi rodzicami zaprzyjaźnia się z bezdomnym psem i zmienia go w internetową gwiazdę, co ma zaskakujący wpływ na jej rodzinę.",
+      "poster": "https://image.tmdb.org/t/p/w500/fddlkJGlz3W9QE1s5BcFUbPKbns.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/pc4wuqhvjdKSno3OAx8rAYgknnn.jpg",
+      "releaseInfo": "2026",
+      "imdbRating": "5.9",
+      "genres": [
+        "Familijny",
+        "Przygodowy",
+        "Komedia"
+      ]
+    },
+    {
+      "id": "tt0365790",
+      "type": "movie",
+      "name": "Sto Minut Wakacji",
+      "posterShape": "poster",
+      "description": "🎙️ Polski oryginał\n\nA reporter and his son film a popular actress spending vacation with her daughter.",
+      "poster": "https://image.tmdb.org/t/p/w500/beHuT1bGDT002eX5VUcoYezommc.jpg",
+      "releaseInfo": "2001",
+      "imdbRating": "6.1",
+      "genres": [
+        "Familijny",
+        "Przygodowy",
+        "film TV"
+      ]
+    },
+    {
+      "id": "tt35520229",
+      "type": "movie",
+      "name": "Oskar, Patka i złoto Bałtyku",
+      "posterShape": "poster",
+      "description": "🎙️ Polski oryginał\n\nKolejna ciepła i optymistyczna opowieść o przygodach dwójki nietypowych przyjaciół – chłopca marzyciela i popularnego aktora. Tym razem poszukiwania skarbu prowadzą bohaterów przez znane i nieznane zakątki Gdańska, Sopotu i Gdyni – trzech m",
+      "poster": "https://image.tmdb.org/t/p/w500/mVkNXP2yImSvfOxXyT972w8iJ5A.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/unhxSrPG8QCNqu31k3HBrVywBi5.jpg",
+      "releaseInfo": "2025",
+      "imdbRating": "4.4",
+      "genres": [
+        "Familijny",
+        "Przygodowy"
+      ]
+    },
+    {
+      "id": "tt1731767",
+      "type": "movie",
+      "name": "Scooby-Doo! Wakacje z duchami",
+      "posterShape": "poster",
+      "description": "🎙️ PL dubbing prawdopodobny · 📺 Apple TV Store, YouTube, Amazon Video\n\nWitamy na obozie Mały Łoś - gdzie opiekunowie są przyjaźni, zabawy nigdy się nie kończą, a legend i opowieści jest co nie miara. Co więcej, za każdym razem, gdy ktoś opowiada historię o duchach, potworne stwory naprawdę ożywają! Brygadę Det",
+      "poster": "https://image.tmdb.org/t/p/w500/eElppb1ZFqcY4F5Sp0b22ugGDC2.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/oVROUaJkzEBAlNbUKnXQiiKbJRf.jpg",
+      "releaseInfo": "2010",
+      "imdbRating": "7.2",
+      "genres": [
+        "Animacja",
+        "Komedia",
+        "Familijny",
+        "Tajemnica"
+      ]
+    },
+    {
+      "id": "tt0092054",
+      "type": "movie",
+      "name": "Tato, nie bój się dentysty",
+      "posterShape": "poster",
+      "description": "🎙️ Polski oryginał\n\nPewien mężczyzna, odważny spadochroniarz, ma problem z bolącym zębem, jednak boi się pójść do dentysty. Zaprowadza go do niego jego kilkuletni syn. W gabinecie oprócz dentysty oczekuje go pluszowa zabawka – \"Piesek w kratkę\", którą mężczyzn",
+      "poster": "https://image.tmdb.org/t/p/w500/oCokU7ApcQiitqp7EQR6A5o9YDw.jpg",
+      "releaseInfo": "1986",
+      "imdbRating": "7.5",
+      "genres": [
+        "Animacja",
+        "Familijny"
+      ]
+    },
+    {
+      "id": "tt0096948",
+      "type": "movie",
+      "name": "Bliskie spotkania z wesołym diabłem",
+      "posterShape": "poster",
+      "description": "🎙️ Polski oryginał\n\nOpowieść o tajemniczym diable, który dokucza turystom i mieszkańcom podgórskiej osady. Okazuje się być jednak stworzeniem przyjaznym, pomagając niepełnosprawnemu chłopcu. Czy diabełek da się złapać w przygotowywaną na siebie zasadzkę? Czy d",
+      "poster": "https://image.tmdb.org/t/p/w500/ai48GNvbMhPap0g4RqFkNYUAEIF.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/4JrLOU8PwoHTPKhNzJPadKDbGgn.jpg",
+      "releaseInfo": "1989",
+      "imdbRating": "6.4",
+      "genres": [
+        "Familijny",
+        "Fantasy"
+      ]
+    },
+    {
+      "id": "tt1865505",
+      "type": "movie",
+      "name": "Sekrety morza",
+      "posterShape": "poster",
+      "description": "🔊 PL dubbing lub lektor\n\nDziewczynka o imieniu Sirsza obchodzi swoje 6 urodziny. Nic nie wygląda tak, jakby chciała. Starszy brat jej dokucza, tata jest zatopiony w myślach, a mamy nie ma z nimi od dawna. Na domiar złego przyjeżdża zrzędząca babcia, która zamierza",
+      "poster": "https://image.tmdb.org/t/p/w500/6qEYOyWomPPyNMKBJChxiFe2e1k.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/mVLZvSe1Aa8CFKx0cInTamVZJrW.jpg",
+      "releaseInfo": "2014",
+      "imdbRating": "8.0",
+      "genres": [
+        "Familijny",
+        "Animacja",
+        "Fantasy"
+      ]
+    },
+    {
+      "id": "tt1014762",
+      "type": "movie",
+      "name": "Home - S.O.S. Ziemia!",
+      "posterShape": "poster",
+      "description": "🔊 PL dubbing lub lektor · 📺 Amazon Prime Video, GuideDoc, CDA Premium\n\nPodróż przez wszystkie kontynenty, której celem ma być zwrócenie uwagi świata na problemy oraz zagrożenia środowiska naturalnego: globalne ocieplenie, umierające lasy, wymieranie gatunków zwierząt, a także roślin oraz kończące się zasoby na",
+      "poster": "https://image.tmdb.org/t/p/w500/eAJQgFHFA9QUvvoCPOT9bXPGXUP.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/1WKtWXw6yfi5yGknLSvmJLhLa0R.jpg",
+      "releaseInfo": "2009",
+      "imdbRating": "8.5",
+      "genres": [
+        "Dokumentalny",
+        "Dramat",
+        "Familijny"
+      ]
+    },
+    {
+      "id": "tt0110767",
+      "type": "movie",
+      "name": "Panna z mokrą głową",
+      "posterShape": "poster",
+      "description": "🎙️ Polski oryginał\n\nTytułowa \"panna z mokrą głową\" to Irenka Borowska, pełna życia i energii panienka z dobrego domu. Trzynastolatka wiedzie radosny i beztroski żywot, ugania się po okolicy z wiernym czworonożnym przyjacielem, psem Drabem. Wszędzie jej pełno,",
+      "poster": "https://image.tmdb.org/t/p/w500/bpEF7w7cTRTSgl3efZUQy8CAVJY.jpg",
+      "releaseInfo": "1994",
+      "imdbRating": "5.6",
+      "genres": [
+        "Dramat",
+        "Familijny",
+        "Przygodowy"
+      ]
+    },
+    {
+      "id": "tt6737834",
+      "type": "movie",
+      "name": "Tarapaty",
+      "posterShape": "poster",
+      "description": "🎙️ Polski oryginał\n\nPrzyjaźń to wcale nie jest taka prosta sprawa i Julka dobrze o tym wie. Ma 12 lat, chodzi do szkoły z internatem i jeszcze nigdy nie miała prawdziwej przyjaciółki. Zaczynają się wakacje, a razem z nimi kłopoty. Julka zamiast do rodziców w K",
+      "poster": "https://image.tmdb.org/t/p/w500/pkl9utbampLzGGjNpathxy3XAah.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/xWmbQHAu2gyEy5wDImz7mNc7ORG.jpg",
+      "releaseInfo": "2017",
+      "imdbRating": "5.5",
+      "genres": [
+        "Familijny",
+        "Przygodowy"
+      ]
+    },
+    {
+      "id": "tt4717798",
+      "type": "movie",
+      "name": "Scooby-Doo i Kiss: Straszenie na scenie",
+      "posterShape": "poster",
+      "description": "🔊 PL dubbing lub lektor\n\nPrzygotuj się na mocne brzmienie! Scooby-Doo i Brygada Detektywów staje na scenie u boku legendarnej grupy rockowej Kiss w zupełnie nowej przygodzie nie-z-tego-świata! Dołącz do detektywów w Świecie Kiss – parku rozrywki dla fanów grupy – i",
+      "poster": "https://image.tmdb.org/t/p/w500/nTkQZPXZl9yx3tfPS9TSDZBdhHC.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/asiuMK2TcJGhbcn2dvHF2nLqpqw.jpg",
+      "releaseInfo": "2015",
+      "imdbRating": "6.4",
+      "genres": [
+        "Familijny",
+        "Animacja",
+        "Komedia",
+        "Tajemnica",
         "Fantasy"
       ]
     },
@@ -254,73 +477,63 @@
       ]
     },
     {
-      "id": "tt15339456",
+      "id": "tt0405721",
       "type": "movie",
-      "name": "Marcel Muszelka w różowych bucikach",
+      "name": "Awantura o Basię",
       "posterShape": "poster",
-      "description": "🎙️ PL dubbing prawdopodobny · 📺 Apple TV Store, Amazon Video, Rakuten TV\n\nMarcel to urocza muszelka o wzroście jednego cala, która wiedzie barwne życie ze swoją babcią Connie i ich ulubieńcem Alanem. Kiedyś byli częścią całej społeczności muszelek, teraz żyją samotnie jako jedyni ocalali z tajemniczej tragedii. A",
-      "poster": "https://image.tmdb.org/t/p/w500/ynzqRYXPcllkgYyaKqUl2hgYGI8.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/9BdKWHQP9bmWnAhziBAX7IUT9Gi.jpg",
-      "releaseInfo": "2022",
-      "imdbRating": "7.6",
+      "description": "🎙️ Polski oryginał\n\nPiętnastoletnia Basia dowiaduje się, że państwo Olszowscy nie są jej prawdziwymi rodzicami. Dziewczyna pragnie dowiedzieć się w jaki sposób trafiła do przybranej rodziny. Poszukiwanie tożsamości będzie przyczyną wielu awantur. W finale zwyc",
+      "poster": "https://image.tmdb.org/t/p/w500/rbxrMbmKCFZKEWkM0dngdLD1OLm.jpg",
+      "releaseInfo": "1995",
+      "imdbRating": "5.6",
       "genres": [
-        "Animacja",
-        "Komedia",
-        "Dramat",
+        "Familijny",
+        "Dramat"
+      ]
+    },
+    {
+      "id": "tt0093798",
+      "type": "movie",
+      "name": "Przyjaciel wesołego diabła",
+      "posterShape": "poster",
+      "description": "🎙️ Polski oryginał\n\nOd wieków toczą mieszkańcy Krainy Jasności walkę z Duchem Ciemności. Stary, mądry i dobry Witalis jest jedynym człowiekiem, któremu udało się wydostać z jego labiryntu. Pewnego dnia Witalis traci nagle wzrok. Aby mógł go odzyskać, jego wych",
+      "poster": "https://image.tmdb.org/t/p/w500/ilYtCra0tjv1VwN23wNIjhtfYUi.jpg",
+      "releaseInfo": "1987",
+      "imdbRating": "6.2",
+      "genres": [
+        "Przygodowy",
         "Familijny",
         "Fantasy"
       ]
     },
     {
-      "id": "tt10515852",
+      "id": "tt1525884",
       "type": "movie",
-      "name": "Steven Universe: Film",
+      "name": "Rodzina Leśniewskich",
       "posterShape": "poster",
-      "description": "🔊 PL dubbing lub lektor\n\nPewien chłopiec dzięki magicznemu kamieniowi zyskuje niezwykłą moc. Wspierany przez Kryształowe Wojowniczki, uczy się ją kontrolować. Musi stawić czoło złowrogiej Spinel i zapobiec zagładzie.",
-      "poster": "https://image.tmdb.org/t/p/w500/8mRgpubxHqnqvENK4Bei30xMDvy.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/re3ZvlKJg04iLpLRf1xTKHS2wLU.jpg",
-      "releaseInfo": "2019",
-      "imdbRating": "7.7",
+      "description": "🎙️ Polski oryginał\n\nDzieci państwa Leśniewskich postanawiają odciążyć mamę w domowych obowiązkach, aby mogła się samorealizować.",
+      "poster": "https://image.tmdb.org/t/p/w500/7SHnMq8eg2wnumIileN5gr4ecVi.jpg",
+      "releaseInfo": "1983",
+      "imdbRating": "6.5",
       "genres": [
-        "Animacja",
-        "Familijny",
-        "Przygodowy",
-        "Fantasy",
-        "Dramat",
-        "film TV"
+        "Komedia",
+        "Familijny"
       ]
     },
     {
-      "id": "tt1731767",
+      "id": "tt0118617",
       "type": "movie",
-      "name": "Scooby-Doo! Wakacje z duchami",
+      "name": "Anastazja",
       "posterShape": "poster",
-      "description": "🎙️ PL dubbing prawdopodobny · 📺 Apple TV Store, YouTube, Amazon Video\n\nWitamy na obozie Mały Łoś - gdzie opiekunowie są przyjaźni, zabawy nigdy się nie kończą, a legend i opowieści jest co nie miara. Co więcej, za każdym razem, gdy ktoś opowiada historię o duchach, potworne stwory naprawdę ożywają! Brygadę Det",
-      "poster": "https://image.tmdb.org/t/p/w500/eElppb1ZFqcY4F5Sp0b22ugGDC2.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/oVROUaJkzEBAlNbUKnXQiiKbJRf.jpg",
-      "releaseInfo": "2010",
+      "description": "🎙️ PL dubbing prawdopodobny · 📺 Disney Plus, Apple TV Store, YouTube\n\nRok 1913. Dynastia Romanowów przygotowuje się do uroczystych obchodów 300. rocznicy objęcia władzy nad Rosją. Niekwestionowaną królową wydanego z tej okazji wspaniałego balu jest młoda księżniczka Anastazja. Anastazję zasmuca fakt, że jej u",
+      "poster": "https://image.tmdb.org/t/p/w500/ksg6uG5W67wygHwaZIHiPUXx8yd.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/h6VshReCGaGQoaGZwT2wqiqrcZW.jpg",
+      "releaseInfo": "1997",
       "imdbRating": "7.2",
       "genres": [
         "Animacja",
-        "Komedia",
         "Familijny",
-        "Tajemnica"
-      ]
-    },
-    {
-      "id": "tt0107454",
-      "type": "movie",
-      "name": "Łowca. Ostatnie starcie",
-      "posterShape": "poster",
-      "description": "🎙️ Polski oryginał\n\nJanik jest zapalonym graczem gier komputerowych. Jego ojciec jest biznesmenem i nie ma czasu zbyt wiele czasu dla syna. Pewnego dnia w ich życiu pojawiają się Thorn i Gaeth, dwa czarne charaktery, które określają siebie jako przedstawicieli",
-      "poster": "https://image.tmdb.org/t/p/w500/3FfQwXlNsxNMOXM89EiSQOosZLP.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/c6R3YYE2enO5rhxJAV65DRNMlcQ.jpg",
-      "releaseInfo": "1994",
-      "imdbRating": "4.0",
-      "genres": [
-        "Familijny",
-        "Sci-Fi",
-        "film TV"
+        "Fantasy",
+        "Przygodowy"
       ]
     },
     {
@@ -343,33 +556,37 @@
       ]
     },
     {
-      "id": "tt1028532",
+      "id": "tt2262227",
       "type": "movie",
-      "name": "Mój przyjaciel Hachiko",
+      "name": "Księga życia",
       "posterShape": "poster",
-      "description": "🔊 PL dubbing lub lektor · 📺 CDA Premium, Player, Amazon Video\n\nFilm jest oparty na prawdziwych wydarzeniach. Profesor Parker Wilson za namową córki przyjmuje pod swój dach szczeniaka. Od tej pory psa i człowieka łączy niezwykła więź. Pies Hachiko codziennie odprowadza swego pana o tej samej godzinie na",
-      "poster": "https://image.tmdb.org/t/p/w500/20DvzWdvFC2if2K01I8hag0sUX4.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/gOeSj4YzwxZb6FgcYPRK2hEzTdt.jpg",
-      "releaseInfo": "2009",
-      "imdbRating": "8.1",
+      "description": "🎙️ PL dubbing prawdopodobny · 📺 Disney Plus, Apple TV Store, YouTube\n\nDwóch potężnych magów zakłada się o to, czy ludzie są istotami o czystych sercach. Wśród ludzi poddanych próbie są dwaj bohaterowie filmu: Manolo - młody matador, który marzy, by zostać muzykiem i Joaquin - sportowiec i duma rodzinnego mias",
+      "poster": "https://image.tmdb.org/t/p/w500/2zelrN7sUycekAm5Z357oatEsnr.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/b0XkgWgCBurkCZdNXp7kEZdgxEi.jpg",
+      "releaseInfo": "2014",
+      "imdbRating": "7.2",
       "genres": [
-        "Dramat",
-        "Familijny"
+        "Animacja",
+        "Familijny",
+        "Fantasy"
       ]
     },
     {
-      "id": "tt0093798",
+      "id": "tt12816348",
       "type": "movie",
-      "name": "Przyjaciel wesołego diabła",
+      "name": "Świat Miraculum: Zjednoczeni herosi w Nowym Jorku",
       "posterShape": "poster",
-      "description": "🎙️ Polski oryginał\n\nOd wieków toczą mieszkańcy Krainy Jasności walkę z Duchem Ciemności. Stary, mądry i dobry Witalis jest jedynym człowiekiem, któremu udało się wydostać z jego labiryntu. Pewnego dnia Witalis traci nagle wzrok. Aby mógł go odzyskać, jego wych",
-      "poster": "https://image.tmdb.org/t/p/w500/ilYtCra0tjv1VwN23wNIjhtfYUi.jpg",
-      "releaseInfo": "1987",
-      "imdbRating": "6.2",
+      "description": "🔊 PL dubbing lub lektor\n\nKlasa Marinette z okazji „Tygodnia przyjaźni francusko-amerykańskiej” udaje się do Nowego Jorku. Bohaterowie na miejscu poznają amerykańskich superbohaterów, których będą musieli ocalić przed zaakumowanym super-złoczyńcą. Biedronka i Czarny",
+      "poster": "https://image.tmdb.org/t/p/w500/xtDCsOxfSwMl9eU6LTHoDpp7A1L.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/2BZ7PC9aISswNXV2tugmjGiriaB.jpg",
+      "releaseInfo": "2020",
+      "imdbRating": "7.2",
       "genres": [
-        "Przygodowy",
+        "Animacja",
         "Familijny",
-        "Fantasy"
+        "Akcja",
+        "Przygodowy",
+        "film TV"
       ]
     },
     {
@@ -388,108 +605,34 @@
       ]
     },
     {
-      "id": "tt35520229",
+      "id": "tt0092806",
       "type": "movie",
-      "name": "Oskar, Patka i złoto Bałtyku",
+      "name": "Cudowne dziecko",
       "posterShape": "poster",
-      "description": "🎙️ Polski oryginał\n\nKolejna ciepła i optymistyczna opowieść o przygodach dwójki nietypowych przyjaciół – chłopca marzyciela i popularnego aktora. Tym razem poszukiwania skarbu prowadzą bohaterów przez znane i nieznane zakątki Gdańska, Sopotu i Gdyni – trzech m",
-      "poster": "https://image.tmdb.org/t/p/w500/mVkNXP2yImSvfOxXyT972w8iJ5A.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/unhxSrPG8QCNqu31k3HBrVywBi5.jpg",
-      "releaseInfo": "2025",
-      "imdbRating": "4.4",
+      "description": "🎙️ Polski oryginał\n\nDwunastoletni Piotr odkrywa u siebie zdolności psychokinetyczne. Niestety, nie potrafi ich kontrolować. Dyrektor szkoły oskarża chłopca o wandalizm, a rodzice kolegi nie wpuszczają go na organizowane przez ich syna przyjęcie dla dzieci. Tym",
+      "poster": "https://image.tmdb.org/t/p/w500/ycw7BMEHqjbEKB6l9PHm5MlWLj7.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/bozLg9Ui1L2liATeJXYGJZ347jp.jpg",
+      "releaseInfo": "1987",
+      "imdbRating": "5.7",
       "genres": [
-        "Familijny",
-        "Przygodowy"
-      ]
-    },
-    {
-      "id": "tt0092054",
-      "type": "movie",
-      "name": "Tato, nie bój się dentysty",
-      "posterShape": "poster",
-      "description": "🎙️ Polski oryginał\n\nPewien mężczyzna, odważny spadochroniarz, ma problem z bolącym zębem, jednak boi się pójść do dentysty. Zaprowadza go do niego jego kilkuletni syn. W gabinecie oprócz dentysty oczekuje go pluszowa zabawka – \"Piesek w kratkę\", którą mężczyzn",
-      "poster": "https://image.tmdb.org/t/p/w500/oCokU7ApcQiitqp7EQR6A5o9YDw.jpg",
-      "releaseInfo": "1986",
-      "imdbRating": "7.5",
-      "genres": [
-        "Animacja",
+        "Fantasy",
         "Familijny"
       ]
     },
     {
-      "id": "tt1525884",
+      "id": "tt0107454",
       "type": "movie",
-      "name": "Rodzina Leśniewskich",
+      "name": "Łowca. Ostatnie starcie",
       "posterShape": "poster",
-      "description": "🎙️ Polski oryginał\n\nDzieci państwa Leśniewskich postanawiają odciążyć mamę w domowych obowiązkach, aby mogła się samorealizować.",
-      "poster": "https://image.tmdb.org/t/p/w500/7SHnMq8eg2wnumIileN5gr4ecVi.jpg",
-      "releaseInfo": "1983",
-      "imdbRating": "6.5",
-      "genres": [
-        "Komedia",
-        "Familijny"
-      ]
-    },
-    {
-      "id": "tt39288671",
-      "type": "movie",
-      "name": "Psoty",
-      "posterShape": "poster",
-      "description": "🎙️ Polski oryginał\n\nNastolatka mieszkająca z wiecznie zapracowanymi rodzicami zaprzyjaźnia się z bezdomnym psem i zmienia go w internetową gwiazdę, co ma zaskakujący wpływ na jej rodzinę.",
-      "poster": "https://image.tmdb.org/t/p/w500/fddlkJGlz3W9QE1s5BcFUbPKbns.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/pc4wuqhvjdKSno3OAx8rAYgknnn.jpg",
-      "releaseInfo": "2026",
-      "imdbRating": "5.9",
+      "description": "🎙️ Polski oryginał\n\nJanik jest zapalonym graczem gier komputerowych. Jego ojciec jest biznesmenem i nie ma czasu zbyt wiele czasu dla syna. Pewnego dnia w ich życiu pojawiają się Thorn i Gaeth, dwa czarne charaktery, które określają siebie jako przedstawicieli",
+      "poster": "https://image.tmdb.org/t/p/w500/3FfQwXlNsxNMOXM89EiSQOosZLP.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/c6R3YYE2enO5rhxJAV65DRNMlcQ.jpg",
+      "releaseInfo": "1994",
+      "imdbRating": "4.0",
       "genres": [
         "Familijny",
-        "Przygodowy",
-        "Komedia"
-      ]
-    },
-    {
-      "id": "tt0102278",
-      "type": "movie",
-      "name": "Latające machiny kontra Pan Samochodzik",
-      "posterShape": "poster",
-      "description": "🎙️ Polski oryginał\n\nPolski film fabularny dla młodzieży, w którego scenariuszu zostały wykorzystane niektóre wątki zawarte w powieści Zbigniewa Nienackiego Pan Samochodzik i złota rękawica.",
-      "poster": "https://image.tmdb.org/t/p/w500/meNVNTW6nihEbgNGltVQMuEPlvY.jpg",
-      "releaseInfo": "1991",
-      "imdbRating": "4.3",
-      "genres": [
-        "Familijny",
-        "Przygodowy",
-        "Akcja"
-      ]
-    },
-    {
-      "id": "tt0365790",
-      "type": "movie",
-      "name": "Sto Minut Wakacji",
-      "posterShape": "poster",
-      "description": "🎙️ Polski oryginał\n\nA reporter and his son film a popular actress spending vacation with her daughter.",
-      "poster": "https://image.tmdb.org/t/p/w500/beHuT1bGDT002eX5VUcoYezommc.jpg",
-      "releaseInfo": "2001",
-      "imdbRating": "6.1",
-      "genres": [
-        "Familijny",
-        "Przygodowy",
+        "Sci-Fi",
         "film TV"
-      ]
-    },
-    {
-      "id": "tt1865505",
-      "type": "movie",
-      "name": "Sekrety morza",
-      "posterShape": "poster",
-      "description": "🔊 PL dubbing lub lektor\n\nDziewczynka o imieniu Sirsza obchodzi swoje 6 urodziny. Nic nie wygląda tak, jakby chciała. Starszy brat jej dokucza, tata jest zatopiony w myślach, a mamy nie ma z nimi od dawna. Na domiar złego przyjeżdża zrzędząca babcia, która zamierza",
-      "poster": "https://image.tmdb.org/t/p/w500/6qEYOyWomPPyNMKBJChxiFe2e1k.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/mVLZvSe1Aa8CFKx0cInTamVZJrW.jpg",
-      "releaseInfo": "2014",
-      "imdbRating": "8.0",
-      "genres": [
-        "Familijny",
-        "Animacja",
-        "Fantasy"
       ]
     },
     {
@@ -508,72 +651,39 @@
       ]
     },
     {
-      "id": "tt5257726",
+      "id": "tt10515852",
       "type": "movie",
-      "name": "Hej Arnold! W dżungli",
+      "name": "Steven Universe: Film",
       "posterShape": "poster",
-      "description": "🎙️ PL dubbing prawdopodobny · 📺 SkyShowtime, Sky Showtime Amazon Channel\n\nKlasa Arnolda Niedużego wyrusza na wycieczkę samolotem do San Lorenzo. W pewnym momencie chłopiec orientuje się, że uczestnikom wyprawy grozi niebezpieczeństwo. Jedyna szansa na szczęśliwy powrót do domu wiąże się rozwiązaniem zagadki tajem",
-      "poster": "https://image.tmdb.org/t/p/w500/asBhWDiqGxelve0DtMfMFIzR0Jm.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/eWMHecmPAbOCqALSrq45Jqj4BhF.jpg",
-      "releaseInfo": "2018",
-      "imdbRating": "7.4",
+      "description": "🔊 PL dubbing lub lektor\n\nPewien chłopiec dzięki magicznemu kamieniowi zyskuje niezwykłą moc. Wspierany przez Kryształowe Wojowniczki, uczy się ją kontrolować. Musi stawić czoło złowrogiej Spinel i zapobiec zagładzie.",
+      "poster": "https://image.tmdb.org/t/p/w500/8mRgpubxHqnqvENK4Bei30xMDvy.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/re3ZvlKJg04iLpLRf1xTKHS2wLU.jpg",
+      "releaseInfo": "2019",
+      "imdbRating": "7.7",
       "genres": [
+        "Animacja",
         "Familijny",
-        "Komedia",
-        "Animacja",
         "Przygodowy",
-        "film TV",
-        "Fantasy"
-      ]
-    },
-    {
-      "id": "tt0088216",
-      "type": "movie",
-      "name": "Szczęśliwe dni Muminków",
-      "posterShape": "poster",
-      "description": "🎙️ Polski oryginał\n\nMuminki wspominają najmilsze chwile swego życia. Tatuś - swoje dzieciństwo, Muminek - jak z Ryjkiem i Włóczykijem wyruszyli, by dowiedzieć się, czy rzeczywiście Ziemi zagraża kometa, Mamusia - niesamowitą wizytę przybyszów z kosmosu...",
-      "poster": "https://image.tmdb.org/t/p/w500/sdFD9t8UKz17NXYcbToMUXWNbgJ.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/7V93CmSMs4tpjzSupLl9DGY1Eye.jpg",
-      "releaseInfo": "1985",
-      "imdbRating": "10.0",
-      "genres": [
-        "Animacja",
         "Fantasy",
-        "Przygodowy",
-        "Familijny"
-      ]
-    },
-    {
-      "id": "tt4717798",
-      "type": "movie",
-      "name": "Scooby-Doo i Kiss: Straszenie na scenie",
-      "posterShape": "poster",
-      "description": "🔊 PL dubbing lub lektor\n\nPrzygotuj się na mocne brzmienie! Scooby-Doo i Brygada Detektywów staje na scenie u boku legendarnej grupy rockowej Kiss w zupełnie nowej przygodzie nie-z-tego-świata! Dołącz do detektywów w Świecie Kiss – parku rozrywki dla fanów grupy – i",
-      "poster": "https://image.tmdb.org/t/p/w500/nTkQZPXZl9yx3tfPS9TSDZBdhHC.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/asiuMK2TcJGhbcn2dvHF2nLqpqw.jpg",
-      "releaseInfo": "2015",
-      "imdbRating": "6.4",
-      "genres": [
-        "Familijny",
-        "Animacja",
-        "Komedia",
-        "Tajemnica",
-        "Fantasy"
-      ]
-    },
-    {
-      "id": "tt0110767",
-      "type": "movie",
-      "name": "Panna z mokrą głową",
-      "posterShape": "poster",
-      "description": "🎙️ Polski oryginał\n\nTytułowa \"panna z mokrą głową\" to Irenka Borowska, pełna życia i energii panienka z dobrego domu. Trzynastolatka wiedzie radosny i beztroski żywot, ugania się po okolicy z wiernym czworonożnym przyjacielem, psem Drabem. Wszędzie jej pełno,",
-      "poster": "https://image.tmdb.org/t/p/w500/bpEF7w7cTRTSgl3efZUQy8CAVJY.jpg",
-      "releaseInfo": "1994",
-      "imdbRating": "5.6",
-      "genres": [
         "Dramat",
-        "Familijny",
-        "Przygodowy"
+        "film TV"
+      ]
+    },
+    {
+      "id": "tt1777608",
+      "type": "movie",
+      "name": "Scooby Doo: Epoka Pantozaura",
+      "posterShape": "poster",
+      "description": "🔊 PL dubbing lub lektor\n\nKudłaty przeżył ostatnio za dużo stresu, więc lekarz zaleca mu wypoczynek. Przyjaciele zabierają go do ośrodka SPA w małym, spokojnym miasteczku La Serena, gdzie prowadzone są też wykopaliska paleontologiczne. Niestety, wkrótce pojawia się",
+      "poster": "https://image.tmdb.org/t/p/w500/zER4fuEw6qlMkC3mBGcht0r2Iqw.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/bUaS3K2WrKmgcTvEwmGCdQOd7Er.jpg",
+      "releaseInfo": "2011",
+      "imdbRating": "6.7",
+      "genres": [
+        "Animacja",
+        "Tajemnica",
+        "Komedia",
+        "Familijny"
       ]
     },
     {
@@ -594,32 +704,19 @@
       ]
     },
     {
-      "id": "tt0405721",
+      "id": "tt0108037",
       "type": "movie",
-      "name": "Awantura o Basię",
+      "name": "Amatorzy sportu",
       "posterShape": "poster",
-      "description": "🎙️ Polski oryginał\n\nPiętnastoletnia Basia dowiaduje się, że państwo Olszowscy nie są jej prawdziwymi rodzicami. Dziewczyna pragnie dowiedzieć się w jaki sposób trafiła do przybranej rodziny. Poszukiwanie tożsamości będzie przyczyną wielu awantur. W finale zwyc",
-      "poster": "https://image.tmdb.org/t/p/w500/rbxrMbmKCFZKEWkM0dngdLD1OLm.jpg",
-      "releaseInfo": "1995",
-      "imdbRating": "5.6",
+      "description": "🔊 PL dubbing lub lektor · 📺 Apple TV Store, YouTube, Amazon Video\n\nPołudniowa Kalifornia, lata 50. XX w. Nastoletni Scotty marzy, by nauczyć się grać w bejsbol. Właśnie przeprowadził się do nowego miasta. Poznaje tam kilku rówieśników i dołącza do ich drużyny.",
+      "poster": "https://image.tmdb.org/t/p/w500/7PYqz0viEuW8qTvuGinUMjDWMnj.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/wjxyKpUAZu6OVbKx9krhgI9KMl2.jpg",
+      "releaseInfo": "1993",
+      "imdbRating": "7.8",
       "genres": [
         "Familijny",
+        "Komedia",
         "Dramat"
-      ]
-    },
-    {
-      "id": "tt0096948",
-      "type": "movie",
-      "name": "Bliskie spotkania z wesołym diabłem",
-      "posterShape": "poster",
-      "description": "🎙️ Polski oryginał\n\nOpowieść o tajemniczym diable, który dokucza turystom i mieszkańcom podgórskiej osady. Okazuje się być jednak stworzeniem przyjaznym, pomagając niepełnosprawnemu chłopcu. Czy diabełek da się złapać w przygotowywaną na siebie zasadzkę? Czy d",
-      "poster": "https://image.tmdb.org/t/p/w500/ai48GNvbMhPap0g4RqFkNYUAEIF.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/4JrLOU8PwoHTPKhNzJPadKDbGgn.jpg",
-      "releaseInfo": "1989",
-      "imdbRating": "6.4",
-      "genres": [
-        "Familijny",
-        "Fantasy"
       ]
     },
     {
@@ -635,37 +732,6 @@
         "Familijny",
         "Sci-Fi",
         "Przygodowy"
-      ]
-    },
-    {
-      "id": "tt0092806",
-      "type": "movie",
-      "name": "Cudowne dziecko",
-      "posterShape": "poster",
-      "description": "🎙️ Polski oryginał\n\nDwunastoletni Piotr odkrywa u siebie zdolności psychokinetyczne. Niestety, nie potrafi ich kontrolować. Dyrektor szkoły oskarża chłopca o wandalizm, a rodzice kolegi nie wpuszczają go na organizowane przez ich syna przyjęcie dla dzieci. Tym",
-      "poster": "https://image.tmdb.org/t/p/w500/ycw7BMEHqjbEKB6l9PHm5MlWLj7.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/bozLg9Ui1L2liATeJXYGJZ347jp.jpg",
-      "releaseInfo": "1987",
-      "imdbRating": "5.7",
-      "genres": [
-        "Fantasy",
-        "Familijny"
-      ]
-    },
-    {
-      "id": "tt0108037",
-      "type": "movie",
-      "name": "Amatorzy sportu",
-      "posterShape": "poster",
-      "description": "🔊 PL dubbing lub lektor · 📺 Apple TV Store, YouTube, Amazon Video\n\nPołudniowa Kalifornia, lata 50. XX w. Nastoletni Scotty marzy, by nauczyć się grać w bejsbol. Właśnie przeprowadził się do nowego miasta. Poznaje tam kilku rówieśników i dołącza do ich drużyny.",
-      "poster": "https://image.tmdb.org/t/p/w500/7PYqz0viEuW8qTvuGinUMjDWMnj.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/wjxyKpUAZu6OVbKx9krhgI9KMl2.jpg",
-      "releaseInfo": "1993",
-      "imdbRating": "7.8",
-      "genres": [
-        "Familijny",
-        "Komedia",
-        "Dramat"
       ]
     },
     {
@@ -788,6 +854,24 @@
       ]
     },
     {
+      "id": "tt5814534",
+      "type": "movie",
+      "name": "Tajni i fajni",
+      "posterShape": "poster",
+      "description": "🔊 PL dubbing lub lektor\n\nSuperagent Lance Sterling (Will Smith) i naukowiec Walter Beckett (Tom Holland) są niemal dokładnymi przeciwieństwami. Lance jest pewny siebie, elegancki i obyty. Walter natomiast nie jest zbyt kontaktowy, ale nadrabia to sprytem i inwencją",
+      "poster": "https://image.tmdb.org/t/p/w500/p8xbwRTrCtcKHR9nSfjAQuDIoUN.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/uG1v9Hk1XKICd6IJChRR20mBh8i.jpg",
+      "releaseInfo": "2019",
+      "imdbRating": "6.8",
+      "genres": [
+        "Animacja",
+        "Akcja",
+        "Przygodowy",
+        "Komedia",
+        "Familijny"
+      ]
+    },
+    {
       "id": "tt13676256",
       "type": "movie",
       "name": "Scooby Doo! i legenda miecza",
@@ -804,24 +888,6 @@
         "Tajemnica",
         "Przygodowy",
         "Fantasy"
-      ]
-    },
-    {
-      "id": "tt5814534",
-      "type": "movie",
-      "name": "Tajni i fajni",
-      "posterShape": "poster",
-      "description": "🔊 PL dubbing lub lektor\n\nSuperagent Lance Sterling (Will Smith) i naukowiec Walter Beckett (Tom Holland) są niemal dokładnymi przeciwieństwami. Lance jest pewny siebie, elegancki i obyty. Walter natomiast nie jest zbyt kontaktowy, ale nadrabia to sprytem i inwencją",
-      "poster": "https://image.tmdb.org/t/p/w500/p8xbwRTrCtcKHR9nSfjAQuDIoUN.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/uG1v9Hk1XKICd6IJChRR20mBh8i.jpg",
-      "releaseInfo": "2019",
-      "imdbRating": "6.8",
-      "genres": [
-        "Animacja",
-        "Akcja",
-        "Przygodowy",
-        "Komedia",
-        "Familijny"
       ]
     },
     {
@@ -856,24 +922,6 @@
         "Animacja",
         "Familijny",
         "Przygodowy"
-      ]
-    },
-    {
-      "id": "tt1599351",
-      "type": "movie",
-      "name": "Scooby-Doo Abrakadabra Doo",
-      "posterShape": "poster",
-      "description": "🎙️ PL dubbing prawdopodobny · 📺 Apple TV Store, Amazon Video, Rakuten TV\n\nScooby-Doo wraz z przyjaciółmi wybiera się w odwiedziny do młodszej siostry Velmy - Madelyn, która studiuje w Magicznej Akademii Whirlena Merlina. Tam jednak natrafiają na kłopoty - okazuje się, że w okolicy pojawił się mitologiczny zwierz",
-      "poster": "https://image.tmdb.org/t/p/w500/1cKL7mZW5shP9r9TlTNQX4doMQN.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/4m99oWQglMXNSLTrtXU6f9j9fGT.jpg",
-      "releaseInfo": "2010",
-      "imdbRating": "6.9",
-      "genres": [
-        "Animacja",
-        "Komedia",
-        "Familijny",
-        "Tajemnica",
-        "Fantasy"
       ]
     },
     {
@@ -922,6 +970,24 @@
         "Dramat",
         "Historyczny",
         "Familijny"
+      ]
+    },
+    {
+      "id": "tt1599351",
+      "type": "movie",
+      "name": "Scooby-Doo Abrakadabra Doo",
+      "posterShape": "poster",
+      "description": "🎙️ PL dubbing prawdopodobny · 📺 Apple TV Store, Amazon Video, Rakuten TV\n\nScooby-Doo wraz z przyjaciółmi wybiera się w odwiedziny do młodszej siostry Velmy - Madelyn, która studiuje w Magicznej Akademii Whirlena Merlina. Tam jednak natrafiają na kłopoty - okazuje się, że w okolicy pojawił się mitologiczny zwierz",
+      "poster": "https://image.tmdb.org/t/p/w500/1cKL7mZW5shP9r9TlTNQX4doMQN.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/4m99oWQglMXNSLTrtXU6f9j9fGT.jpg",
+      "releaseInfo": "2010",
+      "imdbRating": "6.8",
+      "genres": [
+        "Animacja",
+        "Komedia",
+        "Familijny",
+        "Tajemnica",
+        "Fantasy"
       ]
     },
     {
@@ -1099,23 +1165,6 @@
       ]
     },
     {
-      "id": "tt13575806",
-      "type": "movie",
-      "name": "Dzika ekipa",
-      "posterShape": "poster",
-      "description": "🎙️ PL dubbing prawdopodobny · 📺 Netflix\n\nSzalona ekipa najstraszliwszych australijskich stworów ma już dość zamknięcia w gadzim terrarium. Ileż można znosić spojrzenia ludzi, którzy traktują cię jak najgorszego potwora? W końcu nadchodzi więc czas, aby uciec z zoo i wyprawić się n",
-      "poster": "https://image.tmdb.org/t/p/w500/6sbdvtGDgY3dGmuWsryIMP4f6IH.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/5B22eed7ErxFiYAG4Ksb4eLwKNF.jpg",
-      "releaseInfo": "2021",
-      "imdbRating": "6.5",
-      "genres": [
-        "Familijny",
-        "Animacja",
-        "Przygodowy",
-        "Komedia"
-      ]
-    },
-    {
       "id": "tt14883538",
       "type": "movie",
       "name": "Arco",
@@ -1130,6 +1179,23 @@
         "Animacja",
         "Familijny",
         "Sci-Fi"
+      ]
+    },
+    {
+      "id": "tt13575806",
+      "type": "movie",
+      "name": "Dzika ekipa",
+      "posterShape": "poster",
+      "description": "🎙️ PL dubbing prawdopodobny · 📺 Netflix\n\nSzalona ekipa najstraszliwszych australijskich stworów ma już dość zamknięcia w gadzim terrarium. Ileż można znosić spojrzenia ludzi, którzy traktują cię jak najgorszego potwora? W końcu nadchodzi więc czas, aby uciec z zoo i wyprawić się n",
+      "poster": "https://image.tmdb.org/t/p/w500/6sbdvtGDgY3dGmuWsryIMP4f6IH.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/5B22eed7ErxFiYAG4Ksb4eLwKNF.jpg",
+      "releaseInfo": "2021",
+      "imdbRating": "6.5",
+      "genres": [
+        "Familijny",
+        "Animacja",
+        "Przygodowy",
+        "Komedia"
       ]
     },
     {
@@ -1182,6 +1248,23 @@
         "Przygodowy",
         "Animacja",
         "Komedia",
+        "Fantasy"
+      ]
+    },
+    {
+      "id": "tt1217209",
+      "type": "movie",
+      "name": "Merida Waleczna",
+      "posterShape": "poster",
+      "description": "🔊 PL dubbing lub lektor\n\nDoskonała łuczniczka Merida jest porywczą córką króla Fergusa i królowej Elinor. Niezależna i zdecydowana iść własną drogą, postępuje wbrew prastarym zwyczajom, narażając się na krytykę rodziców i dworu. Czyny księżniczki przypadkowo sprowa",
+      "poster": "https://image.tmdb.org/t/p/w500/s79T8R2LJo6XVlgOoIgoXfXaxSL.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/qx9ts2hBYJrkIQxhryitxnLlm2u.jpg",
+      "releaseInfo": "2012",
+      "imdbRating": "7.1",
+      "genres": [
+        "Przygodowy",
+        "Animacja",
+        "Familijny",
         "Fantasy"
       ]
     },

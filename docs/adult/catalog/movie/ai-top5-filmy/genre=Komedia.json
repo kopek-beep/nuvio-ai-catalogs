@@ -1,34 +1,19 @@
 {
   "metas": [
     {
-      "id": "tt11813216",
+      "id": "tt28607951",
       "type": "movie",
-      "name": "Duchy Inisherin",
+      "name": "Anora",
       "posterShape": "poster",
-      "description": "\"Duchy Inisherin\" to opowieść o losach dwójki przyjaciół, którzy znają się od kołyski: Pádraica (Colin Farrell) i Colma (Brendan Gleeson). Akcja filmu rozgrywa się na malowniczej wyspie położonej na zachód od wybrzeży Irlandii. Pewnego dnia",
-      "poster": "https://image.tmdb.org/t/p/w500/ui5Gh6X8N1PGuHiYOV8Z9Te7CYj.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/1vXD5HXqkhvsXFHE7KmCPZGPR1e.jpg",
-      "releaseInfo": "2022",
-      "imdbRating": "7.6",
+      "description": "Anora, młoda prostytutka z Brooklynu, dostaje szansę na historię o Kopciuszku, kiedy poznaje syna oligarchy i pod wpływem impulsu poślubia go. Gdy wiadomość dociera do Rosji, jej bajka staje się zagrożona, gdy rodzice wyruszają do Nowego Jo",
+      "poster": "https://image.tmdb.org/t/p/w500/v1W88wf5jjMIh3XPluUjWGWHQ0S.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/88nIQnyDyYfEpR7s9hwbfhJuxK9.jpg",
+      "releaseInfo": "2024",
+      "imdbRating": "7.4",
       "genres": [
         "Dramat",
-        "Komedia"
-      ]
-    },
-    {
-      "id": "tt6166392",
-      "type": "movie",
-      "name": "Wonka",
-      "posterShape": "poster",
-      "description": "Film opowiada o tym, jak największy na świecie wynalazca, magik i producent czekolady w nieprawdopodobny sposób stał się ukochanym Willy Wonką, którego znamy dzisiaj. To niezaprzeczalnie żywiołowe i pomysłowe wielkoekranowe widowisko z Timo",
-      "poster": "https://image.tmdb.org/t/p/w500/zSZaIThxwoums2KPE6V6s94BAWj.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/uIk2g2bRkNwNywKZIhC5oIU94Kh.jpg",
-      "releaseInfo": "2023",
-      "imdbRating": "6.9",
-      "genres": [
         "Komedia",
-        "Familijny",
-        "Fantasy"
+        "Romans"
       ]
     },
     {
@@ -63,19 +48,49 @@
       ]
     },
     {
-      "id": "tt28607951",
+      "id": "tt14849194",
       "type": "movie",
-      "name": "Anora",
+      "name": "Przesilenie zimowe",
       "posterShape": "poster",
-      "description": "Anora, młoda prostytutka z Brooklynu, dostaje szansę na historię o Kopciuszku, kiedy poznaje syna oligarchy i pod wpływem impulsu poślubia go. Gdy wiadomość dociera do Rosji, jej bajka staje się zagrożona, gdy rodzice wyruszają do Nowego Jo",
-      "poster": "https://image.tmdb.org/t/p/w500/v1W88wf5jjMIh3XPluUjWGWHQ0S.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/88nIQnyDyYfEpR7s9hwbfhJuxK9.jpg",
-      "releaseInfo": "2024",
-      "imdbRating": "7.4",
+      "description": "Zbliżają się święta Bożego Narodzenia w 1970 roku i Paul, nie mając rodziny, nigdzie nie wyjeżdża. Nauczyciel zostaje w szkole, aby pilnować uczniów, którzy nie mogą wrócić do domu. Po kilku dniach zostaje tylko jeden uczeń - sprawiający kł",
+      "poster": "https://image.tmdb.org/t/p/w500/Lz3x6odb4evJFFgY8qm95omgwy.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/57fhbxl9is7W7ur5v6UuvlNsoSg.jpg",
+      "releaseInfo": "2023",
+      "imdbRating": "7.9",
       "genres": [
         "Dramat",
+        "Komedia"
+      ]
+    },
+    {
+      "id": "tt6166392",
+      "type": "movie",
+      "name": "Wonka",
+      "posterShape": "poster",
+      "description": "Film opowiada o tym, jak największy na świecie wynalazca, magik i producent czekolady w nieprawdopodobny sposób stał się ukochanym Willy Wonką, którego znamy dzisiaj. To niezaprzeczalnie żywiołowe i pomysłowe wielkoekranowe widowisko z Timo",
+      "poster": "https://image.tmdb.org/t/p/w500/zSZaIThxwoums2KPE6V6s94BAWj.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/uIk2g2bRkNwNywKZIhC5oIU94Kh.jpg",
+      "releaseInfo": "2023",
+      "imdbRating": "6.9",
+      "genres": [
         "Komedia",
-        "Romans"
+        "Familijny",
+        "Fantasy"
+      ]
+    },
+    {
+      "id": "tt11813216",
+      "type": "movie",
+      "name": "Duchy Inisherin",
+      "posterShape": "poster",
+      "description": "\"Duchy Inisherin\" to opowieść o losach dwójki przyjaciół, którzy znają się od kołyski: Pádraica (Colin Farrell) i Colma (Brendan Gleeson). Akcja filmu rozgrywa się na malowniczej wyspie położonej na zachód od wybrzeży Irlandii. Pewnego dnia",
+      "poster": "https://image.tmdb.org/t/p/w500/ui5Gh6X8N1PGuHiYOV8Z9Te7CYj.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/1vXD5HXqkhvsXFHE7KmCPZGPR1e.jpg",
+      "releaseInfo": "2022",
+      "imdbRating": "7.6",
+      "genres": [
+        "Dramat",
+        "Komedia"
       ]
     },
     {

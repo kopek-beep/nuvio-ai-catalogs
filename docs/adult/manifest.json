@@ -36,10 +36,10 @@
             "Thriller",
             "Komedia",
             "Romans",
-            "Kryminał",
             "Akcja",
+            "Kryminał",
             "Horror",
-            "Historyczny"
+            "Przygodowy"
           ],
           "isRequired": false
         }
@@ -59,8 +59,8 @@
             "Komedia",
             "Sci-Fi & Fantasy",
             "Dokumentalny",
-            "Familijny",
-            "Animacja"
+            "Animacja",
+            "Familijny"
           ],
           "isRequired": false
         }
@@ -77,11 +77,11 @@
             "Dramat",
             "Historyczny",
             "Komedia",
-            "Thriller",
             "Akcja",
-            "Dokumentalny",
+            "Thriller",
             "Wojenny",
-            "Horror"
+            "Dokumentalny",
+            "Romans"
           ],
           "isRequired": false
         }
@@ -116,14 +116,14 @@
         {
           "name": "genre",
           "options": [
-            "Dramat",
             "Akcja",
+            "Dramat",
+            "Przygodowy",
             "Thriller",
             "Sci-Fi",
-            "Przygodowy",
             "Komedia",
-            "Kryminał",
-            "Romans"
+            "Fantasy",
+            "Kryminał"
           ],
           "isRequired": false
         }
@@ -179,7 +179,21 @@
     {
       "type": "movie",
       "id": "ai-pl-top5-filmy",
-      "name": "Polskie Najlepiej Oceniane Filmy (do 5 lat)"
+      "name": "Polskie Najlepiej Oceniane Filmy (do 5 lat)",
+      "extra": [
+        {
+          "name": "genre",
+          "options": [
+            "Dramat",
+            "Historyczny",
+            "Komedia",
+            "Kryminał",
+            "Thriller",
+            "Akcja"
+          ],
+          "isRequired": false
+        }
+      ]
     },
     {
       "type": "series",
@@ -210,8 +224,8 @@
             "Dramat",
             "Historyczny",
             "Thriller",
-            "Komedia",
             "Kryminał",
+            "Komedia",
             "Wojenny",
             "Romans",
             "Akcja"

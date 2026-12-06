@@ -5,7 +5,7 @@
       "type": "movie",
       "name": "Łowca androidów",
       "posterShape": "poster",
-      "description": "✨ AI Pick: Kamień milowy mrocznego sci-fi z gęstą, deszczową atmosferą i filozoficzną głębią o naturze człowieczeństwa.\n\n\"Blade Runner\" opowiada o historii jednego z Łowców Androidów, Ricka Deckarda. Replikanci, bo tak nazwano tych androidów, byli używani do niebezpiecznych badań i kolonizacji innych planet. Po krwawym buncie zespołu androidów na pozaziemskie",
+      "description": "✨ AI Pick: Kamień milowy mrocznego sci-fi z gęstą, deszczową atmosferą noir.\n\n\"Blade Runner\" opowiada o historii jednego z Łowców Androidów, Ricka Deckarda. Replikanci, bo tak nazwano tych androidów, byli używani do niebezpiecznych badań i kolonizacji innych planet. Po krwawym buncie zespołu androidów na pozaziemskie",
       "poster": "https://image.tmdb.org/t/p/w500/ulibbSdDYniRyx110vhrJyNd3GL.jpg",
       "background": "https://image.tmdb.org/t/p/w1280/2spEHYDcyE9r9mS7AFEscfKVDzO.jpg",
       "releaseInfo": "1982",
@@ -21,7 +21,7 @@
       "type": "movie",
       "name": "Prestiż",
       "posterShape": "poster",
-      "description": "✨ AI Pick: Mroczna, obsesyjna rywalizacja pełna zwrotów akcji i moralnych dylematów w wiktoriańskiej scenerii.\n\nTajemnicza opowieść o dwóch iluzjonistach między którymi rodzi się zażarta rywalizacja, która przeradza się w wojnę na sztuczki i nieposkromione pragnienie odkrycia tajemnic zawodowych rywala. Gdy nadchodzi chwila konfrontacji obu bohaterów",
+      "description": "✨ AI Pick: Mroczna, pokręcona intryga i mistrzowskie budowanie napięcia.\n\nTajemnicza opowieść o dwóch iluzjonistach między którymi rodzi się zażarta rywalizacja, która przeradza się w wojnę na sztuczki i nieposkromione pragnienie odkrycia tajemnic zawodowych rywala. Gdy nadchodzi chwila konfrontacji obu bohaterów",
       "poster": "https://image.tmdb.org/t/p/w500/osBXpsFTRtpXpnxo81XRceymWNj.jpg",
       "background": "https://image.tmdb.org/t/p/w1280/yaExZh6qE2cfyK3o4kAMEq0mkgy.jpg",
       "releaseInfo": "2006",
@@ -37,7 +37,7 @@
       "type": "movie",
       "name": "Incepcja",
       "posterShape": "poster",
-      "description": "✨ AI Pick: Inteligentny, złożony thriller umysłowy wymagający od widza pełnego skupienia i zaangażowania.\n\nDom Cobb jest niezwykle sprawnym złodziejem, mistrzem w wydobywaniu wartościowych sekretów ukrytych głęboko w świadomości podczas fazy snu, kiedy umysł jest najbardziej wrażliwy. Wyjątkowe umiejętności Cobba uczyniły z niego ważnego gracza",
+      "description": "Dom Cobb jest niezwykle sprawnym złodziejem, mistrzem w wydobywaniu wartościowych sekretów ukrytych głęboko w świadomości podczas fazy snu, kiedy umysł jest najbardziej wrażliwy. Wyjątkowe umiejętności Cobba uczyniły z niego ważnego gracza",
       "poster": "https://image.tmdb.org/t/p/w500/efvcvRgOAZgFC2hrPUa6YqrE1KG.jpg",
       "background": "https://image.tmdb.org/t/p/w1280/8ZTVqvKDQ8emSGUEMjsS4yHAwrp.jpg",
       "releaseInfo": "2010",
@@ -46,22 +46,6 @@
         "Akcja",
         "Sci-Fi",
         "Kryminał"
-      ]
-    },
-    {
-      "id": "tt26657236",
-      "type": "movie",
-      "name": "Backrooms. Bez wyjścia",
-      "posterShape": "poster",
-      "description": "Clark natrafia w podziemiach swojego sklepu na przejście do niepokojącej, na pierwszy rzut oka pustej plątaniny niekończących się korytarzy. Kiedy opowiada o tym swojej terapeutce, kobieta uznaje, że mogą to być omamy zapowiadające pogorsze",
-      "poster": "https://image.tmdb.org/t/p/w500/3E9KVlHelP6E0MGVvhV9Hp7yXEi.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/QNE9Ihuas4duMHJYGQgAcuRtXz.jpg",
-      "releaseInfo": "2026",
-      "imdbRating": "6.7",
-      "genres": [
-        "Horror",
-        "Tajemnica",
-        "Sci-Fi"
       ]
     },
     {
@@ -111,34 +95,49 @@
       ]
     },
     {
-      "id": "tt0062622",
+      "id": "tt26657236",
       "type": "movie",
-      "name": "2001: Odyseja kosmiczna",
+      "name": "Backrooms. Bez wyjścia",
       "posterShape": "poster",
-      "description": "\"2001: Odyseja kosmiczna\" to wyprawa w krainę jutra, mapa ludzkiego przeznaczenia, droga do nieskończoności i fascynująca opowieść o starciu człowieka z maszyną - arcydzieło sztuki filmowej, które wyróżniono Oscarem za efekty specjalne. Ins",
-      "poster": "https://image.tmdb.org/t/p/w500/z5m9wsdN9qDP3zrxAiB76Zmui1q.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/w5IDXtifKntw0ajv2co7jFlTQDM.jpg",
-      "releaseInfo": "1968",
-      "imdbRating": "8.3",
+      "description": "Clark natrafia w podziemiach swojego sklepu na przejście do niepokojącej, na pierwszy rzut oka pustej plątaniny niekończących się korytarzy. Kiedy opowiada o tym swojej terapeutce, kobieta uznaje, że mogą to być omamy zapowiadające pogorsze",
+      "poster": "https://image.tmdb.org/t/p/w500/3E9KVlHelP6E0MGVvhV9Hp7yXEi.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/QNE9Ihuas4duMHJYGQgAcuRtXz.jpg",
+      "releaseInfo": "2026",
+      "imdbRating": "6.7",
       "genres": [
-        "Sci-Fi",
+        "Horror",
         "Tajemnica",
-        "Przygodowy"
+        "Sci-Fi"
       ]
     },
     {
-      "id": "tt0088763",
+      "id": "tt2250912",
       "type": "movie",
-      "name": "Powrót do przyszłości",
+      "name": "Spider-Man: Homecoming",
       "posterShape": "poster",
-      "description": "Połowa lat 80, miasteczko Hill Valley... Młody, sympatyczny Marty (Michael J. Fox) przyjaźni się z pewnym osobliwym, starszym człowiekiem, doktorem Emmetem Brownem (Christopher Lloyd). Kiedy Marty przenosi się w czasie za pomocą wehikułu cz",
-      "poster": "https://image.tmdb.org/t/p/w500/2fEoQxuMRzebtqwHICuyM6B0HTH.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/5bzPWQ2dFUl2aZKkp7ILJVVkRed.jpg",
-      "releaseInfo": "1985",
-      "imdbRating": "8.5",
+      "description": "Młody Peter Parker / Spider-Man (Tom Holland), który zadebiutował w filmie \"Kapitan Ameryka: Wojna bohaterów\", zaczyna rozumieć i kontrolować nowo odkrytą tożsamość super bohatera. Po wstrząsających doświadczeniach z Avengersami, Peter wrac",
+      "poster": "https://image.tmdb.org/t/p/w500/2lY3hLaHnMhsOSZxOhefzyhcE7x.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/fn4n6uOYcB6Uh89nbNPoU2w80RV.jpg",
+      "releaseInfo": "2017",
+      "imdbRating": "7.4",
       "genres": [
+        "Akcja",
         "Przygodowy",
-        "Komedia",
+        "Sci-Fi"
+      ]
+    },
+    {
+      "id": "tt0078748",
+      "type": "movie",
+      "name": "Obcy: 8 pasażer Nostromo",
+      "posterShape": "poster",
+      "description": "W pierwszym rozdziale przerażającej sagi \"Obcy\", załoga statku Nostromo odpowiada na sygnał wołania o pomoc pochodzący z opustoszałej planety i odkrywa śmiercionośną formę życia, która wykorzystuje ludzkie ciało do swego rozwoju. Teraz wszy",
+      "poster": "https://image.tmdb.org/t/p/w500/nJmcM3Kw0vOeaErYu9pIzKs9ZRW.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/gZbcm1ADEXuxs1TsBVOBdk4heGI.jpg",
+      "releaseInfo": "1979",
+      "imdbRating": "8.4",
+      "genres": [
+        "Horror",
         "Sci-Fi"
       ]
     },
@@ -159,21 +158,6 @@
       ]
     },
     {
-      "id": "tt0078748",
-      "type": "movie",
-      "name": "Obcy: 8 pasażer Nostromo",
-      "posterShape": "poster",
-      "description": "W pierwszym rozdziale przerażającej sagi \"Obcy\", załoga statku Nostromo odpowiada na sygnał wołania o pomoc pochodzący z opustoszałej planety i odkrywa śmiercionośną formę życia, która wykorzystuje ludzkie ciało do swego rozwoju. Teraz wszy",
-      "poster": "https://image.tmdb.org/t/p/w500/nJmcM3Kw0vOeaErYu9pIzKs9ZRW.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/gZbcm1ADEXuxs1TsBVOBdk4heGI.jpg",
-      "releaseInfo": "1979",
-      "imdbRating": "8.4",
-      "genres": [
-        "Horror",
-        "Sci-Fi"
-      ]
-    },
-    {
       "id": "tt3659388",
       "type": "movie",
       "name": "Marsjanin",
@@ -190,18 +174,19 @@
       ]
     },
     {
-      "id": "tt0145487",
+      "id": "tt0062622",
       "type": "movie",
-      "name": "Spider-Man",
+      "name": "2001: Odyseja kosmiczna",
       "posterShape": "poster",
-      "description": "Przeciętny nastolatek, Peter Parker (Tobey Maguire) przeistacza się w superbohatera pod wpływem ukąszenia przez radioaktywnego pająka. Kiedy jego ukochany wuj zostaje brutalnie zamordowany przez włamywaczy, Peter przysięga sobie, że użyje s",
-      "poster": "https://image.tmdb.org/t/p/w500/or6XJBVpcEbIkma0V9zshnbEtx4.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/jHxCeXnSchAuwHnmVatTgqMYdX8.jpg",
-      "releaseInfo": "2002",
-      "imdbRating": "7.5",
+      "description": "\"2001: Odyseja kosmiczna\" to wyprawa w krainę jutra, mapa ludzkiego przeznaczenia, droga do nieskończoności i fascynująca opowieść o starciu człowieka z maszyną - arcydzieło sztuki filmowej, które wyróżniono Oscarem za efekty specjalne. Ins",
+      "poster": "https://image.tmdb.org/t/p/w500/z5m9wsdN9qDP3zrxAiB76Zmui1q.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/w5IDXtifKntw0ajv2co7jFlTQDM.jpg",
+      "releaseInfo": "1968",
+      "imdbRating": "8.3",
       "genres": [
-        "Akcja",
-        "Sci-Fi"
+        "Sci-Fi",
+        "Tajemnica",
+        "Przygodowy"
       ]
     },
     {
@@ -219,22 +204,6 @@
         "Tajemnica",
         "Sci-Fi",
         "Thriller"
-      ]
-    },
-    {
-      "id": "tt30825738",
-      "type": "movie",
-      "name": "Gwiezdne wojny: Mandalorian i Grogu",
-      "posterShape": "poster",
-      "description": "Złowieszcze Imperium upadło, a imperialni watażkowie rozpierzchli się po Galaktyce. Kiełkująca Nowa Republika pragnie ochronić wszystko, o co walczyła Rebelia. Werbuje więc legendarnego łowcę nagród, Mandalorianina Din Djarina i jego młodeg",
-      "poster": "https://image.tmdb.org/t/p/w500/ftHUyDqg1LGQhcvj4mWKuXnXpZO.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/ysLlsAxwgNSxBWHCgTKJrmjxpRQ.jpg",
-      "releaseInfo": "2026",
-      "imdbRating": "6.7",
-      "genres": [
-        "Akcja",
-        "Przygodowy",
-        "Sci-Fi"
       ]
     },
     {
@@ -302,22 +271,6 @@
       ]
     },
     {
-      "id": "tt0338013",
-      "type": "movie",
-      "name": "Zakochany bez pamięci",
-      "posterShape": "poster",
-      "description": "Joel odkrywa, że jego wieloletnia dziewczyna Clementine, po rozpadnięciu się ich związku poddała się eksperymentalnej operacji doktora Howarda Mierzwiaka, polegającej na wymazaniu z pamięci wszelkich wspomnień o swoim byłym ukochanym. Sfrus",
-      "poster": "https://image.tmdb.org/t/p/w500/n6QrMP8FjQyWOfdfJnaemhNrp6a.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/95qi5TJMIBI5VzWHia88Pbrye7Z.jpg",
-      "releaseInfo": "2004",
-      "imdbRating": "8.3",
-      "genres": [
-        "Sci-Fi",
-        "Dramat",
-        "Romans"
-      ]
-    },
-    {
       "id": "tt6710474",
       "type": "movie",
       "name": "Wszystko wszędzie naraz",
@@ -331,6 +284,38 @@
         "Akcja",
         "Przygodowy",
         "Sci-Fi"
+      ]
+    },
+    {
+      "id": "tt30825738",
+      "type": "movie",
+      "name": "Gwiezdne wojny: Mandalorian i Grogu",
+      "posterShape": "poster",
+      "description": "Złowieszcze Imperium upadło, a imperialni watażkowie rozpierzchli się po Galaktyce. Kiełkująca Nowa Republika pragnie ochronić wszystko, o co walczyła Rebelia. Werbuje więc legendarnego łowcę nagród, Mandalorianina Din Djarina i jego młodeg",
+      "poster": "https://image.tmdb.org/t/p/w500/ftHUyDqg1LGQhcvj4mWKuXnXpZO.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/ysLlsAxwgNSxBWHCgTKJrmjxpRQ.jpg",
+      "releaseInfo": "2026",
+      "imdbRating": "6.7",
+      "genres": [
+        "Akcja",
+        "Przygodowy",
+        "Sci-Fi"
+      ]
+    },
+    {
+      "id": "tt0338013",
+      "type": "movie",
+      "name": "Zakochany bez pamięci",
+      "posterShape": "poster",
+      "description": "Joel odkrywa, że jego wieloletnia dziewczyna Clementine, po rozpadnięciu się ich związku poddała się eksperymentalnej operacji doktora Howarda Mierzwiaka, polegającej na wymazaniu z pamięci wszelkich wspomnień o swoim byłym ukochanym. Sfrus",
+      "poster": "https://image.tmdb.org/t/p/w500/n6QrMP8FjQyWOfdfJnaemhNrp6a.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/95qi5TJMIBI5VzWHia88Pbrye7Z.jpg",
+      "releaseInfo": "2004",
+      "imdbRating": "8.3",
+      "genres": [
+        "Sci-Fi",
+        "Dramat",
+        "Romans"
       ]
     },
     {

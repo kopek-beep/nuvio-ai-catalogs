@@ -1,33 +1,16 @@
 {
   "metas": [
     {
-      "id": "tt14417718",
+      "id": "tt19244304",
       "type": "series",
-      "name": "W tłumie",
+      "name": "To: Witajcie w Derry",
       "posterShape": "poster",
-      "description": "✨ AI Pick: Ciężki thriller psychologiczny z Nowego Jorku końca lat 70.\n\n[Miniserial · 10 odc.]\n\nThriller psychologiczny rozgrywający się w 1979 r. na Manhattanie. Młody mężczyzna zostaje aresztowany za szokujące przestępstwo, a nietypowa śledcza musi rozwiązać kryjącą się za nim tajemnicę.",
-      "poster": "https://image.tmdb.org/t/p/w500/8TDl38mdHJz1bztDnh5ZvjjYy6F.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/kv9KH67hsVJ8RLplUBoc1kZlAtY.jpg",
-      "releaseInfo": "2023",
-      "imdbRating": "7.7",
+      "description": "✨ AI Pick: Mroczne, klimatyczne cofnięcie się do początków przerażającego zła.\n\n[W trakcie · 2 sez.]\n\nSerial cofa się do 1962 roku, by prześledzić początki morderczego, zmiennokształtnego bytu znanego jako klaun Pennywise.",
+      "poster": "https://image.tmdb.org/t/p/w500/k2sQsnlMGV5b1ZiYj0jO1GnTsnd.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/2fOKVDoc2O3eZmBZesWPuE5kgPN.jpg",
+      "releaseInfo": "2025",
+      "imdbRating": "7.9",
       "genres": [
-        "Dramat",
-        "Kryminał",
-        "Tajemnica"
-      ]
-    },
-    {
-      "id": "tt11794812",
-      "type": "series",
-      "name": "Cross",
-      "posterShape": "poster",
-      "description": "✨ AI Pick: Niezwykle mroczny i napięty dramat kryminalny z Waszyngtonu.\n\n[W trakcie · 3 sez.]\n\nOsadzony w Waszyngtonie dramat kryminalny śledzący losy Alexa Crossa, genialnego detektywa, którego prywatne problemy zagrażają jego karierze i życiu.",
-      "poster": "https://image.tmdb.org/t/p/w500/pxfyQ88lVtxKRABHlzJv7o3AlGd.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/w4HqCpNojW3kbgtj4qHCnf5G7bf.jpg",
-      "releaseInfo": "2024",
-      "imdbRating": "7.2",
-      "genres": [
-        "Kryminał",
         "Dramat",
         "Tajemnica"
       ]
@@ -37,7 +20,7 @@
       "type": "series",
       "name": "Już mnie nie oszukasz",
       "posterShape": "poster",
-      "description": "✨ AI Pick: Mroczna zagadka i szokujące odkrycie w skomplikowanym śledztwie.\n\n[Miniserial · 8 odc.]\n\nGdy była żołnierka Maya zauważa swojego zamordowanego męża na kamerze elektronicznej niani, odkrywa morderczy spisek powiązany ze swoją przeszłością.",
+      "description": "✨ AI Pick: Wciągający thriller pełen nagłych zwrotów akcji i tajemnic.\n\n[Miniserial · 8 odc.]\n\nGdy była żołnierka Maya zauważa swojego zamordowanego męża na kamerze elektronicznej niani, odkrywa morderczy spisek powiązany ze swoją przeszłością.",
       "poster": "https://image.tmdb.org/t/p/w500/nOpHQKeCFSaMw4XOczhmwWJxSO5.jpg",
       "background": "https://image.tmdb.org/t/p/w1280/kq1iuWTxnkkUdfV0TwUwpkMofYl.jpg",
       "releaseInfo": "2024",
@@ -49,17 +32,34 @@
       ]
     },
     {
-      "id": "tt19244304",
+      "id": "tt11794812",
       "type": "series",
-      "name": "To: Witajcie w Derry",
+      "name": "Cross",
       "posterShape": "poster",
-      "description": "✨ AI Pick: Mroczna i gęsta opowieść o początkach przerażającego zła w Derry.\n\n[W trakcie · 2 sez.]\n\nSerial cofa się do 1962 roku, by prześledzić początki morderczego, zmiennokształtnego bytu znanego jako klaun Pennywise.",
-      "poster": "https://image.tmdb.org/t/p/w500/k2sQsnlMGV5b1ZiYj0jO1GnTsnd.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/2fOKVDoc2O3eZmBZesWPuE5kgPN.jpg",
-      "releaseInfo": "2025",
-      "imdbRating": "7.9",
+      "description": "✨ AI Pick: Genialny detektyw w mrocznym, skomplikowanym thrillerze kryminalnym.\n\n[W trakcie · 3 sez.]\n\nOsadzony w Waszyngtonie dramat kryminalny śledzący losy Alexa Crossa, genialnego detektywa, którego prywatne problemy zagrażają jego karierze i życiu.",
+      "poster": "https://image.tmdb.org/t/p/w500/pxfyQ88lVtxKRABHlzJv7o3AlGd.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/w4HqCpNojW3kbgtj4qHCnf5G7bf.jpg",
+      "releaseInfo": "2024",
+      "imdbRating": "7.2",
+      "genres": [
+        "Kryminał",
+        "Dramat",
+        "Tajemnica"
+      ]
+    },
+    {
+      "id": "tt14417718",
+      "type": "series",
+      "name": "W tłumie",
+      "posterShape": "poster",
+      "description": "✨ AI Pick: Klaustrofobiczny thriller psychologiczny z Nowego Jorku lat 70.\n\n[Miniserial · 10 odc.]\n\nThriller psychologiczny rozgrywający się w 1979 r. na Manhattanie. Młody mężczyzna zostaje aresztowany za szokujące przestępstwo, a nietypowa śledcza musi rozwiązać kryjącą się za nim tajemnicę.",
+      "poster": "https://image.tmdb.org/t/p/w500/8TDl38mdHJz1bztDnh5ZvjjYy6F.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/kv9KH67hsVJ8RLplUBoc1kZlAtY.jpg",
+      "releaseInfo": "2023",
+      "imdbRating": "7.7",
       "genres": [
         "Dramat",
+        "Kryminał",
         "Tajemnica"
       ]
     },
@@ -68,29 +68,13 @@
       "type": "series",
       "name": "Uznany za niewinnego",
       "posterShape": "poster",
-      "description": "✨ AI Pick: Gęsty thriller prawniczy o szokującej zbrodni w prokuraturze.\n\n[W trakcie · 2 sez.]\n\nSzokujące zabójstwo stawia na nogi prokuraturę w Chicago, gdy podejrzana staje się jedna z pracujących tam osób, którą następnie czeka walka o rodzinę.",
+      "description": "✨ AI Pick: Inteligentny dramat sądowy z gęstą atmosferą i zagadką zbrodni.\n\n[W trakcie · 2 sez.]\n\nSzokujące zabójstwo stawia na nogi prokuraturę w Chicago, gdy podejrzana staje się jedna z pracujących tam osób, którą następnie czeka walka o rodzinę.",
       "poster": "https://image.tmdb.org/t/p/w500/fBg6FxeSavdqXevIOo6kPPPl1Va.jpg",
       "background": "https://image.tmdb.org/t/p/w1280/qzi8rTS2KpkrYNWxC1tt7xkRlTY.jpg",
       "releaseInfo": "2024",
       "imdbRating": "7.7",
       "genres": [
         "Dramat",
-        "Tajemnica"
-      ]
-    },
-    {
-      "id": "tt28118211",
-      "type": "series",
-      "name": "Przewodnik po zbrodni według grzecznej dziewczynki",
-      "posterShape": "poster",
-      "description": "[W trakcie · 3 sez.]\n\nPip Fitz-Amobi, błyskotliwa kobieta, nie jest pewna, czy pięć lat temu uczennica Andie Bell została zamordowana przez swojego kochanka Sal Singha. Jak daleko się posuną, aby chronić Pipa przed poznaniem prawdy, jeśli Sal Singh okaże się, że",
-      "poster": "https://image.tmdb.org/t/p/w500/iSLf4SRTbT5euMszQvWwjvQP8rf.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/8zLyVhEsH6SM9diX7CUUWcaRlk0.jpg",
-      "releaseInfo": "2024",
-      "imdbRating": "6.8",
-      "genres": [
-        "Dramat",
-        "Kryminał",
         "Tajemnica"
       ]
     },
@@ -106,38 +90,6 @@
       "imdbRating": "7.2",
       "genres": [
         "Dramat",
-        "Tajemnica"
-      ]
-    },
-    {
-      "id": "tt33332385",
-      "type": "series",
-      "name": "Wdowia Zatoka",
-      "posterShape": "poster",
-      "description": "[W trakcie · 2 sez.]\n\nBurmistrz z Nowej Anglii postanawia przekształcić swoje miasteczko w atrakcję turystyczną – choć miejscowi ostrzegają go, że jest przeklęte.",
-      "poster": "https://image.tmdb.org/t/p/w500/2ar5GY4bzIAjmqGcpX9D74H1fSv.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/yx0sfeYOoXol2fjT22SXo9YyviI.jpg",
-      "releaseInfo": "2026",
-      "imdbRating": "8.1",
-      "genres": [
-        "Dramat",
-        "Komedia",
-        "Tajemnica"
-      ]
-    },
-    {
-      "id": "tt33035373",
-      "type": "series",
-      "name": "Zabójcza przyjaźń",
-      "posterShape": "poster",
-      "description": "[Miniserial · 6 odc.]\n\nŻyjący w separacji małżonkowie — detektyw i reporterka — próbują rozwiązać zagadkę morderstwa, o którego dokonanie podejrzewają siebie nawzajem.",
-      "poster": "https://image.tmdb.org/t/p/w500/modJJ1o33Q037qRQDufiSe1p6L4.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/n4hJLZmBG8kZccNn7bNgBDsVQ6a.jpg",
-      "releaseInfo": "2026",
-      "imdbRating": "7.1",
-      "genres": [
-        "Dramat",
-        "Kryminał",
         "Tajemnica"
       ]
     },
@@ -158,15 +110,31 @@
       ]
     },
     {
-      "id": "tt22091076",
+      "id": "tt33332385",
       "type": "series",
-      "name": "Genialna Morgan",
+      "name": "Wdowia Zatoka",
       "posterShape": "poster",
-      "description": "[W trakcie · 3 sez.]\n\nMorgan jest samotną matką o wyjątkowym umyśle, której niekonwencjonalny talent do rozwiązywania przestępstw prowadzi do niezwykłej i niepowstrzymanej współpracy z doświadczonym detektywem.",
-      "poster": "https://image.tmdb.org/t/p/w500/tINVHuyjneY58DjgKOpVrx3cQzS.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/yVP12H81dwaay5B7GVqgO893q2c.jpg",
+      "description": "[W trakcie · 2 sez.]\n\nBurmistrz z Nowej Anglii postanawia przekształcić swoje miasteczko w atrakcję turystyczną – choć miejscowi ostrzegają go, że jest przeklęte.",
+      "poster": "https://image.tmdb.org/t/p/w500/2ar5GY4bzIAjmqGcpX9D74H1fSv.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/yx0sfeYOoXol2fjT22SXo9YyviI.jpg",
+      "releaseInfo": "2026",
+      "imdbRating": "8.1",
+      "genres": [
+        "Dramat",
+        "Komedia",
+        "Tajemnica"
+      ]
+    },
+    {
+      "id": "tt28118211",
+      "type": "series",
+      "name": "Przewodnik po zbrodni według grzecznej dziewczynki",
+      "posterShape": "poster",
+      "description": "[W trakcie · 3 sez.]\n\nPip Fitz-Amobi, błyskotliwa kobieta, nie jest pewna, czy pięć lat temu uczennica Andie Bell została zamordowana przez swojego kochanka Sal Singha. Jak daleko się posuną, aby chronić Pipa przed poznaniem prawdy, jeśli Sal Singh okaże się, że",
+      "poster": "https://image.tmdb.org/t/p/w500/iSLf4SRTbT5euMszQvWwjvQP8rf.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/8zLyVhEsH6SM9diX7CUUWcaRlk0.jpg",
       "releaseInfo": "2024",
-      "imdbRating": "7.5",
+      "imdbRating": "6.8",
       "genres": [
         "Dramat",
         "Kryminał",
@@ -189,18 +157,34 @@
       ]
     },
     {
-      "id": "tt24053860",
+      "id": "tt33035373",
       "type": "series",
-      "name": "Dzień Szakala",
+      "name": "Zabójcza przyjaźń",
       "posterShape": "poster",
-      "description": "[W trakcie · 2 sez.]\n\nNiezrównany i nieuchwytny samotny zabójca, Szakal, zarabia na życie, podejmując się zleceń tylko za najwyższe stawki. W końcu jednak znajduje swojego odpowiednika w nieustępliwej agentce brytyjskiego wywiadu, która zaczyna tropić Szakala w",
-      "poster": "https://image.tmdb.org/t/p/w500/p7t9IXv9YdpS30DHTQA5cHS2tce.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/enVrO8TRkdT8dmYXTfI4sEjR5Kp.jpg",
-      "releaseInfo": "2024",
-      "imdbRating": "8.1",
+      "description": "[Miniserial · 6 odc.]\n\nŻyjący w separacji małżonkowie — detektyw i reporterka — próbują rozwiązać zagadkę morderstwa, o którego dokonanie podejrzewają siebie nawzajem.",
+      "poster": "https://image.tmdb.org/t/p/w500/modJJ1o33Q037qRQDufiSe1p6L4.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/n4hJLZmBG8kZccNn7bNgBDsVQ6a.jpg",
+      "releaseInfo": "2026",
+      "imdbRating": "7.1",
       "genres": [
         "Dramat",
-        "Akcja i Przygoda",
+        "Kryminał",
+        "Tajemnica"
+      ]
+    },
+    {
+      "id": "tt22091076",
+      "type": "series",
+      "name": "Genialna Morgan",
+      "posterShape": "poster",
+      "description": "[W trakcie · 3 sez.]\n\nMorgan jest samotną matką o wyjątkowym umyśle, której niekonwencjonalny talent do rozwiązywania przestępstw prowadzi do niezwykłej i niepowstrzymanej współpracy z doświadczonym detektywem.",
+      "poster": "https://image.tmdb.org/t/p/w500/tINVHuyjneY58DjgKOpVrx3cQzS.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/yVP12H81dwaay5B7GVqgO893q2c.jpg",
+      "releaseInfo": "2024",
+      "imdbRating": "7.5",
+      "genres": [
+        "Dramat",
+        "Kryminał",
         "Tajemnica"
       ]
     },
@@ -217,6 +201,22 @@
       "genres": [
         "Tajemnica",
         "Kryminał"
+      ]
+    },
+    {
+      "id": "tt24053860",
+      "type": "series",
+      "name": "Dzień Szakala",
+      "posterShape": "poster",
+      "description": "[W trakcie · 2 sez.]\n\nNiezrównany i nieuchwytny samotny zabójca, Szakal, zarabia na życie, podejmując się zleceń tylko za najwyższe stawki. W końcu jednak znajduje swojego odpowiednika w nieustępliwej agentce brytyjskiego wywiadu, która zaczyna tropić Szakala w",
+      "poster": "https://image.tmdb.org/t/p/w500/p7t9IXv9YdpS30DHTQA5cHS2tce.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/enVrO8TRkdT8dmYXTfI4sEjR5Kp.jpg",
+      "releaseInfo": "2024",
+      "imdbRating": "8.1",
+      "genres": [
+        "Dramat",
+        "Akcja i Przygoda",
+        "Tajemnica"
       ]
     },
     {

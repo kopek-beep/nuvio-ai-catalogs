@@ -5,7 +5,7 @@
       "type": "series",
       "name": "Carrie",
       "posterShape": "poster",
-      "description": "✨ AI Pick: Zderzenie z brutalną rzeczywistością w ciężkim i surowym dramacie.\n\n[W trakcie · 2 sez.]\n\nZ powodu nagłej, przedwczesnej śmierci ojca Carrie zderza się z brutalną rzeczywistością publicznego liceum, gdzie jest zmuszona zmierzyć się z nękaniem w social mediach - skandalem, który wstrząsa całą społecznością, ciągłą presją i okruci",
+      "description": "[W trakcie · 2 sez.]\n\nZ powodu nagłej, przedwczesnej śmierci ojca Carrie zderza się z brutalną rzeczywistością publicznego liceum, gdzie jest zmuszona zmierzyć się z nękaniem w social mediach - skandalem, który wstrząsa całą społecznością, ciągłą presją i okruci",
       "poster": "https://image.tmdb.org/t/p/w500/6mUMquPQBFJGqTACS3Azkwwrx8d.jpg",
       "background": "https://image.tmdb.org/t/p/w1280/9yCJtipMeDe8uAdSJKvw8BnYfRz.jpg",
       "releaseInfo": "2026",
@@ -13,52 +13,6 @@
       "genres": [
         "Tajemnica",
         "Dramat",
-        "Sci-Fi & Fantasy"
-      ]
-    },
-    {
-      "id": "tt43717420",
-      "type": "series",
-      "name": "The Vampire Lestat",
-      "posterShape": "poster",
-      "description": "[Miniserial · 7 odc.]\n\nThe Vampire Lestat goes on tour while being haunted by \"muses\" from his past. As the band's popularity grows, so does Lestat's influence over vampires & humans alike, leaving others to contend with Lestat's power in the face of the Great Co",
-      "poster": "https://image.tmdb.org/t/p/w500/gZcmNUcDDR1nR7lmroOJTCrhrhK.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/iw1knpC8Jg5davMn2MPxNVxBF8N.jpg",
-      "releaseInfo": "2026",
-      "imdbRating": "8.0",
-      "genres": [
-        "Dramat",
-        "Sci-Fi & Fantasy"
-      ]
-    },
-    {
-      "id": "tt39980704",
-      "type": "series",
-      "name": "Jaga",
-      "posterShape": "poster",
-      "description": "[W trakcie · 1 sez.]\n\nPrywatny detektyw bada zaginięcie młodego dziedzica rybackiego imperium i odkrywa sieć tajemnic oraz intryg związanych z mroczną legendą Baby Jagi.",
-      "poster": "https://image.tmdb.org/t/p/w500/4JiGXFs7rQiHJO1m39ExECppTh0.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/owhTL4n2r9ryfxyYlhHKt97ogVk.jpg",
-      "releaseInfo": "2026",
-      "imdbRating": "6.4",
-      "genres": [
-        "Dramat",
-        "Sci-Fi & Fantasy",
-        "Tajemnica"
-      ]
-    },
-    {
-      "id": "tt27497393",
-      "type": "series",
-      "name": "Stuart nie ratuje wszechświata",
-      "posterShape": "poster",
-      "description": "[W trakcie · 2 sez.]\n\nWłaściciel sklepu z komiksami Stuart Bloom psuje urządzenie zbudowane przez Sheldona i Leonarda, przypadkowo powodując apokalipsę w multiwersum. Musi naprawić swoje błędy i przywrócić rzeczywistość. Stuartowi w tym zadaniu pomaga jego dziew",
-      "poster": "https://image.tmdb.org/t/p/w500/wr9lQEn2qR9R4JGD02I1DvaoBS7.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/nW7oUFiJrIWwll4mZ8tYays7XRm.jpg",
-      "releaseInfo": "2026",
-      "imdbRating": "6.9",
-      "genres": [
-        "Komedia",
         "Sci-Fi & Fantasy"
       ]
     },
@@ -91,6 +45,52 @@
       "genres": [
         "Sci-Fi & Fantasy",
         "Dramat"
+      ]
+    },
+    {
+      "id": "tt43717420",
+      "type": "series",
+      "name": "The Vampire Lestat",
+      "posterShape": "poster",
+      "description": "[Miniserial · 7 odc.]\n\nThe Vampire Lestat goes on tour while being haunted by \"muses\" from his past. As the band's popularity grows, so does Lestat's influence over vampires & humans alike, leaving others to contend with Lestat's power in the face of the Great Co",
+      "poster": "https://image.tmdb.org/t/p/w500/gZcmNUcDDR1nR7lmroOJTCrhrhK.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/iw1knpC8Jg5davMn2MPxNVxBF8N.jpg",
+      "releaseInfo": "2026",
+      "imdbRating": "8.0",
+      "genres": [
+        "Dramat",
+        "Sci-Fi & Fantasy"
+      ]
+    },
+    {
+      "id": "tt27497393",
+      "type": "series",
+      "name": "Stuart nie ratuje wszechświata",
+      "posterShape": "poster",
+      "description": "[W trakcie · 2 sez.]\n\nWłaściciel sklepu z komiksami Stuart Bloom psuje urządzenie zbudowane przez Sheldona i Leonarda, przypadkowo powodując apokalipsę w multiwersum. Musi naprawić swoje błędy i przywrócić rzeczywistość. Stuartowi w tym zadaniu pomaga jego dziew",
+      "poster": "https://image.tmdb.org/t/p/w500/wr9lQEn2qR9R4JGD02I1DvaoBS7.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/nW7oUFiJrIWwll4mZ8tYays7XRm.jpg",
+      "releaseInfo": "2026",
+      "imdbRating": "6.9",
+      "genres": [
+        "Komedia",
+        "Sci-Fi & Fantasy"
+      ]
+    },
+    {
+      "id": "tt39980704",
+      "type": "series",
+      "name": "Jaga",
+      "posterShape": "poster",
+      "description": "[W trakcie · 1 sez.]\n\nPrywatny detektyw bada zaginięcie młodego dziedzica rybackiego imperium i odkrywa sieć tajemnic oraz intryg związanych z mroczną legendą Baby Jagi.",
+      "poster": "https://image.tmdb.org/t/p/w500/4JiGXFs7rQiHJO1m39ExECppTh0.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/owhTL4n2r9ryfxyYlhHKt97ogVk.jpg",
+      "releaseInfo": "2026",
+      "imdbRating": "6.4",
+      "genres": [
+        "Dramat",
+        "Sci-Fi & Fantasy",
+        "Tajemnica"
       ]
     },
     {
@@ -205,6 +205,21 @@
         "Sci-Fi & Fantasy",
         "Familijny",
         "Akcja i Przygoda"
+      ]
+    },
+    {
+      "id": "tt32149571",
+      "type": "series",
+      "name": "Golden Axe",
+      "posterShape": "poster",
+      "description": "[W trakcie · 1 sez.]\n\nLegendary warriors Ax Battler, Tyris Flare, and Gilius Thunderhead reunite to save Yuria from the evil giant Death Adder, who just won't seem to stay dead. Their quest is complicated by Hampton Squib, an inexperienced and wildly underprepar",
+      "poster": "https://image.tmdb.org/t/p/w500/toEwR5VTFzHmxW1pX1HjtTXH6QH.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/zOcEo3oQf9KDPPxZueNhReN6TBr.jpg",
+      "releaseInfo": "2026",
+      "imdbRating": "7.1",
+      "genres": [
+        "Animacja",
+        "Sci-Fi & Fantasy"
       ]
     },
     {

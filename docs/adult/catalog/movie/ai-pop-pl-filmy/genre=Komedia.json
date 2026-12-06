@@ -5,7 +5,7 @@
       "type": "movie",
       "name": "Pulp Fiction",
       "posterShape": "poster",
-      "description": "✨ AI Pick: Kultowy, bezkompromisowy klasyk sensacji z genialnie skonstruowanymi dialogami i czarnym humorem.\n\nPłatni mordercy, Jules i Vincent, dostają zlecenie, by odzyskać z rąk przypadkowych rabusiów tajemniczą walizkę bossa mafii. Nie dość tego, Vincent dostaje kolejną robotę - na czas nieobecności gangstera w mieście ma zaopiekować się jego po",
+      "description": "✨ AI Pick: Bezwzględne, surowe kino kryminalne o unikalnym klimacie i świetnych dialogach.\n\nPłatni mordercy, Jules i Vincent, dostają zlecenie, by odzyskać z rąk przypadkowych rabusiów tajemniczą walizkę bossa mafii. Nie dość tego, Vincent dostaje kolejną robotę - na czas nieobecności gangstera w mieście ma zaopiekować się jego po",
       "poster": "https://image.tmdb.org/t/p/w500/5Whi9po8MTPyUTxAioXfyXGHNQE.jpg",
       "background": "https://image.tmdb.org/t/p/w1280/suaEOtk1N1sgg2MTM7oZd2cfVp3.jpg",
       "releaseInfo": "1994",
@@ -33,22 +33,6 @@
       ]
     },
     {
-      "id": "tt0088763",
-      "type": "movie",
-      "name": "Powrót do przyszłości",
-      "posterShape": "poster",
-      "description": "Połowa lat 80, miasteczko Hill Valley... Młody, sympatyczny Marty (Michael J. Fox) przyjaźni się z pewnym osobliwym, starszym człowiekiem, doktorem Emmetem Brownem (Christopher Lloyd). Kiedy Marty przenosi się w czasie za pomocą wehikułu cz",
-      "poster": "https://image.tmdb.org/t/p/w500/2fEoQxuMRzebtqwHICuyM6B0HTH.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/5bzPWQ2dFUl2aZKkp7ILJVVkRed.jpg",
-      "releaseInfo": "1985",
-      "imdbRating": "8.5",
-      "genres": [
-        "Przygodowy",
-        "Komedia",
-        "Sci-Fi"
-      ]
-    },
-    {
       "id": "tt0058580",
       "type": "movie",
       "name": "Samotna dziewczyna i seks",
@@ -61,6 +45,22 @@
       "genres": [
         "Komedia",
         "Romans"
+      ]
+    },
+    {
+      "id": "tt0170016",
+      "type": "movie",
+      "name": "Grinch: Świąt nie będzie",
+      "posterShape": "poster",
+      "description": "Na górskim szczycie, w ciemnej jaskini mieszka złośliwy Grinch, który nie cierpi świąt Bożego Narodzenia. Postanawia zepsuć je mieszkańcom leżącego w pobliżu miasteczka. Mała Cindy Lou chcę na własną rękę rozprawić się z Grinchem i jest got",
+      "poster": "https://image.tmdb.org/t/p/w500/zBQWTcFqiLimmLLUVR9SrRXQNF3.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/sy0vo1cmpKqwPRiMUiJ45jyLsX7.jpg",
+      "releaseInfo": "2000",
+      "imdbRating": "6.4",
+      "genres": [
+        "Familijny",
+        "Komedia",
+        "Fantasy"
       ]
     },
     {
@@ -191,6 +191,22 @@
       ]
     },
     {
+      "id": "tt33071426",
+      "type": "movie",
+      "name": "Drama",
+      "posterShape": "poster",
+      "description": "Pozornie idealna para przechodzi kryzys, gdy na kilka dni przed ślubem na jaw wychodzą skrywane tajemnice.",
+      "poster": "https://image.tmdb.org/t/p/w500/hLh6Ivz2Iyl0dr1QGN11GMiFYIh.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/1oKLEA9JOhvaBwLpqjROisvWMy7.jpg",
+      "releaseInfo": "2026",
+      "imdbRating": "7.1",
+      "genres": [
+        "Romans",
+        "Komedia",
+        "Dramat"
+      ]
+    },
+    {
       "id": "tt14948432",
       "type": "movie",
       "name": "Czerwona jedynka",
@@ -205,6 +221,21 @@
         "Przygodowy",
         "Komedia",
         "Fantasy"
+      ]
+    },
+    {
+      "id": "tt0458352",
+      "type": "movie",
+      "name": "Diabeł ubiera się u Prady",
+      "posterShape": "poster",
+      "description": "Młoda dziewczyna zdobywa upragnioną pracę w jednym z najbardziej prestiżowych nowojorskich magazynów poświęconych modzie, mając nadzieję, że otworzy jej to drogę do wielkiej kariery. Pech w tym, że jej bezwzględna szefowa to kobieta z piekł",
+      "poster": "https://image.tmdb.org/t/p/w500/8PLZbXClHZog3aAEkesGp5K8dUs.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/gkh6Nt8DtY1XT4gQsyFq9XAVJlJ.jpg",
+      "releaseInfo": "2006",
+      "imdbRating": "7.0",
+      "genres": [
+        "Dramat",
+        "Komedia"
       ]
     },
     {
@@ -225,18 +256,19 @@
       ]
     },
     {
-      "id": "tt0458352",
+      "id": "tt32565993",
       "type": "movie",
-      "name": "Diabeł ubiera się u Prady",
+      "name": "Sprawiedliwość owiec",
       "posterShape": "poster",
-      "description": "Młoda dziewczyna zdobywa upragnioną pracę w jednym z najbardziej prestiżowych nowojorskich magazynów poświęconych modzie, mając nadzieję, że otworzy jej to drogę do wielkiej kariery. Pech w tym, że jej bezwzględna szefowa to kobieta z piekł",
-      "poster": "https://image.tmdb.org/t/p/w500/8PLZbXClHZog3aAEkesGp5K8dUs.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/gkh6Nt8DtY1XT4gQsyFq9XAVJlJ.jpg",
-      "releaseInfo": "2006",
-      "imdbRating": "7.0",
+      "description": "George Hardy, pasterz, kocha swoje owce i hoduje je wyłącznie dla ich wełny. Każdego wieczoru czyta im na głos kryminał, udając, że owce nie potrafią go zrozumieć, nigdy nie podejrzewając, że nie tylko rozumieją, ale po lekturze przez długi",
+      "poster": "https://image.tmdb.org/t/p/w500/sy2BxTT8vUF0x0hrsPzNBiCNSB8.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/g6uEVedSBXsZ3QuXKP4WDCeSsOy.jpg",
+      "releaseInfo": "2026",
+      "imdbRating": "7.3",
       "genres": [
-        "Dramat",
-        "Komedia"
+        "Komedia",
+        "Tajemnica",
+        "Familijny"
       ]
     },
     {
@@ -252,21 +284,6 @@
       "genres": [
         "Komedia",
         "Dramat"
-      ]
-    },
-    {
-      "id": "tt0457939",
-      "type": "movie",
-      "name": "Holiday",
-      "posterShape": "poster",
-      "description": "Amanda, bizneswoman z Los Angeles, wyrzuca z domu niewiernego kochanka. Mieszkająca w Londynie Iris kocha mężczyznę, który lada dzień ma poślubić inną kobietę. Zdesperowane panie trafiają na siebie na stronie internetowej, oferującej tymcza",
-      "poster": "https://image.tmdb.org/t/p/w500/ew4gt1IYriNJiUbdnC3O9nWj2BY.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/9Ebn8atCcGk5OZrx4xmoTobAxoh.jpg",
-      "releaseInfo": "2006",
-      "imdbRating": "7.0",
-      "genres": [
-        "Komedia",
-        "Romans"
       ]
     },
     {

@@ -1,27 +1,11 @@
 {
   "metas": [
     {
-      "id": "tt0039628",
-      "type": "movie",
-      "name": "Cud na 34 ulicy",
-      "posterShape": "poster",
-      "description": "✨ AI Pick: Ponadczasowy klasyk familijny o prawdziwym duchu Bożego Narodzenia.\n\n📝 PL lektor lub napisy\n\nSieć sklepów Macy'ego organizuje coroczną przedświąteczną paradę. Z powodu niedyspozycji zatrudnionego Św. Mikołaja, zaangażowany zostaje sympatyczny staruszek, Kris Kringle, który utrzymuje, że jest prawdziwym Świętym Mikołajem. Doris Walk",
-      "poster": "https://image.tmdb.org/t/p/w500/vehuIm3y6BeMI7mYjxzaA1H8M0k.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/rSnMQ82mFlpBLRt2UvohO6sgemd.jpg",
-      "releaseInfo": "1947",
-      "imdbRating": "7.9",
-      "genres": [
-        "Komedia",
-        "Dramat",
-        "Familijny"
-      ]
-    },
-    {
       "id": "tt2096673",
       "type": "movie",
       "name": "W głowie się nie mieści",
       "posterShape": "poster",
-      "description": "✨ AI Pick: Genialna podróż do wnętrza ludzkiego umysłu pełna emocji i humoru.\n\n🔊 PL dubbing lub lektor\n\nNajnowsza produkcja studia Disney/Pixar zabierze was w szaloną podróż w głąb umysłu. W Centrum dowodzenia, znajdującym się w głowie 11-letniej Riley, praca wre w najlepsze. Dziewczynką kieruje 5 pracujących w pocie czoła emocji pod dowództw",
+      "description": "✨ AI Pick: Szalona podróż w głąb ludzkiego umysłu pełna emocji i humoru.\n\n🔊 PL dubbing lub lektor\n\nNajnowsza produkcja studia Disney/Pixar zabierze was w szaloną podróż w głąb umysłu. W Centrum dowodzenia, znajdującym się w głowie 11-letniej Riley, praca wre w najlepsze. Dziewczynką kieruje 5 pracujących w pocie czoła emocji pod dowództw",
       "poster": "https://image.tmdb.org/t/p/w500/hf0z2LV69XedGf2RAGfOtgLaIo.jpg",
       "background": "https://image.tmdb.org/t/p/w1280/jJKZaTBNenlFclQyjrnvzkRmvWE.jpg",
       "releaseInfo": "2015",
@@ -32,6 +16,22 @@
         "Przygodowy",
         "Dramat",
         "Komedia"
+      ]
+    },
+    {
+      "id": "tt0039628",
+      "type": "movie",
+      "name": "Cud na 34 ulicy",
+      "posterShape": "poster",
+      "description": "✨ AI Pick: Klasyczny, świąteczny film o wierze w prawdziwego Mikołaja.\n\n📝 PL lektor lub napisy\n\nSieć sklepów Macy'ego organizuje coroczną przedświąteczną paradę. Z powodu niedyspozycji zatrudnionego Św. Mikołaja, zaangażowany zostaje sympatyczny staruszek, Kris Kringle, który utrzymuje, że jest prawdziwym Świętym Mikołajem. Doris Walk",
+      "poster": "https://image.tmdb.org/t/p/w500/vehuIm3y6BeMI7mYjxzaA1H8M0k.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/rSnMQ82mFlpBLRt2UvohO6sgemd.jpg",
+      "releaseInfo": "1947",
+      "imdbRating": "7.9",
+      "genres": [
+        "Komedia",
+        "Dramat",
+        "Familijny"
       ]
     },
     {

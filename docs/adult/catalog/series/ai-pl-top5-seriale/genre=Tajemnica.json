@@ -5,7 +5,7 @@
       "type": "series",
       "name": "Informacja zwrotna",
       "posterShape": "poster",
-      "description": "✨ AI Pick: Brutalnie szczery, mroczny dramat psychologiczny o upadku, uzależnieniu i walce z własną pamięcią.\n\n[Miniserial · 5 odc.]\n\nByły rockman, który z powodu alkoholizmu stracił kontakt z rodziną i ma problemy z pamięcią, wyrusza w szaleńczą podróż w poszukiwaniu zaginionego syna.",
+      "description": "✨ AI Pick: Głębokie studium moralne i psychologiczny dramat upadłego artysty.\n\n[Miniserial · 5 odc.]\n\nByły rockman, który z powodu alkoholizmu stracił kontakt z rodziną i ma problemy z pamięcią, wyrusza w szaleńczą podróż w poszukiwaniu zaginionego syna.",
       "poster": "https://image.tmdb.org/t/p/w500/unscoHa5v9wIO9PjxCFXOmDb4cA.jpg",
       "background": "https://image.tmdb.org/t/p/w1280/yqUmDqUZjyRBY7qeyeAyYs7NXT1.jpg",
       "releaseInfo": "2023",
@@ -16,27 +16,11 @@
       ]
     },
     {
-      "id": "tt35745132",
-      "type": "series",
-      "name": "Porządny człowiek",
-      "posterShape": "poster",
-      "description": "✨ AI Pick: Dramat z głębokim rysikiem psychologicznym o konsekwencjach jednej moralnie dwuznacznej decyzji.\n\n[Miniserial · 6 odc.]\n\nPaweł to porządny człowiek. Oddany mąż, ojciec i wysokiej klasy kardiochirurg. Jedna pochopna decyzja zmienia jego idealne życie na zawsze.",
-      "poster": "https://image.tmdb.org/t/p/w500/1jnq2ltYkBVLJqMsoZ3Q7urouwI.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/4yUqOxRK8cPABHB6BAxuAyfNWwi.jpg",
-      "releaseInfo": "2025",
-      "imdbRating": "6.7",
-      "genres": [
-        "Dramat",
-        "Tajemnica",
-        "Kryminał"
-      ]
-    },
-    {
       "id": "tt35503291",
       "type": "series",
       "name": "Przesmyk",
       "posterShape": "poster",
-      "description": "✨ AI Pick: Gęsty thriller szpiegowski o najwyższej stawce geopolitycznej, osadzony w realistycznych realiach.\n\n[W trakcie · 2 sez.]\n\nWiosna 2021 roku, wschodnia flanka NATO. Trwają rosyjskie manewry wojenne w punkcie zapalnym o znaczeniu strategicznym dla całego kontynentu. Na tym tle toczy się historia Ewy Oginiec, która po osobistej tragedii chce wycofać się z wywiadu",
+      "description": "✨ AI Pick: Napięcie geopolityczne i mroczna gra wywiadów na wschodniej flance NATO.\n\n[W trakcie · 2 sez.]\n\nWiosna 2021 roku, wschodnia flanka NATO. Trwają rosyjskie manewry wojenne w punkcie zapalnym o znaczeniu strategicznym dla całego kontynentu. Na tym tle toczy się historia Ewy Oginiec, która po osobistej tragedii chce wycofać się z wywiadu",
       "poster": "https://image.tmdb.org/t/p/w500/ol14KQU7Act5xlkWP1vTZWhudsz.jpg",
       "background": "https://image.tmdb.org/t/p/w1280/oFSHiP5GEN66vQyQqsXxPmPCqcu.jpg",
       "releaseInfo": "2025",
@@ -52,7 +36,7 @@
       "type": "series",
       "name": "Odwilż",
       "posterShape": "poster",
-      "description": "✨ AI Pick: Duszny, szczeciński kryminał w skandynawskim stylu z głębokim tłem obyczajowym i psychologicznym.\n\n[W trakcie · 3 sez.]\n\nW lodowatej wodzie na brzegu Odry znalezione zostaje ciało młodej kobiety. Dochodzenie w tej sprawie prowadzi Zawieja, trzydziestokilkuletnia policjantka, która nie daje łatwo za wygraną.",
+      "description": "✨ AI Pick: Gęsty, skandynawski w nastroju polski kryminał z świetną kreacją głównej bohaterki.\n\n[W trakcie · 3 sez.]\n\nW lodowatej wodzie na brzegu Odry znalezione zostaje ciało młodej kobiety. Dochodzenie w tej sprawie prowadzi Zawieja, trzydziestokilkuletnia policjantka, która nie daje łatwo za wygraną.",
       "poster": "https://image.tmdb.org/t/p/w500/pcn5GCYsR7x7nlin1VIVgJ2uFjQ.jpg",
       "background": "https://image.tmdb.org/t/p/w1280/6Gmqi22GyK9HuYjHVnvOKAFgLd0.jpg",
       "releaseInfo": "2022",
@@ -61,6 +45,22 @@
         "Dramat",
         "Kryminał",
         "Tajemnica"
+      ]
+    },
+    {
+      "id": "tt35745132",
+      "type": "series",
+      "name": "Porządny człowiek",
+      "posterShape": "poster",
+      "description": "✨ AI Pick: Psychologiczny dylemat moralny szanowanego lekarza w obliczu tragedii.\n\n[Miniserial · 6 odc.]\n\nPaweł to porządny człowiek. Oddany mąż, ojciec i wysokiej klasy kardiochirurg. Jedna pochopna decyzja zmienia jego idealne życie na zawsze.",
+      "poster": "https://image.tmdb.org/t/p/w500/1jnq2ltYkBVLJqMsoZ3Q7urouwI.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/4yUqOxRK8cPABHB6BAxuAyfNWwi.jpg",
+      "releaseInfo": "2025",
+      "imdbRating": "6.7",
+      "genres": [
+        "Dramat",
+        "Tajemnica",
+        "Kryminał"
       ]
     },
     {
@@ -76,22 +76,6 @@
       "genres": [
         "Dramat",
         "Kryminał",
-        "Tajemnica"
-      ]
-    },
-    {
-      "id": "tt19723558",
-      "type": "series",
-      "name": "Forst",
-      "posterShape": "poster",
-      "description": "[Miniserial · 6 odc.]\n\nKiedy Tatry stają się areną brutalnych morderstw, komisarz Forst wkracza do akcji. Działając wbrew procedurom, z pomocą dziennikarki Olgi Szrebskiej, odkrywa spisek sięgający korzeniami II Wojny Światowej.",
-      "poster": "https://image.tmdb.org/t/p/w500/xOYU8U5WobOvjexS9S2HO6cGT6O.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/bvggkV5OlLywY427fPkNpge63tU.jpg",
-      "releaseInfo": "2024",
-      "imdbRating": "5.6",
-      "genres": [
-        "Kryminał",
-        "Dramat",
         "Tajemnica"
       ]
     },
@@ -128,14 +112,14 @@
       ]
     },
     {
-      "id": "tt30876484",
+      "id": "tt15019128",
       "type": "series",
-      "name": "Tylko jedno spojrzenie",
+      "name": "Zachowaj spokój",
       "posterShape": "poster",
-      "description": "[Miniserial · 6 odc.]\n\nŚwiat szczęśliwie zamężnej projektantki biżuterii rozpada się na kawałki, gdy odkrywa tajemnicze stare zdjęcie swojego męża w towarzystwie nieznajomych. Zdeterminowana, by poznać prawdę, zagłębia się w sieć sekretów i kłamstw, które zagraża",
-      "poster": "https://image.tmdb.org/t/p/w500/alrGgyvshjfToGdv7bqJKgQbRFa.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/iqayykMio4K0qq4MSBDTMLrwQG9.jpg",
-      "releaseInfo": "2025",
+      "description": "[Miniserial · 6 odc.]\n\nMłody chłopak znika wkrótce po śmierci kolegi. Życie zamożnych mieszkańców warszawskiego osiedla komplikuje się, a na jaw wychodzą tajemnice i kłamstwa.",
+      "poster": "https://image.tmdb.org/t/p/w500/2sxLigs1dkJ0JdRwljbj7TFSogI.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/BCHYMPdi9K0Nmt8TtNsu5V9yEd.jpg",
+      "releaseInfo": "2022",
       "imdbRating": "6.2",
       "genres": [
         "Tajemnica",
@@ -160,19 +144,51 @@
       ]
     },
     {
-      "id": "tt15019128",
+      "id": "tt19723558",
       "type": "series",
-      "name": "Zachowaj spokój",
+      "name": "Forst",
       "posterShape": "poster",
-      "description": "[Miniserial · 6 odc.]\n\nMłody chłopak znika wkrótce po śmierci kolegi. Życie zamożnych mieszkańców warszawskiego osiedla komplikuje się, a na jaw wychodzą tajemnice i kłamstwa.",
-      "poster": "https://image.tmdb.org/t/p/w500/2sxLigs1dkJ0JdRwljbj7TFSogI.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/BCHYMPdi9K0Nmt8TtNsu5V9yEd.jpg",
-      "releaseInfo": "2022",
+      "description": "[Miniserial · 6 odc.]\n\nKiedy Tatry stają się areną brutalnych morderstw, komisarz Forst wkracza do akcji. Działając wbrew procedurom, z pomocą dziennikarki Olgi Szrebskiej, odkrywa spisek sięgający korzeniami II Wojny Światowej.",
+      "poster": "https://image.tmdb.org/t/p/w500/xOYU8U5WobOvjexS9S2HO6cGT6O.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/bvggkV5OlLywY427fPkNpge63tU.jpg",
+      "releaseInfo": "2024",
+      "imdbRating": "5.6",
+      "genres": [
+        "Kryminał",
+        "Dramat",
+        "Tajemnica"
+      ]
+    },
+    {
+      "id": "tt30876484",
+      "type": "series",
+      "name": "Tylko jedno spojrzenie",
+      "posterShape": "poster",
+      "description": "[Miniserial · 6 odc.]\n\nŚwiat szczęśliwie zamężnej projektantki biżuterii rozpada się na kawałki, gdy odkrywa tajemnicze stare zdjęcie swojego męża w towarzystwie nieznajomych. Zdeterminowana, by poznać prawdę, zagłębia się w sieć sekretów i kłamstw, które zagraża",
+      "poster": "https://image.tmdb.org/t/p/w500/alrGgyvshjfToGdv7bqJKgQbRFa.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/iqayykMio4K0qq4MSBDTMLrwQG9.jpg",
+      "releaseInfo": "2025",
       "imdbRating": "6.2",
       "genres": [
         "Tajemnica",
         "Kryminał",
         "Dramat"
+      ]
+    },
+    {
+      "id": "tt26732848",
+      "type": "series",
+      "name": "#BringBackAlice",
+      "posterShape": "poster",
+      "description": "[Miniserial · 6 odc.]\n\nZaginiona w tajemniczych okolicznościach influencerka Alicja niespodziewania wraca po roku. Powrót 18-latki zmienia życie jej paczki przyjaciół. Na drodze Alicji pojawia się chłopak, który twierdzi, że tego samego dnia zaginęła też jego sio",
+      "poster": "https://image.tmdb.org/t/p/w500/nu6IXJDBhsLnatm5gRRdJXr85LR.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/sqnGbOY5zzvQl75bK80yWmAsOaQ.jpg",
+      "releaseInfo": "2023",
+      "imdbRating": "5.8",
+      "genres": [
+        "Tajemnica",
+        "Dramat",
+        "Kryminał"
       ]
     }
   ]

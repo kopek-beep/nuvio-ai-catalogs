@@ -39,7 +39,7 @@
             "Fantasy",
             "Dramat",
             "Tajemnica",
-            "Sci-Fi"
+            "Akcja"
           ],
           "isRequired": false
         }
@@ -112,14 +112,14 @@
         {
           "name": "genre",
           "options": [
-            "Familijny",
             "Dokumentalny",
+            "Familijny",
             "Animacja",
             "Przygodowy",
             "Komedia",
             "Sci-Fi",
-            "Fantasy",
-            "Dramat"
+            "Dramat",
+            "Fantasy"
           ],
           "isRequired": false
         }
