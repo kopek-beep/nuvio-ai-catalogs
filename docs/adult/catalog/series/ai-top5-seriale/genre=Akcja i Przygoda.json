@@ -5,7 +5,7 @@
       "type": "series",
       "name": "Gwiezdne wojny: Andor",
       "posterShape": "poster",
-      "description": "✨ AI Pick: Bezwzględny realizm polityczny i surowa walka z imperium.\n\n[Zakończony · 2 sez.]\n\nW niebezpiecznych czasach, pełnych intryg i zdrady, Cassian Andor przystępuje do walki z tyranią Imperium Galaktycznego. Wkrótce staje się bohaterem Rebelii.",
+      "description": "✨ AI Pick: Mroczny, surowy dramat polityczny o bezwzględnej walce z tyranią i skomplikowanej etyce.\n\n[Zakończony · 2 sez.]\n\nW niebezpiecznych czasach, pełnych intryg i zdrady, Cassian Andor przystępuje do walki z tyranią Imperium Galaktycznego. Wkrótce staje się bohaterem Rebelii.",
       "poster": "https://image.tmdb.org/t/p/w500/xtFRHGrFbCjWgEmpHAcdhDUbC3L.jpg",
       "background": "https://image.tmdb.org/t/p/w1280/ajztm40qDPqMONaSJhQ2PaNe2Xd.jpg",
       "releaseInfo": "2022",
@@ -160,23 +160,6 @@
       ]
     },
     {
-      "id": "tt35854736",
-      "type": "series",
-      "name": "Awatar: Siedem Przystani",
-      "posterShape": "poster",
-      "description": "[W trakcie · 2 sez.]\n\nMłoda władczyni ziemi Pavi ucieka przed ludźmi i duchami, którzy uważają ją za zagrożenie dla ludzkości. Wraz ze swoimi sojusznikami wyrusza w niebezpieczną podróż, podczas której odkrywa tajemnice swojego pochodzenia i próbuje ocalić Siede",
-      "poster": "https://image.tmdb.org/t/p/w500/9HaZWkkbVEqH7F9cPWPT3FoN579.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/t2KFGH07Al4XuIZLHRlF1Hj9IJB.jpg",
-      "releaseInfo": "2026",
-      "imdbRating": "8.1",
-      "genres": [
-        "Animacja",
-        "Akcja i Przygoda",
-        "Sci-Fi & Fantasy",
-        "Familijny"
-      ]
-    },
-    {
       "id": "tt20723374",
       "type": "series",
       "name": "Gwiezdne wojny: Opowieści Jedi",
@@ -221,6 +204,23 @@
       "genres": [
         "Sci-Fi & Fantasy",
         "Akcja i Przygoda"
+      ]
+    },
+    {
+      "id": "tt35854736",
+      "type": "series",
+      "name": "Awatar: Siedem Przystani",
+      "posterShape": "poster",
+      "description": "[W trakcie · 2 sez.]\n\nMłoda władczyni ziemi Pavi ucieka przed ludźmi i duchami, którzy uważają ją za zagrożenie dla ludzkości. Wraz ze swoimi sojusznikami wyrusza w niebezpieczną podróż, podczas której odkrywa tajemnice swojego pochodzenia i próbuje ocalić Siede",
+      "poster": "https://image.tmdb.org/t/p/w500/9HaZWkkbVEqH7F9cPWPT3FoN579.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/t2KFGH07Al4XuIZLHRlF1Hj9IJB.jpg",
+      "releaseInfo": "2026",
+      "imdbRating": "8.1",
+      "genres": [
+        "Animacja",
+        "Akcja i Przygoda",
+        "Sci-Fi & Fantasy",
+        "Familijny"
       ]
     }
   ]

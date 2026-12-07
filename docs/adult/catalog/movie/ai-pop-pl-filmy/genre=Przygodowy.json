@@ -5,7 +5,7 @@
       "type": "movie",
       "name": "Gladiator",
       "posterShape": "poster",
-      "description": "✨ AI Pick: Monumentalne kino historyczne o rzymskich intrygach i walce o honor.\n\nGenerał Maximus zakończył kolejną udaną wyprawę wojenną. Zmuszony do ucieczki przez zazdrosnego o jego wpływy u Cesarza dziedzica tronu Commodusa, Maximus trafia do niewoli i zostaje gladiatorem. Powraca do Rzymu z zamiarem pomszczenia śmie",
+      "description": "✨ AI Pick: Monumentalny dramat historyczny o brutalności antycznego Rzymu i etycznym kodeksie.\n\nGenerał Maximus zakończył kolejną udaną wyprawę wojenną. Zmuszony do ucieczki przez zazdrosnego o jego wpływy u Cesarza dziedzica tronu Commodusa, Maximus trafia do niewoli i zostaje gladiatorem. Powraca do Rzymu z zamiarem pomszczenia śmie",
       "poster": "https://image.tmdb.org/t/p/w500/1f0U34P6OFPXvfQta556VfXZqiC.jpg",
       "background": "https://image.tmdb.org/t/p/w1280/Ar7QuJ7sJEiC0oP3I8fKBKIQD9u.jpg",
       "releaseInfo": "2000",
@@ -33,6 +33,38 @@
       ]
     },
     {
+      "id": "tt0076759",
+      "type": "movie",
+      "name": "Gwiezdne wojny",
+      "posterShape": "poster",
+      "description": "Gwiezdne wojny: Część IV - Nowa nadzieja  Rycerze Jedi zostali wytępieni, a Imperium żelazną ręka sprawuje rządy nad całą galaktyką. Mała grupa Rebeliantów podejmuje walkę kradnąc tajne plany najpotężniejszej broni Imperium - tzw. Gwiazdy Ś",
+      "poster": "https://image.tmdb.org/t/p/w500/A9GSgK58GgzllTIi7eZ2BjqvOwF.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/zqkmTXzjkAgXmEWLRsY4UpTWCeo.jpg",
+      "releaseInfo": "1977",
+      "imdbRating": "8.6",
+      "genres": [
+        "Przygodowy",
+        "Akcja",
+        "Sci-Fi"
+      ]
+    },
+    {
+      "id": "tt0088763",
+      "type": "movie",
+      "name": "Powrót do przyszłości",
+      "posterShape": "poster",
+      "description": "Połowa lat 80, miasteczko Hill Valley... Młody, sympatyczny Marty (Michael J. Fox) przyjaźni się z pewnym osobliwym, starszym człowiekiem, doktorem Emmetem Brownem (Christopher Lloyd). Kiedy Marty przenosi się w czasie za pomocą wehikułu cz",
+      "poster": "https://image.tmdb.org/t/p/w500/2fEoQxuMRzebtqwHICuyM6B0HTH.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/5bzPWQ2dFUl2aZKkp7ILJVVkRed.jpg",
+      "releaseInfo": "1985",
+      "imdbRating": "8.5",
+      "genres": [
+        "Przygodowy",
+        "Komedia",
+        "Sci-Fi"
+      ]
+    },
+    {
       "id": "tt1160419",
       "type": "movie",
       "name": "Diuna",
@@ -48,19 +80,35 @@
       ]
     },
     {
-      "id": "tt0076759",
+      "id": "tt0848228",
       "type": "movie",
-      "name": "Gwiezdne wojny",
+      "name": "Avengers",
       "posterShape": "poster",
-      "description": "Gwiezdne wojny: Część IV - Nowa nadzieja  Rycerze Jedi zostali wytępieni, a Imperium żelazną ręka sprawuje rządy nad całą galaktyką. Mała grupa Rebeliantów podejmuje walkę kradnąc tajne plany najpotężniejszej broni Imperium - tzw. Gwiazdy Ś",
-      "poster": "https://image.tmdb.org/t/p/w500/A9GSgK58GgzllTIi7eZ2BjqvOwF.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/zqkmTXzjkAgXmEWLRsY4UpTWCeo.jpg",
-      "releaseInfo": "1977",
-      "imdbRating": "8.6",
+      "description": "W obliczu globalnego zagrożenia Nick Fury, szef międzynarodowej agencji S.H.I.E.L.D. czuwającej nad światowym bezpieczeństwem, musi skompletować niezwykłą drużynę, która będzie potrafiła stawić czoła bezwzględnemu wrogowi. Iron Man, Thor, K",
+      "poster": "https://image.tmdb.org/t/p/w500/RYMX2wcKCBAr24UyPD7xwmjaTn.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/9BBTo63ANSmhC4e6r62OJFuK2GL.jpg",
+      "releaseInfo": "2012",
+      "imdbRating": "8.0",
       "genres": [
-        "Przygodowy",
+        "Sci-Fi",
         "Akcja",
-        "Sci-Fi"
+        "Przygodowy"
+      ]
+    },
+    {
+      "id": "tt0371746",
+      "type": "movie",
+      "name": "Iron Man",
+      "posterShape": "poster",
+      "description": "\"Iron Man\" to historia miliardera, przemysłowca i genialnego wynalazcy Tony’ego Starka (Robert Downey Jr.), szefa Stark Industries, głównego dostawcy broni dla rządu USA. Beztroski styl życia Tony’ego zmienia się na zawsze, kiedy po testach",
+      "poster": "https://image.tmdb.org/t/p/w500/78lPtwv72eTNqFW9COBYI0dWDJa.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/cKvDv2LpwVEqbdXWoQl4XgGN6le.jpg",
+      "releaseInfo": "2008",
+      "imdbRating": "7.9",
+      "genres": [
+        "Akcja",
+        "Sci-Fi",
+        "Przygodowy"
       ]
     },
     {
@@ -93,6 +141,102 @@
         "Akcja",
         "Przygodowy",
         "Sci-Fi"
+      ]
+    },
+    {
+      "id": "tt10676052",
+      "type": "movie",
+      "name": "Fantastyczna 4: Pierwsze kroki",
+      "posterShape": "poster",
+      "description": "Na tle tętniącego życiem, retrofuturystycznego świata inspirowanego latami 60. XX wieku, Pierwsza Rodzina Marvela jest zmuszona pogodzić rolę bohaterów z siłą więzi rodzinnych, broniąc jednocześnie Ziemi przed żarłocznym bogiem kosmosu o im",
+      "poster": "https://image.tmdb.org/t/p/w500/A22uCKwag8Yve79Hwc46nXWXHFw.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/s94NjfKkcSczZ1FembwmQZwsuwY.jpg",
+      "releaseInfo": "2025",
+      "imdbRating": "6.8",
+      "genres": [
+        "Sci-Fi",
+        "Przygodowy",
+        "Akcja"
+      ]
+    },
+    {
+      "id": "tt10545296",
+      "type": "movie",
+      "name": "Igrzyska śmierci: Ballada ptaków i węży",
+      "posterShape": "poster",
+      "description": "Dziesiąte Głodowe Igrzyska. Osiemnastoletni Coriolanus Snow chce skorzystać z szansy, jaką daje rola mentora. Jego potężny niegdyś ród podupadł i przyszłość chłopaka zależy od tego, czy zdoła pokonać konkurentów. Tyle że fortuna mu nie sprz",
+      "poster": "https://image.tmdb.org/t/p/w500/hTm3t6aSH4EC5Woisnwp8wjcEKQ.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/bk1TitfD4YIGrM6AvljonMCtfnl.jpg",
+      "releaseInfo": "2023",
+      "imdbRating": "6.6",
+      "genres": [
+        "Sci-Fi",
+        "Akcja",
+        "Przygodowy"
+      ]
+    },
+    {
+      "id": "tt1392170",
+      "type": "movie",
+      "name": "Igrzyska śmierci",
+      "posterShape": "poster",
+      "description": "Katniss pochodzi z Dwunastego Dystryktu, jednego z najbiedniejszych regionów w państwie Panem. Kiedy jej młodsza siostra zostaje wylosowana do udziału w Głodowych Igrzyskach, corocznym turnieju organizowanym przez bezwzględne władze, Katnis",
+      "poster": "https://image.tmdb.org/t/p/w500/kstugEPWNFAYucCpia16nA9vwKv.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/eVYChqJavS1DCXFeJE2lzVUMLKp.jpg",
+      "releaseInfo": "2012",
+      "imdbRating": "7.2",
+      "genres": [
+        "Sci-Fi",
+        "Przygodowy",
+        "Akcja",
+        "Thriller"
+      ]
+    },
+    {
+      "id": "tt20969586",
+      "type": "movie",
+      "name": "Thunderbolts*",
+      "posterShape": "poster",
+      "description": "Grupa złoczyńców zostaje zrekrutowana przez rząd, aby wykonać tajną misję. Współpraca pod presją pokaże, czy złoczyńcy potrafią stać się bohaterami, zanim dosięgnie ich przeszłość.",
+      "poster": "https://image.tmdb.org/t/p/w500/5lUC0WJjwJtB5AO9v8NV6ZzfrIh.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/rthMuZfFv4fqEU4JVbgSW9wQ8rs.jpg",
+      "releaseInfo": "2025",
+      "imdbRating": "7.1",
+      "genres": [
+        "Akcja",
+        "Sci-Fi",
+        "Przygodowy"
+      ]
+    },
+    {
+      "id": "tt0241527",
+      "type": "movie",
+      "name": "Harry Potter i Kamień Filozoficzny",
+      "posterShape": "poster",
+      "description": "Harry Potter dowiaduje się, w dniu swoich 11-tych urodzin, że jest osieroconym dzieckiem dwojga potężnych czarodziejów i sam posiada magiczne zdolności. W Szkole Magii i Czarodziejstwa w Hogwarcie przeżywa największą przygodę swojego życia.",
+      "poster": "https://image.tmdb.org/t/p/w500/wNRk1vec98vfAQa2YdZOt7h0DGe.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/lvOLivVeX3DVVcwfVkxKf0R22D8.jpg",
+      "releaseInfo": "2001",
+      "imdbRating": "7.7",
+      "genres": [
+        "Przygodowy",
+        "Fantasy"
+      ]
+    },
+    {
+      "id": "tt33764258",
+      "type": "movie",
+      "name": "Odyseja",
+      "posterShape": "poster",
+      "description": "Odyseusz, legendarny grecki król Itaki, po wojnie trojańskiej wyrusza w długą i niebezpieczną podróż do domu, opisując swoje spotkania z mitycznymi istotami, takimi jak cyklop Polifem, syreny i czarownica-bogini Circe.",
+      "poster": "https://image.tmdb.org/t/p/w500/1g2v4Gg8kVe6P1p5Tz5IA69BPBN.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/c7btGYblBnfAaw713WvFM0Kimc7.jpg",
+      "releaseInfo": "2026",
+      "imdbRating": "8.3",
+      "genres": [
+        "Przygodowy",
+        "Akcja",
+        "Fantasy"
       ]
     },
     {
@@ -177,19 +321,19 @@
       ]
     },
     {
-      "id": "tt0363771",
+      "id": "tt5950044",
       "type": "movie",
-      "name": "Opowieści z Narnii: Lew, Czarownica i stara szafa",
+      "name": "Superman",
       "posterShape": "poster",
-      "description": "Adaptacja powieści C.S. Lewisa. Wiatr historii zmusza czwórkę rodzeństwa do zamieszkania w domu ekscentrycznego profesora. Wkrótce Łucja, Zuzanna, Edmund i Piotr odkrywają w starej szafie przejście do magicznej krainy zwanej Narnią.",
-      "poster": "https://image.tmdb.org/t/p/w500/vIkvSJYIY8b6ixX1DXFqzutSCju.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/tuDhEdza074bA497bO9WFEPs6O6.jpg",
-      "releaseInfo": "2005",
-      "imdbRating": "6.9",
+      "description": "Superman, dziennikarz z Metropolis, wyrusza w podróż, aby pogodzić swoje kryptońskie dziedzictwo z ludzkim wychowaniem jako Clark Kent.",
+      "poster": "https://image.tmdb.org/t/p/w500/g2e0gcSTFcyPkBqs3vKK1YpqBsy.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/eGX66zonvc4bXg3rM08RUxdYSDx.jpg",
+      "releaseInfo": "2025",
+      "imdbRating": "7.0",
       "genres": [
+        "Sci-Fi",
         "Przygodowy",
-        "Familijny",
-        "Fantasy"
+        "Akcja"
       ]
     },
     {
@@ -209,22 +353,6 @@
       ]
     },
     {
-      "id": "tt5950044",
-      "type": "movie",
-      "name": "Superman",
-      "posterShape": "poster",
-      "description": "Superman, dziennikarz z Metropolis, wyrusza w podróż, aby pogodzić swoje kryptońskie dziedzictwo z ludzkim wychowaniem jako Clark Kent.",
-      "poster": "https://image.tmdb.org/t/p/w500/g2e0gcSTFcyPkBqs3vKK1YpqBsy.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/eGX66zonvc4bXg3rM08RUxdYSDx.jpg",
-      "releaseInfo": "2025",
-      "imdbRating": "7.0",
-      "genres": [
-        "Sci-Fi",
-        "Przygodowy",
-        "Akcja"
-      ]
-    },
-    {
       "id": "tt0325980",
       "type": "movie",
       "name": "Piraci z Karaibów. Klątwa Czarnej Perły",
@@ -241,6 +369,22 @@
       ]
     },
     {
+      "id": "tt0363771",
+      "type": "movie",
+      "name": "Opowieści z Narnii: Lew, Czarownica i stara szafa",
+      "posterShape": "poster",
+      "description": "Adaptacja powieści C.S. Lewisa. Wiatr historii zmusza czwórkę rodzeństwa do zamieszkania w domu ekscentrycznego profesora. Wkrótce Łucja, Zuzanna, Edmund i Piotr odkrywają w starej szafie przejście do magicznej krainy zwanej Narnią.",
+      "poster": "https://image.tmdb.org/t/p/w500/vIkvSJYIY8b6ixX1DXFqzutSCju.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/tuDhEdza074bA497bO9WFEPs6O6.jpg",
+      "releaseInfo": "2005",
+      "imdbRating": "6.9",
+      "genres": [
+        "Przygodowy",
+        "Familijny",
+        "Fantasy"
+      ]
+    },
+    {
       "id": "tt6710474",
       "type": "movie",
       "name": "Wszystko wszędzie naraz",
@@ -254,69 +398,6 @@
         "Akcja",
         "Przygodowy",
         "Sci-Fi"
-      ]
-    },
-    {
-      "id": "tt30825738",
-      "type": "movie",
-      "name": "Gwiezdne wojny: Mandalorian i Grogu",
-      "posterShape": "poster",
-      "description": "Złowieszcze Imperium upadło, a imperialni watażkowie rozpierzchli się po Galaktyce. Kiełkująca Nowa Republika pragnie ochronić wszystko, o co walczyła Rebelia. Werbuje więc legendarnego łowcę nagród, Mandalorianina Din Djarina i jego młodeg",
-      "poster": "https://image.tmdb.org/t/p/w500/ftHUyDqg1LGQhcvj4mWKuXnXpZO.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/ysLlsAxwgNSxBWHCgTKJrmjxpRQ.jpg",
-      "releaseInfo": "2026",
-      "imdbRating": "6.7",
-      "genres": [
-        "Akcja",
-        "Przygodowy",
-        "Sci-Fi"
-      ]
-    },
-    {
-      "id": "tt1517268",
-      "type": "movie",
-      "name": "Barbie",
-      "posterShape": "poster",
-      "description": "Barbieland to bajkowa kraina, w której każda Barbie odnosi niesamowite sukcesy, wiodąc bajkowe życie pełne zabawy, brokatu i pięknych kreacji! Nieodłącznym elementem codzienności każdej lalki jest radość i tocząca się dookoła niej egzystenc",
-      "poster": "https://image.tmdb.org/t/p/w500/iuFNMS8U5cb6xfzi51Dbkovj7vM.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/1esAE8sLJRWWFsLLeh5r3g2WanI.jpg",
-      "releaseInfo": "2023",
-      "imdbRating": "6.8",
-      "genres": [
-        "Komedia",
-        "Przygodowy",
-        "Fantasy"
-      ]
-    },
-    {
-      "id": "tt0082971",
-      "type": "movie",
-      "name": "Indiana Jones i poszukiwacze zaginionej Arki",
-      "posterShape": "poster",
-      "description": "Dr. Indiana Jones (Harrison Ford) jest archeologiem, który łączy wykłady uniwersyteckie z ekspedycjami badawczymi. Właśnie powrócił z ostatniej, w trakcie której odniósł porażkę w rywalizacji z naukowcem pracującym dla nazistów. Nie dane je",
-      "poster": "https://image.tmdb.org/t/p/w500/bvDtNNt9skWNip11BNtHZHICDX2.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/zPACwR32amTNvzId9qyapCWXYDJ.jpg",
-      "releaseInfo": "1981",
-      "imdbRating": "8.4",
-      "genres": [
-        "Przygodowy",
-        "Akcja"
-      ]
-    },
-    {
-      "id": "tt1431045",
-      "type": "movie",
-      "name": "Deadpool",
-      "posterShape": "poster",
-      "description": "Wade Wilson (Ryan Reynolds) - niegdyś agent służb specjalnych, a obecnie najemnik - poddany zostaje nielegalnemu eksperymentowi, w wyniku którego nabywa niezwykłych mocy samouzdrawiania. Odtąd staje się znany jako \"Deadpool\" i wyposażony w",
-      "poster": "https://image.tmdb.org/t/p/w500/3E53WEZJqP6aM84D8CckXx4pIHw.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/en971MEXui9diirXlogOrPKmsEn.jpg",
-      "releaseInfo": "2016",
-      "imdbRating": "8.0",
-      "genres": [
-        "Akcja",
-        "Przygodowy",
-        "Komedia"
       ]
     },
     {
@@ -337,6 +418,86 @@
       ]
     },
     {
+      "id": "tt30825738",
+      "type": "movie",
+      "name": "Gwiezdne wojny: Mandalorian i Grogu",
+      "posterShape": "poster",
+      "description": "Złowieszcze Imperium upadło, a imperialni watażkowie rozpierzchli się po Galaktyce. Kiełkująca Nowa Republika pragnie ochronić wszystko, o co walczyła Rebelia. Werbuje więc legendarnego łowcę nagród, Mandalorianina Din Djarina i jego młodeg",
+      "poster": "https://image.tmdb.org/t/p/w500/ftHUyDqg1LGQhcvj4mWKuXnXpZO.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/ysLlsAxwgNSxBWHCgTKJrmjxpRQ.jpg",
+      "releaseInfo": "2026",
+      "imdbRating": "6.7",
+      "genres": [
+        "Akcja",
+        "Przygodowy",
+        "Sci-Fi"
+      ]
+    },
+    {
+      "id": "tt0367594",
+      "type": "movie",
+      "name": "Charlie i fabryka czekolady",
+      "posterShape": "poster",
+      "description": "Większość kolacji w domu Bucketów to cienki kapuśniak, którym mały Charlie z radością dzieli się ze swoją matką, ojcem i wszystkimi dziadkami. Ich dom jest mały, pochylony i niezbyt ładny, lecz z całą pewnością nie brakuje w nim miłości. Ka",
+      "poster": "https://image.tmdb.org/t/p/w500/2z3qWqn05VjzJM6vUVCtB9rEoLu.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/atoIgfAk2Ig2HFJLD0VUnjiPWEz.jpg",
+      "releaseInfo": "2005",
+      "imdbRating": "6.7",
+      "genres": [
+        "Przygodowy",
+        "Komedia",
+        "Familijny",
+        "Fantasy"
+      ]
+    },
+    {
+      "id": "tt0082971",
+      "type": "movie",
+      "name": "Indiana Jones i poszukiwacze zaginionej Arki",
+      "posterShape": "poster",
+      "description": "Dr. Indiana Jones (Harrison Ford) jest archeologiem, który łączy wykłady uniwersyteckie z ekspedycjami badawczymi. Właśnie powrócił z ostatniej, w trakcie której odniósł porażkę w rywalizacji z naukowcem pracującym dla nazistów. Nie dane je",
+      "poster": "https://image.tmdb.org/t/p/w500/bvDtNNt9skWNip11BNtHZHICDX2.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/zPACwR32amTNvzId9qyapCWXYDJ.jpg",
+      "releaseInfo": "1981",
+      "imdbRating": "8.4",
+      "genres": [
+        "Przygodowy",
+        "Akcja"
+      ]
+    },
+    {
+      "id": "tt1517268",
+      "type": "movie",
+      "name": "Barbie",
+      "posterShape": "poster",
+      "description": "Barbieland to bajkowa kraina, w której każda Barbie odnosi niesamowite sukcesy, wiodąc bajkowe życie pełne zabawy, brokatu i pięknych kreacji! Nieodłącznym elementem codzienności każdej lalki jest radość i tocząca się dookoła niej egzystenc",
+      "poster": "https://image.tmdb.org/t/p/w500/iuFNMS8U5cb6xfzi51Dbkovj7vM.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/1esAE8sLJRWWFsLLeh5r3g2WanI.jpg",
+      "releaseInfo": "2023",
+      "imdbRating": "6.8",
+      "genres": [
+        "Komedia",
+        "Przygodowy",
+        "Fantasy"
+      ]
+    },
+    {
+      "id": "tt1431045",
+      "type": "movie",
+      "name": "Deadpool",
+      "posterShape": "poster",
+      "description": "Wade Wilson (Ryan Reynolds) - niegdyś agent służb specjalnych, a obecnie najemnik - poddany zostaje nielegalnemu eksperymentowi, w wyniku którego nabywa niezwykłych mocy samouzdrawiania. Odtąd staje się znany jako \"Deadpool\" i wyposażony w",
+      "poster": "https://image.tmdb.org/t/p/w500/3E53WEZJqP6aM84D8CckXx4pIHw.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/en971MEXui9diirXlogOrPKmsEn.jpg",
+      "releaseInfo": "2016",
+      "imdbRating": "8.0",
+      "genres": [
+        "Akcja",
+        "Przygodowy",
+        "Komedia"
+      ]
+    },
+    {
       "id": "tt3480822",
       "type": "movie",
       "name": "Czarna Wdowa",
@@ -346,6 +507,22 @@
       "background": "https://image.tmdb.org/t/p/w1280/keIxh0wPr2Ymj0Btjh4gW7JJ89e.jpg",
       "releaseInfo": "2021",
       "imdbRating": "6.6",
+      "genres": [
+        "Akcja",
+        "Przygodowy",
+        "Sci-Fi"
+      ]
+    },
+    {
+      "id": "tt0948470",
+      "type": "movie",
+      "name": "Niesamowity Spider-Man",
+      "posterShape": "poster",
+      "description": "Nowa obsada, nowy reżyser, nowa historia. Czy zupełnie nowe podejście do najbardziej kasowego komiksu wszech czasów się powiedzie? Jak widać na przykładzie serii o Bondzie, odświeżenie tematu może okazać się wielkim sukcesem. Peter Parker t",
+      "poster": "https://image.tmdb.org/t/p/w500/yEunJcOO74PT9ghWwpJFa1ifoEF.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/sxskOU71CO8LaNX2LOtjYFUtKv7.jpg",
+      "releaseInfo": "2012",
+      "imdbRating": "7.0",
       "genres": [
         "Akcja",
         "Przygodowy",
@@ -366,53 +543,6 @@
         "Fantasy",
         "Przygodowy",
         "Akcja"
-      ]
-    },
-    {
-      "id": "tt0948470",
-      "type": "movie",
-      "name": "Niesamowity Spider-Man",
-      "posterShape": "poster",
-      "description": "Nowa obsada, nowy reżyser, nowa historia. Czy zupełnie nowe podejście do najbardziej kasowego komiksu wszech czasów się powiedzie? Jak widać na przykładzie serii o Bondzie, odświeżenie tematu może okazać się wielkim sukcesem. Peter Parker t",
-      "poster": "https://image.tmdb.org/t/p/w500/yEunJcOO74PT9ghWwpJFa1ifoEF.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/sxskOU71CO8LaNX2LOtjYFUtKv7.jpg",
-      "releaseInfo": "2012",
-      "imdbRating": "7.0",
-      "genres": [
-        "Akcja",
-        "Przygodowy",
-        "Sci-Fi"
-      ]
-    },
-    {
-      "id": "tt0800369",
-      "type": "movie",
-      "name": "Thor",
-      "posterShape": "poster",
-      "description": "Thor (Chris Hemsworth) to potężny, lecz niezwykle arogancki wojownik. Jego działania doprowadzają do zaostrzenia zażegnanego niegdyś konfliktu. Jego ojciec, Odyn (Anthony Hopkins), najwyższy spośród bogów, poirytowany zachowaniem syna wyrzu",
-      "poster": "https://image.tmdb.org/t/p/w500/prSfAi1xGrhLQNxVSUFh61xQ4Qy.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/1wOu8rdvPxU1ObHi20VcRhfNpbo.jpg",
-      "releaseInfo": "2011",
-      "imdbRating": "7.0",
-      "genres": [
-        "Przygodowy",
-        "Fantasy",
-        "Akcja"
-      ]
-    },
-    {
-      "id": "tt0332452",
-      "type": "movie",
-      "name": "Troja",
-      "posterShape": "poster",
-      "description": "Ludzie walczą od stuleci. Niektórzy ze względu na władzę, inni z powodu chwały lub honoru, niektórzy zaś z miłości. W starożytnej Grecji namiętność, jaka połączyła parę najbardziej znanych kochanków w literaturze świata - Parysa, księcia Tr",
-      "poster": "https://image.tmdb.org/t/p/w500/zXfcFQCjNWACKfkhwYpAIcQbG7k.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/ZPcC5hJh21QiW0jmhMQhZeSoGu.jpg",
-      "releaseInfo": "2004",
-      "imdbRating": "7.3",
-      "genres": [
-        "Akcja",
-        "Przygodowy"
       ]
     }
   ]

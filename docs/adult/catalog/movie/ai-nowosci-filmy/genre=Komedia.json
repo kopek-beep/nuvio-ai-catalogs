@@ -5,7 +5,7 @@
       "type": "movie",
       "name": "Tony",
       "posterShape": "poster",
-      "description": "✨ AI Pick: Dojrzały portret formacyjny młodego artysty poszukującego swojej życiowej drogi.\n\nMłody Anthony Bourdain podczas upalnego lata 1976 roku odkrywa swoją pasję, powołanie i to, kim tak naprawdę jest.",
+      "description": "✨ AI Pick: Surowy i autentyczny portret rodzącej się pasji artystycznej w dusznej atmosferze lata.\n\nMłody Anthony Bourdain podczas upalnego lata 1976 roku odkrywa swoją pasję, powołanie i to, kim tak naprawdę jest.",
       "poster": "https://image.tmdb.org/t/p/w500/uwZF5guNR5EnXkjIVTk4UPTVGiS.jpg",
       "background": "https://image.tmdb.org/t/p/w1280/uQvz6NdyhoWE6dMurFn0BriLIv9.jpg",
       "releaseInfo": "2026",
@@ -31,6 +31,85 @@
       ]
     },
     {
+      "id": "tt31450459",
+      "type": "movie",
+      "name": "Digger",
+      "posterShape": "poster",
+      "description": "Najpotężniejszy człowiek na świecie wyrusza na desperacką misję, by udowodnić, że jest wybawcą ludzkości zanim katastrofa, którą sam wywołał, zniszczy wszystko.",
+      "poster": "https://image.tmdb.org/t/p/w500/2aN8UGVhTSGYP6EggPkzoAelDmJ.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/rrII8v7ExyX9KzyHopW6B9mfrOD.jpg",
+      "releaseInfo": "2026",
+      "imdbRating": "7.5",
+      "genres": [
+        "Komedia",
+        "Dramat",
+        "Sci-Fi"
+      ]
+    },
+    {
+      "id": "tt10375624",
+      "type": "movie",
+      "name": "Wiadomości dla Isabelle",
+      "posterShape": "poster",
+      "description": "Zabawne wyznania młodej kobiety nagrywane na pocztę głosową jej zmarłej siostry przez przypadek trafiają do nieznajomego, który zaczyna się w niej zakochiwać.",
+      "poster": "https://image.tmdb.org/t/p/w500/canZTWSxACSnAluir3dCtMxKpA1.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/2WU6Y6aonzD6uAaCmNnEFlesxxJ.jpg",
+      "releaseInfo": "2026",
+      "imdbRating": "7.2",
+      "genres": [
+        "Romans",
+        "Komedia",
+        "Dramat"
+      ]
+    },
+    {
+      "id": "tt28014327",
+      "type": "movie",
+      "name": "Katastrofa w duecie",
+      "posterShape": "poster",
+      "description": "Jest zimna wojna. Pilot marynarki wojennej USA w wyniku tajnej misji zostaje uwięziony za liniami wroga. Jego jedyną szansą na przeżycie jest zawarcie sojuszu z ekscentrycznym byłym agentem KGB.",
+      "poster": "https://image.tmdb.org/t/p/w500/fZy8RBq5sbQqE4yABltRJ0fILpd.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/g7Ccid5kuD7A8hXWlsQiNfwOxaD.jpg",
+      "releaseInfo": "2026",
+      "imdbRating": "6.8",
+      "genres": [
+        "Akcja",
+        "Komedia"
+      ]
+    },
+    {
+      "id": "tt14173636",
+      "type": "movie",
+      "name": "Zaproszenie",
+      "posterShape": "poster",
+      "description": "Małżeństwo Joe i Angeli wisi na włosku. Kiedy zapraszają na kolację swoich tajemniczych sąsiadów z mieszkania powyżej, wieczór przybiera zupełnie nieoczekiwany obrót. Czy na nowo rozpalili między sobą iskrę, czy też zapalili lont, który dop",
+      "poster": "https://image.tmdb.org/t/p/w500/a1ZdjJ5fG8XVOPUI9639X3L6OkJ.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/lEwqBGNR65KZv6Ej5ufcmhZu2y2.jpg",
+      "releaseInfo": "2026",
+      "imdbRating": "7.4",
+      "genres": [
+        "Komedia",
+        "Dramat",
+        "Romans"
+      ]
+    },
+    {
+      "id": "tt39126701",
+      "type": "movie",
+      "name": "Miłość na Gwiazdkę: spełnione życzenie",
+      "posterShape": "poster",
+      "description": "Po nieudanej randce w ciemno Lindsey i Philip przypadkowo wpadają na siebie w Walt Disney World Resort, gdzie jedno świąteczne życzenie daje im szansę na wspólne „i żyli długo i szczęśliwie”.",
+      "poster": "https://image.tmdb.org/t/p/w500/rcVNIggskAKC26W1dd4U4r8duTz.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/ckxSssQZ0EeD9Glsg4VJwe9DKIa.jpg",
+      "releaseInfo": "2026",
+      "imdbRating": "6.2",
+      "genres": [
+        "Romans",
+        "Komedia",
+        "film TV"
+      ]
+    },
+    {
       "id": "tt29611136",
       "type": "movie",
       "name": "Wiklinowy mąż",
@@ -39,7 +118,7 @@
       "poster": "https://image.tmdb.org/t/p/w500/l8gbeIft14iCQKLrVZNmCgNe3sA.jpg",
       "background": "https://image.tmdb.org/t/p/w1280/9vVJCgiUJXbUSFOz1P4QOxHYnUU.jpg",
       "releaseInfo": "2026",
-      "imdbRating": "7.3",
+      "imdbRating": "7.2",
       "genres": [
         "Romans",
         "Fantasy",
@@ -55,7 +134,7 @@
       "poster": "https://image.tmdb.org/t/p/w500/zvsNAohDHRWcGvbPSD7r3WojpKb.jpg",
       "background": "https://image.tmdb.org/t/p/w1280/hhQT0TySg3LXCE8BEPpfPJ5zJA2.jpg",
       "releaseInfo": "2026",
-      "imdbRating": "6.5",
+      "imdbRating": "6.4",
       "genres": [
         "Komedia",
         "Dramat"
@@ -77,19 +156,17 @@
       ]
     },
     {
-      "id": "tt31450459",
+      "id": "tt37764533",
       "type": "movie",
-      "name": "Digger",
+      "name": "Tres de más",
       "posterShape": "poster",
-      "description": "Najpotężniejszy człowiek na świecie wyrusza na desperacką misję, by udowodnić, że jest wybawcą ludzkości zanim katastrofa, którą sam wywołał, zniszczy wszystko.",
-      "poster": "https://image.tmdb.org/t/p/w500/2aN8UGVhTSGYP6EggPkzoAelDmJ.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/rrII8v7ExyX9KzyHopW6B9mfrOD.jpg",
+      "description": "Julia and Ernesto's perfect relationship, careers, and child-free life are upended when they wake to find three kids calling them mom and dad. They must learn to parent while discovering the children's origins.",
+      "poster": "https://image.tmdb.org/t/p/w500/bG87VicPzkGtlrl9v2oXS56oeIL.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/bERXJB7QSf3T8hlwN8RCzWToTAM.jpg",
       "releaseInfo": "2026",
-      "imdbRating": "7.5",
+      "imdbRating": "5.1",
       "genres": [
-        "Komedia",
-        "Dramat",
-        "Sci-Fi"
+        "Komedia"
       ]
     },
     {
@@ -108,95 +185,17 @@
       ]
     },
     {
-      "id": "tt14173636",
+      "id": "tt36955518",
       "type": "movie",
-      "name": "Zaproszenie",
+      "name": "Jim Queen à la Recherche de la Chloroqueer",
       "posterShape": "poster",
-      "description": "Małżeństwo Joe i Angeli wisi na włosku. Kiedy zapraszają na kolację swoich tajemniczych sąsiadów z mieszkania powyżej, wieczór przybiera zupełnie nieoczekiwany obrót. Czy na nowo rozpalili między sobą iskrę, czy też zapalili lont, który dop",
-      "poster": "https://image.tmdb.org/t/p/w500/a1ZdjJ5fG8XVOPUI9639X3L6OkJ.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/lEwqBGNR65KZv6Ej5ufcmhZu2y2.jpg",
+      "description": "When Heterosis, a mysterious virus that turns gay men straight, sweeps through the Parisian gay scene, Jim, the six-packed sovereign of the Gym Queens, goes from Pride royalty to social outcast. With only Lucien, a freshly-out twink with mo",
+      "poster": "https://image.tmdb.org/t/p/w500/nvmGrOzolKlW1z90rLudSjPm9cG.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/vQw05sfFEVCVpysDAU5C8NU1gMO.jpg",
       "releaseInfo": "2026",
-      "imdbRating": "7.4",
+      "imdbRating": "7.6",
       "genres": [
-        "Komedia",
-        "Dramat",
-        "Romans"
-      ]
-    },
-    {
-      "id": "tt28014327",
-      "type": "movie",
-      "name": "Katastrofa w duecie",
-      "posterShape": "poster",
-      "description": "Jest zimna wojna. Pilot marynarki wojennej USA w wyniku tajnej misji zostaje uwięziony za liniami wroga. Jego jedyną szansą na przeżycie jest zawarcie sojuszu z ekscentrycznym byłym agentem KGB.",
-      "poster": "https://image.tmdb.org/t/p/w500/fZy8RBq5sbQqE4yABltRJ0fILpd.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/g7Ccid5kuD7A8hXWlsQiNfwOxaD.jpg",
-      "releaseInfo": "2026",
-      "imdbRating": "6.8",
-      "genres": [
-        "Akcja",
-        "Komedia"
-      ]
-    },
-    {
-      "id": "tt10375624",
-      "type": "movie",
-      "name": "Wiadomości dla Isabelle",
-      "posterShape": "poster",
-      "description": "Zabawne wyznania młodej kobiety nagrywane na pocztę głosową jej zmarłej siostry przez przypadek trafiają do nieznajomego, który zaczyna się w niej zakochiwać.",
-      "poster": "https://image.tmdb.org/t/p/w500/canZTWSxACSnAluir3dCtMxKpA1.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/2WU6Y6aonzD6uAaCmNnEFlesxxJ.jpg",
-      "releaseInfo": "2026",
-      "imdbRating": "7.2",
-      "genres": [
-        "Romans",
-        "Komedia",
-        "Dramat"
-      ]
-    },
-    {
-      "id": "tt37281055",
-      "type": "movie",
-      "name": "Buddy",
-      "posterShape": "poster",
-      "description": "Grupa dzieci zostaje uwięziona w surrealistycznym serialu dla dzieci.",
-      "poster": "https://image.tmdb.org/t/p/w500/1BdZbNvl1SfrrX8J9X5tQzN6Ivu.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/ytoLEl5yDaxB8AtZ52uKWjaQ9ql.jpg",
-      "releaseInfo": "2026",
-      "imdbRating": "6.6",
-      "genres": [
-        "Horror",
-        "Komedia",
-        "Fantasy"
-      ]
-    },
-    {
-      "id": "tt39126701",
-      "type": "movie",
-      "name": "Miłość na Gwiazdkę: spełnione życzenie",
-      "posterShape": "poster",
-      "description": "Po nieudanej randce w ciemno Lindsey i Philip przypadkowo wpadają na siebie w Walt Disney World Resort, gdzie jedno świąteczne życzenie daje im szansę na wspólne „i żyli długo i szczęśliwie”.",
-      "poster": "https://image.tmdb.org/t/p/w500/rcVNIggskAKC26W1dd4U4r8duTz.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/ckxSssQZ0EeD9Glsg4VJwe9DKIa.jpg",
-      "releaseInfo": "2026",
-      "imdbRating": "6.3",
-      "genres": [
-        "Romans",
-        "Komedia",
-        "film TV"
-      ]
-    },
-    {
-      "id": "tt37764533",
-      "type": "movie",
-      "name": "Tres de más",
-      "posterShape": "poster",
-      "description": "Julia and Ernesto's perfect relationship, careers, and child-free life are upended when they wake to find three kids calling them mom and dad. They must learn to parent while discovering the children's origins.",
-      "poster": "https://image.tmdb.org/t/p/w500/bG87VicPzkGtlrl9v2oXS56oeIL.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/bERXJB7QSf3T8hlwN8RCzWToTAM.jpg",
-      "releaseInfo": "2026",
-      "imdbRating": "5.1",
-      "genres": [
+        "Animacja",
         "Komedia"
       ]
     },
@@ -217,21 +216,6 @@
       ]
     },
     {
-      "id": "tt36955518",
-      "type": "movie",
-      "name": "Jim Queen à la Recherche de la Chloroqueer",
-      "posterShape": "poster",
-      "description": "When Heterosis, a mysterious virus that turns gay men straight, sweeps through the Parisian gay scene, Jim, the six-packed sovereign of the Gym Queens, goes from Pride royalty to social outcast. With only Lucien, a freshly-out twink with mo",
-      "poster": "https://image.tmdb.org/t/p/w500/nvmGrOzolKlW1z90rLudSjPm9cG.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/vQw05sfFEVCVpysDAU5C8NU1gMO.jpg",
-      "releaseInfo": "2026",
-      "imdbRating": "7.6",
-      "genres": [
-        "Animacja",
-        "Komedia"
-      ]
-    },
-    {
       "id": "tt35854741",
       "type": "movie",
       "name": "Moscas",
@@ -247,20 +231,6 @@
       ]
     },
     {
-      "id": "tt43063916",
-      "type": "movie",
-      "name": "Loco México Mágico",
-      "posterShape": "poster",
-      "description": "A man finds the best motivation to secure and save his town: making an independent Mexican film.",
-      "poster": "https://image.tmdb.org/t/p/w500/eCUYoQP0tB5mfwVUT3NidnoQCI3.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/8gg1n99c3LC0SEq99FLIDDXVSa.jpg",
-      "releaseInfo": "2026",
-      "imdbRating": "6.7",
-      "genres": [
-        "Komedia"
-      ]
-    },
-    {
       "id": "tt37853455",
       "type": "movie",
       "name": "Tylko jedna noc",
@@ -272,6 +242,20 @@
       "imdbRating": "6.0",
       "genres": [
         "Romans",
+        "Komedia"
+      ]
+    },
+    {
+      "id": "tt43063916",
+      "type": "movie",
+      "name": "Loco México Mágico",
+      "posterShape": "poster",
+      "description": "A man finds the best motivation to secure and save his town: making an independent Mexican film.",
+      "poster": "https://image.tmdb.org/t/p/w500/eCUYoQP0tB5mfwVUT3NidnoQCI3.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/8gg1n99c3LC0SEq99FLIDDXVSa.jpg",
+      "releaseInfo": "2026",
+      "imdbRating": "6.7",
+      "genres": [
         "Komedia"
       ]
     },

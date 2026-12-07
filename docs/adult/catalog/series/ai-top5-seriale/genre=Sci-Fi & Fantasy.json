@@ -5,7 +5,7 @@
       "type": "series",
       "name": "Gwiezdne wojny: Andor",
       "posterShape": "poster",
-      "description": "✨ AI Pick: Bezwzględny realizm polityczny i surowa walka z imperium.\n\n[Zakończony · 2 sez.]\n\nW niebezpiecznych czasach, pełnych intryg i zdrady, Cassian Andor przystępuje do walki z tyranią Imperium Galaktycznego. Wkrótce staje się bohaterem Rebelii.",
+      "description": "✨ AI Pick: Mroczny, surowy dramat polityczny o bezwzględnej walce z tyranią i skomplikowanej etyce.\n\n[Zakończony · 2 sez.]\n\nW niebezpiecznych czasach, pełnych intryg i zdrady, Cassian Andor przystępuje do walki z tyranią Imperium Galaktycznego. Wkrótce staje się bohaterem Rebelii.",
       "poster": "https://image.tmdb.org/t/p/w500/xtFRHGrFbCjWgEmpHAcdhDUbC3L.jpg",
       "background": "https://image.tmdb.org/t/p/w1280/ajztm40qDPqMONaSJhQ2PaNe2Xd.jpg",
       "releaseInfo": "2022",
@@ -17,11 +17,26 @@
       ]
     },
     {
+      "id": "tt14688458",
+      "type": "series",
+      "name": "Silos",
+      "posterShape": "poster",
+      "description": "[W trakcie · 4 sez.]\n\nW zniszczonym, toksycznym świecie przyszłości tysiące ludzi żyją w ogromnym podziemnym silosie. Kiedy jego szeryf łamie podstawową zasadę, a mieszkańcy giną w tajemniczych okolicznościach, mechaniczka Juliette zaczyna odkrywać szokujące sek",
+      "poster": "https://image.tmdb.org/t/p/w500/fzN2naS1KjKmTyyjXPNGkxG3mzY.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/lfxJ4XNXClsJTKhweJtV4644lya.jpg",
+      "releaseInfo": "2023",
+      "imdbRating": "8.1",
+      "genres": [
+        "Sci-Fi & Fantasy",
+        "Dramat"
+      ]
+    },
+    {
       "id": "tt9892936",
       "type": "series",
       "name": "Sto lat samotności",
       "posterShape": "poster",
-      "description": "✨ AI Pick: Monumentalna, magiczna saga rodzinna o miłości, losu i zapomnieniu.\n\n[Zakończony · 2 sez.]\n\nW ponadczasowym miasteczku Macondo siedem pokoleń rodziny Buendía szuka miłości i zapomnienia, bezskutecznie próbując uciec od przeszłości — i swojego przeznaczenia.",
+      "description": "[Zakończony · 2 sez.]\n\nW ponadczasowym miasteczku Macondo siedem pokoleń rodziny Buendía szuka miłości i zapomnienia, bezskutecznie próbując uciec od przeszłości — i swojego przeznaczenia.",
       "poster": "https://image.tmdb.org/t/p/w500/2wPv8nJmXJRkG0qOGUZuDpvIgeT.jpg",
       "background": "https://image.tmdb.org/t/p/w1280/5mcc7J07f680Q88xeLClf5SIZtt.jpg",
       "releaseInfo": "2024",
@@ -29,55 +44,6 @@
       "genres": [
         "Dramat",
         "Sci-Fi & Fantasy"
-      ]
-    },
-    {
-      "id": "tt13146488",
-      "type": "series",
-      "name": "Peacemaker",
-      "posterShape": "poster",
-      "description": "[Zakończony · 2 sez.]\n\nHistoria superbohatera, który oddany jest idei niesienia pokoju na świecie do tego stopnia, że gotów jest w tym celu zabić każdego.",
-      "poster": "https://image.tmdb.org/t/p/w500/gQOmcGn8iVzZokm8syauK8NBISd.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/aJcUU3LMlqMKBi8L3eaxGfAbd4G.jpg",
-      "releaseInfo": "2022",
-      "imdbRating": "8.2",
-      "genres": [
-        "Akcja i Przygoda",
-        "Sci-Fi & Fantasy",
-        "Komedia"
-      ]
-    },
-    {
-      "id": "tt7216636",
-      "type": "series",
-      "name": "Hazbin Hotel",
-      "posterShape": "poster",
-      "description": "[W trakcie · 5 sez.]\n\nCharlie Gwiazda Zaranna, księżniczka Piekieł, próbuje przekonać anioły i demony, że dusze da się odkupić. Śpiewaj i przeklinaj do wtóru tej animowanej muzycznej komedii dla dorosłych, która opowiada o drugiej szansie.",
-      "poster": "https://image.tmdb.org/t/p/w500/aVYHMW8pdzJ9qG1OGRMKyGy9xor.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/9K6QtLqyocVHgIZe4yqCIl1q2ZR.jpg",
-      "releaseInfo": "2024",
-      "imdbRating": "7.6",
-      "genres": [
-        "Animacja",
-        "Komedia",
-        "Dramat",
-        "Sci-Fi & Fantasy"
-      ]
-    },
-    {
-      "id": "tt13443470",
-      "type": "series",
-      "name": "Wednesday",
-      "posterShape": "poster",
-      "description": "[W trakcie · 3 sez.]\n\nMakabrycznie bystra i sarkastyczna Wednesday Addams prowadzi śledztwa w przedziwnych sprawach, przysparzając sobie nowych przyjaciół — i wrogów — w Akademii Nevermore.",
-      "poster": "https://image.tmdb.org/t/p/w500/fsAFHXNZ2MTNEpxU7cy3HWErP90.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/iHSwvRVsRyxpX7FE7GbviaDvgGZ.jpg",
-      "releaseInfo": "2022",
-      "imdbRating": "8.0",
-      "genres": [
-        "Sci-Fi & Fantasy",
-        "Tajemnica",
-        "Komedia"
       ]
     },
     {
@@ -98,6 +64,22 @@
       ]
     },
     {
+      "id": "tt13146488",
+      "type": "series",
+      "name": "Peacemaker",
+      "posterShape": "poster",
+      "description": "[Zakończony · 2 sez.]\n\nHistoria superbohatera, który oddany jest idei niesienia pokoju na świecie do tego stopnia, że gotów jest w tym celu zabić każdego.",
+      "poster": "https://image.tmdb.org/t/p/w500/gQOmcGn8iVzZokm8syauK8NBISd.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/aJcUU3LMlqMKBi8L3eaxGfAbd4G.jpg",
+      "releaseInfo": "2022",
+      "imdbRating": "8.2",
+      "genres": [
+        "Akcja i Przygoda",
+        "Sci-Fi & Fantasy",
+        "Komedia"
+      ]
+    },
+    {
       "id": "tt12637874",
       "type": "series",
       "name": "Fallout",
@@ -111,6 +93,39 @@
         "Akcja i Przygoda",
         "Sci-Fi & Fantasy",
         "Dramat"
+      ]
+    },
+    {
+      "id": "tt13443470",
+      "type": "series",
+      "name": "Wednesday",
+      "posterShape": "poster",
+      "description": "[W trakcie · 3 sez.]\n\nMakabrycznie bystra i sarkastyczna Wednesday Addams prowadzi śledztwa w przedziwnych sprawach, przysparzając sobie nowych przyjaciół — i wrogów — w Akademii Nevermore.",
+      "poster": "https://image.tmdb.org/t/p/w500/fsAFHXNZ2MTNEpxU7cy3HWErP90.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/iHSwvRVsRyxpX7FE7GbviaDvgGZ.jpg",
+      "releaseInfo": "2022",
+      "imdbRating": "8.0",
+      "genres": [
+        "Sci-Fi & Fantasy",
+        "Tajemnica",
+        "Komedia"
+      ]
+    },
+    {
+      "id": "tt7216636",
+      "type": "series",
+      "name": "Hazbin Hotel",
+      "posterShape": "poster",
+      "description": "[W trakcie · 5 sez.]\n\nCharlie Gwiazda Zaranna, księżniczka Piekieł, próbuje przekonać anioły i demony, że dusze da się odkupić. Śpiewaj i przeklinaj do wtóru tej animowanej muzycznej komedii dla dorosłych, która opowiada o drugiej szansie.",
+      "poster": "https://image.tmdb.org/t/p/w500/aVYHMW8pdzJ9qG1OGRMKyGy9xor.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/9K6QtLqyocVHgIZe4yqCIl1q2ZR.jpg",
+      "releaseInfo": "2024",
+      "imdbRating": "7.6",
+      "genres": [
+        "Animacja",
+        "Komedia",
+        "Dramat",
+        "Sci-Fi & Fantasy"
       ]
     },
     {
@@ -144,22 +159,6 @@
       ]
     },
     {
-      "id": "tt36594331",
-      "type": "series",
-      "name": "Gwiezdne wojny: Maul - Mistrz cienia",
-      "posterShape": "poster",
-      "description": "[W trakcie · 1 sez.]\n\nPo Wojnach Klonów Maul planuje odbudować swój przestępczy syndykat na planecie nietkniętej przez Imperium.",
-      "poster": "https://image.tmdb.org/t/p/w500/c9pUBRvwcR4dr1PDRqdCdjYBgz2.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/cvvj1RXGmmAZ1FZr6CrUu8LgQm5.jpg",
-      "releaseInfo": "2026",
-      "imdbRating": "8.5",
-      "genres": [
-        "Akcja i Przygoda",
-        "Animacja",
-        "Sci-Fi & Fantasy"
-      ]
-    },
-    {
       "id": "tt27610198",
       "type": "series",
       "name": "Obłędny Cyfrowy Cyrk",
@@ -172,6 +171,22 @@
       "genres": [
         "Animacja",
         "Komedia",
+        "Sci-Fi & Fantasy"
+      ]
+    },
+    {
+      "id": "tt36594331",
+      "type": "series",
+      "name": "Gwiezdne wojny: Maul - Mistrz cienia",
+      "posterShape": "poster",
+      "description": "[W trakcie · 1 sez.]\n\nPo Wojnach Klonów Maul planuje odbudować swój przestępczy syndykat na planecie nietkniętej przez Imperium.",
+      "poster": "https://image.tmdb.org/t/p/w500/c9pUBRvwcR4dr1PDRqdCdjYBgz2.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/cvvj1RXGmmAZ1FZr6CrUu8LgQm5.jpg",
+      "releaseInfo": "2026",
+      "imdbRating": "8.5",
+      "genres": [
+        "Akcja i Przygoda",
+        "Animacja",
         "Sci-Fi & Fantasy"
       ]
     },
@@ -191,23 +206,6 @@
       ]
     },
     {
-      "id": "tt28230655",
-      "type": "series",
-      "name": "Among Us",
-      "posterShape": "poster",
-      "description": "[W trakcie · 1 sez.]\n\nEccentric, monochromatic crewmates of a ship transporting junk across the galaxy must root out an Impostor in their midst before they fall victim to its villainous designs.",
-      "poster": "https://image.tmdb.org/t/p/w500/ourBbG4B1dAjfFUCzuUYEZpR101.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/zoa11EvyuasC3j7PmH1QGftrSvf.jpg",
-      "releaseInfo": "2026",
-      "imdbRating": "7.2",
-      "genres": [
-        "Animacja",
-        "Komedia",
-        "Tajemnica",
-        "Sci-Fi & Fantasy"
-      ]
-    },
-    {
       "id": "tt32604054",
       "type": "series",
       "name": "Zwyczajny Serial: Zaginione Taśmy",
@@ -221,6 +219,23 @@
         "Animacja",
         "Komedia",
         "Akcja i Przygoda",
+        "Sci-Fi & Fantasy"
+      ]
+    },
+    {
+      "id": "tt28230655",
+      "type": "series",
+      "name": "Among Us",
+      "posterShape": "poster",
+      "description": "[W trakcie · 1 sez.]\n\nEccentric, monochromatic crewmates of a ship transporting junk across the galaxy must root out an Impostor in their midst before they fall victim to its villainous designs.",
+      "poster": "https://image.tmdb.org/t/p/w500/ourBbG4B1dAjfFUCzuUYEZpR101.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/zoa11EvyuasC3j7PmH1QGftrSvf.jpg",
+      "releaseInfo": "2026",
+      "imdbRating": "7.2",
+      "genres": [
+        "Animacja",
+        "Komedia",
+        "Tajemnica",
         "Sci-Fi & Fantasy"
       ]
     },
@@ -254,23 +269,6 @@
         "Animacja",
         "Akcja i Przygoda",
         "Sci-Fi & Fantasy"
-      ]
-    },
-    {
-      "id": "tt35854736",
-      "type": "series",
-      "name": "Awatar: Siedem Przystani",
-      "posterShape": "poster",
-      "description": "[W trakcie · 2 sez.]\n\nMłoda władczyni ziemi Pavi ucieka przed ludźmi i duchami, którzy uważają ją za zagrożenie dla ludzkości. Wraz ze swoimi sojusznikami wyrusza w niebezpieczną podróż, podczas której odkrywa tajemnice swojego pochodzenia i próbuje ocalić Siede",
-      "poster": "https://image.tmdb.org/t/p/w500/9HaZWkkbVEqH7F9cPWPT3FoN579.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/t2KFGH07Al4XuIZLHRlF1Hj9IJB.jpg",
-      "releaseInfo": "2026",
-      "imdbRating": "8.1",
-      "genres": [
-        "Animacja",
-        "Akcja i Przygoda",
-        "Sci-Fi & Fantasy",
-        "Familijny"
       ]
     },
     {
@@ -335,19 +333,35 @@
       ]
     },
     {
-      "id": "tt8415836",
+      "id": "tt9859436",
       "type": "series",
-      "name": "Gabinet osobliwości Guillermo del Toro",
+      "name": "The Walking Dead: The Ones Who Live",
       "posterShape": "poster",
-      "description": "[Miniserial · 8 odc.]\n\nNiezwykłe koszmary w ośmiu mrożących krew w żyłach opowieściach. Wizualnie olśniewająca, przerażająca antologia horroru pod patronatem Guillermo del Toro.",
-      "poster": "https://image.tmdb.org/t/p/w500/a91e9hpWwfCqxJI4xM9Q2RhuxgI.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/gM1diqqPFu5oRpEVsx84SPBYvV3.jpg",
-      "releaseInfo": "2022",
-      "imdbRating": "7.0",
+      "description": "[Miniserial · 6 odc.]\n\nHistoria miłosna Ricka Grimesa i Michonne została zmieniona przez zmieniony świat. Rozdzieleni przez odległość. Przez niepowstrzymaną moc. Czy uda im się odnaleźć siebie nawzajem i to, kim byli w sytuacji, jakiej nigdy nie znali?",
+      "poster": "https://image.tmdb.org/t/p/w500/ywbacot78IuNhGW4uVZPxxxVTkm.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/5PCKxpFcCTDFT3b1olJGPaAIM9e.jpg",
+      "releaseInfo": "2024",
+      "imdbRating": "7.7",
       "genres": [
-        "Dramat",
-        "Tajemnica",
-        "Sci-Fi & Fantasy"
+        "Sci-Fi & Fantasy",
+        "Dramat"
+      ]
+    },
+    {
+      "id": "tt35854736",
+      "type": "series",
+      "name": "Awatar: Siedem Przystani",
+      "posterShape": "poster",
+      "description": "[W trakcie · 2 sez.]\n\nMłoda władczyni ziemi Pavi ucieka przed ludźmi i duchami, którzy uważają ją za zagrożenie dla ludzkości. Wraz ze swoimi sojusznikami wyrusza w niebezpieczną podróż, podczas której odkrywa tajemnice swojego pochodzenia i próbuje ocalić Siede",
+      "poster": "https://image.tmdb.org/t/p/w500/9HaZWkkbVEqH7F9cPWPT3FoN579.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/t2KFGH07Al4XuIZLHRlF1Hj9IJB.jpg",
+      "releaseInfo": "2026",
+      "imdbRating": "8.1",
+      "genres": [
+        "Animacja",
+        "Akcja i Przygoda",
+        "Sci-Fi & Fantasy",
+        "Familijny"
       ]
     }
   ]

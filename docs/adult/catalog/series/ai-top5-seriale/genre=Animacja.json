@@ -1,6 +1,23 @@
 {
   "metas": [
     {
+      "id": "tt28093628",
+      "type": "series",
+      "name": "Częste skutki uboczne",
+      "posterShape": "poster",
+      "description": "[W trakcie · 2 sez.]\n\nMarshall i Frances, dawni znajomi z klasy, odkrywają spisek mający na celu zniszczenie grzyba, który może wyleczyć wszystkie choroby.",
+      "poster": "https://image.tmdb.org/t/p/w500/tnNH4nm8ZX8uAZcasGFZ1m4nWA9.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/4drV6iluttgjZmU1Q0xDqjrBQ1.jpg",
+      "releaseInfo": "2025",
+      "imdbRating": "8.5",
+      "genres": [
+        "Animacja",
+        "Dramat",
+        "Komedia",
+        "Sci-Fi & Fantasy"
+      ]
+    },
+    {
       "id": "tt7216636",
       "type": "series",
       "name": "Hazbin Hotel",
@@ -18,18 +35,17 @@
       ]
     },
     {
-      "id": "tt28093628",
+      "id": "tt27610198",
       "type": "series",
-      "name": "Częste skutki uboczne",
+      "name": "Obłędny Cyfrowy Cyrk",
       "posterShape": "poster",
-      "description": "[W trakcie · 2 sez.]\n\nMarshall i Frances, dawni znajomi z klasy, odkrywają spisek mający na celu zniszczenie grzyba, który może wyleczyć wszystkie choroby.",
-      "poster": "https://image.tmdb.org/t/p/w500/tnNH4nm8ZX8uAZcasGFZ1m4nWA9.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/4drV6iluttgjZmU1Q0xDqjrBQ1.jpg",
-      "releaseInfo": "2025",
-      "imdbRating": "8.5",
+      "description": "[Miniserial · 9 odc.]\n\nKobieta zostaje uwięziona w dziwacznym wirtualnym świecie wraz z pięcioma innymi osobami. Wszyscy są zdani na łaskę i niełaskę szalonej sztucznej inteligencji.",
+      "poster": "https://image.tmdb.org/t/p/w500/seZBGduFbzhXORFufwf2Woo2ug2.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/3fQPswQc7mT3Q3tSNqnZtyUpEgN.jpg",
+      "releaseInfo": "2023",
+      "imdbRating": "8.1",
       "genres": [
         "Animacja",
-        "Dramat",
         "Komedia",
         "Sci-Fi & Fantasy"
       ]
@@ -51,18 +67,19 @@
       ]
     },
     {
-      "id": "tt27610198",
+      "id": "tt32604054",
       "type": "series",
-      "name": "Obłędny Cyfrowy Cyrk",
+      "name": "Zwyczajny Serial: Zaginione Taśmy",
       "posterShape": "poster",
-      "description": "[Miniserial · 9 odc.]\n\nKobieta zostaje uwięziona w dziwacznym wirtualnym świecie wraz z pięcioma innymi osobami. Wszyscy są zdani na łaskę i niełaskę szalonej sztucznej inteligencji.",
-      "poster": "https://image.tmdb.org/t/p/w500/seZBGduFbzhXORFufwf2Woo2ug2.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/3fQPswQc7mT3Q3tSNqnZtyUpEgN.jpg",
-      "releaseInfo": "2023",
-      "imdbRating": "8.1",
+      "description": "[W trakcie · 1 sez.]\n\n\"Zaginione taśmy\" odsłaniają niepublikowane, pełne chaosu i humoru przygody Mordechaja, Rigby'ego, Atlety, Papcia i reszty ekipy, pokazując ich najbardziej szalone i tajemnicze historie.",
+      "poster": "https://image.tmdb.org/t/p/w500/ceKQFwc2E63FsfboSPKPGGeV9vo.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/43Tu4TnFO57R6eK6XUBFGJrazrZ.jpg",
+      "releaseInfo": "2026",
+      "imdbRating": "8.7",
       "genres": [
         "Animacja",
         "Komedia",
+        "Akcja i Przygoda",
         "Sci-Fi & Fantasy"
       ]
     },
@@ -84,23 +101,6 @@
       ]
     },
     {
-      "id": "tt32604054",
-      "type": "series",
-      "name": "Zwyczajny Serial: Zaginione Taśmy",
-      "posterShape": "poster",
-      "description": "[W trakcie · 1 sez.]\n\n\"Zaginione taśmy\" odsłaniają niepublikowane, pełne chaosu i humoru przygody Mordechaja, Rigby'ego, Atlety, Papcia i reszty ekipy, pokazując ich najbardziej szalone i tajemnicze historie.",
-      "poster": "https://image.tmdb.org/t/p/w500/ceKQFwc2E63FsfboSPKPGGeV9vo.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/43Tu4TnFO57R6eK6XUBFGJrazrZ.jpg",
-      "releaseInfo": "2026",
-      "imdbRating": "8.7",
-      "genres": [
-        "Animacja",
-        "Komedia",
-        "Akcja i Przygoda",
-        "Sci-Fi & Fantasy"
-      ]
-    },
-    {
       "id": "tt26453092",
       "type": "series",
       "name": "Potężna Dziewiątka",
@@ -114,23 +114,6 @@
         "Animacja",
         "Akcja i Przygoda",
         "Sci-Fi & Fantasy"
-      ]
-    },
-    {
-      "id": "tt38821531",
-      "type": "series",
-      "name": "Moje 3 grosze",
-      "posterShape": "poster",
-      "description": "[Miniserial · 8 odc.]\n\nGdy Dzikus zadziera z gangsterami, Zero i jego przyjaciele postanawiają razem pomóc koledze, choć ledwie sobie radzą z własnym życiem.",
-      "poster": "https://image.tmdb.org/t/p/w500/shZKtVrBDS5tAFPp0yXLzdxVIyY.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/paQMPDcFDbuHT5noXwJsmIflHYN.jpg",
-      "releaseInfo": "2026",
-      "imdbRating": "8.3",
-      "genres": [
-        "Animacja",
-        "Komedia",
-        "Dramat",
-        "Kryminał"
       ]
     },
     {
@@ -149,20 +132,20 @@
       ]
     },
     {
-      "id": "tt35854736",
+      "id": "tt38821531",
       "type": "series",
-      "name": "Awatar: Siedem Przystani",
+      "name": "Moje 3 grosze",
       "posterShape": "poster",
-      "description": "[W trakcie · 2 sez.]\n\nMłoda władczyni ziemi Pavi ucieka przed ludźmi i duchami, którzy uważają ją za zagrożenie dla ludzkości. Wraz ze swoimi sojusznikami wyrusza w niebezpieczną podróż, podczas której odkrywa tajemnice swojego pochodzenia i próbuje ocalić Siede",
-      "poster": "https://image.tmdb.org/t/p/w500/9HaZWkkbVEqH7F9cPWPT3FoN579.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/t2KFGH07Al4XuIZLHRlF1Hj9IJB.jpg",
+      "description": "[Miniserial · 8 odc.]\n\nGdy Dzikus zadziera z gangsterami, Zero i jego przyjaciele postanawiają razem pomóc koledze, choć ledwie sobie radzą z własnym życiem.",
+      "poster": "https://image.tmdb.org/t/p/w500/shZKtVrBDS5tAFPp0yXLzdxVIyY.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/paQMPDcFDbuHT5noXwJsmIflHYN.jpg",
       "releaseInfo": "2026",
-      "imdbRating": "8.1",
+      "imdbRating": "8.3",
       "genres": [
         "Animacja",
-        "Akcja i Przygoda",
-        "Sci-Fi & Fantasy",
-        "Familijny"
+        "Komedia",
+        "Dramat",
+        "Kryminał"
       ]
     },
     {
@@ -198,19 +181,20 @@
       ]
     },
     {
-      "id": "tt27440006",
+      "id": "tt35854736",
       "type": "series",
-      "name": "Świat mnie nie pokona",
+      "name": "Awatar: Siedem Przystani",
       "posterShape": "poster",
-      "description": "[Miniserial · 6 odc.]\n\nW serialu \"Świat mnie nie pokona\" powrócą komiksowy świat, unikalny język i kultowi bohaterowie z uniwersum Zerocalcare'a. Zero, Sarah, Secco, Armadillo, czyli sumienie Zero, któremu charakterystycznego głosu znowu użycza Valerio Mastandrea",
-      "poster": "https://image.tmdb.org/t/p/w500/rju2dw1Hck49AxnEUnzI5uwWx6l.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/wBs20hL8Sr9qHNxfwD3TNhJ3LOd.jpg",
-      "releaseInfo": "2023",
-      "imdbRating": "8.0",
+      "description": "[W trakcie · 2 sez.]\n\nMłoda władczyni ziemi Pavi ucieka przed ludźmi i duchami, którzy uważają ją za zagrożenie dla ludzkości. Wraz ze swoimi sojusznikami wyrusza w niebezpieczną podróż, podczas której odkrywa tajemnice swojego pochodzenia i próbuje ocalić Siede",
+      "poster": "https://image.tmdb.org/t/p/w500/9HaZWkkbVEqH7F9cPWPT3FoN579.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/t2KFGH07Al4XuIZLHRlF1Hj9IJB.jpg",
+      "releaseInfo": "2026",
+      "imdbRating": "8.1",
       "genres": [
         "Animacja",
-        "Komedia",
-        "Dramat"
+        "Akcja i Przygoda",
+        "Sci-Fi & Fantasy",
+        "Familijny"
       ]
     }
   ]

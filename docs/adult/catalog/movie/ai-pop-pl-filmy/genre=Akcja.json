@@ -1,27 +1,11 @@
 {
   "metas": [
     {
-      "id": "tt0372784",
-      "type": "movie",
-      "name": "Batman - Początek",
-      "posterShape": "poster",
-      "description": "✨ AI Pick: Doświadczenie narodzin mrocznego bohatera wolne od korporacyjnej sterylności.\n\n\"Batman Początek\", dzieło cenionego reżysera Christophera Nolana, odkrywa tajemnicę narodzin legendarnego Mrocznego Rycerza. Po tragicznej śmierci rodziców, rozczarowany życiem spadkobierca fortuny Wayne'ów, Bruce (Christian Bale), podróżuj",
-      "poster": "https://image.tmdb.org/t/p/w500/cub46jQ4bLQYYbpbSL9Q24wofS2.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/9IIBboV7MCT0bTxzXHmWK1Hq558.jpg",
-      "releaseInfo": "2005",
-      "imdbRating": "8.2",
-      "genres": [
-        "Dramat",
-        "Kryminał",
-        "Akcja"
-      ]
-    },
-    {
       "id": "tt0172495",
       "type": "movie",
       "name": "Gladiator",
       "posterShape": "poster",
-      "description": "✨ AI Pick: Monumentalne kino historyczne o rzymskich intrygach i walce o honor.\n\nGenerał Maximus zakończył kolejną udaną wyprawę wojenną. Zmuszony do ucieczki przez zazdrosnego o jego wpływy u Cesarza dziedzica tronu Commodusa, Maximus trafia do niewoli i zostaje gladiatorem. Powraca do Rzymu z zamiarem pomszczenia śmie",
+      "description": "✨ AI Pick: Monumentalny dramat historyczny o brutalności antycznego Rzymu i etycznym kodeksie.\n\nGenerał Maximus zakończył kolejną udaną wyprawę wojenną. Zmuszony do ucieczki przez zazdrosnego o jego wpływy u Cesarza dziedzica tronu Commodusa, Maximus trafia do niewoli i zostaje gladiatorem. Powraca do Rzymu z zamiarem pomszczenia śmie",
       "poster": "https://image.tmdb.org/t/p/w500/1f0U34P6OFPXvfQta556VfXZqiC.jpg",
       "background": "https://image.tmdb.org/t/p/w1280/Ar7QuJ7sJEiC0oP3I8fKBKIQD9u.jpg",
       "releaseInfo": "2000",
@@ -33,27 +17,11 @@
       ]
     },
     {
-      "id": "tt0120737",
-      "type": "movie",
-      "name": "Władca Pierścieni: Drużyna Pierścienia",
-      "posterShape": "poster",
-      "description": "Ekranizacja pierwszej części trylogii Tolkiena, \"Drużyna Pierścienia\" zapoznaje widzów z czarodziejskim światem Śródziemia i jego mieszkańcami - ludźmi, hobbitami, elfami, krasnoludami, czarodziejami, trollami i orkami. W tej części trylogi",
-      "poster": "https://image.tmdb.org/t/p/w500/bjWRzhXUXTNPnwptBkXQzCflVBE.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/oiwc338EoBgS4sEI2ixAny4KQKg.jpg",
-      "releaseInfo": "2001",
-      "imdbRating": "8.9",
-      "genres": [
-        "Przygodowy",
-        "Fantasy",
-        "Akcja"
-      ]
-    },
-    {
       "id": "tt1375666",
       "type": "movie",
       "name": "Incepcja",
       "posterShape": "poster",
-      "description": "Dom Cobb jest niezwykle sprawnym złodziejem, mistrzem w wydobywaniu wartościowych sekretów ukrytych głęboko w świadomości podczas fazy snu, kiedy umysł jest najbardziej wrażliwy. Wyjątkowe umiejętności Cobba uczyniły z niego ważnego gracza",
+      "description": "✨ AI Pick: Inteligentny thriller psychologiczny manipulujący percepcją widza w złożonej intrydze.\n\nDom Cobb jest niezwykle sprawnym złodziejem, mistrzem w wydobywaniu wartościowych sekretów ukrytych głęboko w świadomości podczas fazy snu, kiedy umysł jest najbardziej wrażliwy. Wyjątkowe umiejętności Cobba uczyniły z niego ważnego gracza",
       "poster": "https://image.tmdb.org/t/p/w500/efvcvRgOAZgFC2hrPUa6YqrE1KG.jpg",
       "background": "https://image.tmdb.org/t/p/w1280/8ZTVqvKDQ8emSGUEMjsS4yHAwrp.jpg",
       "releaseInfo": "2010",
@@ -80,6 +48,22 @@
       ]
     },
     {
+      "id": "tt0120737",
+      "type": "movie",
+      "name": "Władca Pierścieni: Drużyna Pierścienia",
+      "posterShape": "poster",
+      "description": "Ekranizacja pierwszej części trylogii Tolkiena, \"Drużyna Pierścienia\" zapoznaje widzów z czarodziejskim światem Śródziemia i jego mieszkańcami - ludźmi, hobbitami, elfami, krasnoludami, czarodziejami, trollami i orkami. W tej części trylogi",
+      "poster": "https://image.tmdb.org/t/p/w500/bjWRzhXUXTNPnwptBkXQzCflVBE.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/oiwc338EoBgS4sEI2ixAny4KQKg.jpg",
+      "releaseInfo": "2001",
+      "imdbRating": "8.9",
+      "genres": [
+        "Przygodowy",
+        "Fantasy",
+        "Akcja"
+      ]
+    },
+    {
       "id": "tt0076759",
       "type": "movie",
       "name": "Gwiezdne wojny",
@@ -93,6 +77,22 @@
         "Przygodowy",
         "Akcja",
         "Sci-Fi"
+      ]
+    },
+    {
+      "id": "tt0372784",
+      "type": "movie",
+      "name": "Batman - Początek",
+      "posterShape": "poster",
+      "description": "\"Batman Początek\", dzieło cenionego reżysera Christophera Nolana, odkrywa tajemnicę narodzin legendarnego Mrocznego Rycerza. Po tragicznej śmierci rodziców, rozczarowany życiem spadkobierca fortuny Wayne'ów, Bruce (Christian Bale), podróżuj",
+      "poster": "https://image.tmdb.org/t/p/w500/cub46jQ4bLQYYbpbSL9Q24wofS2.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/9IIBboV7MCT0bTxzXHmWK1Hq558.jpg",
+      "releaseInfo": "2005",
+      "imdbRating": "8.2",
+      "genres": [
+        "Dramat",
+        "Kryminał",
+        "Akcja"
       ]
     },
     {
@@ -111,19 +111,19 @@
       ]
     },
     {
-      "id": "tt0903624",
+      "id": "tt0848228",
       "type": "movie",
-      "name": "Hobbit: Niezwykła podróż",
+      "name": "Avengers",
       "posterShape": "poster",
-      "description": "Akcja rozgrywa się na 77 lat przed wydarzeniami z \"Władcy Pierścieni\", opowiada historię niziołka Bilba Bagginsa, który za namową czarodzieja Gandalfa i krasnoluda Thorina Dębowej Tarczy wyrusza, aby pomóc w znalezieniu Arcykamienia Thraina",
-      "poster": "https://image.tmdb.org/t/p/w500/z8QVNWqPxJQtOUIz5zEZBIJ28cF.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/xyXmtuvsoM5J3yNad0nvcetpBdY.jpg",
+      "description": "W obliczu globalnego zagrożenia Nick Fury, szef międzynarodowej agencji S.H.I.E.L.D. czuwającej nad światowym bezpieczeństwem, musi skompletować niezwykłą drużynę, która będzie potrafiła stawić czoła bezwzględnemu wrogowi. Iron Man, Thor, K",
+      "poster": "https://image.tmdb.org/t/p/w500/RYMX2wcKCBAr24UyPD7xwmjaTn.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/9BBTo63ANSmhC4e6r62OJFuK2GL.jpg",
       "releaseInfo": "2012",
-      "imdbRating": "7.8",
+      "imdbRating": "8.0",
       "genres": [
-        "Przygodowy",
-        "Fantasy",
-        "Akcja"
+        "Sci-Fi",
+        "Akcja",
+        "Przygodowy"
       ]
     },
     {
@@ -143,6 +143,38 @@
       ]
     },
     {
+      "id": "tt0371746",
+      "type": "movie",
+      "name": "Iron Man",
+      "posterShape": "poster",
+      "description": "\"Iron Man\" to historia miliardera, przemysłowca i genialnego wynalazcy Tony’ego Starka (Robert Downey Jr.), szefa Stark Industries, głównego dostawcy broni dla rządu USA. Beztroski styl życia Tony’ego zmienia się na zawsze, kiedy po testach",
+      "poster": "https://image.tmdb.org/t/p/w500/78lPtwv72eTNqFW9COBYI0dWDJa.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/cKvDv2LpwVEqbdXWoQl4XgGN6le.jpg",
+      "releaseInfo": "2008",
+      "imdbRating": "7.9",
+      "genres": [
+        "Akcja",
+        "Sci-Fi",
+        "Przygodowy"
+      ]
+    },
+    {
+      "id": "tt0903624",
+      "type": "movie",
+      "name": "Hobbit: Niezwykła podróż",
+      "posterShape": "poster",
+      "description": "Akcja rozgrywa się na 77 lat przed wydarzeniami z \"Władcy Pierścieni\", opowiada historię niziołka Bilba Bagginsa, który za namową czarodzieja Gandalfa i krasnoluda Thorina Dębowej Tarczy wyrusza, aby pomóc w znalezieniu Arcykamienia Thraina",
+      "poster": "https://image.tmdb.org/t/p/w500/z8QVNWqPxJQtOUIz5zEZBIJ28cF.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/xyXmtuvsoM5J3yNad0nvcetpBdY.jpg",
+      "releaseInfo": "2012",
+      "imdbRating": "7.8",
+      "genres": [
+        "Przygodowy",
+        "Fantasy",
+        "Akcja"
+      ]
+    },
+    {
       "id": "tt2250912",
       "type": "movie",
       "name": "Spider-Man: Homecoming",
@@ -156,6 +188,87 @@
         "Akcja",
         "Przygodowy",
         "Sci-Fi"
+      ]
+    },
+    {
+      "id": "tt10676052",
+      "type": "movie",
+      "name": "Fantastyczna 4: Pierwsze kroki",
+      "posterShape": "poster",
+      "description": "Na tle tętniącego życiem, retrofuturystycznego świata inspirowanego latami 60. XX wieku, Pierwsza Rodzina Marvela jest zmuszona pogodzić rolę bohaterów z siłą więzi rodzinnych, broniąc jednocześnie Ziemi przed żarłocznym bogiem kosmosu o im",
+      "poster": "https://image.tmdb.org/t/p/w500/A22uCKwag8Yve79Hwc46nXWXHFw.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/s94NjfKkcSczZ1FembwmQZwsuwY.jpg",
+      "releaseInfo": "2025",
+      "imdbRating": "6.8",
+      "genres": [
+        "Sci-Fi",
+        "Przygodowy",
+        "Akcja"
+      ]
+    },
+    {
+      "id": "tt10545296",
+      "type": "movie",
+      "name": "Igrzyska śmierci: Ballada ptaków i węży",
+      "posterShape": "poster",
+      "description": "Dziesiąte Głodowe Igrzyska. Osiemnastoletni Coriolanus Snow chce skorzystać z szansy, jaką daje rola mentora. Jego potężny niegdyś ród podupadł i przyszłość chłopaka zależy od tego, czy zdoła pokonać konkurentów. Tyle że fortuna mu nie sprz",
+      "poster": "https://image.tmdb.org/t/p/w500/hTm3t6aSH4EC5Woisnwp8wjcEKQ.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/bk1TitfD4YIGrM6AvljonMCtfnl.jpg",
+      "releaseInfo": "2023",
+      "imdbRating": "6.6",
+      "genres": [
+        "Sci-Fi",
+        "Akcja",
+        "Przygodowy"
+      ]
+    },
+    {
+      "id": "tt1392170",
+      "type": "movie",
+      "name": "Igrzyska śmierci",
+      "posterShape": "poster",
+      "description": "Katniss pochodzi z Dwunastego Dystryktu, jednego z najbiedniejszych regionów w państwie Panem. Kiedy jej młodsza siostra zostaje wylosowana do udziału w Głodowych Igrzyskach, corocznym turnieju organizowanym przez bezwzględne władze, Katnis",
+      "poster": "https://image.tmdb.org/t/p/w500/kstugEPWNFAYucCpia16nA9vwKv.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/eVYChqJavS1DCXFeJE2lzVUMLKp.jpg",
+      "releaseInfo": "2012",
+      "imdbRating": "7.2",
+      "genres": [
+        "Sci-Fi",
+        "Przygodowy",
+        "Akcja",
+        "Thriller"
+      ]
+    },
+    {
+      "id": "tt20969586",
+      "type": "movie",
+      "name": "Thunderbolts*",
+      "posterShape": "poster",
+      "description": "Grupa złoczyńców zostaje zrekrutowana przez rząd, aby wykonać tajną misję. Współpraca pod presją pokaże, czy złoczyńcy potrafią stać się bohaterami, zanim dosięgnie ich przeszłość.",
+      "poster": "https://image.tmdb.org/t/p/w500/5lUC0WJjwJtB5AO9v8NV6ZzfrIh.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/rthMuZfFv4fqEU4JVbgSW9wQ8rs.jpg",
+      "releaseInfo": "2025",
+      "imdbRating": "7.1",
+      "genres": [
+        "Akcja",
+        "Sci-Fi",
+        "Przygodowy"
+      ]
+    },
+    {
+      "id": "tt33764258",
+      "type": "movie",
+      "name": "Odyseja",
+      "posterShape": "poster",
+      "description": "Odyseusz, legendarny grecki król Itaki, po wojnie trojańskiej wyrusza w długą i niebezpieczną podróż do domu, opisując swoje spotkania z mitycznymi istotami, takimi jak cyklop Polifem, syreny i czarownica-bogini Circe.",
+      "poster": "https://image.tmdb.org/t/p/w500/1g2v4Gg8kVe6P1p5Tz5IA69BPBN.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/c7btGYblBnfAaw713WvFM0Kimc7.jpg",
+      "releaseInfo": "2026",
+      "imdbRating": "8.3",
+      "genres": [
+        "Przygodowy",
+        "Akcja",
+        "Fantasy"
       ]
     },
     {
@@ -176,6 +289,21 @@
       ]
     },
     {
+      "id": "tt0145487",
+      "type": "movie",
+      "name": "Spider-Man",
+      "posterShape": "poster",
+      "description": "Przeciętny nastolatek, Peter Parker (Tobey Maguire) przeistacza się w superbohatera pod wpływem ukąszenia przez radioaktywnego pająka. Kiedy jego ukochany wuj zostaje brutalnie zamordowany przez włamywaczy, Peter przysięga sobie, że użyje s",
+      "poster": "https://image.tmdb.org/t/p/w500/or6XJBVpcEbIkma0V9zshnbEtx4.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/jHxCeXnSchAuwHnmVatTgqMYdX8.jpg",
+      "releaseInfo": "2002",
+      "imdbRating": "7.5",
+      "genres": [
+        "Akcja",
+        "Sci-Fi"
+      ]
+    },
+    {
       "id": "tt0499549",
       "type": "movie",
       "name": "Avatar",
@@ -189,6 +317,22 @@
         "Sci-Fi",
         "Akcja",
         "Przygodowy"
+      ]
+    },
+    {
+      "id": "tt9376612",
+      "type": "movie",
+      "name": "Shang-Chi i legenda dziesięciu pierścieni",
+      "posterShape": "poster",
+      "description": "Wywodzący się z legendarnego rodu 14-letni Shang-Chi (Simu Liu) po traumatycznych wydarzeniach z dzieciństwa ucieka do San Francisco, by tam zacząć z dala od swojej rodziny nowe, zwyczajne życie. Przeszłość jednak nie chce o nim zapomnieć.",
+      "poster": "https://image.tmdb.org/t/p/w500/aNRsP3d6UYrbO1XxGE0zYBZUihq.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/r7K6Xt0RX4Mw0cAbZVw5cyb1Tux.jpg",
+      "releaseInfo": "2021",
+      "imdbRating": "7.3",
+      "genres": [
+        "Akcja",
+        "Przygodowy",
+        "Fantasy"
       ]
     },
     {
@@ -209,22 +353,6 @@
       ]
     },
     {
-      "id": "tt9376612",
-      "type": "movie",
-      "name": "Shang-Chi i legenda dziesięciu pierścieni",
-      "posterShape": "poster",
-      "description": "Wywodzący się z legendarnego rodu 14-letni Shang-Chi (Simu Liu) po traumatycznych wydarzeniach z dzieciństwa ucieka do San Francisco, by tam zacząć z dala od swojej rodziny nowe, zwyczajne życie. Przeszłość jednak nie chce o nim zapomnieć.",
-      "poster": "https://image.tmdb.org/t/p/w500/aNRsP3d6UYrbO1XxGE0zYBZUihq.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/r7K6Xt0RX4Mw0cAbZVw5cyb1Tux.jpg",
-      "releaseInfo": "2021",
-      "imdbRating": "7.3",
-      "genres": [
-        "Akcja",
-        "Przygodowy",
-        "Fantasy"
-      ]
-    },
-    {
       "id": "tt0113277",
       "type": "movie",
       "name": "Gorączka",
@@ -237,6 +365,22 @@
       "genres": [
         "Kryminał",
         "Dramat",
+        "Akcja"
+      ]
+    },
+    {
+      "id": "tt5950044",
+      "type": "movie",
+      "name": "Superman",
+      "posterShape": "poster",
+      "description": "Superman, dziennikarz z Metropolis, wyrusza w podróż, aby pogodzić swoje kryptońskie dziedzictwo z ludzkim wychowaniem jako Clark Kent.",
+      "poster": "https://image.tmdb.org/t/p/w500/g2e0gcSTFcyPkBqs3vKK1YpqBsy.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/eGX66zonvc4bXg3rM08RUxdYSDx.jpg",
+      "releaseInfo": "2025",
+      "imdbRating": "7.0",
+      "genres": [
+        "Sci-Fi",
+        "Przygodowy",
         "Akcja"
       ]
     },
@@ -257,22 +401,6 @@
       ]
     },
     {
-      "id": "tt1825683",
-      "type": "movie",
-      "name": "Czarna Pantera",
-      "posterShape": "poster",
-      "description": "T’Challa (Chadwick Boseman) po śmierci swojego ojca, króla Wakandy, wraca do rodzinnego kraju, by objąć tron. Wkrótce Wakanda zostaje napadnięta przez dawnego wroga. W obliczu niebezpieczeństwa młody władca zbiera sojuszników i robi wszystk",
-      "poster": "https://image.tmdb.org/t/p/w500/hHR6hcnt4UQIH2306R6gYKPG6Y4.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/b6ZJZHUdMEFECvGiDpJjlfUWela.jpg",
-      "releaseInfo": "2018",
-      "imdbRating": "7.3",
-      "genres": [
-        "Akcja",
-        "Przygodowy",
-        "Sci-Fi"
-      ]
-    },
-    {
       "id": "tt0455944",
       "type": "movie",
       "name": "Bez Litości",
@@ -289,19 +417,19 @@
       ]
     },
     {
-      "id": "tt5950044",
+      "id": "tt1825683",
       "type": "movie",
-      "name": "Superman",
+      "name": "Czarna Pantera",
       "posterShape": "poster",
-      "description": "Superman, dziennikarz z Metropolis, wyrusza w podróż, aby pogodzić swoje kryptońskie dziedzictwo z ludzkim wychowaniem jako Clark Kent.",
-      "poster": "https://image.tmdb.org/t/p/w500/g2e0gcSTFcyPkBqs3vKK1YpqBsy.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/eGX66zonvc4bXg3rM08RUxdYSDx.jpg",
-      "releaseInfo": "2025",
-      "imdbRating": "7.0",
+      "description": "T’Challa (Chadwick Boseman) po śmierci swojego ojca, króla Wakandy, wraca do rodzinnego kraju, by objąć tron. Wkrótce Wakanda zostaje napadnięta przez dawnego wroga. W obliczu niebezpieczeństwa młody władca zbiera sojuszników i robi wszystk",
+      "poster": "https://image.tmdb.org/t/p/w500/hHR6hcnt4UQIH2306R6gYKPG6Y4.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/b6ZJZHUdMEFECvGiDpJjlfUWela.jpg",
+      "releaseInfo": "2018",
+      "imdbRating": "7.3",
       "genres": [
-        "Sci-Fi",
+        "Akcja",
         "Przygodowy",
-        "Akcja"
+        "Sci-Fi"
       ]
     },
     {
@@ -350,6 +478,23 @@
         "Akcja",
         "Przygodowy",
         "Sci-Fi"
+      ]
+    },
+    {
+      "id": "tt14948432",
+      "type": "movie",
+      "name": "Czerwona jedynka",
+      "posterShape": "poster",
+      "description": "Kiedy Święty Mikołaj – kryptonim: CZERWONA JEDYNKA – zostaje porwany, szef ochrony bieguna północnego musi podjąć współpracę z owianym najgorszą na świecie sławą łowcą nagród. Ich pełne akcji zadanie zabierze ich w podróż po świecie, a wszy",
+      "poster": "https://image.tmdb.org/t/p/w500/8xfBpl0zisD9wgEvJ1o1egHx5Ep.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/rOmUuQEZfPXglwFs5ELLLUDKodL.jpg",
+      "releaseInfo": "2024",
+      "imdbRating": "6.2",
+      "genres": [
+        "Akcja",
+        "Przygodowy",
+        "Komedia",
+        "Fantasy"
       ]
     },
     {
@@ -415,20 +560,19 @@
       ]
     },
     {
-      "id": "tt14948432",
+      "id": "tt0086250",
       "type": "movie",
-      "name": "Czerwona jedynka",
+      "name": "Człowiek z blizną",
       "posterShape": "poster",
-      "description": "Kiedy Święty Mikołaj – kryptonim: CZERWONA JEDYNKA – zostaje porwany, szef ochrony bieguna północnego musi podjąć współpracę z owianym najgorszą na świecie sławą łowcą nagród. Ich pełne akcji zadanie zabierze ich w podróż po świecie, a wszy",
-      "poster": "https://image.tmdb.org/t/p/w500/8xfBpl0zisD9wgEvJ1o1egHx5Ep.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/rOmUuQEZfPXglwFs5ELLLUDKodL.jpg",
-      "releaseInfo": "2024",
-      "imdbRating": "6.2",
+      "description": "Al Pacino w roli niezapomnianego Tony’ego Montany, jednego z najbardziej bezwzględnych gangsterów w historii kina. Wyreżyserowany przez Briana De Palmę i wyprodukowany przez Martina Bergmana (twórcy filmowej wersji legendarnego \"Ojca chrzes",
+      "poster": "https://image.tmdb.org/t/p/w500/en0c1qbCGC0WEBviAhGfmlyJjIH.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/cCvp5Sni75agCtyJkNOMapORUQV.jpg",
+      "releaseInfo": "1983",
+      "imdbRating": "8.3",
       "genres": [
         "Akcja",
-        "Przygodowy",
-        "Komedia",
-        "Fantasy"
+        "Kryminał",
+        "Dramat"
       ]
     },
     {
@@ -464,19 +608,18 @@
       ]
     },
     {
-      "id": "tt1211837",
+      "id": "tt12003946",
       "type": "movie",
-      "name": "Doktor Strange",
+      "name": "Dzika noc",
       "posterShape": "poster",
-      "description": "‌Stephen Strange (Benedict Cumberbatch) jest aroganckim i ambitnym neurochirurgiem. Jego życie wywraca się do góry nogami, gdy w wypadku samochodowym doznaje kontuzji rąk. Po nieudanych próbach wyleczenia szuka porady u Jonathana (Benjamin",
-      "poster": "https://image.tmdb.org/t/p/w500/xo3HkJBvxqPUpPzTlRte7ThDBp9.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/kkoiH8ZWxJ9WSAjOadGtuHUQxbm.jpg",
-      "releaseInfo": "2016",
-      "imdbRating": "7.5",
+      "description": "Kiedy pewna, bogata rodzina zostaje zakładnikami w Wigilię, przestępcy nie są przygotowani na niespodziewanego bojownika. Święty Mikołaj (David Harbour) jest na miejscu i ma zamiar pokazać, dlaczego Mikołaj nie będzie taki święty.",
+      "poster": "https://image.tmdb.org/t/p/w500/sNAIEU3fzUp44UKWNAf2vCHxgZu.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/4osLKux8s7ieEdP9XwmNk446uxm.jpg",
+      "releaseInfo": "2022",
+      "imdbRating": "6.7",
       "genres": [
-        "Fantasy",
-        "Przygodowy",
-        "Akcja"
+        "Akcja",
+        "Komedia"
       ]
     },
     {
@@ -496,6 +639,22 @@
       ]
     },
     {
+      "id": "tt1211837",
+      "type": "movie",
+      "name": "Doktor Strange",
+      "posterShape": "poster",
+      "description": "‌Stephen Strange (Benedict Cumberbatch) jest aroganckim i ambitnym neurochirurgiem. Jego życie wywraca się do góry nogami, gdy w wypadku samochodowym doznaje kontuzji rąk. Po nieudanych próbach wyleczenia szuka porady u Jonathana (Benjamin",
+      "poster": "https://image.tmdb.org/t/p/w500/xo3HkJBvxqPUpPzTlRte7ThDBp9.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/kkoiH8ZWxJ9WSAjOadGtuHUQxbm.jpg",
+      "releaseInfo": "2016",
+      "imdbRating": "7.5",
+      "genres": [
+        "Fantasy",
+        "Przygodowy",
+        "Akcja"
+      ]
+    },
+    {
       "id": "tt3890160",
       "type": "movie",
       "name": "Baby Driver",
@@ -508,52 +667,6 @@
       "genres": [
         "Akcja",
         "Kryminał"
-      ]
-    },
-    {
-      "id": "tt0800369",
-      "type": "movie",
-      "name": "Thor",
-      "posterShape": "poster",
-      "description": "Thor (Chris Hemsworth) to potężny, lecz niezwykle arogancki wojownik. Jego działania doprowadzają do zaostrzenia zażegnanego niegdyś konfliktu. Jego ojciec, Odyn (Anthony Hopkins), najwyższy spośród bogów, poirytowany zachowaniem syna wyrzu",
-      "poster": "https://image.tmdb.org/t/p/w500/prSfAi1xGrhLQNxVSUFh61xQ4Qy.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/1wOu8rdvPxU1ObHi20VcRhfNpbo.jpg",
-      "releaseInfo": "2011",
-      "imdbRating": "7.0",
-      "genres": [
-        "Przygodowy",
-        "Fantasy",
-        "Akcja"
-      ]
-    },
-    {
-      "id": "tt0332452",
-      "type": "movie",
-      "name": "Troja",
-      "posterShape": "poster",
-      "description": "Ludzie walczą od stuleci. Niektórzy ze względu na władzę, inni z powodu chwały lub honoru, niektórzy zaś z miłości. W starożytnej Grecji namiętność, jaka połączyła parę najbardziej znanych kochanków w literaturze świata - Parysa, księcia Tr",
-      "poster": "https://image.tmdb.org/t/p/w500/zXfcFQCjNWACKfkhwYpAIcQbG7k.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/ZPcC5hJh21QiW0jmhMQhZeSoGu.jpg",
-      "releaseInfo": "2004",
-      "imdbRating": "7.3",
-      "genres": [
-        "Akcja",
-        "Przygodowy"
-      ]
-    },
-    {
-      "id": "tt12003946",
-      "type": "movie",
-      "name": "Dzika noc",
-      "posterShape": "poster",
-      "description": "Kiedy pewna, bogata rodzina zostaje zakładnikami w Wigilię, przestępcy nie są przygotowani na niespodziewanego bojownika. Święty Mikołaj (David Harbour) jest na miejscu i ma zamiar pokazać, dlaczego Mikołaj nie będzie taki święty.",
-      "poster": "https://image.tmdb.org/t/p/w500/sNAIEU3fzUp44UKWNAf2vCHxgZu.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/4osLKux8s7ieEdP9XwmNk446uxm.jpg",
-      "releaseInfo": "2022",
-      "imdbRating": "6.7",
-      "genres": [
-        "Akcja",
-        "Komedia"
       ]
     }
   ]

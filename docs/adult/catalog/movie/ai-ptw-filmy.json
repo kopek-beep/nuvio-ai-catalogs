@@ -5,7 +5,7 @@
       "type": "movie",
       "name": "Oppenheimer",
       "posterShape": "poster",
-      "description": "✨ AI Pick: Bezwzględny realizm, historyczny rozmach i moralny dylemat twórcy bomby atomowej.\n\n📌 Z Twojej listy Do Obejrzenia\n\nOppenheimer w czasie II Wojny Światowej był dyrektorem programu rozwoju broni jądrowej \"Manhattan\".  Poza działalnością związaną z bronią atomową Oppenheimer miał ogromne osiągnięcia w innych dziedzinach fizyki, między innymi w badaniach cz",
+      "description": "✨ AI Pick: Bezwzględny realizm historyczny i psychologiczne studium twórcy bomby atomowej.\n\n📌 Z Twojej listy Do Obejrzenia\n\nOppenheimer w czasie II Wojny Światowej był dyrektorem programu rozwoju broni jądrowej \"Manhattan\".  Poza działalnością związaną z bronią atomową Oppenheimer miał ogromne osiągnięcia w innych dziedzinach fizyki, między innymi w badaniach cz",
       "poster": "https://image.tmdb.org/t/p/w500/gBrW3l0GsN7fvrn6A7ofaw90qj4.jpg",
       "background": "https://image.tmdb.org/t/p/w1280/neeNHeXjMF5fXoCJRsOmkNGC7q.jpg",
       "releaseInfo": "2023",
@@ -21,7 +21,7 @@
       "type": "movie",
       "name": "Furia",
       "posterShape": "poster",
-      "description": "✨ AI Pick: Surowe, brutalne kino wojenne bez taryfy ulgowej i z gęstą atmosferą frontu.\n\n📌 Z Twojej listy Do Obejrzenia\n\nKwiecień 1945 roku. Alianckie wojska rozgromiły niemiecką armię w Ardenach i maszerują wprost na Berlin. Znany z odwagi, zahartowany w boju dowódca czołgu pieszczotliwie nazywanego Furia, sierżant Wardaddy (Brad Pitt) otrzymuje zadanie spec",
+      "description": "✨ AI Pick: Surowy, brutalny naturalizm w bezkompromisowym dramacie wojennym bez taryfy ulgowej.\n\n📌 Z Twojej listy Do Obejrzenia\n\nKwiecień 1945 roku. Alianckie wojska rozgromiły niemiecką armię w Ardenach i maszerują wprost na Berlin. Znany z odwagi, zahartowany w boju dowódca czołgu pieszczotliwie nazywanego Furia, sierżant Wardaddy (Brad Pitt) otrzymuje zadanie spec",
       "poster": "https://image.tmdb.org/t/p/w500/A519ywyUCVzMgWCwAMtJsKUBk4D.jpg",
       "background": "https://image.tmdb.org/t/p/w1280/95ckrV6wQgbffurAVmETQ5YKASL.jpg",
       "releaseInfo": "2014",
@@ -33,25 +33,11 @@
       ]
     },
     {
-      "id": "tt35410859",
-      "type": "movie",
-      "name": "Fjord",
-      "posterShape": "poster",
-      "description": "📌 Z Twojej listy Do Obejrzenia\n\nDwie rodziny mieszkają w małej norweskiej wiosce. Jedna jest rumuńska, druga szwedzko-norweska. Ich dzieci, w podobnym wieku, chodzą do tej samej szkoły, a rodziny zbliżają się do siebie. Jednak ich pozornie harmonijna relacja zaczyna się r",
-      "poster": "https://image.tmdb.org/t/p/w500/rIhqYAVPmMQaTCiBJI5o21KDFM2.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/iPVAMaI0W4lr7Rl56m0H388eR5.jpg",
-      "releaseInfo": "2026",
-      "imdbRating": "7.5",
-      "genres": [
-        "Dramat"
-      ]
-    },
-    {
       "id": "tt2397535",
       "type": "movie",
       "name": "Przeznaczenie",
       "posterShape": "poster",
-      "description": "📌 Z Twojej listy Do Obejrzenia\n\nFilm opartych na motywach opowiadania „Wszyscy wy zmartwychwstali...” Roberta A. Heinleina. Jest to swoista kronika życia Agenta (Ethan Hawke) wysłanego w serię trudnych podróży w czasie, które mają zapewnić mu kontynuację kariery stróża pr",
+      "description": "✨ AI Pick: Mroczny thriller psychologiczny z wciągającymi dylematami etycznymi i tożsamościowymi.\n\n📌 Z Twojej listy Do Obejrzenia\n\nFilm opartych na motywach opowiadania „Wszyscy wy zmartwychwstali...” Roberta A. Heinleina. Jest to swoista kronika życia Agenta (Ethan Hawke) wysłanego w serię trudnych podróży w czasie, które mają zapewnić mu kontynuację kariery stróża pr",
       "poster": "https://image.tmdb.org/t/p/w500/u0dI5bkdxBL0g8FB0ZO5xRhIUca.jpg",
       "background": "https://image.tmdb.org/t/p/w1280/cvq9cRMDJIGzNpHaPVGFftqPcLj.jpg",
       "releaseInfo": "2014",
@@ -59,6 +45,20 @@
       "genres": [
         "Sci-Fi",
         "Thriller"
+      ]
+    },
+    {
+      "id": "tt35410859",
+      "type": "movie",
+      "name": "Fjord",
+      "posterShape": "poster",
+      "description": "✨ AI Pick: Kameralny dramat o napięciach społecznych i trudnych relacjach w surowej scenerii.\n\n📌 Z Twojej listy Do Obejrzenia\n\nDwie rodziny mieszkają w małej norweskiej wiosce. Jedna jest rumuńska, druga szwedzko-norweska. Ich dzieci, w podobnym wieku, chodzą do tej samej szkoły, a rodziny zbliżają się do siebie. Jednak ich pozornie harmonijna relacja zaczyna się r",
+      "poster": "https://image.tmdb.org/t/p/w500/rIhqYAVPmMQaTCiBJI5o21KDFM2.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/iPVAMaI0W4lr7Rl56m0H388eR5.jpg",
+      "releaseInfo": "2026",
+      "imdbRating": "7.5",
+      "genres": [
+        "Dramat"
       ]
     },
     {

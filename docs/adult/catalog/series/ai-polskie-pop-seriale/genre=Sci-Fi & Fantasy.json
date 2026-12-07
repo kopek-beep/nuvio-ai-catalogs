@@ -1,22 +1,6 @@
 {
   "metas": [
     {
-      "id": "tt0486172",
-      "type": "series",
-      "name": "Opowiadania Muminków",
-      "posterShape": "poster",
-      "description": "[Zakończony · 1 sez.]\n\nPolski serial animowany powstały latach 1977-1982 w łódzkim studiu Se-ma-for na podstawie scenariuszy napisanych przez Marię Kossakowską i Lucjana Dembińskiego, opartych na cyklu powieści Tove Jansson.",
-      "poster": "https://image.tmdb.org/t/p/w500/bstIS2OlK3AfkwWviZJDFUr7AeK.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/rdGan3JnMvDmyuyVKAYR5yccEhc.jpg",
-      "releaseInfo": "1978",
-      "imdbRating": "7.3",
-      "genres": [
-        "Animacja",
-        "Familijny",
-        "Sci-Fi & Fantasy"
-      ]
-    },
-    {
       "id": "tt8875960",
       "type": "series",
       "name": "Egzorcysta",
@@ -29,6 +13,22 @@
       "genres": [
         "Komedia",
         "Animacja",
+        "Sci-Fi & Fantasy"
+      ]
+    },
+    {
+      "id": "tt0486172",
+      "type": "series",
+      "name": "Opowiadania Muminków",
+      "posterShape": "poster",
+      "description": "[Zakończony · 1 sez.]\n\nPolski serial animowany powstały latach 1977-1982 w łódzkim studiu Se-ma-for na podstawie scenariuszy napisanych przez Marię Kossakowską i Lucjana Dembińskiego, opartych na cyklu powieści Tove Jansson.",
+      "poster": "https://image.tmdb.org/t/p/w500/bstIS2OlK3AfkwWviZJDFUr7AeK.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/rdGan3JnMvDmyuyVKAYR5yccEhc.jpg",
+      "releaseInfo": "1978",
+      "imdbRating": "7.3",
+      "genres": [
+        "Animacja",
+        "Familijny",
         "Sci-Fi & Fantasy"
       ]
     },
@@ -66,18 +66,19 @@
       ]
     },
     {
-      "id": "tt1875596",
+      "id": "tt13495314",
       "type": "series",
-      "name": "Miś Uszatek",
+      "name": "Otwórz oczy",
       "posterShape": "poster",
-      "description": "[Zakończony · 9 sez.]\n\nSerial animowany opowiada o przygodach Misia Uszatka i jego przyjaciół, którym przytrafiają się różne często niespodziewane przygody. Każdy odcinek kończy się morałem skierowanym do dzieci, który jest podsumowaniem danej historii.",
-      "poster": "https://image.tmdb.org/t/p/w500/bJfiUDIAA7495HA5z1FbUM1EX8R.jpg",
-      "releaseInfo": "1975",
-      "imdbRating": "7.2",
+      "description": "[Miniserial · 6 odc.]\n\nCierpiąca na amnezję nastolatka próbuje odzyskać swoje życie w klinice zaburzeń pamięci, jednak zaczyna nabierać podejrzeń co do niekonwencjonalnych metod leczenia.",
+      "poster": "https://image.tmdb.org/t/p/w500/50nfmMwCoQ5DDoVL0lrpCuKjJIs.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/y3yozX8AW3PcLxS3WkezjJRKoM0.jpg",
+      "releaseInfo": "2021",
+      "imdbRating": "6.6",
       "genres": [
-        "Familijny",
-        "Animacja",
-        "Sci-Fi & Fantasy"
+        "Sci-Fi & Fantasy",
+        "Tajemnica",
+        "Dramat"
       ]
     },
     {
@@ -99,19 +100,33 @@
       ]
     },
     {
-      "id": "tt13495314",
+      "id": "tt0404667",
       "type": "series",
-      "name": "Otwórz oczy",
+      "name": "Siedem życzeń",
       "posterShape": "poster",
-      "description": "[Miniserial · 6 odc.]\n\nCierpiąca na amnezję nastolatka próbuje odzyskać swoje życie w klinice zaburzeń pamięci, jednak zaczyna nabierać podejrzeń co do niekonwencjonalnych metod leczenia.",
-      "poster": "https://image.tmdb.org/t/p/w500/50nfmMwCoQ5DDoVL0lrpCuKjJIs.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/y3yozX8AW3PcLxS3WkezjJRKoM0.jpg",
-      "releaseInfo": "2021",
-      "imdbRating": "6.6",
+      "description": "[Miniserial · 7 odc.]\n\nSerial opowiada o trzynastoletnim chłopcu, który ratuje przed podwórkowymi chuliganami czarnego kota – Rademenesa.\n\nOkazuje się, że nie jest to zwyczajne zwierzę, a mówiący kot. Rademenes, wdzięczny za uratowanie życia, obiecuje spełnić Dar",
+      "poster": "https://image.tmdb.org/t/p/w500/p51jczoeCTuniEsvrsmpITuSOM1.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/vFdG30rWHOV0BJUcxslGWeLJ4RK.jpg",
+      "releaseInfo": "1986",
+      "imdbRating": "7.6",
       "genres": [
-        "Sci-Fi & Fantasy",
-        "Tajemnica",
-        "Dramat"
+        "Familijny",
+        "Sci-Fi & Fantasy"
+      ]
+    },
+    {
+      "id": "tt1875596",
+      "type": "series",
+      "name": "Miś Uszatek",
+      "posterShape": "poster",
+      "description": "[Zakończony · 9 sez.]\n\nSerial animowany opowiada o przygodach Misia Uszatka i jego przyjaciół, którym przytrafiają się różne często niespodziewane przygody. Każdy odcinek kończy się morałem skierowanym do dzieci, który jest podsumowaniem danej historii.",
+      "poster": "https://image.tmdb.org/t/p/w500/bJfiUDIAA7495HA5z1FbUM1EX8R.jpg",
+      "releaseInfo": "1975",
+      "imdbRating": "7.2",
+      "genres": [
+        "Familijny",
+        "Animacja",
+        "Sci-Fi & Fantasy"
       ]
     },
     {
@@ -128,21 +143,6 @@
         "Dramat",
         "Akcja i Przygoda",
         "Sci-Fi & Fantasy"
-      ]
-    },
-    {
-      "id": "tt0251510",
-      "type": "series",
-      "name": "Tajemnica Sagali",
-      "posterShape": "poster",
-      "description": "[Zakończony · 1 sez.]\n\nBohaterami filmu są dwaj bracia mieszkający w Warszawie: Kuba i Jacek. Muszą odnaleźć siedem części tajemniczego kamienia nazywanego Sagalą. Sagala to obdarzony potężną mocą kamień, który spadł z kosmosu. Przed wiekami, gdy ziemia była raje",
-      "poster": "https://image.tmdb.org/t/p/w500/8812tDBRzSc54OP0jbXECfdSyQg.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/bx6ZdtDSzH9BMq0H2bpzeuZGYlT.jpg",
-      "releaseInfo": "1997",
-      "imdbRating": "6.8",
-      "genres": [
-        "Sci-Fi & Fantasy",
-        "Familijny"
       ]
     }
   ]

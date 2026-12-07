@@ -1,43 +1,11 @@
 {
   "metas": [
     {
-      "id": "tt33764258",
-      "type": "movie",
-      "name": "Odyseja",
-      "posterShape": "poster",
-      "description": "✨ AI Pick: Monumentalna podróż przez mityczny świat, pełna niebezpieczeństw i dramatycznych wyzwań.\n\nOdyseusz, legendarny grecki król Itaki, po wojnie trojańskiej wyrusza w długą i niebezpieczną podróż do domu, opisując swoje spotkania z mitycznymi istotami, takimi jak cyklop Polifem, syreny i czarownica-bogini Circe.",
-      "poster": "https://image.tmdb.org/t/p/w500/1g2v4Gg8kVe6P1p5Tz5IA69BPBN.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/c7btGYblBnfAaw713WvFM0Kimc7.jpg",
-      "releaseInfo": "2026",
-      "imdbRating": "8.3",
-      "genres": [
-        "Przygodowy",
-        "Akcja",
-        "Fantasy"
-      ]
-    },
-    {
-      "id": "tt39390497",
-      "type": "movie",
-      "name": "Pojmanie El Chapo",
-      "posterShape": "poster",
-      "description": "✨ AI Pick: Bezwzględne kino kryminalne o walce z kartelami i przetrwaniu w skrajnych warunkach.\n\nDwaj meksykańscy agenci muszą przetrwać ostatnie godziny swojej służby po tym, jak pokrzyżowali plany przywódcy kartelu w tym dramacie policyjnym zainspirowanym prawdziwymi wydarzeniami.",
-      "poster": "https://image.tmdb.org/t/p/w500/my8euQR37XeJ8lfLz3XgBR03R45.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/c4U96GrPRfnNrS01mBtqnocvlLJ.jpg",
-      "releaseInfo": "2026",
-      "imdbRating": "6.7",
-      "genres": [
-        "Kryminał",
-        "Akcja",
-        "Thriller"
-      ]
-    },
-    {
       "id": "tt36983905",
       "type": "movie",
       "name": "Rebelia",
       "posterShape": "poster",
-      "description": "✨ AI Pick: Mroczny, brutalny dramat historyczny osadzony w realiach średniowiecznej Anglii.\n\nW spustoszonej przez epidemię dżumy XIV-wiecznej Anglii młody mężczyzna występuje przeciwko tyranii Ryszarda II, rozpoczynając rebelię, która przechodzi do historii.",
+      "description": "✨ AI Pick: Historyczny dramat o buncie w zniszczonej dżumą średniowiecznej Anglii, pełen naturalizmu i walki.\n\nW spustoszonej przez epidemię dżumy XIV-wiecznej Anglii młody mężczyzna występuje przeciwko tyranii Ryszarda II, rozpoczynając rebelię, która przechodzi do historii.",
       "poster": "https://image.tmdb.org/t/p/w500/gS1iCN2jQ7Eb5apRHqA8yrhQFj0.jpg",
       "background": "https://image.tmdb.org/t/p/w1280/kAlAFblqBI6aGXItR4DRpT5Tozg.jpg",
       "releaseInfo": "2026",
@@ -46,6 +14,22 @@
         "Akcja",
         "Dramat",
         "Historyczny"
+      ]
+    },
+    {
+      "id": "tt39390497",
+      "type": "movie",
+      "name": "Pojmanie El Chapo",
+      "posterShape": "poster",
+      "description": "✨ AI Pick: Kryminalna opowieść o desperackiej walce o przetrwanie w skorumpowanym świecie meksykańskich karteli.\n\nDwaj meksykańscy agenci muszą przetrwać ostatnie godziny swojej służby po tym, jak pokrzyżowali plany przywódcy kartelu w tym dramacie policyjnym zainspirowanym prawdziwymi wydarzeniami.",
+      "poster": "https://image.tmdb.org/t/p/w500/my8euQR37XeJ8lfLz3XgBR03R45.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/c4U96GrPRfnNrS01mBtqnocvlLJ.jpg",
+      "releaseInfo": "2026",
+      "imdbRating": "6.7",
+      "genres": [
+        "Kryminał",
+        "Akcja",
+        "Thriller"
       ]
     },
     {
@@ -96,22 +80,6 @@
       ]
     },
     {
-      "id": "tt31349844",
-      "type": "movie",
-      "name": "Runner",
-      "posterShape": "poster",
-      "description": "Hank Malone, były żołnierz przyzwyczajony do realizowania najtrudniejszych zadań, otrzymuje pozornie prostą misję: dostarczyć zdrową wątrobę potrzebną do pilnego przeszczepu siedmioletniej dziewczynki. Wraz z nieoczekiwanym partnerem Benem",
-      "poster": "https://image.tmdb.org/t/p/w500/fIwdJQM6xKnKPi0TeN3ubtqHJCS.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/npXZNWjOEYrqdMDPQ11SGBrXqAG.jpg",
-      "releaseInfo": "2026",
-      "imdbRating": "6.2",
-      "genres": [
-        "Akcja",
-        "Komedia",
-        "Thriller"
-      ]
-    },
-    {
       "id": "tt39120306",
       "type": "movie",
       "name": "Przebudzenie",
@@ -126,6 +94,22 @@
         "Akcja",
         "Wojenny",
         "Fantasy",
+        "Thriller"
+      ]
+    },
+    {
+      "id": "tt31349844",
+      "type": "movie",
+      "name": "Runner",
+      "posterShape": "poster",
+      "description": "Hank Malone, były żołnierz przyzwyczajony do realizowania najtrudniejszych zadań, otrzymuje pozornie prostą misję: dostarczyć zdrową wątrobę potrzebną do pilnego przeszczepu siedmioletniej dziewczynki. Wraz z nieoczekiwanym partnerem Benem",
+      "poster": "https://image.tmdb.org/t/p/w500/fIwdJQM6xKnKPi0TeN3ubtqHJCS.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/npXZNWjOEYrqdMDPQ11SGBrXqAG.jpg",
+      "releaseInfo": "2026",
+      "imdbRating": "6.2",
+      "genres": [
+        "Akcja",
+        "Komedia",
         "Thriller"
       ]
     }

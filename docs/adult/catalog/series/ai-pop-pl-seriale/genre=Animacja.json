@@ -1,20 +1,33 @@
 {
   "metas": [
     {
-      "id": "tt2861424",
+      "id": "tt1561755",
       "type": "series",
-      "name": "Rick i Morty",
+      "name": "Bob's Burgers",
       "posterShape": "poster",
-      "description": "[W trakcie · 9 sez.]\n\nGłównymi bohaterami są dziadek i wnuczek. Dziadek, Rick, to szalony wynalazca, który podróżuje przez odległe światy z taką swobodą, z jaką inni dziadkowie spacerują po parku. Wnuczek, Morty, to zwykły dzieciak, zakochany w koleżance z klasy",
-      "poster": "https://image.tmdb.org/t/p/w500/uoWZzv4ZAE3va25VmscOjymXr2o.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/iFOkrSrJRwE27PwbyQeYLlMJXzw.jpg",
-      "releaseInfo": "2013",
-      "imdbRating": "9.0",
+      "description": "[W trakcie · 16 sez.]\n\nSerial opowiada o wzlotach i upadkach Boba, który wraz z pomocą żony i trójki dzieci prowadzi restaurację Bob’s Burgers. Bob ma wielkie plany, jednak jego rodzina nie daje sobie rady z prowadzeniem interesu. Pomimo kiepskiej lokalizacji i b",
+      "poster": "https://image.tmdb.org/t/p/w500/iIHsQe3Qjs3NH62HdamyQEPeqTR.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/2AVPwdHJsF044jT39akgLxxv2zx.jpg",
+      "releaseInfo": "2011",
+      "imdbRating": "8.2",
       "genres": [
         "Animacja",
+        "Komedia"
+      ]
+    },
+    {
+      "id": "tt0121955",
+      "type": "series",
+      "name": "Miasteczko South Park",
+      "posterShape": "poster",
+      "description": "[W trakcie · 29 sez.]\n\nSouth Park jest jednym z najpopularniejszych i zarazem kontrowersyjnych seriali animowanych na świecie. Opowiada o czterech 8-letnich chłopcach. Eric Cartman, Stan Marsh, Kyle Broflovski i Kenny McCormick mieszkają w zaśnieżonym miasteczku",
+      "poster": "https://image.tmdb.org/t/p/w500/k7n2EVge7G77eMr3brztRGG1fFU.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/3UviYOlhn8EgXMBuiT6MnUuo1w9.jpg",
+      "releaseInfo": "1997",
+      "imdbRating": "8.7",
+      "genres": [
         "Komedia",
-        "Sci-Fi & Fantasy",
-        "Akcja i Przygoda"
+        "Animacja"
       ]
     },
     {
@@ -66,22 +79,6 @@
       ]
     },
     {
-      "id": "tt1695360",
-      "type": "series",
-      "name": "Legenda Korry",
-      "posterShape": "poster",
-      "description": "[Zakończony · 4 sez.]\n\nAvatar Aang, pokonując władcę ognia, wprowadził świat w najdłuższy okres pokoju i rozwoju gospodarczo - technologicznego. Teraz po jego śmierci, tą samą ścieżką podąża Korra, młoda dziewczyna o nieprzejednanej woli walki i wybuchowym charak",
-      "poster": "https://image.tmdb.org/t/p/w500/pbIytFb4K9dh9kUBNgMotuhdQsl.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/bauKfP3CX5JPAXpmveOlPG1pngC.jpg",
-      "releaseInfo": "2012",
-      "imdbRating": "8.3",
-      "genres": [
-        "Animacja",
-        "Akcja i Przygoda",
-        "Sci-Fi & Fantasy"
-      ]
-    },
-    {
       "id": "tt1305826",
       "type": "series",
       "name": "Pora na przygodę!",
@@ -98,31 +95,31 @@
       ]
     },
     {
-      "id": "tt6741278",
+      "id": "tt1695360",
       "type": "series",
-      "name": "NIEZWYCIĘŻONY",
+      "name": "Legenda Korry",
       "posterShape": "poster",
-      "description": "[W trakcie · 5 sez.]\n\nKiedy 17-letni Mark Grayson odziedzicza po ojcu supermoce, dołącza do niego w gronie najpotężniejszych superbohaterów na Ziemi. To spełnienie jego największych marzeń – ale wszystko zmienia się po pewnym wstrząsającym wydarzeniu.",
-      "poster": "https://image.tmdb.org/t/p/w500/lqUV2HyORKA4zdPCl7sGzgL9jXA.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/o5QLdLh4SDkY4yDncW0qTZXETdD.jpg",
-      "releaseInfo": "2021",
-      "imdbRating": "8.7",
+      "description": "[Zakończony · 4 sez.]\n\nAvatar Aang, pokonując władcę ognia, wprowadził świat w najdłuższy okres pokoju i rozwoju gospodarczo - technologicznego. Teraz po jego śmierci, tą samą ścieżką podąża Korra, młoda dziewczyna o nieprzejednanej woli walki i wybuchowym charak",
+      "poster": "https://image.tmdb.org/t/p/w500/pbIytFb4K9dh9kUBNgMotuhdQsl.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/bauKfP3CX5JPAXpmveOlPG1pngC.jpg",
+      "releaseInfo": "2012",
+      "imdbRating": "8.3",
       "genres": [
         "Animacja",
-        "Sci-Fi & Fantasy",
-        "Akcja i Przygoda"
+        "Akcja i Przygoda",
+        "Sci-Fi & Fantasy"
       ]
     },
     {
-      "id": "tt1561755",
+      "id": "tt0118375",
       "type": "series",
-      "name": "Bob's Burgers",
+      "name": "Bobby kontra wapniaki",
       "posterShape": "poster",
-      "description": "[W trakcie · 16 sez.]\n\nSerial opowiada o wzlotach i upadkach Boba, który wraz z pomocą żony i trójki dzieci prowadzi restaurację Bob’s Burgers. Bob ma wielkie plany, jednak jego rodzina nie daje sobie rady z prowadzeniem interesu. Pomimo kiepskiej lokalizacji i b",
-      "poster": "https://image.tmdb.org/t/p/w500/iIHsQe3Qjs3NH62HdamyQEPeqTR.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/2AVPwdHJsF044jT39akgLxxv2zx.jpg",
-      "releaseInfo": "2011",
-      "imdbRating": "8.2",
+      "description": "[W trakcie · 15 sez.]\n\nSerial przedstawia życie i czasy Hanka Hilla oraz jego rodziny i sąsiadów zamieszkujących przedmieścia fikcyjnego miasteczka Arlen. Hank jest pracowitym, oddanym rodzinie mężczyzną, który pracuje na stanowisku zastępcy kierownika w firmie S",
+      "poster": "https://image.tmdb.org/t/p/w500/c0ZcXh05uWbIwbghZyNFfyLvBY0.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/4CSdS9p0AhLhxCo1hGuQINiE2Sa.jpg",
+      "releaseInfo": "1997",
+      "imdbRating": "7.6",
       "genres": [
         "Animacja",
         "Komedia"
@@ -159,21 +156,6 @@
         "Animacja",
         "Komedia",
         "Familijny"
-      ]
-    },
-    {
-      "id": "tt0118375",
-      "type": "series",
-      "name": "Bobby kontra wapniaki",
-      "posterShape": "poster",
-      "description": "[W trakcie · 15 sez.]\n\nSerial przedstawia życie i czasy Hanka Hilla oraz jego rodziny i sąsiadów zamieszkujących przedmieścia fikcyjnego miasteczka Arlen. Hank jest pracowitym, oddanym rodzinie mężczyzną, który pracuje na stanowisku zastępcy kierownika w firmie S",
-      "poster": "https://image.tmdb.org/t/p/w500/c0ZcXh05uWbIwbghZyNFfyLvBY0.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/4CSdS9p0AhLhxCo1hGuQINiE2Sa.jpg",
-      "releaseInfo": "1997",
-      "imdbRating": "7.6",
-      "genres": [
-        "Animacja",
-        "Komedia"
       ]
     }
   ]

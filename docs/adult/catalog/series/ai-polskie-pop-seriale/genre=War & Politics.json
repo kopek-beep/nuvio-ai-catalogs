@@ -1,27 +1,11 @@
 {
   "metas": [
     {
-      "id": "tt10132320",
-      "type": "series",
-      "name": "Król",
-      "posterShape": "poster",
-      "description": "✨ AI Pick: Gęsty kryminał historyczny z przedwojennej Warszawy pełen brutalnego realizmu.\n\n[Miniserial · 8 odc.]\n\nAkcja serialu dzieje się w Warszawie w 1937 roku. Nad Europą wisi widmo faszyzmu. Miastem trzęsie żydowski gang pod wodzą polskiego socjalisty, Kuma Kaplicy. Prym wiedzie w nim żydowski bokser, Jakub Szapiro – obiekt uwielbienia warszawskic",
-      "poster": "https://image.tmdb.org/t/p/w500/11WBeLUdF07L3CSeZccdAFJerI6.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/hMdryyEYTrNrKsZeOQlXyR1kaY1.jpg",
-      "releaseInfo": "2020",
-      "imdbRating": "7.4",
-      "genres": [
-        "Kryminał",
-        "Dramat",
-        "War & Politics"
-      ]
-    },
-    {
       "id": "tt0120948",
       "type": "series",
       "name": "Czterej pancerni i pies",
       "posterShape": "poster",
-      "description": "✨ AI Pick: Kultowa, monumentalna produkcja przygodowo-wojenna polskiej telewizji.\n\n[Zakończony · 3 sez.]\n\nTytułowi \"Czterej Pancerni\" to Jan Kos (Janek), Gustaw Jeleń (Gustlik), Grigorij Saakaszwili (Grześ) i Olgierd Jarosz (Olgierd) oraz wilczur Szarik. W późniejszych odcinkach do załogi, zamiast Olgierda, dołącza Tomasz Czereśniak (Tomuś). Pa",
+      "description": "[Zakończony · 3 sez.]\n\nTytułowi \"Czterej Pancerni\" to Jan Kos (Janek), Gustaw Jeleń (Gustlik), Grigorij Saakaszwili (Grześ) i Olgierd Jarosz (Olgierd) oraz wilczur Szarik. W późniejszych odcinkach do załogi, zamiast Olgierda, dołącza Tomasz Czereśniak (Tomuś). Pa",
       "poster": "https://image.tmdb.org/t/p/w500/mP3CkGW34GhJZ3IEgjrV8zap9nP.jpg",
       "background": "https://image.tmdb.org/t/p/w1280/q2LkhJtYF4bXKLf1QwHNIAdHL4D.jpg",
       "releaseInfo": "1966",
@@ -36,7 +20,7 @@
       "type": "series",
       "name": "Stawka większa niż życie",
       "posterShape": "poster",
-      "description": "✨ AI Pick: Klasyczny polski serial szpiegowski osadzony w realiach drugiej wojny światowej.\n\n[Zakończony · 1 sez.]\n\nAkcja zaczyna się w roku 1941. Młody Polak Stanisław Kolicki rozpoczyna współpracę z wywiadem radzieckim. Przedostaje się na stronę sojusznika i przekazuje informacje o koncentracji niemieckich wojsk wzdłuż granicy. W tym samym czasie wywia",
+      "description": "[Zakończony · 1 sez.]\n\nAkcja zaczyna się w roku 1941. Młody Polak Stanisław Kolicki rozpoczyna współpracę z wywiadem radzieckim. Przedostaje się na stronę sojusznika i przekazuje informacje o koncentracji niemieckich wojsk wzdłuż granicy. W tym samym czasie wywia",
       "poster": "https://image.tmdb.org/t/p/w500/8u4pMkQZHg8N17cngL0ah8qVZOG.jpg",
       "background": "https://image.tmdb.org/t/p/w1280/58LHPb9efTQOCIlsUyTeYfRmHo0.jpg",
       "releaseInfo": "1968",
@@ -44,6 +28,22 @@
       "genres": [
         "Dramat",
         "Akcja i Przygoda",
+        "War & Politics"
+      ]
+    },
+    {
+      "id": "tt10132320",
+      "type": "series",
+      "name": "Król",
+      "posterShape": "poster",
+      "description": "[Miniserial · 8 odc.]\n\nAkcja serialu dzieje się w Warszawie w 1937 roku. Nad Europą wisi widmo faszyzmu. Miastem trzęsie żydowski gang pod wodzą polskiego socjalisty, Kuma Kaplicy. Prym wiedzie w nim żydowski bokser, Jakub Szapiro – obiekt uwielbienia warszawskic",
+      "poster": "https://image.tmdb.org/t/p/w500/11WBeLUdF07L3CSeZccdAFJerI6.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/hMdryyEYTrNrKsZeOQlXyR1kaY1.jpg",
+      "releaseInfo": "2020",
+      "imdbRating": "7.4",
+      "genres": [
+        "Kryminał",
+        "Dramat",
         "War & Politics"
       ]
     },
@@ -137,22 +137,6 @@
         "War & Politics",
         "Akcja i Przygoda",
         "Kryminał"
-      ]
-    },
-    {
-      "id": "tt6466540",
-      "type": "series",
-      "name": "Wojenne dziewczyny",
-      "posterShape": "poster",
-      "description": "[Zakończony · 5 sez.]\n\nTrwa II wojna światowa. Trzy młode dziewczyny podejmują walkę z niemieckim okupantem na terenie Warszawy.",
-      "poster": "https://image.tmdb.org/t/p/w500/dWYpYUs0EgRNExQomCZM6IBxvdA.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/lOxQBXfQgh63krLe9wmdTBnSfX1.jpg",
-      "releaseInfo": "2017",
-      "imdbRating": "6.4",
-      "genres": [
-        "Dramat",
-        "Akcja i Przygoda",
-        "War & Politics"
       ]
     }
   ]

@@ -5,7 +5,7 @@
       "type": "movie",
       "name": "David Attenborough: Życie na naszej planecie",
       "posterShape": "poster",
-      "description": "✨ AI Pick: Wspaniały dokument Davida Attenborough o historii i przyszłości naszej planety.\n\n📝 PL lektor lub napisy\n\nLegendarny narrator wspomina swoje życie i opowiada o ewolucji życia na Ziemi, ubolewając nad zanikiem dzikiej przyrody i dzieląc się swoją wizją przyszłości.",
+      "description": "✨ AI Pick: Zapierający dech w piersiach dokument o historii życia na Ziemi z legendarnym narratorem.\n\n📝 PL lektor lub napisy\n\nLegendarny narrator wspomina swoje życie i opowiada o ewolucji życia na Ziemi, ubolewając nad zanikiem dzikiej przyrody i dzieląc się swoją wizją przyszłości.",
       "poster": "https://image.tmdb.org/t/p/w500/zSKwyUDKDHiFU5syTTvQRDcGBPS.jpg",
       "background": "https://image.tmdb.org/t/p/w1280/hHL4pwGzYS4njLpXhIjfc9skAQJ.jpg",
       "releaseInfo": "2020",
@@ -20,7 +20,7 @@
       "type": "movie",
       "name": "Stalowy gigant",
       "posterShape": "poster",
-      "description": "✨ AI Pick: Wzruszająca i ekscytująca historia o przyjaźni chłopca z wielkim stalowym gigantem.\n\n🔊 PL dubbing lub lektor\n\nJest 1957 rok. Trwa zimna wojna. W małym miasteczku rybak opowiada o potężnym człowieku całym ze stali, który mieszka w morzu. Nikt poza pewnym chłopcem nie wierzy w bajania staruszka. I to jemu właśnie udaje się odnaleźć szesnastometrowego",
+      "description": "✨ AI Pick: Poruszająca historia wielkiego stalowego giganta i chłopca, którzy stają się przyjaciółmi.\n\n🔊 PL dubbing lub lektor\n\nJest 1957 rok. Trwa zimna wojna. W małym miasteczku rybak opowiada o potężnym człowieku całym ze stali, który mieszka w morzu. Nikt poza pewnym chłopcem nie wierzy w bajania staruszka. I to jemu właśnie udaje się odnaleźć szesnastometrowego",
       "poster": "https://image.tmdb.org/t/p/w500/95QUGuG8XOiSRsG2gw4nTZj4jZC.jpg",
       "background": "https://image.tmdb.org/t/p/w1280/gZ78dyRH9hXeH94ASjuvD9Vw4b5.jpg",
       "releaseInfo": "1999",
@@ -38,7 +38,7 @@
       "type": "movie",
       "name": "Auta 3",
       "posterShape": "poster",
-      "description": "✨ AI Pick: Kolejna odsłona motoryzacyjnych przygód Zygzaka McQueena pełna sportowych emocji.\n\n🔊 PL dubbing lub lektor\n\nLegenda sportu motorowego, Zygzak McQueen, zostaje zepchnięty na boczny tor przez nową generację ultraszybkich aut. Wrócić do gry pomoże mu młoda, pełna zapału mechaniczka, która obmyśla autorski plan zwycięstwa. I choć na swojej drodze Zyg",
+      "description": "✨ AI Pick: Dalsze emocjonujące losy Zygzaka McQueena, który stawia czoła nowemu pokoleniu rajdowców.\n\n🔊 PL dubbing lub lektor\n\nLegenda sportu motorowego, Zygzak McQueen, zostaje zepchnięty na boczny tor przez nową generację ultraszybkich aut. Wrócić do gry pomoże mu młoda, pełna zapału mechaniczka, która obmyśla autorski plan zwycięstwa. I choć na swojej drodze Zyg",
       "poster": "https://image.tmdb.org/t/p/w500/eDhmKpPw8qo0GgVoJY8oNiwckrE.jpg",
       "background": "https://image.tmdb.org/t/p/w1280/wvBO5vBrFQtQpJPWx83JYuysr4f.jpg",
       "releaseInfo": "2017",
@@ -49,6 +49,24 @@
         "Familijny",
         "Przygodowy",
         "Komedia"
+      ]
+    },
+    {
+      "id": "tt0166813",
+      "type": "movie",
+      "name": "Mustang z Dzikiej Doliny",
+      "posterShape": "poster",
+      "description": "🔊 PL dubbing lub lektor\n\nSpirit to nieujarzmiony mustang przemierzający prerie Dzikiego Zachodu. Napotykając na swojej drodze po raz pierwszy człowieka, Spirit buntuje się przeciwko zniewoleniu, co nie staje jednak na drodze jego przyjaźni z młodym Indianinem o męż",
+      "poster": "https://image.tmdb.org/t/p/w500/4OXL3CZyFf1b4eKtYtoHa3bPUjp.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/b8hPBW0NJmiIVzvQjT3CwIpAdzl.jpg",
+      "releaseInfo": "2002",
+      "imdbRating": "7.2",
+      "genres": [
+        "Przygodowy",
+        "Animacja",
+        "Dramat",
+        "Familijny",
+        "Western"
       ]
     },
     {
@@ -64,26 +82,6 @@
       "genres": [
         "Dokumentalny",
         "Familijny",
-        "Dramat"
-      ]
-    },
-    {
-      "id": "tt0293092",
-      "type": "movie",
-      "name": "Laboratorium Dextera: Wyprawa w przyszłość",
-      "posterShape": "poster",
-      "description": "🔊 PL dubbing lub lektor\n\nGenialny Dexter wychodzi z siebie... dosłownie i wkracza w historię. Chłopiec ratuje przyszłość świata w dex-tremalnym, trzymającym w napięciu filmie animowanym. Dexter rozpoczyna podróż w daleką przyszłość, ponieważ chce odzyskać swój wsze",
-      "poster": "https://image.tmdb.org/t/p/w500/C1I8Ms5XQLdGkF40M1Jr3F5jnV.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/m5annmG2kgJdIt0VmjNcLArSfAC.jpg",
-      "releaseInfo": "1999",
-      "imdbRating": "7.4",
-      "genres": [
-        "Animacja",
-        "Komedia",
-        "Familijny",
-        "Sci-Fi",
-        "film TV",
-        "Akcja",
         "Dramat"
       ]
     },
@@ -104,21 +102,23 @@
       ]
     },
     {
-      "id": "tt0166813",
+      "id": "tt0293092",
       "type": "movie",
-      "name": "Mustang z Dzikiej Doliny",
+      "name": "Laboratorium Dextera: Wyprawa w przyszłość",
       "posterShape": "poster",
-      "description": "🔊 PL dubbing lub lektor\n\nSpirit to nieujarzmiony mustang przemierzający prerie Dzikiego Zachodu. Napotykając na swojej drodze po raz pierwszy człowieka, Spirit buntuje się przeciwko zniewoleniu, co nie staje jednak na drodze jego przyjaźni z młodym Indianinem o męż",
-      "poster": "https://image.tmdb.org/t/p/w500/4OXL3CZyFf1b4eKtYtoHa3bPUjp.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/b8hPBW0NJmiIVzvQjT3CwIpAdzl.jpg",
-      "releaseInfo": "2002",
-      "imdbRating": "7.2",
+      "description": "🔊 PL dubbing lub lektor\n\nGenialny Dexter wychodzi z siebie... dosłownie i wkracza w historię. Chłopiec ratuje przyszłość świata w dex-tremalnym, trzymającym w napięciu filmie animowanym. Dexter rozpoczyna podróż w daleką przyszłość, ponieważ chce odzyskać swój wsze",
+      "poster": "https://image.tmdb.org/t/p/w500/C1I8Ms5XQLdGkF40M1Jr3F5jnV.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/m5annmG2kgJdIt0VmjNcLArSfAC.jpg",
+      "releaseInfo": "1999",
+      "imdbRating": "7.4",
       "genres": [
-        "Przygodowy",
         "Animacja",
-        "Dramat",
+        "Komedia",
         "Familijny",
-        "Western"
+        "Sci-Fi",
+        "film TV",
+        "Akcja",
+        "Dramat"
       ]
     },
     {
@@ -154,21 +154,6 @@
       ]
     },
     {
-      "id": "tt0473102",
-      "type": "movie",
-      "name": "The Perfect Game",
-      "posterShape": "poster",
-      "description": "Based on a true story, a group of boys from Monterrey, Mexico who become the first non-U.S. team to win the Little League World Series.",
-      "poster": "https://image.tmdb.org/t/p/w500/kwn02B0AyQYXzftAo9StX8JD2JY.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/7bfV7f4G6s1oVj06m6ztXPK4YzP.jpg",
-      "releaseInfo": "2009",
-      "imdbRating": "6.9",
-      "genres": [
-        "Dramat",
-        "Familijny"
-      ]
-    },
-    {
       "id": "tt10649016",
       "type": "movie",
       "name": "Linia obrony",
@@ -182,6 +167,36 @@
         "Familijny",
         "Dramat",
         "Historyczny"
+      ]
+    },
+    {
+      "id": "tt0265662",
+      "type": "movie",
+      "name": "Debiutant",
+      "posterShape": "poster",
+      "description": "🔊 PL dubbing lub lektor · 📺 Disney Plus, Amazon Video\n\nOparta na faktach, niezwykła historia Jimmy'ego Morrisa - człowieka, który stał się legendą. Jimmy od dzieciństwa marzył, by zostać gwiazdą baseballu, lecz kontuzja pozbawiła go szans na karierę sportową. Od tego czasu minęło 12 lat, mężczy",
+      "poster": "https://image.tmdb.org/t/p/w500/3Ssoc69vfJ0mtS7nb3cm7pGfPkI.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/gf5ahmfnGuM02RJyoETKQXTLft0.jpg",
+      "releaseInfo": "2002",
+      "imdbRating": "6.9",
+      "genres": [
+        "Dramat",
+        "Familijny"
+      ]
+    },
+    {
+      "id": "tt1777551",
+      "type": "movie",
+      "name": "Bobby Fischer Against the World",
+      "posterShape": "poster",
+      "description": "The first documentary feature to explore the tragic and bizarre life of the late chess master Bobby Fischer.",
+      "poster": "https://image.tmdb.org/t/p/w500/nWuo6jWdvqLX0zZ9zmOdQObDCHD.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/isSO9bWaaPQFGNuDQThcM6aDHTm.jpg",
+      "releaseInfo": "2011",
+      "imdbRating": "7.4",
+      "genres": [
+        "Dokumentalny",
+        "Dramat"
       ]
     }
   ]

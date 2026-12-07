@@ -1,26 +1,11 @@
 {
   "metas": [
     {
-      "id": "tt10804178",
-      "type": "movie",
-      "name": "Jak zostałem gangsterem. Historia prawdziwa",
-      "posterShape": "poster",
-      "description": "✨ AI Pick: Autentyczna, brutalna opowieść o świecie polskiej przestępczości z mocnym rysem.\n\nAkcja filmu zaczyna się w latach 70. – już wtedy młody Bohater wie, że adrenalina smakuje bardziej niż mleko w proszku. Z czasem odkrywa też pragnienie pieniędzy, władzy i bycia ponad prawem. Rozpoczyna się transformacja, a jego gangsterski",
-      "poster": "https://image.tmdb.org/t/p/w500/kXfR0pprbVDKejYvppgO1U7XN4C.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/pHvHLrbvMogNMH1l7Uon3VzE3px.jpg",
-      "releaseInfo": "2019",
-      "imdbRating": "6.9",
-      "genres": [
-        "Kryminał",
-        "Akcja"
-      ]
-    },
-    {
       "id": "tt0095468",
       "type": "movie",
       "name": "Krótki film o zabijaniu",
       "posterShape": "poster",
-      "description": "✨ AI Pick: Bezwzględne, surowe studium kary śmierci i moralnego upadku.\n\nJacek Łazar przyjeżdża do Warszawy. Na peryferiach miasta morduje taksówkarza. Chłopaka broni początkujący adwokat, Piotr Balicki.",
+      "description": "✨ AI Pick: Bezwzględny moralnie, surowy traktat o karze śmierci i naturze zła.\n\nJacek Łazar przyjeżdża do Warszawy. Na peryferiach miasta morduje taksówkarza. Chłopaka broni początkujący adwokat, Piotr Balicki.",
       "poster": "https://image.tmdb.org/t/p/w500/a37TeDJ3QQ5nRCndwseRhvj0LsZ.jpg",
       "background": "https://image.tmdb.org/t/p/w1280/wsZm5xX4r2ARPsjz5sRxHh3hA6D.jpg",
       "releaseInfo": "1988",
@@ -31,27 +16,11 @@
       ]
     },
     {
-      "id": "tt0097253",
-      "type": "movie",
-      "name": "Deja vu",
-      "posterShape": "poster",
-      "description": "✨ AI Pick: Kultowa, inteligentna polska komedia kryminalna z historycznym tłem.\n\nOdessa. Rok 1925. Do portu wpływa statek z Ameryki. Na pokładzie jest wynajęty przez chicagowską mafię Johnny Pollack. Ma zabić Micka Nitscha, gangstera-zdrajcę, który uciekł do ZSRR.",
-      "poster": "https://image.tmdb.org/t/p/w500/wZ8UYRvIeVjC9GjxBMERWvzpt4a.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/rSK9U2acisLsqMpiabzZspcH93D.jpg",
-      "releaseInfo": "1990",
-      "imdbRating": "7.5",
-      "genres": [
-        "Komedia",
-        "Kryminał",
-        "Akcja"
-      ]
-    },
-    {
       "id": "tt0084548",
       "type": "movie",
       "name": "Przesłuchanie",
       "posterShape": "poster",
-      "description": "Artystka kabaretowa zostaje upita w restauracji przez dwóch mężczyzn, a następnie przewieziona do więzienia. SB żąda od niej zeznań obciążających kolegę z zespołu. W ciągu długich miesięcy okrutnego śledztwa trwa zmaganie oprawców z ofiarą,",
+      "description": "✨ AI Pick: Poruszający, dławiący psychologicznie dramat o terrorze bezpieki w PRL.\n\nArtystka kabaretowa zostaje upita w restauracji przez dwóch mężczyzn, a następnie przewieziona do więzienia. SB żąda od niej zeznań obciążających kolegę z zespołu. W ciągu długich miesięcy okrutnego śledztwa trwa zmaganie oprawców z ofiarą,",
       "poster": "https://image.tmdb.org/t/p/w500/diRFffvdByzXJySKniYeFPKuwbs.jpg",
       "background": "https://image.tmdb.org/t/p/w1280/hTkBjpiUjzhrJEBE6b25hMfA9CW.jpg",
       "releaseInfo": "1989",
@@ -60,6 +29,37 @@
         "Dramat",
         "Thriller",
         "Kryminał"
+      ]
+    },
+    {
+      "id": "tt10804178",
+      "type": "movie",
+      "name": "Jak zostałem gangsterem. Historia prawdziwa",
+      "posterShape": "poster",
+      "description": "Akcja filmu zaczyna się w latach 70. – już wtedy młody Bohater wie, że adrenalina smakuje bardziej niż mleko w proszku. Z czasem odkrywa też pragnienie pieniędzy, władzy i bycia ponad prawem. Rozpoczyna się transformacja, a jego gangsterski",
+      "poster": "https://image.tmdb.org/t/p/w500/kXfR0pprbVDKejYvppgO1U7XN4C.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/pHvHLrbvMogNMH1l7Uon3VzE3px.jpg",
+      "releaseInfo": "2019",
+      "imdbRating": "6.9",
+      "genres": [
+        "Kryminał",
+        "Akcja"
+      ]
+    },
+    {
+      "id": "tt0097253",
+      "type": "movie",
+      "name": "Deja vu",
+      "posterShape": "poster",
+      "description": "Odessa. Rok 1925. Do portu wpływa statek z Ameryki. Na pokładzie jest wynajęty przez chicagowską mafię Johnny Pollack. Ma zabić Micka Nitscha, gangstera-zdrajcę, który uciekł do ZSRR.",
+      "poster": "https://image.tmdb.org/t/p/w500/wZ8UYRvIeVjC9GjxBMERWvzpt4a.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/rSK9U2acisLsqMpiabzZspcH93D.jpg",
+      "releaseInfo": "1990",
+      "imdbRating": "7.5",
+      "genres": [
+        "Komedia",
+        "Kryminał",
+        "Akcja"
       ]
     },
     {
@@ -95,19 +95,19 @@
       ]
     },
     {
-      "id": "tt10886166",
+      "id": "tt36265413",
       "type": "movie",
-      "name": "365 dni",
+      "name": "Druga Furioza",
       "posterShape": "poster",
-      "description": "Kobieta zostaje porwana przez nieznoszącego sprzeciwu szefa mafii, który daje jej 365 dni na to, by go pokochała.",
-      "poster": "https://image.tmdb.org/t/p/w500/ibaDBJBAvWd4J5lzfbpq1PJ6ZU1.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/29mZ5bR5m2w3xuvwJH7BHMFQQwH.jpg",
-      "releaseInfo": "2020",
-      "imdbRating": "3.3",
+      "description": "Po zabójstwie szefa Furiozy, Golden chwyta za stery brutalnego i budzącego postrach gangu chuliganów, zamierzając rozwinąć skrzydła poza granicami kraju.",
+      "poster": "https://image.tmdb.org/t/p/w500/yOLnV1lM3NuMsgYwIhz454fQRgt.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/2yo2k8CmgZxfBQYAZ8TnHIYzEme.jpg",
+      "releaseInfo": "2025",
+      "imdbRating": "6.2",
       "genres": [
-        "Romans",
-        "Dramat",
-        "Kryminał"
+        "Akcja",
+        "Kryminał",
+        "Thriller"
       ]
     },
     {
@@ -206,22 +206,6 @@
       ]
     },
     {
-      "id": "tt1225290",
-      "type": "movie",
-      "name": "Cztery noce z Anną",
-      "posterShape": "poster",
-      "description": "W szpitalu w prowincjonalnym miasteczku pracuje pielęgniarka Anna  i zakochany w niej Leon. Kobieta ledwie zauważa introwertycznego adoratora. On tymczasem podejmuje próby zbliżenia się do niej. Leon odurza Annę środkami nasennymi, a w nocy",
-      "poster": "https://image.tmdb.org/t/p/w500/zjHBloUb1KS02bCGoydBPeUBAge.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/wKx6ApPLUO5yHqg2On9tB30p9wG.jpg",
-      "releaseInfo": "2008",
-      "imdbRating": "6.8",
-      "genres": [
-        "Kryminał",
-        "Dramat",
-        "Thriller"
-      ]
-    },
-    {
       "id": "tt14319068",
       "type": "movie",
       "name": "Small World",
@@ -238,18 +222,19 @@
       ]
     },
     {
-      "id": "tt0225535",
+      "id": "tt1225290",
       "type": "movie",
-      "name": "Dług",
+      "name": "Cztery noce z Anną",
       "posterShape": "poster",
-      "description": "Adam i Stefan chcą otworzyć montownię skuterów, ale bank nie udziela im kredytu. Mężczyźni odrzucają pożyczkę proponowaną przez dawnego znajomego, Gerarda. Ten jednak nie przyjmuje odmowy, żądając zwrotu długu, którego nie zaciągnęli. Groźb",
-      "poster": "https://image.tmdb.org/t/p/w500/1qxjJFoO91gznBpUjcvfw6WztuT.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/AngxTcs3rr1edH3XwDJtTxZ72v9.jpg",
-      "releaseInfo": "1999",
-      "imdbRating": "7.8",
+      "description": "W szpitalu w prowincjonalnym miasteczku pracuje pielęgniarka Anna  i zakochany w niej Leon. Kobieta ledwie zauważa introwertycznego adoratora. On tymczasem podejmuje próby zbliżenia się do niej. Leon odurza Annę środkami nasennymi, a w nocy",
+      "poster": "https://image.tmdb.org/t/p/w500/zjHBloUb1KS02bCGoydBPeUBAge.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/wKx6ApPLUO5yHqg2On9tB30p9wG.jpg",
+      "releaseInfo": "2008",
+      "imdbRating": "6.8",
       "genres": [
+        "Kryminał",
         "Dramat",
-        "Kryminał"
+        "Thriller"
       ]
     },
     {
@@ -264,6 +249,21 @@
       "imdbRating": "5.1",
       "genres": [
         "Akcja",
+        "Kryminał"
+      ]
+    },
+    {
+      "id": "tt0225535",
+      "type": "movie",
+      "name": "Dług",
+      "posterShape": "poster",
+      "description": "Adam i Stefan chcą otworzyć montownię skuterów, ale bank nie udziela im kredytu. Mężczyźni odrzucają pożyczkę proponowaną przez dawnego znajomego, Gerarda. Ten jednak nie przyjmuje odmowy, żądając zwrotu długu, którego nie zaciągnęli. Groźb",
+      "poster": "https://image.tmdb.org/t/p/w500/1qxjJFoO91gznBpUjcvfw6WztuT.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/AngxTcs3rr1edH3XwDJtTxZ72v9.jpg",
+      "releaseInfo": "1999",
+      "imdbRating": "7.8",
+      "genres": [
+        "Dramat",
         "Kryminał"
       ]
     },

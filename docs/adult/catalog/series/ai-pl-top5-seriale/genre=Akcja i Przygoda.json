@@ -1,53 +1,6 @@
 {
   "metas": [
     {
-      "id": "tt32974132",
-      "type": "series",
-      "name": "Prosta sprawa",
-      "posterShape": "poster",
-      "description": "✨ AI Pick: Bezwzględne kino akcji z twardym bohaterem szukającym sprawiedliwości.\n\n[W trakcie · 1 sez.]\n\nGłównym protagonistą jest bezimienny mściciel z trudną przeszłością. Zależy mu na spłacie długu człowiekowi, który wiele lat temu, całkowicie bezinteresownie, pożyczył mu pieniądze, a obecnie jest zamieszany w konflikt z lokalną mafią. Od t",
-      "poster": "https://image.tmdb.org/t/p/w500/luJeTMsSnPVuKQjF3J9RX5UhGR5.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/jVsodOgdBWfu5KyBfXonX6t1tJt.jpg",
-      "releaseInfo": "2024",
-      "imdbRating": "7.3",
-      "genres": [
-        "Akcja i Przygoda",
-        "Kryminał"
-      ]
-    },
-    {
-      "id": "tt35503291",
-      "type": "series",
-      "name": "Przesmyk",
-      "posterShape": "poster",
-      "description": "✨ AI Pick: Napięcie geopolityczne i mroczna gra wywiadów na wschodniej flance NATO.\n\n[W trakcie · 2 sez.]\n\nWiosna 2021 roku, wschodnia flanka NATO. Trwają rosyjskie manewry wojenne w punkcie zapalnym o znaczeniu strategicznym dla całego kontynentu. Na tym tle toczy się historia Ewy Oginiec, która po osobistej tragedii chce wycofać się z wywiadu",
-      "poster": "https://image.tmdb.org/t/p/w500/ol14KQU7Act5xlkWP1vTZWhudsz.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/oFSHiP5GEN66vQyQqsXxPmPCqcu.jpg",
-      "releaseInfo": "2025",
-      "imdbRating": "7.1",
-      "genres": [
-        "War & Politics",
-        "Akcja i Przygoda",
-        "Tajemnica"
-      ]
-    },
-    {
-      "id": "tt28212201",
-      "type": "series",
-      "name": "Zatoka szpiegów",
-      "posterShape": "poster",
-      "description": "✨ AI Pick: Wciągający dramat szpiegowski w surowych realiach II wojny światowej.\n\n[W trakcie · 2 sez.]\n\nFranz Neumann jest młodym oficerem Abwehry, który odkrywa swoje polskie pochodzenie i decyduje się zostać alianckim szpiegiem. Jego zadaniem jest zdobywanie informacji o działaniach Kriegsmarine podczas bitwy o Atlantyk. Wykorzystując swój",
-      "poster": "https://image.tmdb.org/t/p/w500/tEadu5CEKQQ73BhlA5zH6vBEH7F.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/5AEfKs5GmJProBjtYhlIuDk28ST.jpg",
-      "releaseInfo": "2023",
-      "imdbRating": "7.0",
-      "genres": [
-        "War & Politics",
-        "Dramat",
-        "Akcja i Przygoda"
-      ]
-    },
-    {
       "id": "tt32245002",
       "type": "series",
       "name": "Idź przodem, bracie",
@@ -61,6 +14,53 @@
         "Akcja i Przygoda",
         "Kryminał",
         "Dramat"
+      ]
+    },
+    {
+      "id": "tt35503291",
+      "type": "series",
+      "name": "Przesmyk",
+      "posterShape": "poster",
+      "description": "[W trakcie · 2 sez.]\n\nWiosna 2021 roku, wschodnia flanka NATO. Trwają rosyjskie manewry wojenne w punkcie zapalnym o znaczeniu strategicznym dla całego kontynentu. Na tym tle toczy się historia Ewy Oginiec, która po osobistej tragedii chce wycofać się z wywiadu",
+      "poster": "https://image.tmdb.org/t/p/w500/ol14KQU7Act5xlkWP1vTZWhudsz.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/oFSHiP5GEN66vQyQqsXxPmPCqcu.jpg",
+      "releaseInfo": "2025",
+      "imdbRating": "7.1",
+      "genres": [
+        "War & Politics",
+        "Akcja i Przygoda",
+        "Tajemnica"
+      ]
+    },
+    {
+      "id": "tt32974132",
+      "type": "series",
+      "name": "Prosta sprawa",
+      "posterShape": "poster",
+      "description": "[W trakcie · 1 sez.]\n\nGłównym protagonistą jest bezimienny mściciel z trudną przeszłością. Zależy mu na spłacie długu człowiekowi, który wiele lat temu, całkowicie bezinteresownie, pożyczył mu pieniądze, a obecnie jest zamieszany w konflikt z lokalną mafią. Od t",
+      "poster": "https://image.tmdb.org/t/p/w500/luJeTMsSnPVuKQjF3J9RX5UhGR5.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/jVsodOgdBWfu5KyBfXonX6t1tJt.jpg",
+      "releaseInfo": "2024",
+      "imdbRating": "7.3",
+      "genres": [
+        "Akcja i Przygoda",
+        "Kryminał"
+      ]
+    },
+    {
+      "id": "tt28212201",
+      "type": "series",
+      "name": "Zatoka szpiegów",
+      "posterShape": "poster",
+      "description": "[W trakcie · 2 sez.]\n\nFranz Neumann jest młodym oficerem Abwehry, który odkrywa swoje polskie pochodzenie i decyduje się zostać alianckim szpiegiem. Jego zadaniem jest zdobywanie informacji o działaniach Kriegsmarine podczas bitwy o Atlantyk. Wykorzystując swój",
+      "poster": "https://image.tmdb.org/t/p/w500/tEadu5CEKQQ73BhlA5zH6vBEH7F.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/5AEfKs5GmJProBjtYhlIuDk28ST.jpg",
+      "releaseInfo": "2023",
+      "imdbRating": "7.0",
+      "genres": [
+        "War & Politics",
+        "Dramat",
+        "Akcja i Przygoda"
       ]
     },
     {

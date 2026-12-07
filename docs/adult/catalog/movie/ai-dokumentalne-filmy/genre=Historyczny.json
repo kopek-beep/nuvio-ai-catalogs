@@ -1,43 +1,11 @@
 {
   "metas": [
     {
-      "id": "tt35919514",
-      "type": "movie",
-      "name": "Fukushima: atomowy koszmar",
-      "posterShape": "poster",
-      "description": "✨ AI Pick: Dramatyczna rekonstrukcja katastrofy nuklearnej w obliczu śmiertelnego zagrożenia.\n\nGdy Japonię nawiedza trzęsienie ziemi, uruchamiające tsunami, elektrowni jądrowej w Fukushimie grozi katastrofa, która może doprowadzić do zagłady kraju.",
-      "poster": "https://image.tmdb.org/t/p/w500/fK4OXGivIohVWvlPAEsv8oOU8NQ.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/olz73f1yVWu5JlLDi8lI98Yekvl.jpg",
-      "releaseInfo": "2026",
-      "imdbRating": "7.0",
-      "genres": [
-        "Dokumentalny",
-        "Dramat",
-        "Historyczny"
-      ]
-    },
-    {
-      "id": "tt34383611",
-      "type": "movie",
-      "name": "Fiume o morte!",
-      "posterShape": "poster",
-      "description": "✨ AI Pick: Dramatyczna rekonstrukcja i historyczne spojrzenie na radykalne ruchy przeszłości.\n\nThrough dramatic reconstruction and documentary asides, the spirit of Italian poet, playwright, journalist, aristocrat and army officer Gabriele D’Annunzio is captured, presenting the nascent fascism in his attempts to forge a new state in",
-      "poster": "https://image.tmdb.org/t/p/w500/vzg6c0i8ewh6lV1SRqFpNlQN9OS.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/mrzu45wossOMSMPQ1YbwUpHirb0.jpg",
-      "releaseInfo": "2025",
-      "imdbRating": "8.0",
-      "genres": [
-        "Dokumentalny",
-        "Komedia",
-        "Historyczny"
-      ]
-    },
-    {
       "id": "tt39320452",
       "type": "movie",
       "name": "Cud na lodowisku: USA vs. ZSRR na igrzyskach w 1980 roku",
       "posterShape": "poster",
-      "description": "✨ AI Pick: Historyczny dokument o legendarnym starciu sportowym na tle zimnowojennym.\n\nTo historia \"Cudu na lodzie\", kiedy amerykańska drużyna hokejowa pokonała w 1980 roku ZSRR w półfinale olimpijskim w szczytowym okresie zimnej wojny, zdobywając złoty medal. Te kultowe wydarzenia zostały pokazane za pomocą nigdy wcześniej n",
+      "description": "✨ AI Pick: Historyczny dokument sportowy o legendarnym starciu potęg politycznych na lodowisku w 1980 roku.\n\nTo historia \"Cudu na lodzie\", kiedy amerykańska drużyna hokejowa pokonała w 1980 roku ZSRR w półfinale olimpijskim w szczytowym okresie zimnej wojny, zdobywając złoty medal. Te kultowe wydarzenia zostały pokazane za pomocą nigdy wcześniej n",
       "poster": "https://image.tmdb.org/t/p/w500/zmMlJPZremA7iSqzg3SgZTXR28Z.jpg",
       "background": "https://image.tmdb.org/t/p/w1280/1VSS8owtFBcpeH2b9vWRLsH7IBv.jpg",
       "releaseInfo": "2026",
@@ -52,13 +20,45 @@
       "type": "movie",
       "name": "Sportowe opowieści z Wielkiej Brytanii: Cud Liverpoolu w Stambule",
       "posterShape": "poster",
-      "description": "✨ AI Pick: Niezwykła historia legendarnego zwrotu akcji w dramatycznym finale Ligi Mistrzów.\n\nW finale Ligi Mistrzów 2005 Liverpool przegrywał do przerwy 0:3. To, co zdarzyło się potem, przeszło do historii piłki nożnej, jak wspominają w tym dokumencie zawodnicy.",
+      "description": "W finale Ligi Mistrzów 2005 Liverpool przegrywał do przerwy 0:3. To, co zdarzyło się potem, przeszło do historii piłki nożnej, jak wspominają w tym dokumencie zawodnicy.",
       "poster": "https://image.tmdb.org/t/p/w500/sXsB1CVtX4LGn3TWrf2V1KILLpJ.jpg",
       "background": "https://image.tmdb.org/t/p/w1280/83fohWMjp8t62bOQTrUoUhiMKvC.jpg",
       "releaseInfo": "2026",
       "imdbRating": "7.3",
       "genres": [
         "Dokumentalny",
+        "Historyczny"
+      ]
+    },
+    {
+      "id": "tt34383611",
+      "type": "movie",
+      "name": "Fiume o morte!",
+      "posterShape": "poster",
+      "description": "Through dramatic reconstruction and documentary asides, the spirit of Italian poet, playwright, journalist, aristocrat and army officer Gabriele D’Annunzio is captured, presenting the nascent fascism in his attempts to forge a new state in",
+      "poster": "https://image.tmdb.org/t/p/w500/vzg6c0i8ewh6lV1SRqFpNlQN9OS.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/mrzu45wossOMSMPQ1YbwUpHirb0.jpg",
+      "releaseInfo": "2025",
+      "imdbRating": "8.0",
+      "genres": [
+        "Dokumentalny",
+        "Komedia",
+        "Historyczny"
+      ]
+    },
+    {
+      "id": "tt35919514",
+      "type": "movie",
+      "name": "Fukushima: atomowy koszmar",
+      "posterShape": "poster",
+      "description": "Gdy Japonię nawiedza trzęsienie ziemi, uruchamiające tsunami, elektrowni jądrowej w Fukushimie grozi katastrofa, która może doprowadzić do zagłady kraju.",
+      "poster": "https://image.tmdb.org/t/p/w500/fK4OXGivIohVWvlPAEsv8oOU8NQ.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/olz73f1yVWu5JlLDi8lI98Yekvl.jpg",
+      "releaseInfo": "2026",
+      "imdbRating": "7.0",
+      "genres": [
+        "Dokumentalny",
+        "Dramat",
         "Historyczny"
       ]
     },

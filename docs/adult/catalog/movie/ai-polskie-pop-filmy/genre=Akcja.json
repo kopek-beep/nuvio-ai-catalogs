@@ -5,7 +5,7 @@
       "type": "movie",
       "name": "Jak zostałem gangsterem. Historia prawdziwa",
       "posterShape": "poster",
-      "description": "✨ AI Pick: Autentyczna, brutalna opowieść o świecie polskiej przestępczości z mocnym rysem.\n\nAkcja filmu zaczyna się w latach 70. – już wtedy młody Bohater wie, że adrenalina smakuje bardziej niż mleko w proszku. Z czasem odkrywa też pragnienie pieniędzy, władzy i bycia ponad prawem. Rozpoczyna się transformacja, a jego gangsterski",
+      "description": "Akcja filmu zaczyna się w latach 70. – już wtedy młody Bohater wie, że adrenalina smakuje bardziej niż mleko w proszku. Z czasem odkrywa też pragnienie pieniędzy, władzy i bycia ponad prawem. Rozpoczyna się transformacja, a jego gangsterski",
       "poster": "https://image.tmdb.org/t/p/w500/kXfR0pprbVDKejYvppgO1U7XN4C.jpg",
       "background": "https://image.tmdb.org/t/p/w1280/pHvHLrbvMogNMH1l7Uon3VzE3px.jpg",
       "releaseInfo": "2019",
@@ -20,7 +20,7 @@
       "type": "movie",
       "name": "Deja vu",
       "posterShape": "poster",
-      "description": "✨ AI Pick: Kultowa, inteligentna polska komedia kryminalna z historycznym tłem.\n\nOdessa. Rok 1925. Do portu wpływa statek z Ameryki. Na pokładzie jest wynajęty przez chicagowską mafię Johnny Pollack. Ma zabić Micka Nitscha, gangstera-zdrajcę, który uciekł do ZSRR.",
+      "description": "Odessa. Rok 1925. Do portu wpływa statek z Ameryki. Na pokładzie jest wynajęty przez chicagowską mafię Johnny Pollack. Ma zabić Micka Nitscha, gangstera-zdrajcę, który uciekł do ZSRR.",
       "poster": "https://image.tmdb.org/t/p/w500/wZ8UYRvIeVjC9GjxBMERWvzpt4a.jpg",
       "background": "https://image.tmdb.org/t/p/w1280/rSK9U2acisLsqMpiabzZspcH93D.jpg",
       "releaseInfo": "1990",
@@ -63,6 +63,22 @@
       ]
     },
     {
+      "id": "tt36265413",
+      "type": "movie",
+      "name": "Druga Furioza",
+      "posterShape": "poster",
+      "description": "Po zabójstwie szefa Furiozy, Golden chwyta za stery brutalnego i budzącego postrach gangu chuliganów, zamierzając rozwinąć skrzydła poza granicami kraju.",
+      "poster": "https://image.tmdb.org/t/p/w500/yOLnV1lM3NuMsgYwIhz454fQRgt.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/2yo2k8CmgZxfBQYAZ8TnHIYzEme.jpg",
+      "releaseInfo": "2025",
+      "imdbRating": "6.2",
+      "genres": [
+        "Akcja",
+        "Kryminał",
+        "Thriller"
+      ]
+    },
+    {
       "id": "tt10516196",
       "type": "movie",
       "name": "Najmro",
@@ -94,6 +110,21 @@
         "Wojenny",
         "Thriller",
         "Historyczny"
+      ]
+    },
+    {
+      "id": "tt28290233",
+      "type": "movie",
+      "name": "Operacja: Soulcatcher",
+      "posterShape": "poster",
+      "description": "Najemnik zatrudniony, żeby przechwycić broń zmieniającą ludzi w brutalnych morderców, zaczyna się mścić, gdy ofiarą urządzenia pada jego brat.",
+      "poster": "https://image.tmdb.org/t/p/w500/bwhw9CYte83GwA9sYOvcYs7oDXr.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/oPYJ1artbj7x8zgpJJkQMp0mNTW.jpg",
+      "releaseInfo": "2023",
+      "imdbRating": "3.7",
+      "genres": [
+        "Akcja",
+        "Thriller"
       ]
     },
     {

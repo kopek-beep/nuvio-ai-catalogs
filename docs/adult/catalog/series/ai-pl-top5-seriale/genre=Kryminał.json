@@ -1,71 +1,11 @@
 {
   "metas": [
     {
-      "id": "tt12941258",
-      "type": "series",
-      "name": "Erynie",
-      "posterShape": "poster",
-      "description": "✨ AI Pick: Wybitny, mroczny kryminał historyczny na motywach kultowej prozy Marka Krajewskiego.\n\n[Zakończony · 1 sez.]\n\nPasjonujący serial na podstawie kultowych kryminałów Marka Krajewskiego: „Erynie”, „Liczby Charona”, „Rzeki Hadesu”, „W otchłani mroku”. Marcin Dorociński wciela się w komisarza Edwarda Popielskiego (znanego również jako Łysy), prześladowcę",
-      "poster": "https://image.tmdb.org/t/p/w500/itDfBShHgUg8jPaJFivczFSK4Xw.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/bBhJaZq7m4p6yd1Wet1RENHLby3.jpg",
-      "releaseInfo": "2022",
-      "imdbRating": "6.9",
-      "genres": [
-        "Dramat",
-        "Kryminał"
-      ]
-    },
-    {
-      "id": "tt32360916",
-      "type": "series",
-      "name": "Breslau",
-      "posterShape": "poster",
-      "description": "✨ AI Pick: Surowy dramat historyczny osadzony w przedwojennym Breslau pełnym politycznych napięć.\n\n[W trakcie · 2 sez.]\n\nAkcja rozgrywa się w Breslau (dzisiejszy Wrocław) w 1936r., na kilka miesięcy przed XI Igrzyskami Olimpijskimi, których gospodarzem ma być Berlin. Oczy całego świata zwrócone są na stolicę III Rzeszy. Tymczasem w Breslau dochodzi do brutaln",
-      "poster": "https://image.tmdb.org/t/p/w500/jgxHq6RnjxQzaOc2ChdCTVEtgCt.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/qLaT21ydPfLaogaOMOF7Y1P9zhY.jpg",
-      "releaseInfo": "2025",
-      "imdbRating": "6.8",
-      "genres": [
-        "Dramat",
-        "Kryminał"
-      ]
-    },
-    {
-      "id": "tt32974132",
-      "type": "series",
-      "name": "Prosta sprawa",
-      "posterShape": "poster",
-      "description": "✨ AI Pick: Bezwzględne kino akcji z twardym bohaterem szukającym sprawiedliwości.\n\n[W trakcie · 1 sez.]\n\nGłównym protagonistą jest bezimienny mściciel z trudną przeszłością. Zależy mu na spłacie długu człowiekowi, który wiele lat temu, całkowicie bezinteresownie, pożyczył mu pieniądze, a obecnie jest zamieszany w konflikt z lokalną mafią. Od t",
-      "poster": "https://image.tmdb.org/t/p/w500/luJeTMsSnPVuKQjF3J9RX5UhGR5.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/jVsodOgdBWfu5KyBfXonX6t1tJt.jpg",
-      "releaseInfo": "2024",
-      "imdbRating": "7.3",
-      "genres": [
-        "Akcja i Przygoda",
-        "Kryminał"
-      ]
-    },
-    {
-      "id": "tt27562193",
-      "type": "series",
-      "name": "Pati",
-      "posterShape": "poster",
-      "description": "✨ AI Pick: Bezwzględny naturalizm i twarde realia polskiego systemu penitencjarnego.\n\n[W trakcie · 2 sez.]\n\nPati odsiedziała już pięć z ośmiu lat wyroku. Niedługo miłośnicy \"Skazanej\" dowiedzą się, jak doszło do tego, że ich ulubiona osadzona trafiła do więzienia.",
-      "poster": "https://image.tmdb.org/t/p/w500/2ezhWEATDjRgVrGw6of0ErGQbWP.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/AhZMD0975BxYdRxD20GB4be1SFv.jpg",
-      "releaseInfo": "2023",
-      "imdbRating": "7.2",
-      "genres": [
-        "Kryminał",
-        "Dramat"
-      ]
-    },
-    {
       "id": "tt11558684",
       "type": "series",
       "name": "Odwilż",
       "posterShape": "poster",
-      "description": "✨ AI Pick: Gęsty, skandynawski w nastroju polski kryminał z świetną kreacją głównej bohaterki.\n\n[W trakcie · 3 sez.]\n\nW lodowatej wodzie na brzegu Odry znalezione zostaje ciało młodej kobiety. Dochodzenie w tej sprawie prowadzi Zawieja, trzydziestokilkuletnia policjantka, która nie daje łatwo za wygraną.",
+      "description": "[W trakcie · 3 sez.]\n\nW lodowatej wodzie na brzegu Odry znalezione zostaje ciało młodej kobiety. Dochodzenie w tej sprawie prowadzi Zawieja, trzydziestokilkuletnia policjantka, która nie daje łatwo za wygraną.",
       "poster": "https://image.tmdb.org/t/p/w500/pcn5GCYsR7x7nlin1VIVgJ2uFjQ.jpg",
       "background": "https://image.tmdb.org/t/p/w1280/6Gmqi22GyK9HuYjHVnvOKAFgLd0.jpg",
       "releaseInfo": "2022",
@@ -77,18 +17,17 @@
       ]
     },
     {
-      "id": "tt21849028",
+      "id": "tt18286666",
       "type": "series",
-      "name": "Morderczynie",
+      "name": "Furioza",
       "posterShape": "poster",
-      "description": "✨ AI Pick: Mroczna opowieść o relacjach rodzinnych skażonych zbrodnią i tajemnicą.\n\n[Miniserial · 6 odc.]\n\nKarolina to młoda i ambitna policjantka, która usiłuje odnaleźć zaginionego ojca. Podczas pozornie błahej interwencji Karolina trafia na ofiarę morderstwa. Wkrótce sprawa zaginięcia ojca przybiera nieoczekiwany obrót.",
-      "poster": "https://image.tmdb.org/t/p/w500/pDL16HnZ0ALFDTDPK9yAWCDPd3d.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/dP3hRhd9cDqyJ5DqKwfeROu7kZU.jpg",
-      "releaseInfo": "2023",
-      "imdbRating": "6.7",
+      "description": "[Miniserial · 4 odc.]\n\nSerialowa i rozszerzona wersja kinowego przeboju. \"Furioza\" to bezkompromisowa historia policjantki, która spróbuje rozbić układ, w którym się wychowała. To opowieść o miłości niemożliwej, o ludziach, którzy muszą stanąć po \"dwóch stronach",
+      "poster": "https://image.tmdb.org/t/p/w500/lbo7ByasqbnaaLCOztqdEOoaMLC.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/1DXgbA0xBZWxQpOQKuHfjDHfCXl.jpg",
+      "releaseInfo": "2022",
+      "imdbRating": "6.5",
       "genres": [
-        "Kryminał",
-        "Dramat"
+        "Kryminał"
       ]
     },
     {
@@ -96,7 +35,7 @@
       "type": "series",
       "name": "Porządny człowiek",
       "posterShape": "poster",
-      "description": "✨ AI Pick: Psychologiczny dylemat moralny szanowanego lekarza w obliczu tragedii.\n\n[Miniserial · 6 odc.]\n\nPaweł to porządny człowiek. Oddany mąż, ojciec i wysokiej klasy kardiochirurg. Jedna pochopna decyzja zmienia jego idealne życie na zawsze.",
+      "description": "[Miniserial · 6 odc.]\n\nPaweł to porządny człowiek. Oddany mąż, ojciec i wysokiej klasy kardiochirurg. Jedna pochopna decyzja zmienia jego idealne życie na zawsze.",
       "poster": "https://image.tmdb.org/t/p/w500/1jnq2ltYkBVLJqMsoZ3Q7urouwI.jpg",
       "background": "https://image.tmdb.org/t/p/w1280/4yUqOxRK8cPABHB6BAxuAyfNWwi.jpg",
       "releaseInfo": "2025",
@@ -108,94 +47,34 @@
       ]
     },
     {
-      "id": "tt34483519",
+      "id": "tt19723558",
       "type": "series",
-      "name": "Łowcy skór",
+      "name": "Forst",
       "posterShape": "poster",
-      "description": "✨ AI Pick: Przerażający dokumentalny obraz korupcji i zbrodni w polskiej służbie zdrowia.\n\n[Miniserial · 4 odc.]\n\nChociaż trudno w to uwierzyć, ta historia wydarzyła się naprawdę. W wyniku dziennikarskiego śledztwa ujawniono proceder, którego na początku dwudziestego wieku dopuszczali się pracownicy łódzkiego pogotowia. Czteroodcinkowy serial dokumenta",
-      "poster": "https://image.tmdb.org/t/p/w500/xYDZcjYF5vEA5QONnOjDtkcNNg5.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/nyqsepvLu1BNAYE1ejU7T7pRdCv.jpg",
+      "description": "[Miniserial · 6 odc.]\n\nKiedy Tatry stają się areną brutalnych morderstw, komisarz Forst wkracza do akcji. Działając wbrew procedurom, z pomocą dziennikarki Olgi Szrebskiej, odkrywa spisek sięgający korzeniami II Wojny Światowej.",
+      "poster": "https://image.tmdb.org/t/p/w500/xOYU8U5WobOvjexS9S2HO6cGT6O.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/bvggkV5OlLywY427fPkNpge63tU.jpg",
       "releaseInfo": "2024",
-      "imdbRating": "7.5",
+      "imdbRating": "5.6",
       "genres": [
-        "Dokumentalny",
         "Kryminał",
-        "Dramat"
+        "Dramat",
+        "Tajemnica"
       ]
     },
     {
-      "id": "tt18286666",
+      "id": "tt19723774",
       "type": "series",
-      "name": "Furioza",
+      "name": "Gang Zielonej Rękawiczki",
       "posterShape": "poster",
-      "description": "✨ AI Pick: Surowy, bezkompromisowy świat polskiej mafii i kibicowskiego podziemia.\n\n[Miniserial · 4 odc.]\n\nSerialowa i rozszerzona wersja kinowego przeboju. \"Furioza\" to bezkompromisowa historia policjantki, która spróbuje rozbić układ, w którym się wychowała. To opowieść o miłości niemożliwej, o ludziach, którzy muszą stanąć po \"dwóch stronach",
-      "poster": "https://image.tmdb.org/t/p/w500/lbo7ByasqbnaaLCOztqdEOoaMLC.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/1DXgbA0xBZWxQpOQKuHfjDHfCXl.jpg",
+      "description": "[Zakończony · 2 sez.]\n\nPo nieudanym skoku trzy niemłode włamywaczki ukrywają się przed policją w domu opieki, gdzie wpadają na trop ponurej tajemnicy.",
+      "poster": "https://image.tmdb.org/t/p/w500/dESlvJycd75oLRf8hXXrAUd3y3U.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/o5pRYanQse63H2HDvxsE6eSQNP.jpg",
       "releaseInfo": "2022",
       "imdbRating": "6.5",
       "genres": [
-        "Kryminał"
-      ]
-    },
-    {
-      "id": "tt23752334",
-      "type": "series",
-      "name": "Krucjata",
-      "posterShape": "poster",
-      "description": "✨ AI Pick: Wieloaspektowe, brutalne śledztwo policyjne w skomplikowanej warszawskiej rzeczywistości.\n\n[W trakcie · 2 sez.]\n\nZespół warszawskich policjantów prowadzi śledztwo w sprawie serii głośnych morderstw powiązanych z podejrzaną organizacją mającą rozległe wpływy.",
-      "poster": "https://image.tmdb.org/t/p/w500/iugCgpKbNFEMkSTlgdMF1zvPNTd.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/bWh6fCjHQ6pbL3M35hoyqBgkGP6.jpg",
-      "releaseInfo": "2022",
-      "imdbRating": "6.8",
-      "genres": [
         "Kryminał",
-        "Dramat"
-      ]
-    },
-    {
-      "id": "tt19842696",
-      "type": "series",
-      "name": "Matka",
-      "posterShape": "poster",
-      "description": "[Miniserial · 8 odc.]\n\nGdy Agnieszka, dziennikarka śledcza, bada sprawę morderstwa powiązanego ze śmiercią jej syna, odkrywa szokujące fakty na temat sprawców, którzy są bliżej, niż sądziła.",
-      "poster": "https://image.tmdb.org/t/p/w500/s3f5T3jAk9JJ69AQG3eQUtwNyy3.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/ervkkBqI7DIqjSphdEmgo48JJbZ.jpg",
-      "releaseInfo": "2022",
-      "imdbRating": "6.4",
-      "genres": [
-        "Dramat",
-        "Kryminał",
-        "Tajemnica"
-      ]
-    },
-    {
-      "id": "tt23991128",
-      "type": "series",
-      "name": "Lipowo. Zmowa milczenia",
-      "posterShape": "poster",
-      "description": "[W trakcie · 1 sez.]\n\nW małym miasteczku mieszkańcy do perfekcji opanowali grę pozorów, a historię miejscowości od lat piszą sekrety oraz połączenie dwóch religijnych światów: pogańskiego i chrześcijańskiego. Co się stanie, kiedy nagle trafi do niej osoba z zewn",
-      "poster": "https://image.tmdb.org/t/p/w500/kIPB1NKDcd0G5Kt7pRpWX2z8atw.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/u4JfIBaEum0Jzq4ZgE4wEcVTj6K.jpg",
-      "releaseInfo": "2023",
-      "imdbRating": "5.4",
-      "genres": [
-        "Kryminał"
-      ]
-    },
-    {
-      "id": "tt40444881",
-      "type": "series",
-      "name": "Piekło kobiet",
-      "posterShape": "poster",
-      "description": "[Miniserial · 6 odc.]\n\nW Warszawie lat 30., mroczne sekrety wyższych sfer splatają się z historią śledztwa prowadzonego przez młodą dziennikarkę. Produkcja ukazuje dramat kobiet zmagających się z systemem, który próbuje uciszać ich głos.",
-      "poster": "https://image.tmdb.org/t/p/w500/ni4PIYl6P6kjQpFOzZp3fbfZf6S.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/pErnzuGAqpSTMOaU9fxB4Is981z.jpg",
-      "releaseInfo": "2026",
-      "imdbRating": "5.8",
-      "genres": [
-        "Dramat",
-        "Kryminał",
-        "Tajemnica"
+        "Komedia"
       ]
     },
     {
@@ -210,38 +89,6 @@
       "imdbRating": "7.0",
       "genres": [
         "Akcja i Przygoda",
-        "Kryminał",
-        "Dramat"
-      ]
-    },
-    {
-      "id": "tt37986748",
-      "type": "series",
-      "name": "Scheda",
-      "posterShape": "poster",
-      "description": "[W trakcie · 1 sez.]\n\nKiedy Jan Mróz - szanowany członek lokalnej społeczności i emerytowany żołnierz Marynarki Wojennej - umiera, spokojne życie jego rodziny i innych mieszkańców małego nadmorskiego miasteczka rozpada się niczym domek z kart. Na jaw wychodzą da",
-      "poster": "https://image.tmdb.org/t/p/w500/sYxMFo5szMXUU6gp11qPrFLamhq.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/r1cbjlVcADjxkgSxSFEPlBXLytn.jpg",
-      "releaseInfo": "2025",
-      "imdbRating": "6.2",
-      "genres": [
-        "Tajemnica",
-        "Dramat",
-        "Kryminał"
-      ]
-    },
-    {
-      "id": "tt15019128",
-      "type": "series",
-      "name": "Zachowaj spokój",
-      "posterShape": "poster",
-      "description": "[Miniserial · 6 odc.]\n\nMłody chłopak znika wkrótce po śmierci kolegi. Życie zamożnych mieszkańców warszawskiego osiedla komplikuje się, a na jaw wychodzą tajemnice i kłamstwa.",
-      "poster": "https://image.tmdb.org/t/p/w500/2sxLigs1dkJ0JdRwljbj7TFSogI.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/BCHYMPdi9K0Nmt8TtNsu5V9yEd.jpg",
-      "releaseInfo": "2022",
-      "imdbRating": "6.2",
-      "genres": [
-        "Tajemnica",
         "Kryminał",
         "Dramat"
       ]
@@ -263,61 +110,153 @@
       ]
     },
     {
-      "id": "tt19723558",
+      "id": "tt19842696",
       "type": "series",
-      "name": "Forst",
+      "name": "Matka",
       "posterShape": "poster",
-      "description": "[Miniserial · 6 odc.]\n\nKiedy Tatry stają się areną brutalnych morderstw, komisarz Forst wkracza do akcji. Działając wbrew procedurom, z pomocą dziennikarki Olgi Szrebskiej, odkrywa spisek sięgający korzeniami II Wojny Światowej.",
-      "poster": "https://image.tmdb.org/t/p/w500/xOYU8U5WobOvjexS9S2HO6cGT6O.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/bvggkV5OlLywY427fPkNpge63tU.jpg",
-      "releaseInfo": "2024",
-      "imdbRating": "5.6",
+      "description": "[Miniserial · 8 odc.]\n\nGdy Agnieszka, dziennikarka śledcza, bada sprawę morderstwa powiązanego ze śmiercią jej syna, odkrywa szokujące fakty na temat sprawców, którzy są bliżej, niż sądziła.",
+      "poster": "https://image.tmdb.org/t/p/w500/s3f5T3jAk9JJ69AQG3eQUtwNyy3.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/ervkkBqI7DIqjSphdEmgo48JJbZ.jpg",
+      "releaseInfo": "2022",
+      "imdbRating": "6.4",
       "genres": [
-        "Kryminał",
         "Dramat",
+        "Kryminał",
         "Tajemnica"
       ]
     },
     {
-      "id": "tt38582503",
+      "id": "tt23752334",
       "type": "series",
-      "name": "Drelich",
+      "name": "Krucjata",
       "posterShape": "poster",
-      "description": "[W trakcie · 1 sez.]\n\nMarek Drelich wiedzie pozornie spokojne życie – mimo przeszłości kryminalnej, stara się być dobrym ojcem i utrzymać przyjazne relacje z byłą żoną. Jednak gdy zostaje niesłusznie oskarżony o romans z żoną gdańskiego gangstera Wójcika, rozpoc",
-      "poster": "https://image.tmdb.org/t/p/w500/jqLlCD80OMnrzM0j4eWSG6Q2DKp.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/uwLAo2VQBunURs9yV9CQM1OdTUj.jpg",
-      "releaseInfo": "2025",
-      "imdbRating": "6.4",
+      "description": "[W trakcie · 2 sez.]\n\nZespół warszawskich policjantów prowadzi śledztwo w sprawie serii głośnych morderstw powiązanych z podejrzaną organizacją mającą rozległe wpływy.",
+      "poster": "https://image.tmdb.org/t/p/w500/iugCgpKbNFEMkSTlgdMF1zvPNTd.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/bWh6fCjHQ6pbL3M35hoyqBgkGP6.jpg",
+      "releaseInfo": "2022",
+      "imdbRating": "6.8",
       "genres": [
         "Kryminał",
-        "Akcja i Przygoda",
         "Dramat"
       ]
     },
     {
-      "id": "tt14721670",
+      "id": "tt15019128",
       "type": "series",
-      "name": "Behawiorysta",
+      "name": "Zachowaj spokój",
       "posterShape": "poster",
-      "description": "[Miniserial · 8 odc.]\n\nGerard Edling to stateczny wykładowca, ekspert w dziedzinie kinezyki - nauki zajmującej się badaniem mowy ciała oraz były prokurator z ogromnym doświadczeniem, Horst Zeiger – nieśmiały, młody mężczyzna, outsider, maniak komputerowy i… total",
-      "poster": "https://image.tmdb.org/t/p/w500/rsCGVWASyxOFIAErOB5zCaLk8SS.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/7JgHPseENUEDIezGsNs0xIty2TV.jpg",
+      "description": "[Miniserial · 6 odc.]\n\nMłody chłopak znika wkrótce po śmierci kolegi. Życie zamożnych mieszkańców warszawskiego osiedla komplikuje się, a na jaw wychodzą tajemnice i kłamstwa.",
+      "poster": "https://image.tmdb.org/t/p/w500/2sxLigs1dkJ0JdRwljbj7TFSogI.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/BCHYMPdi9K0Nmt8TtNsu5V9yEd.jpg",
       "releaseInfo": "2022",
-      "imdbRating": "6.3",
+      "imdbRating": "6.2",
+      "genres": [
+        "Tajemnica",
+        "Kryminał",
+        "Dramat"
+      ]
+    },
+    {
+      "id": "tt32974132",
+      "type": "series",
+      "name": "Prosta sprawa",
+      "posterShape": "poster",
+      "description": "[W trakcie · 1 sez.]\n\nGłównym protagonistą jest bezimienny mściciel z trudną przeszłością. Zależy mu na spłacie długu człowiekowi, który wiele lat temu, całkowicie bezinteresownie, pożyczył mu pieniądze, a obecnie jest zamieszany w konflikt z lokalną mafią. Od t",
+      "poster": "https://image.tmdb.org/t/p/w500/luJeTMsSnPVuKQjF3J9RX5UhGR5.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/jVsodOgdBWfu5KyBfXonX6t1tJt.jpg",
+      "releaseInfo": "2024",
+      "imdbRating": "7.3",
+      "genres": [
+        "Akcja i Przygoda",
+        "Kryminał"
+      ]
+    },
+    {
+      "id": "tt23991128",
+      "type": "series",
+      "name": "Lipowo. Zmowa milczenia",
+      "posterShape": "poster",
+      "description": "[W trakcie · 1 sez.]\n\nW małym miasteczku mieszkańcy do perfekcji opanowali grę pozorów, a historię miejscowości od lat piszą sekrety oraz połączenie dwóch religijnych światów: pogańskiego i chrześcijańskiego. Co się stanie, kiedy nagle trafi do niej osoba z zewn",
+      "poster": "https://image.tmdb.org/t/p/w500/kIPB1NKDcd0G5Kt7pRpWX2z8atw.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/u4JfIBaEum0Jzq4ZgE4wEcVTj6K.jpg",
+      "releaseInfo": "2023",
+      "imdbRating": "5.4",
       "genres": [
         "Kryminał"
       ]
     },
     {
-      "id": "tt35256070",
+      "id": "tt26732848",
       "type": "series",
-      "name": "Kibic",
+      "name": "#BringBackAlice",
       "posterShape": "poster",
-      "description": "[Miniserial · 5 odc.]\n\nSiedemnastoletni Kuba nie potrafi się powstrzymać od pójścia tą samą drogą co jego ojciec-pseudokibic, który wyszedł z więzienia. W końcu wszyscy kibice to jedna rodzina.",
-      "poster": "https://image.tmdb.org/t/p/w500/qVjcFke33khnnewk50c5ZCqUvGG.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/fA9VmVg5N5RYbhdsC4n2SgiVdec.jpg",
+      "description": "[Miniserial · 6 odc.]\n\nZaginiona w tajemniczych okolicznościach influencerka Alicja niespodziewania wraca po roku. Powrót 18-latki zmienia życie jej paczki przyjaciół. Na drodze Alicji pojawia się chłopak, który twierdzi, że tego samego dnia zaginęła też jego sio",
+      "poster": "https://image.tmdb.org/t/p/w500/nu6IXJDBhsLnatm5gRRdJXr85LR.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/sqnGbOY5zzvQl75bK80yWmAsOaQ.jpg",
+      "releaseInfo": "2023",
+      "imdbRating": "5.8",
+      "genres": [
+        "Tajemnica",
+        "Dramat",
+        "Kryminał"
+      ]
+    },
+    {
+      "id": "tt21849028",
+      "type": "series",
+      "name": "Morderczynie",
+      "posterShape": "poster",
+      "description": "[Miniserial · 6 odc.]\n\nKarolina to młoda i ambitna policjantka, która usiłuje odnaleźć zaginionego ojca. Podczas pozornie błahej interwencji Karolina trafia na ofiarę morderstwa. Wkrótce sprawa zaginięcia ojca przybiera nieoczekiwany obrót.",
+      "poster": "https://image.tmdb.org/t/p/w500/pDL16HnZ0ALFDTDPK9yAWCDPd3d.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/dP3hRhd9cDqyJ5DqKwfeROu7kZU.jpg",
+      "releaseInfo": "2023",
+      "imdbRating": "6.7",
+      "genres": [
+        "Kryminał",
+        "Dramat"
+      ]
+    },
+    {
+      "id": "tt34483519",
+      "type": "series",
+      "name": "Łowcy skór",
+      "posterShape": "poster",
+      "description": "[Miniserial · 4 odc.]\n\nChociaż trudno w to uwierzyć, ta historia wydarzyła się naprawdę. W wyniku dziennikarskiego śledztwa ujawniono proceder, którego na początku dwudziestego wieku dopuszczali się pracownicy łódzkiego pogotowia. Czteroodcinkowy serial dokumenta",
+      "poster": "https://image.tmdb.org/t/p/w500/xYDZcjYF5vEA5QONnOjDtkcNNg5.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/nyqsepvLu1BNAYE1ejU7T7pRdCv.jpg",
+      "releaseInfo": "2024",
+      "imdbRating": "7.5",
+      "genres": [
+        "Dokumentalny",
+        "Kryminał",
+        "Dramat"
+      ]
+    },
+    {
+      "id": "tt32360916",
+      "type": "series",
+      "name": "Breslau",
+      "posterShape": "poster",
+      "description": "[W trakcie · 2 sez.]\n\nAkcja rozgrywa się w Breslau (dzisiejszy Wrocław) w 1936r., na kilka miesięcy przed XI Igrzyskami Olimpijskimi, których gospodarzem ma być Berlin. Oczy całego świata zwrócone są na stolicę III Rzeszy. Tymczasem w Breslau dochodzi do brutaln",
+      "poster": "https://image.tmdb.org/t/p/w500/jgxHq6RnjxQzaOc2ChdCTVEtgCt.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/qLaT21ydPfLaogaOMOF7Y1P9zhY.jpg",
       "releaseInfo": "2025",
-      "imdbRating": "6.1",
+      "imdbRating": "6.8",
+      "genres": [
+        "Dramat",
+        "Kryminał"
+      ]
+    },
+    {
+      "id": "tt12941258",
+      "type": "series",
+      "name": "Erynie",
+      "posterShape": "poster",
+      "description": "[Zakończony · 1 sez.]\n\nPasjonujący serial na podstawie kultowych kryminałów Marka Krajewskiego: „Erynie”, „Liczby Charona”, „Rzeki Hadesu”, „W otchłani mroku”. Marcin Dorociński wciela się w komisarza Edwarda Popielskiego (znanego również jako Łysy), prześladowcę",
+      "poster": "https://image.tmdb.org/t/p/w500/itDfBShHgUg8jPaJFivczFSK4Xw.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/bBhJaZq7m4p6yd1Wet1RENHLby3.jpg",
+      "releaseInfo": "2022",
+      "imdbRating": "6.9",
       "genres": [
         "Dramat",
         "Kryminał"
@@ -355,37 +294,6 @@
       ]
     },
     {
-      "id": "tt19723774",
-      "type": "series",
-      "name": "Gang Zielonej Rękawiczki",
-      "posterShape": "poster",
-      "description": "[Zakończony · 2 sez.]\n\nPo nieudanym skoku trzy niemłode włamywaczki ukrywają się przed policją w domu opieki, gdzie wpadają na trop ponurej tajemnicy.",
-      "poster": "https://image.tmdb.org/t/p/w500/dESlvJycd75oLRf8hXXrAUd3y3U.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/o5pRYanQse63H2HDvxsE6eSQNP.jpg",
-      "releaseInfo": "2022",
-      "imdbRating": "6.5",
-      "genres": [
-        "Kryminał",
-        "Komedia"
-      ]
-    },
-    {
-      "id": "tt26732848",
-      "type": "series",
-      "name": "#BringBackAlice",
-      "posterShape": "poster",
-      "description": "[Miniserial · 6 odc.]\n\nZaginiona w tajemniczych okolicznościach influencerka Alicja niespodziewania wraca po roku. Powrót 18-latki zmienia życie jej paczki przyjaciół. Na drodze Alicji pojawia się chłopak, który twierdzi, że tego samego dnia zaginęła też jego sio",
-      "poster": "https://image.tmdb.org/t/p/w500/nu6IXJDBhsLnatm5gRRdJXr85LR.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/sqnGbOY5zzvQl75bK80yWmAsOaQ.jpg",
-      "releaseInfo": "2023",
-      "imdbRating": "5.8",
-      "genres": [
-        "Tajemnica",
-        "Dramat",
-        "Kryminał"
-      ]
-    },
-    {
       "id": "tt34054959",
       "type": "series",
       "name": "Lady Love",
@@ -398,6 +306,98 @@
       "genres": [
         "Dramat",
         "Kryminał"
+      ]
+    },
+    {
+      "id": "tt27562193",
+      "type": "series",
+      "name": "Pati",
+      "posterShape": "poster",
+      "description": "[W trakcie · 2 sez.]\n\nPati odsiedziała już pięć z ośmiu lat wyroku. Niedługo miłośnicy \"Skazanej\" dowiedzą się, jak doszło do tego, że ich ulubiona osadzona trafiła do więzienia.",
+      "poster": "https://image.tmdb.org/t/p/w500/2ezhWEATDjRgVrGw6of0ErGQbWP.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/AhZMD0975BxYdRxD20GB4be1SFv.jpg",
+      "releaseInfo": "2023",
+      "imdbRating": "7.2",
+      "genres": [
+        "Kryminał",
+        "Dramat"
+      ]
+    },
+    {
+      "id": "tt35256070",
+      "type": "series",
+      "name": "Kibic",
+      "posterShape": "poster",
+      "description": "[Miniserial · 5 odc.]\n\nSiedemnastoletni Kuba nie potrafi się powstrzymać od pójścia tą samą drogą co jego ojciec-pseudokibic, który wyszedł z więzienia. W końcu wszyscy kibice to jedna rodzina.",
+      "poster": "https://image.tmdb.org/t/p/w500/qVjcFke33khnnewk50c5ZCqUvGG.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/fA9VmVg5N5RYbhdsC4n2SgiVdec.jpg",
+      "releaseInfo": "2025",
+      "imdbRating": "6.1",
+      "genres": [
+        "Dramat",
+        "Kryminał"
+      ]
+    },
+    {
+      "id": "tt40444881",
+      "type": "series",
+      "name": "Piekło kobiet",
+      "posterShape": "poster",
+      "description": "[Miniserial · 6 odc.]\n\nW Warszawie lat 30., mroczne sekrety wyższych sfer splatają się z historią śledztwa prowadzonego przez młodą dziennikarkę. Produkcja ukazuje dramat kobiet zmagających się z systemem, który próbuje uciszać ich głos.",
+      "poster": "https://image.tmdb.org/t/p/w500/ni4PIYl6P6kjQpFOzZp3fbfZf6S.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/pErnzuGAqpSTMOaU9fxB4Is981z.jpg",
+      "releaseInfo": "2026",
+      "imdbRating": "5.8",
+      "genres": [
+        "Dramat",
+        "Kryminał",
+        "Tajemnica"
+      ]
+    },
+    {
+      "id": "tt37986748",
+      "type": "series",
+      "name": "Scheda",
+      "posterShape": "poster",
+      "description": "[W trakcie · 1 sez.]\n\nKiedy Jan Mróz - szanowany członek lokalnej społeczności i emerytowany żołnierz Marynarki Wojennej - umiera, spokojne życie jego rodziny i innych mieszkańców małego nadmorskiego miasteczka rozpada się niczym domek z kart. Na jaw wychodzą da",
+      "poster": "https://image.tmdb.org/t/p/w500/sYxMFo5szMXUU6gp11qPrFLamhq.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/r1cbjlVcADjxkgSxSFEPlBXLytn.jpg",
+      "releaseInfo": "2025",
+      "imdbRating": "6.2",
+      "genres": [
+        "Tajemnica",
+        "Dramat",
+        "Kryminał"
+      ]
+    },
+    {
+      "id": "tt14721670",
+      "type": "series",
+      "name": "Behawiorysta",
+      "posterShape": "poster",
+      "description": "[Miniserial · 8 odc.]\n\nGerard Edling to stateczny wykładowca, ekspert w dziedzinie kinezyki - nauki zajmującej się badaniem mowy ciała oraz były prokurator z ogromnym doświadczeniem, Horst Zeiger – nieśmiały, młody mężczyzna, outsider, maniak komputerowy i… total",
+      "poster": "https://image.tmdb.org/t/p/w500/rsCGVWASyxOFIAErOB5zCaLk8SS.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/7JgHPseENUEDIezGsNs0xIty2TV.jpg",
+      "releaseInfo": "2022",
+      "imdbRating": "6.3",
+      "genres": [
+        "Kryminał"
+      ]
+    },
+    {
+      "id": "tt38582503",
+      "type": "series",
+      "name": "Drelich",
+      "posterShape": "poster",
+      "description": "[W trakcie · 1 sez.]\n\nMarek Drelich wiedzie pozornie spokojne życie – mimo przeszłości kryminalnej, stara się być dobrym ojcem i utrzymać przyjazne relacje z byłą żoną. Jednak gdy zostaje niesłusznie oskarżony o romans z żoną gdańskiego gangstera Wójcika, rozpoc",
+      "poster": "https://image.tmdb.org/t/p/w500/jqLlCD80OMnrzM0j4eWSG6Q2DKp.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/uwLAo2VQBunURs9yV9CQM1OdTUj.jpg",
+      "releaseInfo": "2025",
+      "imdbRating": "6.4",
+      "genres": [
+        "Kryminał",
+        "Akcja i Przygoda",
+        "Dramat"
       ]
     },
     {

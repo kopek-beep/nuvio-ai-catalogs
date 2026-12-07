@@ -5,7 +5,7 @@
       "type": "movie",
       "name": "Pulp Fiction",
       "posterShape": "poster",
-      "description": "✨ AI Pick: Bezwzględne, surowe kino kryminalne o unikalnym klimacie i świetnych dialogach.\n\nPłatni mordercy, Jules i Vincent, dostają zlecenie, by odzyskać z rąk przypadkowych rabusiów tajemniczą walizkę bossa mafii. Nie dość tego, Vincent dostaje kolejną robotę - na czas nieobecności gangstera w mieście ma zaopiekować się jego po",
+      "description": "✨ AI Pick: Bezwzględna klasyka kina kryminalnego o gęstej atmosferze i moralnej zgniliźnie.\n\nPłatni mordercy, Jules i Vincent, dostają zlecenie, by odzyskać z rąk przypadkowych rabusiów tajemniczą walizkę bossa mafii. Nie dość tego, Vincent dostaje kolejną robotę - na czas nieobecności gangstera w mieście ma zaopiekować się jego po",
       "poster": "https://image.tmdb.org/t/p/w500/5Whi9po8MTPyUTxAioXfyXGHNQE.jpg",
       "background": "https://image.tmdb.org/t/p/w1280/suaEOtk1N1sgg2MTM7oZd2cfVp3.jpg",
       "releaseInfo": "1994",
@@ -30,6 +30,22 @@
         "Komedia",
         "Dramat",
         "Romans"
+      ]
+    },
+    {
+      "id": "tt0088763",
+      "type": "movie",
+      "name": "Powrót do przyszłości",
+      "posterShape": "poster",
+      "description": "Połowa lat 80, miasteczko Hill Valley... Młody, sympatyczny Marty (Michael J. Fox) przyjaźni się z pewnym osobliwym, starszym człowiekiem, doktorem Emmetem Brownem (Christopher Lloyd). Kiedy Marty przenosi się w czasie za pomocą wehikułu cz",
+      "poster": "https://image.tmdb.org/t/p/w500/2fEoQxuMRzebtqwHICuyM6B0HTH.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/5bzPWQ2dFUl2aZKkp7ILJVVkRed.jpg",
+      "releaseInfo": "1985",
+      "imdbRating": "8.5",
+      "genres": [
+        "Przygodowy",
+        "Komedia",
+        "Sci-Fi"
       ]
     },
     {
@@ -77,6 +93,22 @@
         "Thriller",
         "Kryminał",
         "Komedia"
+      ]
+    },
+    {
+      "id": "tt37281055",
+      "type": "movie",
+      "name": "Buddy",
+      "posterShape": "poster",
+      "description": "Grupa dzieci zostaje uwięziona w surrealistycznym serialu dla dzieci.",
+      "poster": "https://image.tmdb.org/t/p/w500/1BdZbNvl1SfrrX8J9X5tQzN6Ivu.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/ytoLEl5yDaxB8AtZ52uKWjaQ9ql.jpg",
+      "releaseInfo": "2026",
+      "imdbRating": "6.5",
+      "genres": [
+        "Horror",
+        "Komedia",
+        "Fantasy"
       ]
     },
     {
@@ -144,6 +176,40 @@
       ]
     },
     {
+      "id": "tt14948432",
+      "type": "movie",
+      "name": "Czerwona jedynka",
+      "posterShape": "poster",
+      "description": "Kiedy Święty Mikołaj – kryptonim: CZERWONA JEDYNKA – zostaje porwany, szef ochrony bieguna północnego musi podjąć współpracę z owianym najgorszą na świecie sławą łowcą nagród. Ich pełne akcji zadanie zabierze ich w podróż po świecie, a wszy",
+      "poster": "https://image.tmdb.org/t/p/w500/8xfBpl0zisD9wgEvJ1o1egHx5Ep.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/rOmUuQEZfPXglwFs5ELLLUDKodL.jpg",
+      "releaseInfo": "2024",
+      "imdbRating": "6.2",
+      "genres": [
+        "Akcja",
+        "Przygodowy",
+        "Komedia",
+        "Fantasy"
+      ]
+    },
+    {
+      "id": "tt0367594",
+      "type": "movie",
+      "name": "Charlie i fabryka czekolady",
+      "posterShape": "poster",
+      "description": "Większość kolacji w domu Bucketów to cienki kapuśniak, którym mały Charlie z radością dzieli się ze swoją matką, ojcem i wszystkimi dziadkami. Ich dom jest mały, pochylony i niezbyt ładny, lecz z całą pewnością nie brakuje w nim miłości. Ka",
+      "poster": "https://image.tmdb.org/t/p/w500/2z3qWqn05VjzJM6vUVCtB9rEoLu.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/atoIgfAk2Ig2HFJLD0VUnjiPWEz.jpg",
+      "releaseInfo": "2005",
+      "imdbRating": "6.7",
+      "genres": [
+        "Przygodowy",
+        "Komedia",
+        "Familijny",
+        "Fantasy"
+      ]
+    },
+    {
       "id": "tt1517268",
       "type": "movie",
       "name": "Barbie",
@@ -157,6 +223,21 @@
         "Komedia",
         "Przygodowy",
         "Fantasy"
+      ]
+    },
+    {
+      "id": "tt0120382",
+      "type": "movie",
+      "name": "Truman Show",
+      "posterShape": "poster",
+      "description": "Truman Burbank mieszka w uroczym nadmorskim miasteczku i wiedzie przeciętne, raczej szczęśliwe życie u boku kochającej żony Meryl. To, co dla wielu byłoby nieziszczalnym marzeniem, Truman otrzymał bez specjalnego wysiłku. Właśnie - otrzymał",
+      "poster": "https://image.tmdb.org/t/p/w500/4BuOoIULkVhVYMKGg0JISxgl34f.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/rmiG2uwcNoGFmBKMoa1pIcf514L.jpg",
+      "releaseInfo": "1998",
+      "imdbRating": "8.2",
+      "genres": [
+        "Komedia",
+        "Dramat"
       ]
     },
     {
@@ -176,21 +257,6 @@
       ]
     },
     {
-      "id": "tt0120382",
-      "type": "movie",
-      "name": "Truman Show",
-      "posterShape": "poster",
-      "description": "Truman Burbank mieszka w uroczym nadmorskim miasteczku i wiedzie przeciętne, raczej szczęśliwe życie u boku kochającej żony Meryl. To, co dla wielu byłoby nieziszczalnym marzeniem, Truman otrzymał bez specjalnego wysiłku. Właśnie - otrzymał",
-      "poster": "https://image.tmdb.org/t/p/w500/4BuOoIULkVhVYMKGg0JISxgl34f.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/rmiG2uwcNoGFmBKMoa1pIcf514L.jpg",
-      "releaseInfo": "1998",
-      "imdbRating": "8.2",
-      "genres": [
-        "Komedia",
-        "Dramat"
-      ]
-    },
-    {
       "id": "tt33071426",
       "type": "movie",
       "name": "Drama",
@@ -207,20 +273,18 @@
       ]
     },
     {
-      "id": "tt14948432",
+      "id": "tt12003946",
       "type": "movie",
-      "name": "Czerwona jedynka",
+      "name": "Dzika noc",
       "posterShape": "poster",
-      "description": "Kiedy Święty Mikołaj – kryptonim: CZERWONA JEDYNKA – zostaje porwany, szef ochrony bieguna północnego musi podjąć współpracę z owianym najgorszą na świecie sławą łowcą nagród. Ich pełne akcji zadanie zabierze ich w podróż po świecie, a wszy",
-      "poster": "https://image.tmdb.org/t/p/w500/8xfBpl0zisD9wgEvJ1o1egHx5Ep.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/rOmUuQEZfPXglwFs5ELLLUDKodL.jpg",
-      "releaseInfo": "2024",
-      "imdbRating": "6.2",
+      "description": "Kiedy pewna, bogata rodzina zostaje zakładnikami w Wigilię, przestępcy nie są przygotowani na niespodziewanego bojownika. Święty Mikołaj (David Harbour) jest na miejscu i ma zamiar pokazać, dlaczego Mikołaj nie będzie taki święty.",
+      "poster": "https://image.tmdb.org/t/p/w500/sNAIEU3fzUp44UKWNAf2vCHxgZu.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/4osLKux8s7ieEdP9XwmNk446uxm.jpg",
+      "releaseInfo": "2022",
+      "imdbRating": "6.7",
       "genres": [
         "Akcja",
-        "Przygodowy",
-        "Komedia",
-        "Fantasy"
+        "Komedia"
       ]
     },
     {
@@ -236,6 +300,36 @@
       "genres": [
         "Dramat",
         "Komedia"
+      ]
+    },
+    {
+      "id": "tt0457939",
+      "type": "movie",
+      "name": "Holiday",
+      "posterShape": "poster",
+      "description": "Amanda, bizneswoman z Los Angeles, wyrzuca z domu niewiernego kochanka. Mieszkająca w Londynie Iris kocha mężczyznę, który lada dzień ma poślubić inną kobietę. Zdesperowane panie trafiają na siebie na stronie internetowej, oferującej tymcza",
+      "poster": "https://image.tmdb.org/t/p/w500/ew4gt1IYriNJiUbdnC3O9nWj2BY.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/9Ebn8atCcGk5OZrx4xmoTobAxoh.jpg",
+      "releaseInfo": "2006",
+      "imdbRating": "7.0",
+      "genres": [
+        "Komedia",
+        "Romans"
+      ]
+    },
+    {
+      "id": "tt2278388",
+      "type": "movie",
+      "name": "Grand Budapest Hotel",
+      "posterShape": "poster",
+      "description": "W okresie międzywojennym Gustave H, konsjerż prestiżowego europejskiego hotelu, zawiera znajomość z młodym boyem imieniem Zero, który zostaje jego zaufanym protegowanym.",
+      "poster": "https://image.tmdb.org/t/p/w500/npptkW8LqZeIlZUDFoUuOykihlQ.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/xHDynIimfsgj0ZOs0j5ma8v1vmM.jpg",
+      "releaseInfo": "2014",
+      "imdbRating": "8.1",
+      "genres": [
+        "Komedia",
+        "Dramat"
       ]
     },
     {
@@ -269,52 +363,6 @@
         "Komedia",
         "Tajemnica",
         "Familijny"
-      ]
-    },
-    {
-      "id": "tt2278388",
-      "type": "movie",
-      "name": "Grand Budapest Hotel",
-      "posterShape": "poster",
-      "description": "W okresie międzywojennym Gustave H, konsjerż prestiżowego europejskiego hotelu, zawiera znajomość z młodym boyem imieniem Zero, który zostaje jego zaufanym protegowanym.",
-      "poster": "https://image.tmdb.org/t/p/w500/npptkW8LqZeIlZUDFoUuOykihlQ.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/xHDynIimfsgj0ZOs0j5ma8v1vmM.jpg",
-      "releaseInfo": "2014",
-      "imdbRating": "8.1",
-      "genres": [
-        "Komedia",
-        "Dramat"
-      ]
-    },
-    {
-      "id": "tt12003946",
-      "type": "movie",
-      "name": "Dzika noc",
-      "posterShape": "poster",
-      "description": "Kiedy pewna, bogata rodzina zostaje zakładnikami w Wigilię, przestępcy nie są przygotowani na niespodziewanego bojownika. Święty Mikołaj (David Harbour) jest na miejscu i ma zamiar pokazać, dlaczego Mikołaj nie będzie taki święty.",
-      "poster": "https://image.tmdb.org/t/p/w500/sNAIEU3fzUp44UKWNAf2vCHxgZu.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/4osLKux8s7ieEdP9XwmNk446uxm.jpg",
-      "releaseInfo": "2022",
-      "imdbRating": "6.7",
-      "genres": [
-        "Akcja",
-        "Komedia"
-      ]
-    },
-    {
-      "id": "tt0319343",
-      "type": "movie",
-      "name": "Elf",
-      "posterShape": "poster",
-      "description": "Podczas świąt Bożego Narodzenia Mikołaj tradycyjnie rozdaje prezenty w domach wszystkich dzieci. Nie zauważył jednak, że w jednym z mieszkań do jego worka wkrada się malutki chłopczyk, który odlatuje razem z nim. Chłopak szybko dorasta i pr",
-      "poster": "https://image.tmdb.org/t/p/w500/tVBP14d2hKS8SC9oLyTxMM4bqIc.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/5nhp41gx49vXjwXuDXJwQrRFsng.jpg",
-      "releaseInfo": "2003",
-      "imdbRating": "7.1",
-      "genres": [
-        "Komedia",
-        "Familijny",
-        "Fantasy"
       ]
     }
   ]

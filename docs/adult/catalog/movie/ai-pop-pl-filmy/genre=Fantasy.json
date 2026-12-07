@@ -33,6 +33,53 @@
       ]
     },
     {
+      "id": "tt0170016",
+      "type": "movie",
+      "name": "Grinch: Świąt nie będzie",
+      "posterShape": "poster",
+      "description": "Na górskim szczycie, w ciemnej jaskini mieszka złośliwy Grinch, który nie cierpi świąt Bożego Narodzenia. Postanawia zepsuć je mieszkańcom leżącego w pobliżu miasteczka. Mała Cindy Lou chcę na własną rękę rozprawić się z Grinchem i jest got",
+      "poster": "https://image.tmdb.org/t/p/w500/zBQWTcFqiLimmLLUVR9SrRXQNF3.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/sy0vo1cmpKqwPRiMUiJ45jyLsX7.jpg",
+      "releaseInfo": "2000",
+      "imdbRating": "6.4",
+      "genres": [
+        "Familijny",
+        "Komedia",
+        "Fantasy"
+      ]
+    },
+    {
+      "id": "tt0241527",
+      "type": "movie",
+      "name": "Harry Potter i Kamień Filozoficzny",
+      "posterShape": "poster",
+      "description": "Harry Potter dowiaduje się, w dniu swoich 11-tych urodzin, że jest osieroconym dzieckiem dwojga potężnych czarodziejów i sam posiada magiczne zdolności. W Szkole Magii i Czarodziejstwa w Hogwarcie przeżywa największą przygodę swojego życia.",
+      "poster": "https://image.tmdb.org/t/p/w500/wNRk1vec98vfAQa2YdZOt7h0DGe.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/lvOLivVeX3DVVcwfVkxKf0R22D8.jpg",
+      "releaseInfo": "2001",
+      "imdbRating": "7.7",
+      "genres": [
+        "Przygodowy",
+        "Fantasy"
+      ]
+    },
+    {
+      "id": "tt33764258",
+      "type": "movie",
+      "name": "Odyseja",
+      "posterShape": "poster",
+      "description": "Odyseusz, legendarny grecki król Itaki, po wojnie trojańskiej wyrusza w długą i niebezpieczną podróż do domu, opisując swoje spotkania z mitycznymi istotami, takimi jak cyklop Polifem, syreny i czarownica-bogini Circe.",
+      "poster": "https://image.tmdb.org/t/p/w500/1g2v4Gg8kVe6P1p5Tz5IA69BPBN.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/c7btGYblBnfAaw713WvFM0Kimc7.jpg",
+      "releaseInfo": "2026",
+      "imdbRating": "8.3",
+      "genres": [
+        "Przygodowy",
+        "Akcja",
+        "Fantasy"
+      ]
+    },
+    {
       "id": "tt18259538",
       "type": "movie",
       "name": "Awatar Aang: Ostatni władca wiatru",
@@ -47,22 +94,6 @@
         "Przygodowy",
         "Fantasy",
         "Akcja"
-      ]
-    },
-    {
-      "id": "tt0170016",
-      "type": "movie",
-      "name": "Grinch: Świąt nie będzie",
-      "posterShape": "poster",
-      "description": "Na górskim szczycie, w ciemnej jaskini mieszka złośliwy Grinch, który nie cierpi świąt Bożego Narodzenia. Postanawia zepsuć je mieszkańcom leżącego w pobliżu miasteczka. Mała Cindy Lou chcę na własną rękę rozprawić się z Grinchem i jest got",
-      "poster": "https://image.tmdb.org/t/p/w500/zBQWTcFqiLimmLLUVR9SrRXQNF3.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/sy0vo1cmpKqwPRiMUiJ45jyLsX7.jpg",
-      "releaseInfo": "2000",
-      "imdbRating": "6.4",
-      "genres": [
-        "Familijny",
-        "Komedia",
-        "Fantasy"
       ]
     },
     {
@@ -82,17 +113,33 @@
       ]
     },
     {
-      "id": "tt0363771",
+      "id": "tt37281055",
       "type": "movie",
-      "name": "Opowieści z Narnii: Lew, Czarownica i stara szafa",
+      "name": "Buddy",
       "posterShape": "poster",
-      "description": "Adaptacja powieści C.S. Lewisa. Wiatr historii zmusza czwórkę rodzeństwa do zamieszkania w domu ekscentrycznego profesora. Wkrótce Łucja, Zuzanna, Edmund i Piotr odkrywają w starej szafie przejście do magicznej krainy zwanej Narnią.",
-      "poster": "https://image.tmdb.org/t/p/w500/vIkvSJYIY8b6ixX1DXFqzutSCju.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/tuDhEdza074bA497bO9WFEPs6O6.jpg",
-      "releaseInfo": "2005",
-      "imdbRating": "6.9",
+      "description": "Grupa dzieci zostaje uwięziona w surrealistycznym serialu dla dzieci.",
+      "poster": "https://image.tmdb.org/t/p/w500/1BdZbNvl1SfrrX8J9X5tQzN6Ivu.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/ytoLEl5yDaxB8AtZ52uKWjaQ9ql.jpg",
+      "releaseInfo": "2026",
+      "imdbRating": "6.5",
       "genres": [
-        "Przygodowy",
+        "Horror",
+        "Komedia",
+        "Fantasy"
+      ]
+    },
+    {
+      "id": "tt0038650",
+      "type": "movie",
+      "name": "To wspaniałe życie",
+      "posterShape": "poster",
+      "description": "George Bailey (James Stewart) wraz ze swoim wujem (Thomas Mitchell) kieruje budowlaną kasą oszczędności w małym miasteczku. Niemal całkowicie poświęca się pracy, pomagając potrzebującym w uzyskaniu własnego mieszkania. Niestety, tuż przed B",
+      "poster": "https://image.tmdb.org/t/p/w500/5CkXMVRyqlyL1DsUz1CPH4hmFGK.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/ch3lDc4xQ9MpsNEpnRhvR8PIxxK.jpg",
+      "releaseInfo": "1946",
+      "imdbRating": "8.6",
+      "genres": [
+        "Dramat",
         "Familijny",
         "Fantasy"
       ]
@@ -114,18 +161,18 @@
       ]
     },
     {
-      "id": "tt1517268",
+      "id": "tt0363771",
       "type": "movie",
-      "name": "Barbie",
+      "name": "Opowieści z Narnii: Lew, Czarownica i stara szafa",
       "posterShape": "poster",
-      "description": "Barbieland to bajkowa kraina, w której każda Barbie odnosi niesamowite sukcesy, wiodąc bajkowe życie pełne zabawy, brokatu i pięknych kreacji! Nieodłącznym elementem codzienności każdej lalki jest radość i tocząca się dookoła niej egzystenc",
-      "poster": "https://image.tmdb.org/t/p/w500/iuFNMS8U5cb6xfzi51Dbkovj7vM.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/1esAE8sLJRWWFsLLeh5r3g2WanI.jpg",
-      "releaseInfo": "2023",
-      "imdbRating": "6.8",
+      "description": "Adaptacja powieści C.S. Lewisa. Wiatr historii zmusza czwórkę rodzeństwa do zamieszkania w domu ekscentrycznego profesora. Wkrótce Łucja, Zuzanna, Edmund i Piotr odkrywają w starej szafie przejście do magicznej krainy zwanej Narnią.",
+      "poster": "https://image.tmdb.org/t/p/w500/vIkvSJYIY8b6ixX1DXFqzutSCju.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/tuDhEdza074bA497bO9WFEPs6O6.jpg",
+      "releaseInfo": "2005",
+      "imdbRating": "6.9",
       "genres": [
-        "Komedia",
         "Przygodowy",
+        "Familijny",
         "Fantasy"
       ]
     },
@@ -147,20 +194,36 @@
       ]
     },
     {
-      "id": "tt14205554",
+      "id": "tt0367594",
       "type": "movie",
-      "name": "K-popowe łowczynie demonów",
+      "name": "Charlie i fabryka czekolady",
       "posterShape": "poster",
-      "description": "Gwiazdy K-popu Rumi, Mira i Zoey w przerwach między koncertami na pełnych stadionach bronią fanów przed nadnaturalnymi zagrożeniami, korzystając ze swoich tajemnych mocy.",
-      "poster": "https://image.tmdb.org/t/p/w500/guBpuzpNWk3U0omEeFk9qqL3hzH.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/w3Bi0wygeFQctn6AqFTwhGNXRwL.jpg",
-      "releaseInfo": "2025",
-      "imdbRating": "7.4",
+      "description": "Większość kolacji w domu Bucketów to cienki kapuśniak, którym mały Charlie z radością dzieli się ze swoją matką, ojcem i wszystkimi dziadkami. Ich dom jest mały, pochylony i niezbyt ładny, lecz z całą pewnością nie brakuje w nim miłości. Ka",
+      "poster": "https://image.tmdb.org/t/p/w500/2z3qWqn05VjzJM6vUVCtB9rEoLu.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/atoIgfAk2Ig2HFJLD0VUnjiPWEz.jpg",
+      "releaseInfo": "2005",
+      "imdbRating": "6.7",
       "genres": [
-        "Fantasy",
-        "Muzyczny",
+        "Przygodowy",
         "Komedia",
-        "Animacja"
+        "Familijny",
+        "Fantasy"
+      ]
+    },
+    {
+      "id": "tt1517268",
+      "type": "movie",
+      "name": "Barbie",
+      "posterShape": "poster",
+      "description": "Barbieland to bajkowa kraina, w której każda Barbie odnosi niesamowite sukcesy, wiodąc bajkowe życie pełne zabawy, brokatu i pięknych kreacji! Nieodłącznym elementem codzienności każdej lalki jest radość i tocząca się dookoła niej egzystenc",
+      "poster": "https://image.tmdb.org/t/p/w500/iuFNMS8U5cb6xfzi51Dbkovj7vM.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/1esAE8sLJRWWFsLLeh5r3g2WanI.jpg",
+      "releaseInfo": "2023",
+      "imdbRating": "6.8",
+      "genres": [
+        "Komedia",
+        "Przygodowy",
+        "Fantasy"
       ]
     },
     {
@@ -180,6 +243,39 @@
       ]
     },
     {
+      "id": "tt14205554",
+      "type": "movie",
+      "name": "K-popowe łowczynie demonów",
+      "posterShape": "poster",
+      "description": "Gwiazdy K-popu Rumi, Mira i Zoey w przerwach między koncertami na pełnych stadionach bronią fanów przed nadnaturalnymi zagrożeniami, korzystając ze swoich tajemnych mocy.",
+      "poster": "https://image.tmdb.org/t/p/w500/guBpuzpNWk3U0omEeFk9qqL3hzH.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/w3Bi0wygeFQctn6AqFTwhGNXRwL.jpg",
+      "releaseInfo": "2025",
+      "imdbRating": "7.4",
+      "genres": [
+        "Fantasy",
+        "Muzyczny",
+        "Komedia",
+        "Animacja"
+      ]
+    },
+    {
+      "id": "tt2771200",
+      "type": "movie",
+      "name": "Piękna i Bestia",
+      "posterShape": "poster",
+      "description": "Bella (Emma Watson) jest piękną i wrażliwą dziewczyną, która żyje razem z ojcem Maurycym (Kevin Kline) w małej francuskiej wiosce. Pewnego dnia mężczyzna wpada w tarapaty. Zostaje uwięziony w magicznym zamku przez mieszkającą tam bestię (Da",
+      "poster": "https://image.tmdb.org/t/p/w500/a3PqhWKtA49t278tbBMjBm642m9.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/uU1Mt4JWhDvl4vKb3AfxNsorkoM.jpg",
+      "releaseInfo": "2017",
+      "imdbRating": "7.1",
+      "genres": [
+        "Familijny",
+        "Fantasy",
+        "Romans"
+      ]
+    },
+    {
       "id": "tt1262426",
       "type": "movie",
       "name": "Wicked",
@@ -192,38 +288,6 @@
       "genres": [
         "Dramat",
         "Romans",
-        "Fantasy"
-      ]
-    },
-    {
-      "id": "tt0800369",
-      "type": "movie",
-      "name": "Thor",
-      "posterShape": "poster",
-      "description": "Thor (Chris Hemsworth) to potężny, lecz niezwykle arogancki wojownik. Jego działania doprowadzają do zaostrzenia zażegnanego niegdyś konfliktu. Jego ojciec, Odyn (Anthony Hopkins), najwyższy spośród bogów, poirytowany zachowaniem syna wyrzu",
-      "poster": "https://image.tmdb.org/t/p/w500/prSfAi1xGrhLQNxVSUFh61xQ4Qy.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/1wOu8rdvPxU1ObHi20VcRhfNpbo.jpg",
-      "releaseInfo": "2011",
-      "imdbRating": "7.0",
-      "genres": [
-        "Przygodowy",
-        "Fantasy",
-        "Akcja"
-      ]
-    },
-    {
-      "id": "tt0319343",
-      "type": "movie",
-      "name": "Elf",
-      "posterShape": "poster",
-      "description": "Podczas świąt Bożego Narodzenia Mikołaj tradycyjnie rozdaje prezenty w domach wszystkich dzieci. Nie zauważył jednak, że w jednym z mieszkań do jego worka wkrada się malutki chłopczyk, który odlatuje razem z nim. Chłopak szybko dorasta i pr",
-      "poster": "https://image.tmdb.org/t/p/w500/tVBP14d2hKS8SC9oLyTxMM4bqIc.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/5nhp41gx49vXjwXuDXJwQrRFsng.jpg",
-      "releaseInfo": "2003",
-      "imdbRating": "7.1",
-      "genres": [
-        "Komedia",
-        "Familijny",
         "Fantasy"
       ]
     }

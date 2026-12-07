@@ -1,42 +1,11 @@
 {
   "metas": [
     {
-      "id": "tt1808454",
-      "type": "movie",
-      "name": "Sala samobójców",
-      "posterShape": "poster",
-      "description": "✨ AI Pick: Klaustrofobiczne studium alienacji młodego pokolenia i cyfrowej pułapki.\n\nDominik to zwyczajny chłopak. Ma wielu znajomych, najładniejszą dziewczynę w szkole, bogatych rodziców, pieniądze na ciuchy, gadżety, imprezy i pewnego dnia jeden pocałunek zmienia wszystko. \"Ona\" zaczepia go w sieci. Jest intrygująca, nieb",
-      "poster": "https://image.tmdb.org/t/p/w500/pQt83gfdJdagTzzmWXOQqSfy1sp.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/zGNLkZYzFrBvROL2g6UNJsfnA8h.jpg",
-      "releaseInfo": "2011",
-      "imdbRating": "6.6",
-      "genres": [
-        "Dramat",
-        "Tajemnica",
-        "Thriller"
-      ]
-    },
-    {
-      "id": "tt6445414",
-      "type": "movie",
-      "name": "Ukryta gra",
-      "posterShape": "poster",
-      "description": "✨ AI Pick: Szpiegowski, gęsty thriller historyczny z politycznym napięciem.\n\nPodczas kryzysu kubańskiego w 1962 roku matematyczny geniusz zostaje wplątany w mecz szachów między USA i ZSRR, w którego cieniu toczy się zabójcza szpiegowska gra.",
-      "poster": "https://image.tmdb.org/t/p/w500/AdpSqlORYePWbKv91GJseAcMCyr.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/3UHkAGbm8H8hbgIUuxyMHOHHLuY.jpg",
-      "releaseInfo": "2019",
-      "imdbRating": "6.2",
-      "genres": [
-        "Dramat",
-        "Thriller"
-      ]
-    },
-    {
       "id": "tt0084548",
       "type": "movie",
       "name": "Przesłuchanie",
       "posterShape": "poster",
-      "description": "Artystka kabaretowa zostaje upita w restauracji przez dwóch mężczyzn, a następnie przewieziona do więzienia. SB żąda od niej zeznań obciążających kolegę z zespołu. W ciągu długich miesięcy okrutnego śledztwa trwa zmaganie oprawców z ofiarą,",
+      "description": "✨ AI Pick: Poruszający, dławiący psychologicznie dramat o terrorze bezpieki w PRL.\n\nArtystka kabaretowa zostaje upita w restauracji przez dwóch mężczyzn, a następnie przewieziona do więzienia. SB żąda od niej zeznań obciążających kolegę z zespołu. W ciągu długich miesięcy okrutnego śledztwa trwa zmaganie oprawców z ofiarą,",
       "poster": "https://image.tmdb.org/t/p/w500/diRFffvdByzXJySKniYeFPKuwbs.jpg",
       "background": "https://image.tmdb.org/t/p/w1280/hTkBjpiUjzhrJEBE6b25hMfA9CW.jpg",
       "releaseInfo": "1989",
@@ -52,7 +21,7 @@
       "type": "movie",
       "name": "Żeby nie było śladów",
       "posterShape": "poster",
-      "description": "Film opowiadający o kulisach jednej z najsłynniejszych i najbardziej dramatycznych zbrodni stanu wojennego popełnionej w maju 1983 roku. Zatrzymanie i pobicie przez funkcjonariuszy ZOMO warszawskiego maturzysty – Grzegorza Przemyka zapocząt",
+      "description": "✨ AI Pick: Bezwzględna prawda o zbrodni stanu wojennego i walce z aparatem państwowym.\n\nFilm opowiadający o kulisach jednej z najsłynniejszych i najbardziej dramatycznych zbrodni stanu wojennego popełnionej w maju 1983 roku. Zatrzymanie i pobicie przez funkcjonariuszy ZOMO warszawskiego maturzysty – Grzegorza Przemyka zapocząt",
       "poster": "https://image.tmdb.org/t/p/w500/8sWGrpOF43LrFgbdTuoIlxu46Ea.jpg",
       "background": "https://image.tmdb.org/t/p/w1280/twHsTWlh6U38BZRRA4Aue2P2iEu.jpg",
       "releaseInfo": "2021",
@@ -68,7 +37,7 @@
       "type": "movie",
       "name": "Jack Strong",
       "posterShape": "poster",
-      "description": "Oparta na faktach opowieść o pułkowniku Ryszardzie Kuklińskim, który – będąc w samym środku systemu – samotnie podejmuje batalię przeciw Sowietom. Planując manewry Układu Warszawskiego, orientuje się, że Amerykanie odpowiedzą zmasowanym kon",
+      "description": "✨ AI Pick: Napięty politycznie thriller szpiegowski oparty na dramatycznych faktach.\n\nOparta na faktach opowieść o pułkowniku Ryszardzie Kuklińskim, który – będąc w samym środku systemu – samotnie podejmuje batalię przeciw Sowietom. Planując manewry Układu Warszawskiego, orientuje się, że Amerykanie odpowiedzą zmasowanym kon",
       "poster": "https://image.tmdb.org/t/p/w500/3FT7StSXatyHwphNDjSlenA1KMb.jpg",
       "background": "https://image.tmdb.org/t/p/w1280/92cSSC6uGZdqGDd3JHLDdvxtSL0.jpg",
       "releaseInfo": "2014",
@@ -76,6 +45,52 @@
       "genres": [
         "Dramat",
         "Historyczny",
+        "Thriller"
+      ]
+    },
+    {
+      "id": "tt0056291",
+      "type": "movie",
+      "name": "Nóż w wodzie",
+      "posterShape": "poster",
+      "description": "✨ AI Pick: Gęsty od psychologicznego napięcia debiut Polańskiego w zamkniętej przestrzeni.\n\nDziennikarz Andrzej (Leon Niemczyk) i jego atrakcyjna żona Krystyna (Jolanta Umecka) wyjeżdżają na jednodniowy rejs jachtem. Po drodze nad jezioro zabierają młodego autostopowicza (Zygmunt Malanowicz), a następnie zapraszają go na jacht. Na",
+      "poster": "https://image.tmdb.org/t/p/w500/rEROSauyj7eMfg1YUVI7LLp2EuZ.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/hlS23ABq7d8BwAeB9LKfZ2Xum8L.jpg",
+      "releaseInfo": "1962",
+      "imdbRating": "7.4",
+      "genres": [
+        "Dramat",
+        "Thriller"
+      ]
+    },
+    {
+      "id": "tt1808454",
+      "type": "movie",
+      "name": "Sala samobójców",
+      "posterShape": "poster",
+      "description": "Dominik to zwyczajny chłopak. Ma wielu znajomych, najładniejszą dziewczynę w szkole, bogatych rodziców, pieniądze na ciuchy, gadżety, imprezy i pewnego dnia jeden pocałunek zmienia wszystko. \"Ona\" zaczepia go w sieci. Jest intrygująca, nieb",
+      "poster": "https://image.tmdb.org/t/p/w500/pQt83gfdJdagTzzmWXOQqSfy1sp.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/zGNLkZYzFrBvROL2g6UNJsfnA8h.jpg",
+      "releaseInfo": "2011",
+      "imdbRating": "6.6",
+      "genres": [
+        "Dramat",
+        "Tajemnica",
+        "Thriller"
+      ]
+    },
+    {
+      "id": "tt6445414",
+      "type": "movie",
+      "name": "Ukryta gra",
+      "posterShape": "poster",
+      "description": "Podczas kryzysu kubańskiego w 1962 roku matematyczny geniusz zostaje wplątany w mecz szachów między USA i ZSRR, w którego cieniu toczy się zabójcza szpiegowska gra.",
+      "poster": "https://image.tmdb.org/t/p/w500/AdpSqlORYePWbKv91GJseAcMCyr.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/3UHkAGbm8H8hbgIUuxyMHOHHLuY.jpg",
+      "releaseInfo": "2019",
+      "imdbRating": "6.2",
+      "genres": [
+        "Dramat",
         "Thriller"
       ]
     },
@@ -111,37 +126,6 @@
       ]
     },
     {
-      "id": "tt0056291",
-      "type": "movie",
-      "name": "Nóż w wodzie",
-      "posterShape": "poster",
-      "description": "Dziennikarz Andrzej (Leon Niemczyk) i jego atrakcyjna żona Krystyna (Jolanta Umecka) wyjeżdżają na jednodniowy rejs jachtem. Po drodze nad jezioro zabierają młodego autostopowicza (Zygmunt Malanowicz), a następnie zapraszają go na jacht. Na",
-      "poster": "https://image.tmdb.org/t/p/w500/rEROSauyj7eMfg1YUVI7LLp2EuZ.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/hlS23ABq7d8BwAeB9LKfZ2Xum8L.jpg",
-      "releaseInfo": "1962",
-      "imdbRating": "7.4",
-      "genres": [
-        "Dramat",
-        "Thriller"
-      ]
-    },
-    {
-      "id": "tt13723064",
-      "type": "movie",
-      "name": "Wszyscy moi przyjaciele nie żyją",
-      "posterShape": "poster",
-      "description": "Impreza sylwestrowa grupy młodych ludzi szybko przeradza się w wielki dramat, podczas którego kończą się nadzieje na miłość, a tajemnice wychodzą na jaw.",
-      "poster": "https://image.tmdb.org/t/p/w500/fYsgNphEYGdAAuDM2TUMCpC0Q1v.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/cGJUnIquDE7SZpCS7YDG29roLwL.jpg",
-      "releaseInfo": "2020",
-      "imdbRating": "5.9",
-      "genres": [
-        "Komedia",
-        "Dramat",
-        "Thriller"
-      ]
-    },
-    {
       "id": "tt19724192",
       "type": "movie",
       "name": "Dzień Matki",
@@ -157,17 +141,18 @@
       ]
     },
     {
-      "id": "tt12443946",
+      "id": "tt36265413",
       "type": "movie",
-      "name": "Sweat",
+      "name": "Druga Furioza",
       "posterShape": "poster",
-      "description": "Opowiada o trzech dniach z życia Sylwii Zając, influencerki fitness, która dzięki popularności w mediach społecznościowych zyskała status celebrytki. W internecie ma setki tysięcy followersów, w realu otacza ją grupa lojalnych współpracowni",
-      "poster": "https://image.tmdb.org/t/p/w500/oeAGbCZ77zVfJAHhhsWfGewKle6.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/qMwhUTSPYNags3VzVY0Zke5MBc3.jpg",
-      "releaseInfo": "2020",
-      "imdbRating": "6.5",
+      "description": "Po zabójstwie szefa Furiozy, Golden chwyta za stery brutalnego i budzącego postrach gangu chuliganów, zamierzając rozwinąć skrzydła poza granicami kraju.",
+      "poster": "https://image.tmdb.org/t/p/w500/yOLnV1lM3NuMsgYwIhz454fQRgt.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/2yo2k8CmgZxfBQYAZ8TnHIYzEme.jpg",
+      "releaseInfo": "2025",
+      "imdbRating": "6.2",
       "genres": [
-        "Dramat",
+        "Akcja",
+        "Kryminał",
         "Thriller"
       ]
     },
@@ -188,35 +173,18 @@
       ]
     },
     {
-      "id": "tt2209300",
+      "id": "tt12443946",
       "type": "movie",
-      "name": "Pokłosie",
+      "name": "Sweat",
       "posterShape": "poster",
-      "description": "Franciszek Kalina po latach emigracji przyjeżdża do Polski, zaalarmowany wiadomością, że jego młodszy brat popadł w konflikt z mieszkańcami swojej wsi. Po przyjeździe odkrywa, że przyczyną jest mroczna tajemnica sprzed lat. Skłóceni od lat",
-      "poster": "https://image.tmdb.org/t/p/w500/nOvZaOA5d0rDx7hg3XaC2TLNeAF.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/jmlATmv6IEIDfrX9vrxoT3epLa9.jpg",
-      "releaseInfo": "2012",
-      "imdbRating": "7.3",
+      "description": "Opowiada o trzech dniach z życia Sylwii Zając, influencerki fitness, która dzięki popularności w mediach społecznościowych zyskała status celebrytki. W internecie ma setki tysięcy followersów, w realu otacza ją grupa lojalnych współpracowni",
+      "poster": "https://image.tmdb.org/t/p/w500/oeAGbCZ77zVfJAHhhsWfGewKle6.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/qMwhUTSPYNags3VzVY0Zke5MBc3.jpg",
+      "releaseInfo": "2020",
+      "imdbRating": "6.5",
       "genres": [
-        "Tajemnica",
         "Dramat",
         "Thriller"
-      ]
-    },
-    {
-      "id": "tt0105185",
-      "type": "movie",
-      "name": "Psy",
-      "posterShape": "poster",
-      "description": "Grupa funkcjonariuszy Służby Bezpieczeństwa zostaje po weryfikacji przeniesiona do policji i rozpoczyna walkę ze zorganizowaną grupą groźnych przestępców. Główny bohater, Franz, z wykształcenia prawnik, swoją \"karierę\" w SB i stabilną pozyc",
-      "poster": "https://image.tmdb.org/t/p/w500/hyMnhtGLlsCs6qFPAc6wh130epN.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/sPSLFoxI747wwdxsX2d1rDBLI4z.jpg",
-      "releaseInfo": "1992",
-      "imdbRating": "7.6",
-      "genres": [
-        "Kryminał",
-        "Thriller",
-        "Dramat"
       ]
     },
     {
@@ -236,20 +204,19 @@
       ]
     },
     {
-      "id": "tt1514837",
+      "id": "tt2209300",
       "type": "movie",
-      "name": "Rewers",
+      "name": "Pokłosie",
       "posterShape": "poster",
-      "description": "Lata 50. XX w. Pochodząca z inteligenckiej rodziny Sabina Jankowska pracuje w dziale poezji w redakcji warszawskiego wydawnictwa. Mieszka z matką i babką. Choć skończyła trzydzieści lat, u jej boku nie ma mężczyzny. Matka postanawia znaleźć",
-      "poster": "https://image.tmdb.org/t/p/w500/lmU9wqNlBvNLKx1GsZo6G0hstzP.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/bKokMgTPVNqU4YZUUydzY6kCf5y.jpg",
-      "releaseInfo": "2009",
-      "imdbRating": "7.0",
+      "description": "Franciszek Kalina po latach emigracji przyjeżdża do Polski, zaalarmowany wiadomością, że jego młodszy brat popadł w konflikt z mieszkańcami swojej wsi. Po przyjeździe odkrywa, że przyczyną jest mroczna tajemnica sprzed lat. Skłóceni od lat",
+      "poster": "https://image.tmdb.org/t/p/w500/nOvZaOA5d0rDx7hg3XaC2TLNeAF.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/jmlATmv6IEIDfrX9vrxoT3epLa9.jpg",
+      "releaseInfo": "2012",
+      "imdbRating": "7.3",
       "genres": [
-        "Komedia",
+        "Tajemnica",
         "Dramat",
-        "Thriller",
-        "Romans"
+        "Thriller"
       ]
     },
     {
@@ -271,6 +238,54 @@
       ]
     },
     {
+      "id": "tt1514837",
+      "type": "movie",
+      "name": "Rewers",
+      "posterShape": "poster",
+      "description": "Lata 50. XX w. Pochodząca z inteligenckiej rodziny Sabina Jankowska pracuje w dziale poezji w redakcji warszawskiego wydawnictwa. Mieszka z matką i babką. Choć skończyła trzydzieści lat, u jej boku nie ma mężczyzny. Matka postanawia znaleźć",
+      "poster": "https://image.tmdb.org/t/p/w500/lmU9wqNlBvNLKx1GsZo6G0hstzP.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/bKokMgTPVNqU4YZUUydzY6kCf5y.jpg",
+      "releaseInfo": "2009",
+      "imdbRating": "7.0",
+      "genres": [
+        "Komedia",
+        "Dramat",
+        "Thriller",
+        "Romans"
+      ]
+    },
+    {
+      "id": "tt28290233",
+      "type": "movie",
+      "name": "Operacja: Soulcatcher",
+      "posterShape": "poster",
+      "description": "Najemnik zatrudniony, żeby przechwycić broń zmieniającą ludzi w brutalnych morderców, zaczyna się mścić, gdy ofiarą urządzenia pada jego brat.",
+      "poster": "https://image.tmdb.org/t/p/w500/bwhw9CYte83GwA9sYOvcYs7oDXr.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/oPYJ1artbj7x8zgpJJkQMp0mNTW.jpg",
+      "releaseInfo": "2023",
+      "imdbRating": "3.7",
+      "genres": [
+        "Akcja",
+        "Thriller"
+      ]
+    },
+    {
+      "id": "tt0105185",
+      "type": "movie",
+      "name": "Psy",
+      "posterShape": "poster",
+      "description": "Grupa funkcjonariuszy Służby Bezpieczeństwa zostaje po weryfikacji przeniesiona do policji i rozpoczyna walkę ze zorganizowaną grupą groźnych przestępców. Główny bohater, Franz, z wykształcenia prawnik, swoją \"karierę\" w SB i stabilną pozyc",
+      "poster": "https://image.tmdb.org/t/p/w500/hyMnhtGLlsCs6qFPAc6wh130epN.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/sPSLFoxI747wwdxsX2d1rDBLI4z.jpg",
+      "releaseInfo": "1992",
+      "imdbRating": "7.6",
+      "genres": [
+        "Kryminał",
+        "Thriller",
+        "Dramat"
+      ]
+    },
+    {
       "id": "tt3646722",
       "type": "movie",
       "name": "Fotograf",
@@ -282,21 +297,6 @@
       "imdbRating": "6.0",
       "genres": [
         "Thriller"
-      ]
-    },
-    {
-      "id": "tt7051048",
-      "type": "movie",
-      "name": "Fuga",
-      "posterShape": "poster",
-      "description": "Alicja nie pamięta przeszłości, nie wie kim jest. Kiedy po dwóch latach od zniknięcia zostaje odnaleziona przez rodzinę, nie chce wracać do dawnego, zapomnianego życia.",
-      "poster": "https://image.tmdb.org/t/p/w500/niqdMprsDT7O7P1m2zDiYvVI0AX.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/2MIzIgZ7j3K2XyHsEO1aFtubKWc.jpg",
-      "releaseInfo": "2018",
-      "imdbRating": "6.2",
-      "genres": [
-        "Thriller",
-        "Dramat"
       ]
     },
     {
@@ -313,6 +313,21 @@
         "Kryminał",
         "Dramat",
         "Thriller"
+      ]
+    },
+    {
+      "id": "tt7051048",
+      "type": "movie",
+      "name": "Fuga",
+      "posterShape": "poster",
+      "description": "Alicja nie pamięta przeszłości, nie wie kim jest. Kiedy po dwóch latach od zniknięcia zostaje odnaleziona przez rodzinę, nie chce wracać do dawnego, zapomnianego życia.",
+      "poster": "https://image.tmdb.org/t/p/w500/niqdMprsDT7O7P1m2zDiYvVI0AX.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/2MIzIgZ7j3K2XyHsEO1aFtubKWc.jpg",
+      "releaseInfo": "2018",
+      "imdbRating": "6.2",
+      "genres": [
+        "Thriller",
+        "Dramat"
       ]
     }
   ]

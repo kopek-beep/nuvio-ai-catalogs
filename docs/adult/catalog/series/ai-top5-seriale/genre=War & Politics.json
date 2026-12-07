@@ -5,7 +5,7 @@
       "type": "series",
       "name": "Gwiezdne wojny: Andor",
       "posterShape": "poster",
-      "description": "✨ AI Pick: Bezwzględny realizm polityczny i surowa walka z imperium.\n\n[Zakończony · 2 sez.]\n\nW niebezpiecznych czasach, pełnych intryg i zdrady, Cassian Andor przystępuje do walki z tyranią Imperium Galaktycznego. Wkrótce staje się bohaterem Rebelii.",
+      "description": "✨ AI Pick: Mroczny, surowy dramat polityczny o bezwzględnej walce z tyranią i skomplikowanej etyce.\n\n[Zakończony · 2 sez.]\n\nW niebezpiecznych czasach, pełnych intryg i zdrady, Cassian Andor przystępuje do walki z tyranią Imperium Galaktycznego. Wkrótce staje się bohaterem Rebelii.",
       "poster": "https://image.tmdb.org/t/p/w500/xtFRHGrFbCjWgEmpHAcdhDUbC3L.jpg",
       "background": "https://image.tmdb.org/t/p/w1280/ajztm40qDPqMONaSJhQ2PaNe2Xd.jpg",
       "releaseInfo": "2022",
@@ -13,21 +13,6 @@
       "genres": [
         "Sci-Fi & Fantasy",
         "Akcja i Przygoda",
-        "War & Politics"
-      ]
-    },
-    {
-      "id": "tt2788316",
-      "type": "series",
-      "name": "Szogun",
-      "posterShape": "poster",
-      "description": "✨ AI Pick: Monumentalne, bezkompromisowe dzieło historyczne o dawnej Japonii.\n\n[W trakcie · 1 sez.]\n\nKiedy w 1600 roku w Japonii Lord Yoshii Toranaga walczy o życie ze sprzymierzonymi przeciwko niemu wrogami z Rady Regentów, w pobliskiej wiosce rybackiej odnaleziony zostaje tajemniczy europejski okręt.",
-      "poster": "https://image.tmdb.org/t/p/w500/oo8GNFa3B39bGHGMg6XXjejrHzy.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/bwSmgmd90hCWwqOKQYTEraeOZhJ.jpg",
-      "releaseInfo": "2024",
-      "imdbRating": "8.6",
-      "genres": [
-        "Dramat",
         "War & Politics"
       ]
     },
@@ -62,6 +47,21 @@
       ]
     },
     {
+      "id": "tt9022422",
+      "type": "series",
+      "name": "Tatuażysta z Auschwitz",
+      "posterShape": "poster",
+      "description": "[Miniserial · 6 odc.]\n\nOparta luźno na faktach historia Lali Sokolova, żydowskiego więźnia, którego zadaniem było tatuowanie numerów identyfikacyjnych na ramionach więźniów w obozie koncentracyjnym Auschwitz-Birkenau podczas II wojny światowej.",
+      "poster": "https://image.tmdb.org/t/p/w500/ssHQjHP6zdUoVWT3nVxEjmEtE3u.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/mxs62JGInE5pQcWa7keHmEpY87P.jpg",
+      "releaseInfo": "2024",
+      "imdbRating": "8.0",
+      "genres": [
+        "Dramat",
+        "War & Politics"
+      ]
+    },
+    {
       "id": "tt28756878",
       "type": "series",
       "name": "II wojna światowa: Historie z frontu",
@@ -86,21 +86,6 @@
       "background": "https://image.tmdb.org/t/p/w1280/hzznrBI07C2chXivlLYvEmQESP7.jpg",
       "releaseInfo": "2023",
       "imdbRating": "8.1",
-      "genres": [
-        "Dramat",
-        "War & Politics"
-      ]
-    },
-    {
-      "id": "tt9022422",
-      "type": "series",
-      "name": "Tatuażysta z Auschwitz",
-      "posterShape": "poster",
-      "description": "[Miniserial · 6 odc.]\n\nOparta luźno na faktach historia Lali Sokolova, żydowskiego więźnia, którego zadaniem było tatuowanie numerów identyfikacyjnych na ramionach więźniów w obozie koncentracyjnym Auschwitz-Birkenau podczas II wojny światowej.",
-      "poster": "https://image.tmdb.org/t/p/w500/ssHQjHP6zdUoVWT3nVxEjmEtE3u.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/mxs62JGInE5pQcWa7keHmEpY87P.jpg",
-      "releaseInfo": "2024",
-      "imdbRating": "8.0",
       "genres": [
         "Dramat",
         "War & Politics"

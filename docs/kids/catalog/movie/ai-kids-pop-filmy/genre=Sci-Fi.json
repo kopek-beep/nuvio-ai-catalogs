@@ -1,6 +1,24 @@
 {
   "metas": [
     {
+      "id": "tt7510222",
+      "type": "movie",
+      "name": "Gru i Minionki: Pod przykrywką",
+      "posterShape": "poster",
+      "description": "✨ AI Pick: Gru i Minionki wracają w nowej, tajnej i przezabawnej misji.\n\n🔊 PL dubbing lub lektor\n\nGru, ulubiony super-złoczyńca świata, powraca w ekscytującej, nowej odsłonie komedii animowanej „Gru i Minionki: Pod przykrywką”. Gru i Lucy oraz ich córeczki: – Margo , Edith i Agnes powitają nowego członka rodziny Gru juniora. Gru będzie",
+      "poster": "https://image.tmdb.org/t/p/w500/92a2vvO8wysBryFlC8QgyX3CuJA.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/twsxsfao6ZOVvT8LfudH603MMi6.jpg",
+      "releaseInfo": "2024",
+      "imdbRating": "6.2",
+      "genres": [
+        "Animacja",
+        "Komedia",
+        "Akcja",
+        "Sci-Fi",
+        "Familijny"
+      ]
+    },
+    {
       "id": "tt26443616",
       "type": "movie",
       "name": "Hopnięci",
@@ -36,20 +54,19 @@
       ]
     },
     {
-      "id": "tt7510222",
+      "id": "tt8864596",
       "type": "movie",
-      "name": "Gru i Minionki: Pod przykrywką",
+      "name": "Transformers: Początek",
       "posterShape": "poster",
-      "description": "🔊 PL dubbing lub lektor\n\nGru, ulubiony super-złoczyńca świata, powraca w ekscytującej, nowej odsłonie komedii animowanej „Gru i Minionki: Pod przykrywką”. Gru i Lucy oraz ich córeczki: – Margo , Edith i Agnes powitają nowego członka rodziny Gru juniora. Gru będzie",
-      "poster": "https://image.tmdb.org/t/p/w500/92a2vvO8wysBryFlC8QgyX3CuJA.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/twsxsfao6ZOVvT8LfudH603MMi6.jpg",
+      "description": "🔊 PL dubbing lub lektor\n\nPoznaj historię Optimusa Prime'a i Megatrona, lepiej znanych jako zaprzysięgli wrogowie. Kiedyś byli jednak przyjaciółmi związanymi jak bracia, którzy na zawsze zmienili los Cybertronu.",
+      "poster": "https://image.tmdb.org/t/p/w500/9SreQFuTBKRlMOlcfk9c8IkIS12.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/gfxGibm7hpZxqPl5DOb95QmHy2g.jpg",
       "releaseInfo": "2024",
-      "imdbRating": "6.2",
+      "imdbRating": "7.6",
       "genres": [
         "Animacja",
-        "Komedia",
-        "Akcja",
         "Sci-Fi",
+        "Przygodowy",
         "Familijny"
       ]
     },
@@ -107,20 +124,20 @@
       ]
     },
     {
-      "id": "tt8864596",
+      "id": "tt0892782",
       "type": "movie",
-      "name": "Transformers: Początek",
+      "name": "Potwory kontra Obcy",
       "posterShape": "poster",
-      "description": "🔊 PL dubbing lub lektor\n\nPoznaj historię Optimusa Prime'a i Megatrona, lepiej znanych jako zaprzysięgli wrogowie. Kiedyś byli jednak przyjaciółmi związanymi jak bracia, którzy na zawsze zmienili los Cybertronu.",
-      "poster": "https://image.tmdb.org/t/p/w500/9SreQFuTBKRlMOlcfk9c8IkIS12.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/gfxGibm7hpZxqPl5DOb95QmHy2g.jpg",
-      "releaseInfo": "2024",
-      "imdbRating": "7.6",
+      "description": "🎙️ PL dubbing prawdopodobny · 📺 Netflix, Apple TV Store, YouTube\n\nZnakomita animacja 3D dla wszystkich. Susan Murphy to nowoczesna dziewczyna z Kalifornii, która podczas swojego wymarzonego ślubu zostaje uderzona przez... meteor, co powoduje że rośnie do niewiarygodnych rozmiarów 49 stóp. Susan trafia do",
+      "poster": "https://image.tmdb.org/t/p/w500/dFBfn6GFLu27DzKjIJv7jDzDwEG.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/fbxZeJEcyf76oEQIGmotlclwmiH.jpg",
+      "releaseInfo": "2009",
+      "imdbRating": "6.4",
       "genres": [
         "Animacja",
-        "Sci-Fi",
+        "Familijny",
         "Przygodowy",
-        "Familijny"
+        "Sci-Fi"
       ]
     },
     {
@@ -138,6 +155,23 @@
         "Sci-Fi",
         "Komedia",
         "Familijny"
+      ]
+    },
+    {
+      "id": "tt1964418",
+      "type": "movie",
+      "name": "Kraina jutra",
+      "posterShape": "poster",
+      "description": "📝 PL lektor lub napisy\n\nDwoje bohaterów: uznany w dzieciństwie za geniusza, a obecnie rozczarowany życiem Frank (George Clooney) oraz inteligentna nastolatka przepełniona zamiłowaniem do nauki Casey (Britt Robertson), wyrusza na niebezpieczną misję, której celem j",
+      "poster": "https://image.tmdb.org/t/p/w500/4DWL1PruoL14VJeCJ2gDxUS6bPG.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/udYOmbW1JEZjVd726PWHlmptxPi.jpg",
+      "releaseInfo": "2015",
+      "imdbRating": "6.4",
+      "genres": [
+        "Przygodowy",
+        "Familijny",
+        "Tajemnica",
+        "Sci-Fi"
       ]
     }
   ]

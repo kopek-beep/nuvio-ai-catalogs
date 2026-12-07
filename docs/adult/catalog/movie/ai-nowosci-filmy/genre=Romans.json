@@ -1,6 +1,69 @@
 {
   "metas": [
     {
+      "id": "tt13609648",
+      "type": "movie",
+      "name": "Rozważna i romantyczna",
+      "posterShape": "poster",
+      "description": "Urocza, dowcipna i głęboko poruszająca opowieść o miłości i siostrzeństwie.",
+      "poster": "https://image.tmdb.org/t/p/w500/gmt2pP075Gz7mIEmU89vvGoTRTW.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/tIcONOFK9D3F89ETK8DBS1hIwVF.jpg",
+      "releaseInfo": "2026",
+      "imdbRating": "7.1",
+      "genres": [
+        "Dramat",
+        "Romans"
+      ]
+    },
+    {
+      "id": "tt10375624",
+      "type": "movie",
+      "name": "Wiadomości dla Isabelle",
+      "posterShape": "poster",
+      "description": "Zabawne wyznania młodej kobiety nagrywane na pocztę głosową jej zmarłej siostry przez przypadek trafiają do nieznajomego, który zaczyna się w niej zakochiwać.",
+      "poster": "https://image.tmdb.org/t/p/w500/canZTWSxACSnAluir3dCtMxKpA1.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/2WU6Y6aonzD6uAaCmNnEFlesxxJ.jpg",
+      "releaseInfo": "2026",
+      "imdbRating": "7.2",
+      "genres": [
+        "Romans",
+        "Komedia",
+        "Dramat"
+      ]
+    },
+    {
+      "id": "tt14173636",
+      "type": "movie",
+      "name": "Zaproszenie",
+      "posterShape": "poster",
+      "description": "Małżeństwo Joe i Angeli wisi na włosku. Kiedy zapraszają na kolację swoich tajemniczych sąsiadów z mieszkania powyżej, wieczór przybiera zupełnie nieoczekiwany obrót. Czy na nowo rozpalili między sobą iskrę, czy też zapalili lont, który dop",
+      "poster": "https://image.tmdb.org/t/p/w500/a1ZdjJ5fG8XVOPUI9639X3L6OkJ.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/lEwqBGNR65KZv6Ej5ufcmhZu2y2.jpg",
+      "releaseInfo": "2026",
+      "imdbRating": "7.4",
+      "genres": [
+        "Komedia",
+        "Dramat",
+        "Romans"
+      ]
+    },
+    {
+      "id": "tt39126701",
+      "type": "movie",
+      "name": "Miłość na Gwiazdkę: spełnione życzenie",
+      "posterShape": "poster",
+      "description": "Po nieudanej randce w ciemno Lindsey i Philip przypadkowo wpadają na siebie w Walt Disney World Resort, gdzie jedno świąteczne życzenie daje im szansę na wspólne „i żyli długo i szczęśliwie”.",
+      "poster": "https://image.tmdb.org/t/p/w500/rcVNIggskAKC26W1dd4U4r8duTz.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/ckxSssQZ0EeD9Glsg4VJwe9DKIa.jpg",
+      "releaseInfo": "2026",
+      "imdbRating": "6.2",
+      "genres": [
+        "Romans",
+        "Komedia",
+        "film TV"
+      ]
+    },
+    {
       "id": "tt32432654",
       "type": "movie",
       "name": "Girls Like Girls",
@@ -24,7 +87,7 @@
       "poster": "https://image.tmdb.org/t/p/w500/l8gbeIft14iCQKLrVZNmCgNe3sA.jpg",
       "background": "https://image.tmdb.org/t/p/w1280/9vVJCgiUJXbUSFOz1P4QOxHYnUU.jpg",
       "releaseInfo": "2026",
-      "imdbRating": "7.3",
+      "imdbRating": "7.2",
       "genres": [
         "Romans",
         "Fantasy",
@@ -62,69 +125,6 @@
       ]
     },
     {
-      "id": "tt13609648",
-      "type": "movie",
-      "name": "Rozważna i romantyczna",
-      "posterShape": "poster",
-      "description": "Urocza, dowcipna i głęboko poruszająca opowieść o miłości i siostrzeństwie.",
-      "poster": "https://image.tmdb.org/t/p/w500/gmt2pP075Gz7mIEmU89vvGoTRTW.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/tIcONOFK9D3F89ETK8DBS1hIwVF.jpg",
-      "releaseInfo": "2026",
-      "imdbRating": "7.1",
-      "genres": [
-        "Dramat",
-        "Romans"
-      ]
-    },
-    {
-      "id": "tt14173636",
-      "type": "movie",
-      "name": "Zaproszenie",
-      "posterShape": "poster",
-      "description": "Małżeństwo Joe i Angeli wisi na włosku. Kiedy zapraszają na kolację swoich tajemniczych sąsiadów z mieszkania powyżej, wieczór przybiera zupełnie nieoczekiwany obrót. Czy na nowo rozpalili między sobą iskrę, czy też zapalili lont, który dop",
-      "poster": "https://image.tmdb.org/t/p/w500/a1ZdjJ5fG8XVOPUI9639X3L6OkJ.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/lEwqBGNR65KZv6Ej5ufcmhZu2y2.jpg",
-      "releaseInfo": "2026",
-      "imdbRating": "7.4",
-      "genres": [
-        "Komedia",
-        "Dramat",
-        "Romans"
-      ]
-    },
-    {
-      "id": "tt10375624",
-      "type": "movie",
-      "name": "Wiadomości dla Isabelle",
-      "posterShape": "poster",
-      "description": "Zabawne wyznania młodej kobiety nagrywane na pocztę głosową jej zmarłej siostry przez przypadek trafiają do nieznajomego, który zaczyna się w niej zakochiwać.",
-      "poster": "https://image.tmdb.org/t/p/w500/canZTWSxACSnAluir3dCtMxKpA1.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/2WU6Y6aonzD6uAaCmNnEFlesxxJ.jpg",
-      "releaseInfo": "2026",
-      "imdbRating": "7.2",
-      "genres": [
-        "Romans",
-        "Komedia",
-        "Dramat"
-      ]
-    },
-    {
-      "id": "tt39126701",
-      "type": "movie",
-      "name": "Miłość na Gwiazdkę: spełnione życzenie",
-      "posterShape": "poster",
-      "description": "Po nieudanej randce w ciemno Lindsey i Philip przypadkowo wpadają na siebie w Walt Disney World Resort, gdzie jedno świąteczne życzenie daje im szansę na wspólne „i żyli długo i szczęśliwie”.",
-      "poster": "https://image.tmdb.org/t/p/w500/rcVNIggskAKC26W1dd4U4r8duTz.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/ckxSssQZ0EeD9Glsg4VJwe9DKIa.jpg",
-      "releaseInfo": "2026",
-      "imdbRating": "6.3",
-      "genres": [
-        "Romans",
-        "Komedia",
-        "film TV"
-      ]
-    },
-    {
       "id": "tt34384900",
       "type": "movie",
       "name": "Miłość twojego życia",
@@ -134,21 +134,6 @@
       "background": "https://image.tmdb.org/t/p/w1280/4hneB0UFKOZAGJHqJ3VhDcG72uH.jpg",
       "releaseInfo": "2026",
       "imdbRating": "6.5",
-      "genres": [
-        "Romans",
-        "Dramat"
-      ]
-    },
-    {
-      "id": "tt36429458",
-      "type": "movie",
-      "name": "Żyjemy dalej",
-      "posterShape": "poster",
-      "description": "Kiedy Anika – młoda samotna matka walcząca o utrzymanie rodziny – zaczyna wymieniać listy z Carouselem, skazanym odbywającym karę pozbawienia wolności, rodzi się między nimi nieoczekiwana więź na odległość, która przeradza się w coś zupełni",
-      "poster": "https://image.tmdb.org/t/p/w500/8WjHUmtpP0c1wJ0IQQwi20gnaau.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/nDScZ6YR2nfNCeK5bmJ1ujb355b.jpg",
-      "releaseInfo": "2026",
-      "imdbRating": "6.6",
       "genres": [
         "Romans",
         "Dramat"
@@ -167,6 +152,21 @@
       "genres": [
         "Romans",
         "Komedia"
+      ]
+    },
+    {
+      "id": "tt36429458",
+      "type": "movie",
+      "name": "Żyjemy dalej",
+      "posterShape": "poster",
+      "description": "Kiedy Anika – młoda samotna matka walcząca o utrzymanie rodziny – zaczyna wymieniać listy z Carouselem, skazanym odbywającym karę pozbawienia wolności, rodzi się między nimi nieoczekiwana więź na odległość, która przeradza się w coś zupełni",
+      "poster": "https://image.tmdb.org/t/p/w500/8WjHUmtpP0c1wJ0IQQwi20gnaau.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/nDScZ6YR2nfNCeK5bmJ1ujb355b.jpg",
+      "releaseInfo": "2026",
+      "imdbRating": "6.6",
+      "genres": [
+        "Romans",
+        "Dramat"
       ]
     },
     {

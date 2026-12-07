@@ -5,7 +5,7 @@
       "type": "movie",
       "name": "20 dni w Mariupolu",
       "posterShape": "poster",
-      "description": "✨ AI Pick: Bezwzględny, surowy dokument ukazujący piekło wojny w Mariupolu bez upiększeń.\n\nBezkompromisowy dokument, którego nie da się zapomnieć: wstrząsająca relacja dokumentująca zagładę tytułowego miasta, autorstwa jedynego dziennikarza, który pozostał w nim do końca. Film Czernowa, który z narażeniem życia rejestrował rosyjs",
+      "description": "✨ AI Pick: Bezkompromisowy dokument wojenny ukazujący brutalną prawdę bez taryfy ulgowej.\n\nBezkompromisowy dokument, którego nie da się zapomnieć: wstrząsająca relacja dokumentująca zagładę tytułowego miasta, autorstwa jedynego dziennikarza, który pozostał w nim do końca. Film Czernowa, który z narażeniem życia rejestrował rosyjs",
       "poster": "https://image.tmdb.org/t/p/w500/zIRp1IeuPh4GgqFCH3y0DQuY9xP.jpg",
       "background": "https://image.tmdb.org/t/p/w1280/986n9SAXsuxpPJzFAWK3azPknX0.jpg",
       "releaseInfo": "2023",
@@ -20,7 +20,7 @@
       "type": "movie",
       "name": "Ennio",
       "posterShape": "poster",
-      "description": "Portret Ennio Morricone, najpopularniejszego i najbardziej płodnego kompozytora filmowego XX wieku, ulubieńca międzynarodowej publiczności, dwukrotnego zdobywcy Oscara i autora ponad pięciuset niezapomnianych partytur.",
+      "description": "✨ AI Pick: Pasjonujący dokument o genialnym twórcy, bogaty w autentyzm artystycznego świata.\n\nPortret Ennio Morricone, najpopularniejszego i najbardziej płodnego kompozytora filmowego XX wieku, ulubieńca międzynarodowej publiczności, dwukrotnego zdobywcy Oscara i autora ponad pięciuset niezapomnianych partytur.",
       "poster": "https://image.tmdb.org/t/p/w500/4nVy5CpU94O1bfBFXsDx67x2C4a.jpg",
       "background": "https://image.tmdb.org/t/p/w1280/iytQNneOp4lNSKktRh9T6Fo3UXk.jpg",
       "releaseInfo": "2022",
@@ -61,20 +61,6 @@
       ]
     },
     {
-      "id": "tt27902121",
-      "type": "movie",
-      "name": "Super/Man: Historia Christophera Reeve'a",
-      "posterShape": "poster",
-      "description": "Dokument przedstawia historię życia Christophera Reeve'a, aktora wsławionego rolą Supermana, który po feralnym upadku z konia został sparaliżowany. Zdarzenie to przyczyniło się do jego aktywności na rzecz leczenia urazów kręgosłupa i wsparc",
-      "poster": "https://image.tmdb.org/t/p/w500/73WchlI0Hj4HQd0T2KOztKquOek.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/xD3ePiiueSrWp4aXtZNrWhzLrlh.jpg",
-      "releaseInfo": "2024",
-      "imdbRating": "8.0",
-      "genres": [
-        "Dokumentalny"
-      ]
-    },
-    {
       "id": "tt16116174",
       "type": "movie",
       "name": "Harry Potter - 20. rocznica: Powrót do Hogwartu",
@@ -83,6 +69,20 @@
       "poster": "https://image.tmdb.org/t/p/w500/eNlowVKlETwEM7goBYAJ4nEjYm5.jpg",
       "background": "https://image.tmdb.org/t/p/w1280/8rft8A9nH43IReybFtYt21ezfMK.jpg",
       "releaseInfo": "2022",
+      "imdbRating": "8.0",
+      "genres": [
+        "Dokumentalny"
+      ]
+    },
+    {
+      "id": "tt27902121",
+      "type": "movie",
+      "name": "Super/Man: Historia Christophera Reeve'a",
+      "posterShape": "poster",
+      "description": "Dokument przedstawia historię życia Christophera Reeve'a, aktora wsławionego rolą Supermana, który po feralnym upadku z konia został sparaliżowany. Zdarzenie to przyczyniło się do jego aktywności na rzecz leczenia urazów kręgosłupa i wsparc",
+      "poster": "https://image.tmdb.org/t/p/w500/73WchlI0Hj4HQd0T2KOztKquOek.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/xD3ePiiueSrWp4aXtZNrWhzLrlh.jpg",
+      "releaseInfo": "2024",
       "imdbRating": "8.0",
       "genres": [
         "Dokumentalny"
@@ -117,6 +117,20 @@
       ]
     },
     {
+      "id": "tt16227014",
+      "type": "movie",
+      "name": "Wulkan miłości",
+      "posterShape": "poster",
+      "description": "Katia i Maurice Krafftowie kochali dwie rzeczy — siebie nawzajem i wulkany. Para ta wędrowała po całej kuli ziemskiej, goniąc za wybuchami wulkanów i dokumentując swoje odkrycia. Zginęli w 1991 roku, ale pozostawili po sobie spuściznę, któr",
+      "poster": "https://image.tmdb.org/t/p/w500/5PYQakGkEK4FrWOD5lscCvUrKQI.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/3oRwn7WIMt4Vtw65mnydDQHthwQ.jpg",
+      "releaseInfo": "2022",
+      "imdbRating": "7.6",
+      "genres": [
+        "Dokumentalny"
+      ]
+    },
+    {
       "id": "tt21819250",
       "type": "movie",
       "name": "Selena Gomez: nic o mnie beze mnie",
@@ -129,20 +143,6 @@
       "genres": [
         "Dokumentalny",
         "Muzyczny"
-      ]
-    },
-    {
-      "id": "tt16227014",
-      "type": "movie",
-      "name": "Wulkan miłości",
-      "posterShape": "poster",
-      "description": "Katia i Maurice Krafftowie kochali dwie rzeczy — siebie nawzajem i wulkany. Para ta wędrowała po całej kuli ziemskiej, goniąc za wybuchami wulkanów i dokumentując swoje odkrycia. Zginęli w 1991 roku, ale pozostawili po sobie spuściznę, któr",
-      "poster": "https://image.tmdb.org/t/p/w500/5PYQakGkEK4FrWOD5lscCvUrKQI.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/3oRwn7WIMt4Vtw65mnydDQHthwQ.jpg",
-      "releaseInfo": "2022",
-      "imdbRating": "7.6",
-      "genres": [
-        "Dokumentalny"
       ]
     }
   ]
