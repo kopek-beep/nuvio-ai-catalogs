@@ -1,11 +1,30 @@
 {
   "metas": [
     {
+      "id": "tt19500164",
+      "type": "movie",
+      "name": "Nimona",
+      "posterShape": "poster",
+      "description": "🔊 PL dubbing lub lektor\n\nRycerz wplątany w tragiczną zbrodnię łączy siły z waleczną zmiennokształtną nastolatką, aby oczyścić swoje imię. Ale co jeśli to ona jest potworem, którego ma zgładzić?",
+      "poster": "https://image.tmdb.org/t/p/w500/2NQljeavtfl22207D1kxLpa4LS3.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/sidvlo7V8VMyskNKGwua0Tarbol.jpg",
+      "releaseInfo": "2023",
+      "imdbRating": "7.5",
+      "genres": [
+        "Animacja",
+        "Familijny",
+        "Fantasy",
+        "Przygodowy",
+        "Sci-Fi",
+        "Akcja"
+      ]
+    },
+    {
       "id": "tt0098058",
       "type": "movie",
       "name": "Pan Samochodzik i praskie tajemnice",
       "posterShape": "poster",
-      "description": "✨ AI Pick: Klasyczna polska przygoda młodzieżowa z tajemnicami w tle.\n\n🎙️ Polski oryginał\n\nW młodzieżowej konwencji przygody pana Samochodzika w Pradze - osnute na intrydze związanej z postacią Davida Katza.",
+      "description": "🎙️ Polski oryginał\n\nW młodzieżowej konwencji przygody pana Samochodzika w Pradze - osnute na intrydze związanej z postacią Davida Katza.",
       "poster": "https://image.tmdb.org/t/p/w500/ckc87DS3IINVcRoEsYcAA4mgsIj.jpg",
       "releaseInfo": "1989",
       "imdbRating": "4.6",
@@ -31,21 +50,37 @@
       ]
     },
     {
-      "id": "tt19500164",
+      "id": "tt4900148",
       "type": "movie",
-      "name": "Nimona",
+      "name": "Elio",
       "posterShape": "poster",
-      "description": "🔊 PL dubbing lub lektor\n\nRycerz wplątany w tragiczną zbrodnię łączy siły z waleczną zmiennokształtną nastolatką, aby oczyścić swoje imię. Ale co jeśli to ona jest potworem, którego ma zgładzić?",
-      "poster": "https://image.tmdb.org/t/p/w500/2NQljeavtfl22207D1kxLpa4LS3.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/sidvlo7V8VMyskNKGwua0Tarbol.jpg",
-      "releaseInfo": "2023",
-      "imdbRating": "7.5",
+      "description": "🔊 PL dubbing lub lektor\n\nElio, słabszy zawodnik z bujną wyobraźnią, zostaje nieumyślnie przesłany do Komuny, międzyplanetarnej organizacji zrzeszającej przedstawicieli z odległych galaktyk. Elio, błędnie zidentyfikowany jako ambasador Ziemi w reszcie wszechświata i",
+      "poster": "https://image.tmdb.org/t/p/w500/wV8V92x1Tp1FDSMAHjRC6RGFiSn.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/ukPu5xYOBAnh5H46uK4aQOirW2b.jpg",
+      "releaseInfo": "2025",
+      "imdbRating": "6.6",
       "genres": [
         "Animacja",
-        "Familijny",
-        "Fantasy",
         "Przygodowy",
         "Sci-Fi",
+        "Familijny",
+        "Komedia"
+      ]
+    },
+    {
+      "id": "tt2054778",
+      "type": "movie",
+      "name": "Hot Wheels AcceleRacers 1: Restart",
+      "posterShape": "poster",
+      "description": "🔊 PL dubbing lub lektor\n\nHot Wheels to najpopularniejsza marka samochodów dla chłopców. Tym razem w filmowej odsłonie: Doktor Peter Tezla odkrywa tajemniczą, starożytna technologię. Wielki wyścig trwa - jeszcze szybszy i bardziej skomplikowany! Film pełnometrażowy.",
+      "poster": "https://image.tmdb.org/t/p/w500/i0k5Biew92QcBgrAW3ho8nXzsbI.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/hUvyLAk7IVqrbXxgxYcqvsrRjso.jpg",
+      "releaseInfo": "2005",
+      "imdbRating": "7.9",
+      "genres": [
+        "Sci-Fi",
+        "Familijny",
+        "Animacja",
         "Akcja"
       ]
     },
@@ -63,24 +98,6 @@
         "Familijny",
         "Sci-Fi",
         "film TV"
-      ]
-    },
-    {
-      "id": "tt4900148",
-      "type": "movie",
-      "name": "Elio",
-      "posterShape": "poster",
-      "description": "🔊 PL dubbing lub lektor\n\nElio, słabszy zawodnik z bujną wyobraźnią, zostaje nieumyślnie przesłany do Komuny, międzyplanetarnej organizacji zrzeszającej przedstawicieli z odległych galaktyk. Elio, błędnie zidentyfikowany jako ambasador Ziemi w reszcie wszechświata i",
-      "poster": "https://image.tmdb.org/t/p/w500/wV8V92x1Tp1FDSMAHjRC6RGFiSn.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/ukPu5xYOBAnh5H46uK4aQOirW2b.jpg",
-      "releaseInfo": "2025",
-      "imdbRating": "6.6",
-      "genres": [
-        "Animacja",
-        "Przygodowy",
-        "Sci-Fi",
-        "Familijny",
-        "Komedia"
       ]
     },
     {
@@ -103,23 +120,6 @@
       ]
     },
     {
-      "id": "tt2054778",
-      "type": "movie",
-      "name": "Hot Wheels AcceleRacers 1: Restart",
-      "posterShape": "poster",
-      "description": "🔊 PL dubbing lub lektor\n\nHot Wheels to najpopularniejsza marka samochodów dla chłopców. Tym razem w filmowej odsłonie: Doktor Peter Tezla odkrywa tajemniczą, starożytna technologię. Wielki wyścig trwa - jeszcze szybszy i bardziej skomplikowany! Film pełnometrażowy.",
-      "poster": "https://image.tmdb.org/t/p/w500/i0k5Biew92QcBgrAW3ho8nXzsbI.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/hUvyLAk7IVqrbXxgxYcqvsrRjso.jpg",
-      "releaseInfo": "2005",
-      "imdbRating": "7.9",
-      "genres": [
-        "Sci-Fi",
-        "Familijny",
-        "Animacja",
-        "Akcja"
-      ]
-    },
-    {
       "id": "tt0230011",
       "type": "movie",
       "name": "Atlantyda. Zaginiony ląd",
@@ -133,24 +133,6 @@
         "Animacja",
         "Familijny",
         "Przygodowy",
-        "Sci-Fi"
-      ]
-    },
-    {
-      "id": "tt15352542",
-      "type": "movie",
-      "name": "Looney Tunes. Porky i Daffy ratują świat",
-      "posterShape": "poster",
-      "description": "🎙️ PL dubbing prawdopodobny · 📺 Amazon Prime Video, Player, Amazon Video\n\nKaczor Daffy i Prosiak Porky to bohaterowie jedyni w swoim rodzaju. Nazwanie ich przyjaźni „szorstką” to kurtuazja, bo czasami bywa w tym związku więcej niż burzliwie. Tym razem Daffy i Porky muszą wziąć na barki losy swego miasteczka i cał",
-      "poster": "https://image.tmdb.org/t/p/w500/7XMG7Rf8BK8GrbJ2NZgEfoBUpPq.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/5U3VLeWr2H4Nd3G7IkHItFimsIz.jpg",
-      "releaseInfo": "2024",
-      "imdbRating": "6.7",
-      "genres": [
-        "Familijny",
-        "Komedia",
-        "Przygodowy",
-        "Animacja",
         "Sci-Fi"
       ]
     },
@@ -169,22 +151,6 @@
         "Animacja",
         "Familijny",
         "Sci-Fi"
-      ]
-    },
-    {
-      "id": "tt11655566",
-      "type": "movie",
-      "name": "Lilo i Stich",
-      "posterShape": "poster",
-      "description": "📝 PL lektor lub napisy\n\nSzalenie zabawna i wzruszająca historia samotnej dziewczyny z Hawajów i zbiegłego kosmity, który pomaga jej pojednać się z rozbitą rodziną.",
-      "poster": "https://image.tmdb.org/t/p/w500/bsvtqtXdlO5i7sdt0igQyu40OqF.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/7Zx3wDG5bBtcfk8lcnCWDOLM4Y4.jpg",
-      "releaseInfo": "2025",
-      "imdbRating": "6.7",
-      "genres": [
-        "Familijny",
-        "Sci-Fi",
-        "Komedia"
       ]
     },
     {
@@ -207,6 +173,24 @@
       ]
     },
     {
+      "id": "tt15352542",
+      "type": "movie",
+      "name": "Looney Tunes. Porky i Daffy ratują świat",
+      "posterShape": "poster",
+      "description": "🎙️ PL dubbing prawdopodobny · 📺 Amazon Prime Video, Player, Amazon Video\n\nKaczor Daffy i Prosiak Porky to bohaterowie jedyni w swoim rodzaju. Nazwanie ich przyjaźni „szorstką” to kurtuazja, bo czasami bywa w tym związku więcej niż burzliwie. Tym razem Daffy i Porky muszą wziąć na barki losy swego miasteczka i cał",
+      "poster": "https://image.tmdb.org/t/p/w500/7XMG7Rf8BK8GrbJ2NZgEfoBUpPq.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/5U3VLeWr2H4Nd3G7IkHItFimsIz.jpg",
+      "releaseInfo": "2024",
+      "imdbRating": "6.7",
+      "genres": [
+        "Familijny",
+        "Komedia",
+        "Przygodowy",
+        "Animacja",
+        "Sci-Fi"
+      ]
+    },
+    {
       "id": "tt3919322",
       "type": "movie",
       "name": "Scooby Doo i Frankenstrachy",
@@ -222,6 +206,22 @@
         "Tajemnica",
         "Komedia",
         "Sci-Fi"
+      ]
+    },
+    {
+      "id": "tt11655566",
+      "type": "movie",
+      "name": "Lilo i Stich",
+      "posterShape": "poster",
+      "description": "📝 PL lektor lub napisy\n\nSzalenie zabawna i wzruszająca historia samotnej dziewczyny z Hawajów i zbiegłego kosmity, który pomaga jej pojednać się z rozbitą rodziną.",
+      "poster": "https://image.tmdb.org/t/p/w500/bsvtqtXdlO5i7sdt0igQyu40OqF.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/7Zx3wDG5bBtcfk8lcnCWDOLM4Y4.jpg",
+      "releaseInfo": "2025",
+      "imdbRating": "6.7",
+      "genres": [
+        "Familijny",
+        "Sci-Fi",
+        "Komedia"
       ]
     },
     {

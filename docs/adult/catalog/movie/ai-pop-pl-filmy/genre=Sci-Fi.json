@@ -1,18 +1,17 @@
 {
   "metas": [
     {
-      "id": "tt0482571",
+      "id": "tt0078748",
       "type": "movie",
-      "name": "Prestiż",
+      "name": "Obcy: 8 pasażer Nostromo",
       "posterShape": "poster",
-      "description": "✨ AI Pick: Zacięta, podszyta obsesją rywalizacja iluzjonistów z gęstą, wiktoriańską atmosferą.\n\nTajemnicza opowieść o dwóch iluzjonistach między którymi rodzi się zażarta rywalizacja, która przeradza się w wojnę na sztuczki i nieposkromione pragnienie odkrycia tajemnic zawodowych rywala. Gdy nadchodzi chwila konfrontacji obu bohaterów",
-      "poster": "https://image.tmdb.org/t/p/w500/osBXpsFTRtpXpnxo81XRceymWNj.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/yaExZh6qE2cfyK3o4kAMEq0mkgy.jpg",
-      "releaseInfo": "2006",
-      "imdbRating": "8.5",
+      "description": "✨ AI Pick: Klaustrofobiczny, powolny majstersztyk budowania osaczającego, organicznego lęku.\n\nW pierwszym rozdziale przerażającej sagi \"Obcy\", załoga statku Nostromo odpowiada na sygnał wołania o pomoc pochodzący z opustoszałej planety i odkrywa śmiercionośną formę życia, która wykorzystuje ludzkie ciało do swego rozwoju. Teraz wszy",
+      "poster": "https://image.tmdb.org/t/p/w500/nJmcM3Kw0vOeaErYu9pIzKs9ZRW.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/gZbcm1ADEXuxs1TsBVOBdk4heGI.jpg",
+      "releaseInfo": "1979",
+      "imdbRating": "8.4",
       "genres": [
-        "Dramat",
-        "Tajemnica",
+        "Horror",
         "Sci-Fi"
       ]
     },
@@ -21,7 +20,7 @@
       "type": "movie",
       "name": "Łowca androidów",
       "posterShape": "poster",
-      "description": "✨ AI Pick: Kamieniem węgielnym cyberpunku jest mroczna, deszczowa i egzystencjalna opowieść o replikantach.\n\n\"Blade Runner\" opowiada o historii jednego z Łowców Androidów, Ricka Deckarda. Replikanci, bo tak nazwano tych androidów, byli używani do niebezpiecznych badań i kolonizacji innych planet. Po krwawym buncie zespołu androidów na pozaziemskie",
+      "description": "✨ AI Pick: Posępny, kontemplacyjny neonoir stawiający kluczowe pytania o ludzką tożsamość.\n\n\"Blade Runner\" opowiada o historii jednego z Łowców Androidów, Ricka Deckarda. Replikanci, bo tak nazwano tych androidów, byli używani do niebezpiecznych badań i kolonizacji innych planet. Po krwawym buncie zespołu androidów na pozaziemskie",
       "poster": "https://image.tmdb.org/t/p/w500/ulibbSdDYniRyx110vhrJyNd3GL.jpg",
       "background": "https://image.tmdb.org/t/p/w1280/2spEHYDcyE9r9mS7AFEscfKVDzO.jpg",
       "releaseInfo": "1982",
@@ -33,11 +32,27 @@
       ]
     },
     {
+      "id": "tt0482571",
+      "type": "movie",
+      "name": "Prestiż",
+      "posterShape": "poster",
+      "description": "✨ AI Pick: Gęsty thriller o niszczącej obsesji, niejednoznacznej moralności i rywalizacji.\n\nTajemnicza opowieść o dwóch iluzjonistach między którymi rodzi się zażarta rywalizacja, która przeradza się w wojnę na sztuczki i nieposkromione pragnienie odkrycia tajemnic zawodowych rywala. Gdy nadchodzi chwila konfrontacji obu bohaterów",
+      "poster": "https://image.tmdb.org/t/p/w500/osBXpsFTRtpXpnxo81XRceymWNj.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/yaExZh6qE2cfyK3o4kAMEq0mkgy.jpg",
+      "releaseInfo": "2006",
+      "imdbRating": "8.5",
+      "genres": [
+        "Dramat",
+        "Tajemnica",
+        "Sci-Fi"
+      ]
+    },
+    {
       "id": "tt1375666",
       "type": "movie",
       "name": "Incepcja",
       "posterShape": "poster",
-      "description": "✨ AI Pick: Inteligentny thriller psychologiczny manipulujący percepcją widza w złożonej intrydze.\n\nDom Cobb jest niezwykle sprawnym złodziejem, mistrzem w wydobywaniu wartościowych sekretów ukrytych głęboko w świadomości podczas fazy snu, kiedy umysł jest najbardziej wrażliwy. Wyjątkowe umiejętności Cobba uczyniły z niego ważnego gracza",
+      "description": "Dom Cobb jest niezwykle sprawnym złodziejem, mistrzem w wydobywaniu wartościowych sekretów ukrytych głęboko w świadomości podczas fazy snu, kiedy umysł jest najbardziej wrażliwy. Wyjątkowe umiejętności Cobba uczyniły z niego ważnego gracza",
       "poster": "https://image.tmdb.org/t/p/w500/efvcvRgOAZgFC2hrPUa6YqrE1KG.jpg",
       "background": "https://image.tmdb.org/t/p/w1280/8ZTVqvKDQ8emSGUEMjsS4yHAwrp.jpg",
       "releaseInfo": "2010",
@@ -46,68 +61,6 @@
         "Akcja",
         "Sci-Fi",
         "Kryminał"
-      ]
-    },
-    {
-      "id": "tt0078748",
-      "type": "movie",
-      "name": "Obcy: 8 pasażer Nostromo",
-      "posterShape": "poster",
-      "description": "✨ AI Pick: Klaustrofobiczny, przerażający horror Sci-Fi z gęstą atmosferą osaczenia w kosmosie.\n\nW pierwszym rozdziale przerażającej sagi \"Obcy\", załoga statku Nostromo odpowiada na sygnał wołania o pomoc pochodzący z opustoszałej planety i odkrywa śmiercionośną formę życia, która wykorzystuje ludzkie ciało do swego rozwoju. Teraz wszy",
-      "poster": "https://image.tmdb.org/t/p/w500/nJmcM3Kw0vOeaErYu9pIzKs9ZRW.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/gZbcm1ADEXuxs1TsBVOBdk4heGI.jpg",
-      "releaseInfo": "1979",
-      "imdbRating": "8.4",
-      "genres": [
-        "Horror",
-        "Sci-Fi"
-      ]
-    },
-    {
-      "id": "tt0133093",
-      "type": "movie",
-      "name": "Matrix",
-      "posterShape": "poster",
-      "description": "Thomas Anderson wiedzie podwójne życie - na co dzień pracuje w koncernie Meta Cortechs jako programista, prywatnie jest genialnym hackerem, działającym pod nickiem Neo. Pewnego dnia nawiązuje z nim kontakt tajemniczy Morfeusz - człowiek, kt",
-      "poster": "https://image.tmdb.org/t/p/w500/xiCMLkZOVlxFbvWJMHuf4FJvnuX.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/tlm8UkiQsitc8rSuIAscQDCnP8d.jpg",
-      "releaseInfo": "1999",
-      "imdbRating": "8.7",
-      "genres": [
-        "Akcja",
-        "Sci-Fi"
-      ]
-    },
-    {
-      "id": "tt0076759",
-      "type": "movie",
-      "name": "Gwiezdne wojny",
-      "posterShape": "poster",
-      "description": "Gwiezdne wojny: Część IV - Nowa nadzieja  Rycerze Jedi zostali wytępieni, a Imperium żelazną ręka sprawuje rządy nad całą galaktyką. Mała grupa Rebeliantów podejmuje walkę kradnąc tajne plany najpotężniejszej broni Imperium - tzw. Gwiazdy Ś",
-      "poster": "https://image.tmdb.org/t/p/w500/A9GSgK58GgzllTIi7eZ2BjqvOwF.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/zqkmTXzjkAgXmEWLRsY4UpTWCeo.jpg",
-      "releaseInfo": "1977",
-      "imdbRating": "8.6",
-      "genres": [
-        "Przygodowy",
-        "Akcja",
-        "Sci-Fi"
-      ]
-    },
-    {
-      "id": "tt0088763",
-      "type": "movie",
-      "name": "Powrót do przyszłości",
-      "posterShape": "poster",
-      "description": "Połowa lat 80, miasteczko Hill Valley... Młody, sympatyczny Marty (Michael J. Fox) przyjaźni się z pewnym osobliwym, starszym człowiekiem, doktorem Emmetem Brownem (Christopher Lloyd). Kiedy Marty przenosi się w czasie za pomocą wehikułu cz",
-      "poster": "https://image.tmdb.org/t/p/w500/2fEoQxuMRzebtqwHICuyM6B0HTH.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/5bzPWQ2dFUl2aZKkp7ILJVVkRed.jpg",
-      "releaseInfo": "1985",
-      "imdbRating": "8.5",
-      "genres": [
-        "Przygodowy",
-        "Komedia",
-        "Sci-Fi"
       ]
     },
     {
@@ -121,38 +74,6 @@
       "releaseInfo": "2021",
       "imdbRating": "8.0",
       "genres": [
-        "Sci-Fi",
-        "Przygodowy"
-      ]
-    },
-    {
-      "id": "tt0848228",
-      "type": "movie",
-      "name": "Avengers",
-      "posterShape": "poster",
-      "description": "W obliczu globalnego zagrożenia Nick Fury, szef międzynarodowej agencji S.H.I.E.L.D. czuwającej nad światowym bezpieczeństwem, musi skompletować niezwykłą drużynę, która będzie potrafiła stawić czoła bezwzględnemu wrogowi. Iron Man, Thor, K",
-      "poster": "https://image.tmdb.org/t/p/w500/RYMX2wcKCBAr24UyPD7xwmjaTn.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/9BBTo63ANSmhC4e6r62OJFuK2GL.jpg",
-      "releaseInfo": "2012",
-      "imdbRating": "8.0",
-      "genres": [
-        "Sci-Fi",
-        "Akcja",
-        "Przygodowy"
-      ]
-    },
-    {
-      "id": "tt0371746",
-      "type": "movie",
-      "name": "Iron Man",
-      "posterShape": "poster",
-      "description": "\"Iron Man\" to historia miliardera, przemysłowca i genialnego wynalazcy Tony’ego Starka (Robert Downey Jr.), szefa Stark Industries, głównego dostawcy broni dla rządu USA. Beztroski styl życia Tony’ego zmienia się na zawsze, kiedy po testach",
-      "poster": "https://image.tmdb.org/t/p/w500/78lPtwv72eTNqFW9COBYI0dWDJa.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/cKvDv2LpwVEqbdXWoQl4XgGN6le.jpg",
-      "releaseInfo": "2008",
-      "imdbRating": "7.9",
-      "genres": [
-        "Akcja",
         "Sci-Fi",
         "Przygodowy"
       ]
@@ -174,68 +95,50 @@
       ]
     },
     {
-      "id": "tt2250912",
+      "id": "tt0133093",
       "type": "movie",
-      "name": "Spider-Man: Homecoming",
+      "name": "Matrix",
       "posterShape": "poster",
-      "description": "Młody Peter Parker / Spider-Man (Tom Holland), który zadebiutował w filmie \"Kapitan Ameryka: Wojna bohaterów\", zaczyna rozumieć i kontrolować nowo odkrytą tożsamość super bohatera. Po wstrząsających doświadczeniach z Avengersami, Peter wrac",
-      "poster": "https://image.tmdb.org/t/p/w500/2lY3hLaHnMhsOSZxOhefzyhcE7x.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/fn4n6uOYcB6Uh89nbNPoU2w80RV.jpg",
-      "releaseInfo": "2017",
-      "imdbRating": "7.4",
+      "description": "Thomas Anderson wiedzie podwójne życie - na co dzień pracuje w koncernie Meta Cortechs jako programista, prywatnie jest genialnym hackerem, działającym pod nickiem Neo. Pewnego dnia nawiązuje z nim kontakt tajemniczy Morfeusz - człowiek, kt",
+      "poster": "https://image.tmdb.org/t/p/w500/xiCMLkZOVlxFbvWJMHuf4FJvnuX.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/tlm8UkiQsitc8rSuIAscQDCnP8d.jpg",
+      "releaseInfo": "1999",
+      "imdbRating": "8.7",
       "genres": [
         "Akcja",
-        "Przygodowy",
         "Sci-Fi"
       ]
     },
     {
-      "id": "tt10676052",
+      "id": "tt0088763",
       "type": "movie",
-      "name": "Fantastyczna 4: Pierwsze kroki",
+      "name": "Powrót do przyszłości",
       "posterShape": "poster",
-      "description": "Na tle tętniącego życiem, retrofuturystycznego świata inspirowanego latami 60. XX wieku, Pierwsza Rodzina Marvela jest zmuszona pogodzić rolę bohaterów z siłą więzi rodzinnych, broniąc jednocześnie Ziemi przed żarłocznym bogiem kosmosu o im",
-      "poster": "https://image.tmdb.org/t/p/w500/A22uCKwag8Yve79Hwc46nXWXHFw.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/s94NjfKkcSczZ1FembwmQZwsuwY.jpg",
-      "releaseInfo": "2025",
-      "imdbRating": "6.8",
+      "description": "Połowa lat 80, miasteczko Hill Valley... Młody, sympatyczny Marty (Michael J. Fox) przyjaźni się z pewnym osobliwym, starszym człowiekiem, doktorem Emmetem Brownem (Christopher Lloyd). Kiedy Marty przenosi się w czasie za pomocą wehikułu cz",
+      "poster": "https://image.tmdb.org/t/p/w500/2fEoQxuMRzebtqwHICuyM6B0HTH.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/5bzPWQ2dFUl2aZKkp7ILJVVkRed.jpg",
+      "releaseInfo": "1985",
+      "imdbRating": "8.5",
       "genres": [
-        "Sci-Fi",
         "Przygodowy",
-        "Akcja"
+        "Komedia",
+        "Sci-Fi"
       ]
     },
     {
-      "id": "tt10545296",
+      "id": "tt0076759",
       "type": "movie",
-      "name": "Igrzyska śmierci: Ballada ptaków i węży",
+      "name": "Gwiezdne wojny",
       "posterShape": "poster",
-      "description": "Dziesiąte Głodowe Igrzyska. Osiemnastoletni Coriolanus Snow chce skorzystać z szansy, jaką daje rola mentora. Jego potężny niegdyś ród podupadł i przyszłość chłopaka zależy od tego, czy zdoła pokonać konkurentów. Tyle że fortuna mu nie sprz",
-      "poster": "https://image.tmdb.org/t/p/w500/hTm3t6aSH4EC5Woisnwp8wjcEKQ.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/bk1TitfD4YIGrM6AvljonMCtfnl.jpg",
-      "releaseInfo": "2023",
-      "imdbRating": "6.6",
+      "description": "Gwiezdne wojny: Część IV - Nowa nadzieja  Rycerze Jedi zostali wytępieni, a Imperium żelazną ręka sprawuje rządy nad całą galaktyką. Mała grupa Rebeliantów podejmuje walkę kradnąc tajne plany najpotężniejszej broni Imperium - tzw. Gwiazdy Ś",
+      "poster": "https://image.tmdb.org/t/p/w500/A9GSgK58GgzllTIi7eZ2BjqvOwF.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/zqkmTXzjkAgXmEWLRsY4UpTWCeo.jpg",
+      "releaseInfo": "1977",
+      "imdbRating": "8.6",
       "genres": [
-        "Sci-Fi",
-        "Akcja",
-        "Przygodowy"
-      ]
-    },
-    {
-      "id": "tt1392170",
-      "type": "movie",
-      "name": "Igrzyska śmierci",
-      "posterShape": "poster",
-      "description": "Katniss pochodzi z Dwunastego Dystryktu, jednego z najbiedniejszych regionów w państwie Panem. Kiedy jej młodsza siostra zostaje wylosowana do udziału w Głodowych Igrzyskach, corocznym turnieju organizowanym przez bezwzględne władze, Katnis",
-      "poster": "https://image.tmdb.org/t/p/w500/kstugEPWNFAYucCpia16nA9vwKv.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/eVYChqJavS1DCXFeJE2lzVUMLKp.jpg",
-      "releaseInfo": "2012",
-      "imdbRating": "7.2",
-      "genres": [
-        "Sci-Fi",
         "Przygodowy",
         "Akcja",
-        "Thriller"
+        "Sci-Fi"
       ]
     },
     {
@@ -270,19 +173,35 @@
       ]
     },
     {
-      "id": "tt0499549",
+      "id": "tt0062622",
       "type": "movie",
-      "name": "Avatar",
+      "name": "2001: Odyseja kosmiczna",
       "posterShape": "poster",
-      "description": "Rok 2154. Jake Sully, sparaliżowany były żołnierz piechoty morskiej, otrzymuje szansę odzyskania zdrowego ciała. Musi jednak wziąć udział w specjalnym programie militarnym. Ma trafić na Pandorę, planetę zamieszkiwaną przez Na'vi - człekopod",
-      "poster": "https://image.tmdb.org/t/p/w500/6DfNtptjkIrevq4mDAB0XDXT0NO.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/vL5LR6WdxWPjLPFRLe133jXWsh5.jpg",
-      "releaseInfo": "2009",
-      "imdbRating": "7.9",
+      "description": "\"2001: Odyseja kosmiczna\" to wyprawa w krainę jutra, mapa ludzkiego przeznaczenia, droga do nieskończoności i fascynująca opowieść o starciu człowieka z maszyną - arcydzieło sztuki filmowej, które wyróżniono Oscarem za efekty specjalne. Ins",
+      "poster": "https://image.tmdb.org/t/p/w500/z5m9wsdN9qDP3zrxAiB76Zmui1q.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/w5IDXtifKntw0ajv2co7jFlTQDM.jpg",
+      "releaseInfo": "1968",
+      "imdbRating": "8.3",
       "genres": [
         "Sci-Fi",
-        "Akcja",
+        "Tajemnica",
         "Przygodowy"
+      ]
+    },
+    {
+      "id": "tt2250912",
+      "type": "movie",
+      "name": "Spider-Man: Homecoming",
+      "posterShape": "poster",
+      "description": "Młody Peter Parker / Spider-Man (Tom Holland), który zadebiutował w filmie \"Kapitan Ameryka: Wojna bohaterów\", zaczyna rozumieć i kontrolować nowo odkrytą tożsamość super bohatera. Po wstrząsających doświadczeniach z Avengersami, Peter wrac",
+      "poster": "https://image.tmdb.org/t/p/w500/2lY3hLaHnMhsOSZxOhefzyhcE7x.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/fn4n6uOYcB6Uh89nbNPoU2w80RV.jpg",
+      "releaseInfo": "2017",
+      "imdbRating": "7.4",
+      "genres": [
+        "Akcja",
+        "Przygodowy",
+        "Sci-Fi"
       ]
     },
     {
@@ -302,19 +221,19 @@
       ]
     },
     {
-      "id": "tt0062622",
+      "id": "tt0088247",
       "type": "movie",
-      "name": "2001: Odyseja kosmiczna",
+      "name": "Elektroniczny morderca",
       "posterShape": "poster",
-      "description": "\"2001: Odyseja kosmiczna\" to wyprawa w krainę jutra, mapa ludzkiego przeznaczenia, droga do nieskończoności i fascynująca opowieść o starciu człowieka z maszyną - arcydzieło sztuki filmowej, które wyróżniono Oscarem za efekty specjalne. Ins",
-      "poster": "https://image.tmdb.org/t/p/w500/z5m9wsdN9qDP3zrxAiB76Zmui1q.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/w5IDXtifKntw0ajv2co7jFlTQDM.jpg",
-      "releaseInfo": "1968",
-      "imdbRating": "8.3",
+      "description": "W roku 2029 Ziemię opanowują gigantyczne super-komputery dążące do zagłady całego rodzaju ludzkiego. Wysyłają w przeszłość niezniszczalnego cyborga, - Terminatora, - by zabił Sarę Connor, kobietę której nienarodzony jeszcze syn ma stać się",
+      "poster": "https://image.tmdb.org/t/p/w500/ipUwhiE1gR2vZ6wmUyWd8PSWtY5.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/ffdqHMWkh1h9MABwIfbfRJhgFW6.jpg",
+      "releaseInfo": "1984",
+      "imdbRating": "8.1",
       "genres": [
-        "Sci-Fi",
-        "Tajemnica",
-        "Przygodowy"
+        "Akcja",
+        "Thriller",
+        "Sci-Fi"
       ]
     },
     {
@@ -351,6 +270,22 @@
       ]
     },
     {
+      "id": "tt1825683",
+      "type": "movie",
+      "name": "Czarna Pantera",
+      "posterShape": "poster",
+      "description": "T’Challa (Chadwick Boseman) po śmierci swojego ojca, króla Wakandy, wraca do rodzinnego kraju, by objąć tron. Wkrótce Wakanda zostaje napadnięta przez dawnego wroga. W obliczu niebezpieczeństwa młody władca zbiera sojuszników i robi wszystk",
+      "poster": "https://image.tmdb.org/t/p/w500/hHR6hcnt4UQIH2306R6gYKPG6Y4.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/b6ZJZHUdMEFECvGiDpJjlfUWela.jpg",
+      "releaseInfo": "2018",
+      "imdbRating": "7.3",
+      "genres": [
+        "Akcja",
+        "Przygodowy",
+        "Sci-Fi"
+      ]
+    },
+    {
       "id": "tt5950044",
       "type": "movie",
       "name": "Superman",
@@ -367,31 +302,15 @@
       ]
     },
     {
-      "id": "tt0088247",
+      "id": "tt30825738",
       "type": "movie",
-      "name": "Elektroniczny morderca",
+      "name": "Gwiezdne wojny: Mandalorian i Grogu",
       "posterShape": "poster",
-      "description": "W roku 2029 Ziemię opanowują gigantyczne super-komputery dążące do zagłady całego rodzaju ludzkiego. Wysyłają w przeszłość niezniszczalnego cyborga, - Terminatora, - by zabił Sarę Connor, kobietę której nienarodzony jeszcze syn ma stać się",
-      "poster": "https://image.tmdb.org/t/p/w500/ipUwhiE1gR2vZ6wmUyWd8PSWtY5.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/ffdqHMWkh1h9MABwIfbfRJhgFW6.jpg",
-      "releaseInfo": "1984",
-      "imdbRating": "8.1",
-      "genres": [
-        "Akcja",
-        "Thriller",
-        "Sci-Fi"
-      ]
-    },
-    {
-      "id": "tt1825683",
-      "type": "movie",
-      "name": "Czarna Pantera",
-      "posterShape": "poster",
-      "description": "T’Challa (Chadwick Boseman) po śmierci swojego ojca, króla Wakandy, wraca do rodzinnego kraju, by objąć tron. Wkrótce Wakanda zostaje napadnięta przez dawnego wroga. W obliczu niebezpieczeństwa młody władca zbiera sojuszników i robi wszystk",
-      "poster": "https://image.tmdb.org/t/p/w500/hHR6hcnt4UQIH2306R6gYKPG6Y4.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/b6ZJZHUdMEFECvGiDpJjlfUWela.jpg",
-      "releaseInfo": "2018",
-      "imdbRating": "7.3",
+      "description": "Złowieszcze Imperium upadło, a imperialni watażkowie rozpierzchli się po Galaktyce. Kiełkująca Nowa Republika pragnie ochronić wszystko, o co walczyła Rebelia. Werbuje więc legendarnego łowcę nagród, Mandalorianina Din Djarina i jego młodeg",
+      "poster": "https://image.tmdb.org/t/p/w500/ftHUyDqg1LGQhcvj4mWKuXnXpZO.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/ysLlsAxwgNSxBWHCgTKJrmjxpRQ.jpg",
+      "releaseInfo": "2026",
+      "imdbRating": "6.7",
       "genres": [
         "Akcja",
         "Przygodowy",
@@ -415,18 +334,18 @@
       ]
     },
     {
-      "id": "tt30825738",
+      "id": "tt6723592",
       "type": "movie",
-      "name": "Gwiezdne wojny: Mandalorian i Grogu",
+      "name": "Tenet",
       "posterShape": "poster",
-      "description": "Złowieszcze Imperium upadło, a imperialni watażkowie rozpierzchli się po Galaktyce. Kiełkująca Nowa Republika pragnie ochronić wszystko, o co walczyła Rebelia. Werbuje więc legendarnego łowcę nagród, Mandalorianina Din Djarina i jego młodeg",
-      "poster": "https://image.tmdb.org/t/p/w500/ftHUyDqg1LGQhcvj4mWKuXnXpZO.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/ysLlsAxwgNSxBWHCgTKJrmjxpRQ.jpg",
-      "releaseInfo": "2026",
-      "imdbRating": "6.7",
+      "description": "Agent CIA (John David Washington) zwany Protagonistą, pewnego dnia zostaje zwerbowany do tajemniczej organizacji Tenet. Jego głównym zadaniem staje się wytropienie niebezpiecznych ludzi powiązanych z technologią służącą do manipulacji czase",
+      "poster": "https://image.tmdb.org/t/p/w500/IveefzhRc6Zdd5gzQw3VFjitZP.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/mQOUyqDybTqxl73hO5LujCZsM1o.jpg",
+      "releaseInfo": "2020",
+      "imdbRating": "7.3",
       "genres": [
         "Akcja",
-        "Przygodowy",
+        "Thriller",
         "Sci-Fi"
       ]
     },
@@ -459,22 +378,6 @@
       "genres": [
         "Akcja",
         "Przygodowy",
-        "Sci-Fi"
-      ]
-    },
-    {
-      "id": "tt6723592",
-      "type": "movie",
-      "name": "Tenet",
-      "posterShape": "poster",
-      "description": "Agent CIA (John David Washington) zwany Protagonistą, pewnego dnia zostaje zwerbowany do tajemniczej organizacji Tenet. Jego głównym zadaniem staje się wytropienie niebezpiecznych ludzi powiązanych z technologią służącą do manipulacji czase",
-      "poster": "https://image.tmdb.org/t/p/w500/IveefzhRc6Zdd5gzQw3VFjitZP.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/mQOUyqDybTqxl73hO5LujCZsM1o.jpg",
-      "releaseInfo": "2020",
-      "imdbRating": "7.3",
-      "genres": [
-        "Akcja",
-        "Thriller",
         "Sci-Fi"
       ]
     },

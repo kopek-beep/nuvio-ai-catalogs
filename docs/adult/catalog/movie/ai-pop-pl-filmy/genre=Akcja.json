@@ -1,11 +1,27 @@
 {
   "metas": [
     {
+      "id": "tt0113277",
+      "type": "movie",
+      "name": "Gorączka",
+      "posterShape": "poster",
+      "description": "✨ AI Pick: Bezwzględny, naturalistyczny realizm wielkiego starcia po przeciwnych stronach prawa.\n\nKiedy Al Pacino i Robert De Niro wyrównują rachunki, \"Gorączka\" gwałtownie wzrasta. Film w reżyserii i na podstawie scenariusza Michaela Manna składa się z niesamowitych ujęć, w których scenę napadu na bank Mike Clark z \"USA Today\" nazwał \"",
+      "poster": "https://image.tmdb.org/t/p/w500/ksc8jAUScgrtXomBPnoXLlktEV.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/uI22JkEMediWyiRqhllNqeeGtW0.jpg",
+      "releaseInfo": "1995",
+      "imdbRating": "8.3",
+      "genres": [
+        "Kryminał",
+        "Dramat",
+        "Akcja"
+      ]
+    },
+    {
       "id": "tt0172495",
       "type": "movie",
       "name": "Gladiator",
       "posterShape": "poster",
-      "description": "✨ AI Pick: Monumentalny dramat historyczny o brutalności antycznego Rzymu i etycznym kodeksie.\n\nGenerał Maximus zakończył kolejną udaną wyprawę wojenną. Zmuszony do ucieczki przez zazdrosnego o jego wpływy u Cesarza dziedzica tronu Commodusa, Maximus trafia do niewoli i zostaje gladiatorem. Powraca do Rzymu z zamiarem pomszczenia śmie",
+      "description": "Generał Maximus zakończył kolejną udaną wyprawę wojenną. Zmuszony do ucieczki przez zazdrosnego o jego wpływy u Cesarza dziedzica tronu Commodusa, Maximus trafia do niewoli i zostaje gladiatorem. Powraca do Rzymu z zamiarem pomszczenia śmie",
       "poster": "https://image.tmdb.org/t/p/w500/1f0U34P6OFPXvfQta556VfXZqiC.jpg",
       "background": "https://image.tmdb.org/t/p/w1280/Ar7QuJ7sJEiC0oP3I8fKBKIQD9u.jpg",
       "releaseInfo": "2000",
@@ -14,69 +30,6 @@
         "Akcja",
         "Dramat",
         "Przygodowy"
-      ]
-    },
-    {
-      "id": "tt1375666",
-      "type": "movie",
-      "name": "Incepcja",
-      "posterShape": "poster",
-      "description": "✨ AI Pick: Inteligentny thriller psychologiczny manipulujący percepcją widza w złożonej intrydze.\n\nDom Cobb jest niezwykle sprawnym złodziejem, mistrzem w wydobywaniu wartościowych sekretów ukrytych głęboko w świadomości podczas fazy snu, kiedy umysł jest najbardziej wrażliwy. Wyjątkowe umiejętności Cobba uczyniły z niego ważnego gracza",
-      "poster": "https://image.tmdb.org/t/p/w500/efvcvRgOAZgFC2hrPUa6YqrE1KG.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/8ZTVqvKDQ8emSGUEMjsS4yHAwrp.jpg",
-      "releaseInfo": "2010",
-      "imdbRating": "8.8",
-      "genres": [
-        "Akcja",
-        "Sci-Fi",
-        "Kryminał"
-      ]
-    },
-    {
-      "id": "tt0133093",
-      "type": "movie",
-      "name": "Matrix",
-      "posterShape": "poster",
-      "description": "Thomas Anderson wiedzie podwójne życie - na co dzień pracuje w koncernie Meta Cortechs jako programista, prywatnie jest genialnym hackerem, działającym pod nickiem Neo. Pewnego dnia nawiązuje z nim kontakt tajemniczy Morfeusz - człowiek, kt",
-      "poster": "https://image.tmdb.org/t/p/w500/xiCMLkZOVlxFbvWJMHuf4FJvnuX.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/tlm8UkiQsitc8rSuIAscQDCnP8d.jpg",
-      "releaseInfo": "1999",
-      "imdbRating": "8.7",
-      "genres": [
-        "Akcja",
-        "Sci-Fi"
-      ]
-    },
-    {
-      "id": "tt0120737",
-      "type": "movie",
-      "name": "Władca Pierścieni: Drużyna Pierścienia",
-      "posterShape": "poster",
-      "description": "Ekranizacja pierwszej części trylogii Tolkiena, \"Drużyna Pierścienia\" zapoznaje widzów z czarodziejskim światem Śródziemia i jego mieszkańcami - ludźmi, hobbitami, elfami, krasnoludami, czarodziejami, trollami i orkami. W tej części trylogi",
-      "poster": "https://image.tmdb.org/t/p/w500/bjWRzhXUXTNPnwptBkXQzCflVBE.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/oiwc338EoBgS4sEI2ixAny4KQKg.jpg",
-      "releaseInfo": "2001",
-      "imdbRating": "8.9",
-      "genres": [
-        "Przygodowy",
-        "Fantasy",
-        "Akcja"
-      ]
-    },
-    {
-      "id": "tt0076759",
-      "type": "movie",
-      "name": "Gwiezdne wojny",
-      "posterShape": "poster",
-      "description": "Gwiezdne wojny: Część IV - Nowa nadzieja  Rycerze Jedi zostali wytępieni, a Imperium żelazną ręka sprawuje rządy nad całą galaktyką. Mała grupa Rebeliantów podejmuje walkę kradnąc tajne plany najpotężniejszej broni Imperium - tzw. Gwiazdy Ś",
-      "poster": "https://image.tmdb.org/t/p/w500/A9GSgK58GgzllTIi7eZ2BjqvOwF.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/zqkmTXzjkAgXmEWLRsY4UpTWCeo.jpg",
-      "releaseInfo": "1977",
-      "imdbRating": "8.6",
-      "genres": [
-        "Przygodowy",
-        "Akcja",
-        "Sci-Fi"
       ]
     },
     {
@@ -96,6 +49,22 @@
       ]
     },
     {
+      "id": "tt1375666",
+      "type": "movie",
+      "name": "Incepcja",
+      "posterShape": "poster",
+      "description": "Dom Cobb jest niezwykle sprawnym złodziejem, mistrzem w wydobywaniu wartościowych sekretów ukrytych głęboko w świadomości podczas fazy snu, kiedy umysł jest najbardziej wrażliwy. Wyjątkowe umiejętności Cobba uczyniły z niego ważnego gracza",
+      "poster": "https://image.tmdb.org/t/p/w500/efvcvRgOAZgFC2hrPUa6YqrE1KG.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/8ZTVqvKDQ8emSGUEMjsS4yHAwrp.jpg",
+      "releaseInfo": "2010",
+      "imdbRating": "8.8",
+      "genres": [
+        "Akcja",
+        "Sci-Fi",
+        "Kryminał"
+      ]
+    },
+    {
       "id": "tt0095016",
       "type": "movie",
       "name": "Szklana pułapka",
@@ -108,22 +77,6 @@
       "genres": [
         "Akcja",
         "Thriller"
-      ]
-    },
-    {
-      "id": "tt0848228",
-      "type": "movie",
-      "name": "Avengers",
-      "posterShape": "poster",
-      "description": "W obliczu globalnego zagrożenia Nick Fury, szef międzynarodowej agencji S.H.I.E.L.D. czuwającej nad światowym bezpieczeństwem, musi skompletować niezwykłą drużynę, która będzie potrafiła stawić czoła bezwzględnemu wrogowi. Iron Man, Thor, K",
-      "poster": "https://image.tmdb.org/t/p/w500/RYMX2wcKCBAr24UyPD7xwmjaTn.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/9BBTo63ANSmhC4e6r62OJFuK2GL.jpg",
-      "releaseInfo": "2012",
-      "imdbRating": "8.0",
-      "genres": [
-        "Sci-Fi",
-        "Akcja",
-        "Przygodowy"
       ]
     },
     {
@@ -143,15 +96,79 @@
       ]
     },
     {
-      "id": "tt0371746",
+      "id": "tt0120737",
       "type": "movie",
-      "name": "Iron Man",
+      "name": "Władca Pierścieni: Drużyna Pierścienia",
       "posterShape": "poster",
-      "description": "\"Iron Man\" to historia miliardera, przemysłowca i genialnego wynalazcy Tony’ego Starka (Robert Downey Jr.), szefa Stark Industries, głównego dostawcy broni dla rządu USA. Beztroski styl życia Tony’ego zmienia się na zawsze, kiedy po testach",
-      "poster": "https://image.tmdb.org/t/p/w500/78lPtwv72eTNqFW9COBYI0dWDJa.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/cKvDv2LpwVEqbdXWoQl4XgGN6le.jpg",
-      "releaseInfo": "2008",
-      "imdbRating": "7.9",
+      "description": "Ekranizacja pierwszej części trylogii Tolkiena, \"Drużyna Pierścienia\" zapoznaje widzów z czarodziejskim światem Śródziemia i jego mieszkańcami - ludźmi, hobbitami, elfami, krasnoludami, czarodziejami, trollami i orkami. W tej części trylogi",
+      "poster": "https://image.tmdb.org/t/p/w500/bjWRzhXUXTNPnwptBkXQzCflVBE.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/oiwc338EoBgS4sEI2ixAny4KQKg.jpg",
+      "releaseInfo": "2001",
+      "imdbRating": "8.9",
+      "genres": [
+        "Przygodowy",
+        "Fantasy",
+        "Akcja"
+      ]
+    },
+    {
+      "id": "tt0133093",
+      "type": "movie",
+      "name": "Matrix",
+      "posterShape": "poster",
+      "description": "Thomas Anderson wiedzie podwójne życie - na co dzień pracuje w koncernie Meta Cortechs jako programista, prywatnie jest genialnym hackerem, działającym pod nickiem Neo. Pewnego dnia nawiązuje z nim kontakt tajemniczy Morfeusz - człowiek, kt",
+      "poster": "https://image.tmdb.org/t/p/w500/xiCMLkZOVlxFbvWJMHuf4FJvnuX.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/tlm8UkiQsitc8rSuIAscQDCnP8d.jpg",
+      "releaseInfo": "1999",
+      "imdbRating": "8.7",
+      "genres": [
+        "Akcja",
+        "Sci-Fi"
+      ]
+    },
+    {
+      "id": "tt0076759",
+      "type": "movie",
+      "name": "Gwiezdne wojny",
+      "posterShape": "poster",
+      "description": "Gwiezdne wojny: Część IV - Nowa nadzieja  Rycerze Jedi zostali wytępieni, a Imperium żelazną ręka sprawuje rządy nad całą galaktyką. Mała grupa Rebeliantów podejmuje walkę kradnąc tajne plany najpotężniejszej broni Imperium - tzw. Gwiazdy Ś",
+      "poster": "https://image.tmdb.org/t/p/w500/A9GSgK58GgzllTIi7eZ2BjqvOwF.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/zqkmTXzjkAgXmEWLRsY4UpTWCeo.jpg",
+      "releaseInfo": "1977",
+      "imdbRating": "8.6",
+      "genres": [
+        "Przygodowy",
+        "Akcja",
+        "Sci-Fi"
+      ]
+    },
+    {
+      "id": "tt18259538",
+      "type": "movie",
+      "name": "Awatar Aang: Ostatni władca wiatru",
+      "posterShape": "poster",
+      "description": "Aang i jego przyjaciele stawiają czoło nowemu zagrożeniu, próbując zabezpieczyć potężną moc zdolną ocalić kulturę władców powietrza przed ostatecznym wyginięciem.",
+      "poster": "https://image.tmdb.org/t/p/w500/jU2EutuBYYAqypugTkU12qI0qis.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/ezbrL1dMymKQZw7mDEWa2ZTzN7d.jpg",
+      "releaseInfo": "2026",
+      "imdbRating": "7.7",
+      "genres": [
+        "Animacja",
+        "Przygodowy",
+        "Fantasy",
+        "Akcja"
+      ]
+    },
+    {
+      "id": "tt20969586",
+      "type": "movie",
+      "name": "Thunderbolts*",
+      "posterShape": "poster",
+      "description": "Grupa złoczyńców zostaje zrekrutowana przez rząd, aby wykonać tajną misję. Współpraca pod presją pokaże, czy złoczyńcy potrafią stać się bohaterami, zanim dosięgnie ich przeszłość.",
+      "poster": "https://image.tmdb.org/t/p/w500/5lUC0WJjwJtB5AO9v8NV6ZzfrIh.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/rthMuZfFv4fqEU4JVbgSW9wQ8rs.jpg",
+      "releaseInfo": "2025",
+      "imdbRating": "7.1",
       "genres": [
         "Akcja",
         "Sci-Fi",
@@ -175,6 +192,21 @@
       ]
     },
     {
+      "id": "tt0145487",
+      "type": "movie",
+      "name": "Spider-Man",
+      "posterShape": "poster",
+      "description": "Przeciętny nastolatek, Peter Parker (Tobey Maguire) przeistacza się w superbohatera pod wpływem ukąszenia przez radioaktywnego pająka. Kiedy jego ukochany wuj zostaje brutalnie zamordowany przez włamywaczy, Peter przysięga sobie, że użyje s",
+      "poster": "https://image.tmdb.org/t/p/w500/or6XJBVpcEbIkma0V9zshnbEtx4.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/jHxCeXnSchAuwHnmVatTgqMYdX8.jpg",
+      "releaseInfo": "2002",
+      "imdbRating": "7.5",
+      "genres": [
+        "Akcja",
+        "Sci-Fi"
+      ]
+    },
+    {
       "id": "tt2250912",
       "type": "movie",
       "name": "Spider-Man: Homecoming",
@@ -191,132 +223,19 @@
       ]
     },
     {
-      "id": "tt10676052",
+      "id": "tt0088247",
       "type": "movie",
-      "name": "Fantastyczna 4: Pierwsze kroki",
+      "name": "Elektroniczny morderca",
       "posterShape": "poster",
-      "description": "Na tle tętniącego życiem, retrofuturystycznego świata inspirowanego latami 60. XX wieku, Pierwsza Rodzina Marvela jest zmuszona pogodzić rolę bohaterów z siłą więzi rodzinnych, broniąc jednocześnie Ziemi przed żarłocznym bogiem kosmosu o im",
-      "poster": "https://image.tmdb.org/t/p/w500/A22uCKwag8Yve79Hwc46nXWXHFw.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/s94NjfKkcSczZ1FembwmQZwsuwY.jpg",
-      "releaseInfo": "2025",
-      "imdbRating": "6.8",
-      "genres": [
-        "Sci-Fi",
-        "Przygodowy",
-        "Akcja"
-      ]
-    },
-    {
-      "id": "tt10545296",
-      "type": "movie",
-      "name": "Igrzyska śmierci: Ballada ptaków i węży",
-      "posterShape": "poster",
-      "description": "Dziesiąte Głodowe Igrzyska. Osiemnastoletni Coriolanus Snow chce skorzystać z szansy, jaką daje rola mentora. Jego potężny niegdyś ród podupadł i przyszłość chłopaka zależy od tego, czy zdoła pokonać konkurentów. Tyle że fortuna mu nie sprz",
-      "poster": "https://image.tmdb.org/t/p/w500/hTm3t6aSH4EC5Woisnwp8wjcEKQ.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/bk1TitfD4YIGrM6AvljonMCtfnl.jpg",
-      "releaseInfo": "2023",
-      "imdbRating": "6.6",
-      "genres": [
-        "Sci-Fi",
-        "Akcja",
-        "Przygodowy"
-      ]
-    },
-    {
-      "id": "tt1392170",
-      "type": "movie",
-      "name": "Igrzyska śmierci",
-      "posterShape": "poster",
-      "description": "Katniss pochodzi z Dwunastego Dystryktu, jednego z najbiedniejszych regionów w państwie Panem. Kiedy jej młodsza siostra zostaje wylosowana do udziału w Głodowych Igrzyskach, corocznym turnieju organizowanym przez bezwzględne władze, Katnis",
-      "poster": "https://image.tmdb.org/t/p/w500/kstugEPWNFAYucCpia16nA9vwKv.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/eVYChqJavS1DCXFeJE2lzVUMLKp.jpg",
-      "releaseInfo": "2012",
-      "imdbRating": "7.2",
-      "genres": [
-        "Sci-Fi",
-        "Przygodowy",
-        "Akcja",
-        "Thriller"
-      ]
-    },
-    {
-      "id": "tt20969586",
-      "type": "movie",
-      "name": "Thunderbolts*",
-      "posterShape": "poster",
-      "description": "Grupa złoczyńców zostaje zrekrutowana przez rząd, aby wykonać tajną misję. Współpraca pod presją pokaże, czy złoczyńcy potrafią stać się bohaterami, zanim dosięgnie ich przeszłość.",
-      "poster": "https://image.tmdb.org/t/p/w500/5lUC0WJjwJtB5AO9v8NV6ZzfrIh.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/rthMuZfFv4fqEU4JVbgSW9wQ8rs.jpg",
-      "releaseInfo": "2025",
-      "imdbRating": "7.1",
+      "description": "W roku 2029 Ziemię opanowują gigantyczne super-komputery dążące do zagłady całego rodzaju ludzkiego. Wysyłają w przeszłość niezniszczalnego cyborga, - Terminatora, - by zabił Sarę Connor, kobietę której nienarodzony jeszcze syn ma stać się",
+      "poster": "https://image.tmdb.org/t/p/w500/ipUwhiE1gR2vZ6wmUyWd8PSWtY5.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/ffdqHMWkh1h9MABwIfbfRJhgFW6.jpg",
+      "releaseInfo": "1984",
+      "imdbRating": "8.1",
       "genres": [
         "Akcja",
-        "Sci-Fi",
-        "Przygodowy"
-      ]
-    },
-    {
-      "id": "tt33764258",
-      "type": "movie",
-      "name": "Odyseja",
-      "posterShape": "poster",
-      "description": "Odyseusz, legendarny grecki król Itaki, po wojnie trojańskiej wyrusza w długą i niebezpieczną podróż do domu, opisując swoje spotkania z mitycznymi istotami, takimi jak cyklop Polifem, syreny i czarownica-bogini Circe.",
-      "poster": "https://image.tmdb.org/t/p/w500/1g2v4Gg8kVe6P1p5Tz5IA69BPBN.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/c7btGYblBnfAaw713WvFM0Kimc7.jpg",
-      "releaseInfo": "2026",
-      "imdbRating": "8.3",
-      "genres": [
-        "Przygodowy",
-        "Akcja",
-        "Fantasy"
-      ]
-    },
-    {
-      "id": "tt18259538",
-      "type": "movie",
-      "name": "Awatar Aang: Ostatni władca wiatru",
-      "posterShape": "poster",
-      "description": "Aang i jego przyjaciele stawiają czoło nowemu zagrożeniu, próbując zabezpieczyć potężną moc zdolną ocalić kulturę władców powietrza przed ostatecznym wyginięciem.",
-      "poster": "https://image.tmdb.org/t/p/w500/jU2EutuBYYAqypugTkU12qI0qis.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/ezbrL1dMymKQZw7mDEWa2ZTzN7d.jpg",
-      "releaseInfo": "2026",
-      "imdbRating": "7.7",
-      "genres": [
-        "Animacja",
-        "Przygodowy",
-        "Fantasy",
-        "Akcja"
-      ]
-    },
-    {
-      "id": "tt0145487",
-      "type": "movie",
-      "name": "Spider-Man",
-      "posterShape": "poster",
-      "description": "Przeciętny nastolatek, Peter Parker (Tobey Maguire) przeistacza się w superbohatera pod wpływem ukąszenia przez radioaktywnego pająka. Kiedy jego ukochany wuj zostaje brutalnie zamordowany przez włamywaczy, Peter przysięga sobie, że użyje s",
-      "poster": "https://image.tmdb.org/t/p/w500/or6XJBVpcEbIkma0V9zshnbEtx4.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/jHxCeXnSchAuwHnmVatTgqMYdX8.jpg",
-      "releaseInfo": "2002",
-      "imdbRating": "7.5",
-      "genres": [
-        "Akcja",
+        "Thriller",
         "Sci-Fi"
-      ]
-    },
-    {
-      "id": "tt0499549",
-      "type": "movie",
-      "name": "Avatar",
-      "posterShape": "poster",
-      "description": "Rok 2154. Jake Sully, sparaliżowany były żołnierz piechoty morskiej, otrzymuje szansę odzyskania zdrowego ciała. Musi jednak wziąć udział w specjalnym programie militarnym. Ma trafić na Pandorę, planetę zamieszkiwaną przez Na'vi - człekopod",
-      "poster": "https://image.tmdb.org/t/p/w500/6DfNtptjkIrevq4mDAB0XDXT0NO.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/vL5LR6WdxWPjLPFRLe133jXWsh5.jpg",
-      "releaseInfo": "2009",
-      "imdbRating": "7.9",
-      "genres": [
-        "Sci-Fi",
-        "Akcja",
-        "Przygodowy"
       ]
     },
     {
@@ -333,6 +252,22 @@
         "Akcja",
         "Przygodowy",
         "Fantasy"
+      ]
+    },
+    {
+      "id": "tt0455944",
+      "type": "movie",
+      "name": "Bez Litości",
+      "posterShape": "poster",
+      "description": "W filmie \"Bez Litości\" Denzel Washington gra McCalla, człowieka, który odciął się od tajemniczej przeszłości, by rozpocząć nowe, spokojne życie. Ale kiedy spotyka Teri, młodą dziewczynę, zmuszoną do współpracy przez niebezpiecznych rosyjski",
+      "poster": "https://image.tmdb.org/t/p/w500/7PKBuArHuRvvfkbu6GxhGyoBdKl.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/9vAoubhoZE8aSkUZoSfxs3UWZhO.jpg",
+      "releaseInfo": "2014",
+      "imdbRating": "7.3",
+      "genres": [
+        "Thriller",
+        "Akcja",
+        "Kryminał"
       ]
     },
     {
@@ -353,67 +288,19 @@
       ]
     },
     {
-      "id": "tt0113277",
+      "id": "tt0325980",
       "type": "movie",
-      "name": "Gorączka",
+      "name": "Piraci z Karaibów. Klątwa Czarnej Perły",
       "posterShape": "poster",
-      "description": "Kiedy Al Pacino i Robert De Niro wyrównują rachunki, \"Gorączka\" gwałtownie wzrasta. Film w reżyserii i na podstawie scenariusza Michaela Manna składa się z niesamowitych ujęć, w których scenę napadu na bank Mike Clark z \"USA Today\" nazwał \"",
-      "poster": "https://image.tmdb.org/t/p/w500/ksc8jAUScgrtXomBPnoXLlktEV.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/uI22JkEMediWyiRqhllNqeeGtW0.jpg",
-      "releaseInfo": "1995",
-      "imdbRating": "8.3",
-      "genres": [
-        "Kryminał",
-        "Dramat",
-        "Akcja"
-      ]
-    },
-    {
-      "id": "tt5950044",
-      "type": "movie",
-      "name": "Superman",
-      "posterShape": "poster",
-      "description": "Superman, dziennikarz z Metropolis, wyrusza w podróż, aby pogodzić swoje kryptońskie dziedzictwo z ludzkim wychowaniem jako Clark Kent.",
-      "poster": "https://image.tmdb.org/t/p/w500/g2e0gcSTFcyPkBqs3vKK1YpqBsy.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/eGX66zonvc4bXg3rM08RUxdYSDx.jpg",
-      "releaseInfo": "2025",
-      "imdbRating": "7.0",
-      "genres": [
-        "Sci-Fi",
-        "Przygodowy",
-        "Akcja"
-      ]
-    },
-    {
-      "id": "tt0088247",
-      "type": "movie",
-      "name": "Elektroniczny morderca",
-      "posterShape": "poster",
-      "description": "W roku 2029 Ziemię opanowują gigantyczne super-komputery dążące do zagłady całego rodzaju ludzkiego. Wysyłają w przeszłość niezniszczalnego cyborga, - Terminatora, - by zabił Sarę Connor, kobietę której nienarodzony jeszcze syn ma stać się",
-      "poster": "https://image.tmdb.org/t/p/w500/ipUwhiE1gR2vZ6wmUyWd8PSWtY5.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/ffdqHMWkh1h9MABwIfbfRJhgFW6.jpg",
-      "releaseInfo": "1984",
+      "description": "Karaiby, wiek XVIII. Beztroskie, wręcz idylliczne, pirackie życie pełnego zawadiackiego wdzięku Kapitana Jacka Sparrowa (Johnny Depp), wali się w gruzy, gdy dosięga go ręka Nemesis w osobie przebiegłego i podstępnego Kapitana Barbossy (Geof",
+      "poster": "https://image.tmdb.org/t/p/w500/uqReraSvOaQXLkFp3TjqQQT2daf.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/uRNgkJSkNBFbbn9fPsEjDIy8Sh3.jpg",
+      "releaseInfo": "2003",
       "imdbRating": "8.1",
       "genres": [
-        "Akcja",
-        "Thriller",
-        "Sci-Fi"
-      ]
-    },
-    {
-      "id": "tt0455944",
-      "type": "movie",
-      "name": "Bez Litości",
-      "posterShape": "poster",
-      "description": "W filmie \"Bez Litości\" Denzel Washington gra McCalla, człowieka, który odciął się od tajemniczej przeszłości, by rozpocząć nowe, spokojne życie. Ale kiedy spotyka Teri, młodą dziewczynę, zmuszoną do współpracy przez niebezpiecznych rosyjski",
-      "poster": "https://image.tmdb.org/t/p/w500/7PKBuArHuRvvfkbu6GxhGyoBdKl.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/9vAoubhoZE8aSkUZoSfxs3UWZhO.jpg",
-      "releaseInfo": "2014",
-      "imdbRating": "7.3",
-      "genres": [
-        "Thriller",
-        "Akcja",
-        "Kryminał"
+        "Przygodowy",
+        "Fantasy",
+        "Akcja"
       ]
     },
     {
@@ -433,51 +320,34 @@
       ]
     },
     {
-      "id": "tt0325980",
+      "id": "tt16311594",
       "type": "movie",
-      "name": "Piraci z Karaibów. Klątwa Czarnej Perły",
+      "name": "F1: Film",
       "posterShape": "poster",
-      "description": "Karaiby, wiek XVIII. Beztroskie, wręcz idylliczne, pirackie życie pełnego zawadiackiego wdzięku Kapitana Jacka Sparrowa (Johnny Depp), wali się w gruzy, gdy dosięga go ręka Nemesis w osobie przebiegłego i podstępnego Kapitana Barbossy (Geof",
-      "poster": "https://image.tmdb.org/t/p/w500/uqReraSvOaQXLkFp3TjqQQT2daf.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/uRNgkJSkNBFbbn9fPsEjDIy8Sh3.jpg",
-      "releaseInfo": "2003",
-      "imdbRating": "8.1",
+      "description": "Legenda wyścigów, Sonny Hayes, powraca z emerytury, aby poprowadzić podupadły zespół Formuły 1 i zostać mentorem młodego, utalentowanego kierowcy, jednocześnie walcząc o kolejną szansę na zdobycie chwały.",
+      "poster": "https://image.tmdb.org/t/p/w500/3smWUC3KBq4ifvrmrt6OZTTb8Z5.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/lkDYN0whyE82mcM20rwtwjbniKF.jpg",
+      "releaseInfo": "2025",
+      "imdbRating": "7.6",
       "genres": [
+        "Akcja",
+        "Dramat"
+      ]
+    },
+    {
+      "id": "tt5950044",
+      "type": "movie",
+      "name": "Superman",
+      "posterShape": "poster",
+      "description": "Superman, dziennikarz z Metropolis, wyrusza w podróż, aby pogodzić swoje kryptońskie dziedzictwo z ludzkim wychowaniem jako Clark Kent.",
+      "poster": "https://image.tmdb.org/t/p/w500/g2e0gcSTFcyPkBqs3vKK1YpqBsy.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/eGX66zonvc4bXg3rM08RUxdYSDx.jpg",
+      "releaseInfo": "2025",
+      "imdbRating": "7.0",
+      "genres": [
+        "Sci-Fi",
         "Przygodowy",
-        "Fantasy",
         "Akcja"
-      ]
-    },
-    {
-      "id": "tt12593682",
-      "type": "movie",
-      "name": "Bullet Train",
-      "posterShape": "poster",
-      "description": "Płatny zabójca, działający pod pseudonimem Ladybug, przyjmuje różne zlecenia i ma za sobą kilka nieudanych prób, jednak chce w końcu spokojnie wykonywać swoją pracę. W superszybkim pociągu jadącym z Tokio do Morioki musi zmierzyć się ze śmi",
-      "poster": "https://image.tmdb.org/t/p/w500/hh8KE9FZlnYmkILoZj2fraIN3yx.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/y2Ca1neKke2mGPMaHzlCNDVZqsK.jpg",
-      "releaseInfo": "2022",
-      "imdbRating": "7.3",
-      "genres": [
-        "Akcja",
-        "Komedia",
-        "Thriller"
-      ]
-    },
-    {
-      "id": "tt6710474",
-      "type": "movie",
-      "name": "Wszystko wszędzie naraz",
-      "posterShape": "poster",
-      "description": "Evelyn Wang, borykająca się z trudami codzienności mama w średnim wieku, natrafia na klucz do „multiwersum”: sieci przecinających się ze sobą światów, gdzie może zbadać wszystkie drogi życiowe, którymi nie poszła: począwszy od gwiazdy filmo",
-      "poster": "https://image.tmdb.org/t/p/w500/jBJJVeYcfEQPTn9nEL3kv4jgd2D.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/fIwiFha3WPu5nHkBeMQ4GzEk0Hv.jpg",
-      "releaseInfo": "2022",
-      "imdbRating": "7.7",
-      "genres": [
-        "Akcja",
-        "Przygodowy",
-        "Sci-Fi"
       ]
     },
     {
@@ -514,18 +384,19 @@
       ]
     },
     {
-      "id": "tt16311594",
+      "id": "tt6710474",
       "type": "movie",
-      "name": "F1: Film",
+      "name": "Wszystko wszędzie naraz",
       "posterShape": "poster",
-      "description": "Legenda wyścigów, Sonny Hayes, powraca z emerytury, aby poprowadzić podupadły zespół Formuły 1 i zostać mentorem młodego, utalentowanego kierowcy, jednocześnie walcząc o kolejną szansę na zdobycie chwały.",
-      "poster": "https://image.tmdb.org/t/p/w500/3smWUC3KBq4ifvrmrt6OZTTb8Z5.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/lkDYN0whyE82mcM20rwtwjbniKF.jpg",
-      "releaseInfo": "2025",
-      "imdbRating": "7.6",
+      "description": "Evelyn Wang, borykająca się z trudami codzienności mama w średnim wieku, natrafia na klucz do „multiwersum”: sieci przecinających się ze sobą światów, gdzie może zbadać wszystkie drogi życiowe, którymi nie poszła: począwszy od gwiazdy filmo",
+      "poster": "https://image.tmdb.org/t/p/w500/jBJJVeYcfEQPTn9nEL3kv4jgd2D.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/fIwiFha3WPu5nHkBeMQ4GzEk0Hv.jpg",
+      "releaseInfo": "2022",
+      "imdbRating": "7.7",
       "genres": [
         "Akcja",
-        "Dramat"
+        "Przygodowy",
+        "Sci-Fi"
       ]
     },
     {
@@ -544,19 +415,19 @@
       ]
     },
     {
-      "id": "tt1431045",
+      "id": "tt12593682",
       "type": "movie",
-      "name": "Deadpool",
+      "name": "Bullet Train",
       "posterShape": "poster",
-      "description": "Wade Wilson (Ryan Reynolds) - niegdyś agent służb specjalnych, a obecnie najemnik - poddany zostaje nielegalnemu eksperymentowi, w wyniku którego nabywa niezwykłych mocy samouzdrawiania. Odtąd staje się znany jako \"Deadpool\" i wyposażony w",
-      "poster": "https://image.tmdb.org/t/p/w500/3E53WEZJqP6aM84D8CckXx4pIHw.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/en971MEXui9diirXlogOrPKmsEn.jpg",
-      "releaseInfo": "2016",
-      "imdbRating": "8.0",
+      "description": "Płatny zabójca, działający pod pseudonimem Ladybug, przyjmuje różne zlecenia i ma za sobą kilka nieudanych prób, jednak chce w końcu spokojnie wykonywać swoją pracę. W superszybkim pociągu jadącym z Tokio do Morioki musi zmierzyć się ze śmi",
+      "poster": "https://image.tmdb.org/t/p/w500/hh8KE9FZlnYmkILoZj2fraIN3yx.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/y2Ca1neKke2mGPMaHzlCNDVZqsK.jpg",
+      "releaseInfo": "2022",
+      "imdbRating": "7.3",
       "genres": [
         "Akcja",
-        "Przygodowy",
-        "Komedia"
+        "Komedia",
+        "Thriller"
       ]
     },
     {
@@ -576,22 +447,6 @@
       ]
     },
     {
-      "id": "tt3480822",
-      "type": "movie",
-      "name": "Czarna Wdowa",
-      "posterShape": "poster",
-      "description": "\"Czarna Wdowa\" to szpiegowski thriller od Marvel Studios. Tytułowa bohaterka, Natasza Romanow (Scarlett Johansson), musi się zmierzyć z dawną traumą, gdy złowroga organizacja znów wkracza w jej życie. Ścigana przez potężnych, bezwzględnych",
-      "poster": "https://image.tmdb.org/t/p/w500/1nRyZsPtfqhkk7KboSOT1XA0Ep7.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/keIxh0wPr2Ymj0Btjh4gW7JJ89e.jpg",
-      "releaseInfo": "2021",
-      "imdbRating": "6.6",
-      "genres": [
-        "Akcja",
-        "Przygodowy",
-        "Sci-Fi"
-      ]
-    },
-    {
       "id": "tt6723592",
       "type": "movie",
       "name": "Tenet",
@@ -605,6 +460,22 @@
         "Akcja",
         "Thriller",
         "Sci-Fi"
+      ]
+    },
+    {
+      "id": "tt1431045",
+      "type": "movie",
+      "name": "Deadpool",
+      "posterShape": "poster",
+      "description": "Wade Wilson (Ryan Reynolds) - niegdyś agent służb specjalnych, a obecnie najemnik - poddany zostaje nielegalnemu eksperymentowi, w wyniku którego nabywa niezwykłych mocy samouzdrawiania. Odtąd staje się znany jako \"Deadpool\" i wyposażony w",
+      "poster": "https://image.tmdb.org/t/p/w500/3E53WEZJqP6aM84D8CckXx4pIHw.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/en971MEXui9diirXlogOrPKmsEn.jpg",
+      "releaseInfo": "2016",
+      "imdbRating": "8.0",
+      "genres": [
+        "Akcja",
+        "Przygodowy",
+        "Komedia"
       ]
     },
     {
@@ -623,15 +494,15 @@
       ]
     },
     {
-      "id": "tt0948470",
+      "id": "tt3480822",
       "type": "movie",
-      "name": "Niesamowity Spider-Man",
+      "name": "Czarna Wdowa",
       "posterShape": "poster",
-      "description": "Nowa obsada, nowy reżyser, nowa historia. Czy zupełnie nowe podejście do najbardziej kasowego komiksu wszech czasów się powiedzie? Jak widać na przykładzie serii o Bondzie, odświeżenie tematu może okazać się wielkim sukcesem. Peter Parker t",
-      "poster": "https://image.tmdb.org/t/p/w500/yEunJcOO74PT9ghWwpJFa1ifoEF.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/sxskOU71CO8LaNX2LOtjYFUtKv7.jpg",
-      "releaseInfo": "2012",
-      "imdbRating": "7.0",
+      "description": "\"Czarna Wdowa\" to szpiegowski thriller od Marvel Studios. Tytułowa bohaterka, Natasza Romanow (Scarlett Johansson), musi się zmierzyć z dawną traumą, gdy złowroga organizacja znów wkracza w jej życie. Ścigana przez potężnych, bezwzględnych",
+      "poster": "https://image.tmdb.org/t/p/w500/1nRyZsPtfqhkk7KboSOT1XA0Ep7.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/keIxh0wPr2Ymj0Btjh4gW7JJ89e.jpg",
+      "releaseInfo": "2021",
+      "imdbRating": "6.6",
       "genres": [
         "Akcja",
         "Przygodowy",
@@ -655,18 +526,50 @@
       ]
     },
     {
-      "id": "tt3890160",
+      "id": "tt0948470",
       "type": "movie",
-      "name": "Baby Driver",
+      "name": "Niesamowity Spider-Man",
       "posterShape": "poster",
-      "description": "Utalentowanego młodego kierowcę, który zarabia na życie udziałem w napadach, przez życie prowadzi muzyka. To ona pomaga mu być najlepszym w tym, co robi. Kiedy poznaje dziewczynę swych marzeń, postanawia porzucić przestępczą przeszłość i za",
-      "poster": "https://image.tmdb.org/t/p/w500/tYzFuYXmT8LOYASlFCkaPiAFAl0.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/yir5430WblZSZuIMd9C6pIZerfA.jpg",
-      "releaseInfo": "2017",
-      "imdbRating": "7.5",
+      "description": "Nowa obsada, nowy reżyser, nowa historia. Czy zupełnie nowe podejście do najbardziej kasowego komiksu wszech czasów się powiedzie? Jak widać na przykładzie serii o Bondzie, odświeżenie tematu może okazać się wielkim sukcesem. Peter Parker t",
+      "poster": "https://image.tmdb.org/t/p/w500/yEunJcOO74PT9ghWwpJFa1ifoEF.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/sxskOU71CO8LaNX2LOtjYFUtKv7.jpg",
+      "releaseInfo": "2012",
+      "imdbRating": "7.0",
       "genres": [
         "Akcja",
-        "Kryminał"
+        "Przygodowy",
+        "Sci-Fi"
+      ]
+    },
+    {
+      "id": "tt0332452",
+      "type": "movie",
+      "name": "Troja",
+      "posterShape": "poster",
+      "description": "Ludzie walczą od stuleci. Niektórzy ze względu na władzę, inni z powodu chwały lub honoru, niektórzy zaś z miłości. W starożytnej Grecji namiętność, jaka połączyła parę najbardziej znanych kochanków w literaturze świata - Parysa, księcia Tr",
+      "poster": "https://image.tmdb.org/t/p/w500/zXfcFQCjNWACKfkhwYpAIcQbG7k.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/ZPcC5hJh21QiW0jmhMQhZeSoGu.jpg",
+      "releaseInfo": "2004",
+      "imdbRating": "7.3",
+      "genres": [
+        "Akcja",
+        "Przygodowy"
+      ]
+    },
+    {
+      "id": "tt0800369",
+      "type": "movie",
+      "name": "Thor",
+      "posterShape": "poster",
+      "description": "Thor (Chris Hemsworth) to potężny, lecz niezwykle arogancki wojownik. Jego działania doprowadzają do zaostrzenia zażegnanego niegdyś konfliktu. Jego ojciec, Odyn (Anthony Hopkins), najwyższy spośród bogów, poirytowany zachowaniem syna wyrzu",
+      "poster": "https://image.tmdb.org/t/p/w500/prSfAi1xGrhLQNxVSUFh61xQ4Qy.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/1wOu8rdvPxU1ObHi20VcRhfNpbo.jpg",
+      "releaseInfo": "2011",
+      "imdbRating": "7.0",
+      "genres": [
+        "Przygodowy",
+        "Fantasy",
+        "Akcja"
       ]
     }
   ]

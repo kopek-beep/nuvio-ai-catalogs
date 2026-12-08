@@ -5,7 +5,7 @@
       "type": "movie",
       "name": "20 dni w Mariupolu",
       "posterShape": "poster",
-      "description": "✨ AI Pick: Bezkompromisowy dokument wojenny ukazujący brutalną prawdę bez taryfy ulgowej.\n\nBezkompromisowy dokument, którego nie da się zapomnieć: wstrząsająca relacja dokumentująca zagładę tytułowego miasta, autorstwa jedynego dziennikarza, który pozostał w nim do końca. Film Czernowa, który z narażeniem życia rejestrował rosyjs",
+      "description": "✨ AI Pick: Wstrząsający, pozbawiony cenzury i fałszu zapis wojennej hekatomby w Mariupolu.\n\nBezkompromisowy dokument, którego nie da się zapomnieć: wstrząsająca relacja dokumentująca zagładę tytułowego miasta, autorstwa jedynego dziennikarza, który pozostał w nim do końca. Film Czernowa, który z narażeniem życia rejestrował rosyjs",
       "poster": "https://image.tmdb.org/t/p/w500/zIRp1IeuPh4GgqFCH3y0DQuY9xP.jpg",
       "background": "https://image.tmdb.org/t/p/w1280/986n9SAXsuxpPJzFAWK3azPknX0.jpg",
       "releaseInfo": "2023",
@@ -13,22 +13,6 @@
       "genres": [
         "Dokumentalny",
         "Wojenny"
-      ]
-    },
-    {
-      "id": "tt3031654",
-      "type": "movie",
-      "name": "Ennio",
-      "posterShape": "poster",
-      "description": "✨ AI Pick: Pasjonujący dokument o genialnym twórcy, bogaty w autentyzm artystycznego świata.\n\nPortret Ennio Morricone, najpopularniejszego i najbardziej płodnego kompozytora filmowego XX wieku, ulubieńca międzynarodowej publiczności, dwukrotnego zdobywcy Oscara i autora ponad pięciuset niezapomnianych partytur.",
-      "poster": "https://image.tmdb.org/t/p/w500/4nVy5CpU94O1bfBFXsDx67x2C4a.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/iytQNneOp4lNSKktRh9T6Fo3UXk.jpg",
-      "releaseInfo": "2022",
-      "imdbRating": "8.2",
-      "genres": [
-        "Dokumentalny",
-        "Muzyczny",
-        "Historyczny"
       ]
     },
     {
@@ -43,6 +27,22 @@
       "imdbRating": "8.1",
       "genres": [
         "Dokumentalny"
+      ]
+    },
+    {
+      "id": "tt3031654",
+      "type": "movie",
+      "name": "Ennio",
+      "posterShape": "poster",
+      "description": "Portret Ennio Morricone, najpopularniejszego i najbardziej płodnego kompozytora filmowego XX wieku, ulubieńca międzynarodowej publiczności, dwukrotnego zdobywcy Oscara i autora ponad pięciuset niezapomnianych partytur.",
+      "poster": "https://image.tmdb.org/t/p/w500/4nVy5CpU94O1bfBFXsDx67x2C4a.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/iytQNneOp4lNSKktRh9T6Fo3UXk.jpg",
+      "releaseInfo": "2022",
+      "imdbRating": "8.2",
+      "genres": [
+        "Dokumentalny",
+        "Muzyczny",
+        "Historyczny"
       ]
     },
     {
@@ -89,20 +89,6 @@
       ]
     },
     {
-      "id": "tt24132732",
-      "type": "movie",
-      "name": "Najgłębszy wdech",
-      "posterShape": "poster",
-      "description": "Złączeni miłością do nurkowania swobodnego znakomita sportsmenka i odważny nurek chcą zapisać się na kartach historii wielkim wyczynem. Są gotowi zaryzykować wszystko.",
-      "poster": "https://image.tmdb.org/t/p/w500/4gKAn4npGEBi0HZAbwFZ77reLBR.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/8J0gmuwmq8z7TI4YuWDTclHoB75.jpg",
-      "releaseInfo": "2023",
-      "imdbRating": "7.7",
-      "genres": [
-        "Dokumentalny"
-      ]
-    },
-    {
       "id": "tt21819228",
       "type": "movie",
       "name": "Stutz",
@@ -111,6 +97,20 @@
       "poster": "https://image.tmdb.org/t/p/w500/uOiJmotRM12wsgfwiEXsp3AErdU.jpg",
       "background": "https://image.tmdb.org/t/p/w1280/ubtLuy2SsC7q0BIewPPOGeQVtlN.jpg",
       "releaseInfo": "2022",
+      "imdbRating": "7.7",
+      "genres": [
+        "Dokumentalny"
+      ]
+    },
+    {
+      "id": "tt24132732",
+      "type": "movie",
+      "name": "Najgłębszy wdech",
+      "posterShape": "poster",
+      "description": "Złączeni miłością do nurkowania swobodnego znakomita sportsmenka i odważny nurek chcą zapisać się na kartach historii wielkim wyczynem. Są gotowi zaryzykować wszystko.",
+      "poster": "https://image.tmdb.org/t/p/w500/4gKAn4npGEBi0HZAbwFZ77reLBR.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/8J0gmuwmq8z7TI4YuWDTclHoB75.jpg",
+      "releaseInfo": "2023",
       "imdbRating": "7.7",
       "genres": [
         "Dokumentalny"

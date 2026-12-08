@@ -1,11 +1,42 @@
 {
   "metas": [
     {
+      "id": "tt6933238",
+      "type": "movie",
+      "name": "Unabomber",
+      "posterShape": "poster",
+      "description": "✨ AI Pick: Mroczne studium psychologiczne przedstawiające radykała Teda Kaczynskiego bez taniego hollywoodzkiego wygładzenia.\n\nInspirowany prawdziwą historią dramat o przemianie Teda Kaczynskiego z genialnego studenta Harvardu i uczestnika badań naukowych w Unabombera poszukiwanego przez FBI.",
+      "poster": "https://image.tmdb.org/t/p/w500/39aMkR8Y5vhCG9dTkjiqRl8AVqp.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/58D9nalUYW5L5K0guw7hcpsEJBH.jpg",
+      "releaseInfo": "2026",
+      "imdbRating": "6.2",
+      "genres": [
+        "Thriller",
+        "Dramat",
+        "Kryminał"
+      ]
+    },
+    {
+      "id": "tt10794054",
+      "type": "movie",
+      "name": "Przemytnicy",
+      "posterShape": "poster",
+      "description": "✨ AI Pick: Gęsty, realistyczny dramat kryminalny o zdesperowanym weteranie wojennym walczącym o przetrwanie.\n\nDoświadczony weteran wojenny Samuel Murphy (Ethan Hawke) traci ostatnią rzecz, która nadaje jego życiu sens – ukochaną córkę. Gdy na jego drodze pojawia się bezwzględny, przebiegły i żądny wielkich pieniędzy Clancy (Russell Crowe), nadarza",
+      "poster": "https://image.tmdb.org/t/p/w500/eFmBDhHwhopnlwKlrlaWJNUQ98q.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/4klejBUCWsq2F9GHB5EH5mQdFOg.jpg",
+      "releaseInfo": "2026",
+      "imdbRating": "6.7",
+      "genres": [
+        "Dramat",
+        "Thriller"
+      ]
+    },
+    {
       "id": "tt35856037",
       "type": "movie",
       "name": "Your Mother Your Mother Your Mother",
       "posterShape": "poster",
-      "description": "✨ AI Pick: Bezwzględny moralnie płatny zabójca w surowym dramacie o tragicznej stracie i walce o dzieci.\n\nLatif, pobożny płatny zabójca, przemierza Houston po śmierci żony, usiłując ochronić swoje dzieci przed zagrożeniem związanym z jego przeszłością.",
+      "description": "✨ AI Pick: Mroczny thriller kryminalny o płatnym zabójcy próbującym chronić dzieci w niebezpiecznym półświatku.\n\nLatif, pobożny płatny zabójca, przemierza Houston po śmierci żony, usiłując ochronić swoje dzieci przed zagrożeniem związanym z jego przeszłością.",
       "poster": "https://image.tmdb.org/t/p/w500/58g3PjU11nBszOWc836lC8t2Mzi.jpg",
       "background": "https://image.tmdb.org/t/p/w1280/45Mbs6dmn2W0hvuyxXPDkKREHpP.jpg",
       "releaseInfo": "2026",
@@ -17,57 +48,11 @@
       ]
     },
     {
-      "id": "tt10794054",
-      "type": "movie",
-      "name": "Przemytnicy",
-      "posterShape": "poster",
-      "description": "✨ AI Pick: Wyczerpujący psychologicznie portret weterana w mrocznej i ciężkiej opowieści pełnej dylematów moralnych.\n\nDoświadczony weteran wojenny Samuel Murphy (Ethan Hawke) traci ostatnią rzecz, która nadaje jego życiu sens – ukochaną córkę. Gdy na jego drodze pojawia się bezwzględny, przebiegły i żądny wielkich pieniędzy Clancy (Russell Crowe), nadarza",
-      "poster": "https://image.tmdb.org/t/p/w500/eFmBDhHwhopnlwKlrlaWJNUQ98q.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/4klejBUCWsq2F9GHB5EH5mQdFOg.jpg",
-      "releaseInfo": "2026",
-      "imdbRating": "6.7",
-      "genres": [
-        "Dramat",
-        "Thriller"
-      ]
-    },
-    {
-      "id": "tt11561116",
-      "type": "movie",
-      "name": "Szeptacz",
-      "posterShape": "poster",
-      "description": "✨ AI Pick: Gęsty, tajemniczy dramat kryminalny o poszukiwaniu zaginionego syna w szarej, realistycznej scenerii.\n\nWdowiec, którego syn zniknął, prosi o pomoc swojego dawno niewidzianego ojca — emerytowanego detektywa, który wysłał do więzienia związanego ze sprawą seryjnego mordercę.",
-      "poster": "https://image.tmdb.org/t/p/w500/ra32dy7x1gt1dCCyUjBCGNi1MtH.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/uauoVKKCkNA9iWjgJCL8TdSfLf5.jpg",
-      "releaseInfo": "2026",
-      "imdbRating": "6.2",
-      "genres": [
-        "Kryminał",
-        "Dramat",
-        "Thriller"
-      ]
-    },
-    {
-      "id": "tt32261958",
-      "type": "movie",
-      "name": "Verity. Coraz większy mrok",
-      "posterShape": "poster",
-      "description": "✨ AI Pick: Mroczny thriller psychologiczny pełen napięcia i niepokojącej, klaustrofobicznej atmosfery.\n\nLowen Ashleigh, początkująca pisarka, zostaje zatrudniona w tajemniczych okolicznościach jako ghostwriterka Verity Crawford. Zlecenie przybiera mroczny obrót po odkryciu przerażających notatek autobiograficznych, a dodatkowo jej relacje z J",
-      "poster": "https://image.tmdb.org/t/p/w500/sKrVmUkFZhBVf4NdTZTm1Nti3eI.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/cKetrF2dAnQ0AMV5i4BMOs41I5P.jpg",
-      "releaseInfo": "2026",
-      "imdbRating": "6.0",
-      "genres": [
-        "Tajemnica",
-        "Thriller"
-      ]
-    },
-    {
       "id": "tt34206385",
       "type": "movie",
       "name": "Primetime",
       "posterShape": "poster",
-      "description": "✨ AI Pick: Bezwzględne śledztwo w podziemnym świecie przestępczym bez taryfy ulgowej dla widza.\n\nChris Hansen, charyzmatyczny reporter, przenika do podziemnego świata przestępczego i pragnie zmienić oblicze telewizji. Z czasem jednak ulega własnej obsesji i w drodze na szczyt popularności zaczyna zatracać swój pierwotny cel.",
+      "description": "✨ AI Pick: Napięty dramat kryminalny o dziennikarzu przenikającym w brutalne struktury przestępcze.\n\nChris Hansen, charyzmatyczny reporter, przenika do podziemnego świata przestępczego i pragnie zmienić oblicze telewizji. Z czasem jednak ulega własnej obsesji i w drodze na szczyt popularności zaczyna zatracać swój pierwotny cel.",
       "poster": "https://image.tmdb.org/t/p/w500/lmrulvLbmaejTix1YaMxo1oGhH1.jpg",
       "background": "https://image.tmdb.org/t/p/w1280/4E5RVsSUG1A4Adwbqupu5w6kofZ.jpg",
       "releaseInfo": "2026",
@@ -83,7 +68,7 @@
       "type": "movie",
       "name": "A Talent for Murder",
       "posterShape": "poster",
-      "description": "✨ AI Pick: Intrygujący, mroczny thriller psychologiczny z mocnym naciskiem na złożone i niejednoznaczne motywy.\n\nTajemniczy młody mężczyzna z nowojorskiego wydawnictwa zostaje wysłany do Szwajcarii, aby przekonać słynną pisarkę Patricię Highsmith do napisania ostatniej części cyklu o Ripleyu.",
+      "description": "✨ AI Pick: Klaustrofobiczny thriller psychologiczno-kryminalny o zawiłej intrydze i mrocznych tajemnicach.\n\nTajemniczy młody mężczyzna z nowojorskiego wydawnictwa zostaje wysłany do Szwajcarii, aby przekonać słynną pisarkę Patricię Highsmith do napisania ostatniej części cyklu o Ripleyu.",
       "poster": "https://image.tmdb.org/t/p/w500/oKsS2mUf87ClNjrruq8s0aXrDSb.jpg",
       "background": "https://image.tmdb.org/t/p/w1280/b3EGc5Ucj7wIeUjFc64Wq4IYgkp.jpg",
       "releaseInfo": "2026",
@@ -95,25 +80,11 @@
       ]
     },
     {
-      "id": "tt28535715",
-      "type": "movie",
-      "name": "Upadek wieloryba",
-      "posterShape": "poster",
-      "description": "✨ AI Pick: Surowy, samotny thriller psychologiczny zmagający się z traumą i brutalną rzeczywistością.\n\nPo śmierci ojca Jay Gardiner nurkuje u wybrzeży Kalifornii, próbując odnaleźć jego szczątki. Gdy niespodziewanie zostaje połknięty przez ogromnego kaszalota, jego misja zamienia się w desperacką walkę o przetrwanie. Uwięziony we wnętrzu wie",
-      "poster": "https://image.tmdb.org/t/p/w500/hilQ76Y9EdwFMUeOHrkrS4KXMCa.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/uCA9Uz9Iq7PxCc21S5cRrjyEn2x.jpg",
-      "releaseInfo": "2026",
-      "imdbRating": "6.4",
-      "genres": [
-        "Thriller"
-      ]
-    },
-    {
       "id": "tt39390497",
       "type": "movie",
       "name": "Pojmanie El Chapo",
       "posterShape": "poster",
-      "description": "✨ AI Pick: Kryminalna opowieść o desperackiej walce o przetrwanie w skorumpowanym świecie meksykańskich karteli.\n\nDwaj meksykańscy agenci muszą przetrwać ostatnie godziny swojej służby po tym, jak pokrzyżowali plany przywódcy kartelu w tym dramacie policyjnym zainspirowanym prawdziwymi wydarzeniami.",
+      "description": "✨ AI Pick: Trzymający w napięciu meksykański thriller o agentach stawiających czoła potężnemu kartelowi.\n\nDwaj meksykańscy agenci muszą przetrwać ostatnie godziny swojej służby po tym, jak pokrzyżowali plany przywódcy kartelu w tym dramacie policyjnym zainspirowanym prawdziwymi wydarzeniami.",
       "poster": "https://image.tmdb.org/t/p/w500/my8euQR37XeJ8lfLz3XgBR03R45.jpg",
       "background": "https://image.tmdb.org/t/p/w1280/c4U96GrPRfnNrS01mBtqnocvlLJ.jpg",
       "releaseInfo": "2026",
@@ -121,6 +92,52 @@
       "genres": [
         "Kryminał",
         "Akcja",
+        "Thriller"
+      ]
+    },
+    {
+      "id": "tt11561116",
+      "type": "movie",
+      "name": "Szeptacz",
+      "posterShape": "poster",
+      "description": "✨ AI Pick: Brutalny dramat kryminalny o poszukiwaniu zaginionego dziecka i rozliczaniu rodzinnej przeszłości.\n\nWdowiec, którego syn zniknął, prosi o pomoc swojego dawno niewidzianego ojca — emerytowanego detektywa, który wysłał do więzienia związanego ze sprawą seryjnego mordercę.",
+      "poster": "https://image.tmdb.org/t/p/w500/ra32dy7x1gt1dCCyUjBCGNi1MtH.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/uauoVKKCkNA9iWjgJCL8TdSfLf5.jpg",
+      "releaseInfo": "2026",
+      "imdbRating": "6.2",
+      "genres": [
+        "Kryminał",
+        "Dramat",
+        "Thriller"
+      ]
+    },
+    {
+      "id": "tt32261958",
+      "type": "movie",
+      "name": "Verity. Coraz większy mrok",
+      "posterShape": "poster",
+      "description": "✨ AI Pick: Gęsty, duszny thriller psychologiczny obnażający skrywane kłamstwa i niebezpieczne obsesje.\n\nLowen Ashleigh, początkująca pisarka, zostaje zatrudniona w tajemniczych okolicznościach jako ghostwriterka Verity Crawford. Zlecenie przybiera mroczny obrót po odkryciu przerażających notatek autobiograficznych, a dodatkowo jej relacje z J",
+      "poster": "https://image.tmdb.org/t/p/w500/sKrVmUkFZhBVf4NdTZTm1Nti3eI.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/cKetrF2dAnQ0AMV5i4BMOs41I5P.jpg",
+      "releaseInfo": "2026",
+      "imdbRating": "6.0",
+      "genres": [
+        "Tajemnica",
+        "Thriller"
+      ]
+    },
+    {
+      "id": "tt7526136",
+      "type": "movie",
+      "name": "W sercu dziczy",
+      "posterShape": "poster",
+      "description": "Po tragicznej katastrofie lotniczej, oficer sił specjalnych James Belmont i jego pies bojowy Odin znajdują się w samym sercu alaskańskiej dziczy. Razem są zmuszeni do brutalnej walki o przetrwanie w obliczu żywiołów.",
+      "poster": "https://image.tmdb.org/t/p/w500/eGRIWQswCb5Jz1KHrT4ir1dXxDD.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/yE766yhgg98tKwTKd8CyNvAtmn6.jpg",
+      "releaseInfo": "2026",
+      "imdbRating": "7.1",
+      "genres": [
+        "Przygodowy",
         "Thriller"
       ]
     },
@@ -138,6 +155,20 @@
         "Akcja",
         "Thriller",
         "Sci-Fi"
+      ]
+    },
+    {
+      "id": "tt28535715",
+      "type": "movie",
+      "name": "Upadek wieloryba",
+      "posterShape": "poster",
+      "description": "Po śmierci ojca Jay Gardiner nurkuje u wybrzeży Kalifornii, próbując odnaleźć jego szczątki. Gdy niespodziewanie zostaje połknięty przez ogromnego kaszalota, jego misja zamienia się w desperacką walkę o przetrwanie. Uwięziony we wnętrzu wie",
+      "poster": "https://image.tmdb.org/t/p/w500/hilQ76Y9EdwFMUeOHrkrS4KXMCa.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/uCA9Uz9Iq7PxCc21S5cRrjyEn2x.jpg",
+      "releaseInfo": "2026",
+      "imdbRating": "6.3",
+      "genres": [
+        "Thriller"
       ]
     },
     {
@@ -202,37 +233,6 @@
       ]
     },
     {
-      "id": "tt7526136",
-      "type": "movie",
-      "name": "W sercu dziczy",
-      "posterShape": "poster",
-      "description": "Po tragicznej katastrofie lotniczej, oficer sił specjalnych James Belmont i jego pies bojowy Odin znajdują się w samym sercu alaskańskiej dziczy. Razem są zmuszeni do brutalnej walki o przetrwanie w obliczu żywiołów.",
-      "poster": "https://image.tmdb.org/t/p/w500/eGRIWQswCb5Jz1KHrT4ir1dXxDD.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/yE766yhgg98tKwTKd8CyNvAtmn6.jpg",
-      "releaseInfo": "2026",
-      "imdbRating": "7.1",
-      "genres": [
-        "Przygodowy",
-        "Thriller"
-      ]
-    },
-    {
-      "id": "tt6933238",
-      "type": "movie",
-      "name": "Unabomber",
-      "posterShape": "poster",
-      "description": "Inspirowany prawdziwą historią dramat o przemianie Teda Kaczynskiego z genialnego studenta Harvardu i uczestnika badań naukowych w Unabombera poszukiwanego przez FBI.",
-      "poster": "https://image.tmdb.org/t/p/w500/39aMkR8Y5vhCG9dTkjiqRl8AVqp.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/58D9nalUYW5L5K0guw7hcpsEJBH.jpg",
-      "releaseInfo": "2026",
-      "imdbRating": "6.2",
-      "genres": [
-        "Thriller",
-        "Dramat",
-        "Kryminał"
-      ]
-    },
-    {
       "id": "tt23411728",
       "type": "movie",
       "name": "Spirala",
@@ -248,21 +248,19 @@
       ]
     },
     {
-      "id": "tt39120306",
+      "id": "tt32358390",
       "type": "movie",
-      "name": "Przebudzenie",
+      "name": "Pętla",
       "posterShape": "poster",
-      "description": "Elitarna jednostka wojskowa wyrusza w głąb amazońskiej dżungli, by zlikwidować groźny cel. Operacja zmienia się w walkę o przetrwanie, gdy żołnierze wkraczają na święte terytorium strzeżone przez Mobuyę – starożytnego, nadprzyrodzonego duch",
-      "poster": "https://image.tmdb.org/t/p/w500/w3YJx1PPPC6aiVKusxfc9QA0uYS.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/4pYKqctQvvdyhuGjiK4szH9jEv9.jpg",
+      "description": "Kiedy Meg  dowiaduje się, że na miejscu makabrycznej zbrodni odkryto ciało jej zaginionego od 36 lat ojca, zmuszona będzie rozwikłać jego mroczną przeszłość.",
+      "poster": "https://image.tmdb.org/t/p/w500/ayjjtZgctieAnD1XmnyWbcgEl19.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/bgHW6AJl2SdKzxglvf9tshXbI84.jpg",
       "releaseInfo": "2026",
-      "imdbRating": "3.5",
+      "imdbRating": "6.3",
       "genres": [
         "Horror",
-        "Akcja",
-        "Wojenny",
-        "Fantasy",
-        "Thriller"
+        "Thriller",
+        "Tajemnica"
       ]
     },
     {
@@ -298,19 +296,21 @@
       ]
     },
     {
-      "id": "tt32358390",
+      "id": "tt39120306",
       "type": "movie",
-      "name": "Pętla",
+      "name": "Przebudzenie",
       "posterShape": "poster",
-      "description": "Kiedy Meg  dowiaduje się, że na miejscu makabrycznej zbrodni odkryto ciało jej zaginionego od 36 lat ojca, zmuszona będzie rozwikłać jego mroczną przeszłość.",
-      "poster": "https://image.tmdb.org/t/p/w500/ayjjtZgctieAnD1XmnyWbcgEl19.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/bgHW6AJl2SdKzxglvf9tshXbI84.jpg",
+      "description": "Elitarna jednostka wojskowa wyrusza w głąb amazońskiej dżungli, by zlikwidować groźny cel. Operacja zmienia się w walkę o przetrwanie, gdy żołnierze wkraczają na święte terytorium strzeżone przez Mobuyę – starożytnego, nadprzyrodzonego duch",
+      "poster": "https://image.tmdb.org/t/p/w500/w3YJx1PPPC6aiVKusxfc9QA0uYS.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/4pYKqctQvvdyhuGjiK4szH9jEv9.jpg",
       "releaseInfo": "2026",
-      "imdbRating": "6.3",
+      "imdbRating": "3.5",
       "genres": [
         "Horror",
-        "Thriller",
-        "Tajemnica"
+        "Akcja",
+        "Wojenny",
+        "Fantasy",
+        "Thriller"
       ]
     },
     {

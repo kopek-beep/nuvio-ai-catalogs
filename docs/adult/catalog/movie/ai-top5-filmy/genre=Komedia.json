@@ -1,18 +1,19 @@
 {
   "metas": [
     {
-      "id": "tt14849194",
+      "id": "tt21800162",
       "type": "movie",
-      "name": "Przesilenie zimowe",
+      "name": "Jutro będzie nasze",
       "posterShape": "poster",
-      "description": "✨ AI Pick: Głęboki dramat o samotności i trudnych relacjach z dala od sztucznego optymizmu.\n\nZbliżają się święta Bożego Narodzenia w 1970 roku i Paul, nie mając rodziny, nigdzie nie wyjeżdża. Nauczyciel zostaje w szkole, aby pilnować uczniów, którzy nie mogą wrócić do domu. Po kilku dniach zostaje tylko jeden uczeń - sprawiający kł",
-      "poster": "https://image.tmdb.org/t/p/w500/Lz3x6odb4evJFFgY8qm95omgwy.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/57fhbxl9is7W7ur5v6UuvlNsoSg.jpg",
+      "description": "✨ AI Pick: Realistyczny, bezpretensjonalny obraz powojennych Włoch i walki o godność.\n\nW powojennych Włoszech rodzina typowej gospodyni domowej Delii jest w chaosie z powodu zbliżających się zaręczyn ukochanej pierworodnej Marcelli. Nadejście tajemniczego listu sprawi jednak, że Delia odważy się stawić czoła znęcającemu się n",
+      "poster": "https://image.tmdb.org/t/p/w500/nIYvUAsLI5YKNtKMb7KB87rE4sZ.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/fNXUCk54vGcoKr34olN14ohUSFY.jpg",
       "releaseInfo": "2023",
-      "imdbRating": "7.9",
+      "imdbRating": "7.7",
       "genres": [
-        "Dramat",
-        "Komedia"
+        "Historyczny",
+        "Komedia",
+        "Dramat"
       ]
     },
     {
@@ -20,7 +21,7 @@
       "type": "movie",
       "name": "Duchy Inisherin",
       "posterShape": "poster",
-      "description": "✨ AI Pick: Gorzka i bezkompromisowa opowieść o rozpadzie relacji w surowej, izolowanej scenerii.\n\n\"Duchy Inisherin\" to opowieść o losach dwójki przyjaciół, którzy znają się od kołyski: Pádraica (Colin Farrell) i Colma (Brendan Gleeson). Akcja filmu rozgrywa się na malowniczej wyspie położonej na zachód od wybrzeży Irlandii. Pewnego dnia",
+      "description": "✨ AI Pick: Klaustrofobiczny, gorzki i wybitnie zagrany portret powolnego rozpadu więzi.\n\n\"Duchy Inisherin\" to opowieść o losach dwójki przyjaciół, którzy znają się od kołyski: Pádraica (Colin Farrell) i Colma (Brendan Gleeson). Akcja filmu rozgrywa się na malowniczej wyspie położonej na zachód od wybrzeży Irlandii. Pewnego dnia",
       "poster": "https://image.tmdb.org/t/p/w500/ui5Gh6X8N1PGuHiYOV8Z9Te7CYj.jpg",
       "background": "https://image.tmdb.org/t/p/w1280/1vXD5HXqkhvsXFHE7KmCPZGPR1e.jpg",
       "releaseInfo": "2022",
@@ -31,33 +32,18 @@
       ]
     },
     {
-      "id": "tt10172266",
+      "id": "tt7405458",
       "type": "movie",
-      "name": "Red, White & Royal Blue",
+      "name": "Mężczyzna imieniem Otto",
       "posterShape": "poster",
-      "description": "Oparty na bestsellerze New York Timesa film \"Red, White & Royal Blue\" opowiada historię Aleksa, syna prezydent Stanów Zjednoczonych, i Henry’ego, księcia Walii, których wzajemna niechęć zaczyna zagrażać stosunkom amerykańsko-brytyjskim. Kie",
-      "poster": "https://image.tmdb.org/t/p/w500/dD3vhyDRCCT90hf4rldHU6Wu3Va.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/qrnwOY3hpu3oVUUYKRgWJxTtMQ3.jpg",
-      "releaseInfo": "2023",
-      "imdbRating": "7.0",
+      "description": "Otto Anderson to starszy mężczyzna, który stracił cel w życiu po śmierci żony. Niedaleko jego domu wprowadzają się nowi sąsiedzi, którzy wnoszą trochę radości w jego monotonną codzienność. Dzięki nowej przyjaźni bohater zaczyna patrzeć inac",
+      "poster": "https://image.tmdb.org/t/p/w500/2ABQvDNBYg5FgaEvpKa7XLfM88F.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/v2LilmCylr3bL9TCZSj6syjowZh.jpg",
+      "releaseInfo": "2022",
+      "imdbRating": "7.5",
       "genres": [
         "Komedia",
-        "Romans"
-      ]
-    },
-    {
-      "id": "tt40187050",
-      "type": "movie",
-      "name": "Socias por accidente",
-      "posterShape": "poster",
-      "description": "Two women discover they were both scammed by the same man (who also got them pregnant). They form an alliance to take revenge.",
-      "poster": "https://image.tmdb.org/t/p/w500/j0CIVzeR7hRAPBPGR54qDZoOQpp.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/iCML6fBe3X0y06P33bM7dyYXPKZ.jpg",
-      "releaseInfo": "2026",
-      "imdbRating": "5.4",
-      "genres": [
-        "Komedia",
-        "Romans"
+        "Dramat"
       ]
     },
     {
@@ -77,67 +63,35 @@
       ]
     },
     {
-      "id": "tt6166392",
+      "id": "tt12300742",
       "type": "movie",
-      "name": "Wonka",
+      "name": "Bugonia",
       "posterShape": "poster",
-      "description": "Film opowiada o tym, jak największy na świecie wynalazca, magik i producent czekolady w nieprawdopodobny sposób stał się ukochanym Willy Wonką, którego znamy dzisiaj. To niezaprzeczalnie żywiołowe i pomysłowe wielkoekranowe widowisko z Timo",
-      "poster": "https://image.tmdb.org/t/p/w500/zSZaIThxwoums2KPE6V6s94BAWj.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/uIk2g2bRkNwNywKZIhC5oIU94Kh.jpg",
-      "releaseInfo": "2023",
-      "imdbRating": "6.9",
+      "description": "Wpływowa dyrektor generalna wielkiej korporacji zostaje porwana przez dwóch mężczyzn, którzy mają bzika na punkcie teorii spiskowych. Uważają, że kobieta jest kosmitką, a ich plan zakłada ratunek Ziemi przed domniemaną inwazją obcych.",
+      "poster": "https://image.tmdb.org/t/p/w500/inKvg8MT59w7wsxq1MggjTZqROn.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/tN3pTxkQoP96wtaEahYuRVdUWb2.jpg",
+      "releaseInfo": "2025",
+      "imdbRating": "7.4",
       "genres": [
-        "Komedia",
-        "Familijny",
-        "Fantasy"
+        "Sci-Fi",
+        "Thriller",
+        "Komedia"
       ]
     },
     {
-      "id": "tt7405458",
+      "id": "tt14230458",
       "type": "movie",
-      "name": "Mężczyzna imieniem Otto",
+      "name": "Biedne istoty",
       "posterShape": "poster",
-      "description": "Otto Anderson to starszy mężczyzna, który stracił cel w życiu po śmierci żony. Niedaleko jego domu wprowadzają się nowi sąsiedzi, którzy wnoszą trochę radości w jego monotonną codzienność. Dzięki nowej przyjaźni bohater zaczyna patrzeć inac",
-      "poster": "https://image.tmdb.org/t/p/w500/2ABQvDNBYg5FgaEvpKa7XLfM88F.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/v2LilmCylr3bL9TCZSj6syjowZh.jpg",
-      "releaseInfo": "2022",
-      "imdbRating": "7.5",
-      "genres": [
-        "Komedia",
-        "Dramat"
-      ]
-    },
-    {
-      "id": "tt21800162",
-      "type": "movie",
-      "name": "Jutro będzie nasze",
-      "posterShape": "poster",
-      "description": "W powojennych Włoszech rodzina typowej gospodyni domowej Delii jest w chaosie z powodu zbliżających się zaręczyn ukochanej pierworodnej Marcelli. Nadejście tajemniczego listu sprawi jednak, że Delia odważy się stawić czoła znęcającemu się n",
-      "poster": "https://image.tmdb.org/t/p/w500/nIYvUAsLI5YKNtKMb7KB87rE4sZ.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/fNXUCk54vGcoKr34olN14ohUSFY.jpg",
+      "description": "\"Biedne istoty\" w reżyserii Yorgosa Lanthimosa to niesamowita opowieść o ewolucji Belli Baxter (Emma Stone), młodej kobiety, która zostaje przywrócona do życia przez genialnego i niekonwencjonalnego naukowca, doktora Godwina Baxtera (Willem",
+      "poster": "https://image.tmdb.org/t/p/w500/avGy3y80hhM9D6wfXXOuzEKIME0.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/zh6IdheEYinU4TPtorWsjx6qPQE.jpg",
       "releaseInfo": "2023",
       "imdbRating": "7.7",
       "genres": [
-        "Historyczny",
-        "Komedia",
-        "Dramat"
-      ]
-    },
-    {
-      "id": "tt13429870",
-      "type": "movie",
-      "name": "Pies i Robot",
-      "posterShape": "poster",
-      "description": "Za oknem kolorowy, pełen życia i śmiechu Nowy Jork. Zwierzęta, tak jak ludzie, żyją swoimi sprawami, zakochują się, kłócą, znajdują przyjaciół – wszyscy z wyjątkiem Psa, który ze swojego mieszkania patrzy na zwariowane miasto ze smutkiem i",
-      "poster": "https://image.tmdb.org/t/p/w500/2UL8aZu39AzY9tde2mzGAYk9XBO.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/hIeEpk2w1dnC9ly9ZJwwbunH2Cx.jpg",
-      "releaseInfo": "2023",
-      "imdbRating": "7.6",
-      "genres": [
-        "Animacja",
-        "Dramat",
-        "Komedia",
-        "Sci-Fi"
+        "Sci-Fi",
+        "Romans",
+        "Komedia"
       ]
     },
     {
@@ -156,19 +110,48 @@
       ]
     },
     {
-      "id": "tt2906216",
+      "id": "tt40187050",
       "type": "movie",
-      "name": "Dungeons & Dragons: Złodziejski honor",
+      "name": "Socias por accidente",
       "posterShape": "poster",
-      "description": "\"Dungeons & Dragons: Złodziejski Honor\" przenosi bogaty świat i zabawnego ducha legendarnej gry na duży ekran w pełnej akcji przygodzie. Uroczy złodziejaszek i banda niepoprawnych poszukiwaczy przygód podejmują się epickiej kradzieży, aby o",
-      "poster": "https://image.tmdb.org/t/p/w500/dBSRqcEPUd7xlbnaX3846JvU37f.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/AdBXP8e6K3FYdDrMx3Wr6WZqCYF.jpg",
-      "releaseInfo": "2023",
-      "imdbRating": "7.2",
+      "description": "Two women discover they were both scammed by the same man (who also got them pregnant). They form an alliance to take revenge.",
+      "poster": "https://image.tmdb.org/t/p/w500/j0CIVzeR7hRAPBPGR54qDZoOQpp.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/iCML6fBe3X0y06P33bM7dyYXPKZ.jpg",
+      "releaseInfo": "2026",
+      "imdbRating": "5.4",
       "genres": [
-        "Przygodowy",
-        "Fantasy",
+        "Komedia",
+        "Romans"
+      ]
+    },
+    {
+      "id": "tt22526100",
+      "type": "movie",
+      "name": "The Love Hypothesis",
+      "posterShape": "poster",
+      "description": "Oparty na bestsellerze „New York Timesa\" film „The Love Hypothesis\" opowiada o Olive, doktorantce, która pod wpływem impulsu całuje najbardziej onieśmielającego profesora na wydziale, Adama Carlsena. Ich obopólna potrzeba nawiązania fikcyjn",
+      "poster": "https://image.tmdb.org/t/p/w500/vfZxVHextAGC70zrNhS8lsROqP1.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/o7Oy9Gbx1CCyaweL8xUhtMW4Puq.jpg",
+      "releaseInfo": "2026",
+      "imdbRating": "6.8",
+      "genres": [
+        "Romans",
         "Komedia"
+      ]
+    },
+    {
+      "id": "tt9764362",
+      "type": "movie",
+      "name": "Menu",
+      "posterShape": "poster",
+      "description": "Młoda para wybiera się na odległą wyspę, do ekskluzywnej restauracji. Okazuje się jednak, że nie wszystko jest takie jakim się wydaje a w menu czekają zaskakujące niespodzianki.",
+      "poster": "https://image.tmdb.org/t/p/w500/oHM8wZZ8iP5LG3RfQypcxxjbv78.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/mSyQoValhBsJdq3JNGXJww2Q5yL.jpg",
+      "releaseInfo": "2022",
+      "imdbRating": "7.1",
+      "genres": [
+        "Komedia",
+        "Horror"
       ]
     },
     {
@@ -188,18 +171,19 @@
       ]
     },
     {
-      "id": "tt9764362",
+      "id": "tt2906216",
       "type": "movie",
-      "name": "Menu",
+      "name": "Dungeons & Dragons: Złodziejski honor",
       "posterShape": "poster",
-      "description": "Młoda para wybiera się na odległą wyspę, do ekskluzywnej restauracji. Okazuje się jednak, że nie wszystko jest takie jakim się wydaje a w menu czekają zaskakujące niespodzianki.",
-      "poster": "https://image.tmdb.org/t/p/w500/oHM8wZZ8iP5LG3RfQypcxxjbv78.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/mSyQoValhBsJdq3JNGXJww2Q5yL.jpg",
-      "releaseInfo": "2022",
-      "imdbRating": "7.1",
+      "description": "\"Dungeons & Dragons: Złodziejski Honor\" przenosi bogaty świat i zabawnego ducha legendarnej gry na duży ekran w pełnej akcji przygodzie. Uroczy złodziejaszek i banda niepoprawnych poszukiwaczy przygód podejmują się epickiej kradzieży, aby o",
+      "poster": "https://image.tmdb.org/t/p/w500/dBSRqcEPUd7xlbnaX3846JvU37f.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/AdBXP8e6K3FYdDrMx3Wr6WZqCYF.jpg",
+      "releaseInfo": "2023",
+      "imdbRating": "7.2",
       "genres": [
-        "Komedia",
-        "Horror"
+        "Przygodowy",
+        "Fantasy",
+        "Komedia"
       ]
     },
     {

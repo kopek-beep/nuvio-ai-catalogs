@@ -1,27 +1,11 @@
 {
   "metas": [
     {
-      "id": "tt1475582",
-      "type": "series",
-      "name": "Sherlock",
-      "posterShape": "poster",
-      "description": "✨ AI Pick: Genialny, brytyjski kryminał śledczy z mroczną atmosferą i wybitną, złożoną psychologią postaci.\n\n[Zakończony · 4 sez.]\n\nDr Watson jest lekarzem i weteranem wojennym. Pewnego dnia poznaje Sherlocka Holmesa, który rozwiązuje zagadki kryminalne sposobem dedukcji. \"Sherlock\" to uwspółcześniona wersja przygód jednego z najsłynniejszych detektywów. Akcja toczy się",
-      "poster": "https://image.tmdb.org/t/p/w500/7WTsnHkbA0FaG6R9twfFde0I9hl.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/8rvLEmdI4gLrMO1rLqbNdnNcPFE.jpg",
-      "releaseInfo": "2010",
-      "imdbRating": "9.0",
-      "genres": [
-        "Kryminał",
-        "Dramat",
-        "Tajemnica"
-      ]
-    },
-    {
       "id": "tt5875444",
       "type": "series",
       "name": "Kulawe konie",
       "posterShape": "poster",
-      "description": "✨ AI Pick: Brytyjski, cyniczny i brudny serial szpiegowski o odrzuconych agentach MI5 bez hollywoodzkiej sterylności.\n\n[W trakcie · 6 sez.]\n\nTen zabawny serial szpiegowski opowiada o dysfunkcyjnej grupie agentów MI5 i ich odrażającym szefie, słynącym ze złej sławy Jacksonie Lambie. Wspólnie próbują bronić Anglii przed wrogimi siłami, poruszając się w świecie szpiegowskich sztucz",
+      "description": "✨ AI Pick: Genialny, szorstki brytyjski thriller szpiegowski o powolnym tempie.\n\n[W trakcie · 6 sez.]\n\nTen zabawny serial szpiegowski opowiada o dysfunkcyjnej grupie agentów MI5 i ich odrażającym szefie, słynącym ze złej sławy Jacksonie Lambie. Wspólnie próbują bronić Anglii przed wrogimi siłami, poruszając się w świecie szpiegowskich sztucz",
       "poster": "https://image.tmdb.org/t/p/w500/aJ3ABGEZNvwwTxV3U6KYdVCGXOp.jpg",
       "background": "https://image.tmdb.org/t/p/w1280/gPQppUnLx9vqPDLz3WwZ2HJsNbt.jpg",
       "releaseInfo": "2022",
@@ -37,7 +21,7 @@
       "type": "series",
       "name": "Dexter",
       "posterShape": "poster",
-      "description": "✨ AI Pick: Mroczny, bezkompromisowy thriller psychologiczny o seryjnym mordercy z kodeksem moralnym.\n\n[Zakończony · 8 sez.]\n\nDexter prowadzi podwójne życie. Za dnia jest cenionym specjalistą ds. krwi w departamencie policji, a nocą zabija złoczyńców, którzy wymykają się organom sprawiedliwości.",
+      "description": "✨ AI Pick: Mroczna i wciągająca analiza psychologiczna seryjnego mordercy.\n\n[Zakończony · 8 sez.]\n\nDexter prowadzi podwójne życie. Za dnia jest cenionym specjalistą ds. krwi w departamencie policji, a nocą zabija złoczyńców, którzy wymykają się organom sprawiedliwości.",
       "poster": "https://image.tmdb.org/t/p/w500/i8ORB1biusVy703lGxUi5Rle6zA.jpg",
       "background": "https://image.tmdb.org/t/p/w1280/nS5ZSmrX92lu1GYAlXZye1mkDfd.jpg",
       "releaseInfo": "2006",
@@ -49,11 +33,43 @@
       ]
     },
     {
+      "id": "tt1475582",
+      "type": "series",
+      "name": "Sherlock",
+      "posterShape": "poster",
+      "description": "✨ AI Pick: Znakomicie skonstruowany brytyjski serial detektywistyczny z głęboką intrygą.\n\n[Zakończony · 4 sez.]\n\nDr Watson jest lekarzem i weteranem wojennym. Pewnego dnia poznaje Sherlocka Holmesa, który rozwiązuje zagadki kryminalne sposobem dedukcji. \"Sherlock\" to uwspółcześniona wersja przygód jednego z najsłynniejszych detektywów. Akcja toczy się",
+      "poster": "https://image.tmdb.org/t/p/w500/7WTsnHkbA0FaG6R9twfFde0I9hl.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/8rvLEmdI4gLrMO1rLqbNdnNcPFE.jpg",
+      "releaseInfo": "2010",
+      "imdbRating": "9.0",
+      "genres": [
+        "Kryminał",
+        "Dramat",
+        "Tajemnica"
+      ]
+    },
+    {
+      "id": "tt33043892",
+      "type": "series",
+      "name": "Dexter: Zmartwychwstanie",
+      "posterShape": "poster",
+      "description": "✨ AI Pick: Kontynuacja kultowego psychologicznego dramatu kryminalnego w surowym wydaniu.\n\n[W trakcie · 2 sez.]\n\nAkcja rozgrywa się kilka tygodni po tym, jak Dexter Morgan (Michael C. Hall) zostaje postrzelony w klatkę piersiową przez własnego syna. Gdy budzi się ze śpiączki, odkrywa, że Harrison (Jack Alcott) zniknął bez śladu. Zdeterminowany, by go",
+      "poster": "https://image.tmdb.org/t/p/w500/kFpZmEPX6sQBvjOUxaByssy6jPM.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/vcpj6rRDS93ImHCLPY8bwBuFGjR.jpg",
+      "releaseInfo": "2025",
+      "imdbRating": "9.0",
+      "genres": [
+        "Kryminał",
+        "Dramat",
+        "Tajemnica"
+      ]
+    },
+    {
       "id": "tt0452046",
       "type": "series",
       "name": "Zabójcze umysły",
       "posterShape": "poster",
-      "description": "✨ AI Pick: Mroczne profile psychologiczne najgroźniejszych przestępców i bezwzględne śledztwa jednostki FBI.\n\n[W trakcie · 19 sez.]\n\nSerial kryminalny o jednostce FBI, która zajmuje się tworzeniem profili groźnych przestępców, głównie seryjnych morderców.",
+      "description": "✨ AI Pick: Mroczne studium psychologiczne skupione na profilowaniu najgroźniejszych przestępców.\n\n[W trakcie · 19 sez.]\n\nSerial kryminalny o jednostce FBI, która zajmuje się tworzeniem profili groźnych przestępców, głównie seryjnych morderców.",
       "poster": "https://image.tmdb.org/t/p/w500/hWSb4UnIjlTvnvrP98NbFSO60HA.jpg",
       "background": "https://image.tmdb.org/t/p/w1280/tUtXfyVy54BY7eJnRtI8Xnmr1ZL.jpg",
       "releaseInfo": "2005",
@@ -69,7 +85,7 @@
       "type": "series",
       "name": "Prawo i porządek: Sekcja specjalna",
       "posterShape": "poster",
-      "description": "✨ AI Pick: Surowy nowojorski kryminał bez taryfy ulgowej poruszający najtrudniejsze tematy społeczne.\n\n[W trakcie · 28 sez.]\n\nSerial opowiada o grupie nowojorskich policjantów zajmujących się przestępstwami na tle seksualnym. Dzięki współpracy z biurem prokuratora okręgowego doprowadzają oni winnych przed sąd, gdzie sprawę przejmuje Zastępca Prokuratora Okręgowego",
+      "description": "✨ AI Pick: Surowa i dojrzała analiza trudnych spraw przestępczych w realistycznym wydaniu.\n\n[W trakcie · 28 sez.]\n\nSerial opowiada o grupie nowojorskich policjantów zajmujących się przestępstwami na tle seksualnym. Dzięki współpracy z biurem prokuratora okręgowego doprowadzają oni winnych przed sąd, gdzie sprawę przejmuje Zastępca Prokuratora Okręgowego",
       "poster": "https://image.tmdb.org/t/p/w500/pHNhUwSXuDQ9jPZOCb8SgJaQZsc.jpg",
       "background": "https://image.tmdb.org/t/p/w1280/xhK9YCxNwnE0OB1SWvCY39heHQI.jpg",
       "releaseInfo": "1999",
@@ -85,7 +101,7 @@
       "type": "series",
       "name": "Mentalista",
       "posterShape": "poster",
-      "description": "✨ AI Pick: Intrygujący kryminał z błyskotliwym konsultantem rozwiązującym zagadki skomplikowanych zbrodni.\n\n[Zakończony · 7 sez.]\n\nTytułowym bohaterem serialu jest Patrick Jane, który pracuje jako niezależny prywatny detektyw  i konsultant w Kalifornijskim Biurze Śledczym. Wcześniej, dzięki niezwykłemu talentowi obserwacji i dedukcji, udawał on medium wykorzystując nai",
+      "description": "[Zakończony · 7 sez.]\n\nTytułowym bohaterem serialu jest Patrick Jane, który pracuje jako niezależny prywatny detektyw  i konsultant w Kalifornijskim Biurze Śledczym. Wcześniej, dzięki niezwykłemu talentowi obserwacji i dedukcji, udawał on medium wykorzystując nai",
       "poster": "https://image.tmdb.org/t/p/w500/4D6yvXySjV3XqX8eNmZzL1uZkUm.jpg",
       "background": "https://image.tmdb.org/t/p/w1280/rJFqKcmMSttdNP58l0dVzY2NcTA.jpg",
       "releaseInfo": "2008",
@@ -97,27 +113,11 @@
       ]
     },
     {
-      "id": "tt33043892",
-      "type": "series",
-      "name": "Dexter: Zmartwychwstanie",
-      "posterShape": "poster",
-      "description": "✨ AI Pick: Mroczny powrót kultowego mordercy w nowym, bezwzględnym rozdziale polowania na zło.\n\n[W trakcie · 2 sez.]\n\nAkcja rozgrywa się kilka tygodni po tym, jak Dexter Morgan (Michael C. Hall) zostaje postrzelony w klatkę piersiową przez własnego syna. Gdy budzi się ze śpiączki, odkrywa, że Harrison (Jack Alcott) zniknął bez śladu. Zdeterminowany, by go",
-      "poster": "https://image.tmdb.org/t/p/w500/kFpZmEPX6sQBvjOUxaByssy6jPM.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/vcpj6rRDS93ImHCLPY8bwBuFGjR.jpg",
-      "releaseInfo": "2025",
-      "imdbRating": "9.0",
-      "genres": [
-        "Kryminał",
-        "Dramat",
-        "Tajemnica"
-      ]
-    },
-    {
       "id": "tt0247082",
       "type": "series",
       "name": "CSI. Kryminalne zagadki Las Vegas",
       "posterShape": "poster",
-      "description": "✨ AI Pick: Klasyczne, skrupulatne śledztwa medyczno-kryminalne w mrocznym klimacie Las Vegas.\n\n[Zakończony · 15 sez.]\n\nSerial przedstawia pracę detektywów działu policji zajmujących się badaniem miejsca zbrodni. Pracownicy tego działu używają najnowszych naukowo-technicznych metod, aby bez problemu rozwikłać najtrudniejsze łamigłówki. Scenariusz serialu pow",
+      "description": "[Zakończony · 15 sez.]\n\nSerial przedstawia pracę detektywów działu policji zajmujących się badaniem miejsca zbrodni. Pracownicy tego działu używają najnowszych naukowo-technicznych metod, aby bez problemu rozwikłać najtrudniejsze łamigłówki. Scenariusz serialu pow",
       "poster": "https://image.tmdb.org/t/p/w500/i5hmoRjHNWady4AtAGICTUXknKH.jpg",
       "background": "https://image.tmdb.org/t/p/w1280/cvlLBcQWpO9X21jDHhgPJnE2aVq.jpg",
       "releaseInfo": "2000",
@@ -129,51 +129,19 @@
       ]
     },
     {
-      "id": "tt1844624",
+      "id": "tt4574334",
       "type": "series",
-      "name": "American Horror Story",
+      "name": "Stranger Things",
       "posterShape": "poster",
-      "description": "[W trakcie · 13 sez.]\n\nAntologia mrożących krew w żyłach opowiadań, których wspólnym mianownikiem są nawiedzone miejsca.",
-      "poster": "https://image.tmdb.org/t/p/w500/yCkPLQ10qKIUgRBXmQVVMF1h96d.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/5G4Bnc4Q0YUK1bwLEUYmIsmm2Ib.jpg",
-      "releaseInfo": "2011",
-      "imdbRating": "7.9",
+      "description": "[Zakończony · 5 sez.]\n\nW małym miasteczku znika chłopiec. Wkrótce mieszkańcy odkrywają tajemnicę sekretnych eksperymentów, przerażających sił nadprzyrodzonych i małej dziwnej dziewczynki.",
+      "poster": "https://image.tmdb.org/t/p/w500/uOOtwVbSr4QDjAGIifLDwpb2Pdl.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/9P4IIMYY3HifqeruZq0ZZ9g7YUi.jpg",
+      "releaseInfo": "2016",
+      "imdbRating": "8.6",
       "genres": [
-        "Dramat",
+        "Akcja i Przygoda",
         "Tajemnica",
         "Sci-Fi & Fantasy"
-      ]
-    },
-    {
-      "id": "tt0460681",
-      "type": "series",
-      "name": "Nie z tego świata",
-      "posterShape": "poster",
-      "description": "[Zakończony · 15 sez.]\n\nSam Winchester dorastał polując na takie właśnie, przerażające rzeczy. Jednak to już przeszłość. Teraz chce studiować prawo, żyć spokojnie i normalnie. I tak jest do chwili, kiedy jego starszy brat Dean zjawia się z niepokojącymi wiadomości",
-      "poster": "https://image.tmdb.org/t/p/w500/8iixmfGx5EIFPdpNvB2JvI3VIqX.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/lirPqYLTtd6XZqGn4cS1wiesTq0.jpg",
-      "releaseInfo": "2005",
-      "imdbRating": "8.4",
-      "genres": [
-        "Dramat",
-        "Tajemnica",
-        "Sci-Fi & Fantasy"
-      ]
-    },
-    {
-      "id": "tt3007572",
-      "type": "series",
-      "name": "Locke & Key",
-      "posterShape": "poster",
-      "description": "[Zakończony · 3 sez.]\n\nGdy ojciec trójki rodzeństwa zostaje zabity, dzieci przeprowadzają się z matką do jego rodzinnego domu pełnego kluczy otwierających drzwi do mrocznych tajemnic.",
-      "poster": "https://image.tmdb.org/t/p/w500/cyYkkySsdsQKP39znLLNSjKEuh4.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/nYxqUQaYGUv3pgMfe9BQ2WtUMQu.jpg",
-      "releaseInfo": "2020",
-      "imdbRating": "7.3",
-      "genres": [
-        "Sci-Fi & Fantasy",
-        "Dramat",
-        "Tajemnica"
       ]
     },
     {
@@ -209,19 +177,19 @@
       ]
     },
     {
-      "id": "tt4574334",
+      "id": "tt0106179",
       "type": "series",
-      "name": "Stranger Things",
+      "name": "Z Archiwum X",
       "posterShape": "poster",
-      "description": "[Zakończony · 5 sez.]\n\nW małym miasteczku znika chłopiec. Wkrótce mieszkańcy odkrywają tajemnicę sekretnych eksperymentów, przerażających sił nadprzyrodzonych i małej dziwnej dziewczynki.",
-      "poster": "https://image.tmdb.org/t/p/w500/uOOtwVbSr4QDjAGIifLDwpb2Pdl.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/9P4IIMYY3HifqeruZq0ZZ9g7YUi.jpg",
-      "releaseInfo": "2016",
+      "description": "[Zakończony · 11 sez.]\n\nFox Mulder i Dana Scully prowadzą tytułowe Archiwum X, komórkę Federalnego Biura Śledczego, do której trafiają wszystkie sprawy nie dające się wyjaśnić na drodze konwencjonalnego rozumowania. Mulder głęboko wierzy w istnienie istot pozaziem",
+      "poster": "https://image.tmdb.org/t/p/w500/79PJe1hc4wyT1wCE2DdKcuSiqPs.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/w00lfexrsOeR25dO4hsWhbcUnmD.jpg",
+      "releaseInfo": "1993",
       "imdbRating": "8.6",
       "genres": [
-        "Akcja i Przygoda",
         "Tajemnica",
-        "Sci-Fi & Fantasy"
+        "Sci-Fi & Fantasy",
+        "Kryminał"
       ]
     },
     {
@@ -259,35 +227,19 @@
       ]
     },
     {
-      "id": "tt0106179",
+      "id": "tt11691774",
       "type": "series",
-      "name": "Z Archiwum X",
+      "name": "Zbrodnie po sąsiedzku",
       "posterShape": "poster",
-      "description": "[Zakończony · 11 sez.]\n\nFox Mulder i Dana Scully prowadzą tytułowe Archiwum X, komórkę Federalnego Biura Śledczego, do której trafiają wszystkie sprawy nie dające się wyjaśnić na drodze konwencjonalnego rozumowania. Mulder głęboko wierzy w istnienie istot pozaziem",
-      "poster": "https://image.tmdb.org/t/p/w500/79PJe1hc4wyT1wCE2DdKcuSiqPs.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/w00lfexrsOeR25dO4hsWhbcUnmD.jpg",
-      "releaseInfo": "1993",
-      "imdbRating": "8.6",
+      "description": "[W trakcie · 6 sez.]\n\nSerial śledzi losy trójki nieznajomych, których łączy obsesja na punkcie true cime i którzy nagle wplątują się w prawdziwą zbrodnię, gdy badają tajemniczą śmierć sąsiada z ich nowojorskiego apartamentowca.",
+      "poster": "https://image.tmdb.org/t/p/w500/wNHmsspHALZ7D9FVdGQU4sxaq85.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/WCnEPf4ZNPjszndmrFlDxZ5Uvd.jpg",
+      "releaseInfo": "2021",
+      "imdbRating": "8.0",
       "genres": [
+        "Komedia",
         "Tajemnica",
-        "Sci-Fi & Fantasy",
         "Kryminał"
-      ]
-    },
-    {
-      "id": "tt1466074",
-      "type": "series",
-      "name": "Columbo",
-      "posterShape": "poster",
-      "description": "[Zakończony · 10 sez.]\n\nNiepozorny porucznik Columbo, którego znakami rozpoznawczymi są podniszczony prochowiec i cygaro, rozwiązuje kryminalne zagadki.",
-      "poster": "https://image.tmdb.org/t/p/w500/2JCD8vab3fircOU8cM2HJCxfv4I.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/d7cH4zt3xoqRQnLqYXMPOrUz5k3.jpg",
-      "releaseInfo": "1971",
-      "imdbRating": "8.3",
-      "genres": [
-        "Kryminał",
-        "Dramat",
-        "Tajemnica"
       ]
     },
     {
@@ -308,16 +260,17 @@
       ]
     },
     {
-      "id": "tt31038430",
+      "id": "tt1466074",
       "type": "series",
-      "name": "Klub polujących żon",
+      "name": "Columbo",
       "posterShape": "poster",
-      "description": "[W trakcie · 2 sez.]\n\nSophie zamienia Nową Anglię na Wschodni Teksas i wpada w sidła bogatej damy z wyższych sfer — tam, gdzie grupa gospodyń domowych skrywa śmiertelne sekrety.",
-      "poster": "https://image.tmdb.org/t/p/w500/9mmieEdfVEcSw2Y5rpPxWooAFct.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/hfhv6hCXP6U9BCSVESN2zATwO4X.jpg",
-      "releaseInfo": "2025",
-      "imdbRating": "6.8",
+      "description": "[Zakończony · 10 sez.]\n\nNiepozorny porucznik Columbo, którego znakami rozpoznawczymi są podniszczony prochowiec i cygaro, rozwiązuje kryminalne zagadki.",
+      "poster": "https://image.tmdb.org/t/p/w500/2JCD8vab3fircOU8cM2HJCxfv4I.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/d7cH4zt3xoqRQnLqYXMPOrUz5k3.jpg",
+      "releaseInfo": "1971",
+      "imdbRating": "8.3",
       "genres": [
+        "Kryminał",
         "Dramat",
         "Tajemnica"
       ]
@@ -340,38 +293,6 @@
       ]
     },
     {
-      "id": "tt1830617",
-      "type": "series",
-      "name": "Grimm",
-      "posterShape": "poster",
-      "description": "[Zakończony · 6 sez.]\n\nDetektyw z wydziału zabójstw dowiaduje się, że jest spadkobiercą grupy łowców zwanej Grimmami. Ich celem była ochrona ludzkości przed nadprzyrodzonymi kreaturami i innymi siłami zła. Detektyw okazuje się być ostatnim żyjącym łowcą i tylko o",
-      "poster": "https://image.tmdb.org/t/p/w500/iOptnt1QHi6bIHmOq6adnZTV0bU.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/oS3nip9GGsx5A7vWp8A1cazqJlF.jpg",
-      "releaseInfo": "2011",
-      "imdbRating": "7.9",
-      "genres": [
-        "Dramat",
-        "Tajemnica",
-        "Sci-Fi & Fantasy"
-      ]
-    },
-    {
-      "id": "tt4276618",
-      "type": "series",
-      "name": "Cormoran Strike",
-      "posterShape": "poster",
-      "description": "[W trakcie · 7 sez.]\n\nCormoran Strike jest weteranem wojennym. Podczas walk w Afganistanie mężczyzna stracił część prawej nogi. Po powrocie z frontu Cormoran postanawia zostać prywatnym detektywem. W końcu ma okazję, by wykorzystać swój talent do rozwiązywania s",
-      "poster": "https://image.tmdb.org/t/p/w500/9IF5DMeUcEaPXclFAfyMGP8CRg5.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/x9yqsGeZjqmlCh5qVfhmFPp2kcH.jpg",
-      "releaseInfo": "2017",
-      "imdbRating": "7.9",
-      "genres": [
-        "Kryminał",
-        "Dramat",
-        "Tajemnica"
-      ]
-    },
-    {
       "id": "tt0312172",
       "type": "series",
       "name": "Detektyw Monk",
@@ -389,18 +310,65 @@
       ]
     },
     {
-      "id": "tt1119644",
+      "id": "tt2531336",
       "type": "series",
-      "name": "Fringe: Na granicy światów",
+      "name": "Lupin",
       "posterShape": "poster",
-      "description": "[Zakończony · 5 sez.]\n\nAgentka FBI Olivia Dunham wraz z genialnym naukowcem Walterem Bishopem i jego synem Peterem tworzą zespół prowadzący śledztwa dotyczące serii zagadkowych zdarzeń.",
-      "poster": "https://image.tmdb.org/t/p/w500/sY9hg5dLJ93RJOyKEiu1nAtBRND.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/rYlIRj9NA945UuYohw9jUbDEbts.jpg",
-      "releaseInfo": "2008",
-      "imdbRating": "8.4",
+      "description": "[W trakcie · 3 sez.]\n\nZainspirowany przygodami Arsène’a Lupina złodziej gentleman Assane Diop obmyśla zemstę na zamożnej rodzinie, która wyrządziła niesprawiedliwość jego ojcu.",
+      "poster": "https://image.tmdb.org/t/p/w500/sOUWRai0215iUSMackrZx3Y1j05.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/jgAZYiuRV37pCxmhx8NTdhE36RL.jpg",
+      "releaseInfo": "2021",
+      "imdbRating": "7.5",
       "genres": [
-        "Sci-Fi & Fantasy",
+        "Kryminał",
         "Dramat",
+        "Tajemnica"
+      ]
+    },
+    {
+      "id": "tt1830617",
+      "type": "series",
+      "name": "Grimm",
+      "posterShape": "poster",
+      "description": "[Zakończony · 6 sez.]\n\nDetektyw z wydziału zabójstw dowiaduje się, że jest spadkobiercą grupy łowców zwanej Grimmami. Ich celem była ochrona ludzkości przed nadprzyrodzonymi kreaturami i innymi siłami zła. Detektyw okazuje się być ostatnim żyjącym łowcą i tylko o",
+      "poster": "https://image.tmdb.org/t/p/w500/iOptnt1QHi6bIHmOq6adnZTV0bU.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/oS3nip9GGsx5A7vWp8A1cazqJlF.jpg",
+      "releaseInfo": "2011",
+      "imdbRating": "7.9",
+      "genres": [
+        "Dramat",
+        "Tajemnica",
+        "Sci-Fi & Fantasy"
+      ]
+    },
+    {
+      "id": "tt0098936",
+      "type": "series",
+      "name": "Miasteczko Twin Peaks",
+      "posterShape": "poster",
+      "description": "[Zakończony · 3 sez.]\n\nW sennym i spokojnym miasteczku zostaje odnalezione ciało uczennicy, Laury Palmer.",
+      "poster": "https://image.tmdb.org/t/p/w500/xdumluT7gvCW3jB33F17xmlzHZk.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/j5w04XEuFv85N3RIovXBJIHxjSb.jpg",
+      "releaseInfo": "1990",
+      "imdbRating": "8.7",
+      "genres": [
+        "Dramat",
+        "Tajemnica"
+      ]
+    },
+    {
+      "id": "tt2741602",
+      "type": "series",
+      "name": "Czarna lista",
+      "posterShape": "poster",
+      "description": "[Zakończony · 10 sez.]\n\nByły rządowy agent, Raymond \"Red\" Reddington, od lat znajduje się na liście najbardziej poszukiwanych przestępców FBI. Pewnego dnia oddaje się w ręce służb, składając jednocześnie interesującą propozycję. Pomoże FBI schwytać terrorystę o na",
+      "poster": "https://image.tmdb.org/t/p/w500/40Cmyz3wFzGki9d3zwOD9QzJjQW.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/2eIlCirgcvEwmCSYh2wDfz5Sxvz.jpg",
+      "releaseInfo": "2013",
+      "imdbRating": "7.9",
+      "genres": [
+        "Dramat",
+        "Kryminał",
         "Tajemnica"
       ]
     },
@@ -421,6 +389,21 @@
       ]
     },
     {
+      "id": "tt31038430",
+      "type": "series",
+      "name": "Klub polujących żon",
+      "posterShape": "poster",
+      "description": "[W trakcie · 2 sez.]\n\nSophie zamienia Nową Anglię na Wschodni Teksas i wpada w sidła bogatej damy z wyższych sfer — tam, gdzie grupa gospodyń domowych skrywa śmiertelne sekrety.",
+      "poster": "https://image.tmdb.org/t/p/w500/9mmieEdfVEcSw2Y5rpPxWooAFct.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/hfhv6hCXP6U9BCSVESN2zATwO4X.jpg",
+      "releaseInfo": "2025",
+      "imdbRating": "6.8",
+      "genres": [
+        "Dramat",
+        "Tajemnica"
+      ]
+    },
+    {
       "id": "tt0411008",
       "type": "series",
       "name": "Zagubieni",
@@ -437,19 +420,133 @@
       ]
     },
     {
-      "id": "tt2741602",
+      "id": "tt4276618",
       "type": "series",
-      "name": "Czarna lista",
+      "name": "Cormoran Strike",
       "posterShape": "poster",
-      "description": "[Zakończony · 10 sez.]\n\nByły rządowy agent, Raymond \"Red\" Reddington, od lat znajduje się na liście najbardziej poszukiwanych przestępców FBI. Pewnego dnia oddaje się w ręce służb, składając jednocześnie interesującą propozycję. Pomoże FBI schwytać terrorystę o na",
-      "poster": "https://image.tmdb.org/t/p/w500/40Cmyz3wFzGki9d3zwOD9QzJjQW.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/2eIlCirgcvEwmCSYh2wDfz5Sxvz.jpg",
-      "releaseInfo": "2013",
+      "description": "[W trakcie · 7 sez.]\n\nCormoran Strike jest weteranem wojennym. Podczas walk w Afganistanie mężczyzna stracił część prawej nogi. Po powrocie z frontu Cormoran postanawia zostać prywatnym detektywem. W końcu ma okazję, by wykorzystać swój talent do rozwiązywania s",
+      "poster": "https://image.tmdb.org/t/p/w500/9IF5DMeUcEaPXclFAfyMGP8CRg5.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/x9yqsGeZjqmlCh5qVfhmFPp2kcH.jpg",
+      "releaseInfo": "2017",
+      "imdbRating": "7.9",
+      "genres": [
+        "Kryminał",
+        "Dramat",
+        "Tajemnica"
+      ]
+    },
+    {
+      "id": "tt1119644",
+      "type": "series",
+      "name": "Fringe: Na granicy światów",
+      "posterShape": "poster",
+      "description": "[Zakończony · 5 sez.]\n\nAgentka FBI Olivia Dunham wraz z genialnym naukowcem Walterem Bishopem i jego synem Peterem tworzą zespół prowadzący śledztwa dotyczące serii zagadkowych zdarzeń.",
+      "poster": "https://image.tmdb.org/t/p/w500/sY9hg5dLJ93RJOyKEiu1nAtBRND.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/rYlIRj9NA945UuYohw9jUbDEbts.jpg",
+      "releaseInfo": "2008",
+      "imdbRating": "8.4",
+      "genres": [
+        "Sci-Fi & Fantasy",
+        "Dramat",
+        "Tajemnica"
+      ]
+    },
+    {
+      "id": "tt0103359",
+      "type": "series",
+      "name": "Batman",
+      "posterShape": "poster",
+      "description": "[Zakończony · 4 sez.]\n\nSerial przedstawia Batmana jako detektywa, który stawia czoła różnorodnym przeciwnikom, takim jak Joker, Pingwin, Dwie Twarze czy Trujący Bluszcz. Każdy odcinek to odrębna opowieść, ukazująca zarówno zmagania Batmana z przestępcami, jak i j",
+      "poster": "https://image.tmdb.org/t/p/w500/r8h0j2We1jGBMopY8sSviibG7kE.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/4QnFxk03yAn7U2ZTL5oMCCqxlPc.jpg",
+      "releaseInfo": "1992",
+      "imdbRating": "9.0",
+      "genres": [
+        "Akcja i Przygoda",
+        "Animacja",
+        "Dramat",
+        "Tajemnica"
+      ]
+    },
+    {
+      "id": "tt21952924",
+      "type": "series",
+      "name": "Ściema",
+      "posterShape": "poster",
+      "description": "[W trakcie · 1 sez.]\n\nPo przebudzeniu z dziwnego wypadku samochodowego nastoletni Sonny odkrywa, że jego matka (Ellen) została zastąpiona przez oszustkę. Nikt jednak mu nie wierzy, ponieważ otoczenie nie dostrzega żadnej zmiany",
+      "poster": "https://image.tmdb.org/t/p/w500/aCYq7bBuJoKH3Qi4ZjRBEeKygMk.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/roUD5m2nj6k88azMFsiqBae29cr.jpg",
+      "releaseInfo": "2026",
+      "imdbRating": "6.7",
+      "genres": [
+        "Komedia",
+        "Dramat",
+        "Tajemnica"
+      ]
+    },
+    {
+      "id": "tt1865718",
+      "type": "series",
+      "name": "Wodogrzmoty małe",
+      "posterShape": "poster",
+      "description": "[Zakończony · 2 sez.]\n\nKiedy rodzice Dippera i Mejbel wygrywają bilety na wakacyjny rejs luksusowym statkiem, rodzeństwo trafia do jedynego dyspozycyjnego krewnego – wujka Stana. Nie byłoby w tym nic dziwnego, gdyby nie fakt, że podstarzały wujaszek jest czarną o",
+      "poster": "https://image.tmdb.org/t/p/w500/4J7Wr6zaemzcxEjzmaPwxwP31Jp.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/l0XvAI856XdyDYEfr1njztjH7u0.jpg",
+      "releaseInfo": "2012",
+      "imdbRating": "8.9",
+      "genres": [
+        "Animacja",
+        "Akcja i Przygoda",
+        "Komedia",
+        "Tajemnica",
+        "Familijny"
+      ]
+    },
+    {
+      "id": "tt0094525",
+      "type": "series",
+      "name": "Poirot",
+      "posterShape": "poster",
+      "description": "[Zakończony · 13 sez.]\n\nHerkules Poirot, wykorzystując niezwykły intelekt oraz instynkt detektywistyczny, rozwiązuje niezwykle zawiłe zagadki kryminalne.",
+      "poster": "https://image.tmdb.org/t/p/w500/6f4IVfbn8knb7RjdZlGLuW5guDc.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/jB3CQHS4zBzD00yZG936WmsH6P4.jpg",
+      "releaseInfo": "1989",
+      "imdbRating": "8.6",
+      "genres": [
+        "Kryminał",
+        "Dramat",
+        "Tajemnica"
+      ]
+    },
+    {
+      "id": "tt11041332",
+      "type": "series",
+      "name": "Yellowjackets",
+      "posterShape": "poster",
+      "description": "[W trakcie · 4 sez.]\n\nSamolot z żeńską drużyną piłkarek rozbija się w ostępach Ontario. Licealistki muszą przetrwać w dziczy. Po 25 latach przyjdzie im raz jeszcze stawić czoła mrocznym wydarzeniom z przeszłości.",
+      "poster": "https://image.tmdb.org/t/p/w500/xRnGrn7Z7SC0KIBodocoU1QgDZF.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/ibFWJDWS8cTO6s2vZVd2uKDm8p.jpg",
+      "releaseInfo": "2021",
+      "imdbRating": "7.7",
+      "genres": [
+        "Dramat",
+        "Tajemnica"
+      ]
+    },
+    {
+      "id": "tt2191671",
+      "type": "series",
+      "name": "Elementary",
+      "posterShape": "poster",
+      "description": "[Zakończony · 7 sez.]\n\nSherlock Holmes (Jonny Lee Miller) przeprowadza się z Londynu do Nowego Jorku. Jego ojciec przydziela mu osobistą opiekunkę, doktor Joan Watson (Lucy Liu). Ma ona pilnować, aby geniusz dedukcji nie powrócił do swojego narkotykowego nałogu.",
+      "poster": "https://image.tmdb.org/t/p/w500/q9dObe29W4bDpgzUfOOH3ZnzDbR.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/7sJrNKwzyJWnFPFpDL9wnZ859LZ.jpg",
+      "releaseInfo": "2012",
       "imdbRating": "7.9",
       "genres": [
         "Dramat",
-        "Kryminał",
-        "Tajemnica"
+        "Tajemnica",
+        "Kryminał"
       ]
     }
   ]

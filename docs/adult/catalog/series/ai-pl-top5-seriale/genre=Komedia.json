@@ -1,21 +1,6 @@
 {
   "metas": [
     {
-      "id": "tt32245065",
-      "type": "series",
-      "name": "Matki Pingwinów",
-      "posterShape": "poster",
-      "description": "[W trakcie · 2 sez.]\n\nZawodniczka MMA, której siedmioletni syn zostaje wydalony ze szkoły, zdaje sobie sprawę z tego, że najtrudniejszą walkę stoczy nie w oktagonie, ale na polu rodzicielstwa.",
-      "poster": "https://image.tmdb.org/t/p/w500/jyKdKPeNYu4uV9mhd8Yyjb0yOan.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/aGbsulAQ4pHf2ErFKXvr01KWqYP.jpg",
-      "releaseInfo": "2024",
-      "imdbRating": "7.4",
-      "genres": [
-        "Dramat",
-        "Komedia"
-      ]
-    },
-    {
       "id": "tt21849072",
       "type": "series",
       "name": "Edukacja XD",
@@ -26,36 +11,6 @@
       "releaseInfo": "2023",
       "imdbRating": "7.3",
       "genres": [
-        "Komedia"
-      ]
-    },
-    {
-      "id": "tt19723774",
-      "type": "series",
-      "name": "Gang Zielonej Rękawiczki",
-      "posterShape": "poster",
-      "description": "[Zakończony · 2 sez.]\n\nPo nieudanym skoku trzy niemłode włamywaczki ukrywają się przed policją w domu opieki, gdzie wpadają na trop ponurej tajemnicy.",
-      "poster": "https://image.tmdb.org/t/p/w500/dESlvJycd75oLRf8hXXrAUd3y3U.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/o5pRYanQse63H2HDvxsE6eSQNP.jpg",
-      "releaseInfo": "2022",
-      "imdbRating": "6.5",
-      "genres": [
-        "Kryminał",
-        "Komedia"
-      ]
-    },
-    {
-      "id": "tt15802666",
-      "type": "series",
-      "name": "Minuta ciszy",
-      "posterShape": "poster",
-      "description": "[W trakcie · 2 sez.]\n\nBoża Wola i Złotowo – dwa małe miasteczka, na pierwszy rzut oka przeciętne i niepozorne. Z czasem jednak okazuje się, że tą mikrospołecznością rządzą skrywane latami tajemnice, \"układy zamknięte\" i konflikty, które sprawiają, że bycie uczci",
-      "poster": "https://image.tmdb.org/t/p/w500/eA6Taus2sKIrktXXbY2pMX6lcMK.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/oNradGFk5AItn20jvlwgEUhR7Jd.jpg",
-      "releaseInfo": "2022",
-      "imdbRating": "7.6",
-      "genres": [
-        "Dramat",
         "Komedia"
       ]
     },
@@ -75,6 +30,21 @@
       ]
     },
     {
+      "id": "tt15802666",
+      "type": "series",
+      "name": "Minuta ciszy",
+      "posterShape": "poster",
+      "description": "[W trakcie · 2 sez.]\n\nBoża Wola i Złotowo – dwa małe miasteczka, na pierwszy rzut oka przeciętne i niepozorne. Z czasem jednak okazuje się, że tą mikrospołecznością rządzą skrywane latami tajemnice, \"układy zamknięte\" i konflikty, które sprawiają, że bycie uczci",
+      "poster": "https://image.tmdb.org/t/p/w500/eA6Taus2sKIrktXXbY2pMX6lcMK.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/oNradGFk5AItn20jvlwgEUhR7Jd.jpg",
+      "releaseInfo": "2022",
+      "imdbRating": "7.6",
+      "genres": [
+        "Dramat",
+        "Komedia"
+      ]
+    },
+    {
       "id": "tt27813193",
       "type": "series",
       "name": "Klara",
@@ -85,6 +55,21 @@
       "releaseInfo": "2024",
       "imdbRating": "6.5",
       "genres": [
+        "Komedia"
+      ]
+    },
+    {
+      "id": "tt19723774",
+      "type": "series",
+      "name": "Gang Zielonej Rękawiczki",
+      "posterShape": "poster",
+      "description": "[Zakończony · 2 sez.]\n\nPo nieudanym skoku trzy niemłode włamywaczki ukrywają się przed policją w domu opieki, gdzie wpadają na trop ponurej tajemnicy.",
+      "poster": "https://image.tmdb.org/t/p/w500/dESlvJycd75oLRf8hXXrAUd3y3U.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/o5pRYanQse63H2HDvxsE6eSQNP.jpg",
+      "releaseInfo": "2022",
+      "imdbRating": "6.5",
+      "genres": [
+        "Kryminał",
         "Komedia"
       ]
     },

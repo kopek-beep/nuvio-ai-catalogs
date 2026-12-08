@@ -1,27 +1,11 @@
 {
   "metas": [
     {
-      "id": "tt0110912",
-      "type": "movie",
-      "name": "Pulp Fiction",
-      "posterShape": "poster",
-      "description": "✨ AI Pick: Bezwzględna klasyka kina kryminalnego o gęstej atmosferze i moralnej zgniliźnie.\n\nPłatni mordercy, Jules i Vincent, dostają zlecenie, by odzyskać z rąk przypadkowych rabusiów tajemniczą walizkę bossa mafii. Nie dość tego, Vincent dostaje kolejną robotę - na czas nieobecności gangstera w mieście ma zaopiekować się jego po",
-      "poster": "https://image.tmdb.org/t/p/w500/5Whi9po8MTPyUTxAioXfyXGHNQE.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/suaEOtk1N1sgg2MTM7oZd2cfVp3.jpg",
-      "releaseInfo": "1994",
-      "imdbRating": "8.8",
-      "genres": [
-        "Thriller",
-        "Kryminał",
-        "Komedia"
-      ]
-    },
-    {
       "id": "tt0114369",
       "type": "movie",
       "name": "Siedem",
       "posterShape": "poster",
-      "description": "✨ AI Pick: Mroczny, klaustrofobiczny thriller policyjny o potwornościach ludzkiej natury.\n\nOdchodzący na emeryturę stary policyjny wyga William Somerset ma przekazać swoje obowiązki młodemu detektywowi Davidovi Millsowi. Różni ich wszystko: spokój, rozsądek, zmęczenie życiem i zawodem Somerseta kontrastuje z energią, porywczością",
+      "description": "✨ AI Pick: Mroczny, duszny i bezkompromisowy kryminał o naturze zła oraz moralnej degrengoladzie.\n\nOdchodzący na emeryturę stary policyjny wyga William Somerset ma przekazać swoje obowiązki młodemu detektywowi Davidovi Millsowi. Różni ich wszystko: spokój, rozsądek, zmęczenie życiem i zawodem Somerseta kontrastuje z energią, porywczością",
       "poster": "https://image.tmdb.org/t/p/w500/jKstsinBR4nXRzmOItLjmpt9CQ4.jpg",
       "background": "https://image.tmdb.org/t/p/w1280/jwBs4djVIe9Kz3Vu9rsI9aEEKWU.jpg",
       "releaseInfo": "1995",
@@ -33,11 +17,59 @@
       ]
     },
     {
+      "id": "tt7286456",
+      "type": "movie",
+      "name": "Joker",
+      "posterShape": "poster",
+      "description": "✨ AI Pick: Druzgocące studium samotności, obłędu i buntu w bezdusznym społeczeństwie.\n\nHistoria jednego z cieszących się najgorszą sławą super-przestępców uniwersum DC — Jokera po raz pierwszy na wielkim ekranie. Przedstawiony przez Phillipsa obraz kultowego czarnego charakteru, Arthura Flecka, człowieka zepchniętego na margi",
+      "poster": "https://image.tmdb.org/t/p/w500/opwCl56Zi8mextLETtM3d0ryVFU.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/rlay2M5QYvi6igbGcFjq8jxeusY.jpg",
+      "releaseInfo": "2019",
+      "imdbRating": "8.3",
+      "genres": [
+        "Kryminał",
+        "Thriller",
+        "Dramat"
+      ]
+    },
+    {
+      "id": "tt2582802",
+      "type": "movie",
+      "name": "Whiplash",
+      "posterShape": "poster",
+      "description": "✨ AI Pick: Porażający intensywnością, bezwzględny pojedynek psychologiczny o cenie perfekcji.\n\nAndrew (Miles Teller) jest utalentowanym młodym perkusistą, uczniem konserwatorium muzycznego na Manhattanie. Chłopak marzy o wielkiej karierze. Aby zrealizować plany, postanawia dołączyć do szkolnej orkiestry jazzowej prowadzonej przez okr",
+      "poster": "https://image.tmdb.org/t/p/w500/4Twi6WFaiGHc0SrIhdtZRNt45xg.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/fRGxZuo7jJUWQsVg9PREb98Aclp.jpg",
+      "releaseInfo": "2014",
+      "imdbRating": "8.5",
+      "genres": [
+        "Dramat",
+        "Muzyczny",
+        "Thriller"
+      ]
+    },
+    {
+      "id": "tt0110912",
+      "type": "movie",
+      "name": "Pulp Fiction",
+      "posterShape": "poster",
+      "description": "✨ AI Pick: Kultowy, bezkompromisowy kryminał z brawurowym scenariuszem i galerią wyrazistych postaci.\n\nPłatni mordercy, Jules i Vincent, dostają zlecenie, by odzyskać z rąk przypadkowych rabusiów tajemniczą walizkę bossa mafii. Nie dość tego, Vincent dostaje kolejną robotę - na czas nieobecności gangstera w mieście ma zaopiekować się jego po",
+      "poster": "https://image.tmdb.org/t/p/w500/5Whi9po8MTPyUTxAioXfyXGHNQE.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/suaEOtk1N1sgg2MTM7oZd2cfVp3.jpg",
+      "releaseInfo": "1994",
+      "imdbRating": "8.8",
+      "genres": [
+        "Thriller",
+        "Kryminał",
+        "Komedia"
+      ]
+    },
+    {
       "id": "tt0137523",
       "type": "movie",
       "name": "Podziemny krąg",
       "posterShape": "poster",
-      "description": "✨ AI Pick: Bezlitosna krytyka konsumpcjonizmu ukryta w mrocznym, brutalnym dramacie.\n\nCierpiący na bezsenność mężczyzna poznaje gardzącego konsumpcyjnym stylem życia Tylera Durdena, który jest jego zupełnym przeciwieństwem.",
+      "description": "✨ AI Pick: Mroczny, naturalistyczny i bezkompromisowy manifest przeciwko jałowości współczesnego świata.\n\nCierpiący na bezsenność mężczyzna poznaje gardzącego konsumpcyjnym stylem życia Tylera Durdena, który jest jego zupełnym przeciwieństwem.",
       "poster": "https://image.tmdb.org/t/p/w500/efBb4gjjKneUoBVgfFOUu2OwihS.jpg",
       "background": "https://image.tmdb.org/t/p/w1280/c6OLXfKAk5BKeR6broC8pYiCquX.jpg",
       "releaseInfo": "1999",
@@ -52,7 +84,7 @@
       "type": "movie",
       "name": "Bękarty wojny",
       "posterShape": "poster",
-      "description": "✨ AI Pick: Przepełniony czarnym humorem i bezwzględnością wojenny obraz Quentina Tarantino.\n\nAkcja filmu rozpoczyna się w okupowanej Francji podczas egzekucji rodziny Shosanny Dreyfus, której dziewczyna jest świadkiem. Egzekucji dokonuje nazistowski pułkownik Hans Landa. Shosannie udaje się uciec i wyjechać do Paryża, gdzie, jako w",
+      "description": "✨ AI Pick: Niezwykle gęsty, trzymający w żelaznym uścisku dramat wojenny o zemście i przetrwaniu.\n\nAkcja filmu rozpoczyna się w okupowanej Francji podczas egzekucji rodziny Shosanny Dreyfus, której dziewczyna jest świadkiem. Egzekucji dokonuje nazistowski pułkownik Hans Landa. Shosannie udaje się uciec i wyjechać do Paryża, gdzie, jako w",
       "poster": "https://image.tmdb.org/t/p/w500/xYoYYRo0vZNa0VJAOvXtfRPCi3S.jpg",
       "background": "https://image.tmdb.org/t/p/w1280/bMJxwgLyD47CDQ6BFCT2AMMlID7.jpg",
       "releaseInfo": "2009",
@@ -64,58 +96,11 @@
       ]
     },
     {
-      "id": "tt2582802",
-      "type": "movie",
-      "name": "Whiplash",
-      "posterShape": "poster",
-      "description": "✨ AI Pick: Bezwzględny psychologiczny dramat o obsesji, dążeniu do perfekcji i toksycznym mentorze.\n\nAndrew (Miles Teller) jest utalentowanym młodym perkusistą, uczniem konserwatorium muzycznego na Manhattanie. Chłopak marzy o wielkiej karierze. Aby zrealizować plany, postanawia dołączyć do szkolnej orkiestry jazzowej prowadzonej przez okr",
-      "poster": "https://image.tmdb.org/t/p/w500/4Twi6WFaiGHc0SrIhdtZRNt45xg.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/fRGxZuo7jJUWQsVg9PREb98Aclp.jpg",
-      "releaseInfo": "2014",
-      "imdbRating": "8.5",
-      "genres": [
-        "Dramat",
-        "Muzyczny",
-        "Thriller"
-      ]
-    },
-    {
-      "id": "tt0081505",
-      "type": "movie",
-      "name": "Lśnienie",
-      "posterShape": "poster",
-      "description": "✨ AI Pick: Klasyczny, psychologiczny horror o powolnym popadaniu w obłęd w odosobnieniu.\n\nJack Torrance (Jack Nicholson) pracuje jako dozorca hotelu Panorama w górach stanu Kolorado. Pensjonat jest zamknięty na zimę, więc Jack z rodziną są jedynymi mieszkańcami budynku. Kiedy burze śnieżne blokują familię Torrance'ów w hotelu, D",
-      "poster": "https://image.tmdb.org/t/p/w500/lMniGq1BYnHOdhEiLOQxGYAKATC.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/AdKA2F1SzYPhSZdEbjH1Zh75UVQ.jpg",
-      "releaseInfo": "1980",
-      "imdbRating": "8.4",
-      "genres": [
-        "Horror",
-        "Thriller"
-      ]
-    },
-    {
-      "id": "tt7286456",
-      "type": "movie",
-      "name": "Joker",
-      "posterShape": "poster",
-      "description": "✨ AI Pick: Surowe, realistyczne studium narodzin psychopatii i społecznej alienacji we współczesnym mieście.\n\nHistoria jednego z cieszących się najgorszą sławą super-przestępców uniwersum DC — Jokera po raz pierwszy na wielkim ekranie. Przedstawiony przez Phillipsa obraz kultowego czarnego charakteru, Arthura Flecka, człowieka zepchniętego na margi",
-      "poster": "https://image.tmdb.org/t/p/w500/opwCl56Zi8mextLETtM3d0ryVFU.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/rlay2M5QYvi6igbGcFjq8jxeusY.jpg",
-      "releaseInfo": "2019",
-      "imdbRating": "8.3",
-      "genres": [
-        "Kryminał",
-        "Thriller",
-        "Dramat"
-      ]
-    },
-    {
       "id": "tt0083658",
       "type": "movie",
       "name": "Łowca androidów",
       "posterShape": "poster",
-      "description": "✨ AI Pick: Kamieniem węgielnym cyberpunku jest mroczna, deszczowa i egzystencjalna opowieść o replikantach.\n\n\"Blade Runner\" opowiada o historii jednego z Łowców Androidów, Ricka Deckarda. Replikanci, bo tak nazwano tych androidów, byli używani do niebezpiecznych badań i kolonizacji innych planet. Po krwawym buncie zespołu androidów na pozaziemskie",
+      "description": "✨ AI Pick: Posępny, kontemplacyjny neonoir stawiający kluczowe pytania o ludzką tożsamość.\n\n\"Blade Runner\" opowiada o historii jednego z Łowców Androidów, Ricka Deckarda. Replikanci, bo tak nazwano tych androidów, byli używani do niebezpiecznych badań i kolonizacji innych planet. Po krwawym buncie zespołu androidów na pozaziemskie",
       "poster": "https://image.tmdb.org/t/p/w500/ulibbSdDYniRyx110vhrJyNd3GL.jpg",
       "background": "https://image.tmdb.org/t/p/w1280/2spEHYDcyE9r9mS7AFEscfKVDzO.jpg",
       "releaseInfo": "1982",
@@ -127,11 +112,26 @@
       ]
     },
     {
+      "id": "tt0081505",
+      "type": "movie",
+      "name": "Lśnienie",
+      "posterShape": "poster",
+      "description": "✨ AI Pick: Mistrzowskie, chłodne studium psychologicznego rozpadu rodziny w izolacji.\n\nJack Torrance (Jack Nicholson) pracuje jako dozorca hotelu Panorama w górach stanu Kolorado. Pensjonat jest zamknięty na zimę, więc Jack z rodziną są jedynymi mieszkańcami budynku. Kiedy burze śnieżne blokują familię Torrance'ów w hotelu, D",
+      "poster": "https://image.tmdb.org/t/p/w500/lMniGq1BYnHOdhEiLOQxGYAKATC.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/AdKA2F1SzYPhSZdEbjH1Zh75UVQ.jpg",
+      "releaseInfo": "1980",
+      "imdbRating": "8.4",
+      "genres": [
+        "Horror",
+        "Thriller"
+      ]
+    },
+    {
       "id": "tt1877830",
       "type": "movie",
       "name": "Batman",
       "posterShape": "poster",
-      "description": "✨ AI Pick: Mroczny, brudny i realistyczny kryminał noir z pogranicza thrillera detektywistycznego.\n\nDwa lata pod postacią Batmana i strach w sercach kryminalistów sprawiły, że Bruce Wayne ujrzał najmroczniejsze oblicze Gotham City. Mając u boku jedynie garstkę zaufanych sojuszników - w tym Alfreda Pennywortha i porucznika Jamesa Gordona -",
+      "description": "✨ AI Pick: Ciężki, brudny kryminał neo-noir skupiony na żmudnym śledztwie i gęstym klimacie.\n\nDwa lata pod postacią Batmana i strach w sercach kryminalistów sprawiły, że Bruce Wayne ujrzał najmroczniejsze oblicze Gotham City. Mając u boku jedynie garstkę zaufanych sojuszników - w tym Alfreda Pennywortha i porucznika Jamesa Gordona -",
       "poster": "https://image.tmdb.org/t/p/w500/qpqCvFzHH8GfAteK4pkuT4Hwlhi.jpg",
       "background": "https://image.tmdb.org/t/p/w1280/rvtdN5XkWAfGX6xDuPL6yYS2seK.jpg",
       "releaseInfo": "2022",
@@ -140,6 +140,38 @@
         "Kryminał",
         "Tajemnica",
         "Thriller"
+      ]
+    },
+    {
+      "id": "tt30144839",
+      "type": "movie",
+      "name": "Jedna bitwa po drugiej",
+      "posterShape": "poster",
+      "description": "✨ AI Pick: Złożony dramat kryminalny o konsekwencjach dawnych wyborów i politycznym tle.\n\nPo 16 latach od udanego ataku na więzienie, przeprowadzonego na zlecenie grupy rewolucjonistów, ich były lider Bob Ferguson ukrywa się na pustyni, starając się uciec przed swoim śmiertelnym wrogiem - pułkownikiem Stevenem Lockjawem. Gdy jeg",
+      "poster": "https://image.tmdb.org/t/p/w500/iOyZtndmwT80IRt1esLpisXPDy.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/hiazLNa1UXuX35OTnMQRKOx3eTk.jpg",
+      "releaseInfo": "2025",
+      "imdbRating": "7.6",
+      "genres": [
+        "Thriller",
+        "Kryminał",
+        "Komedia"
+      ]
+    },
+    {
+      "id": "tt5052448",
+      "type": "movie",
+      "name": "Uciekaj!",
+      "posterShape": "poster",
+      "description": "Wstrząsający thriller \"Uciekaj!\" to historia młodego czarnoskórego chłopaka, Chrisa Washingtona (Daniel Kaluuya), który wybiera się z zapoznawczą wizytą do posiadłości rodziców jego białej dziewczyny, Rose Armitage (Allison Williams). Szybk",
+      "poster": "https://image.tmdb.org/t/p/w500/lnvWEZcADx3UvoMW6LVfDMRLv8y.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/bBQHALHRAaaORlPNXv7fNcRXYdx.jpg",
+      "releaseInfo": "2017",
+      "imdbRating": "7.8",
+      "genres": [
+        "Tajemnica",
+        "Thriller",
+        "Horror"
       ]
     },
     {
@@ -158,19 +190,18 @@
       ]
     },
     {
-      "id": "tt5052448",
+      "id": "tt27543632",
       "type": "movie",
-      "name": "Uciekaj!",
+      "name": "Pomoc domowa",
       "posterShape": "poster",
-      "description": "Wstrząsający thriller \"Uciekaj!\" to historia młodego czarnoskórego chłopaka, Chrisa Washingtona (Daniel Kaluuya), który wybiera się z zapoznawczą wizytą do posiadłości rodziców jego białej dziewczyny, Rose Armitage (Allison Williams). Szybk",
-      "poster": "https://image.tmdb.org/t/p/w500/lnvWEZcADx3UvoMW6LVfDMRLv8y.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/bBQHALHRAaaORlPNXv7fNcRXYdx.jpg",
-      "releaseInfo": "2017",
-      "imdbRating": "7.8",
+      "description": "Milli ma za sobą niełatwą przeszłość, więc to czego dziś szuka, to spokojna przystań z dala od zgiełku i potencjalnych kłopotów. Chętnie więc zatrudnia się jako pomoc domowa w wielkim domu bogatego małżeństwa Winchesterów. Sprząta, gotuje,",
+      "poster": "https://image.tmdb.org/t/p/w500/dBrHjS0OyjuYX09EqVxGTzVe2LV.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/zTnAnYIn0Iv3cn0ZHlzLhou3ybm.jpg",
+      "releaseInfo": "2025",
+      "imdbRating": "6.7",
       "genres": [
         "Tajemnica",
-        "Thriller",
-        "Horror"
+        "Thriller"
       ]
     },
     {
@@ -205,38 +236,6 @@
       ]
     },
     {
-      "id": "tt27543632",
-      "type": "movie",
-      "name": "Pomoc domowa",
-      "posterShape": "poster",
-      "description": "Milli ma za sobą niełatwą przeszłość, więc to czego dziś szuka, to spokojna przystań z dala od zgiełku i potencjalnych kłopotów. Chętnie więc zatrudnia się jako pomoc domowa w wielkim domu bogatego małżeństwa Winchesterów. Sprząta, gotuje,",
-      "poster": "https://image.tmdb.org/t/p/w500/dBrHjS0OyjuYX09EqVxGTzVe2LV.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/zTnAnYIn0Iv3cn0ZHlzLhou3ybm.jpg",
-      "releaseInfo": "2025",
-      "imdbRating": "6.7",
-      "genres": [
-        "Tajemnica",
-        "Thriller"
-      ]
-    },
-    {
-      "id": "tt1392170",
-      "type": "movie",
-      "name": "Igrzyska śmierci",
-      "posterShape": "poster",
-      "description": "Katniss pochodzi z Dwunastego Dystryktu, jednego z najbiedniejszych regionów w państwie Panem. Kiedy jej młodsza siostra zostaje wylosowana do udziału w Głodowych Igrzyskach, corocznym turnieju organizowanym przez bezwzględne władze, Katnis",
-      "poster": "https://image.tmdb.org/t/p/w500/kstugEPWNFAYucCpia16nA9vwKv.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/eVYChqJavS1DCXFeJE2lzVUMLKp.jpg",
-      "releaseInfo": "2012",
-      "imdbRating": "7.2",
-      "genres": [
-        "Sci-Fi",
-        "Przygodowy",
-        "Akcja",
-        "Thriller"
-      ]
-    },
-    {
       "id": "tt2084970",
       "type": "movie",
       "name": "Gra tajemnic",
@@ -250,55 +249,6 @@
         "Historyczny",
         "Dramat",
         "Thriller",
-        "Wojenny"
-      ]
-    },
-    {
-      "id": "tt30144839",
-      "type": "movie",
-      "name": "Jedna bitwa po drugiej",
-      "posterShape": "poster",
-      "description": "Po 16 latach od udanego ataku na więzienie, przeprowadzonego na zlecenie grupy rewolucjonistów, ich były lider Bob Ferguson ukrywa się na pustyni, starając się uciec przed swoim śmiertelnym wrogiem - pułkownikiem Stevenem Lockjawem. Gdy jeg",
-      "poster": "https://image.tmdb.org/t/p/w500/iOyZtndmwT80IRt1esLpisXPDy.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/hiazLNa1UXuX35OTnMQRKOx3eTk.jpg",
-      "releaseInfo": "2025",
-      "imdbRating": "7.6",
-      "genres": [
-        "Thriller",
-        "Kryminał",
-        "Komedia"
-      ]
-    },
-    {
-      "id": "tt1790864",
-      "type": "movie",
-      "name": "Więzień labiryntu",
-      "posterShape": "poster",
-      "description": "Thriller science fiction, którego akcja toczy się w świecie dotkniętym wielkim kataklizmem. Thomas (Dylan O'Brien) budzi się w windzie, która powoli jedzie w górę. Kiedy w końcu się zatrzymuje i otwierają właz, dowiaduje się, że trafił do S",
-      "poster": "https://image.tmdb.org/t/p/w500/wtX28KahKyNcLddLZhDGiHylcKy.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/eTlcNXGv32zkVI7ZDHhfeaKHXKQ.jpg",
-      "releaseInfo": "2014",
-      "imdbRating": "6.8",
-      "genres": [
-        "Akcja",
-        "Tajemnica",
-        "Sci-Fi",
-        "Thriller"
-      ]
-    },
-    {
-      "id": "tt32547691",
-      "type": "movie",
-      "name": "Niebo nad Normandią",
-      "posterShape": "poster",
-      "description": "72 godziny przed lądowaniem w Normandii, losy świata mają zależeć od… pogody. Wojna to nie tylko bitwy, to w szczególności strategie i decyzje, których skutki odczuć mogą miliony. Pracujący dla brytyjskiej armii meteorolog James Stagg musi",
-      "poster": "https://image.tmdb.org/t/p/w500/xNe7pYodPHrK3MxwYpFSoxlvrOY.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/apfyLCPVFttB8oXcsLJ7q0NSFLx.jpg",
-      "releaseInfo": "2026",
-      "imdbRating": "7.3",
-      "genres": [
-        "Thriller",
-        "Historyczny",
         "Wojenny"
       ]
     },
@@ -319,6 +269,22 @@
       ]
     },
     {
+      "id": "tt4357198",
+      "type": "movie",
+      "name": "Przepis na morderstwo",
+      "posterShape": "poster",
+      "description": "Wydziedziczony przez swoją bajecznie bogatą rodzinę Becket Redfellow (Glen Powell) postanawia za wszelką cenę odzyskać należną mu fortunę. Na drodze do celu stoi jednak „tylko” jedna przeszkoda - musi po kolei wyeliminować siedmioro krewnyc",
+      "poster": "https://image.tmdb.org/t/p/w500/cmH4PT32ZzMzWQOObtTesXiF6n6.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/pODjWfdIQrqIsHkk5n3Q9C5sFSC.jpg",
+      "releaseInfo": "2026",
+      "imdbRating": "6.4",
+      "genres": [
+        "Komedia",
+        "Thriller",
+        "Kryminał"
+      ]
+    },
+    {
       "id": "tt0455944",
       "type": "movie",
       "name": "Bez Litości",
@@ -335,6 +301,23 @@
       ]
     },
     {
+      "id": "tt1790864",
+      "type": "movie",
+      "name": "Więzień labiryntu",
+      "posterShape": "poster",
+      "description": "Thriller science fiction, którego akcja toczy się w świecie dotkniętym wielkim kataklizmem. Thomas (Dylan O'Brien) budzi się w windzie, która powoli jedzie w górę. Kiedy w końcu się zatrzymuje i otwierają właz, dowiaduje się, że trafił do S",
+      "poster": "https://image.tmdb.org/t/p/w500/wtX28KahKyNcLddLZhDGiHylcKy.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/eTlcNXGv32zkVI7ZDHhfeaKHXKQ.jpg",
+      "releaseInfo": "2014",
+      "imdbRating": "6.8",
+      "genres": [
+        "Akcja",
+        "Tajemnica",
+        "Sci-Fi",
+        "Thriller"
+      ]
+    },
+    {
       "id": "tt7131622",
       "type": "movie",
       "name": "Pewnego razu… w Hollywood",
@@ -347,22 +330,6 @@
       "genres": [
         "Komedia",
         "Dramat",
-        "Thriller"
-      ]
-    },
-    {
-      "id": "tt12593682",
-      "type": "movie",
-      "name": "Bullet Train",
-      "posterShape": "poster",
-      "description": "Płatny zabójca, działający pod pseudonimem Ladybug, przyjmuje różne zlecenia i ma za sobą kilka nieudanych prób, jednak chce w końcu spokojnie wykonywać swoją pracę. W superszybkim pociągu jadącym z Tokio do Morioki musi zmierzyć się ze śmi",
-      "poster": "https://image.tmdb.org/t/p/w500/hh8KE9FZlnYmkILoZj2fraIN3yx.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/y2Ca1neKke2mGPMaHzlCNDVZqsK.jpg",
-      "releaseInfo": "2022",
-      "imdbRating": "7.3",
-      "genres": [
-        "Akcja",
-        "Komedia",
         "Thriller"
       ]
     },
@@ -383,19 +350,19 @@
       ]
     },
     {
-      "id": "tt0477348",
+      "id": "tt12593682",
       "type": "movie",
-      "name": "To nie jest kraj dla starych ludzi",
+      "name": "Bullet Train",
       "posterShape": "poster",
-      "description": "Mroczny thriller braci Coen (Ethana i Joela), rozwijający się w prawdziwy dramat egzystencjalny - na 8 nominacji do Oskara. Pewien myśliwy natrafia niedaleko granicy z Meksykiem na przedziwne znalezisko: paczki heroiny, 2 000 000 dolarów i",
-      "poster": "https://image.tmdb.org/t/p/w500/3ep7Ot5m3qgcBubF7cxcpcc2CIY.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/fCCvn3xsG29TGKJPvZgTRppsDgk.jpg",
-      "releaseInfo": "2007",
-      "imdbRating": "8.2",
+      "description": "Płatny zabójca, działający pod pseudonimem Ladybug, przyjmuje różne zlecenia i ma za sobą kilka nieudanych prób, jednak chce w końcu spokojnie wykonywać swoją pracę. W superszybkim pociągu jadącym z Tokio do Morioki musi zmierzyć się ze śmi",
+      "poster": "https://image.tmdb.org/t/p/w500/hh8KE9FZlnYmkILoZj2fraIN3yx.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/y2Ca1neKke2mGPMaHzlCNDVZqsK.jpg",
+      "releaseInfo": "2022",
+      "imdbRating": "7.3",
       "genres": [
-        "Kryminał",
-        "Thriller",
-        "Western"
+        "Akcja",
+        "Komedia",
+        "Thriller"
       ]
     },
     {
@@ -412,6 +379,38 @@
         "Akcja",
         "Thriller",
         "Sci-Fi"
+      ]
+    },
+    {
+      "id": "tt0477348",
+      "type": "movie",
+      "name": "To nie jest kraj dla starych ludzi",
+      "posterShape": "poster",
+      "description": "Mroczny thriller braci Coen (Ethana i Joela), rozwijający się w prawdziwy dramat egzystencjalny - na 8 nominacji do Oskara. Pewien myśliwy natrafia niedaleko granicy z Meksykiem na przedziwne znalezisko: paczki heroiny, 2 000 000 dolarów i",
+      "poster": "https://image.tmdb.org/t/p/w500/3ep7Ot5m3qgcBubF7cxcpcc2CIY.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/fCCvn3xsG29TGKJPvZgTRppsDgk.jpg",
+      "releaseInfo": "2007",
+      "imdbRating": "8.2",
+      "genres": [
+        "Kryminał",
+        "Thriller",
+        "Western"
+      ]
+    },
+    {
+      "id": "tt21909764",
+      "type": "movie",
+      "name": "Moja wina",
+      "posterShape": "poster",
+      "description": "Noah musi zostawić miasto, chłopaka oraz przyjaciół i zamieszkać w posiadłości nowego męża mamy. Poznaje tam swego przyrodniego brata, Nicka i od razu dochodzi między nimi do konfliktu osobowości. Jednak wzajemny pociąg zaowocuje zakazaną r",
+      "poster": "https://image.tmdb.org/t/p/w500/tZAcTHuMN9TJR6LcoIoZwypEWiN.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/oz4U9eA6ilYf1tyiVuGmkftdLac.jpg",
+      "releaseInfo": "2023",
+      "imdbRating": "6.1",
+      "genres": [
+        "Dramat",
+        "Romans",
+        "Thriller"
       ]
     }
   ]

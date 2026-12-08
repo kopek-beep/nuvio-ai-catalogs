@@ -138,6 +138,38 @@
         "Akcja i Przygoda",
         "Kryminał"
       ]
+    },
+    {
+      "id": "tt0498138",
+      "type": "series",
+      "name": "Marszałek Piłsudski",
+      "posterShape": "poster",
+      "description": "[Miniserial · 8 odc.]\n\nSerial ma formę paradokumentu. Sceny zrealizowane współcześnie sąsiadują więc z autentycznymi materiałami archiwalnymi. Niektóre ujęcia z udziałem aktorów rozmyślnie nakręcono w ten sposób, że \"naśladują\" przedwojenne kroniki. Troska o zgod",
+      "poster": "https://image.tmdb.org/t/p/w500/wKoq9JUAqxBAYGgMYLWPxQ8m09O.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/1UWRQh8utfTpFaP1dRrabjW080m.jpg",
+      "releaseInfo": "2001",
+      "imdbRating": "7.1",
+      "genres": [
+        "Dramat",
+        "Dokumentalny",
+        "War & Politics"
+      ]
+    },
+    {
+      "id": "tt6466540",
+      "type": "series",
+      "name": "Wojenne dziewczyny",
+      "posterShape": "poster",
+      "description": "[Zakończony · 5 sez.]\n\nTrwa II wojna światowa. Trzy młode dziewczyny podejmują walkę z niemieckim okupantem na terenie Warszawy.",
+      "poster": "https://image.tmdb.org/t/p/w500/dWYpYUs0EgRNExQomCZM6IBxvdA.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/lOxQBXfQgh63krLe9wmdTBnSfX1.jpg",
+      "releaseInfo": "2017",
+      "imdbRating": "6.4",
+      "genres": [
+        "Dramat",
+        "Akcja i Przygoda",
+        "War & Politics"
+      ]
     }
   ]
 }

@@ -5,7 +5,7 @@
       "type": "movie",
       "name": "LEGO® Przygoda",
       "posterShape": "poster",
-      "description": "✨ AI Pick: Pełna humoru i kreatywności przygoda w niesamowitym świecie z klocków LEGO.\n\n🔊 PL dubbing lub lektor\n\nPierwszy pełnometrażowy film kinowy, przedstawiający przygody postaci ze świata klocków LEGO. Opowiada historię Emmeta, zwyczajnej, niewychylającej się i zupełnie przeciętnej minifigurki LEGO, którą przypadkowo wzięto za bardzo niezwykłą po",
+      "description": "✨ AI Pick: Kreatywna, dynamiczna i zabawna przygoda w świecie klocków LEGO.\n\n🔊 PL dubbing lub lektor\n\nPierwszy pełnometrażowy film kinowy, przedstawiający przygody postaci ze świata klocków LEGO. Opowiada historię Emmeta, zwyczajnej, niewychylającej się i zupełnie przeciętnej minifigurki LEGO, którą przypadkowo wzięto za bardzo niezwykłą po",
       "poster": "https://image.tmdb.org/t/p/w500/uJjhjdgHYHBqfOhcw8r2CCQCtV2.jpg",
       "background": "https://image.tmdb.org/t/p/w1280/6gI1dAkOaUQ6659OdRPsTLlsem5.jpg",
       "releaseInfo": "2014",
@@ -23,7 +23,7 @@
       "type": "movie",
       "name": "Flow",
       "posterShape": "poster",
-      "description": "✨ AI Pick: Zachwycająca wizualnie animacja o zwierzętach podróżujących razem po powodzi.\n\n🔊 PL dubbing lub lektor\n\nNadchodzi wielka powódź. Dom kota zostaje zniszczony, więc wspólnie z kapibarą, lemurem, ptakiem i psem muszą teraz nawigować łodzią w poszukiwaniu suchego lądu, a także polegać na zaufaniu, odwadze i sprycie, aby przetrwać niebezpieczeństw",
+      "description": "✨ AI Pick: Unikalna, bezsłowna animacja o przetrwaniu grupy zwierząt podczas wielkiej powodzi.\n\n🔊 PL dubbing lub lektor\n\nNadchodzi wielka powódź. Dom kota zostaje zniszczony, więc wspólnie z kapibarą, lemurem, ptakiem i psem muszą teraz nawigować łodzią w poszukiwaniu suchego lądu, a także polegać na zaufaniu, odwadze i sprycie, aby przetrwać niebezpieczeństw",
       "poster": "https://image.tmdb.org/t/p/w500/jAiMt4gKZIb9VaX7kx9cYUBanMq.jpg",
       "background": "https://image.tmdb.org/t/p/w1280/pZfpUMEJzw9BZHtXuZzzOrRxtMa.jpg",
       "releaseInfo": "2024",
@@ -90,24 +90,6 @@
       ]
     },
     {
-      "id": "tt0133240",
-      "type": "movie",
-      "name": "Planeta skarbów",
-      "posterShape": "poster",
-      "description": "🔊 PL dubbing lub lektor\n\nW ręce 15-letniego Jima Hawkinsa wpada przypadkowo mapa wskazująca miejsce ukrycia legendarnego skarbu. Rozpoczynają się wielkie poszukiwania. Jim, jako chłopiec okrętowy, wyrusza w fantastyczną, międzygalaktyczną podróż na pokładzie kosmic",
-      "poster": "https://image.tmdb.org/t/p/w500/3JVR9A6NFF4mpnR22mgfRSwgM3b.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/f2opsSUSiMdEp6AiY2sbC8QPd8S.jpg",
-      "releaseInfo": "2002",
-      "imdbRating": "7.2",
-      "genres": [
-        "Sci-Fi",
-        "Przygodowy",
-        "Animacja",
-        "Familijny",
-        "Fantasy"
-      ]
-    },
-    {
       "id": "tt0848537",
       "type": "movie",
       "name": "Tajemnica Zielonego Królestwa",
@@ -140,6 +122,24 @@
         "Animacja",
         "Sci-Fi",
         "Familijny"
+      ]
+    },
+    {
+      "id": "tt0133240",
+      "type": "movie",
+      "name": "Planeta skarbów",
+      "posterShape": "poster",
+      "description": "🔊 PL dubbing lub lektor\n\nW ręce 15-letniego Jima Hawkinsa wpada przypadkowo mapa wskazująca miejsce ukrycia legendarnego skarbu. Rozpoczynają się wielkie poszukiwania. Jim, jako chłopiec okrętowy, wyrusza w fantastyczną, międzygalaktyczną podróż na pokładzie kosmic",
+      "poster": "https://image.tmdb.org/t/p/w500/3JVR9A6NFF4mpnR22mgfRSwgM3b.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/f2opsSUSiMdEp6AiY2sbC8QPd8S.jpg",
+      "releaseInfo": "2002",
+      "imdbRating": "7.2",
+      "genres": [
+        "Sci-Fi",
+        "Przygodowy",
+        "Animacja",
+        "Familijny",
+        "Fantasy"
       ]
     },
     {

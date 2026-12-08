@@ -5,7 +5,7 @@
       "type": "movie",
       "name": "Krótki film o zabijaniu",
       "posterShape": "poster",
-      "description": "✨ AI Pick: Bezwzględny moralnie, surowy traktat o karze śmierci i naturze zła.\n\nJacek Łazar przyjeżdża do Warszawy. Na peryferiach miasta morduje taksówkarza. Chłopaka broni początkujący adwokat, Piotr Balicki.",
+      "description": "Jacek Łazar przyjeżdża do Warszawy. Na peryferiach miasta morduje taksówkarza. Chłopaka broni początkujący adwokat, Piotr Balicki.",
       "poster": "https://image.tmdb.org/t/p/w500/a37TeDJ3QQ5nRCndwseRhvj0LsZ.jpg",
       "background": "https://image.tmdb.org/t/p/w1280/wsZm5xX4r2ARPsjz5sRxHh3hA6D.jpg",
       "releaseInfo": "1988",
@@ -16,18 +16,18 @@
       ]
     },
     {
-      "id": "tt0084548",
+      "id": "tt10886166",
       "type": "movie",
-      "name": "Przesłuchanie",
+      "name": "365 dni",
       "posterShape": "poster",
-      "description": "✨ AI Pick: Poruszający, dławiący psychologicznie dramat o terrorze bezpieki w PRL.\n\nArtystka kabaretowa zostaje upita w restauracji przez dwóch mężczyzn, a następnie przewieziona do więzienia. SB żąda od niej zeznań obciążających kolegę z zespołu. W ciągu długich miesięcy okrutnego śledztwa trwa zmaganie oprawców z ofiarą,",
-      "poster": "https://image.tmdb.org/t/p/w500/diRFffvdByzXJySKniYeFPKuwbs.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/hTkBjpiUjzhrJEBE6b25hMfA9CW.jpg",
-      "releaseInfo": "1989",
-      "imdbRating": "7.9",
+      "description": "Kobieta zostaje porwana przez nieznoszącego sprzeciwu szefa mafii, który daje jej 365 dni na to, by go pokochała.",
+      "poster": "https://image.tmdb.org/t/p/w500/ibaDBJBAvWd4J5lzfbpq1PJ6ZU1.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/29mZ5bR5m2w3xuvwJH7BHMFQQwH.jpg",
+      "releaseInfo": "2020",
+      "imdbRating": "3.3",
       "genres": [
+        "Romans",
         "Dramat",
-        "Thriller",
         "Kryminał"
       ]
     },
@@ -63,19 +63,19 @@
       ]
     },
     {
-      "id": "tt14315584",
+      "id": "tt0084548",
       "type": "movie",
-      "name": "Hiacynt",
+      "name": "Przesłuchanie",
       "posterShape": "poster",
-      "description": "Thriller osadzony w latach 80., który opowie kryminalną historię śledztwa prowadzonego w sprawie seryjnego mordercy gejów. Jego głównym bohaterem będzie Robert, młody milicjant \"z zasadami\", który wpada na trop groźnego przestępcy. W toku ś",
-      "poster": "https://image.tmdb.org/t/p/w500/pXwRtzeYMi7cw6ed13FfCVAWZKI.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/r2HDWSKdG2gVFg4shNJpjLIYgEW.jpg",
-      "releaseInfo": "2021",
-      "imdbRating": "6.8",
+      "description": "Artystka kabaretowa zostaje upita w restauracji przez dwóch mężczyzn, a następnie przewieziona do więzienia. SB żąda od niej zeznań obciążających kolegę z zespołu. W ciągu długich miesięcy okrutnego śledztwa trwa zmaganie oprawców z ofiarą,",
+      "poster": "https://image.tmdb.org/t/p/w500/diRFffvdByzXJySKniYeFPKuwbs.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/hTkBjpiUjzhrJEBE6b25hMfA9CW.jpg",
+      "releaseInfo": "1989",
+      "imdbRating": "7.9",
       "genres": [
+        "Dramat",
         "Thriller",
-        "Kryminał",
-        "Tajemnica"
+        "Kryminał"
       ]
     },
     {
@@ -95,19 +95,19 @@
       ]
     },
     {
-      "id": "tt36265413",
+      "id": "tt14315584",
       "type": "movie",
-      "name": "Druga Furioza",
+      "name": "Hiacynt",
       "posterShape": "poster",
-      "description": "Po zabójstwie szefa Furiozy, Golden chwyta za stery brutalnego i budzącego postrach gangu chuliganów, zamierzając rozwinąć skrzydła poza granicami kraju.",
-      "poster": "https://image.tmdb.org/t/p/w500/yOLnV1lM3NuMsgYwIhz454fQRgt.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/2yo2k8CmgZxfBQYAZ8TnHIYzEme.jpg",
-      "releaseInfo": "2025",
-      "imdbRating": "6.2",
+      "description": "Thriller osadzony w latach 80., który opowie kryminalną historię śledztwa prowadzonego w sprawie seryjnego mordercy gejów. Jego głównym bohaterem będzie Robert, młody milicjant \"z zasadami\", który wpada na trop groźnego przestępcy. W toku ś",
+      "poster": "https://image.tmdb.org/t/p/w500/pXwRtzeYMi7cw6ed13FfCVAWZKI.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/r2HDWSKdG2gVFg4shNJpjLIYgEW.jpg",
+      "releaseInfo": "2021",
+      "imdbRating": "6.8",
       "genres": [
-        "Akcja",
+        "Thriller",
         "Kryminał",
-        "Thriller"
+        "Tajemnica"
       ]
     },
     {
@@ -159,22 +159,6 @@
       ]
     },
     {
-      "id": "tt14741860",
-      "type": "movie",
-      "name": "Niebezpieczni dżentelmeni",
-      "posterShape": "poster",
-      "description": "Tadeusz Boy-Żeleński, Witkacy, Joseph Conrad i Bronisław Malinowski, cztery znakomitości zakopiańskiej bohemy, budzą się po mocno zakrapianej, całonocnej imprezie. Głowy pękają im od kaca, nikt nic nie pamięta, a sytuacji nie poprawia znale",
-      "poster": "https://image.tmdb.org/t/p/w500/eOkOcQbDwbKe5ZW9EgWJJZQxBC9.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/2yCy3hUEviStsaTWEKGtIRozf0m.jpg",
-      "releaseInfo": "2023",
-      "imdbRating": "6.0",
-      "genres": [
-        "Komedia",
-        "Kryminał",
-        "Historyczny"
-      ]
-    },
-    {
       "id": "tt0129774",
       "type": "movie",
       "name": "Bandyta",
@@ -202,22 +186,6 @@
       "genres": [
         "Kryminał",
         "Thriller",
-        "Dramat"
-      ]
-    },
-    {
-      "id": "tt14319068",
-      "type": "movie",
-      "name": "Small World",
-      "posterShape": "poster",
-      "description": "W tajemniczych okolicznościach, sprzed rodzinnego domu, zostaje uprowadzona dziewczynka. Jedynym śladem zajścia pozostaje widziana w okolicy rosyjska ciężarówka. Matka dziewczynki, wspierana przez policjanta Roberta, wyrusza w pościg, ale n",
-      "poster": "https://image.tmdb.org/t/p/w500/ykgqDzMNiXfPgGBrLSNdGfzMEZR.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/mtUYpuzDHAMAdR3KVPJ48KpXh6K.jpg",
-      "releaseInfo": "2021",
-      "imdbRating": "5.6",
-      "genres": [
-        "Kryminał",
-        "Akcja",
         "Dramat"
       ]
     },
@@ -253,18 +221,19 @@
       ]
     },
     {
-      "id": "tt0225535",
+      "id": "tt14319068",
       "type": "movie",
-      "name": "Dług",
+      "name": "Small World",
       "posterShape": "poster",
-      "description": "Adam i Stefan chcą otworzyć montownię skuterów, ale bank nie udziela im kredytu. Mężczyźni odrzucają pożyczkę proponowaną przez dawnego znajomego, Gerarda. Ten jednak nie przyjmuje odmowy, żądając zwrotu długu, którego nie zaciągnęli. Groźb",
-      "poster": "https://image.tmdb.org/t/p/w500/1qxjJFoO91gznBpUjcvfw6WztuT.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/AngxTcs3rr1edH3XwDJtTxZ72v9.jpg",
-      "releaseInfo": "1999",
-      "imdbRating": "7.8",
+      "description": "W tajemniczych okolicznościach, sprzed rodzinnego domu, zostaje uprowadzona dziewczynka. Jedynym śladem zajścia pozostaje widziana w okolicy rosyjska ciężarówka. Matka dziewczynki, wspierana przez policjanta Roberta, wyrusza w pościg, ale n",
+      "poster": "https://image.tmdb.org/t/p/w500/ykgqDzMNiXfPgGBrLSNdGfzMEZR.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/mtUYpuzDHAMAdR3KVPJ48KpXh6K.jpg",
+      "releaseInfo": "2021",
+      "imdbRating": "5.6",
       "genres": [
-        "Dramat",
-        "Kryminał"
+        "Kryminał",
+        "Akcja",
+        "Dramat"
       ]
     },
     {

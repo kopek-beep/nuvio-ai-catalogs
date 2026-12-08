@@ -5,7 +5,7 @@
       "type": "movie",
       "name": "Popiół i diament",
       "posterShape": "poster",
-      "description": "✨ AI Pick: Niezapomniany klasyk Andrzeja Wajdy mierzący się z tragicznymi wyborami pokolenia AK.\n\nMłody akowiec, Maciek Chełmicki, otrzymuje rozkaz zastrzelenia sekretarza KW PPR. Zbieg okoliczności powoduje, że zabija kogoś innego. Spotykając się twarzą w twarz ze swoją ofiarą doznaje szoku. Staje przed koniecznością powtórzenia zamach",
+      "description": "Młody akowiec, Maciek Chełmicki, otrzymuje rozkaz zastrzelenia sekretarza KW PPR. Zbieg okoliczności powoduje, że zabija kogoś innego. Spotykając się twarzą w twarz ze swoją ofiarą doznaje szoku. Staje przed koniecznością powtórzenia zamach",
       "poster": "https://image.tmdb.org/t/p/w500/66yNLyK66WgySI7sZLXUfa7NRHp.jpg",
       "background": "https://image.tmdb.org/t/p/w1280/1QlZ3Kge4bCH01V3VibxckeVIiu.jpg",
       "releaseInfo": "1958",
@@ -21,7 +21,7 @@
       "type": "movie",
       "name": "Mistrz",
       "posterShape": "poster",
-      "description": "✨ AI Pick: Przygnębiający, naturalistyczny obraz walki o ludzką godność w Auschwitz.\n\nRok 1940. Do nowo utworzonego obozu koncentracyjnego KL Auschwitz trafia pierwszy transport polskich więźniów. Jednym z nich jest Tadeusz \"Teddy\" Pietrzykowski - przedwojenny mistrz Warszawy w boksie. Kiedy sprowokowany wygrywa walkę z bezw",
+      "description": "Rok 1940. Do nowo utworzonego obozu koncentracyjnego KL Auschwitz trafia pierwszy transport polskich więźniów. Jednym z nich jest Tadeusz \"Teddy\" Pietrzykowski - przedwojenny mistrz Warszawy w boksie. Kiedy sprowokowany wygrywa walkę z bezw",
       "poster": "https://image.tmdb.org/t/p/w500/fggrrfXcZ0bC7Y26JDvCRkUZkZw.jpg",
       "background": "https://image.tmdb.org/t/p/w1280/6vGRmwpzZY9qEKWV5u1vcRMtlv1.jpg",
       "releaseInfo": "2021",
@@ -37,7 +37,7 @@
       "type": "movie",
       "name": "Kanał",
       "posterShape": "poster",
-      "description": "✨ AI Pick: Klaustrofobiczne i tragiczne arcydzieło o heroizmie i śmierci w kanałach.\n\nPowstanie Warszawskie. Tragiczne losy żołnierzy oddziału AK, którzy z pozycji na Mokotowie usiłują przedostać się kanałami do walczącego jeszcze Śródmieścia. Wszystkich czeka śmierć. Dowódca \"Zadra\" wraca do kanału, bo oszukany przez tchórz",
+      "description": "Powstanie Warszawskie. Tragiczne losy żołnierzy oddziału AK, którzy z pozycji na Mokotowie usiłują przedostać się kanałami do walczącego jeszcze Śródmieścia. Wszystkich czeka śmierć. Dowódca \"Zadra\" wraca do kanału, bo oszukany przez tchórz",
       "poster": "https://image.tmdb.org/t/p/w500/xQ8yk1V4Z2EwEtoAUdwOExCp02B.jpg",
       "background": "https://image.tmdb.org/t/p/w1280/kfuJtNiY3aevZHzSMA007pbVWqH.jpg",
       "releaseInfo": "1957",
@@ -194,6 +194,21 @@
       ]
     },
     {
+      "id": "tt0048500",
+      "type": "movie",
+      "name": "Pokolenie",
+      "posterShape": "poster",
+      "description": "Film opowiada o zwycięstwach, poświęceniach, goryczy i ofiarach grupy młodych idealistów, którzy na progu dorosłości muszą sprostać najtrudniejszym wyzwaniom. Akcja toczy się w czasie okupacji, a tematem są dramatyczne wybory oraz rozterki",
+      "poster": "https://image.tmdb.org/t/p/w500/scQZlYRRxyU8CjExJ3MI5ISA1wx.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/oYWj1Ppws88DMcjizbQQx0ggAV3.jpg",
+      "releaseInfo": "1955",
+      "imdbRating": "7.1",
+      "genres": [
+        "Wojenny",
+        "Dramat"
+      ]
+    },
+    {
       "id": "tt7203520",
       "type": "movie",
       "name": "Wilkołak",
@@ -207,21 +222,6 @@
         "Horror",
         "Wojenny",
         "Historyczny"
-      ]
-    },
-    {
-      "id": "tt0048500",
-      "type": "movie",
-      "name": "Pokolenie",
-      "posterShape": "poster",
-      "description": "Film opowiada o zwycięstwach, poświęceniach, goryczy i ofiarach grupy młodych idealistów, którzy na progu dorosłości muszą sprostać najtrudniejszym wyzwaniom. Akcja toczy się w czasie okupacji, a tematem są dramatyczne wybory oraz rozterki",
-      "poster": "https://image.tmdb.org/t/p/w500/scQZlYRRxyU8CjExJ3MI5ISA1wx.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/oYWj1Ppws88DMcjizbQQx0ggAV3.jpg",
-      "releaseInfo": "1955",
-      "imdbRating": "7.1",
-      "genres": [
-        "Wojenny",
-        "Dramat"
       ]
     }
   ]

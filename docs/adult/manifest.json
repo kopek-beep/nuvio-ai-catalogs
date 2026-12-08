@@ -60,7 +60,7 @@
             "Sci-Fi & Fantasy",
             "Dokumentalny",
             "Animacja",
-            "Akcja i Przygoda"
+            "Familijny"
           ],
           "isRequired": false
         }
@@ -80,8 +80,8 @@
             "Thriller",
             "Akcja",
             "Romans",
-            "Dokumentalny",
-            "Wojenny"
+            "Wojenny",
+            "Dokumentalny"
           ],
           "isRequired": false
         }
@@ -98,11 +98,11 @@
             "Dramat",
             "Kryminał",
             "Komedia",
-            "Tajemnica",
             "Sci-Fi & Fantasy",
+            "Tajemnica",
             "Akcja i Przygoda",
             "Animacja",
-            "War & Politics"
+            "Dokumentalny"
           ],
           "isRequired": false
         }
@@ -119,9 +119,9 @@
             "Akcja",
             "Dramat",
             "Przygodowy",
-            "Sci-Fi",
             "Thriller",
             "Komedia",
+            "Sci-Fi",
             "Fantasy",
             "Kryminał"
           ],
@@ -139,10 +139,10 @@
           "options": [
             "Dramat",
             "Kryminał",
-            "Komedia",
             "Tajemnica",
-            "Sci-Fi & Fantasy",
+            "Komedia",
             "Akcja i Przygoda",
+            "Sci-Fi & Fantasy",
             "Animacja",
             "Familijny"
           ],
@@ -186,7 +186,10 @@
           "options": [
             "Dramat",
             "Historyczny",
-            "Komedia"
+            "Komedia",
+            "Akcja",
+            "Kryminał",
+            "Thriller"
           ],
           "isRequired": false
         }
@@ -245,8 +248,8 @@
             "Akcja i Przygoda",
             "War & Politics",
             "Sci-Fi & Fantasy",
-            "Tajemnica",
-            "Animacja"
+            "Animacja",
+            "Tajemnica"
           ],
           "isRequired": false
         }

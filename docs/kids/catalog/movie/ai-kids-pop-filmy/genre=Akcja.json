@@ -1,28 +1,11 @@
 {
   "metas": [
     {
-      "id": "tt0441773",
-      "type": "movie",
-      "name": "Kung Fu Panda",
-      "posterShape": "poster",
-      "description": "✨ AI Pick: Przeabawna opowieść o niezdarnym pandzie, który staje się mistrzem sztuk walki.\n\n🔊 PL dubbing lub lektor\n\nOsadzona w legendarnym świecie starożytnych Chin, jest to opowieść o Po, bohaterze mimo woli, który wkracza w hermetyczny świat mistrzów sztuk walki ucząc się, że nie ma niczego niemożliwego, dla tego kto wierzy w sukces.",
-      "poster": "https://image.tmdb.org/t/p/w500/wWt4JYXTg5Wr3xBW2phBrMKgp3x.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/qdthf9WrRDSaIkGVQGhhJ9pz1hn.jpg",
-      "releaseInfo": "2008",
-      "imdbRating": "7.6",
-      "genres": [
-        "Akcja",
-        "Animacja",
-        "Komedia",
-        "Familijny"
-      ]
-    },
-    {
       "id": "tt0317705",
       "type": "movie",
       "name": "Iniemamocni",
       "posterShape": "poster",
-      "description": "✨ AI Pick: Kapitalne kino superbohaterskie pełne humoru, akcji i rodzinnej współpracy.\n\n🔊 PL dubbing lub lektor\n\nPan Parr, kiedyś znany powszechnie jako \"Iniemamocny\", oraz jego żona Helen, prowadzą życie emerytowanej pary superbohaterów. Zostali zmuszeni do zaniechania swej działalności piętnaście lat wcześniej i dziś spokojnie mieszkają na przedmieś",
+      "description": "🔊 PL dubbing lub lektor\n\nPan Parr, kiedyś znany powszechnie jako \"Iniemamocny\", oraz jego żona Helen, prowadzą życie emerytowanej pary superbohaterów. Zostali zmuszeni do zaniechania swej działalności piętnaście lat wcześniej i dziś spokojnie mieszkają na przedmieś",
       "poster": "https://image.tmdb.org/t/p/w500/40JNHA9ACAimzP8fFoD8Lf80Eee.jpg",
       "background": "https://image.tmdb.org/t/p/w1280/lxwzY9vNwjDgxWKt3zZ6zcU6rEJ.jpg",
       "releaseInfo": "2004",
@@ -31,24 +14,6 @@
         "Akcja",
         "Przygodowy",
         "Animacja",
-        "Familijny"
-      ]
-    },
-    {
-      "id": "tt7510222",
-      "type": "movie",
-      "name": "Gru i Minionki: Pod przykrywką",
-      "posterShape": "poster",
-      "description": "✨ AI Pick: Gru i Minionki wracają w nowej, tajnej i przezabawnej misji.\n\n🔊 PL dubbing lub lektor\n\nGru, ulubiony super-złoczyńca świata, powraca w ekscytującej, nowej odsłonie komedii animowanej „Gru i Minionki: Pod przykrywką”. Gru i Lucy oraz ich córeczki: – Margo , Edith i Agnes powitają nowego członka rodziny Gru juniora. Gru będzie",
-      "poster": "https://image.tmdb.org/t/p/w500/92a2vvO8wysBryFlC8QgyX3CuJA.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/twsxsfao6ZOVvT8LfudH603MMi6.jpg",
-      "releaseInfo": "2024",
-      "imdbRating": "6.2",
-      "genres": [
-        "Animacja",
-        "Komedia",
-        "Akcja",
-        "Sci-Fi",
         "Familijny"
       ]
     },
@@ -71,6 +36,41 @@
       ]
     },
     {
+      "id": "tt0441773",
+      "type": "movie",
+      "name": "Kung Fu Panda",
+      "posterShape": "poster",
+      "description": "🔊 PL dubbing lub lektor\n\nOsadzona w legendarnym świecie starożytnych Chin, jest to opowieść o Po, bohaterze mimo woli, który wkracza w hermetyczny świat mistrzów sztuk walki ucząc się, że nie ma niczego niemożliwego, dla tego kto wierzy w sukces.",
+      "poster": "https://image.tmdb.org/t/p/w500/wWt4JYXTg5Wr3xBW2phBrMKgp3x.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/qdthf9WrRDSaIkGVQGhhJ9pz1hn.jpg",
+      "releaseInfo": "2008",
+      "imdbRating": "7.6",
+      "genres": [
+        "Akcja",
+        "Animacja",
+        "Komedia",
+        "Familijny"
+      ]
+    },
+    {
+      "id": "tt7510222",
+      "type": "movie",
+      "name": "Gru i Minionki: Pod przykrywką",
+      "posterShape": "poster",
+      "description": "🔊 PL dubbing lub lektor\n\nGru, ulubiony super-złoczyńca świata, powraca w ekscytującej, nowej odsłonie komedii animowanej „Gru i Minionki: Pod przykrywką”. Gru i Lucy oraz ich córeczki: – Margo , Edith i Agnes powitają nowego członka rodziny Gru juniora. Gru będzie",
+      "poster": "https://image.tmdb.org/t/p/w500/92a2vvO8wysBryFlC8QgyX3CuJA.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/twsxsfao6ZOVvT8LfudH603MMi6.jpg",
+      "releaseInfo": "2024",
+      "imdbRating": "6.2",
+      "genres": [
+        "Animacja",
+        "Komedia",
+        "Akcja",
+        "Sci-Fi",
+        "Familijny"
+      ]
+    },
+    {
       "id": "tt5109280",
       "type": "movie",
       "name": "Raya i ostatni smok",
@@ -85,40 +85,6 @@
         "Akcja",
         "Przygodowy",
         "Fantasy",
-        "Familijny"
-      ]
-    },
-    {
-      "id": "tt26743210",
-      "type": "movie",
-      "name": "Jak wytresować smoka",
-      "posterShape": "poster",
-      "description": "📝 PL lektor lub napisy\n\nNa surowej wyspie Berk, gdzie wikingowie i smoki są zaciekłymi wrogami od pokoleń, Czkawka wyróżnia się, rzucając wyzwanie wiekom tradycji, gdy zaprzyjaźnia się z Szczerbatkiem, budzącym grozę smokiem Nocnej Furii. Ich nieprawdopodobna więź",
-      "poster": "https://image.tmdb.org/t/p/w500/qzkgpqhSSJiJVCSXU2OwwCOUSqu.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/8J6UlIFcU7eZfq9iCLbgc8Auklg.jpg",
-      "releaseInfo": "2025",
-      "imdbRating": "7.7",
-      "genres": [
-        "Fantasy",
-        "Familijny",
-        "Akcja",
-        "Przygodowy"
-      ]
-    },
-    {
-      "id": "tt3606756",
-      "type": "movie",
-      "name": "Iniemamocni 2",
-      "posterShape": "poster",
-      "description": "🔊 PL dubbing lub lektor\n\nW rodzinie Iniemamocnych przyszła kolej na zmiany! Podczas gdy Helen rozwija swoją karierę zawodową, jej mąż Bob zostaje w domu z dziećmi realizując się w zaciszu domowych pieleszy. Ta nowa sytuacja jest trudna dla wszystkich, a pączkujące",
-      "poster": "https://image.tmdb.org/t/p/w500/xmLadOFQEibY0XFQ28NGf7AP76a.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/mabuNsGJgRuCTuGqjFkWe1xdu19.jpg",
-      "releaseInfo": "2018",
-      "imdbRating": "7.5",
-      "genres": [
-        "Akcja",
-        "Przygodowy",
-        "Animacja",
         "Familijny"
       ]
     },
@@ -141,20 +107,55 @@
       ]
     },
     {
-      "id": "tt18259086",
+      "id": "tt3606756",
       "type": "movie",
-      "name": "Sonic 3. Szybki jak błyskawica",
+      "name": "Iniemamocni 2",
       "posterShape": "poster",
-      "description": "📝 PL lektor lub napisy\n\nSonic, Knuckles i Tails ponownie łączą siły przeciwko potężnemu nowemu przeciwnikowi, Shadowowi. Shadow to tajemniczy złoczyńca z mocami niepodobnymi do niczego, z czym mieli do czynienia wcześniej. Drużyna Sonica musi szukać nieprawdopodob",
-      "poster": "https://image.tmdb.org/t/p/w500/jB2YMUEq4xbQAcL2q1mhCcPeEFP.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/zOpe0eHsq0A2NvNyBbtT6sj53qV.jpg",
-      "releaseInfo": "2024",
-      "imdbRating": "6.9",
+      "description": "🔊 PL dubbing lub lektor\n\nW rodzinie Iniemamocnych przyszła kolej na zmiany! Podczas gdy Helen rozwija swoją karierę zawodową, jej mąż Bob zostaje w domu z dziećmi realizując się w zaciszu domowych pieleszy. Ta nowa sytuacja jest trudna dla wszystkich, a pączkujące",
+      "poster": "https://image.tmdb.org/t/p/w500/xmLadOFQEibY0XFQ28NGf7AP76a.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/mabuNsGJgRuCTuGqjFkWe1xdu19.jpg",
+      "releaseInfo": "2018",
+      "imdbRating": "7.5",
       "genres": [
         "Akcja",
-        "Sci-Fi",
-        "Komedia",
+        "Przygodowy",
+        "Animacja",
         "Familijny"
+      ]
+    },
+    {
+      "id": "tt26743210",
+      "type": "movie",
+      "name": "Jak wytresować smoka",
+      "posterShape": "poster",
+      "description": "📝 PL lektor lub napisy\n\nNa surowej wyspie Berk, gdzie wikingowie i smoki są zaciekłymi wrogami od pokoleń, Czkawka wyróżnia się, rzucając wyzwanie wiekom tradycji, gdy zaprzyjaźnia się z Szczerbatkiem, budzącym grozę smokiem Nocnej Furii. Ich nieprawdopodobna więź",
+      "poster": "https://image.tmdb.org/t/p/w500/qzkgpqhSSJiJVCSXU2OwwCOUSqu.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/8J6UlIFcU7eZfq9iCLbgc8Auklg.jpg",
+      "releaseInfo": "2025",
+      "imdbRating": "7.7",
+      "genres": [
+        "Fantasy",
+        "Familijny",
+        "Akcja",
+        "Przygodowy"
+      ]
+    },
+    {
+      "id": "tt6095472",
+      "type": "movie",
+      "name": "Angry Birds: Film 2",
+      "posterShape": "poster",
+      "description": "🎙️ PL dubbing prawdopodobny · 📺 HBO Max, Apple TV Store, YouTube\n\nSkomplikowana relacja nielotów Angry Birds oraz sprytnych Zielonych Świnek przenosi się na wyższy poziom. Kiedy wyspy zamieszkane przez Angry Birds i Świnki znajdą się w niebezpieczeństwie, a nowy wróg da o sobie znać, Red, Chuck i Bomba re",
+      "poster": "https://image.tmdb.org/t/p/w500/uCHiqlTplTeOaFVirWa4OKhEAxj.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/tTVjF5q63fli9ecSg5L9ljHibKJ.jpg",
+      "releaseInfo": "2019",
+      "imdbRating": "6.4",
+      "genres": [
+        "Animacja",
+        "Przygodowy",
+        "Komedia",
+        "Familijny",
+        "Akcja"
       ]
     },
     {
@@ -172,6 +173,23 @@
         "Familijny",
         "Komedia",
         "Akcja"
+      ]
+    },
+    {
+      "id": "tt18259086",
+      "type": "movie",
+      "name": "Sonic 3. Szybki jak błyskawica",
+      "posterShape": "poster",
+      "description": "📝 PL lektor lub napisy\n\nSonic, Knuckles i Tails ponownie łączą siły przeciwko potężnemu nowemu przeciwnikowi, Shadowowi. Shadow to tajemniczy złoczyńca z mocami niepodobnymi do niczego, z czym mieli do czynienia wcześniej. Drużyna Sonica musi szukać nieprawdopodob",
+      "poster": "https://image.tmdb.org/t/p/w500/jB2YMUEq4xbQAcL2q1mhCcPeEFP.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/zOpe0eHsq0A2NvNyBbtT6sj53qV.jpg",
+      "releaseInfo": "2024",
+      "imdbRating": "6.8",
+      "genres": [
+        "Akcja",
+        "Sci-Fi",
+        "Komedia",
+        "Familijny"
       ]
     }
   ]

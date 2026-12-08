@@ -1,24 +1,6 @@
 {
   "metas": [
     {
-      "id": "tt7510222",
-      "type": "movie",
-      "name": "Gru i Minionki: Pod przykrywką",
-      "posterShape": "poster",
-      "description": "✨ AI Pick: Gru i Minionki wracają w nowej, tajnej i przezabawnej misji.\n\n🔊 PL dubbing lub lektor\n\nGru, ulubiony super-złoczyńca świata, powraca w ekscytującej, nowej odsłonie komedii animowanej „Gru i Minionki: Pod przykrywką”. Gru i Lucy oraz ich córeczki: – Margo , Edith i Agnes powitają nowego członka rodziny Gru juniora. Gru będzie",
-      "poster": "https://image.tmdb.org/t/p/w500/92a2vvO8wysBryFlC8QgyX3CuJA.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/twsxsfao6ZOVvT8LfudH603MMi6.jpg",
-      "releaseInfo": "2024",
-      "imdbRating": "6.2",
-      "genres": [
-        "Animacja",
-        "Komedia",
-        "Akcja",
-        "Sci-Fi",
-        "Familijny"
-      ]
-    },
-    {
       "id": "tt26443616",
       "type": "movie",
       "name": "Hopnięci",
@@ -54,19 +36,20 @@
       ]
     },
     {
-      "id": "tt8864596",
+      "id": "tt7510222",
       "type": "movie",
-      "name": "Transformers: Początek",
+      "name": "Gru i Minionki: Pod przykrywką",
       "posterShape": "poster",
-      "description": "🔊 PL dubbing lub lektor\n\nPoznaj historię Optimusa Prime'a i Megatrona, lepiej znanych jako zaprzysięgli wrogowie. Kiedyś byli jednak przyjaciółmi związanymi jak bracia, którzy na zawsze zmienili los Cybertronu.",
-      "poster": "https://image.tmdb.org/t/p/w500/9SreQFuTBKRlMOlcfk9c8IkIS12.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/gfxGibm7hpZxqPl5DOb95QmHy2g.jpg",
+      "description": "🔊 PL dubbing lub lektor\n\nGru, ulubiony super-złoczyńca świata, powraca w ekscytującej, nowej odsłonie komedii animowanej „Gru i Minionki: Pod przykrywką”. Gru i Lucy oraz ich córeczki: – Margo , Edith i Agnes powitają nowego członka rodziny Gru juniora. Gru będzie",
+      "poster": "https://image.tmdb.org/t/p/w500/92a2vvO8wysBryFlC8QgyX3CuJA.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/twsxsfao6ZOVvT8LfudH603MMi6.jpg",
       "releaseInfo": "2024",
-      "imdbRating": "7.6",
+      "imdbRating": "6.2",
       "genres": [
         "Animacja",
+        "Komedia",
+        "Akcja",
         "Sci-Fi",
-        "Przygodowy",
         "Familijny"
       ]
     },
@@ -86,6 +69,23 @@
         "Przygodowy",
         "Sci-Fi",
         "Fantasy"
+      ]
+    },
+    {
+      "id": "tt8864596",
+      "type": "movie",
+      "name": "Transformers: Początek",
+      "posterShape": "poster",
+      "description": "🔊 PL dubbing lub lektor\n\nPoznaj historię Optimusa Prime'a i Megatrona, lepiej znanych jako zaprzysięgli wrogowie. Kiedyś byli jednak przyjaciółmi związanymi jak bracia, którzy na zawsze zmienili los Cybertronu.",
+      "poster": "https://image.tmdb.org/t/p/w500/9SreQFuTBKRlMOlcfk9c8IkIS12.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/gfxGibm7hpZxqPl5DOb95QmHy2g.jpg",
+      "releaseInfo": "2024",
+      "imdbRating": "7.6",
+      "genres": [
+        "Animacja",
+        "Sci-Fi",
+        "Przygodowy",
+        "Familijny"
       ]
     },
     {
@@ -124,6 +124,23 @@
       ]
     },
     {
+      "id": "tt18259086",
+      "type": "movie",
+      "name": "Sonic 3. Szybki jak błyskawica",
+      "posterShape": "poster",
+      "description": "📝 PL lektor lub napisy\n\nSonic, Knuckles i Tails ponownie łączą siły przeciwko potężnemu nowemu przeciwnikowi, Shadowowi. Shadow to tajemniczy złoczyńca z mocami niepodobnymi do niczego, z czym mieli do czynienia wcześniej. Drużyna Sonica musi szukać nieprawdopodob",
+      "poster": "https://image.tmdb.org/t/p/w500/jB2YMUEq4xbQAcL2q1mhCcPeEFP.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/zOpe0eHsq0A2NvNyBbtT6sj53qV.jpg",
+      "releaseInfo": "2024",
+      "imdbRating": "6.8",
+      "genres": [
+        "Akcja",
+        "Sci-Fi",
+        "Komedia",
+        "Familijny"
+      ]
+    },
+    {
       "id": "tt0892782",
       "type": "movie",
       "name": "Potwory kontra Obcy",
@@ -137,40 +154,6 @@
         "Animacja",
         "Familijny",
         "Przygodowy",
-        "Sci-Fi"
-      ]
-    },
-    {
-      "id": "tt18259086",
-      "type": "movie",
-      "name": "Sonic 3. Szybki jak błyskawica",
-      "posterShape": "poster",
-      "description": "📝 PL lektor lub napisy\n\nSonic, Knuckles i Tails ponownie łączą siły przeciwko potężnemu nowemu przeciwnikowi, Shadowowi. Shadow to tajemniczy złoczyńca z mocami niepodobnymi do niczego, z czym mieli do czynienia wcześniej. Drużyna Sonica musi szukać nieprawdopodob",
-      "poster": "https://image.tmdb.org/t/p/w500/jB2YMUEq4xbQAcL2q1mhCcPeEFP.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/zOpe0eHsq0A2NvNyBbtT6sj53qV.jpg",
-      "releaseInfo": "2024",
-      "imdbRating": "6.9",
-      "genres": [
-        "Akcja",
-        "Sci-Fi",
-        "Komedia",
-        "Familijny"
-      ]
-    },
-    {
-      "id": "tt1964418",
-      "type": "movie",
-      "name": "Kraina jutra",
-      "posterShape": "poster",
-      "description": "📝 PL lektor lub napisy\n\nDwoje bohaterów: uznany w dzieciństwie za geniusza, a obecnie rozczarowany życiem Frank (George Clooney) oraz inteligentna nastolatka przepełniona zamiłowaniem do nauki Casey (Britt Robertson), wyrusza na niebezpieczną misję, której celem j",
-      "poster": "https://image.tmdb.org/t/p/w500/4DWL1PruoL14VJeCJ2gDxUS6bPG.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/udYOmbW1JEZjVd726PWHlmptxPi.jpg",
-      "releaseInfo": "2015",
-      "imdbRating": "6.4",
-      "genres": [
-        "Przygodowy",
-        "Familijny",
-        "Tajemnica",
         "Sci-Fi"
       ]
     }

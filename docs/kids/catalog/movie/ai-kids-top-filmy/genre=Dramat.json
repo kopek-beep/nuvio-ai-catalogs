@@ -1,11 +1,26 @@
 {
   "metas": [
     {
+      "id": "tt0110767",
+      "type": "movie",
+      "name": "Panna z mokrą głową",
+      "posterShape": "poster",
+      "description": "🎙️ Polski oryginał\n\nTytułowa \"panna z mokrą głową\" to Irenka Borowska, pełna życia i energii panienka z dobrego domu. Trzynastolatka wiedzie radosny i beztroski żywot, ugania się po okolicy z wiernym czworonożnym przyjacielem, psem Drabem. Wszędzie jej pełno,",
+      "poster": "https://image.tmdb.org/t/p/w500/bpEF7w7cTRTSgl3efZUQy8CAVJY.jpg",
+      "releaseInfo": "1994",
+      "imdbRating": "5.6",
+      "genres": [
+        "Dramat",
+        "Familijny",
+        "Przygodowy"
+      ]
+    },
+    {
       "id": "tt0120794",
       "type": "movie",
       "name": "Książę Egiptu",
       "posterShape": "poster",
-      "description": "✨ AI Pick: Klasyczna, epicka opowieść przygodowa z przepiękną muzyką i fabułą.\n\n🎙️ PL dubbing prawdopodobny · 📺 Apple TV Store, Amazon Video, CHILI\n\nFilm animowany podejmujący tematykę biblijną. Historia dwu młodych ludzi, którzy wychowywali  się razem, przekonani o tym, że są braćmi. Stopniowo ich drogi się rozchodzą: jeden zostaje faraonem, drugi - przywódcą Żydów w Egipcie.",
+      "description": "🎙️ PL dubbing prawdopodobny · 📺 Apple TV Store, Amazon Video, CHILI\n\nFilm animowany podejmujący tematykę biblijną. Historia dwu młodych ludzi, którzy wychowywali  się razem, przekonani o tym, że są braćmi. Stopniowo ich drogi się rozchodzą: jeden zostaje faraonem, drugi - przywódcą Żydów w Egipcie.",
       "poster": "https://image.tmdb.org/t/p/w500/xwrii4JHvurF41StfcIswKZNv2J.jpg",
       "background": "https://image.tmdb.org/t/p/w1280/565DYYXgdRYMiETLi2EDx4p7s92.jpg",
       "releaseInfo": "1998",
@@ -13,6 +28,55 @@
       "genres": [
         "Przygodowy",
         "Animacja",
+        "Dramat",
+        "Familijny"
+      ]
+    },
+    {
+      "id": "tt0088727",
+      "type": "movie",
+      "name": "Ania z Zielonego Wzgórza",
+      "posterShape": "poster",
+      "description": "📝 PL lektor lub napisy\n\nFilm opowiada o młodej, osieroconej dziewczynie Ani Shirley. Na co dzień zmaga się ona z otaczającym ją cierpieniem, a jednak nie poddaje się mu i zatapia w lepszym świecie - świecie wyobraźni. Pewnego dnia los się do niej uśmiecha - zostaj",
+      "poster": "https://image.tmdb.org/t/p/w500/s1tAR1rcFRbccmYxbkitcgGN9E3.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/6xAusbYT757s3Nm4z7Xc6JJ5gRN.jpg",
+      "releaseInfo": "1985",
+      "imdbRating": "8.6",
+      "genres": [
+        "Familijny",
+        "Dramat"
+      ]
+    },
+    {
+      "id": "tt10515852",
+      "type": "movie",
+      "name": "Steven Universe: Film",
+      "posterShape": "poster",
+      "description": "🔊 PL dubbing lub lektor\n\nPewien chłopiec dzięki magicznemu kamieniowi zyskuje niezwykłą moc. Wspierany przez Kryształowe Wojowniczki, uczy się ją kontrolować. Musi stawić czoło złowrogiej Spinel i zapobiec zagładzie.",
+      "poster": "https://image.tmdb.org/t/p/w500/8mRgpubxHqnqvENK4Bei30xMDvy.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/re3ZvlKJg04iLpLRf1xTKHS2wLU.jpg",
+      "releaseInfo": "2019",
+      "imdbRating": "7.7",
+      "genres": [
+        "Animacja",
+        "Familijny",
+        "Przygodowy",
+        "Fantasy",
+        "Dramat",
+        "film TV"
+      ]
+    },
+    {
+      "id": "tt0085466",
+      "type": "movie",
+      "name": "Dzień kolibra",
+      "posterShape": "poster",
+      "description": "🎙️ Polski oryginał\n\nZaniedbywany przez rodziców Sławek przystaje do bandy chuliganów. Tajemniczy nowy sąsiad usiłuje wyciągnąć chłopca z nieodpowiedniego towarzystwa.",
+      "poster": "https://image.tmdb.org/t/p/w500/30uJyKEBp49PayuIzzwlXUxWwy8.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/wREtnYCwEGMkIIGNBJQhYgHUt2V.jpg",
+      "releaseInfo": "1984",
+      "imdbRating": "6.7",
+      "genres": [
         "Dramat",
         "Familijny"
       ]
@@ -28,6 +92,22 @@
       "releaseInfo": "2009",
       "imdbRating": "8.1",
       "genres": [
+        "Dramat",
+        "Familijny"
+      ]
+    },
+    {
+      "id": "tt1014762",
+      "type": "movie",
+      "name": "Home - S.O.S. Ziemia!",
+      "posterShape": "poster",
+      "description": "🔊 PL dubbing lub lektor · 📺 Amazon Prime Video, GuideDoc, CDA Premium\n\nPodróż przez wszystkie kontynenty, której celem ma być zwrócenie uwagi świata na problemy oraz zagrożenia środowiska naturalnego: globalne ocieplenie, umierające lasy, wymieranie gatunków zwierząt, a także roślin oraz kończące się zasoby na",
+      "poster": "https://image.tmdb.org/t/p/w500/eAJQgFHFA9QUvvoCPOT9bXPGXUP.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/1WKtWXw6yfi5yGknLSvmJLhLa0R.jpg",
+      "releaseInfo": "2009",
+      "imdbRating": "8.5",
+      "genres": [
+        "Dokumentalny",
         "Dramat",
         "Familijny"
       ]
@@ -51,68 +131,17 @@
       ]
     },
     {
-      "id": "tt1014762",
+      "id": "tt0405721",
       "type": "movie",
-      "name": "Home - S.O.S. Ziemia!",
+      "name": "Awantura o Basię",
       "posterShape": "poster",
-      "description": "🔊 PL dubbing lub lektor · 📺 Amazon Prime Video, GuideDoc, CDA Premium\n\nPodróż przez wszystkie kontynenty, której celem ma być zwrócenie uwagi świata na problemy oraz zagrożenia środowiska naturalnego: globalne ocieplenie, umierające lasy, wymieranie gatunków zwierząt, a także roślin oraz kończące się zasoby na",
-      "poster": "https://image.tmdb.org/t/p/w500/eAJQgFHFA9QUvvoCPOT9bXPGXUP.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/1WKtWXw6yfi5yGknLSvmJLhLa0R.jpg",
-      "releaseInfo": "2009",
-      "imdbRating": "8.5",
-      "genres": [
-        "Dokumentalny",
-        "Dramat",
-        "Familijny"
-      ]
-    },
-    {
-      "id": "tt0110767",
-      "type": "movie",
-      "name": "Panna z mokrą głową",
-      "posterShape": "poster",
-      "description": "🎙️ Polski oryginał\n\nTytułowa \"panna z mokrą głową\" to Irenka Borowska, pełna życia i energii panienka z dobrego domu. Trzynastolatka wiedzie radosny i beztroski żywot, ugania się po okolicy z wiernym czworonożnym przyjacielem, psem Drabem. Wszędzie jej pełno,",
-      "poster": "https://image.tmdb.org/t/p/w500/bpEF7w7cTRTSgl3efZUQy8CAVJY.jpg",
-      "releaseInfo": "1994",
+      "description": "🎙️ Polski oryginał\n\nPiętnastoletnia Basia dowiaduje się, że państwo Olszowscy nie są jej prawdziwymi rodzicami. Dziewczyna pragnie dowiedzieć się w jaki sposób trafiła do przybranej rodziny. Poszukiwanie tożsamości będzie przyczyną wielu awantur. W finale zwyc",
+      "poster": "https://image.tmdb.org/t/p/w500/rbxrMbmKCFZKEWkM0dngdLD1OLm.jpg",
+      "releaseInfo": "1995",
       "imdbRating": "5.6",
       "genres": [
-        "Dramat",
         "Familijny",
-        "Przygodowy"
-      ]
-    },
-    {
-      "id": "tt0085466",
-      "type": "movie",
-      "name": "Dzień kolibra",
-      "posterShape": "poster",
-      "description": "🎙️ Polski oryginał\n\nZaniedbywany przez rodziców Sławek przystaje do bandy chuliganów. Tajemniczy nowy sąsiad usiłuje wyciągnąć chłopca z nieodpowiedniego towarzystwa.",
-      "poster": "https://image.tmdb.org/t/p/w500/30uJyKEBp49PayuIzzwlXUxWwy8.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/wREtnYCwEGMkIIGNBJQhYgHUt2V.jpg",
-      "releaseInfo": "1984",
-      "imdbRating": "6.7",
-      "genres": [
-        "Dramat",
-        "Familijny"
-      ]
-    },
-    {
-      "id": "tt10515852",
-      "type": "movie",
-      "name": "Steven Universe: Film",
-      "posterShape": "poster",
-      "description": "🔊 PL dubbing lub lektor\n\nPewien chłopiec dzięki magicznemu kamieniowi zyskuje niezwykłą moc. Wspierany przez Kryształowe Wojowniczki, uczy się ją kontrolować. Musi stawić czoło złowrogiej Spinel i zapobiec zagładzie.",
-      "poster": "https://image.tmdb.org/t/p/w500/8mRgpubxHqnqvENK4Bei30xMDvy.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/re3ZvlKJg04iLpLRf1xTKHS2wLU.jpg",
-      "releaseInfo": "2019",
-      "imdbRating": "7.7",
-      "genres": [
-        "Animacja",
-        "Familijny",
-        "Przygodowy",
-        "Fantasy",
-        "Dramat",
-        "film TV"
+        "Dramat"
       ]
     },
     {
@@ -125,20 +154,6 @@
       "background": "https://image.tmdb.org/t/p/w1280/b7xQ5fuyVO4c24igizCfPgF6n7q.jpg",
       "releaseInfo": "2017",
       "imdbRating": "7.9",
-      "genres": [
-        "Familijny",
-        "Dramat"
-      ]
-    },
-    {
-      "id": "tt0405721",
-      "type": "movie",
-      "name": "Awantura o Basię",
-      "posterShape": "poster",
-      "description": "🎙️ Polski oryginał\n\nPiętnastoletnia Basia dowiaduje się, że państwo Olszowscy nie są jej prawdziwymi rodzicami. Dziewczyna pragnie dowiedzieć się w jaki sposób trafiła do przybranej rodziny. Poszukiwanie tożsamości będzie przyczyną wielu awantur. W finale zwyc",
-      "poster": "https://image.tmdb.org/t/p/w500/rbxrMbmKCFZKEWkM0dngdLD1OLm.jpg",
-      "releaseInfo": "1995",
-      "imdbRating": "5.6",
       "genres": [
         "Familijny",
         "Dramat"

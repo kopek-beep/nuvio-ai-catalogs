@@ -5,7 +5,7 @@
       "type": "movie",
       "name": "W głowie się nie mieści",
       "posterShape": "poster",
-      "description": "✨ AI Pick: Genialny film Disneya, który pokazuje emocje w najciekawszy możliwy sposób.\n\n🔊 PL dubbing lub lektor\n\nNajnowsza produkcja studia Disney/Pixar zabierze was w szaloną podróż w głąb umysłu. W Centrum dowodzenia, znajdującym się w głowie 11-letniej Riley, praca wre w najlepsze. Dziewczynką kieruje 5 pracujących w pocie czoła emocji pod dowództw",
+      "description": "🔊 PL dubbing lub lektor\n\nNajnowsza produkcja studia Disney/Pixar zabierze was w szaloną podróż w głąb umysłu. W Centrum dowodzenia, znajdującym się w głowie 11-letniej Riley, praca wre w najlepsze. Dziewczynką kieruje 5 pracujących w pocie czoła emocji pod dowództw",
       "poster": "https://image.tmdb.org/t/p/w500/hf0z2LV69XedGf2RAGfOtgLaIo.jpg",
       "background": "https://image.tmdb.org/t/p/w1280/jJKZaTBNenlFclQyjrnvzkRmvWE.jpg",
       "releaseInfo": "2015",
@@ -86,6 +86,24 @@
       ]
     },
     {
+      "id": "tt12801262",
+      "type": "movie",
+      "name": "Luca",
+      "posterShape": "poster",
+      "description": "🔊 PL dubbing lub lektor\n\n\"Luca\" to najnowsza animacja studia Disney/Pixar, której akcja rozgrywa się w pięknym nadmorskim miasteczku na Riwierze Włoskiej. Pełen niezwykłych przygód film opowiada o dorastaniu dwójki przyjaciół. Chłopcy wspólnie przeżywają niezapomni",
+      "poster": "https://image.tmdb.org/t/p/w500/lDYIrLtHei2x5qW5jPNyNL4sS43.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/620hnMVLu6RSZW6a5rwO8gqpt0t.jpg",
+      "releaseInfo": "2021",
+      "imdbRating": "7.4",
+      "genres": [
+        "Animacja",
+        "Familijny",
+        "Fantasy",
+        "Dramat",
+        "Komedia"
+      ]
+    },
+    {
       "id": "tt1430607",
       "type": "movie",
       "name": "Artur ratuje Gwiazdkę",
@@ -114,24 +132,6 @@
       "imdbRating": "4.6",
       "genres": [
         "Familijny",
-        "Dramat",
-        "Komedia"
-      ]
-    },
-    {
-      "id": "tt12801262",
-      "type": "movie",
-      "name": "Luca",
-      "posterShape": "poster",
-      "description": "🔊 PL dubbing lub lektor\n\n\"Luca\" to najnowsza animacja studia Disney/Pixar, której akcja rozgrywa się w pięknym nadmorskim miasteczku na Riwierze Włoskiej. Pełen niezwykłych przygód film opowiada o dorastaniu dwójki przyjaciół. Chłopcy wspólnie przeżywają niezapomni",
-      "poster": "https://image.tmdb.org/t/p/w500/lDYIrLtHei2x5qW5jPNyNL4sS43.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/620hnMVLu6RSZW6a5rwO8gqpt0t.jpg",
-      "releaseInfo": "2021",
-      "imdbRating": "7.4",
-      "genres": [
-        "Animacja",
-        "Familijny",
-        "Fantasy",
         "Dramat",
         "Komedia"
       ]

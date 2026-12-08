@@ -5,7 +5,7 @@
       "type": "movie",
       "name": "Bękart",
       "posterShape": "poster",
-      "description": "✨ AI Pick: Porywający historyczny dramat o walce z bezwzględną naturą i bezdusznym systemem.\n\nAdaptacja Arcela to porywający dramat o niepoddającej się człowiekowi naturze, wielkich marzeniach i jeszcze większym poświęceniu. O zemście, miłości i potępieniu. To historia o dumnym i nieulegającym przeciwnościom mężczyźnie oraz o kobiec",
+      "description": "✨ AI Pick: Surowy, bezwzględny dramat historyczny z magnetyczną rolą Madsa Mikkelsena.\n\nAdaptacja Arcela to porywający dramat o niepoddającej się człowiekowi naturze, wielkich marzeniach i jeszcze większym poświęceniu. O zemście, miłości i potępieniu. To historia o dumnym i nieulegającym przeciwnościom mężczyźnie oraz o kobiec",
       "poster": "https://image.tmdb.org/t/p/w500/VFl6STJnUXdTxUlVv6693ccSDM.jpg",
       "background": "https://image.tmdb.org/t/p/w1280/pERcOAR1Teg4sLDDqRXj1TBjVsn.jpg",
       "releaseInfo": "2023",
@@ -21,7 +21,7 @@
       "type": "movie",
       "name": "Przymierze",
       "posterShape": "poster",
-      "description": "✨ AI Pick: Mroczne i napięte kino w wojennym pejzażu Afganistanu z silnym rysem etycznym.\n\nPodczas swojej ostatniej tury w Afganistanie sierżant John Kinley wraz ze swoim oddziałem wpadają w zasadzkę. Afgański tłumacz Ahmed ratuje życie Johna i razem udaje im się dotrzeć na amerykańską ziemię. Po jakimś czasie Kinley dowiaduje si",
+      "description": "Podczas swojej ostatniej tury w Afganistanie sierżant John Kinley wraz ze swoim oddziałem wpadają w zasadzkę. Afgański tłumacz Ahmed ratuje życie Johna i razem udaje im się dotrzeć na amerykańską ziemię. Po jakimś czasie Kinley dowiaduje si",
       "poster": "https://image.tmdb.org/t/p/w500/kVG8zFFYrpyYLoHChuEeOGAd6Ru.jpg",
       "background": "https://image.tmdb.org/t/p/w1280/eTvN54pd83TrSEOz6wbsXEJktCV.jpg",
       "releaseInfo": "2023",
@@ -30,6 +30,22 @@
         "Wojenny",
         "Akcja",
         "Thriller"
+      ]
+    },
+    {
+      "id": "tt26446278",
+      "type": "movie",
+      "name": "Hrabia Monte Christo",
+      "posterShape": "poster",
+      "description": "Marsylia, rok 1815. Awansowany do rangi kapitana statku Edmond Dantès może w końcu poślubić miłość swojego życia, piękną Mercedes. Niestety sukces młodego marynarza budzi zazdrość wielu osób. Zdradzony przez rywali i potępiony jako członek",
+      "poster": "https://image.tmdb.org/t/p/w500/9BmcMAlaRiKt8coKexh7pxCZFSt.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/bxT8jFcWNuWK5LmVo1oGhAm4dnZ.jpg",
+      "releaseInfo": "2024",
+      "imdbRating": "7.6",
+      "genres": [
+        "Przygodowy",
+        "Akcja",
+        "Dramat"
       ]
     },
     {
@@ -67,17 +83,16 @@
       ]
     },
     {
-      "id": "tt26446278",
+      "id": "tt7599146",
       "type": "movie",
-      "name": "Hrabia Monte Christo",
+      "name": "Sound of Freedom. Dźwięk wolności",
       "posterShape": "poster",
-      "description": "Marsylia, rok 1815. Awansowany do rangi kapitana statku Edmond Dantès może w końcu poślubić miłość swojego życia, piękną Mercedes. Niestety sukces młodego marynarza budzi zazdrość wielu osób. Zdradzony przez rywali i potępiony jako członek",
-      "poster": "https://image.tmdb.org/t/p/w500/9BmcMAlaRiKt8coKexh7pxCZFSt.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/bxT8jFcWNuWK5LmVo1oGhAm4dnZ.jpg",
-      "releaseInfo": "2024",
+      "description": "\"Sound of Freedom. Dźwięk wolności\" to prawdziwa historia Tima Ballarda (w tej roli znany z \"Pasji\" Jim Caviezel), byłego agenta rządowego USA, który rezygnuje z pracy, aby poświęcić życie ratowaniu dzieci przed losem gorszym niż śmierć. Mi",
+      "poster": "https://image.tmdb.org/t/p/w500/tUs5ghukuhdGVgpjGKeYrzti8BX.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/7JqWWLCajnt6XWCrRlgvtsYP0u6.jpg",
+      "releaseInfo": "2023",
       "imdbRating": "7.6",
       "genres": [
-        "Przygodowy",
         "Akcja",
         "Dramat"
       ]
@@ -115,21 +130,6 @@
       ]
     },
     {
-      "id": "tt7599146",
-      "type": "movie",
-      "name": "Sound of Freedom. Dźwięk wolności",
-      "posterShape": "poster",
-      "description": "\"Sound of Freedom. Dźwięk wolności\" to prawdziwa historia Tima Ballarda (w tej roli znany z \"Pasji\" Jim Caviezel), byłego agenta rządowego USA, który rezygnuje z pracy, aby poświęcić życie ratowaniu dzieci przed losem gorszym niż śmierć. Mi",
-      "poster": "https://image.tmdb.org/t/p/w500/tUs5ghukuhdGVgpjGKeYrzti8BX.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/7JqWWLCajnt6XWCrRlgvtsYP0u6.jpg",
-      "releaseInfo": "2023",
-      "imdbRating": "7.6",
-      "genres": [
-        "Akcja",
-        "Dramat"
-      ]
-    },
-    {
       "id": "tt7181546",
       "type": "movie",
       "name": "Ballerina. Z uniwersum Johna Wicka",
@@ -142,6 +142,22 @@
       "genres": [
         "Akcja",
         "Thriller",
+        "Kryminał"
+      ]
+    },
+    {
+      "id": "tt17009348",
+      "type": "movie",
+      "name": "Dogman",
+      "posterShape": "poster",
+      "description": "Czy psy można kochać bardziej od własnej rodziny? Douglas nie ma co do tego wątpliwości. Potworne tortury, którym poddany został jako dziecko przez fundamentalistycznie religijnych ojca i brata, zmieniły go na zawsze. Już jako dorosły Dougl",
+      "poster": "https://image.tmdb.org/t/p/w500/fXAjAflHPKJbLYwuIJC9APaq9A9.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/nvW0QfRJ7ga9TK8DKwBfAPA8ywP.jpg",
+      "releaseInfo": "2023",
+      "imdbRating": "6.8",
+      "genres": [
+        "Akcja",
+        "Dramat",
         "Kryminał"
       ]
     },
@@ -161,22 +177,6 @@
         "Fantasy",
         "Horror",
         "Wojenny"
-      ]
-    },
-    {
-      "id": "tt17009348",
-      "type": "movie",
-      "name": "Dogman",
-      "posterShape": "poster",
-      "description": "Czy psy można kochać bardziej od własnej rodziny? Douglas nie ma co do tego wątpliwości. Potworne tortury, którym poddany został jako dziecko przez fundamentalistycznie religijnych ojca i brata, zmieniły go na zawsze. Już jako dorosły Dougl",
-      "poster": "https://image.tmdb.org/t/p/w500/fXAjAflHPKJbLYwuIJC9APaq9A9.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/nvW0QfRJ7ga9TK8DKwBfAPA8ywP.jpg",
-      "releaseInfo": "2023",
-      "imdbRating": "6.8",
-      "genres": [
-        "Akcja",
-        "Dramat",
-        "Kryminał"
       ]
     },
     {
