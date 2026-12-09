@@ -5,7 +5,7 @@
       "type": "movie",
       "name": "Popiół i diament",
       "posterShape": "poster",
-      "description": "Młody akowiec, Maciek Chełmicki, otrzymuje rozkaz zastrzelenia sekretarza KW PPR. Zbieg okoliczności powoduje, że zabija kogoś innego. Spotykając się twarzą w twarz ze swoją ofiarą doznaje szoku. Staje przed koniecznością powtórzenia zamach",
+      "description": "✨ AI Pick: Arcydzieło polskiej szkoły filmowej bezlitośnie obnażające tragizm wyborów powojennej młodzieży.\n\nMłody akowiec, Maciek Chełmicki, otrzymuje rozkaz zastrzelenia sekretarza KW PPR. Zbieg okoliczności powoduje, że zabija kogoś innego. Spotykając się twarzą w twarz ze swoją ofiarą doznaje szoku. Staje przed koniecznością powtórzenia zamach",
       "poster": "https://image.tmdb.org/t/p/w500/66yNLyK66WgySI7sZLXUfa7NRHp.jpg",
       "background": "https://image.tmdb.org/t/p/w1280/1QlZ3Kge4bCH01V3VibxckeVIiu.jpg",
       "releaseInfo": "1958",
@@ -14,6 +14,37 @@
         "Dramat",
         "Wojenny",
         "Romans"
+      ]
+    },
+    {
+      "id": "tt0050585",
+      "type": "movie",
+      "name": "Kanał",
+      "posterShape": "poster",
+      "description": "✨ AI Pick: Monumentalny i tragiczny obraz Powstania Warszawskiego w kanałach.\n\nPowstanie Warszawskie. Tragiczne losy żołnierzy oddziału AK, którzy z pozycji na Mokotowie usiłują przedostać się kanałami do walczącego jeszcze Śródmieścia. Wszystkich czeka śmierć. Dowódca \"Zadra\" wraca do kanału, bo oszukany przez tchórz",
+      "poster": "https://image.tmdb.org/t/p/w500/xQ8yk1V4Z2EwEtoAUdwOExCp02B.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/kfuJtNiY3aevZHzSMA007pbVWqH.jpg",
+      "releaseInfo": "1957",
+      "imdbRating": "7.9",
+      "genres": [
+        "Wojenny",
+        "Dramat"
+      ]
+    },
+    {
+      "id": "tt0099949",
+      "type": "movie",
+      "name": "Korczak",
+      "posterShape": "poster",
+      "description": "✨ AI Pick: Wstrząsający, pełny realizmu obraz Korczaka i jego walki o dzieci w getcie.\n\nJanusz Korczak przed wojną znany był głównie dzięki swym audycjom radiowym. Gdy w 1936 roku jego program został zdjęty z anteny, doktor poświęcił się całkowicie opiece nad sierotami. Gdy wybuchła wojna Korczak znalazł się w warszawskim getc",
+      "poster": "https://image.tmdb.org/t/p/w500/oCrjLiap6UXaqqD18s7ZziwJlwV.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/4lV7RWF2XnoWlExYQM0ibfVS4or.jpg",
+      "releaseInfo": "1990",
+      "imdbRating": "7.4",
+      "genres": [
+        "Dramat",
+        "Historyczny",
+        "Wojenny"
       ]
     },
     {
@@ -33,18 +64,19 @@
       ]
     },
     {
-      "id": "tt0050585",
+      "id": "tt0065908",
       "type": "movie",
-      "name": "Kanał",
+      "name": "Jak rozpętałem drugą wojnę światową: Cz. 1 - Ucieczka",
       "posterShape": "poster",
-      "description": "Powstanie Warszawskie. Tragiczne losy żołnierzy oddziału AK, którzy z pozycji na Mokotowie usiłują przedostać się kanałami do walczącego jeszcze Śródmieścia. Wszystkich czeka śmierć. Dowódca \"Zadra\" wraca do kanału, bo oszukany przez tchórz",
-      "poster": "https://image.tmdb.org/t/p/w500/xQ8yk1V4Z2EwEtoAUdwOExCp02B.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/kfuJtNiY3aevZHzSMA007pbVWqH.jpg",
-      "releaseInfo": "1957",
-      "imdbRating": "7.9",
+      "description": "Film \"Jak rozpętałem II wojnę światową\" jest adaptacją popularnej powieści Kazimierza Sławińskiego \"Przygody kanoniera Dolasa\". Wojenna farsa o pechowym szeregowcu Franku Dolasie, który chce koniecznie zabłysnąć bohaterskimi czynami, ale pl",
+      "poster": "https://image.tmdb.org/t/p/w500/2smM51Pz6Bt2jjabd7UPyVkM4wu.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/gujTminHou8yfdVhJxn4wiGuTpR.jpg",
+      "releaseInfo": "1970",
+      "imdbRating": "8.0",
       "genres": [
+        "Komedia",
         "Wojenny",
-        "Dramat"
+        "Przygodowy"
       ]
     },
     {
@@ -60,6 +92,22 @@
       "genres": [
         "Historyczny",
         "Przygodowy",
+        "Wojenny"
+      ]
+    },
+    {
+      "id": "tt8706988",
+      "type": "movie",
+      "name": "Kurier",
+      "posterShape": "poster",
+      "description": "Fabuła filmu opowiada o kilkunastu dniach przed wybuchem Powstania, kiedy dowództwo Armii Krajowej rozważa wszystkie za i przeciw rozpoczęciu otwartej bitwy z Niemcami. Trudna misja, jakiej podjął się Nowak-Jeziorański, polegała na przedost",
+      "poster": "https://image.tmdb.org/t/p/w500/bKnEtWCBnMKAw80WMnd6NPkHgdP.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/w5fJZQASD37RuXDiFL9bYMQXhFk.jpg",
+      "releaseInfo": "2019",
+      "imdbRating": "5.9",
+      "genres": [
+        "Historyczny",
+        "Akcja",
         "Wojenny"
       ]
     },
@@ -80,38 +128,6 @@
       ]
     },
     {
-      "id": "tt8706988",
-      "type": "movie",
-      "name": "Kurier",
-      "posterShape": "poster",
-      "description": "Fabuła filmu opowiada o kilkunastu dniach przed wybuchem Powstania, kiedy dowództwo Armii Krajowej rozważa wszystkie za i przeciw rozpoczęciu otwartej bitwy z Niemcami. Trudna misja, jakiej podjął się Nowak-Jeziorański, polegała na przedost",
-      "poster": "https://image.tmdb.org/t/p/w500/bKnEtWCBnMKAw80WMnd6NPkHgdP.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/w5fJZQASD37RuXDiFL9bYMQXhFk.jpg",
-      "releaseInfo": "2019",
-      "imdbRating": "5.9",
-      "genres": [
-        "Historyczny",
-        "Akcja",
-        "Wojenny"
-      ]
-    },
-    {
-      "id": "tt0099949",
-      "type": "movie",
-      "name": "Korczak",
-      "posterShape": "poster",
-      "description": "Janusz Korczak przed wojną znany był głównie dzięki swym audycjom radiowym. Gdy w 1936 roku jego program został zdjęty z anteny, doktor poświęcił się całkowicie opiece nad sierotami. Gdy wybuchła wojna Korczak znalazł się w warszawskim getc",
-      "poster": "https://image.tmdb.org/t/p/w500/oCrjLiap6UXaqqD18s7ZziwJlwV.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/4lV7RWF2XnoWlExYQM0ibfVS4or.jpg",
-      "releaseInfo": "1990",
-      "imdbRating": "7.4",
-      "genres": [
-        "Dramat",
-        "Historyczny",
-        "Wojenny"
-      ]
-    },
-    {
       "id": "tt0357037",
       "type": "movie",
       "name": "Pornografia",
@@ -125,6 +141,22 @@
         "Historyczny",
         "Wojenny",
         "Romans"
+      ]
+    },
+    {
+      "id": "tt0050359",
+      "type": "movie",
+      "name": "Eroica: Symfonia bohaterska w dwóch częściach",
+      "posterShape": "poster",
+      "description": "Dzidziuś Górkiewicz, warszawski cwaniak nieoczekiwanie zostaje wciągnięty w powstanie warszawskie. Z kolei w jenieckim oflagu swój dramat przeżywają polscy oficerowie. Mity narodowe okazują się równie potrzebne, co fałszywe.",
+      "poster": "https://image.tmdb.org/t/p/w500/uWiEsDfapHS1F3gLh6VUUywo0q.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/pkSTm0EmVHNwSmzP8JodHCRE7AM.jpg",
+      "releaseInfo": "1958",
+      "imdbRating": "7.3",
+      "genres": [
+        "Komedia",
+        "Dramat",
+        "Wojenny"
       ]
     },
     {
@@ -144,22 +176,6 @@
       ]
     },
     {
-      "id": "tt0060847",
-      "type": "movie",
-      "name": "Popioły",
-      "posterShape": "poster",
-      "description": "Ekranizacja powieści Stefana Żeromskiego. Akcja filmu rozpoczyna się latem 1798 roku, w chwili, gdy podróżujący po Włoszech książę Gintułt wraca do Polski. Los styka go tu z młodym szlachcicem Rafałem Olbromskim, który zostaje jego sekretar",
-      "poster": "https://image.tmdb.org/t/p/w500/t0ytkejwNei7UbArOj8nPs4wC8r.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/uP3nXeSH6ZD9L76ycGHH9JmUhIf.jpg",
-      "releaseInfo": "1965",
-      "imdbRating": "7.1",
-      "genres": [
-        "Wojenny",
-        "Dramat",
-        "Historyczny"
-      ]
-    },
-    {
       "id": "tt32869207",
       "type": "movie",
       "name": "Pojedynek",
@@ -172,6 +188,22 @@
       "genres": [
         "Historyczny",
         "Thriller",
+        "Wojenny"
+      ]
+    },
+    {
+      "id": "tt0272263",
+      "type": "movie",
+      "name": "Przedwiośnie",
+      "posterShape": "poster",
+      "description": "Opowieść o buncie, miłości i dojrzewaniu. Burzliwa historia młodego człowieka, którego namiętnością były kobiety i historia. Ekranizacja powieści Stefana Żeromskiego pod tym samym tytułem, jednej z najważniejszych pozycji literatury polskie",
+      "poster": "https://image.tmdb.org/t/p/w500/itSxBNZySCtsmKKCfbqsQXtkt16.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/5qiQ0t9vjt0AlkknKUJuad4w9Qq.jpg",
+      "releaseInfo": "2001",
+      "imdbRating": "4.7",
+      "genres": [
+        "Dramat",
+        "Historyczny",
         "Wojenny"
       ]
     },

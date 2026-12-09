@@ -1,26 +1,11 @@
 {
   "metas": [
     {
-      "id": "tt17677860",
-      "type": "series",
-      "name": "Uznany za niewinnego",
-      "posterShape": "poster",
-      "description": "✨ AI Pick: Gęsty, zawiły dramat sądowy oparty na bezkompromisowym realizmie i moralnych dylematach.\n\n[W trakcie · 2 sez.]\n\nSzokujące zabójstwo stawia na nogi prokuraturę w Chicago, gdy podejrzana staje się jedna z pracujących tam osób, którą następnie czeka walka o rodzinę.",
-      "poster": "https://image.tmdb.org/t/p/w500/fBg6FxeSavdqXevIOo6kPPPl1Va.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/qzi8rTS2KpkrYNWxC1tt7xkRlTY.jpg",
-      "releaseInfo": "2024",
-      "imdbRating": "7.7",
-      "genres": [
-        "Dramat",
-        "Tajemnica"
-      ]
-    },
-    {
       "id": "tt11794812",
       "type": "series",
       "name": "Cross",
       "posterShape": "poster",
-      "description": "✨ AI Pick: Mroczne śledztwo kryminalne o głębokim podłożu psychologicznym.\n\n[W trakcie · 3 sez.]\n\nOsadzony w Waszyngtonie dramat kryminalny śledzący losy Alexa Crossa, genialnego detektywa, którego prywatne problemy zagrażają jego karierze i życiu.",
+      "description": "✨ AI Pick: Mroczny dramat kryminalny skupiony na tropieniu niebezpiecznego psychopaty.\n\n[W trakcie · 3 sez.]\n\nOsadzony w Waszyngtonie dramat kryminalny śledzący losy Alexa Crossa, genialnego detektywa, którego prywatne problemy zagrażają jego karierze i życiu.",
       "poster": "https://image.tmdb.org/t/p/w500/pxfyQ88lVtxKRABHlzJv7o3AlGd.jpg",
       "background": "https://image.tmdb.org/t/p/w1280/w4HqCpNojW3kbgtj4qHCnf5G7bf.jpg",
       "releaseInfo": "2024",
@@ -32,19 +17,36 @@
       ]
     },
     {
-      "id": "tt5611024",
+      "id": "tt33332385",
       "type": "series",
-      "name": "Już mnie nie oszukasz",
+      "name": "Wdowia Zatoka",
       "posterShape": "poster",
-      "description": "✨ AI Pick: Zawiła intryga detektywistyczna pełna mrocznych tajemnic z przeszłości.\n\n[Miniserial · 8 odc.]\n\nGdy była żołnierka Maya zauważa swojego zamordowanego męża na kamerze elektronicznej niani, odkrywa morderczy spisek powiązany ze swoją przeszłością.",
-      "poster": "https://image.tmdb.org/t/p/w500/nOpHQKeCFSaMw4XOczhmwWJxSO5.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/kq1iuWTxnkkUdfV0TwUwpkMofYl.jpg",
-      "releaseInfo": "2024",
-      "imdbRating": "6.8",
+      "description": "✨ AI Pick: Czarna komedia i dramat z gorzkim spojrzeniem na prowincjonalne ambicje.\n\n[W trakcie · 2 sez.]\n\nBurmistrz z Nowej Anglii postanawia przekształcić swoje miasteczko w atrakcję turystyczną – choć miejscowi ostrzegają go, że jest przeklęte.",
+      "poster": "https://image.tmdb.org/t/p/w500/2ar5GY4bzIAjmqGcpX9D74H1fSv.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/yx0sfeYOoXol2fjT22SXo9YyviI.jpg",
+      "releaseInfo": "2026",
+      "imdbRating": "8.1",
       "genres": [
         "Dramat",
-        "Kryminał",
+        "Komedia",
         "Tajemnica"
+      ]
+    },
+    {
+      "id": "tt27846061",
+      "type": "series",
+      "name": "Ludwig",
+      "posterShape": "poster",
+      "description": "✨ AI Pick: Inteligentny brytyjski serial kryminalny z nietuzinkowym, cynicznym bohaterem.\n\n[W trakcie · 2 sez.]\n\nJohn Taylor żyje w cichej samotności, projektując łamigłówki pod pseudonimem \"Ludwig\". Kiedy jego identyczny bliźniak, James, znika z powierzchni ziemi, John przejmuje tożsamość brata, aby odkryć jego miejsce pobytu.",
+      "poster": "https://image.tmdb.org/t/p/w500/6xpAG4tJKhRT6y2Uxw2nAJareoQ.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/9HQnJdzu92M81huqyT9jQQyaU6P.jpg",
+      "releaseInfo": "2024",
+      "imdbRating": "8.1",
+      "genres": [
+        "Tajemnica",
+        "Kryminał",
+        "Dramat",
+        "Komedia"
       ]
     },
     {
@@ -52,7 +54,7 @@
       "type": "series",
       "name": "Zabójcza przyjaźń",
       "posterShape": "poster",
-      "description": "✨ AI Pick: Mroczny thriller psychologiczny z wyraźnym tłem obyczajowym.\n\n[Miniserial · 6 odc.]\n\nŻyjący w separacji małżonkowie — detektyw i reporterka — próbują rozwiązać zagadkę morderstwa, o którego dokonanie podejrzewają siebie nawzajem.",
+      "description": "[Miniserial · 6 odc.]\n\nŻyjący w separacji małżonkowie — detektyw i reporterka — próbują rozwiązać zagadkę morderstwa, o którego dokonanie podejrzewają siebie nawzajem.",
       "poster": "https://image.tmdb.org/t/p/w500/modJJ1o33Q037qRQDufiSe1p6L4.jpg",
       "background": "https://image.tmdb.org/t/p/w1280/n4hJLZmBG8kZccNn7bNgBDsVQ6a.jpg",
       "releaseInfo": "2026",
@@ -64,20 +66,81 @@
       ]
     },
     {
-      "id": "tt27846061",
+      "id": "tt11540908",
       "type": "series",
-      "name": "Ludwig",
+      "name": "Carrie",
       "posterShape": "poster",
-      "description": "✨ AI Pick: Dojrzała brytyjska zagadka kryminalna oparta na śledztwie detektywistycznym.\n\n[W trakcie · 2 sez.]\n\nJohn Taylor żyje w cichej samotności, projektując łamigłówki pod pseudonimem \"Ludwig\". Kiedy jego identyczny bliźniak, James, znika z powierzchni ziemi, John przejmuje tożsamość brata, aby odkryć jego miejsce pobytu.",
-      "poster": "https://image.tmdb.org/t/p/w500/6xpAG4tJKhRT6y2Uxw2nAJareoQ.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/9HQnJdzu92M81huqyT9jQQyaU6P.jpg",
-      "releaseInfo": "2024",
-      "imdbRating": "8.1",
+      "description": "[W trakcie · 2 sez.]\n\nZ powodu nagłej, przedwczesnej śmierci ojca Carrie zderza się z brutalną rzeczywistością publicznego liceum, gdzie jest zmuszona zmierzyć się z nękaniem w social mediach - skandalem, który wstrząsa całą społecznością, ciągłą presją i okruci",
+      "poster": "https://image.tmdb.org/t/p/w500/6mUMquPQBFJGqTACS3Azkwwrx8d.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/9yCJtipMeDe8uAdSJKvw8BnYfRz.jpg",
+      "releaseInfo": "2026",
+      "imdbRating": "7.8",
       "genres": [
         "Tajemnica",
-        "Kryminał",
         "Dramat",
-        "Komedia"
+        "Sci-Fi & Fantasy"
+      ]
+    },
+    {
+      "id": "tt19244304",
+      "type": "series",
+      "name": "To: Witajcie w Derry",
+      "posterShape": "poster",
+      "description": "[W trakcie · 2 sez.]\n\nSerial cofa się do 1962 roku, by prześledzić początki morderczego, zmiennokształtnego bytu znanego jako klaun Pennywise.",
+      "poster": "https://image.tmdb.org/t/p/w500/k2sQsnlMGV5b1ZiYj0jO1GnTsnd.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/2fOKVDoc2O3eZmBZesWPuE5kgPN.jpg",
+      "releaseInfo": "2025",
+      "imdbRating": "7.9",
+      "genres": [
+        "Dramat",
+        "Tajemnica"
+      ]
+    },
+    {
+      "id": "tt26545992",
+      "type": "series",
+      "name": "Latarnie",
+      "posterShape": "poster",
+      "description": "[W trakcie · 1 sez.]\n\nStewart i Jordan, kosmiczni strażnicy, zostają wciągnięci w mroczną zagadkę na Ziemi.",
+      "poster": "https://image.tmdb.org/t/p/w500/yUUE9mESkC9N6LQdoekJPXjx2II.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/wJjnJbVUwPz0GADAgpFt9nWtzUu.jpg",
+      "releaseInfo": "2026",
+      "imdbRating": "7.7",
+      "genres": [
+        "Dramat",
+        "Tajemnica",
+        "Sci-Fi & Fantasy"
+      ]
+    },
+    {
+      "id": "tt17677860",
+      "type": "series",
+      "name": "Uznany za niewinnego",
+      "posterShape": "poster",
+      "description": "[W trakcie · 2 sez.]\n\nSzokujące zabójstwo stawia na nogi prokuraturę w Chicago, gdy podejrzana staje się jedna z pracujących tam osób, którą następnie czeka walka o rodzinę.",
+      "poster": "https://image.tmdb.org/t/p/w500/fBg6FxeSavdqXevIOo6kPPPl1Va.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/qzi8rTS2KpkrYNWxC1tt7xkRlTY.jpg",
+      "releaseInfo": "2024",
+      "imdbRating": "7.7",
+      "genres": [
+        "Dramat",
+        "Tajemnica"
+      ]
+    },
+    {
+      "id": "tt5611024",
+      "type": "series",
+      "name": "Już mnie nie oszukasz",
+      "posterShape": "poster",
+      "description": "[Miniserial · 8 odc.]\n\nGdy była żołnierka Maya zauważa swojego zamordowanego męża na kamerze elektronicznej niani, odkrywa morderczy spisek powiązany ze swoją przeszłością.",
+      "poster": "https://image.tmdb.org/t/p/w500/nOpHQKeCFSaMw4XOczhmwWJxSO5.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/kq1iuWTxnkkUdfV0TwUwpkMofYl.jpg",
+      "releaseInfo": "2024",
+      "imdbRating": "6.8",
+      "genres": [
+        "Dramat",
+        "Kryminał",
+        "Tajemnica"
       ]
     },
     {
@@ -112,21 +175,6 @@
       ]
     },
     {
-      "id": "tt19244304",
-      "type": "series",
-      "name": "To: Witajcie w Derry",
-      "posterShape": "poster",
-      "description": "[W trakcie · 2 sez.]\n\nSerial cofa się do 1962 roku, by prześledzić początki morderczego, zmiennokształtnego bytu znanego jako klaun Pennywise.",
-      "poster": "https://image.tmdb.org/t/p/w500/k2sQsnlMGV5b1ZiYj0jO1GnTsnd.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/2fOKVDoc2O3eZmBZesWPuE5kgPN.jpg",
-      "releaseInfo": "2025",
-      "imdbRating": "7.9",
-      "genres": [
-        "Dramat",
-        "Tajemnica"
-      ]
-    },
-    {
       "id": "tt28118211",
       "type": "series",
       "name": "Przewodnik po zbrodni według grzecznej dziewczynki",
@@ -136,6 +184,22 @@
       "background": "https://image.tmdb.org/t/p/w1280/8zLyVhEsH6SM9diX7CUUWcaRlk0.jpg",
       "releaseInfo": "2024",
       "imdbRating": "6.8",
+      "genres": [
+        "Dramat",
+        "Kryminał",
+        "Tajemnica"
+      ]
+    },
+    {
+      "id": "tt22091076",
+      "type": "series",
+      "name": "Genialna Morgan",
+      "posterShape": "poster",
+      "description": "[W trakcie · 3 sez.]\n\nMorgan jest samotną matką o wyjątkowym umyśle, której niekonwencjonalny talent do rozwiązywania przestępstw prowadzi do niezwykłej i niepowstrzymanej współpracy z doświadczonym detektywem.",
+      "poster": "https://image.tmdb.org/t/p/w500/tINVHuyjneY58DjgKOpVrx3cQzS.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/yVP12H81dwaay5B7GVqgO893q2c.jpg",
+      "releaseInfo": "2024",
+      "imdbRating": "7.5",
       "genres": [
         "Dramat",
         "Kryminał",
@@ -170,6 +234,21 @@
       "genres": [
         "Kryminał",
         "Tajemnica"
+      ]
+    },
+    {
+      "id": "tt8014982",
+      "type": "series",
+      "name": "Ciało",
+      "posterShape": "poster",
+      "description": "[W trakcie · 1 sez.]\n\nW noc Halloween, gdy rytuał inicjacji zamienia się w piekło, żeński zespół taneczny pogrąża się w katolickim poczuciu winy, grzesznych żądzach i upiornych wizjach.",
+      "poster": "https://image.tmdb.org/t/p/w500/15ogF31AyzzL4KmjJq9ozuB0C8l.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/hYJqUoXRZnodGxgVZTM8uwr5kbC.jpg",
+      "releaseInfo": "2026",
+      "imdbRating": "7.3",
+      "genres": [
+        "Tajemnica",
+        "Dramat"
       ]
     },
     {
@@ -283,6 +362,21 @@
       ]
     },
     {
+      "id": "tt26656917",
+      "type": "series",
+      "name": "Agencja",
+      "posterShape": "poster",
+      "description": "[W trakcie · 2 sez.]\n\nTajny agent CIA Martian otrzymuje rozkaz porzucenia życia pod przykrywką i powrotu na londyński posterunek. Kiedy miłość, którą porzucił, niespodziewanie pojawia się ponownie, ich romans rozpala się na nowo, stawiając jego karierę, prawdziw",
+      "poster": "https://image.tmdb.org/t/p/w500/uYbHqoWt2le4mQ1FVsEWRC8nFnX.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/o9gr7EoGPDU1IIv8Buzm2neklUM.jpg",
+      "releaseInfo": "2024",
+      "imdbRating": "7.6",
+      "genres": [
+        "Dramat",
+        "Tajemnica"
+      ]
+    },
+    {
       "id": "tt8415836",
       "type": "series",
       "name": "Gabinet osobliwości Guillermo del Toro",
@@ -296,21 +390,6 @@
         "Dramat",
         "Tajemnica",
         "Sci-Fi & Fantasy"
-      ]
-    },
-    {
-      "id": "tt26656917",
-      "type": "series",
-      "name": "Agencja",
-      "posterShape": "poster",
-      "description": "[W trakcie · 2 sez.]\n\nTajny agent CIA Martian otrzymuje rozkaz porzucenia życia pod przykrywką i powrotu na londyński posterunek. Kiedy miłość, którą porzucił, niespodziewanie pojawia się ponownie, ich romans rozpala się na nowo, stawiając jego karierę, prawdziw",
-      "poster": "https://image.tmdb.org/t/p/w500/uYbHqoWt2le4mQ1FVsEWRC8nFnX.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/o9gr7EoGPDU1IIv8Buzm2neklUM.jpg",
-      "releaseInfo": "2024",
-      "imdbRating": "7.6",
-      "genres": [
-        "Dramat",
-        "Tajemnica"
       ]
     }
   ]

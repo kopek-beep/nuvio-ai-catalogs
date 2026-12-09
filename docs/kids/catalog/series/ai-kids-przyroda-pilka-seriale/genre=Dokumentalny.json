@@ -1,18 +1,17 @@
 {
   "metas": [
     {
-      "id": "tt9805708",
+      "id": "tt0795176",
       "type": "series",
-      "name": "Siedem Światów Jedna Planeta",
+      "name": "Planeta Ziemia I",
       "posterShape": "poster",
-      "description": "✨ AI Pick: Zachwycający serial przyrodniczy BBC pokazujący dziką przyrodę siedmiu kontynentów.\n\n[Miniserial · 7 odc.] · 📝 PL lektor lub napisy\n\nMiliony lat temu niewyobrażalne siły rozerwały skorupę Ziemi dając początek siedmiu nadzwyczajnym kontynentom. Każdy z nich jest oddzielnym światem, z niepowtarzalnym klimatem, ukształtowaniem terenu oraz wyjątkowymi przedstawicielam",
-      "poster": "https://image.tmdb.org/t/p/w500/kzKNMIlqyznC1jjht8mI2oEtDcp.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/5SeRUwZTHuiOnLfcxXqfew1P0Ug.jpg",
-      "releaseInfo": "2019",
-      "imdbRating": "9.3",
+      "description": "✨ AI Pick: Najsłynniejsza i najbardziej spektakularna seria przyrodnicza BBC.\n\n[Miniserial · 11 odc.] · 📝 PL lektor lub napisy\n\nNiesamowity serial wykorzystujący wyjątkowe, opracowane specjalnie na jego potrzeby, techniki filmowania. „Planeta Ziemia” zabiera nas w miejsca, jakich nigdy dotąd nie odwiedzaliśmy, w świat widoków i dźwięków, jakich prawdopodobnie nigdy",
+      "poster": "https://image.tmdb.org/t/p/w500/9nPF9frkllsotbdx7lQtlk9lylP.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/rsQDFOcMvmX93MNot0bwLaRi9hK.jpg",
+      "releaseInfo": "2006",
+      "imdbRating": "9.4",
       "genres": [
-        "Dokumentalny",
-        "Familijny"
+        "Dokumentalny"
       ]
     },
     {
@@ -20,7 +19,7 @@
       "type": "series",
       "name": "Byli sobie podróżnicy",
       "posterShape": "poster",
-      "description": "✨ AI Pick: Klasyczna, uwielbiana przez pokolenia edukacyjna seria o wielkich podróżnikach.\n\n[Zakończony · 1 sez.] · 🔊 PL dubbing lub lektor\n\nTrudno uwierzyć, ale zaledwie kilka wieków temu nasza Ziemia stanowiła dla swych mieszkańców, nieznaną, niezbadaną i pełną tajemnic przestrzeń... \"Byli sobie podróżnicy\" to pasjonująca opowieść o wielkich odkryciach geograficznych i ludziac",
+      "description": "✨ AI Pick: Edukacyjna i wciągająca animacja o wielkich odkrywcach.\n\n[Zakończony · 1 sez.] · 🔊 PL dubbing lub lektor\n\nTrudno uwierzyć, ale zaledwie kilka wieków temu nasza Ziemia stanowiła dla swych mieszkańców, nieznaną, niezbadaną i pełną tajemnic przestrzeń... \"Byli sobie podróżnicy\" to pasjonująca opowieść o wielkich odkryciach geograficznych i ludziac",
       "poster": "https://image.tmdb.org/t/p/w500/3xqGd64b3fmyxaJ8THPtoOjxyfV.jpg",
       "background": "https://image.tmdb.org/t/p/w1280/u7NsbWhqnGCo1ErIXOzcuXXwfFS.jpg",
       "releaseInfo": "1996",
@@ -32,11 +31,26 @@
       ]
     },
     {
+      "id": "tt9805708",
+      "type": "series",
+      "name": "Siedem Światów Jedna Planeta",
+      "posterShape": "poster",
+      "description": "✨ AI Pick: Niesamowita podróż przez siedem unikalnych kontynentów Ziemi.\n\n[Miniserial · 7 odc.] · 📝 PL lektor lub napisy\n\nMiliony lat temu niewyobrażalne siły rozerwały skorupę Ziemi dając początek siedmiu nadzwyczajnym kontynentom. Każdy z nich jest oddzielnym światem, z niepowtarzalnym klimatem, ukształtowaniem terenu oraz wyjątkowymi przedstawicielam",
+      "poster": "https://image.tmdb.org/t/p/w500/kzKNMIlqyznC1jjht8mI2oEtDcp.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/5SeRUwZTHuiOnLfcxXqfew1P0Ug.jpg",
+      "releaseInfo": "2019",
+      "imdbRating": "9.3",
+      "genres": [
+        "Dokumentalny",
+        "Familijny"
+      ]
+    },
+    {
       "id": "tt10324164",
       "type": "series",
       "name": "Prehistoryczna planeta",
       "posterShape": "poster",
-      "description": "✨ AI Pick: Nowatorski serial dokumentalny o prehistorycznych stworzeniach i dinozaurach.\n\n[W trakcie · 3 sez.] · 📝 PL lektor lub napisy\n\nTen niezwykły serial dokumentalny Jona Favreau i producentów „Zielonej planety” pozwala w nowatorski sposób podziwiać cuda natury. Przenieś się 66 milionów lat wstecz, gdy dostojne dinozaury i inne niesamowite stworzenia chodziły, pływały i",
+      "description": "✨ AI Pick: Nowatorski serial dokumentalny o życiu dawnych dinozaurów.\n\n[W trakcie · 3 sez.] · 📝 PL lektor lub napisy\n\nTen niezwykły serial dokumentalny Jona Favreau i producentów „Zielonej planety” pozwala w nowatorski sposób podziwiać cuda natury. Przenieś się 66 milionów lat wstecz, gdy dostojne dinozaury i inne niesamowite stworzenia chodziły, pływały i",
       "poster": "https://image.tmdb.org/t/p/w500/frFwoMpUp0Y5Wmg3QQ2Kk45SRVI.jpg",
       "background": "https://image.tmdb.org/t/p/w1280/6EmuYBkQnCcf5dB9iuz0SmjEt5s.jpg",
       "releaseInfo": "2022",
@@ -46,57 +60,15 @@
       ]
     },
     {
-      "id": "tt0795176",
+      "id": "tt33679603",
       "type": "series",
-      "name": "Planeta Ziemia I",
+      "name": "Solar System",
       "posterShape": "poster",
-      "description": "✨ AI Pick: Legendarna, najpiękniejsza seria dokumentalna o cudach natury na Ziemi.\n\n[Miniserial · 11 odc.] · 📝 PL lektor lub napisy\n\nNiesamowity serial wykorzystujący wyjątkowe, opracowane specjalnie na jego potrzeby, techniki filmowania. „Planeta Ziemia” zabiera nas w miejsca, jakich nigdy dotąd nie odwiedzaliśmy, w świat widoków i dźwięków, jakich prawdopodobnie nigdy",
-      "poster": "https://image.tmdb.org/t/p/w500/9nPF9frkllsotbdx7lQtlk9lylP.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/rsQDFOcMvmX93MNot0bwLaRi9hK.jpg",
-      "releaseInfo": "2006",
-      "imdbRating": "9.4",
-      "genres": [
-        "Dokumentalny"
-      ]
-    },
-    {
-      "id": "tt1408430",
-      "type": "series",
-      "name": "30 for 30",
-      "posterShape": "poster",
-      "description": "✨ AI Pick: Wysokiej jakości dokumenty sportowe o wielkich emocjach i historii.\n\n[W trakcie · 4 sez.]\n\n30 for 30 is the title for a series of documentary films airing on ESPN, its sister networks, and online highlighting interesting people and events in sports history. This currently includes four \"volumes\" of 30 episodes each, a 13-episode",
-      "poster": "https://image.tmdb.org/t/p/w500/g1CdZEUcnVYypLOp8cfb7W9mSp2.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/4ukEniH29brbhbrpVGG88VvxfmU.jpg",
-      "releaseInfo": "2009",
-      "imdbRating": "8.8",
-      "genres": [
-        "Dokumentalny"
-      ]
-    },
-    {
-      "id": "tt0364174",
-      "type": "series",
-      "name": "The Life of Mammals",
-      "posterShape": "poster",
-      "description": "✨ AI Pick: Fascynujący dokument Davida Attenborough o ewolucji i życiu ssaków.\n\n[Miniserial · 10 odc.]\n\nDavid Attenborough presents a nature documentary series looking at why mammals are the most successful creatures on the planet.",
-      "poster": "https://image.tmdb.org/t/p/w500/qIz2dFosGYx1e8xZUGVMkDjbK4Q.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/7FmQGtxLIWCrmLyZ4kYYycKscVx.jpg",
-      "releaseInfo": "2002",
-      "imdbRating": "9.1",
-      "genres": [
-        "Dokumentalny"
-      ]
-    },
-    {
-      "id": "tt26351130",
-      "type": "series",
-      "name": "Sekretne życie ośmiornic",
-      "posterShape": "poster",
-      "description": "✨ AI Pick: Niezwykłe spojrzenie na inteligentne i tajemnicze stworzenia morskie.\n\n[Miniserial · 3 odc.] · 📝 PL lektor lub napisy\n\nOśmiornice są jak kosmici na Ziemi: trzy serca, błękitna krew, umiejętność przeciskania się przez przestrzeń wielkości ich gałek ocznych. Ich sekrety okazują się bardziej niezwykłe, niż kiedykolwiek sobie wyobrażaliśmy.",
-      "poster": "https://image.tmdb.org/t/p/w500/1l0w0FunCuLDj7WNFWdfwScnZ2o.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/bU0QtRVelXGwAPiVdQDP9VClLxw.jpg",
+      "description": "✨ AI Pick: Kosmiczna wyprawa z profesorem Brianem Coksem przez Układ Słoneczny.\n\n[Miniserial · 5 odc.]\n\nVoyage across the solar system with Professor Brian Cox and explore the new discoveries, natural wonders and strange mysteries on the diverse worlds that orbit the sun.",
+      "poster": "https://image.tmdb.org/t/p/w500/5ufpE2uTV0GKRKlgY70n67G3z3K.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/8QUYNGTVjeasE6FfwLfvn8HyLw0.jpg",
       "releaseInfo": "2024",
-      "imdbRating": "8.2",
+      "imdbRating": "8.8",
       "genres": [
         "Dokumentalny"
       ]
@@ -106,7 +78,7 @@
       "type": "series",
       "name": "Błękitna planeta",
       "posterShape": "poster",
-      "description": "✨ AI Pick: Niezapomniana podróż w głąb tajemniczych oceanów i mórz.\n\n[Miniserial · 8 odc.] · 📝 PL lektor lub napisy\n\nBłękitna planeta jest pierwszą serią we wszechstronny sposób przedstawiającą historię naturalną oceanów.\n\nNadzwyczajne zdjęcia odsłaniają najgłębiej skrywane, te najbardziej przerażające i te najcudowniejsze sekrety mórz i oceanów. Wkroczci",
+      "description": "✨ AI Pick: Fascynujące odkrywanie tajemnic oceanów i podwodnego świata.\n\n[Miniserial · 8 odc.] · 📝 PL lektor lub napisy\n\nBłękitna planeta jest pierwszą serią we wszechstronny sposób przedstawiającą historię naturalną oceanów.\n\nNadzwyczajne zdjęcia odsłaniają najgłębiej skrywane, te najbardziej przerażające i te najcudowniejsze sekrety mórz i oceanów. Wkroczci",
       "poster": "https://image.tmdb.org/t/p/w500/jiedd3kJ2Xr4y05CdFCbu0vQPiD.jpg",
       "background": "https://image.tmdb.org/t/p/w1280/nDim8mbOWaddIDjmcnBKhevKiyF.jpg",
       "releaseInfo": "2001",
@@ -116,11 +88,70 @@
       ]
     },
     {
+      "id": "tt9203042",
+      "type": "series",
+      "name": "Dzieciaki móżdżaki",
+      "posterShape": "poster",
+      "description": "✨ AI Pick: Ciekawe wyjaśnienie ludzkiego ciała, emocji i nauki w prosty sposób.\n\n[W trakcie · 1 sez.] · 🔊 PL dubbing lub lektor\n\nZarazki, emocje, media społecznościowe — a wszystko to wyjaśnione w przyjazny sposób, dzięki któremu lepiej zrozumiesz swoje codzienne życie.",
+      "poster": "https://image.tmdb.org/t/p/w500/dUohAmBL8vT4M7jVKHvoG0lgpBN.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/mHpgWzQEp8jTdDJLRffr0GqyOaK.jpg",
+      "releaseInfo": "2018",
+      "imdbRating": "8.1",
+      "genres": [
+        "Dokumentalny",
+        "Kids"
+      ]
+    },
+    {
+      "id": "tt11497922",
+      "type": "series",
+      "name": "Ziemia nocą",
+      "posterShape": "poster",
+      "description": "✨ AI Pick: Unikalne spojrzenie na nocne życie dzikich zwierząt dzięki nowej technologii.\n\n[Miniserial · 6 odc.] · 📝 PL lektor lub napisy\n\nDzięki zastosowaniu nowej technologii twórcy tego serialu przyrodniczego unoszą zasłonę nocy, odsłaniając ukryte życie natury — od polujących lwów po latające nietoperze.",
+      "poster": "https://image.tmdb.org/t/p/w500/dKrX0hF1CqLWlCXnksd7jvrb7tw.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/bIerlT4nsDmjzOAe8k1zfIIWouW.jpg",
+      "releaseInfo": "2020",
+      "imdbRating": "8.1",
+      "genres": [
+        "Dokumentalny"
+      ]
+    },
+    {
+      "id": "tt1356885",
+      "type": "series",
+      "name": "Była sobie Ziemia",
+      "posterShape": "poster",
+      "description": "✨ AI Pick: Mądry i pouczający serial o ekologii oraz przyszłości Ziemi.\n\n[Zakończony · 1 sez.] · 🔊 PL dubbing lub lektor\n\nZiemia ma swoja wytrzymałość, którą ludzie eksploatują bez umiaru. A przecież od tego, co robimy dziś, zależy to, jak będzie wyglądało życie przyszłych pokoleń. Jak na naszą planetę i nasze zdrowie wpływa zanieczyszczenie środowiska? Co moż",
+      "poster": "https://image.tmdb.org/t/p/w500/k45hXwxQIljdJYLe1pU6MRuCRwM.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/oqZYM4ful7fJ5XMm597eEyiiVjZ.jpg",
+      "releaseInfo": "2008",
+      "imdbRating": "6.9",
+      "genres": [
+        "Animacja",
+        "Dokumentalny",
+        "Familijny"
+      ]
+    },
+    {
+      "id": "tt26351130",
+      "type": "series",
+      "name": "Sekretne życie ośmiornic",
+      "posterShape": "poster",
+      "description": "✨ AI Pick: Tajemnicze i niezwykłe życie inteligentnych ośmiornic.\n\n[Miniserial · 3 odc.] · 📝 PL lektor lub napisy\n\nOśmiornice są jak kosmici na Ziemi: trzy serca, błękitna krew, umiejętność przeciskania się przez przestrzeń wielkości ich gałek ocznych. Ich sekrety okazują się bardziej niezwykłe, niż kiedykolwiek sobie wyobrażaliśmy.",
+      "poster": "https://image.tmdb.org/t/p/w500/1l0w0FunCuLDj7WNFWdfwScnZ2o.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/bU0QtRVelXGwAPiVdQDP9VClLxw.jpg",
+      "releaseInfo": "2024",
+      "imdbRating": "8.2",
+      "genres": [
+        "Dokumentalny"
+      ]
+    },
+    {
       "id": "tt23181388",
       "type": "series",
       "name": "Życie na planecie Ziemia",
       "posterShape": "poster",
-      "description": "✨ AI Pick: Nowoczesny serial przyrodniczy o wielkiej walce o przetrwanie na Ziemi.\n\n[Miniserial · 8 odc.] · 📝 PL lektor lub napisy\n\nPrzełomowy przyrodniczy serial dokumentalny prezentujący trwającą na Ziemi od miliardów lat walkę o miejsce do życia, adaptację do otoczenia i przetrwanie.",
+      "description": "✨ AI Pick: Przełomowa seria o odwiecznej walce o przetrwanie na naszej planecie.\n\n[Miniserial · 8 odc.] · 📝 PL lektor lub napisy\n\nPrzełomowy przyrodniczy serial dokumentalny prezentujący trwającą na Ziemi od miliardów lat walkę o miejsce do życia, adaptację do otoczenia i przetrwanie.",
       "poster": "https://image.tmdb.org/t/p/w500/xli64UUAmxX1ZAQGvBjEDrcBc3k.jpg",
       "background": "https://image.tmdb.org/t/p/w1280/gJZ20Zn9UmZA4NZHd9JQMJ6spPP.jpg",
       "releaseInfo": "2023",
@@ -134,7 +165,7 @@
       "type": "series",
       "name": "Królestwo zwierząt",
       "posterShape": "poster",
-      "description": "✨ AI Pick: Trzymający w napięciu dokument o życiu i walce drapieżników w Zambii.\n\n[Miniserial · 6 odc.] · 📝 PL lektor lub napisy\n\nW sercu Zambii lamparty, hieny, likaony oraz lwy walczą o terytorium i pożywienie. Dokument przedstawia losy ich rodzin na przestrzeni pięciu lat.",
+      "description": "✨ AI Pick: Pasjonujący dokument o walce drapieżników o terytorium w Afryce.\n\n[Miniserial · 6 odc.] · 📝 PL lektor lub napisy\n\nW sercu Zambii lamparty, hieny, likaony oraz lwy walczą o terytorium i pożywienie. Dokument przedstawia losy ich rodzin na przestrzeni pięciu lat.",
       "poster": "https://image.tmdb.org/t/p/w500/oxN05le220A7gdLhlom0PW4ZEll.jpg",
       "background": "https://image.tmdb.org/t/p/w1280/8yzl3OCiASqbvimgpdepao43IqX.jpg",
       "releaseInfo": "2025",
@@ -144,31 +175,15 @@
       ]
     },
     {
-      "id": "tt1356885",
+      "id": "tt0364174",
       "type": "series",
-      "name": "Była sobie Ziemia",
+      "name": "The Life of Mammals",
       "posterShape": "poster",
-      "description": "✨ AI Pick: Mądra i pouczająca seria edukacyjna o stanie naszej planety.\n\n[Zakończony · 1 sez.] · 🔊 PL dubbing lub lektor\n\nZiemia ma swoja wytrzymałość, którą ludzie eksploatują bez umiaru. A przecież od tego, co robimy dziś, zależy to, jak będzie wyglądało życie przyszłych pokoleń. Jak na naszą planetę i nasze zdrowie wpływa zanieczyszczenie środowiska? Co moż",
-      "poster": "https://image.tmdb.org/t/p/w500/k45hXwxQIljdJYLe1pU6MRuCRwM.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/oqZYM4ful7fJ5XMm597eEyiiVjZ.jpg",
-      "releaseInfo": "2008",
-      "imdbRating": "6.9",
-      "genres": [
-        "Animacja",
-        "Dokumentalny",
-        "Familijny"
-      ]
-    },
-    {
-      "id": "tt0175394",
-      "type": "series",
-      "name": "The Life of Birds",
-      "posterShape": "poster",
-      "description": "[Miniserial · 10 odc.]\n\nIn the documentary series produced by the BBC, The Life of Birds, Sir David Attenborough unveils a new investigation into the behaviour of birds, perfectly adapted animals that conquer the air. This ten-part series reveals the secret of the",
-      "poster": "https://image.tmdb.org/t/p/w500/vZ8jprJrmd9c4RZl1AjHzGraZaB.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/tojqnnZHVW5uMT4cZzjINUMysEL.jpg",
-      "releaseInfo": "1998",
-      "imdbRating": "8.9",
+      "description": "[Miniserial · 10 odc.]\n\nDavid Attenborough presents a nature documentary series looking at why mammals are the most successful creatures on the planet.",
+      "poster": "https://image.tmdb.org/t/p/w500/qIz2dFosGYx1e8xZUGVMkDjbK4Q.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/7FmQGtxLIWCrmLyZ4kYYycKscVx.jpg",
+      "releaseInfo": "2002",
+      "imdbRating": "9.1",
       "genres": [
         "Dokumentalny"
       ]
@@ -188,34 +203,6 @@
       ]
     },
     {
-      "id": "tt0884762",
-      "type": "series",
-      "name": "Wild China",
-      "posterShape": "poster",
-      "description": "[Miniserial · 6 odc.]\n\nThe dazzling array of mysterious and wonderful creatures that live in China's most beautiful landscapes.",
-      "poster": "https://image.tmdb.org/t/p/w500/3YP8fFb0GI4j1QxuYHxLpyGmQUY.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/zLDuCtG8ADavnWUVs5fjCzWaIIR.jpg",
-      "releaseInfo": "2008",
-      "imdbRating": "8.4",
-      "genres": [
-        "Dokumentalny"
-      ]
-    },
-    {
-      "id": "tt0081846",
-      "type": "series",
-      "name": "Cosmos: A Personal Voyage",
-      "posterShape": "poster",
-      "description": "[Zakończony · 1 sez.]\n\nCarl Sagan covers a wide range of scientific subjects, including the origin of life and a perspective of our place in the universe.",
-      "poster": "https://image.tmdb.org/t/p/w500/nOGArjE0WMkzY2GW1taJm8l9gxD.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/hjJ5XDKP7XY2ADUuMdHM5NsC32s.jpg",
-      "releaseInfo": "1980",
-      "imdbRating": "9.3",
-      "genres": [
-        "Dokumentalny"
-      ]
-    },
-    {
       "id": "tt10196390",
       "type": "series",
       "name": "Świat według Jeffa Goldbluma",
@@ -230,15 +217,43 @@
       ]
     },
     {
-      "id": "tt11497922",
+      "id": "tt0884762",
       "type": "series",
-      "name": "Ziemia nocą",
+      "name": "Wild China",
       "posterShape": "poster",
-      "description": "[Miniserial · 6 odc.] · 📝 PL lektor lub napisy\n\nDzięki zastosowaniu nowej technologii twórcy tego serialu przyrodniczego unoszą zasłonę nocy, odsłaniając ukryte życie natury — od polujących lwów po latające nietoperze.",
-      "poster": "https://image.tmdb.org/t/p/w500/dKrX0hF1CqLWlCXnksd7jvrb7tw.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/bIerlT4nsDmjzOAe8k1zfIIWouW.jpg",
-      "releaseInfo": "2020",
-      "imdbRating": "8.1",
+      "description": "[Miniserial · 6 odc.]\n\nThe dazzling array of mysterious and wonderful creatures that live in China's most beautiful landscapes.",
+      "poster": "https://image.tmdb.org/t/p/w500/3YP8fFb0GI4j1QxuYHxLpyGmQUY.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/zLDuCtG8ADavnWUVs5fjCzWaIIR.jpg",
+      "releaseInfo": "2008",
+      "imdbRating": "8.4",
+      "genres": [
+        "Dokumentalny"
+      ]
+    },
+    {
+      "id": "tt22180926",
+      "type": "series",
+      "name": "Wilki z wyspy Vancouver",
+      "posterShape": "poster",
+      "description": "[Miniserial · 3 odc.] · 📝 PL lektor lub napisy\n\nWybierz się na dziką i cudowną wyspę Vancouver, gdzie ocean daje życie przeróżnym stworzeniom — od łowiących ryby bielików po pływające w lodowatej wodzie wilki.",
+      "poster": "https://image.tmdb.org/t/p/w500/czorJe5tld7NUBwZubwxDZksxrL.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/vXfTNHU5oBYjatT5oP7v5nV9M2Y.jpg",
+      "releaseInfo": "2022",
+      "imdbRating": "7.8",
+      "genres": [
+        "Dokumentalny"
+      ]
+    },
+    {
+      "id": "tt0081846",
+      "type": "series",
+      "name": "Cosmos: A Personal Voyage",
+      "posterShape": "poster",
+      "description": "[Zakończony · 1 sez.]\n\nCarl Sagan covers a wide range of scientific subjects, including the origin of life and a perspective of our place in the universe.",
+      "poster": "https://image.tmdb.org/t/p/w500/nOGArjE0WMkzY2GW1taJm8l9gxD.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/hjJ5XDKP7XY2ADUuMdHM5NsC32s.jpg",
+      "releaseInfo": "1980",
+      "imdbRating": "9.3",
       "genres": [
         "Dokumentalny"
       ]
@@ -272,18 +287,17 @@
       ]
     },
     {
-      "id": "tt9203042",
+      "id": "tt34555672",
       "type": "series",
-      "name": "Dzieciaki móżdżaki",
+      "name": "Sekretne życie zwierząt",
       "posterShape": "poster",
-      "description": "[W trakcie · 1 sez.] · 🔊 PL dubbing lub lektor\n\nZarazki, emocje, media społecznościowe — a wszystko to wyjaśnione w przyjazny sposób, dzięki któremu lepiej zrozumiesz swoje codzienne życie.",
-      "poster": "https://image.tmdb.org/t/p/w500/dUohAmBL8vT4M7jVKHvoG0lgpBN.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/mHpgWzQEp8jTdDJLRffr0GqyOaK.jpg",
-      "releaseInfo": "2018",
-      "imdbRating": "8.1",
+      "description": "[Miniserial · 10 odc.] · 📝 PL lektor lub napisy\n\nOdkryj sprytne i kreatywne sposoby, dzięki którym zwierzęta radzą sobie z najbardziej niezwykłymi wyzwaniami w życiu, od opuszczenia domu po znalezienie partnera.",
+      "poster": "https://image.tmdb.org/t/p/w500/vdM7eNV1qPbjapI7tf21TC6d7X.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/8uSALUeWbRN2CjZXNhW65RQf2nG.jpg",
+      "releaseInfo": "2024",
+      "imdbRating": "8.4",
       "genres": [
-        "Dokumentalny",
-        "Kids"
+        "Dokumentalny"
       ]
     },
     {
@@ -301,29 +315,15 @@
       ]
     },
     {
-      "id": "tt34555672",
+      "id": "tt45584297",
       "type": "series",
-      "name": "Sekretne życie zwierząt",
+      "name": "Afryka: dom dzikiej przyrody",
       "posterShape": "poster",
-      "description": "[Miniserial · 10 odc.] · 📝 PL lektor lub napisy\n\nOdkryj sprytne i kreatywne sposoby, dzięki którym zwierzęta radzą sobie z najbardziej niezwykłymi wyzwaniami w życiu, od opuszczenia domu po znalezienie partnera.",
-      "poster": "https://image.tmdb.org/t/p/w500/vdM7eNV1qPbjapI7tf21TC6d7X.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/8uSALUeWbRN2CjZXNhW65RQf2nG.jpg",
-      "releaseInfo": "2024",
-      "imdbRating": "8.4",
-      "genres": [
-        "Dokumentalny"
-      ]
-    },
-    {
-      "id": "tt33679603",
-      "type": "series",
-      "name": "Solar System",
-      "posterShape": "poster",
-      "description": "[Miniserial · 5 odc.]\n\nVoyage across the solar system with Professor Brian Cox and explore the new discoveries, natural wonders and strange mysteries on the diverse worlds that orbit the sun.",
-      "poster": "https://image.tmdb.org/t/p/w500/5ufpE2uTV0GKRKlgY70n67G3z3K.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/8QUYNGTVjeasE6FfwLfvn8HyLw0.jpg",
-      "releaseInfo": "2024",
-      "imdbRating": "8.8",
+      "description": "[Miniserial · 7 odc.] · 📝 PL lektor lub napisy\n\nAfryka to jedyny taki kontynent. To tu leży największa gorąca pustynia świata, najgłębsza rzeka i bezkresne sawanny. Wyrusz w podróż do najdalszych zakątków tego wspaniałego lądu, by zobaczyć nieodkryte światy, poznać stworzenia nieznane na",
+      "poster": "https://image.tmdb.org/t/p/w500/qSAXay3lNgGmzW7C1l7TFZxNKL1.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/17ZgS7G4tVvJsuMfMxkFMHumXog.jpg",
+      "releaseInfo": "2026",
+      "imdbRating": "8.2",
       "genres": [
         "Dokumentalny"
       ]
@@ -357,15 +357,15 @@
       ]
     },
     {
-      "id": "tt45584297",
+      "id": "tt1408430",
       "type": "series",
-      "name": "Afryka: dom dzikiej przyrody",
+      "name": "30 for 30",
       "posterShape": "poster",
-      "description": "[Miniserial · 7 odc.] · 📝 PL lektor lub napisy\n\nAfryka to jedyny taki kontynent. To tu leży największa gorąca pustynia świata, najgłębsza rzeka i bezkresne sawanny. Wyrusz w podróż do najdalszych zakątków tego wspaniałego lądu, by zobaczyć nieodkryte światy, poznać stworzenia nieznane na",
-      "poster": "https://image.tmdb.org/t/p/w500/qSAXay3lNgGmzW7C1l7TFZxNKL1.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/17ZgS7G4tVvJsuMfMxkFMHumXog.jpg",
-      "releaseInfo": "2026",
-      "imdbRating": "8.2",
+      "description": "[W trakcie · 4 sez.]\n\n30 for 30 is the title for a series of documentary films airing on ESPN, its sister networks, and online highlighting interesting people and events in sports history. This currently includes four \"volumes\" of 30 episodes each, a 13-episode",
+      "poster": "https://image.tmdb.org/t/p/w500/g1CdZEUcnVYypLOp8cfb7W9mSp2.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/4ukEniH29brbhbrpVGG88VvxfmU.jpg",
+      "releaseInfo": "2009",
+      "imdbRating": "8.8",
       "genres": [
         "Dokumentalny"
       ]
@@ -385,6 +385,20 @@
       ]
     },
     {
+      "id": "tt4706496",
+      "type": "series",
+      "name": "Shark",
+      "posterShape": "poster",
+      "description": "[Miniserial · 3 odc.]\n\nA major wildlife series on the sharks of the world with over thirty species filmed, showing how they hunt, intricate social lives, courtship, growing up and the threats they face.",
+      "poster": "https://image.tmdb.org/t/p/w500/gsP6XfyRu0b3RqxN3rt09Yc9S74.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/ifQyrspUy0PYvZujGcHNfdvo7It.jpg",
+      "releaseInfo": "2015",
+      "imdbRating": "8.3",
+      "genres": [
+        "Dokumentalny"
+      ]
+    },
+    {
       "id": "tt1181716",
       "type": "series",
       "name": "Życie gadów i płazów",
@@ -399,17 +413,18 @@
       ]
     },
     {
-      "id": "tt4706496",
+      "id": "tt1597624",
       "type": "series",
-      "name": "Shark",
+      "name": "The Great Rift: Africa's Wild Heart",
       "posterShape": "poster",
-      "description": "[Miniserial · 3 odc.]\n\nA major wildlife series on the sharks of the world with over thirty species filmed, showing how they hunt, intricate social lives, courtship, growing up and the threats they face.",
-      "poster": "https://image.tmdb.org/t/p/w500/gsP6XfyRu0b3RqxN3rt09Yc9S74.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/ifQyrspUy0PYvZujGcHNfdvo7It.jpg",
-      "releaseInfo": "2015",
-      "imdbRating": "8.3",
+      "description": "[Miniserial · 3 odc.]\n\nA BBC/Animal Planet co-production, the three-part series focuses on the landscape and wildlife of the Great Rift Valley in East Africa.",
+      "poster": "https://image.tmdb.org/t/p/w500/5MWrXpTMnF008urYZ22PwOExrkU.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/rmD0TfdMkbg1yTKhT25qBx4JEhh.jpg",
+      "releaseInfo": "2010",
+      "imdbRating": "8.0",
       "genres": [
-        "Dokumentalny"
+        "Dokumentalny",
+        "Familijny"
       ]
     },
     {
@@ -441,18 +456,17 @@
       ]
     },
     {
-      "id": "tt1597624",
+      "id": "tt3040442",
       "type": "series",
-      "name": "The Great Rift: Africa's Wild Heart",
+      "name": "Attenborough: 60 Years in the Wild",
       "posterShape": "poster",
-      "description": "[Miniserial · 3 odc.]\n\nA BBC/Animal Planet co-production, the three-part series focuses on the landscape and wildlife of the Great Rift Valley in East Africa.",
-      "poster": "https://image.tmdb.org/t/p/w500/5MWrXpTMnF008urYZ22PwOExrkU.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/rmD0TfdMkbg1yTKhT25qBx4JEhh.jpg",
-      "releaseInfo": "2010",
-      "imdbRating": "8.0",
+      "description": "[Miniserial · 3 odc.]\n\nSir David Attenborough looks back at the unparalleled changes in natural history that he has witnessed during his 60-year career.",
+      "poster": "https://image.tmdb.org/t/p/w500/cptFb42RkP8uVxQB75dFoI9q2YP.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/22l43UfopsxtSaKMIWeeSIjjpaZ.jpg",
+      "releaseInfo": "2012",
+      "imdbRating": "8.4",
       "genres": [
-        "Dokumentalny",
-        "Familijny"
+        "Dokumentalny"
       ]
     },
     {
@@ -470,34 +484,6 @@
       ]
     },
     {
-      "id": "tt3040442",
-      "type": "series",
-      "name": "Attenborough: 60 Years in the Wild",
-      "posterShape": "poster",
-      "description": "[Miniserial · 3 odc.]\n\nSir David Attenborough looks back at the unparalleled changes in natural history that he has witnessed during his 60-year career.",
-      "poster": "https://image.tmdb.org/t/p/w500/cptFb42RkP8uVxQB75dFoI9q2YP.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/22l43UfopsxtSaKMIWeeSIjjpaZ.jpg",
-      "releaseInfo": "2012",
-      "imdbRating": "8.4",
-      "genres": [
-        "Dokumentalny"
-      ]
-    },
-    {
-      "id": "tt30253892",
-      "type": "series",
-      "name": "Lost Cities Revealed with Albert Lin",
-      "posterShape": "poster",
-      "description": "[Miniserial · 6 odc.] · 📝 PL lektor lub napisy · 📺 Disney Plus, CDA Premium, Polsat Box Go\n\nAlbert Lin adventures to the ends of the earth, using advanced technology to strip back the layers of time and reveal ancient lost cities.",
-      "poster": "https://image.tmdb.org/t/p/w500/4gDtoZaN64g8LmmjjSyMl649nAb.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/lpHAoVLv9FoqtDLAx8n52vLnVvI.jpg",
-      "releaseInfo": "2023",
-      "imdbRating": "7.5",
-      "genres": [
-        "Dokumentalny"
-      ]
-    },
-    {
       "id": "tt37812678",
       "type": "series",
       "name": "Świat zwierząt: Rodzicielstwo",
@@ -506,6 +492,20 @@
       "poster": "https://image.tmdb.org/t/p/w500/53mAo5gNh9NWSJhjAtuo0S4xZla.jpg",
       "background": "https://image.tmdb.org/t/p/w1280/jSR36f1YBdXuOYr81RNRZB7ygC1.jpg",
       "releaseInfo": "2025",
+      "imdbRating": "8.3",
+      "genres": [
+        "Dokumentalny"
+      ]
+    },
+    {
+      "id": "tt1588224",
+      "type": "series",
+      "name": "How Earth Made Us",
+      "posterShape": "poster",
+      "description": "[Miniserial · 5 odc.]\n\nIn each episode, geologist Iain Stewart describes how a certain geological force played a determinant part in human history. Culture may render people less dependent on nature, it still interacts with it, and actually increases the importan",
+      "poster": "https://image.tmdb.org/t/p/w500/3E854ZSZ857254jPVlpj4MwR7gx.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/uelmSANNQGucABDWHu0N1fMh4fY.jpg",
+      "releaseInfo": "2010",
       "imdbRating": "8.3",
       "genres": [
         "Dokumentalny"
@@ -568,34 +568,6 @@
       ]
     },
     {
-      "id": "tt22180926",
-      "type": "series",
-      "name": "Wilki z wyspy Vancouver",
-      "posterShape": "poster",
-      "description": "[Miniserial · 3 odc.] · 📝 PL lektor lub napisy\n\nWybierz się na dziką i cudowną wyspę Vancouver, gdzie ocean daje życie przeróżnym stworzeniom — od łowiących ryby bielików po pływające w lodowatej wodzie wilki.",
-      "poster": "https://image.tmdb.org/t/p/w500/czorJe5tld7NUBwZubwxDZksxrL.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/vXfTNHU5oBYjatT5oP7v5nV9M2Y.jpg",
-      "releaseInfo": "2022",
-      "imdbRating": "7.8",
-      "genres": [
-        "Dokumentalny"
-      ]
-    },
-    {
-      "id": "tt11390448",
-      "type": "series",
-      "name": "Até o Fim - Flamengo Campeão da Libertadores 2019",
-      "posterShape": "poster",
-      "description": "[Miniserial · 5 odc.]",
-      "poster": "https://image.tmdb.org/t/p/w500/9JWbKp5WxTWZvIvBaz6tS5PNOVH.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/8m96onTWurgwBg1zyTPgqQsNtY8.jpg",
-      "releaseInfo": "2019",
-      "imdbRating": "8.3",
-      "genres": [
-        "Dokumentalny"
-      ]
-    },
-    {
       "id": "tt15258106",
       "type": "series",
       "name": "Arctic Ascent with Alex Honnold",
@@ -619,20 +591,6 @@
       "background": "https://image.tmdb.org/t/p/w1280/kkJQm9Aq7ZwYbK5ZwNzsBgqRpt5.jpg",
       "releaseInfo": "2022",
       "imdbRating": "7.9",
-      "genres": [
-        "Dokumentalny"
-      ]
-    },
-    {
-      "id": "tt1588224",
-      "type": "series",
-      "name": "How Earth Made Us",
-      "posterShape": "poster",
-      "description": "[Miniserial · 5 odc.]\n\nIn each episode, geologist Iain Stewart describes how a certain geological force played a determinant part in human history. Culture may render people less dependent on nature, it still interacts with it, and actually increases the importan",
-      "poster": "https://image.tmdb.org/t/p/w500/3E854ZSZ857254jPVlpj4MwR7gx.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/uelmSANNQGucABDWHu0N1fMh4fY.jpg",
-      "releaseInfo": "2010",
-      "imdbRating": "8.3",
       "genres": [
         "Dokumentalny"
       ]
@@ -693,20 +651,6 @@
       ]
     },
     {
-      "id": "tt28485477",
-      "type": "series",
-      "name": "Earth",
-      "posterShape": "poster",
-      "description": "[Miniserial · 5 odc.]\n\nThere's nothing else like it. Chris Packham reveals the epic, four-billion-year story of our home - from its dramatic creation to the arrival of human life... and whatever's next.",
-      "poster": "https://image.tmdb.org/t/p/w500/3GSn1jeR1qhDDjs14l5ub4Y4TDQ.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/bcSNfMPRmY2ILapWy3tI1YGxImg.jpg",
-      "releaseInfo": "2023",
-      "imdbRating": "8.5",
-      "genres": [
-        "Dokumentalny"
-      ]
-    },
-    {
       "id": "tt2113487",
       "type": "series",
       "name": "Test Your Brain",
@@ -716,6 +660,20 @@
       "background": "https://image.tmdb.org/t/p/w1280/gNF0tyXkaDwOGZxgXokvqJunXGA.jpg",
       "releaseInfo": "2011",
       "imdbRating": "8.0",
+      "genres": [
+        "Dokumentalny"
+      ]
+    },
+    {
+      "id": "tt28485477",
+      "type": "series",
+      "name": "Earth",
+      "posterShape": "poster",
+      "description": "[Miniserial · 5 odc.]\n\nThere's nothing else like it. Chris Packham reveals the epic, four-billion-year story of our home - from its dramatic creation to the arrival of human life... and whatever's next.",
+      "poster": "https://image.tmdb.org/t/p/w500/3GSn1jeR1qhDDjs14l5ub4Y4TDQ.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/bcSNfMPRmY2ILapWy3tI1YGxImg.jpg",
+      "releaseInfo": "2023",
+      "imdbRating": "8.5",
       "genres": [
         "Dokumentalny"
       ]
@@ -744,6 +702,20 @@
       "background": "https://image.tmdb.org/t/p/w1280/idPBB32UMdxyIMqXdMyaFVKATI6.jpg",
       "releaseInfo": "2002",
       "imdbRating": "8.0",
+      "genres": [
+        "Dokumentalny"
+      ]
+    },
+    {
+      "id": "tt30253892",
+      "type": "series",
+      "name": "Lost Cities Revealed with Albert Lin",
+      "posterShape": "poster",
+      "description": "[Miniserial · 6 odc.] · 📝 PL lektor lub napisy · 📺 Disney Plus, CDA Premium, Polsat Box Go\n\nAlbert Lin adventures to the ends of the earth, using advanced technology to strip back the layers of time and reveal ancient lost cities.",
+      "poster": "https://image.tmdb.org/t/p/w500/4gDtoZaN64g8LmmjjSyMl649nAb.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/lpHAoVLv9FoqtDLAx8n52vLnVvI.jpg",
+      "releaseInfo": "2023",
+      "imdbRating": "7.5",
       "genres": [
         "Dokumentalny"
       ]
@@ -873,20 +845,6 @@
       ]
     },
     {
-      "id": "tt35696553",
-      "type": "series",
-      "name": "Real Madrid: Cómo no te voy a querer",
-      "posterShape": "poster",
-      "description": "[Miniserial · 6 odc.] · 📝 PL lektor lub napisy · 📺 Amazon Prime Video\n\nAt Real Madrid, the demand to win every title each year consistently tests the club's executives, coaching staff, and players. As the 2023-24 season approaches, the club is reinforcing its squad to meet this immense challenge. The goal is t",
-      "poster": "https://image.tmdb.org/t/p/w500/vkoeGB6qZM7WgdUWZNkWkTfh6wK.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/yy20ZsAytHpsWclBxAc8SgoM0pM.jpg",
-      "releaseInfo": "2025",
-      "imdbRating": "7.8",
-      "genres": [
-        "Dokumentalny"
-      ]
-    },
-    {
       "id": "tt2262912",
       "type": "series",
       "name": "Secrets of Our Living Planet",
@@ -896,6 +854,20 @@
       "background": "https://image.tmdb.org/t/p/w1280/zJe59CPhhlFWMR5DZAoiVgkfL54.jpg",
       "releaseInfo": "2012",
       "imdbRating": "8.4",
+      "genres": [
+        "Dokumentalny"
+      ]
+    },
+    {
+      "id": "tt35696553",
+      "type": "series",
+      "name": "Real Madrid: Cómo no te voy a querer",
+      "posterShape": "poster",
+      "description": "[Miniserial · 6 odc.] · 📝 PL lektor lub napisy · 📺 Amazon Prime Video\n\nAt Real Madrid, the demand to win every title each year consistently tests the club's executives, coaching staff, and players. As the 2023-24 season approaches, the club is reinforcing its squad to meet this immense challenge. The goal is t",
+      "poster": "https://image.tmdb.org/t/p/w500/vkoeGB6qZM7WgdUWZNkWkTfh6wK.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/yy20ZsAytHpsWclBxAc8SgoM0pM.jpg",
+      "releaseInfo": "2025",
+      "imdbRating": "7.8",
       "genres": [
         "Dokumentalny"
       ]
@@ -965,6 +937,20 @@
       "background": "https://image.tmdb.org/t/p/w1280/27nsJitbdNe4TdlkKkxhwGMJe93.jpg",
       "releaseInfo": "2022",
       "imdbRating": "8.2",
+      "genres": [
+        "Dokumentalny"
+      ]
+    },
+    {
+      "id": "tt11390448",
+      "type": "series",
+      "name": "Até o Fim - Flamengo Campeão da Libertadores 2019",
+      "posterShape": "poster",
+      "description": "[Miniserial · 5 odc.]",
+      "poster": "https://image.tmdb.org/t/p/w500/9JWbKp5WxTWZvIvBaz6tS5PNOVH.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/8m96onTWurgwBg1zyTPgqQsNtY8.jpg",
+      "releaseInfo": "2019",
+      "imdbRating": "8.3",
       "genres": [
         "Dokumentalny"
       ]

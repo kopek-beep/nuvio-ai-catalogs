@@ -1,27 +1,11 @@
 {
   "metas": [
     {
-      "id": "tt20561198",
-      "type": "movie",
-      "name": "Bękart",
-      "posterShape": "poster",
-      "description": "✨ AI Pick: Surowy, bezwzględny dramat historyczny z magnetyczną rolą Madsa Mikkelsena.\n\nAdaptacja Arcela to porywający dramat o niepoddającej się człowiekowi naturze, wielkich marzeniach i jeszcze większym poświęceniu. O zemście, miłości i potępieniu. To historia o dumnym i nieulegającym przeciwnościom mężczyźnie oraz o kobiec",
-      "poster": "https://image.tmdb.org/t/p/w500/VFl6STJnUXdTxUlVv6693ccSDM.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/pERcOAR1Teg4sLDDqRXj1TBjVsn.jpg",
-      "releaseInfo": "2023",
-      "imdbRating": "7.7",
-      "genres": [
-        "Akcja",
-        "Dramat",
-        "Historyczny"
-      ]
-    },
-    {
       "id": "tt4873118",
       "type": "movie",
       "name": "Przymierze",
       "posterShape": "poster",
-      "description": "Podczas swojej ostatniej tury w Afganistanie sierżant John Kinley wraz ze swoim oddziałem wpadają w zasadzkę. Afgański tłumacz Ahmed ratuje życie Johna i razem udaje im się dotrzeć na amerykańską ziemię. Po jakimś czasie Kinley dowiaduje si",
+      "description": "✨ AI Pick: Mocny, bezkompromisowy dramat wojenny o braterstwie i przetrwaniu w afgańskim piekielnym ogniu.\n\nPodczas swojej ostatniej tury w Afganistanie sierżant John Kinley wraz ze swoim oddziałem wpadają w zasadzkę. Afgański tłumacz Ahmed ratuje życie Johna i razem udaje im się dotrzeć na amerykańską ziemię. Po jakimś czasie Kinley dowiaduje si",
       "poster": "https://image.tmdb.org/t/p/w500/kVG8zFFYrpyYLoHChuEeOGAd6Ru.jpg",
       "background": "https://image.tmdb.org/t/p/w1280/eTvN54pd83TrSEOz6wbsXEJktCV.jpg",
       "releaseInfo": "2023",
@@ -33,19 +17,19 @@
       ]
     },
     {
-      "id": "tt26446278",
+      "id": "tt20561198",
       "type": "movie",
-      "name": "Hrabia Monte Christo",
+      "name": "Bękart",
       "posterShape": "poster",
-      "description": "Marsylia, rok 1815. Awansowany do rangi kapitana statku Edmond Dantès może w końcu poślubić miłość swojego życia, piękną Mercedes. Niestety sukces młodego marynarza budzi zazdrość wielu osób. Zdradzony przez rywali i potępiony jako członek",
-      "poster": "https://image.tmdb.org/t/p/w500/9BmcMAlaRiKt8coKexh7pxCZFSt.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/bxT8jFcWNuWK5LmVo1oGhAm4dnZ.jpg",
-      "releaseInfo": "2024",
-      "imdbRating": "7.6",
+      "description": "✨ AI Pick: Surowy dramat historyczny o walce z surową naturą i bezlitosnymi układami społecznymi.\n\nAdaptacja Arcela to porywający dramat o niepoddającej się człowiekowi naturze, wielkich marzeniach i jeszcze większym poświęceniu. O zemście, miłości i potępieniu. To historia o dumnym i nieulegającym przeciwnościom mężczyźnie oraz o kobiec",
+      "poster": "https://image.tmdb.org/t/p/w500/VFl6STJnUXdTxUlVv6693ccSDM.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/pERcOAR1Teg4sLDDqRXj1TBjVsn.jpg",
+      "releaseInfo": "2023",
+      "imdbRating": "7.7",
       "genres": [
-        "Przygodowy",
         "Akcja",
-        "Dramat"
+        "Dramat",
+        "Historyczny"
       ]
     },
     {
@@ -63,6 +47,22 @@
         "Dramat",
         "Historyczny",
         "Wojenny"
+      ]
+    },
+    {
+      "id": "tt26446278",
+      "type": "movie",
+      "name": "Hrabia Monte Christo",
+      "posterShape": "poster",
+      "description": "Marsylia, rok 1815. Awansowany do rangi kapitana statku Edmond Dantès może w końcu poślubić miłość swojego życia, piękną Mercedes. Niestety sukces młodego marynarza budzi zazdrość wielu osób. Zdradzony przez rywali i potępiony jako członek",
+      "poster": "https://image.tmdb.org/t/p/w500/9BmcMAlaRiKt8coKexh7pxCZFSt.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/bxT8jFcWNuWK5LmVo1oGhAm4dnZ.jpg",
+      "releaseInfo": "2024",
+      "imdbRating": "7.6",
+      "genres": [
+        "Przygodowy",
+        "Akcja",
+        "Dramat"
       ]
     },
     {
@@ -127,6 +127,22 @@
         "Akcja",
         "Przygodowy",
         "Fantasy"
+      ]
+    },
+    {
+      "id": "tt20969586",
+      "type": "movie",
+      "name": "Thunderbolts*",
+      "posterShape": "poster",
+      "description": "Grupa złoczyńców zostaje zrekrutowana przez rząd, aby wykonać tajną misję. Współpraca pod presją pokaże, czy złoczyńcy potrafią stać się bohaterami, zanim dosięgnie ich przeszłość.",
+      "poster": "https://image.tmdb.org/t/p/w500/5lUC0WJjwJtB5AO9v8NV6ZzfrIh.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/rthMuZfFv4fqEU4JVbgSW9wQ8rs.jpg",
+      "releaseInfo": "2025",
+      "imdbRating": "7.1",
+      "genres": [
+        "Akcja",
+        "Sci-Fi",
+        "Przygodowy"
       ]
     },
     {

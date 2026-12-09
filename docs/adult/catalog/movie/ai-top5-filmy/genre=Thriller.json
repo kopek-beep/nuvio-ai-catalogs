@@ -5,7 +5,7 @@
       "type": "movie",
       "name": "Anatomia upadku",
       "posterShape": "poster",
-      "description": "✨ AI Pick: Wybitny europejski thriller psychologiczny i chłodny, zniuansowany dramat sądowy.\n\nGdy spokojne życie rodziny we francuskich Alpach przerywa tragedia, a żonę podejrzewa się o zabójstwo męża, ich pozornie szczęśliwy związek zostaje poddany wnikliwej - i brutalnej - wiwisekcji.",
+      "description": "✨ AI Pick: Wnikliwy, gęsty dramat sądowy i obyczajowy o autentycznym zacięciu psychologicznym.\n\nGdy spokojne życie rodziny we francuskich Alpach przerywa tragedia, a żonę podejrzewa się o zabójstwo męża, ich pozornie szczęśliwy związek zostaje poddany wnikliwej - i brutalnej - wiwisekcji.",
       "poster": "https://image.tmdb.org/t/p/w500/w0lVbJFCYA5Nz8rdpBIHHnZi7Xq.jpg",
       "background": "https://image.tmdb.org/t/p/w1280/lDVl2jf6VB8ODl1olZ6FLvOV1gX.jpg",
       "releaseInfo": "2023",
@@ -21,7 +21,7 @@
       "type": "movie",
       "name": "Trzynaście Żyć",
       "posterShape": "poster",
-      "description": "✨ AI Pick: Klaustrofobiczny, trzymający w napięciu i wolny od taniego patosu thriller o ocaleniu.\n\nPrawdziwa historia o dwunastu chłopcach z tajlandzkiej drużyny piłkarskiej i ich trenerze, którzy podczas wycieczki po jaskini Tham Luang zostają uwięzieni przez nieoczekiwane opady deszczu w komorze we wnętrzu góry. W labiryncie zalanych t",
+      "description": "✨ AI Pick: Niezwykle autentyczny i trzymający w napięciu dramat katastroficzny oparty na faktach.\n\nPrawdziwa historia o dwunastu chłopcach z tajlandzkiej drużyny piłkarskiej i ich trenerze, którzy podczas wycieczki po jaskini Tham Luang zostają uwięzieni przez nieoczekiwane opady deszczu w komorze we wnętrzu góry. W labiryncie zalanych t",
       "poster": "https://image.tmdb.org/t/p/w500/1BIovbHIebpmI6ccKzp2Yn6FP5u.jpg",
       "background": "https://image.tmdb.org/t/p/w1280/tHR34A5n0my4maACNdLpWGd6QYq.jpg",
       "releaseInfo": "2022",
@@ -36,7 +36,7 @@
       "type": "movie",
       "name": "Przymierze",
       "posterShape": "poster",
-      "description": "Podczas swojej ostatniej tury w Afganistanie sierżant John Kinley wraz ze swoim oddziałem wpadają w zasadzkę. Afgański tłumacz Ahmed ratuje życie Johna i razem udaje im się dotrzeć na amerykańską ziemię. Po jakimś czasie Kinley dowiaduje si",
+      "description": "✨ AI Pick: Mocny, bezkompromisowy dramat wojenny o braterstwie i przetrwaniu w afgańskim piekielnym ogniu.\n\nPodczas swojej ostatniej tury w Afganistanie sierżant John Kinley wraz ze swoim oddziałem wpadają w zasadzkę. Afgański tłumacz Ahmed ratuje życie Johna i razem udaje im się dotrzeć na amerykańską ziemię. Po jakimś czasie Kinley dowiaduje si",
       "poster": "https://image.tmdb.org/t/p/w500/kVG8zFFYrpyYLoHChuEeOGAd6Ru.jpg",
       "background": "https://image.tmdb.org/t/p/w1280/eTvN54pd83TrSEOz6wbsXEJktCV.jpg",
       "releaseInfo": "2023",
@@ -52,7 +52,7 @@
       "type": "movie",
       "name": "Niebo nad Normandią",
       "posterShape": "poster",
-      "description": "72 godziny przed lądowaniem w Normandii, losy świata mają zależeć od… pogody. Wojna to nie tylko bitwy, to w szczególności strategie i decyzje, których skutki odczuć mogą miliony. Pracujący dla brytyjskiej armii meteorolog James Stagg musi",
+      "description": "✨ AI Pick: Trzymający w napięciu historyczny thriller wojenny ukazujący kulisy lądowania w Normandii.\n\n72 godziny przed lądowaniem w Normandii, losy świata mają zależeć od… pogody. Wojna to nie tylko bitwy, to w szczególności strategie i decyzje, których skutki odczuć mogą miliony. Pracujący dla brytyjskiej armii meteorolog James Stagg musi",
       "poster": "https://image.tmdb.org/t/p/w500/xNe7pYodPHrK3MxwYpFSoxlvrOY.jpg",
       "background": "https://image.tmdb.org/t/p/w1280/apfyLCPVFttB8oXcsLJ7q0NSFLx.jpg",
       "releaseInfo": "2026",
@@ -61,6 +61,21 @@
         "Thriller",
         "Historyczny",
         "Wojenny"
+      ]
+    },
+    {
+      "id": "tt32916440",
+      "type": "movie",
+      "name": "Wielki Marty",
+      "posterShape": "poster",
+      "description": "Marty chce być gwiazdą. Nagnie więc wszystkie reguły, wejdzie w sojusze z ludźmi, od których powinien trzymać się z daleka, gotów będzie uwieść każdą kobietę, byleby tylko zrealizować swoje marzenie o wielkości.",
+      "poster": "https://image.tmdb.org/t/p/w500/owy4NDDpDL0akInVTYjS8RFBDrY.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/qKWDHofjMHPSEOTLaixkC9ZmjTT.jpg",
+      "releaseInfo": "2025",
+      "imdbRating": "7.5",
+      "genres": [
+        "Dramat",
+        "Thriller"
       ]
     },
     {
@@ -80,21 +95,6 @@
       ]
     },
     {
-      "id": "tt32916440",
-      "type": "movie",
-      "name": "Wielki Marty",
-      "posterShape": "poster",
-      "description": "Marty chce być gwiazdą. Nagnie więc wszystkie reguły, wejdzie w sojusze z ludźmi, od których powinien trzymać się z daleka, gotów będzie uwieść każdą kobietę, byleby tylko zrealizować swoje marzenie o wielkości.",
-      "poster": "https://image.tmdb.org/t/p/w500/owy4NDDpDL0akInVTYjS8RFBDrY.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/qKWDHofjMHPSEOTLaixkC9ZmjTT.jpg",
-      "releaseInfo": "2025",
-      "imdbRating": "7.5",
-      "genres": [
-        "Dramat",
-        "Thriller"
-      ]
-    },
-    {
       "id": "tt14846026",
       "type": "movie",
       "name": "Sisu",
@@ -107,21 +107,6 @@
       "genres": [
         "Akcja",
         "Wojenny",
-        "Thriller"
-      ]
-    },
-    {
-      "id": "tt32430579",
-      "type": "movie",
-      "name": "Crime 101",
-      "posterShape": "poster",
-      "description": "Historia trzech nieznajomych, którzy znajdują się w punkcie zwrotnym swojego życia, a ich drogi krzyżują się, gdy ekscytujący i ryzykowny napad na wielomilionową sumę kusi ich obietnicą zmiany życia. W miarę jak stawka rośnie, bohaterowie s",
-      "poster": "https://image.tmdb.org/t/p/w500/tVvpFIoteRHNnoZMhdnwIVwJpCA.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/kKF4gEiBDArhONlCcunHVgBp3bA.jpg",
-      "releaseInfo": "2026",
-      "imdbRating": "6.8",
-      "genres": [
-        "Kryminał",
         "Thriller"
       ]
     },

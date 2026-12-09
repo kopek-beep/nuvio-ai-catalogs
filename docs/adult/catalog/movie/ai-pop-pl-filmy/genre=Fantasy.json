@@ -130,22 +130,6 @@
       ]
     },
     {
-      "id": "tt1517268",
-      "type": "movie",
-      "name": "Barbie",
-      "posterShape": "poster",
-      "description": "Barbieland to bajkowa kraina, w której każda Barbie odnosi niesamowite sukcesy, wiodąc bajkowe życie pełne zabawy, brokatu i pięknych kreacji! Nieodłącznym elementem codzienności każdej lalki jest radość i tocząca się dookoła niej egzystenc",
-      "poster": "https://image.tmdb.org/t/p/w500/iuFNMS8U5cb6xfzi51Dbkovj7vM.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/1esAE8sLJRWWFsLLeh5r3g2WanI.jpg",
-      "releaseInfo": "2023",
-      "imdbRating": "6.8",
-      "genres": [
-        "Komedia",
-        "Przygodowy",
-        "Fantasy"
-      ]
-    },
-    {
       "id": "tt0367594",
       "type": "movie",
       "name": "Charlie i fabryka czekolady",
@@ -180,6 +164,22 @@
       ]
     },
     {
+      "id": "tt1517268",
+      "type": "movie",
+      "name": "Barbie",
+      "posterShape": "poster",
+      "description": "Barbieland to bajkowa kraina, w której każda Barbie odnosi niesamowite sukcesy, wiodąc bajkowe życie pełne zabawy, brokatu i pięknych kreacji! Nieodłącznym elementem codzienności każdej lalki jest radość i tocząca się dookoła niej egzystenc",
+      "poster": "https://image.tmdb.org/t/p/w500/iuFNMS8U5cb6xfzi51Dbkovj7vM.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/1esAE8sLJRWWFsLLeh5r3g2WanI.jpg",
+      "releaseInfo": "2023",
+      "imdbRating": "6.8",
+      "genres": [
+        "Komedia",
+        "Przygodowy",
+        "Fantasy"
+      ]
+    },
+    {
       "id": "tt14205554",
       "type": "movie",
       "name": "K-popowe łowczynie demonów",
@@ -194,6 +194,22 @@
         "Muzyczny",
         "Komedia",
         "Animacja"
+      ]
+    },
+    {
+      "id": "tt3731562",
+      "type": "movie",
+      "name": "Kong: Wyspa Czaszki",
+      "posterShape": "poster",
+      "description": "Zespół badawczy składający się z naukowców, żołnierzy i poszukiwaczy przygód wyrusza na tajemniczą i od wieków fascynującą ludzi małą wyspę na Pacyfiku. Niezwykła kraina szybko jednak zaczyna przerażać uczestników ekspedycji. Boleśnie przyj",
+      "poster": "https://image.tmdb.org/t/p/w500/kk4NxgVAA7jbMJgyKmiyfny5ZTV.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/nVodCGKYLpqNC8YwQAbivKlWCgZ.jpg",
+      "releaseInfo": "2017",
+      "imdbRating": "6.7",
+      "genres": [
+        "Akcja",
+        "Przygodowy",
+        "Fantasy"
       ]
     },
     {
@@ -258,22 +274,6 @@
         "Familijny",
         "Fantasy",
         "Romans"
-      ]
-    },
-    {
-      "id": "tt0800369",
-      "type": "movie",
-      "name": "Thor",
-      "posterShape": "poster",
-      "description": "Thor (Chris Hemsworth) to potężny, lecz niezwykle arogancki wojownik. Jego działania doprowadzają do zaostrzenia zażegnanego niegdyś konfliktu. Jego ojciec, Odyn (Anthony Hopkins), najwyższy spośród bogów, poirytowany zachowaniem syna wyrzu",
-      "poster": "https://image.tmdb.org/t/p/w500/prSfAi1xGrhLQNxVSUFh61xQ4Qy.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/1wOu8rdvPxU1ObHi20VcRhfNpbo.jpg",
-      "releaseInfo": "2011",
-      "imdbRating": "7.0",
-      "genres": [
-        "Przygodowy",
-        "Fantasy",
-        "Akcja"
       ]
     }
   ]

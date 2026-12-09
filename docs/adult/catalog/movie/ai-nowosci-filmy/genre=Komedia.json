@@ -5,7 +5,7 @@
       "type": "movie",
       "name": "Tony",
       "posterShape": "poster",
-      "description": "✨ AI Pick: Autentyczny dramat obyczajowy przybliżający młodość i bezkompromisowy charakter Anthony'ego Bourdaina.\n\nMłody Anthony Bourdain podczas upalnego lata 1976 roku odkrywa swoją pasję, powołanie i to, kim tak naprawdę jest.",
+      "description": "✨ AI Pick: Autentyczny portret psychologiczny młodego Anthony'ego Bourdaina na tle brutalnego świata gastronomii.\n\nMłody Anthony Bourdain podczas upalnego lata 1976 roku odkrywa swoją pasję, powołanie i to, kim tak naprawdę jest.",
       "poster": "https://image.tmdb.org/t/p/w500/uwZF5guNR5EnXkjIVTk4UPTVGiS.jpg",
       "background": "https://image.tmdb.org/t/p/w1280/uQvz6NdyhoWE6dMurFn0BriLIv9.jpg",
       "releaseInfo": "2026",
@@ -16,18 +16,18 @@
       ]
     },
     {
-      "id": "tt28014327",
+      "id": "tt29714073",
       "type": "movie",
-      "name": "Katastrofa w duecie",
+      "name": "Zgniłek",
       "posterShape": "poster",
-      "description": "Jest zimna wojna. Pilot marynarki wojennej USA w wyniku tajnej misji zostaje uwięziony za liniami wroga. Jego jedyną szansą na przeżycie jest zawarcie sojuszu z ekscentrycznym byłym agentem KGB.",
-      "poster": "https://image.tmdb.org/t/p/w500/fZy8RBq5sbQqE4yABltRJ0fILpd.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/g7Ccid5kuD7A8hXWlsQiNfwOxaD.jpg",
+      "description": "Maria, nauczycielka szkoły podstawowej, robi wszystko, co w jej mocy, by zainspirować klasę 10-latków, ale nie udaje jej się to z powodu wulgarnego i agresywnego ucznia.",
+      "poster": "https://image.tmdb.org/t/p/w500/pcPLnxCThCIo9JFQIMFX4kAE5Yz.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/dNCK3daKbOi6IHSsM9O2Nwyd91Y.jpg",
       "releaseInfo": "2026",
-      "imdbRating": "6.8",
+      "imdbRating": "6.7",
       "genres": [
-        "Akcja",
-        "Komedia"
+        "Komedia",
+        "Thriller"
       ]
     },
     {
@@ -63,6 +63,21 @@
       ]
     },
     {
+      "id": "tt28014327",
+      "type": "movie",
+      "name": "Katastrofa w duecie",
+      "posterShape": "poster",
+      "description": "Jest zimna wojna. Pilot marynarki wojennej USA w wyniku tajnej misji zostaje uwięziony za liniami wroga. Jego jedyną szansą na przeżycie jest zawarcie sojuszu z ekscentrycznym byłym agentem KGB.",
+      "poster": "https://image.tmdb.org/t/p/w500/fZy8RBq5sbQqE4yABltRJ0fILpd.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/g7Ccid5kuD7A8hXWlsQiNfwOxaD.jpg",
+      "releaseInfo": "2026",
+      "imdbRating": "6.8",
+      "genres": [
+        "Akcja",
+        "Komedia"
+      ]
+    },
+    {
       "id": "tt37281055",
       "type": "movie",
       "name": "Buddy",
@@ -76,21 +91,6 @@
         "Horror",
         "Komedia",
         "Fantasy"
-      ]
-    },
-    {
-      "id": "tt29714073",
-      "type": "movie",
-      "name": "Zgniłek",
-      "posterShape": "poster",
-      "description": "Maria, nauczycielka szkoły podstawowej, robi wszystko, co w jej mocy, by zainspirować klasę 10-latków, ale nie udaje jej się to z powodu wulgarnego i agresywnego ucznia.",
-      "poster": "https://image.tmdb.org/t/p/w500/pcPLnxCThCIo9JFQIMFX4kAE5Yz.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/dNCK3daKbOi6IHSsM9O2Nwyd91Y.jpg",
-      "releaseInfo": "2026",
-      "imdbRating": "6.7",
-      "genres": [
-        "Komedia",
-        "Thriller"
       ]
     },
     {
@@ -108,22 +108,6 @@
       ]
     },
     {
-      "id": "tt10375624",
-      "type": "movie",
-      "name": "Wiadomości dla Isabelle",
-      "posterShape": "poster",
-      "description": "Zabawne wyznania młodej kobiety nagrywane na pocztę głosową jej zmarłej siostry przez przypadek trafiają do nieznajomego, który zaczyna się w niej zakochiwać.",
-      "poster": "https://image.tmdb.org/t/p/w500/canZTWSxACSnAluir3dCtMxKpA1.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/2WU6Y6aonzD6uAaCmNnEFlesxxJ.jpg",
-      "releaseInfo": "2026",
-      "imdbRating": "7.2",
-      "genres": [
-        "Romans",
-        "Komedia",
-        "Dramat"
-      ]
-    },
-    {
       "id": "tt36955518",
       "type": "movie",
       "name": "Jim Queen à la Recherche de la Chloroqueer",
@@ -136,6 +120,21 @@
       "genres": [
         "Animacja",
         "Komedia"
+      ]
+    },
+    {
+      "id": "tt36980182",
+      "type": "movie",
+      "name": "The Incomer",
+      "posterShape": "poster",
+      "description": "Na wyspie Orkady rodzeństwo Isla i Sandy polują na ptaki i rozmawiają z mitycznymi istotami, walcząc jednocześnie z przybyszami. Ich życie zmienia się, gdy Daniel, niezdarny urzędnik, przybywa, by ich przenieść.",
+      "poster": "https://image.tmdb.org/t/p/w500/iccroKK1eUTdCnLfmp7I3YXwAKF.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/e5PVIoe27b1jdDXHlz975J7p3FH.jpg",
+      "releaseInfo": "2026",
+      "imdbRating": "7.0",
+      "genres": [
+        "Komedia",
+        "Dramat"
       ]
     },
     {

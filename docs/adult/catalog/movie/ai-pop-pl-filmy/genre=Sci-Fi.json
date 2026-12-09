@@ -5,7 +5,7 @@
       "type": "movie",
       "name": "Obcy: 8 pasażer Nostromo",
       "posterShape": "poster",
-      "description": "✨ AI Pick: Klaustrofobiczny, powolny majstersztyk budowania osaczającego, organicznego lęku.\n\nW pierwszym rozdziale przerażającej sagi \"Obcy\", załoga statku Nostromo odpowiada na sygnał wołania o pomoc pochodzący z opustoszałej planety i odkrywa śmiercionośną formę życia, która wykorzystuje ludzkie ciało do swego rozwoju. Teraz wszy",
+      "description": "✨ AI Pick: Surowy, klaustrofobiczny klasyk survivalowy z autentycznym duchem brudnego realizmu.\n\nW pierwszym rozdziale przerażającej sagi \"Obcy\", załoga statku Nostromo odpowiada na sygnał wołania o pomoc pochodzący z opustoszałej planety i odkrywa śmiercionośną formę życia, która wykorzystuje ludzkie ciało do swego rozwoju. Teraz wszy",
       "poster": "https://image.tmdb.org/t/p/w500/nJmcM3Kw0vOeaErYu9pIzKs9ZRW.jpg",
       "background": "https://image.tmdb.org/t/p/w1280/gZbcm1ADEXuxs1TsBVOBdk4heGI.jpg",
       "releaseInfo": "1979",
@@ -20,7 +20,7 @@
       "type": "movie",
       "name": "Łowca androidów",
       "posterShape": "poster",
-      "description": "✨ AI Pick: Posępny, kontemplacyjny neonoir stawiający kluczowe pytania o ludzką tożsamość.\n\n\"Blade Runner\" opowiada o historii jednego z Łowców Androidów, Ricka Deckarda. Replikanci, bo tak nazwano tych androidów, byli używani do niebezpiecznych badań i kolonizacji innych planet. Po krwawym buncie zespołu androidów na pozaziemskie",
+      "description": "✨ AI Pick: Arcydzieło neo-noir o gęstym klimacie, powolnym tempie i pytaniach o naturę człowieczeństwa.\n\n\"Blade Runner\" opowiada o historii jednego z Łowców Androidów, Ricka Deckarda. Replikanci, bo tak nazwano tych androidów, byli używani do niebezpiecznych badań i kolonizacji innych planet. Po krwawym buncie zespołu androidów na pozaziemskie",
       "poster": "https://image.tmdb.org/t/p/w500/ulibbSdDYniRyx110vhrJyNd3GL.jpg",
       "background": "https://image.tmdb.org/t/p/w1280/2spEHYDcyE9r9mS7AFEscfKVDzO.jpg",
       "releaseInfo": "1982",
@@ -36,7 +36,7 @@
       "type": "movie",
       "name": "Prestiż",
       "posterShape": "poster",
-      "description": "✨ AI Pick: Gęsty thriller o niszczącej obsesji, niejednoznacznej moralności i rywalizacji.\n\nTajemnicza opowieść o dwóch iluzjonistach między którymi rodzi się zażarta rywalizacja, która przeradza się w wojnę na sztuczki i nieposkromione pragnienie odkrycia tajemnic zawodowych rywala. Gdy nadchodzi chwila konfrontacji obu bohaterów",
+      "description": "✨ AI Pick: Gęsty dramat o niszczycielskiej obsesji i rywalizacji posuniętej do ostateczności.\n\nTajemnicza opowieść o dwóch iluzjonistach między którymi rodzi się zażarta rywalizacja, która przeradza się w wojnę na sztuczki i nieposkromione pragnienie odkrycia tajemnic zawodowych rywala. Gdy nadchodzi chwila konfrontacji obu bohaterów",
       "poster": "https://image.tmdb.org/t/p/w500/osBXpsFTRtpXpnxo81XRceymWNj.jpg",
       "background": "https://image.tmdb.org/t/p/w1280/yaExZh6qE2cfyK3o4kAMEq0mkgy.jpg",
       "releaseInfo": "2006",
@@ -64,37 +64,6 @@
       ]
     },
     {
-      "id": "tt1160419",
-      "type": "movie",
-      "name": "Diuna",
-      "posterShape": "poster",
-      "description": "Diuna opowiada historię niezwykłej, pełnej przygód i emocji podróży Paula Atreidesa (Timothée Chalamet). Temu genialnemu i utalentowanemu młodemu człowiekowi pisane jest wspaniałe przeznaczenie, którego on sam nie jest w stanie pojąć. Najpi",
-      "poster": "https://image.tmdb.org/t/p/w500/4L3Dkdujbrq5EKcrVdWEdTEvhtb.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/xS0g3s4blsiPmtpjjb7chFjI1ip.jpg",
-      "releaseInfo": "2021",
-      "imdbRating": "8.0",
-      "genres": [
-        "Sci-Fi",
-        "Przygodowy"
-      ]
-    },
-    {
-      "id": "tt26657236",
-      "type": "movie",
-      "name": "Backrooms. Bez wyjścia",
-      "posterShape": "poster",
-      "description": "Clark natrafia w podziemiach swojego sklepu na przejście do niepokojącej, na pierwszy rzut oka pustej plątaniny niekończących się korytarzy. Kiedy opowiada o tym swojej terapeutce, kobieta uznaje, że mogą to być omamy zapowiadające pogorsze",
-      "poster": "https://image.tmdb.org/t/p/w500/3E9KVlHelP6E0MGVvhV9Hp7yXEi.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/QNE9Ihuas4duMHJYGQgAcuRtXz.jpg",
-      "releaseInfo": "2026",
-      "imdbRating": "6.7",
-      "genres": [
-        "Horror",
-        "Tajemnica",
-        "Sci-Fi"
-      ]
-    },
-    {
       "id": "tt0133093",
       "type": "movie",
       "name": "Matrix",
@@ -107,6 +76,21 @@
       "genres": [
         "Akcja",
         "Sci-Fi"
+      ]
+    },
+    {
+      "id": "tt1160419",
+      "type": "movie",
+      "name": "Diuna",
+      "posterShape": "poster",
+      "description": "Diuna opowiada historię niezwykłej, pełnej przygód i emocji podróży Paula Atreidesa (Timothée Chalamet). Temu genialnemu i utalentowanemu młodemu człowiekowi pisane jest wspaniałe przeznaczenie, którego on sam nie jest w stanie pojąć. Najpi",
+      "poster": "https://image.tmdb.org/t/p/w500/4L3Dkdujbrq5EKcrVdWEdTEvhtb.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/xS0g3s4blsiPmtpjjb7chFjI1ip.jpg",
+      "releaseInfo": "2021",
+      "imdbRating": "8.0",
+      "genres": [
+        "Sci-Fi",
+        "Przygodowy"
       ]
     },
     {
@@ -142,19 +126,19 @@
       ]
     },
     {
-      "id": "tt20969586",
+      "id": "tt26657236",
       "type": "movie",
-      "name": "Thunderbolts*",
+      "name": "Backrooms. Bez wyjścia",
       "posterShape": "poster",
-      "description": "Grupa złoczyńców zostaje zrekrutowana przez rząd, aby wykonać tajną misję. Współpraca pod presją pokaże, czy złoczyńcy potrafią stać się bohaterami, zanim dosięgnie ich przeszłość.",
-      "poster": "https://image.tmdb.org/t/p/w500/5lUC0WJjwJtB5AO9v8NV6ZzfrIh.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/rthMuZfFv4fqEU4JVbgSW9wQ8rs.jpg",
-      "releaseInfo": "2025",
-      "imdbRating": "7.1",
+      "description": "Clark natrafia w podziemiach swojego sklepu na przejście do niepokojącej, na pierwszy rzut oka pustej plątaniny niekończących się korytarzy. Kiedy opowiada o tym swojej terapeutce, kobieta uznaje, że mogą to być omamy zapowiadające pogorsze",
+      "poster": "https://image.tmdb.org/t/p/w500/3E9KVlHelP6E0MGVvhV9Hp7yXEi.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/QNE9Ihuas4duMHJYGQgAcuRtXz.jpg",
+      "releaseInfo": "2026",
+      "imdbRating": "6.7",
       "genres": [
-        "Akcja",
-        "Sci-Fi",
-        "Przygodowy"
+        "Horror",
+        "Tajemnica",
+        "Sci-Fi"
       ]
     },
     {
@@ -189,22 +173,6 @@
       ]
     },
     {
-      "id": "tt2250912",
-      "type": "movie",
-      "name": "Spider-Man: Homecoming",
-      "posterShape": "poster",
-      "description": "Młody Peter Parker / Spider-Man (Tom Holland), który zadebiutował w filmie \"Kapitan Ameryka: Wojna bohaterów\", zaczyna rozumieć i kontrolować nowo odkrytą tożsamość super bohatera. Po wstrząsających doświadczeniach z Avengersami, Peter wrac",
-      "poster": "https://image.tmdb.org/t/p/w500/2lY3hLaHnMhsOSZxOhefzyhcE7x.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/fn4n6uOYcB6Uh89nbNPoU2w80RV.jpg",
-      "releaseInfo": "2017",
-      "imdbRating": "7.4",
-      "genres": [
-        "Akcja",
-        "Przygodowy",
-        "Sci-Fi"
-      ]
-    },
-    {
       "id": "tt3659388",
       "type": "movie",
       "name": "Marsjanin",
@@ -218,6 +186,22 @@
         "Sci-Fi",
         "Dramat",
         "Przygodowy"
+      ]
+    },
+    {
+      "id": "tt2250912",
+      "type": "movie",
+      "name": "Spider-Man: Homecoming",
+      "posterShape": "poster",
+      "description": "Młody Peter Parker / Spider-Man (Tom Holland), który zadebiutował w filmie \"Kapitan Ameryka: Wojna bohaterów\", zaczyna rozumieć i kontrolować nowo odkrytą tożsamość super bohatera. Po wstrząsających doświadczeniach z Avengersami, Peter wrac",
+      "poster": "https://image.tmdb.org/t/p/w500/2lY3hLaHnMhsOSZxOhefzyhcE7x.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/fn4n6uOYcB6Uh89nbNPoU2w80RV.jpg",
+      "releaseInfo": "2017",
+      "imdbRating": "7.4",
+      "genres": [
+        "Akcja",
+        "Przygodowy",
+        "Sci-Fi"
       ]
     },
     {
@@ -302,22 +286,6 @@
       ]
     },
     {
-      "id": "tt30825738",
-      "type": "movie",
-      "name": "Gwiezdne wojny: Mandalorian i Grogu",
-      "posterShape": "poster",
-      "description": "Złowieszcze Imperium upadło, a imperialni watażkowie rozpierzchli się po Galaktyce. Kiełkująca Nowa Republika pragnie ochronić wszystko, o co walczyła Rebelia. Werbuje więc legendarnego łowcę nagród, Mandalorianina Din Djarina i jego młodeg",
-      "poster": "https://image.tmdb.org/t/p/w500/ftHUyDqg1LGQhcvj4mWKuXnXpZO.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/ysLlsAxwgNSxBWHCgTKJrmjxpRQ.jpg",
-      "releaseInfo": "2026",
-      "imdbRating": "6.7",
-      "genres": [
-        "Akcja",
-        "Przygodowy",
-        "Sci-Fi"
-      ]
-    },
-    {
       "id": "tt6710474",
       "type": "movie",
       "name": "Wszystko wszędzie naraz",
@@ -334,18 +302,18 @@
       ]
     },
     {
-      "id": "tt6723592",
+      "id": "tt30825738",
       "type": "movie",
-      "name": "Tenet",
+      "name": "Gwiezdne wojny: Mandalorian i Grogu",
       "posterShape": "poster",
-      "description": "Agent CIA (John David Washington) zwany Protagonistą, pewnego dnia zostaje zwerbowany do tajemniczej organizacji Tenet. Jego głównym zadaniem staje się wytropienie niebezpiecznych ludzi powiązanych z technologią służącą do manipulacji czase",
-      "poster": "https://image.tmdb.org/t/p/w500/IveefzhRc6Zdd5gzQw3VFjitZP.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/mQOUyqDybTqxl73hO5LujCZsM1o.jpg",
-      "releaseInfo": "2020",
-      "imdbRating": "7.3",
+      "description": "Złowieszcze Imperium upadło, a imperialni watażkowie rozpierzchli się po Galaktyce. Kiełkująca Nowa Republika pragnie ochronić wszystko, o co walczyła Rebelia. Werbuje więc legendarnego łowcę nagród, Mandalorianina Din Djarina i jego młodeg",
+      "poster": "https://image.tmdb.org/t/p/w500/ftHUyDqg1LGQhcvj4mWKuXnXpZO.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/ysLlsAxwgNSxBWHCgTKJrmjxpRQ.jpg",
+      "releaseInfo": "2026",
+      "imdbRating": "6.7",
       "genres": [
         "Akcja",
-        "Thriller",
+        "Przygodowy",
         "Sci-Fi"
       ]
     },
@@ -394,6 +362,36 @@
       "genres": [
         "Akcja",
         "Przygodowy",
+        "Sci-Fi"
+      ]
+    },
+    {
+      "id": "tt17526714",
+      "type": "movie",
+      "name": "Substancja",
+      "posterShape": "poster",
+      "description": "Zanikająca gwiazda decyduje się na zażycie narkotyku dostępnego na czarnym rynku – substancji replikującej komórki, która tymczasowo pozwala jej stać się młodszą, lepszą wersją siebie.",
+      "poster": "https://image.tmdb.org/t/p/w500/eDghsNBgWC5AtJ3BQ5ghQXKqXUC.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/9Whl7RAzes0oMaFAeSqD8ttN3fl.jpg",
+      "releaseInfo": "2024",
+      "imdbRating": "7.2",
+      "genres": [
+        "Horror",
+        "Sci-Fi"
+      ]
+    },
+    {
+      "id": "tt18412256",
+      "type": "movie",
+      "name": "Obcy. Romulus",
+      "posterShape": "poster",
+      "description": "Podczas przeszukiwania głębin opuszczonej stacji kosmicznej grupa młodych kolonizatorów kosmosu staje twarzą w twarz z najbardziej przerażającą formą życia we wszechświecie.",
+      "poster": "https://image.tmdb.org/t/p/w500/6FsZvai0QZDdtOf2ideSRUZZyg.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/iYqSQaWDttQIQzsxg9xHyg0bttG.jpg",
+      "releaseInfo": "2024",
+      "imdbRating": "7.1",
+      "genres": [
+        "Horror",
         "Sci-Fi"
       ]
     }

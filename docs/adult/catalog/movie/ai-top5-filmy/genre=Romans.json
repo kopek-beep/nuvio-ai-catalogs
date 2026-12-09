@@ -1,6 +1,21 @@
 {
   "metas": [
     {
+      "id": "tt10172266",
+      "type": "movie",
+      "name": "Red, White & Royal Blue",
+      "posterShape": "poster",
+      "description": "Oparty na bestsellerze New York Timesa film \"Red, White & Royal Blue\" opowiada historię Aleksa, syna prezydent Stanów Zjednoczonych, i Henry’ego, księcia Walii, których wzajemna niechęć zaczyna zagrażać stosunkom amerykańsko-brytyjskim. Kie",
+      "poster": "https://image.tmdb.org/t/p/w500/dD3vhyDRCCT90hf4rldHU6Wu3Va.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/qrnwOY3hpu3oVUUYKRgWJxTtMQ3.jpg",
+      "releaseInfo": "2023",
+      "imdbRating": "7.0",
+      "genres": [
+        "Komedia",
+        "Romans"
+      ]
+    },
+    {
       "id": "tt15245268",
       "type": "movie",
       "name": "Młode serca",
@@ -12,22 +27,6 @@
       "imdbRating": "7.8",
       "genres": [
         "Dramat",
-        "Romans"
-      ]
-    },
-    {
-      "id": "tt28607951",
-      "type": "movie",
-      "name": "Anora",
-      "posterShape": "poster",
-      "description": "Anora, młoda prostytutka z Brooklynu, dostaje szansę na historię o Kopciuszku, kiedy poznaje syna oligarchy i pod wpływem impulsu poślubia go. Gdy wiadomość dociera do Rosji, jej bajka staje się zagrożona, gdy rodzice wyruszają do Nowego Jo",
-      "poster": "https://image.tmdb.org/t/p/w500/v1W88wf5jjMIh3XPluUjWGWHQ0S.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/88nIQnyDyYfEpR7s9hwbfhJuxK9.jpg",
-      "releaseInfo": "2024",
-      "imdbRating": "7.4",
-      "genres": [
-        "Dramat",
-        "Komedia",
         "Romans"
       ]
     },
@@ -44,22 +43,6 @@
       "genres": [
         "Dramat",
         "Romans"
-      ]
-    },
-    {
-      "id": "tt14230458",
-      "type": "movie",
-      "name": "Biedne istoty",
-      "posterShape": "poster",
-      "description": "\"Biedne istoty\" w reżyserii Yorgosa Lanthimosa to niesamowita opowieść o ewolucji Belli Baxter (Emma Stone), młodej kobiety, która zostaje przywrócona do życia przez genialnego i niekonwencjonalnego naukowca, doktora Godwina Baxtera (Willem",
-      "poster": "https://image.tmdb.org/t/p/w500/avGy3y80hhM9D6wfXXOuzEKIME0.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/zh6IdheEYinU4TPtorWsjx6qPQE.jpg",
-      "releaseInfo": "2023",
-      "imdbRating": "7.7",
-      "genres": [
-        "Sci-Fi",
-        "Romans",
-        "Komedia"
       ]
     },
     {
@@ -125,19 +108,19 @@
       ]
     },
     {
-      "id": "tt33296751",
+      "id": "tt10375624",
       "type": "movie",
-      "name": "Stroiciel sejfów",
+      "name": "Wiadomości dla Isabelle",
       "posterShape": "poster",
-      "description": "Utalentowany stroiciel fortepianów, zmagający się z nadwrażliwością słuchową, niespodziewanie odkrywa w sobie talent do otwierania sejfów, co całkowicie wywraca jego życie do góry nogami.",
-      "poster": "https://image.tmdb.org/t/p/w500/5OvA3i9wZs5jHu0DCrfmXlzAM67.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/y04gpYp8rJoUud6vf8okqHIdP4V.jpg",
+      "description": "Zabawne wyznania młodej kobiety nagrywane na pocztę głosową jej zmarłej siostry przez przypadek trafiają do nieznajomego, który zaczyna się w niej zakochiwać.",
+      "poster": "https://image.tmdb.org/t/p/w500/canZTWSxACSnAluir3dCtMxKpA1.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/2WU6Y6aonzD6uAaCmNnEFlesxxJ.jpg",
       "releaseInfo": "2026",
       "imdbRating": "7.2",
       "genres": [
-        "Kryminał",
         "Romans",
-        "Muzyczny"
+        "Komedia",
+        "Dramat"
       ]
     },
     {
@@ -153,6 +136,22 @@
       "genres": [
         "Romans",
         "Komedia"
+      ]
+    },
+    {
+      "id": "tt33296751",
+      "type": "movie",
+      "name": "Stroiciel sejfów",
+      "posterShape": "poster",
+      "description": "Utalentowany stroiciel fortepianów, zmagający się z nadwrażliwością słuchową, niespodziewanie odkrywa w sobie talent do otwierania sejfów, co całkowicie wywraca jego życie do góry nogami.",
+      "poster": "https://image.tmdb.org/t/p/w500/5OvA3i9wZs5jHu0DCrfmXlzAM67.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/y04gpYp8rJoUud6vf8okqHIdP4V.jpg",
+      "releaseInfo": "2026",
+      "imdbRating": "7.2",
+      "genres": [
+        "Kryminał",
+        "Romans",
+        "Muzyczny"
       ]
     },
     {

@@ -1,19 +1,19 @@
 {
   "metas": [
     {
-      "id": "tt0317705",
+      "id": "tt0441773",
       "type": "movie",
-      "name": "Iniemamocni",
+      "name": "Kung Fu Panda",
       "posterShape": "poster",
-      "description": "🔊 PL dubbing lub lektor\n\nPan Parr, kiedyś znany powszechnie jako \"Iniemamocny\", oraz jego żona Helen, prowadzą życie emerytowanej pary superbohaterów. Zostali zmuszeni do zaniechania swej działalności piętnaście lat wcześniej i dziś spokojnie mieszkają na przedmieś",
-      "poster": "https://image.tmdb.org/t/p/w500/40JNHA9ACAimzP8fFoD8Lf80Eee.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/lxwzY9vNwjDgxWKt3zZ6zcU6rEJ.jpg",
-      "releaseInfo": "2004",
-      "imdbRating": "8.0",
+      "description": "✨ AI Pick: Niezdarny miś Panda zostaje mistrzem sztuk walki!\n\n🔊 PL dubbing lub lektor\n\nOsadzona w legendarnym świecie starożytnych Chin, jest to opowieść o Po, bohaterze mimo woli, który wkracza w hermetyczny świat mistrzów sztuk walki ucząc się, że nie ma niczego niemożliwego, dla tego kto wierzy w sukces.",
+      "poster": "https://image.tmdb.org/t/p/w500/wWt4JYXTg5Wr3xBW2phBrMKgp3x.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/qdthf9WrRDSaIkGVQGhhJ9pz1hn.jpg",
+      "releaseInfo": "2008",
+      "imdbRating": "7.6",
       "genres": [
         "Akcja",
-        "Przygodowy",
         "Animacja",
+        "Komedia",
         "Familijny"
       ]
     },
@@ -22,7 +22,7 @@
       "type": "movie",
       "name": "Jak wytresować smoka 2",
       "posterShape": "poster",
-      "description": "🔊 PL dubbing lub lektor\n\nW drugim rozdziale porywającej trylogii JAK WYTRESOWAĆ SMOKA powracamy do fantastycznego świata Czkawki i Szczerbatka w pięć lat po tym, jak udało im się zjednoczyć smoki i wikingów na wyspie Berk. Podczas gdy Astrid i pozostali biorą udzia",
+      "description": "✨ AI Pick: Kolejna odsłona podniebnych wyścigów i smoczych przygód.\n\n🔊 PL dubbing lub lektor\n\nW drugim rozdziale porywającej trylogii JAK WYTRESOWAĆ SMOKA powracamy do fantastycznego świata Czkawki i Szczerbatka w pięć lat po tym, jak udało im się zjednoczyć smoki i wikingów na wyspie Berk. Podczas gdy Astrid i pozostali biorą udzia",
       "poster": "https://image.tmdb.org/t/p/w500/7wtG5mCra9HoNu8PWb9cAukQ03f.jpg",
       "background": "https://image.tmdb.org/t/p/w1280/8AAuJtCzaibYkbE0QVHc8EBsELB.jpg",
       "releaseInfo": "2014",
@@ -36,19 +36,54 @@
       ]
     },
     {
-      "id": "tt0441773",
+      "id": "tt26743210",
       "type": "movie",
-      "name": "Kung Fu Panda",
+      "name": "Jak wytresować smoka",
       "posterShape": "poster",
-      "description": "🔊 PL dubbing lub lektor\n\nOsadzona w legendarnym świecie starożytnych Chin, jest to opowieść o Po, bohaterze mimo woli, który wkracza w hermetyczny świat mistrzów sztuk walki ucząc się, że nie ma niczego niemożliwego, dla tego kto wierzy w sukces.",
-      "poster": "https://image.tmdb.org/t/p/w500/wWt4JYXTg5Wr3xBW2phBrMKgp3x.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/qdthf9WrRDSaIkGVQGhhJ9pz1hn.jpg",
-      "releaseInfo": "2008",
-      "imdbRating": "7.6",
+      "description": "📝 PL lektor lub napisy\n\nNa surowej wyspie Berk, gdzie wikingowie i smoki są zaciekłymi wrogami od pokoleń, Czkawka wyróżnia się, rzucając wyzwanie wiekom tradycji, gdy zaprzyjaźnia się z Szczerbatkiem, budzącym grozę smokiem Nocnej Furii. Ich nieprawdopodobna więź",
+      "poster": "https://image.tmdb.org/t/p/w500/qzkgpqhSSJiJVCSXU2OwwCOUSqu.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/8J6UlIFcU7eZfq9iCLbgc8Auklg.jpg",
+      "releaseInfo": "2025",
+      "imdbRating": "7.7",
+      "genres": [
+        "Fantasy",
+        "Familijny",
+        "Akcja",
+        "Przygodowy"
+      ]
+    },
+    {
+      "id": "tt5109280",
+      "type": "movie",
+      "name": "Raya i ostatni smok",
+      "posterShape": "poster",
+      "description": "🔊 PL dubbing lub lektor\n\nNowy film Walt Disney Animation Studios – „Raya i ostatni smok” zabiera nas w podróż do mitycznej Kumandry, krainy, w której kiedyś, dawno, żyli obok siebie ludzie i smoki. Później, gdy światu zaczęła grozić zagłada, smoki poświęciły się dl",
+      "poster": "https://image.tmdb.org/t/p/w500/2tGKWLmGfC7Y1Vy5a4mUgHEfsqj.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/zmX7ObPaRfiCmY6LMalUb1bJDKj.jpg",
+      "releaseInfo": "2021",
+      "imdbRating": "7.3",
+      "genres": [
+        "Animacja",
+        "Akcja",
+        "Przygodowy",
+        "Fantasy",
+        "Familijny"
+      ]
+    },
+    {
+      "id": "tt0317705",
+      "type": "movie",
+      "name": "Iniemamocni",
+      "posterShape": "poster",
+      "description": "🔊 PL dubbing lub lektor\n\nPan Parr, kiedyś znany powszechnie jako \"Iniemamocny\", oraz jego żona Helen, prowadzą życie emerytowanej pary superbohaterów. Zostali zmuszeni do zaniechania swej działalności piętnaście lat wcześniej i dziś spokojnie mieszkają na przedmieś",
+      "poster": "https://image.tmdb.org/t/p/w500/40JNHA9ACAimzP8fFoD8Lf80Eee.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/lxwzY9vNwjDgxWKt3zZ6zcU6rEJ.jpg",
+      "releaseInfo": "2004",
+      "imdbRating": "8.0",
       "genres": [
         "Akcja",
+        "Przygodowy",
         "Animacja",
-        "Komedia",
         "Familijny"
       ]
     },
@@ -71,24 +106,6 @@
       ]
     },
     {
-      "id": "tt5109280",
-      "type": "movie",
-      "name": "Raya i ostatni smok",
-      "posterShape": "poster",
-      "description": "🔊 PL dubbing lub lektor\n\nNowy film Walt Disney Animation Studios – „Raya i ostatni smok” zabiera nas w podróż do mitycznej Kumandry, krainy, w której kiedyś, dawno, żyli obok siebie ludzie i smoki. Później, gdy światu zaczęła grozić zagłada, smoki poświęciły się dl",
-      "poster": "https://image.tmdb.org/t/p/w500/2tGKWLmGfC7Y1Vy5a4mUgHEfsqj.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/zmX7ObPaRfiCmY6LMalUb1bJDKj.jpg",
-      "releaseInfo": "2021",
-      "imdbRating": "7.3",
-      "genres": [
-        "Animacja",
-        "Akcja",
-        "Przygodowy",
-        "Fantasy",
-        "Familijny"
-      ]
-    },
-    {
       "id": "tt21692408",
       "type": "movie",
       "name": "Kung Fu Panda 4",
@@ -104,40 +121,6 @@
         "Przygodowy",
         "Akcja",
         "Familijny"
-      ]
-    },
-    {
-      "id": "tt3606756",
-      "type": "movie",
-      "name": "Iniemamocni 2",
-      "posterShape": "poster",
-      "description": "🔊 PL dubbing lub lektor\n\nW rodzinie Iniemamocnych przyszła kolej na zmiany! Podczas gdy Helen rozwija swoją karierę zawodową, jej mąż Bob zostaje w domu z dziećmi realizując się w zaciszu domowych pieleszy. Ta nowa sytuacja jest trudna dla wszystkich, a pączkujące",
-      "poster": "https://image.tmdb.org/t/p/w500/xmLadOFQEibY0XFQ28NGf7AP76a.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/mabuNsGJgRuCTuGqjFkWe1xdu19.jpg",
-      "releaseInfo": "2018",
-      "imdbRating": "7.5",
-      "genres": [
-        "Akcja",
-        "Przygodowy",
-        "Animacja",
-        "Familijny"
-      ]
-    },
-    {
-      "id": "tt26743210",
-      "type": "movie",
-      "name": "Jak wytresować smoka",
-      "posterShape": "poster",
-      "description": "📝 PL lektor lub napisy\n\nNa surowej wyspie Berk, gdzie wikingowie i smoki są zaciekłymi wrogami od pokoleń, Czkawka wyróżnia się, rzucając wyzwanie wiekom tradycji, gdy zaprzyjaźnia się z Szczerbatkiem, budzącym grozę smokiem Nocnej Furii. Ich nieprawdopodobna więź",
-      "poster": "https://image.tmdb.org/t/p/w500/qzkgpqhSSJiJVCSXU2OwwCOUSqu.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/8J6UlIFcU7eZfq9iCLbgc8Auklg.jpg",
-      "releaseInfo": "2025",
-      "imdbRating": "7.7",
-      "genres": [
-        "Fantasy",
-        "Familijny",
-        "Akcja",
-        "Przygodowy"
       ]
     },
     {
