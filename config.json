@@ -7,9 +7,9 @@
   "blocked_countries_hard": ["JP", "KR", "KP", "IN"],
   "blocked_languages_hard": ["ja", "ko", "hi", "ta", "te", "ml", "kn", "bn", "mr", "pa", "gu", "or", "as"],
   "gemini_models": [
+    "gemini-3.8-flash",
     "gemini-3.5-flash-lite",
     "gemini-3.6-flash",
-    "gemini-3.8-flash",
     "gemini-4-hydrogen"
   ],
   "simkl": {
