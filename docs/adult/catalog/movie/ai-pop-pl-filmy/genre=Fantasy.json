@@ -1,22 +1,6 @@
 {
   "metas": [
     {
-      "id": "tt0120737",
-      "type": "movie",
-      "name": "Władca Pierścieni: Drużyna Pierścienia",
-      "posterShape": "poster",
-      "description": "Ekranizacja pierwszej części trylogii Tolkiena, \"Drużyna Pierścienia\" zapoznaje widzów z czarodziejskim światem Śródziemia i jego mieszkańcami - ludźmi, hobbitami, elfami, krasnoludami, czarodziejami, trollami i orkami. W tej części trylogi",
-      "poster": "https://image.tmdb.org/t/p/w500/bjWRzhXUXTNPnwptBkXQzCflVBE.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/oiwc338EoBgS4sEI2ixAny4KQKg.jpg",
-      "releaseInfo": "2001",
-      "imdbRating": "8.9",
-      "genres": [
-        "Przygodowy",
-        "Fantasy",
-        "Akcja"
-      ]
-    },
-    {
       "id": "tt29611136",
       "type": "movie",
       "name": "Wiklinowy mąż",
@@ -82,22 +66,6 @@
       ]
     },
     {
-      "id": "tt9376612",
-      "type": "movie",
-      "name": "Shang-Chi i legenda dziesięciu pierścieni",
-      "posterShape": "poster",
-      "description": "Wywodzący się z legendarnego rodu 14-letni Shang-Chi (Simu Liu) po traumatycznych wydarzeniach z dzieciństwa ucieka do San Francisco, by tam zacząć z dala od swojej rodziny nowe, zwyczajne życie. Przeszłość jednak nie chce o nim zapomnieć.",
-      "poster": "https://image.tmdb.org/t/p/w500/aNRsP3d6UYrbO1XxGE0zYBZUihq.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/r7K6Xt0RX4Mw0cAbZVw5cyb1Tux.jpg",
-      "releaseInfo": "2021",
-      "imdbRating": "7.3",
-      "genres": [
-        "Akcja",
-        "Przygodowy",
-        "Fantasy"
-      ]
-    },
-    {
       "id": "tt0363771",
       "type": "movie",
       "name": "Opowieści z Narnii: Lew, Czarownica i stara szafa",
@@ -110,6 +78,22 @@
       "genres": [
         "Przygodowy",
         "Familijny",
+        "Fantasy"
+      ]
+    },
+    {
+      "id": "tt9376612",
+      "type": "movie",
+      "name": "Shang-Chi i legenda dziesięciu pierścieni",
+      "posterShape": "poster",
+      "description": "Wywodzący się z legendarnego rodu 14-letni Shang-Chi (Simu Liu) po traumatycznych wydarzeniach z dzieciństwa ucieka do San Francisco, by tam zacząć z dala od swojej rodziny nowe, zwyczajne życie. Przeszłość jednak nie chce o nim zapomnieć.",
+      "poster": "https://image.tmdb.org/t/p/w500/aNRsP3d6UYrbO1XxGE0zYBZUihq.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/r7K6Xt0RX4Mw0cAbZVw5cyb1Tux.jpg",
+      "releaseInfo": "2021",
+      "imdbRating": "7.3",
+      "genres": [
+        "Akcja",
+        "Przygodowy",
         "Fantasy"
       ]
     },
@@ -127,6 +111,22 @@
         "Przygodowy",
         "Fantasy",
         "Akcja"
+      ]
+    },
+    {
+      "id": "tt1517268",
+      "type": "movie",
+      "name": "Barbie",
+      "posterShape": "poster",
+      "description": "Barbieland to bajkowa kraina, w której każda Barbie odnosi niesamowite sukcesy, wiodąc bajkowe życie pełne zabawy, brokatu i pięknych kreacji! Nieodłącznym elementem codzienności każdej lalki jest radość i tocząca się dookoła niej egzystenc",
+      "poster": "https://image.tmdb.org/t/p/w500/iuFNMS8U5cb6xfzi51Dbkovj7vM.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/1esAE8sLJRWWFsLLeh5r3g2WanI.jpg",
+      "releaseInfo": "2023",
+      "imdbRating": "6.8",
+      "genres": [
+        "Komedia",
+        "Przygodowy",
+        "Fantasy"
       ]
     },
     {
@@ -160,22 +160,6 @@
         "Akcja",
         "Przygodowy",
         "Komedia",
-        "Fantasy"
-      ]
-    },
-    {
-      "id": "tt1517268",
-      "type": "movie",
-      "name": "Barbie",
-      "posterShape": "poster",
-      "description": "Barbieland to bajkowa kraina, w której każda Barbie odnosi niesamowite sukcesy, wiodąc bajkowe życie pełne zabawy, brokatu i pięknych kreacji! Nieodłącznym elementem codzienności każdej lalki jest radość i tocząca się dookoła niej egzystenc",
-      "poster": "https://image.tmdb.org/t/p/w500/iuFNMS8U5cb6xfzi51Dbkovj7vM.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/1esAE8sLJRWWFsLLeh5r3g2WanI.jpg",
-      "releaseInfo": "2023",
-      "imdbRating": "6.8",
-      "genres": [
-        "Komedia",
-        "Przygodowy",
         "Fantasy"
       ]
     },

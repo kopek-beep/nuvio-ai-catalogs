@@ -1,11 +1,26 @@
 {
   "metas": [
     {
+      "id": "tt1190689",
+      "type": "series",
+      "name": "Siostra Jackie",
+      "posterShape": "poster",
+      "description": "✨ AI Pick: Mroczny, pełny wad portret uzależnionej pielgrzymki balansującej na krawędzi.\n\n[Zakończony · 7 sez.]\n\nJackie jest uzależnioną od narkotyków pielęgniarką, która balansuje pomiędzy wymagającym życiem zawodowym a problemami osobistymi.",
+      "poster": "https://image.tmdb.org/t/p/w500/efKrmVB9Jwmh6HxFjED6FyeOUpW.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/lyybuNTSkI4vJZdccpinuj7vxCU.jpg",
+      "releaseInfo": "2009",
+      "imdbRating": "7.9",
+      "genres": [
+        "Dramat",
+        "Komedia"
+      ]
+    },
+    {
       "id": "tt14452776",
       "type": "series",
       "name": "The Bear",
       "posterShape": "poster",
-      "description": "✨ AI Pick: Gęsty, nerwowy i niezwykle autentyczny dramat kuchenny o walce z codziennym chaosem.\n\n[Zakończony · 5 sez.]\n\nCarmy, młody szef kuchni, powraca do Chicago, aby poprowadzić rodzinny biznes – bar z kanapkami. Próbując odmienić losy baru i siebie samego, pracuje z nieokrzesaną ekipą, która w końcu okazuje się być jego rodziną z wyboru.",
+      "description": "[Zakończony · 5 sez.]\n\nCarmy, młody szef kuchni, powraca do Chicago, aby poprowadzić rodzinny biznes – bar z kanapkami. Próbując odmienić losy baru i siebie samego, pracuje z nieokrzesaną ekipą, która w końcu okazuje się być jego rodziną z wyboru.",
       "poster": "https://image.tmdb.org/t/p/w500/eKfVzzEazSIjJMrw9ADa2x8ksLz.jpg",
       "background": "https://image.tmdb.org/t/p/w1280/aJtG4txtmiRHwAAqENQHZvBs6kY.jpg",
       "releaseInfo": "2022",
@@ -27,21 +42,6 @@
       "imdbRating": "8.0",
       "genres": [
         "Kryminał",
-        "Dramat",
-        "Komedia"
-      ]
-    },
-    {
-      "id": "tt1190689",
-      "type": "series",
-      "name": "Siostra Jackie",
-      "posterShape": "poster",
-      "description": "[Zakończony · 7 sez.]\n\nJackie jest uzależnioną od narkotyków pielęgniarką, która balansuje pomiędzy wymagającym życiem zawodowym a problemami osobistymi.",
-      "poster": "https://image.tmdb.org/t/p/w500/efKrmVB9Jwmh6HxFjED6FyeOUpW.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/lyybuNTSkI4vJZdccpinuj7vxCU.jpg",
-      "releaseInfo": "2009",
-      "imdbRating": "7.9",
-      "genres": [
         "Dramat",
         "Komedia"
       ]
@@ -89,20 +89,6 @@
       ]
     },
     {
-      "id": "tt0098904",
-      "type": "series",
-      "name": "Kroniki Seinfelda",
-      "posterShape": "poster",
-      "description": "[Zakończony · 9 sez.]\n\nSerial opowiada o przygodach czwórki znajomych: Elaine, Jerry`ego, Kramera, i Georga.",
-      "poster": "https://image.tmdb.org/t/p/w500/5hKrI8ZWrIlax6Mw5HibjcEAAFD.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/tMRdEsMg9MyXAkcufK9YJEeIaNW.jpg",
-      "releaseInfo": "1989",
-      "imdbRating": "8.8",
-      "genres": [
-        "Komedia"
-      ]
-    },
-    {
       "id": "tt0108778",
       "type": "series",
       "name": "Przyjaciele",
@@ -117,29 +103,15 @@
       ]
     },
     {
-      "id": "tt0460649",
+      "id": "tt0098904",
       "type": "series",
-      "name": "Jak poznałem waszą matkę",
+      "name": "Kroniki Seinfelda",
       "posterShape": "poster",
-      "description": "[Zakończony · 9 sez.]\n\n\"How I Met Your Mother\" to telewizyjny serial komediowy, opowiadający o (nie)szczęśliwych próbach \"zdobycia\" odpowiedniej narzeczonej przez Teda, głównego bohatera. Poznajemy go w momencie, kiedy jego najlepszy przyjaciel Marshall, student",
-      "poster": "https://image.tmdb.org/t/p/w500/b34jPzmB0wZy7EjUZoleXOl2RRI.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/3f8aW6vcYRP6mTZdgXm83BiuB9t.jpg",
-      "releaseInfo": "2005",
-      "imdbRating": "8.3",
-      "genres": [
-        "Komedia"
-      ]
-    },
-    {
-      "id": "tt1826940",
-      "type": "series",
-      "name": "Jess i chłopaki",
-      "posterShape": "poster",
-      "description": "[Zakończony · 7 sez.]\n\nSerial w komediowy sposób opowiada o przejściach, z jakimi Jessica Day musi poradzić sobie po tym, jak jej chłopak niespodziewanie z nią zerwał. Pomagają jej w tym trzej nowi współlokatorzy: barman Nick, profesjonalny uwodziciel Schmidt i b",
-      "poster": "https://image.tmdb.org/t/p/w500/zCphfbBOn8pev73mu4PslbUgnuL.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/959IFVeGqz2M6qGvQ1RxN2r6Mq6.jpg",
-      "releaseInfo": "2011",
-      "imdbRating": "7.8",
+      "description": "[Zakończony · 9 sez.]\n\nSerial opowiada o przygodach czwórki znajomych: Elaine, Jerry`ego, Kramera, i Georga.",
+      "poster": "https://image.tmdb.org/t/p/w500/5hKrI8ZWrIlax6Mw5HibjcEAAFD.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/tMRdEsMg9MyXAkcufK9YJEeIaNW.jpg",
+      "releaseInfo": "1989",
+      "imdbRating": "8.8",
       "genres": [
         "Komedia"
       ]
@@ -159,6 +131,20 @@
       ]
     },
     {
+      "id": "tt0460649",
+      "type": "series",
+      "name": "Jak poznałem waszą matkę",
+      "posterShape": "poster",
+      "description": "[Zakończony · 9 sez.]\n\n\"How I Met Your Mother\" to telewizyjny serial komediowy, opowiadający o (nie)szczęśliwych próbach \"zdobycia\" odpowiedniej narzeczonej przez Teda, głównego bohatera. Poznajemy go w momencie, kiedy jego najlepszy przyjaciel Marshall, student",
+      "poster": "https://image.tmdb.org/t/p/w500/b34jPzmB0wZy7EjUZoleXOl2RRI.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/3f8aW6vcYRP6mTZdgXm83BiuB9t.jpg",
+      "releaseInfo": "2005",
+      "imdbRating": "8.3",
+      "genres": [
+        "Komedia"
+      ]
+    },
+    {
       "id": "tt1439629",
       "type": "series",
       "name": "Community",
@@ -170,6 +156,54 @@
       "imdbRating": "8.5",
       "genres": [
         "Komedia"
+      ]
+    },
+    {
+      "id": "tt1826940",
+      "type": "series",
+      "name": "Jess i chłopaki",
+      "posterShape": "poster",
+      "description": "[Zakończony · 7 sez.]\n\nSerial w komediowy sposób opowiada o przejściach, z jakimi Jessica Day musi poradzić sobie po tym, jak jej chłopak niespodziewanie z nią zerwał. Pomagają jej w tym trzej nowi współlokatorzy: barman Nick, profesjonalny uwodziciel Schmidt i b",
+      "poster": "https://image.tmdb.org/t/p/w500/zCphfbBOn8pev73mu4PslbUgnuL.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/959IFVeGqz2M6qGvQ1RxN2r6Mq6.jpg",
+      "releaseInfo": "2011",
+      "imdbRating": "7.8",
+      "genres": [
+        "Komedia"
+      ]
+    },
+    {
+      "id": "tt0115082",
+      "type": "series",
+      "name": "Trzecia planeta od słońca",
+      "posterShape": "poster",
+      "description": "[Zakończony · 6 sez.]\n\nPrzezabawne perypetie pozaziemskiej załogi kosmicznej, która przybrawszy ludzką postać ma za zadanie na tyle w topić się w otoczenie, by jak najlepiej móc się do niego dostosować głównie pod kątem stosunków społeczno-kulturowych. Niestety i",
+      "poster": "https://image.tmdb.org/t/p/w500/7lEGpKkLnjT3ADanCNHnpSEOaU4.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/adsc78pBssCRr3iTgzxgdCPI1v2.jpg",
+      "releaseInfo": "1996",
+      "imdbRating": "7.8",
+      "genres": [
+        "Familijny",
+        "Sci-Fi & Fantasy",
+        "Komedia",
+        "Dramat"
+      ]
+    },
+    {
+      "id": "tt2861424",
+      "type": "series",
+      "name": "Rick i Morty",
+      "posterShape": "poster",
+      "description": "[W trakcie · 9 sez.]\n\nGłównymi bohaterami są dziadek i wnuczek. Dziadek, Rick, to szalony wynalazca, który podróżuje przez odległe światy z taką swobodą, z jaką inni dziadkowie spacerują po parku. Wnuczek, Morty, to zwykły dzieciak, zakochany w koleżance z klasy",
+      "poster": "https://image.tmdb.org/t/p/w500/uoWZzv4ZAE3va25VmscOjymXr2o.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/iFOkrSrJRwE27PwbyQeYLlMJXzw.jpg",
+      "releaseInfo": "2013",
+      "imdbRating": "9.0",
+      "genres": [
+        "Animacja",
+        "Komedia",
+        "Sci-Fi & Fantasy",
+        "Akcja i Przygoda"
       ]
     },
     {
@@ -188,20 +222,6 @@
       ]
     },
     {
-      "id": "tt4087032",
-      "type": "series",
-      "name": "Good Mythical Morning",
-      "posterShape": "poster",
-      "description": "[W trakcie · 31 sez.]\n\nTwo \"Internetainers\" (Rhett & Link) go far out and do the weirdest things, giving you a daily dose of casual comedy every Monday-Friday.",
-      "poster": "https://image.tmdb.org/t/p/w500/jMpBQr2aNOFAI6wsC47zsOG6qOh.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/hvFCS0dMeC3ffiF4uYTKzUAkvYL.jpg",
-      "releaseInfo": "2012",
-      "imdbRating": "8.7",
-      "genres": [
-        "Komedia"
-      ]
-    },
-    {
       "id": "tt0852863",
       "type": "series",
       "name": "Fineasz i Ferb",
@@ -216,6 +236,20 @@
         "Komedia",
         "Familijny",
         "Sci-Fi & Fantasy"
+      ]
+    },
+    {
+      "id": "tt4087032",
+      "type": "series",
+      "name": "Good Mythical Morning",
+      "posterShape": "poster",
+      "description": "[W trakcie · 31 sez.]\n\nTwo \"Internetainers\" (Rhett & Link) go far out and do the weirdest things, giving you a daily dose of casual comedy every Monday-Friday.",
+      "poster": "https://image.tmdb.org/t/p/w500/jMpBQr2aNOFAI6wsC47zsOG6qOh.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/hvFCS0dMeC3ffiF4uYTKzUAkvYL.jpg",
+      "releaseInfo": "2012",
+      "imdbRating": "8.7",
+      "genres": [
+        "Komedia"
       ]
     },
     {
@@ -251,21 +285,6 @@
       ]
     },
     {
-      "id": "tt0397306",
-      "type": "series",
-      "name": "Amerykański tata",
-      "posterShape": "poster",
-      "description": "[W trakcie · 22 sez.]\n\nPrzygody Stana Smitha, niezwykle konserwatywnego agenta CIA i jego rodziny - żona z miłości do Stana ukrywa swoją skłonność do imprezowania. Córka ma wybitnie liberalne poglądy.",
-      "poster": "https://image.tmdb.org/t/p/w500/aRLscf4E9LH6qQwrr9C6c7PGzxU.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/iLhBqngZEjmIqVpnAFCsNtfEf3Z.jpg",
-      "releaseInfo": "2005",
-      "imdbRating": "7.4",
-      "genres": [
-        "Animacja",
-        "Komedia"
-      ]
-    },
-    {
       "id": "tt0410975",
       "type": "series",
       "name": "Gotowe na wszystko",
@@ -278,6 +297,21 @@
       "genres": [
         "Tajemnica",
         "Dramat",
+        "Komedia"
+      ]
+    },
+    {
+      "id": "tt0397306",
+      "type": "series",
+      "name": "Amerykański tata",
+      "posterShape": "poster",
+      "description": "[W trakcie · 22 sez.]\n\nPrzygody Stana Smitha, niezwykle konserwatywnego agenta CIA i jego rodziny - żona z miłości do Stana ukrywa swoją skłonność do imprezowania. Córka ma wybitnie liberalne poglądy.",
+      "poster": "https://image.tmdb.org/t/p/w500/aRLscf4E9LH6qQwrr9C6c7PGzxU.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/iLhBqngZEjmIqVpnAFCsNtfEf3Z.jpg",
+      "releaseInfo": "2005",
+      "imdbRating": "7.4",
+      "genres": [
+        "Animacja",
         "Komedia"
       ]
     },
@@ -374,23 +408,6 @@
       ]
     },
     {
-      "id": "tt1888075",
-      "type": "series",
-      "name": "Śmierć pod palmami",
-      "posterShape": "poster",
-      "description": "[W trakcie · 15 sez.]\n\nDetektyw Richard Poole zostaje przeniesiony z Londynu na Saint-Marie na Karaibach, gdzie klimat mu raczej nie odpowiada.",
-      "poster": "https://image.tmdb.org/t/p/w500/ftLTZzhAz0QryY9J5wZTCRot5Q3.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/nCwAmyCcA6w1ZFjKrmwCRPiy4gt.jpg",
-      "releaseInfo": "2011",
-      "imdbRating": "7.8",
-      "genres": [
-        "Komedia",
-        "Kryminał",
-        "Dramat",
-        "Tajemnica"
-      ]
-    },
-    {
       "id": "tt0118375",
       "type": "series",
       "name": "Bobby kontra wapniaki",
@@ -406,18 +423,20 @@
       ]
     },
     {
-      "id": "tt0247102",
+      "id": "tt1888075",
       "type": "series",
-      "name": "Przyjaciółki",
+      "name": "Śmierć pod palmami",
       "posterShape": "poster",
-      "description": "[Zakończony · 8 sez.]\n\nA friend group of black women face life's tests and triumphs together. From dating to divorce, and friends to family to relationships, Joan, Maya, Lynn and Toni support each other despite their differing backgrounds.",
-      "poster": "https://image.tmdb.org/t/p/w500/buFnsyWEg4pPR7dco5Vbsm6HCIY.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/lJEItmoc7bdqvA0yS5quuBIwW0N.jpg",
-      "releaseInfo": "2000",
-      "imdbRating": "7.5",
+      "description": "[W trakcie · 15 sez.]\n\nDetektyw Richard Poole zostaje przeniesiony z Londynu na Saint-Marie na Karaibach, gdzie klimat mu raczej nie odpowiada.",
+      "poster": "https://image.tmdb.org/t/p/w500/ftLTZzhAz0QryY9J5wZTCRot5Q3.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/nCwAmyCcA6w1ZFjKrmwCRPiy4gt.jpg",
+      "releaseInfo": "2011",
+      "imdbRating": "7.8",
       "genres": [
+        "Komedia",
+        "Kryminał",
         "Dramat",
-        "Komedia"
+        "Tajemnica"
       ]
     },
     {
@@ -436,18 +455,18 @@
       ]
     },
     {
-      "id": "tt0106004",
+      "id": "tt0247102",
       "type": "series",
-      "name": "Frasier",
+      "name": "Przyjaciółki",
       "posterShape": "poster",
-      "description": "[Zakończony · 11 sez.]\n\nEkscentryczny terapeuta z Bostonu przeprowadza się do Seattle, aby zacząć życie od nowa. Dzieli się wiedzą w swoim programie radiowym i przeżywa problemy w życiu prywatnym.",
-      "poster": "https://image.tmdb.org/t/p/w500/gYAb6GCVEFsU9hzMCG5rxaxoIv3.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/4FqKFhF4BrNsrK3EdRpVJofVqCp.jpg",
-      "releaseInfo": "1993",
-      "imdbRating": "8.2",
+      "description": "[Zakończony · 8 sez.]\n\nA friend group of black women face life's tests and triumphs together. From dating to divorce, and friends to family to relationships, Joan, Maya, Lynn and Toni support each other despite their differing backgrounds.",
+      "poster": "https://image.tmdb.org/t/p/w500/buFnsyWEg4pPR7dco5Vbsm6HCIY.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/lJEItmoc7bdqvA0yS5quuBIwW0N.jpg",
+      "releaseInfo": "2000",
+      "imdbRating": "7.5",
       "genres": [
-        "Komedia",
-        "Familijny"
+        "Dramat",
+        "Komedia"
       ]
     },
     {
@@ -468,17 +487,18 @@
       ]
     },
     {
-      "id": "tt0264235",
+      "id": "tt0106004",
       "type": "series",
-      "name": "Pohamuj entuzjazm",
+      "name": "Frasier",
       "posterShape": "poster",
-      "description": "[Zakończony · 12 sez.]\n\nZwariowana, nieskryptowana komiczna wizja Larry'ego Davida, który gra samego siebie w równoległym wszechświecie, w którym nie może zrobić niczego dobrze, a według jego standardów nikt inny nie może.",
-      "poster": "https://image.tmdb.org/t/p/w500/70uCNlHhlDEspgmYm71kLTzyjGB.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/u98PeujOJCXCowph9mxRzo9Nw1s.jpg",
-      "releaseInfo": "2000",
-      "imdbRating": "8.8",
+      "description": "[Zakończony · 11 sez.]\n\nEkscentryczny terapeuta z Bostonu przeprowadza się do Seattle, aby zacząć życie od nowa. Dzieli się wiedzą w swoim programie radiowym i przeżywa problemy w życiu prywatnym.",
+      "poster": "https://image.tmdb.org/t/p/w500/gYAb6GCVEFsU9hzMCG5rxaxoIv3.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/4FqKFhF4BrNsrK3EdRpVJofVqCp.jpg",
+      "releaseInfo": "1993",
+      "imdbRating": "8.2",
       "genres": [
-        "Komedia"
+        "Komedia",
+        "Familijny"
       ]
     },
     {
@@ -496,6 +516,35 @@
         "Komedia",
         "Akcja i Przygoda",
         "Sci-Fi & Fantasy"
+      ]
+    },
+    {
+      "id": "tt15203646",
+      "type": "series",
+      "name": "Małpi biznes",
+      "posterShape": "poster",
+      "description": "[W trakcie · 2 sez.]\n\nByły detektyw, a obecnie kontroler w branży gastronomicznej na południowej Florydzie zostaje wciągnięty w świat pełen chciwości i korupcji, gdy turysta znajduje odcięte ramię podczas wędkowania. Pojawia się też małpa.",
+      "poster": "https://image.tmdb.org/t/p/w500/gU96A8DOp7uheyDSfJGAKwlQgXk.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/p9pvP3f2e5IeR6HOwqwumEU38lh.jpg",
+      "releaseInfo": "2024",
+      "imdbRating": "7.4",
+      "genres": [
+        "Komedia",
+        "Kryminał"
+      ]
+    },
+    {
+      "id": "tt0264235",
+      "type": "series",
+      "name": "Pohamuj entuzjazm",
+      "posterShape": "poster",
+      "description": "[Zakończony · 12 sez.]\n\nZwariowana, nieskryptowana komiczna wizja Larry'ego Davida, który gra samego siebie w równoległym wszechświecie, w którym nie może zrobić niczego dobrze, a według jego standardów nikt inny nie może.",
+      "poster": "https://image.tmdb.org/t/p/w500/70uCNlHhlDEspgmYm71kLTzyjGB.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/u98PeujOJCXCowph9mxRzo9Nw1s.jpg",
+      "releaseInfo": "2000",
+      "imdbRating": "8.8",
+      "genres": [
+        "Komedia"
       ]
     },
     {
@@ -529,21 +578,6 @@
         "Animacja",
         "Komedia",
         "Familijny"
-      ]
-    },
-    {
-      "id": "tt0238784",
-      "type": "series",
-      "name": "Kochane kłopoty",
-      "posterShape": "poster",
-      "description": "[Anulowany · 7 sez.]\n\nWyjątkowo niezależna samotna matka Lorelai wychowuje ambitną i utalentowaną córkę Rory, nie szczędząc widzom błyskotliwych ripost.",
-      "poster": "https://image.tmdb.org/t/p/w500/IdroFcwIlviSW5jE2In5AgqpzI.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/8U2ndZrneigI2zkvGuTJtt1ZsxK.jpg",
-      "releaseInfo": "2000",
-      "imdbRating": "8.2",
-      "genres": [
-        "Komedia",
-        "Dramat"
       ]
     }
   ]

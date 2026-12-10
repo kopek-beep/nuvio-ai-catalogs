@@ -5,7 +5,7 @@
       "type": "movie",
       "name": "Przesłuchanie",
       "posterShape": "poster",
-      "description": "✨ AI Pick: Poruszający, brutalnie realistyczny dramat polityczny o niszczącej sile systemu.\n\nArtystka kabaretowa zostaje upita w restauracji przez dwóch mężczyzn, a następnie przewieziona do więzienia. SB żąda od niej zeznań obciążających kolegę z zespołu. W ciągu długich miesięcy okrutnego śledztwa trwa zmaganie oprawców z ofiarą,",
+      "description": "✨ AI Pick: Wstrząsający, naturalistyczny dramat polityczny o bezdusznym aparacie represji PRL.\n\nArtystka kabaretowa zostaje upita w restauracji przez dwóch mężczyzn, a następnie przewieziona do więzienia. SB żąda od niej zeznań obciążających kolegę z zespołu. W ciągu długich miesięcy okrutnego śledztwa trwa zmaganie oprawców z ofiarą,",
       "poster": "https://image.tmdb.org/t/p/w500/diRFffvdByzXJySKniYeFPKuwbs.jpg",
       "background": "https://image.tmdb.org/t/p/w1280/hTkBjpiUjzhrJEBE6b25hMfA9CW.jpg",
       "releaseInfo": "1989",
@@ -21,7 +21,7 @@
       "type": "movie",
       "name": "Krótki film o zabijaniu",
       "posterShape": "poster",
-      "description": "✨ AI Pick: Bezwzględna i chłodna analiza przemocy oraz kary śmierci w mistrzowskim wykonaniu.\n\nJacek Łazar przyjeżdża do Warszawy. Na peryferiach miasta morduje taksówkarza. Chłopaka broni początkujący adwokat, Piotr Balicki.",
+      "description": "✨ AI Pick: Bezlitosne, surowe studium zbrodni i kary w bezkompromisowej moralnie Warszawie.\n\nJacek Łazar przyjeżdża do Warszawy. Na peryferiach miasta morduje taksówkarza. Chłopaka broni początkujący adwokat, Piotr Balicki.",
       "poster": "https://image.tmdb.org/t/p/w500/a37TeDJ3QQ5nRCndwseRhvj0LsZ.jpg",
       "background": "https://image.tmdb.org/t/p/w1280/wsZm5xX4r2ARPsjz5sRxHh3hA6D.jpg",
       "releaseInfo": "1988",
@@ -32,27 +32,11 @@
       ]
     },
     {
-      "id": "tt0083271",
-      "type": "movie",
-      "name": "Vabank",
-      "posterShape": "poster",
-      "description": "✨ AI Pick: Klasyczna, błyskotliwa polska komedia kryminalna z niezapomnianą intrygą.\n\nDoświadczony kasiarz Henryk Kwinto zbiera grupę włamywaczy, aby obrobić bank Gustawa Kramera. Skok na kasę jest zarazem elementem osobistej zemsty na prezesie banku.",
-      "poster": "https://image.tmdb.org/t/p/w500/9dJWToqtIghRBkC62CldV4JMdeH.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/y4tFR7iZTPJ2pREvDTlTkauvWZ5.jpg",
-      "releaseInfo": "1981",
-      "imdbRating": "7.8",
-      "genres": [
-        "Kryminał",
-        "Komedia",
-        "Historyczny"
-      ]
-    },
-    {
       "id": "tt10804178",
       "type": "movie",
       "name": "Jak zostałem gangsterem. Historia prawdziwa",
       "posterShape": "poster",
-      "description": "✨ AI Pick: Brudne, dynamiczne kino gangsterskie o realiach polskiego półświatka.\n\nAkcja filmu zaczyna się w latach 70. – już wtedy młody Bohater wie, że adrenalina smakuje bardziej niż mleko w proszku. Z czasem odkrywa też pragnienie pieniędzy, władzy i bycia ponad prawem. Rozpoczyna się transformacja, a jego gangsterski",
+      "description": "✨ AI Pick: Surowe, dynamiczne i bezkompromisowe kino gangsterskie o polskim półświatku.\n\nAkcja filmu zaczyna się w latach 70. – już wtedy młody Bohater wie, że adrenalina smakuje bardziej niż mleko w proszku. Z czasem odkrywa też pragnienie pieniędzy, władzy i bycia ponad prawem. Rozpoczyna się transformacja, a jego gangsterski",
       "poster": "https://image.tmdb.org/t/p/w500/kXfR0pprbVDKejYvppgO1U7XN4C.jpg",
       "background": "https://image.tmdb.org/t/p/w1280/pHvHLrbvMogNMH1l7Uon3VzE3px.jpg",
       "releaseInfo": "2019",
@@ -67,7 +51,7 @@
       "type": "movie",
       "name": "Hiacynt",
       "posterShape": "poster",
-      "description": "✨ AI Pick: Mroczny thriller kryminalny z lat 80. dotykający bolesnych tematów tabu.\n\nThriller osadzony w latach 80., który opowie kryminalną historię śledztwa prowadzonego w sprawie seryjnego mordercy gejów. Jego głównym bohaterem będzie Robert, młody milicjant \"z zasadami\", który wpada na trop groźnego przestępcy. W toku ś",
+      "description": "✨ AI Pick: Duszny, mroczny thriller kryminalny osadzony w realiach PRL-owskich prześladowań.\n\nThriller osadzony w latach 80., który opowie kryminalną historię śledztwa prowadzonego w sprawie seryjnego mordercy gejów. Jego głównym bohaterem będzie Robert, młody milicjant \"z zasadami\", który wpada na trop groźnego przestępcy. W toku ś",
       "poster": "https://image.tmdb.org/t/p/w500/pXwRtzeYMi7cw6ed13FfCVAWZKI.jpg",
       "background": "https://image.tmdb.org/t/p/w1280/r2HDWSKdG2gVFg4shNJpjLIYgEW.jpg",
       "releaseInfo": "2021",
@@ -76,6 +60,38 @@
         "Thriller",
         "Kryminał",
         "Tajemnica"
+      ]
+    },
+    {
+      "id": "tt0083271",
+      "type": "movie",
+      "name": "Vabank",
+      "posterShape": "poster",
+      "description": "✨ AI Pick: Klasyczny, inteligentny polski kryminał gangsterski z niezapomnianym klimatem retro.\n\nDoświadczony kasiarz Henryk Kwinto zbiera grupę włamywaczy, aby obrobić bank Gustawa Kramera. Skok na kasę jest zarazem elementem osobistej zemsty na prezesie banku.",
+      "poster": "https://image.tmdb.org/t/p/w500/9dJWToqtIghRBkC62CldV4JMdeH.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/y4tFR7iZTPJ2pREvDTlTkauvWZ5.jpg",
+      "releaseInfo": "1981",
+      "imdbRating": "7.8",
+      "genres": [
+        "Kryminał",
+        "Komedia",
+        "Historyczny"
+      ]
+    },
+    {
+      "id": "tt10886166",
+      "type": "movie",
+      "name": "365 dni",
+      "posterShape": "poster",
+      "description": "Kobieta zostaje porwana przez nieznoszącego sprzeciwu szefa mafii, który daje jej 365 dni na to, by go pokochała.",
+      "poster": "https://image.tmdb.org/t/p/w500/ibaDBJBAvWd4J5lzfbpq1PJ6ZU1.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/29mZ5bR5m2w3xuvwJH7BHMFQQwH.jpg",
+      "releaseInfo": "2020",
+      "imdbRating": "3.3",
+      "genres": [
+        "Romans",
+        "Dramat",
+        "Kryminał"
       ]
     },
     {
@@ -143,6 +159,22 @@
       ]
     },
     {
+      "id": "tt14741860",
+      "type": "movie",
+      "name": "Niebezpieczni dżentelmeni",
+      "posterShape": "poster",
+      "description": "Tadeusz Boy-Żeleński, Witkacy, Joseph Conrad i Bronisław Malinowski, cztery znakomitości zakopiańskiej bohemy, budzą się po mocno zakrapianej, całonocnej imprezie. Głowy pękają im od kaca, nikt nic nie pamięta, a sytuacji nie poprawia znale",
+      "poster": "https://image.tmdb.org/t/p/w500/eOkOcQbDwbKe5ZW9EgWJJZQxBC9.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/2yCy3hUEviStsaTWEKGtIRozf0m.jpg",
+      "releaseInfo": "2023",
+      "imdbRating": "6.1",
+      "genres": [
+        "Komedia",
+        "Kryminał",
+        "Historyczny"
+      ]
+    },
+    {
       "id": "tt0129774",
       "type": "movie",
       "name": "Bandyta",
@@ -155,22 +187,6 @@
       "genres": [
         "Dramat",
         "Kryminał"
-      ]
-    },
-    {
-      "id": "tt14741860",
-      "type": "movie",
-      "name": "Niebezpieczni dżentelmeni",
-      "posterShape": "poster",
-      "description": "Tadeusz Boy-Żeleński, Witkacy, Joseph Conrad i Bronisław Malinowski, cztery znakomitości zakopiańskiej bohemy, budzą się po mocno zakrapianej, całonocnej imprezie. Głowy pękają im od kaca, nikt nic nie pamięta, a sytuacji nie poprawia znale",
-      "poster": "https://image.tmdb.org/t/p/w500/eOkOcQbDwbKe5ZW9EgWJJZQxBC9.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/2yCy3hUEviStsaTWEKGtIRozf0m.jpg",
-      "releaseInfo": "2023",
-      "imdbRating": "6.0",
-      "genres": [
-        "Komedia",
-        "Kryminał",
-        "Historyczny"
       ]
     },
     {

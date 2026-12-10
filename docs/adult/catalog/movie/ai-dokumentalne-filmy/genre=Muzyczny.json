@@ -1,52 +1,6 @@
 {
   "metas": [
     {
-      "id": "tt36150957",
-      "type": "movie",
-      "name": "Oasis: Don't Look Back in Anger",
-      "posterShape": "poster",
-      "description": "Experience the meteoric rise of Oasis through rare footage and untold stories as the band reunites for Oasis Live '25, chronicling their journey from Manchester streets to global rock stardom.",
-      "poster": "https://image.tmdb.org/t/p/w500/5XoHhKZ1IROW6f5UlRpADHnTL2l.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/7Ud7QIJo21odjCaev6V4md9sK16.jpg",
-      "releaseInfo": "2026",
-      "imdbRating": "7.9",
-      "genres": [
-        "Dokumentalny",
-        "Muzyczny"
-      ]
-    },
-    {
-      "id": "tt35076584",
-      "type": "movie",
-      "name": "Ladies & Gentlemen... 50 Years of SNL Music",
-      "posterShape": "poster",
-      "description": "Untold stories behind the culture-defining and newsmaking musical performances, sketches and cameos of the past 50 years.",
-      "poster": "https://image.tmdb.org/t/p/w500/wiIfy2MXau1VPdi6z0Z0oYYT7ne.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/bq9JVp1Bt7paCXWbDwLntQBHAKP.jpg",
-      "releaseInfo": "2025",
-      "imdbRating": "8.1",
-      "genres": [
-        "Muzyczny",
-        "Dokumentalny",
-        "film TV"
-      ]
-    },
-    {
-      "id": "tt35003538",
-      "type": "movie",
-      "name": "EPiC: Elvis Presley in Concert",
-      "posterShape": "poster",
-      "description": "Połączenie filmu dokumentalnego i koncertowego, zrealizowane z wykorzystaniem niewykorzystanych fragmentów filmu „Elvis: That's the Way It Is”, filmu z legendarnego Letniego Festiwalu Elvisa w Las Vegas z 1970 roku oraz filmu z trasy koncer",
-      "poster": "https://image.tmdb.org/t/p/w500/2K2NH5dforjT9kLcUC0eeBpdZkC.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/ttOBvac1oW0OCCfFzZlXh3NeKyl.jpg",
-      "releaseInfo": "2026",
-      "imdbRating": "8.0",
-      "genres": [
-        "Muzyczny",
-        "Dokumentalny"
-      ]
-    },
-    {
       "id": "tt34966650",
       "type": "movie",
       "name": "It's Never Over, Jeff Buckley",
@@ -54,6 +8,21 @@
       "description": "Intymne spojrzenie na wschodzącą gwiazdę o nieziemskim głosie i niezwykłym kunszcie, której nagła śmierć tuż po wydaniu debiutanckiego albumu „Grace\" wstrząsnęła sceną muzyczną lat 90. Dzięki archiwalnym materiałom i zwierzeniom najbliższyc",
       "poster": "https://image.tmdb.org/t/p/w500/cNTJgWj8O45x0KVhXmoQOBSYeCv.jpg",
       "background": "https://image.tmdb.org/t/p/w1280/rU0P9XGl2thKlC7BbOdGc1mQFQ7.jpg",
+      "releaseInfo": "2025",
+      "imdbRating": "7.6",
+      "genres": [
+        "Dokumentalny",
+        "Muzyczny"
+      ]
+    },
+    {
+      "id": "tt26424928",
+      "type": "movie",
+      "name": "Sly wciąż żywy",
+      "posterShape": "poster",
+      "description": "Studium życia i spuścizny Sly & The Family Stone – nowatorskiego zespołu dowodzonego przez charyzmatycznego Slya Stone'a – które ukazuje czasy panowania zespołu, rzucając jednocześnie światło na brzemię, które towarzyszy sukcesowi czarnoskó",
+      "poster": "https://image.tmdb.org/t/p/w500/ayfw8kdAhcW16zH2Dj8ZuzxyVua.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/47tZ5EDrUEePs5DzQ30YsXecmk5.jpg",
       "releaseInfo": "2025",
       "imdbRating": "7.6",
       "genres": [
@@ -92,15 +61,76 @@
       ]
     },
     {
-      "id": "tt26424928",
+      "id": "tt35076584",
       "type": "movie",
-      "name": "Sly wciąż żywy",
+      "name": "Ladies & Gentlemen... 50 Years of SNL Music",
       "posterShape": "poster",
-      "description": "Studium życia i spuścizny Sly & The Family Stone – nowatorskiego zespołu dowodzonego przez charyzmatycznego Slya Stone'a – które ukazuje czasy panowania zespołu, rzucając jednocześnie światło na brzemię, które towarzyszy sukcesowi czarnoskó",
-      "poster": "https://image.tmdb.org/t/p/w500/ayfw8kdAhcW16zH2Dj8ZuzxyVua.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/47tZ5EDrUEePs5DzQ30YsXecmk5.jpg",
+      "description": "Untold stories behind the culture-defining and newsmaking musical performances, sketches and cameos of the past 50 years.",
+      "poster": "https://image.tmdb.org/t/p/w500/wiIfy2MXau1VPdi6z0Z0oYYT7ne.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/bq9JVp1Bt7paCXWbDwLntQBHAKP.jpg",
       "releaseInfo": "2025",
-      "imdbRating": "7.6",
+      "imdbRating": "8.1",
+      "genres": [
+        "Muzyczny",
+        "Dokumentalny",
+        "film TV"
+      ]
+    },
+    {
+      "id": "tt36150957",
+      "type": "movie",
+      "name": "Oasis: Don't Look Back in Anger",
+      "posterShape": "poster",
+      "description": "Experience the meteoric rise of Oasis through rare footage and untold stories as the band reunites for Oasis Live '25, chronicling their journey from Manchester streets to global rock stardom.",
+      "poster": "https://image.tmdb.org/t/p/w500/5XoHhKZ1IROW6f5UlRpADHnTL2l.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/7Ud7QIJo21odjCaev6V4md9sK16.jpg",
+      "releaseInfo": "2026",
+      "imdbRating": "7.9",
+      "genres": [
+        "Dokumentalny",
+        "Muzyczny"
+      ]
+    },
+    {
+      "id": "tt35003538",
+      "type": "movie",
+      "name": "EPiC: Elvis Presley in Concert",
+      "posterShape": "poster",
+      "description": "Połączenie filmu dokumentalnego i koncertowego, zrealizowane z wykorzystaniem niewykorzystanych fragmentów filmu „Elvis: That's the Way It Is”, filmu z legendarnego Letniego Festiwalu Elvisa w Las Vegas z 1970 roku oraz filmu z trasy koncer",
+      "poster": "https://image.tmdb.org/t/p/w500/2K2NH5dforjT9kLcUC0eeBpdZkC.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/ttOBvac1oW0OCCfFzZlXh3NeKyl.jpg",
+      "releaseInfo": "2026",
+      "imdbRating": "8.0",
+      "genres": [
+        "Muzyczny",
+        "Dokumentalny"
+      ]
+    },
+    {
+      "id": "tt10365912",
+      "type": "movie",
+      "name": "Becoming Led Zeppelin",
+      "posterShape": "poster",
+      "description": "Indywidualne losy czterech członków zespołu, którzy poruszali się na scenie muzycznej lat 60., grając w małych klubach w całej Wielkiej Brytanii i wykonując niektóre z największych hitów epoki, aż do ich spotkania latem 1968 r. na próbie, k",
+      "poster": "https://image.tmdb.org/t/p/w500/zK67RUQeVXv01q6E1TnS4g3Hlw2.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/zjqvYpo7SZ23QI8GO77zRO68kEO.jpg",
+      "releaseInfo": "2025",
+      "imdbRating": "7.4",
+      "genres": [
+        "Dokumentalny",
+        "Muzyczny"
+      ]
+    },
+    {
+      "id": "tt36163614",
+      "type": "movie",
+      "name": "Iron Maiden: Burning Ambition",
+      "posterShape": "poster",
+      "description": "Pełnometrażowy dokument przedstawia niezwykłą, pięćdziesięcioletnią drogę zespołu Iron Maiden. Obok członków zespołu w filmie zobaczymy także znanych artystów i wielbicieli grupy, m.in. Javiera Bardema, Larsa Ulricha oraz Chucka D, którzy p",
+      "poster": "https://image.tmdb.org/t/p/w500/yZqhFJDenLfgF1VygOOCNmAdS1P.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/52t7nT1f117FW6gdG32DrQKxpU1.jpg",
+      "releaseInfo": "2026",
+      "imdbRating": "7.3",
       "genres": [
         "Dokumentalny",
         "Muzyczny"
@@ -131,36 +161,6 @@
       "background": "https://image.tmdb.org/t/p/w1280/9n78URb0Q3U8OjXQF98UNaw6MIZ.jpg",
       "releaseInfo": "2025",
       "imdbRating": "7.2",
-      "genres": [
-        "Dokumentalny",
-        "Muzyczny"
-      ]
-    },
-    {
-      "id": "tt36163614",
-      "type": "movie",
-      "name": "Iron Maiden: Burning Ambition",
-      "posterShape": "poster",
-      "description": "Pełnometrażowy dokument przedstawia niezwykłą, pięćdziesięcioletnią drogę zespołu Iron Maiden. Obok członków zespołu w filmie zobaczymy także znanych artystów i wielbicieli grupy, m.in. Javiera Bardema, Larsa Ulricha oraz Chucka D, którzy p",
-      "poster": "https://image.tmdb.org/t/p/w500/yZqhFJDenLfgF1VygOOCNmAdS1P.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/52t7nT1f117FW6gdG32DrQKxpU1.jpg",
-      "releaseInfo": "2026",
-      "imdbRating": "7.3",
-      "genres": [
-        "Dokumentalny",
-        "Muzyczny"
-      ]
-    },
-    {
-      "id": "tt10365912",
-      "type": "movie",
-      "name": "Becoming Led Zeppelin",
-      "posterShape": "poster",
-      "description": "Indywidualne losy czterech członków zespołu, którzy poruszali się na scenie muzycznej lat 60., grając w małych klubach w całej Wielkiej Brytanii i wykonując niektóre z największych hitów epoki, aż do ich spotkania latem 1968 r. na próbie, k",
-      "poster": "https://image.tmdb.org/t/p/w500/zK67RUQeVXv01q6E1TnS4g3Hlw2.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/zjqvYpo7SZ23QI8GO77zRO68kEO.jpg",
-      "releaseInfo": "2025",
-      "imdbRating": "7.4",
       "genres": [
         "Dokumentalny",
         "Muzyczny"

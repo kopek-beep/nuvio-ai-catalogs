@@ -1,6 +1,37 @@
 {
   "metas": [
     {
+      "id": "tt0105430",
+      "type": "movie",
+      "name": "Smacznego, telewizorku",
+      "posterShape": "poster",
+      "description": "🎙️ Polski oryginał\n\nThe TV-obsessed burgomaster of a Polish town and his equally addicted wife are literally sucked into their set, vanishing from the living room. Their three bewildered children must band together to pull Mom and Dad back out of the televisio",
+      "poster": "https://image.tmdb.org/t/p/w500/6ou7fOgICnKwJPm2F91ADh7bZjT.jpg",
+      "releaseInfo": "1992",
+      "imdbRating": "5.0",
+      "genres": [
+        "Komedia",
+        "Familijny",
+        "Sci-Fi"
+      ]
+    },
+    {
+      "id": "tt0107454",
+      "type": "movie",
+      "name": "Łowca. Ostatnie starcie",
+      "posterShape": "poster",
+      "description": "🎙️ Polski oryginał\n\nJanik jest zapalonym graczem gier komputerowych. Jego ojciec jest biznesmenem i nie ma czasu zbyt wiele czasu dla syna. Pewnego dnia w ich życiu pojawiają się Thorn i Gaeth, dwa czarne charaktery, które określają siebie jako przedstawicieli",
+      "poster": "https://image.tmdb.org/t/p/w500/3FfQwXlNsxNMOXM89EiSQOosZLP.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/c6R3YYE2enO5rhxJAV65DRNMlcQ.jpg",
+      "releaseInfo": "1994",
+      "imdbRating": "4.0",
+      "genres": [
+        "Familijny",
+        "Sci-Fi",
+        "film TV"
+      ]
+    },
+    {
       "id": "tt0098058",
       "type": "movie",
       "name": "Pan Samochodzik i praskie tajemnice",
@@ -35,56 +66,6 @@
       ]
     },
     {
-      "id": "tt2054778",
-      "type": "movie",
-      "name": "Hot Wheels AcceleRacers 1: Restart",
-      "posterShape": "poster",
-      "description": "🔊 PL dubbing lub lektor\n\nHot Wheels to najpopularniejsza marka samochodów dla chłopców. Tym razem w filmowej odsłonie: Doktor Peter Tezla odkrywa tajemniczą, starożytna technologię. Wielki wyścig trwa - jeszcze szybszy i bardziej skomplikowany! Film pełnometrażowy.",
-      "poster": "https://image.tmdb.org/t/p/w500/i0k5Biew92QcBgrAW3ho8nXzsbI.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/hUvyLAk7IVqrbXxgxYcqvsrRjso.jpg",
-      "releaseInfo": "2005",
-      "imdbRating": "7.9",
-      "genres": [
-        "Sci-Fi",
-        "Familijny",
-        "Animacja",
-        "Akcja"
-      ]
-    },
-    {
-      "id": "tt0107454",
-      "type": "movie",
-      "name": "Łowca. Ostatnie starcie",
-      "posterShape": "poster",
-      "description": "🎙️ Polski oryginał\n\nJanik jest zapalonym graczem gier komputerowych. Jego ojciec jest biznesmenem i nie ma czasu zbyt wiele czasu dla syna. Pewnego dnia w ich życiu pojawiają się Thorn i Gaeth, dwa czarne charaktery, które określają siebie jako przedstawicieli",
-      "poster": "https://image.tmdb.org/t/p/w500/3FfQwXlNsxNMOXM89EiSQOosZLP.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/c6R3YYE2enO5rhxJAV65DRNMlcQ.jpg",
-      "releaseInfo": "1994",
-      "imdbRating": "4.0",
-      "genres": [
-        "Familijny",
-        "Sci-Fi",
-        "film TV"
-      ]
-    },
-    {
-      "id": "tt0230011",
-      "type": "movie",
-      "name": "Atlantyda. Zaginiony ląd",
-      "posterShape": "poster",
-      "description": "🎙️ PL dubbing prawdopodobny · 📺 Disney Plus, Apple TV Store, Amazon Video\n\nAnimowany film przygodowy z wytwórni Walta Disneya. Milo, młody, roztargniony pracownik kotłowni słynnego muzeum marzy o rola wielkiego podróżnika jakim był jego dziadek. Wierzy, że legenda o zaginionej Atlantydzie jest prawdziwa i nawet ud",
-      "poster": "https://image.tmdb.org/t/p/w500/dSiUYKjdhubgNmdNJbl2sO3wzsj.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/4eTiLRTYwAVQyQAjuFuf3BXAony.jpg",
-      "releaseInfo": "2001",
-      "imdbRating": "6.9",
-      "genres": [
-        "Animacja",
-        "Familijny",
-        "Przygodowy",
-        "Sci-Fi"
-      ]
-    },
-    {
       "id": "tt4215766",
       "type": "movie",
       "name": "Scooby-Doo! Pora księżycowego potwora",
@@ -101,6 +82,23 @@
         "Komedia",
         "Tajemnica",
         "Sci-Fi"
+      ]
+    },
+    {
+      "id": "tt2054778",
+      "type": "movie",
+      "name": "Hot Wheels AcceleRacers 1: Restart",
+      "posterShape": "poster",
+      "description": "🔊 PL dubbing lub lektor\n\nHot Wheels to najpopularniejsza marka samochodów dla chłopców. Tym razem w filmowej odsłonie: Doktor Peter Tezla odkrywa tajemniczą, starożytna technologię. Wielki wyścig trwa - jeszcze szybszy i bardziej skomplikowany! Film pełnometrażowy.",
+      "poster": "https://image.tmdb.org/t/p/w500/i0k5Biew92QcBgrAW3ho8nXzsbI.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/hUvyLAk7IVqrbXxgxYcqvsrRjso.jpg",
+      "releaseInfo": "2005",
+      "imdbRating": "7.9",
+      "genres": [
+        "Sci-Fi",
+        "Familijny",
+        "Animacja",
+        "Akcja"
       ]
     },
     {
@@ -140,17 +138,19 @@
       ]
     },
     {
-      "id": "tt0105430",
+      "id": "tt0230011",
       "type": "movie",
-      "name": "Smacznego, telewizorku",
+      "name": "Atlantyda. Zaginiony ląd",
       "posterShape": "poster",
-      "description": "🎙️ Polski oryginał\n\nThe TV-obsessed burgomaster of a Polish town and his equally addicted wife are literally sucked into their set, vanishing from the living room. Their three bewildered children must band together to pull Mom and Dad back out of the televisio",
-      "poster": "https://image.tmdb.org/t/p/w500/6ou7fOgICnKwJPm2F91ADh7bZjT.jpg",
-      "releaseInfo": "1992",
-      "imdbRating": "5.0",
+      "description": "🎙️ PL dubbing prawdopodobny · 📺 Disney Plus, Apple TV Store, Amazon Video\n\nAnimowany film przygodowy z wytwórni Walta Disneya. Milo, młody, roztargniony pracownik kotłowni słynnego muzeum marzy o rola wielkiego podróżnika jakim był jego dziadek. Wierzy, że legenda o zaginionej Atlantydzie jest prawdziwa i nawet ud",
+      "poster": "https://image.tmdb.org/t/p/w500/dSiUYKjdhubgNmdNJbl2sO3wzsj.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/4eTiLRTYwAVQyQAjuFuf3BXAony.jpg",
+      "releaseInfo": "2001",
+      "imdbRating": "6.9",
       "genres": [
-        "Komedia",
+        "Animacja",
         "Familijny",
+        "Przygodowy",
         "Sci-Fi"
       ]
     },
@@ -191,22 +191,6 @@
       ]
     },
     {
-      "id": "tt11655566",
-      "type": "movie",
-      "name": "Lilo i Stich",
-      "posterShape": "poster",
-      "description": "📝 PL lektor lub napisy\n\nSzalenie zabawna i wzruszająca historia samotnej dziewczyny z Hawajów i zbiegłego kosmity, który pomaga jej pojednać się z rozbitą rodziną.",
-      "poster": "https://image.tmdb.org/t/p/w500/bsvtqtXdlO5i7sdt0igQyu40OqF.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/7Zx3wDG5bBtcfk8lcnCWDOLM4Y4.jpg",
-      "releaseInfo": "2025",
-      "imdbRating": "6.7",
-      "genres": [
-        "Familijny",
-        "Sci-Fi",
-        "Komedia"
-      ]
-    },
-    {
       "id": "tt3919322",
       "type": "movie",
       "name": "Scooby Doo i Frankenstrachy",
@@ -222,6 +206,22 @@
         "Tajemnica",
         "Komedia",
         "Sci-Fi"
+      ]
+    },
+    {
+      "id": "tt11655566",
+      "type": "movie",
+      "name": "Lilo i Stich",
+      "posterShape": "poster",
+      "description": "📝 PL lektor lub napisy\n\nSzalenie zabawna i wzruszająca historia samotnej dziewczyny z Hawajów i zbiegłego kosmity, który pomaga jej pojednać się z rozbitą rodziną.",
+      "poster": "https://image.tmdb.org/t/p/w500/bsvtqtXdlO5i7sdt0igQyu40OqF.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/7Zx3wDG5bBtcfk8lcnCWDOLM4Y4.jpg",
+      "releaseInfo": "2025",
+      "imdbRating": "6.7",
+      "genres": [
+        "Familijny",
+        "Sci-Fi",
+        "Komedia"
       ]
     },
     {

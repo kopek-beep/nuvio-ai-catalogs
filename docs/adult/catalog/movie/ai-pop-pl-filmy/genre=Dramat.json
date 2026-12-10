@@ -5,7 +5,7 @@
       "type": "movie",
       "name": "12 gniewnych ludzi",
       "posterShape": "poster",
-      "description": "✨ AI Pick: Wybitny dramat sądowy i absolutny wzorzec autentyzmu psychologicznego oraz trudnych wyborów.\n\nTuż po zakończonej rozprawie sądowej zaczyna się zebranie przysięgłych. Mają oni rozstrzygnąć o losie jednego imigranta, który rzekomo dopuścił się morderstwa na swoim ojcu. Obradom przewodniczy Przysięgły nr 1. Pierwsze głosowanie dla wiel",
+      "description": "✨ AI Pick: Arcydzieło psychologicznego realizmu i gęstej, bezkompromisowej dyskusji o prawdzie.\n\nTuż po zakończonej rozprawie sądowej zaczyna się zebranie przysięgłych. Mają oni rozstrzygnąć o losie jednego imigranta, który rzekomo dopuścił się morderstwa na swoim ojcu. Obradom przewodniczy Przysięgły nr 1. Pierwsze głosowanie dla wiel",
       "poster": "https://image.tmdb.org/t/p/w500/zASEq60XYKIPZ4kHOzP9f1pC06P.jpg",
       "background": "https://image.tmdb.org/t/p/w1280/qqHQsStV6exghCM7zbObuYBiYxw.jpg",
       "releaseInfo": "1957",
@@ -19,7 +19,7 @@
       "type": "movie",
       "name": "Chłopcy z ferajny",
       "posterShape": "poster",
-      "description": "✨ AI Pick: Genialne, bezkompromisowe kino gangsterskie z mistrzowsko nakreśloną psychologią postaci.\n\nW filmie \"Chłopcy z ferajny\" w formie epizodów opowiedziana zostaje autentyczna historia kariery nowojorskiego mafiozo, Henry'ego Hilla (Ray Liotta), który w ciągu 30 lat, od popełniającego małe przestępstwa gangstera, dochodzi do kierownic",
+      "description": "✨ AI Pick: Absolutny klasyk bezwzględnego, surowego i naturalistycznego kina gangsterskiego.\n\nW filmie \"Chłopcy z ferajny\" w formie epizodów opowiedziana zostaje autentyczna historia kariery nowojorskiego mafiozo, Henry'ego Hilla (Ray Liotta), który w ciągu 30 lat, od popełniającego małe przestępstwa gangstera, dochodzi do kierownic",
       "poster": "https://image.tmdb.org/t/p/w500/m9taboMOrt6h7sTLkGfOBSqp3qr.jpg",
       "background": "https://image.tmdb.org/t/p/w1280/6qgSKYgkHLL0vAVbsqRfo8KmZgL.jpg",
       "releaseInfo": "1990",
@@ -34,7 +34,7 @@
       "type": "movie",
       "name": "Bękarty wojny",
       "posterShape": "poster",
-      "description": "✨ AI Pick: Bezkompromisowa i gęsta opowieść wojenna w realiach okupowanej Francji.\n\nAkcja filmu rozpoczyna się w okupowanej Francji podczas egzekucji rodziny Shosanny Dreyfus, której dziewczyna jest świadkiem. Egzekucji dokonuje nazistowski pułkownik Hans Landa. Shosannie udaje się uciec i wyjechać do Paryża, gdzie, jako w",
+      "description": "✨ AI Pick: Bezwzględne, brudne kino wojenne z wyrazistym, bezkompromisowym podejściem.\n\nAkcja filmu rozpoczyna się w okupowanej Francji podczas egzekucji rodziny Shosanny Dreyfus, której dziewczyna jest świadkiem. Egzekucji dokonuje nazistowski pułkownik Hans Landa. Shosannie udaje się uciec i wyjechać do Paryża, gdzie, jako w",
       "poster": "https://image.tmdb.org/t/p/w500/xYoYYRo0vZNa0VJAOvXtfRPCi3S.jpg",
       "background": "https://image.tmdb.org/t/p/w1280/bMJxwgLyD47CDQ6BFCT2AMMlID7.jpg",
       "releaseInfo": "2009",
@@ -46,11 +46,26 @@
       ]
     },
     {
+      "id": "tt0137523",
+      "type": "movie",
+      "name": "Podziemny krąg",
+      "posterShape": "poster",
+      "description": "✨ AI Pick: Surowy, krytyczny wobec konsumpcjonizmu dramat z gęstą atmosferą buntu.\n\nCierpiący na bezsenność mężczyzna poznaje gardzącego konsumpcyjnym stylem życia Tylera Durdena, który jest jego zupełnym przeciwieństwem.",
+      "poster": "https://image.tmdb.org/t/p/w500/efBb4gjjKneUoBVgfFOUu2OwihS.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/c6OLXfKAk5BKeR6broC8pYiCquX.jpg",
+      "releaseInfo": "1999",
+      "imdbRating": "8.8",
+      "genres": [
+        "Dramat",
+        "Thriller"
+      ]
+    },
+    {
       "id": "tt7286456",
       "type": "movie",
       "name": "Joker",
       "posterShape": "poster",
-      "description": "✨ AI Pick: Mroczne, naturalistyczne studium ludzkiej psychiki i upadku w brutalnym społeczeństwie.\n\nHistoria jednego z cieszących się najgorszą sławą super-przestępców uniwersum DC — Jokera po raz pierwszy na wielkim ekranie. Przedstawiony przez Phillipsa obraz kultowego czarnego charakteru, Arthura Flecka, człowieka zepchniętego na margi",
+      "description": "✨ AI Pick: Głęboko naturalistyczny portret psychologiczny człowieka zepchniętego na margines.\n\nHistoria jednego z cieszących się najgorszą sławą super-przestępców uniwersum DC — Jokera po raz pierwszy na wielkim ekranie. Przedstawiony przez Phillipsa obraz kultowego czarnego charakteru, Arthura Flecka, człowieka zepchniętego na margi",
       "poster": "https://image.tmdb.org/t/p/w500/opwCl56Zi8mextLETtM3d0ryVFU.jpg",
       "background": "https://image.tmdb.org/t/p/w1280/rlay2M5QYvi6igbGcFjq8jxeusY.jpg",
       "releaseInfo": "2019",
@@ -62,27 +77,11 @@
       ]
     },
     {
-      "id": "tt2582802",
-      "type": "movie",
-      "name": "Whiplash",
-      "posterShape": "poster",
-      "description": "✨ AI Pick: Niezwykle intensywny dramat psychologiczny o cenie doskonałości i toksycznej presji.\n\nAndrew (Miles Teller) jest utalentowanym młodym perkusistą, uczniem konserwatorium muzycznego na Manhattanie. Chłopak marzy o wielkiej karierze. Aby zrealizować plany, postanawia dołączyć do szkolnej orkiestry jazzowej prowadzonej przez okr",
-      "poster": "https://image.tmdb.org/t/p/w500/4Twi6WFaiGHc0SrIhdtZRNt45xg.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/fRGxZuo7jJUWQsVg9PREb98Aclp.jpg",
-      "releaseInfo": "2014",
-      "imdbRating": "8.5",
-      "genres": [
-        "Dramat",
-        "Muzyczny",
-        "Thriller"
-      ]
-    },
-    {
       "id": "tt0172495",
       "type": "movie",
       "name": "Gladiator",
       "posterShape": "poster",
-      "description": "✨ AI Pick: Monumentalne i bezwzględne kino historyczne o walce jednostki z bezdusznym systemem.\n\nGenerał Maximus zakończył kolejną udaną wyprawę wojenną. Zmuszony do ucieczki przez zazdrosnego o jego wpływy u Cesarza dziedzica tronu Commodusa, Maximus trafia do niewoli i zostaje gladiatorem. Powraca do Rzymu z zamiarem pomszczenia śmie",
+      "description": "✨ AI Pick: Monumentalne kino historyczne pełne brutalnych intryg i bezwzględnych walk.\n\nGenerał Maximus zakończył kolejną udaną wyprawę wojenną. Zmuszony do ucieczki przez zazdrosnego o jego wpływy u Cesarza dziedzica tronu Commodusa, Maximus trafia do niewoli i zostaje gladiatorem. Powraca do Rzymu z zamiarem pomszczenia śmie",
       "poster": "https://image.tmdb.org/t/p/w500/1f0U34P6OFPXvfQta556VfXZqiC.jpg",
       "background": "https://image.tmdb.org/t/p/w1280/Ar7QuJ7sJEiC0oP3I8fKBKIQD9u.jpg",
       "releaseInfo": "2000",
@@ -94,50 +93,19 @@
       ]
     },
     {
-      "id": "tt0137523",
+      "id": "tt2582802",
       "type": "movie",
-      "name": "Podziemny krąg",
+      "name": "Whiplash",
       "posterShape": "poster",
-      "description": "✨ AI Pick: Brudne, bezkompromisowe studium męskiej frustracji i ostrzeżenie przed konsumpcjonizmem.\n\nCierpiący na bezsenność mężczyzna poznaje gardzącego konsumpcyjnym stylem życia Tylera Durdena, który jest jego zupełnym przeciwieństwem.",
-      "poster": "https://image.tmdb.org/t/p/w500/efBb4gjjKneUoBVgfFOUu2OwihS.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/c6OLXfKAk5BKeR6broC8pYiCquX.jpg",
-      "releaseInfo": "1999",
-      "imdbRating": "8.8",
-      "genres": [
-        "Dramat",
-        "Thriller"
-      ]
-    },
-    {
-      "id": "tt0083658",
-      "type": "movie",
-      "name": "Łowca androidów",
-      "posterShape": "poster",
-      "description": "✨ AI Pick: Arcydzieło neo-noir o gęstym klimacie, powolnym tempie i pytaniach o naturę człowieczeństwa.\n\n\"Blade Runner\" opowiada o historii jednego z Łowców Androidów, Ricka Deckarda. Replikanci, bo tak nazwano tych androidów, byli używani do niebezpiecznych badań i kolonizacji innych planet. Po krwawym buncie zespołu androidów na pozaziemskie",
-      "poster": "https://image.tmdb.org/t/p/w500/ulibbSdDYniRyx110vhrJyNd3GL.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/2spEHYDcyE9r9mS7AFEscfKVDzO.jpg",
-      "releaseInfo": "1982",
-      "imdbRating": "8.1",
-      "genres": [
-        "Sci-Fi",
-        "Dramat",
-        "Thriller"
-      ]
-    },
-    {
-      "id": "tt0482571",
-      "type": "movie",
-      "name": "Prestiż",
-      "posterShape": "poster",
-      "description": "✨ AI Pick: Gęsty dramat o niszczycielskiej obsesji i rywalizacji posuniętej do ostateczności.\n\nTajemnicza opowieść o dwóch iluzjonistach między którymi rodzi się zażarta rywalizacja, która przeradza się w wojnę na sztuczki i nieposkromione pragnienie odkrycia tajemnic zawodowych rywala. Gdy nadchodzi chwila konfrontacji obu bohaterów",
-      "poster": "https://image.tmdb.org/t/p/w500/osBXpsFTRtpXpnxo81XRceymWNj.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/yaExZh6qE2cfyK3o4kAMEq0mkgy.jpg",
-      "releaseInfo": "2006",
+      "description": "✨ AI Pick: Bezwzględnie intensywny dramat o toksycznej relacji i psychologicznym poświęceniu.\n\nAndrew (Miles Teller) jest utalentowanym młodym perkusistą, uczniem konserwatorium muzycznego na Manhattanie. Chłopak marzy o wielkiej karierze. Aby zrealizować plany, postanawia dołączyć do szkolnej orkiestry jazzowej prowadzonej przez okr",
+      "poster": "https://image.tmdb.org/t/p/w500/4Twi6WFaiGHc0SrIhdtZRNt45xg.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/fRGxZuo7jJUWQsVg9PREb98Aclp.jpg",
+      "releaseInfo": "2014",
       "imdbRating": "8.5",
       "genres": [
         "Dramat",
-        "Tajemnica",
-        "Sci-Fi"
+        "Muzyczny",
+        "Thriller"
       ]
     },
     {
@@ -145,7 +113,7 @@
       "type": "movie",
       "name": "Batman - Początek",
       "posterShape": "poster",
-      "description": "\"Batman Początek\", dzieło cenionego reżysera Christophera Nolana, odkrywa tajemnicę narodzin legendarnego Mrocznego Rycerza. Po tragicznej śmierci rodziców, rozczarowany życiem spadkobierca fortuny Wayne'ów, Bruce (Christian Bale), podróżuj",
+      "description": "✨ AI Pick: Surowe, ugruntowane w realizmie psychologicznym narodziny filmowej legendy.\n\n\"Batman Początek\", dzieło cenionego reżysera Christophera Nolana, odkrywa tajemnicę narodzin legendarnego Mrocznego Rycerza. Po tragicznej śmierci rodziców, rozczarowany życiem spadkobierca fortuny Wayne'ów, Bruce (Christian Bale), podróżuj",
       "poster": "https://image.tmdb.org/t/p/w500/cub46jQ4bLQYYbpbSL9Q24wofS2.jpg",
       "background": "https://image.tmdb.org/t/p/w1280/9IIBboV7MCT0bTxzXHmWK1Hq558.jpg",
       "releaseInfo": "2005",
@@ -157,19 +125,35 @@
       ]
     },
     {
-      "id": "tt0109830",
+      "id": "tt0482571",
       "type": "movie",
-      "name": "Forrest Gump",
+      "name": "Prestiż",
       "posterShape": "poster",
-      "description": "W ciągu trzech burzliwych dekad, Forrest zmienia się z lekceważonego inwalidy w gwiazdę amerykańskiego futbolu; z bohatera wojny w Wietnamie staje się królem krewetek; od honorów Białego Domu przechodzi w ramiona ukochanej. Jest odzwiercied",
-      "poster": "https://image.tmdb.org/t/p/w500/iixrNXX79OR7knBx1i9S51PfVlz.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/66Kn4XWhkuPkJxOJyPEx4U2CUfN.jpg",
-      "releaseInfo": "1994",
-      "imdbRating": "8.8",
+      "description": "✨ AI Pick: Zawiła, obsesyjna rywalizacja pełna moralnych komplikacji i mrocznych sekretów.\n\nTajemnicza opowieść o dwóch iluzjonistach między którymi rodzi się zażarta rywalizacja, która przeradza się w wojnę na sztuczki i nieposkromione pragnienie odkrycia tajemnic zawodowych rywala. Gdy nadchodzi chwila konfrontacji obu bohaterów",
+      "poster": "https://image.tmdb.org/t/p/w500/osBXpsFTRtpXpnxo81XRceymWNj.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/yaExZh6qE2cfyK3o4kAMEq0mkgy.jpg",
+      "releaseInfo": "2006",
+      "imdbRating": "8.5",
       "genres": [
-        "Komedia",
         "Dramat",
-        "Romans"
+        "Tajemnica",
+        "Sci-Fi"
+      ]
+    },
+    {
+      "id": "tt0083658",
+      "type": "movie",
+      "name": "Łowca androidów",
+      "posterShape": "poster",
+      "description": "✨ AI Pick: Klasyczny, melancholijny cyberpunkowy kryminał o głębokim autentyzmie psychologicznym.\n\n\"Blade Runner\" opowiada o historii jednego z Łowców Androidów, Ricka Deckarda. Replikanci, bo tak nazwano tych androidów, byli używani do niebezpiecznych badań i kolonizacji innych planet. Po krwawym buncie zespołu androidów na pozaziemskie",
+      "poster": "https://image.tmdb.org/t/p/w500/ulibbSdDYniRyx110vhrJyNd3GL.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/2spEHYDcyE9r9mS7AFEscfKVDzO.jpg",
+      "releaseInfo": "1982",
+      "imdbRating": "8.1",
+      "genres": [
+        "Sci-Fi",
+        "Dramat",
+        "Thriller"
       ]
     },
     {
@@ -348,6 +332,22 @@
       ]
     },
     {
+      "id": "tt31450459",
+      "type": "movie",
+      "name": "Digger",
+      "posterShape": "poster",
+      "description": "Najpotężniejszy człowiek na świecie wyrusza na desperacką misję, by udowodnić, że jest wybawcą ludzkości zanim katastrofa, którą sam wywołał, zniszczy wszystko.",
+      "poster": "https://image.tmdb.org/t/p/w500/2aN8UGVhTSGYP6EggPkzoAelDmJ.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/rrII8v7ExyX9KzyHopW6B9mfrOD.jpg",
+      "releaseInfo": "2026",
+      "imdbRating": "7.5",
+      "genres": [
+        "Komedia",
+        "Dramat",
+        "Sci-Fi"
+      ]
+    },
+    {
       "id": "tt0119217",
       "type": "movie",
       "name": "Buntownik z wyboru",
@@ -362,6 +362,22 @@
       ]
     },
     {
+      "id": "tt14173636",
+      "type": "movie",
+      "name": "Zaproszenie",
+      "posterShape": "poster",
+      "description": "Małżeństwo Joe i Angeli wisi na włosku. Kiedy zapraszają na kolację swoich tajemniczych sąsiadów z mieszkania powyżej, wieczór przybiera zupełnie nieoczekiwany obrót. Czy na nowo rozpalili między sobą iskrę, czy też zapalili lont, który dop",
+      "poster": "https://image.tmdb.org/t/p/w500/a1ZdjJ5fG8XVOPUI9639X3L6OkJ.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/lEwqBGNR65KZv6Ej5ufcmhZu2y2.jpg",
+      "releaseInfo": "2026",
+      "imdbRating": "7.4",
+      "genres": [
+        "Komedia",
+        "Dramat",
+        "Romans"
+      ]
+    },
+    {
       "id": "tt16311594",
       "type": "movie",
       "name": "F1: Film",
@@ -373,21 +389,6 @@
       "imdbRating": "7.6",
       "genres": [
         "Akcja",
-        "Dramat"
-      ]
-    },
-    {
-      "id": "tt0120382",
-      "type": "movie",
-      "name": "Truman Show",
-      "posterShape": "poster",
-      "description": "Truman Burbank mieszka w uroczym nadmorskim miasteczku i wiedzie przeciętne, raczej szczęśliwe życie u boku kochającej żony Meryl. To, co dla wielu byłoby nieziszczalnym marzeniem, Truman otrzymał bez specjalnego wysiłku. Właśnie - otrzymał",
-      "poster": "https://image.tmdb.org/t/p/w500/4BuOoIULkVhVYMKGg0JISxgl34f.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/rmiG2uwcNoGFmBKMoa1pIcf514L.jpg",
-      "releaseInfo": "1998",
-      "imdbRating": "8.2",
-      "genres": [
-        "Komedia",
         "Dramat"
       ]
     },
@@ -423,6 +424,21 @@
       ]
     },
     {
+      "id": "tt0120382",
+      "type": "movie",
+      "name": "Truman Show",
+      "posterShape": "poster",
+      "description": "Truman Burbank mieszka w uroczym nadmorskim miasteczku i wiedzie przeciętne, raczej szczęśliwe życie u boku kochającej żony Meryl. To, co dla wielu byłoby nieziszczalnym marzeniem, Truman otrzymał bez specjalnego wysiłku. Właśnie - otrzymał",
+      "poster": "https://image.tmdb.org/t/p/w500/4BuOoIULkVhVYMKGg0JISxgl34f.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/rmiG2uwcNoGFmBKMoa1pIcf514L.jpg",
+      "releaseInfo": "1998",
+      "imdbRating": "8.2",
+      "genres": [
+        "Komedia",
+        "Dramat"
+      ]
+    },
+    {
       "id": "tt0075148",
       "type": "movie",
       "name": "Rocky",
@@ -434,22 +450,6 @@
       "imdbRating": "8.1",
       "genres": [
         "Dramat"
-      ]
-    },
-    {
-      "id": "tt0947798",
-      "type": "movie",
-      "name": "Czarny Łabędź",
-      "posterShape": "poster",
-      "description": "Nina (Natalie Portman) jest baleriną w jednym z najlepszych zepołów baletowych w Nowym Jorku. Panuje tam zimne wyrachowanie. Baletnice zrobią wszystko, by zepchnąć w dół dziewczynę, która tylko stanie o stopień wyżej niż one. Zbliża się kre",
-      "poster": "https://image.tmdb.org/t/p/w500/3R8nYnnbNPXEcqtbBIrFnNzKEWt.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/eDLp4uFdqP1gpy9oMrutwH6Q64I.jpg",
-      "releaseInfo": "2010",
-      "imdbRating": "8.0",
-      "genres": [
-        "Dramat",
-        "Thriller",
-        "Horror"
       ]
     },
     {
@@ -497,21 +497,6 @@
       "genres": [
         "Dramat",
         "Romans"
-      ]
-    },
-    {
-      "id": "tt2278388",
-      "type": "movie",
-      "name": "Grand Budapest Hotel",
-      "posterShape": "poster",
-      "description": "W okresie międzywojennym Gustave H, konsjerż prestiżowego europejskiego hotelu, zawiera znajomość z młodym boyem imieniem Zero, który zostaje jego zaufanym protegowanym.",
-      "poster": "https://image.tmdb.org/t/p/w500/npptkW8LqZeIlZUDFoUuOykihlQ.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/xHDynIimfsgj0ZOs0j5ma8v1vmM.jpg",
-      "releaseInfo": "2014",
-      "imdbRating": "8.1",
-      "genres": [
-        "Komedia",
-        "Dramat"
       ]
     },
     {

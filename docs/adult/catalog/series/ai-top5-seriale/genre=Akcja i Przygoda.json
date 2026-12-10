@@ -5,7 +5,7 @@
       "type": "series",
       "name": "Gwiezdne wojny: Andor",
       "posterShape": "poster",
-      "description": "✨ AI Pick: Bezwzględnie wiarygodne, dojrzałe kino wojenne o walce z bezwzględną tyranią.\n\n[Zakończony · 2 sez.]\n\nW niebezpiecznych czasach, pełnych intryg i zdrady, Cassian Andor przystępuje do walki z tyranią Imperium Galaktycznego. Wkrótce staje się bohaterem Rebelii.",
+      "description": "✨ AI Pick: Bezwzględnie wiarygodny, mroczny dramat polityczny o wojnie, tyranii i trudnych wyborach.\n\n[Zakończony · 2 sez.]\n\nW niebezpiecznych czasach, pełnych intryg i zdrady, Cassian Andor przystępuje do walki z tyranią Imperium Galaktycznego. Wkrótce staje się bohaterem Rebelii.",
       "poster": "https://image.tmdb.org/t/p/w500/xtFRHGrFbCjWgEmpHAcdhDUbC3L.jpg",
       "background": "https://image.tmdb.org/t/p/w1280/ajztm40qDPqMONaSJhQ2PaNe2Xd.jpg",
       "releaseInfo": "2022",
@@ -14,53 +14,6 @@
         "Sci-Fi & Fantasy",
         "Akcja i Przygoda",
         "War & Politics"
-      ]
-    },
-    {
-      "id": "tt12637874",
-      "type": "series",
-      "name": "Fallout",
-      "posterShape": "poster",
-      "description": "[W trakcie · 2 sez.]\n\nOpowieść o bogactwie i nędzy w świecie, w którym nie ma już prawie nic do posiadania. 200 lat po jądrowej apokalipsie łagodni mieszkańcy luksusowych schronów przeciwatomowych zmuszeni są powrócić do napromieniowanego piekła, które pozostawi",
-      "poster": "https://image.tmdb.org/t/p/w500/c15BtJxCXMrISLVmysdsnZUPQft.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/coaPCIqQBPUZsOnJcWZxhaORcDT.jpg",
-      "releaseInfo": "2024",
-      "imdbRating": "8.3",
-      "genres": [
-        "Akcja i Przygoda",
-        "Sci-Fi & Fantasy",
-        "Dramat"
-      ]
-    },
-    {
-      "id": "tt11737520",
-      "type": "series",
-      "name": "One Piece",
-      "posterShape": "poster",
-      "description": "[W trakcie · 3 sez.]\n\nMłody pirat w nieodłącznym słomkowym kapeluszu Monkey D. Luffy i jego załoga wyruszają na poszukiwanie skarbu.",
-      "poster": "https://image.tmdb.org/t/p/w500/blWCPEqDGLBuLB9u89CxP9ORQP4.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/qD211Hb5XwFxrszzBBe5EUYJerh.jpg",
-      "releaseInfo": "2023",
-      "imdbRating": "8.3",
-      "genres": [
-        "Akcja i Przygoda",
-        "Sci-Fi & Fantasy"
-      ]
-    },
-    {
-      "id": "tt24053860",
-      "type": "series",
-      "name": "Dzień Szakala",
-      "posterShape": "poster",
-      "description": "[W trakcie · 2 sez.]\n\nNiezrównany i nieuchwytny samotny zabójca, Szakal, zarabia na życie, podejmując się zleceń tylko za najwyższe stawki. W końcu jednak znajduje swojego odpowiednika w nieustępliwej agentce brytyjskiego wywiadu, która zaczyna tropić Szakala w",
-      "poster": "https://image.tmdb.org/t/p/w500/p7t9IXv9YdpS30DHTQA5cHS2tce.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/enVrO8TRkdT8dmYXTfI4sEjR5Kp.jpg",
-      "releaseInfo": "2024",
-      "imdbRating": "8.1",
-      "genres": [
-        "Dramat",
-        "Akcja i Przygoda",
-        "Tajemnica"
       ]
     },
     {
@@ -94,6 +47,53 @@
         "Dramat",
         "Akcja i Przygoda",
         "Kryminał"
+      ]
+    },
+    {
+      "id": "tt24053860",
+      "type": "series",
+      "name": "Dzień Szakala",
+      "posterShape": "poster",
+      "description": "[W trakcie · 2 sez.]\n\nNiezrównany i nieuchwytny samotny zabójca, Szakal, zarabia na życie, podejmując się zleceń tylko za najwyższe stawki. W końcu jednak znajduje swojego odpowiednika w nieustępliwej agentce brytyjskiego wywiadu, która zaczyna tropić Szakala w",
+      "poster": "https://image.tmdb.org/t/p/w500/p7t9IXv9YdpS30DHTQA5cHS2tce.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/enVrO8TRkdT8dmYXTfI4sEjR5Kp.jpg",
+      "releaseInfo": "2024",
+      "imdbRating": "8.1",
+      "genres": [
+        "Dramat",
+        "Akcja i Przygoda",
+        "Tajemnica"
+      ]
+    },
+    {
+      "id": "tt11737520",
+      "type": "series",
+      "name": "One Piece",
+      "posterShape": "poster",
+      "description": "[W trakcie · 3 sez.]\n\nMłody pirat w nieodłącznym słomkowym kapeluszu Monkey D. Luffy i jego załoga wyruszają na poszukiwanie skarbu.",
+      "poster": "https://image.tmdb.org/t/p/w500/blWCPEqDGLBuLB9u89CxP9ORQP4.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/qD211Hb5XwFxrszzBBe5EUYJerh.jpg",
+      "releaseInfo": "2023",
+      "imdbRating": "8.3",
+      "genres": [
+        "Akcja i Przygoda",
+        "Sci-Fi & Fantasy"
+      ]
+    },
+    {
+      "id": "tt12637874",
+      "type": "series",
+      "name": "Fallout",
+      "posterShape": "poster",
+      "description": "[W trakcie · 2 sez.]\n\nOpowieść o bogactwie i nędzy w świecie, w którym nie ma już prawie nic do posiadania. 200 lat po jądrowej apokalipsie łagodni mieszkańcy luksusowych schronów przeciwatomowych zmuszeni są powrócić do napromieniowanego piekła, które pozostawi",
+      "poster": "https://image.tmdb.org/t/p/w500/c15BtJxCXMrISLVmysdsnZUPQft.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/coaPCIqQBPUZsOnJcWZxhaORcDT.jpg",
+      "releaseInfo": "2024",
+      "imdbRating": "8.3",
+      "genres": [
+        "Akcja i Przygoda",
+        "Sci-Fi & Fantasy",
+        "Dramat"
       ]
     },
     {

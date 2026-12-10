@@ -1,6 +1,23 @@
 {
   "metas": [
     {
+      "id": "tt2861424",
+      "type": "series",
+      "name": "Rick i Morty",
+      "posterShape": "poster",
+      "description": "[W trakcie · 9 sez.]\n\nGłównymi bohaterami są dziadek i wnuczek. Dziadek, Rick, to szalony wynalazca, który podróżuje przez odległe światy z taką swobodą, z jaką inni dziadkowie spacerują po parku. Wnuczek, Morty, to zwykły dzieciak, zakochany w koleżance z klasy",
+      "poster": "https://image.tmdb.org/t/p/w500/uoWZzv4ZAE3va25VmscOjymXr2o.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/iFOkrSrJRwE27PwbyQeYLlMJXzw.jpg",
+      "releaseInfo": "2013",
+      "imdbRating": "9.0",
+      "genres": [
+        "Animacja",
+        "Komedia",
+        "Sci-Fi & Fantasy",
+        "Akcja i Przygoda"
+      ]
+    },
+    {
       "id": "tt0852863",
       "type": "series",
       "name": "Fineasz i Ferb",
@@ -80,6 +97,21 @@
       ]
     },
     {
+      "id": "tt0118375",
+      "type": "series",
+      "name": "Bobby kontra wapniaki",
+      "posterShape": "poster",
+      "description": "[W trakcie · 15 sez.]\n\nSerial przedstawia życie i czasy Hanka Hilla oraz jego rodziny i sąsiadów zamieszkujących przedmieścia fikcyjnego miasteczka Arlen. Hank jest pracowitym, oddanym rodzinie mężczyzną, który pracuje na stanowisku zastępcy kierownika w firmie S",
+      "poster": "https://image.tmdb.org/t/p/w500/c0ZcXh05uWbIwbghZyNFfyLvBY0.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/4CSdS9p0AhLhxCo1hGuQINiE2Sa.jpg",
+      "releaseInfo": "1997",
+      "imdbRating": "7.6",
+      "genres": [
+        "Animacja",
+        "Komedia"
+      ]
+    },
+    {
       "id": "tt1695360",
       "type": "series",
       "name": "Legenda Korry",
@@ -93,21 +125,6 @@
         "Animacja",
         "Akcja i Przygoda",
         "Sci-Fi & Fantasy"
-      ]
-    },
-    {
-      "id": "tt0118375",
-      "type": "series",
-      "name": "Bobby kontra wapniaki",
-      "posterShape": "poster",
-      "description": "[W trakcie · 15 sez.]\n\nSerial przedstawia życie i czasy Hanka Hilla oraz jego rodziny i sąsiadów zamieszkujących przedmieścia fikcyjnego miasteczka Arlen. Hank jest pracowitym, oddanym rodzinie mężczyzną, który pracuje na stanowisku zastępcy kierownika w firmie S",
-      "poster": "https://image.tmdb.org/t/p/w500/c0ZcXh05uWbIwbghZyNFfyLvBY0.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/4CSdS9p0AhLhxCo1hGuQINiE2Sa.jpg",
-      "releaseInfo": "1997",
-      "imdbRating": "7.6",
-      "genres": [
-        "Animacja",
-        "Komedia"
       ]
     },
     {

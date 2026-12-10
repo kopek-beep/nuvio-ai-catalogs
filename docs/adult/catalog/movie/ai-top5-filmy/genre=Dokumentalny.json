@@ -5,7 +5,7 @@
       "type": "movie",
       "name": "20 dni w Mariupolu",
       "posterShape": "poster",
-      "description": "✨ AI Pick: Wstrząsający, bezkompromisowy dokument z pierwszej linii frontu bez hollywoodzkiego wygładzenia.\n\nBezkompromisowy dokument, którego nie da się zapomnieć: wstrząsająca relacja dokumentująca zagładę tytułowego miasta, autorstwa jedynego dziennikarza, który pozostał w nim do końca. Film Czernowa, który z narażeniem życia rejestrował rosyjs",
+      "description": "✨ AI Pick: Bezwzględnie autentyczny, wstrząsający dokument wojenny bez cienia fałszu i patosu.\n\nBezkompromisowy dokument, którego nie da się zapomnieć: wstrząsająca relacja dokumentująca zagładę tytułowego miasta, autorstwa jedynego dziennikarza, który pozostał w nim do końca. Film Czernowa, który z narażeniem życia rejestrował rosyjs",
       "poster": "https://image.tmdb.org/t/p/w500/zIRp1IeuPh4GgqFCH3y0DQuY9xP.jpg",
       "background": "https://image.tmdb.org/t/p/w1280/986n9SAXsuxpPJzFAWK3azPknX0.jpg",
       "releaseInfo": "2023",
@@ -16,27 +16,11 @@
       ]
     },
     {
-      "id": "tt3031654",
-      "type": "movie",
-      "name": "Ennio",
-      "posterShape": "poster",
-      "description": "Portret Ennio Morricone, najpopularniejszego i najbardziej płodnego kompozytora filmowego XX wieku, ulubieńca międzynarodowej publiczności, dwukrotnego zdobywcy Oscara i autora ponad pięciuset niezapomnianych partytur.",
-      "poster": "https://image.tmdb.org/t/p/w500/4nVy5CpU94O1bfBFXsDx67x2C4a.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/iytQNneOp4lNSKktRh9T6Fo3UXk.jpg",
-      "releaseInfo": "2022",
-      "imdbRating": "8.2",
-      "genres": [
-        "Dokumentalny",
-        "Muzyczny",
-        "Historyczny"
-      ]
-    },
-    {
       "id": "tt19853258",
       "type": "movie",
       "name": "NIEUSTANNIE: historia Michaela J. Foksa",
       "posterShape": "poster",
-      "description": "Niewysoki chłopak z kanadyjskiej bazy wojskowej staje się międzynarodowym ulubieńcem w latach 80., po czym jego życie zmienia zaskakująca diagnoza. Co się stanie, gdy niepoprawny optymista będzie musiał się skonfrontować z nieuleczalną chor",
+      "description": "✨ AI Pick: Głęboko autentyczny dokument o zmaganiach z nieprzejednanym losem.\n\nNiewysoki chłopak z kanadyjskiej bazy wojskowej staje się międzynarodowym ulubieńcem w latach 80., po czym jego życie zmienia zaskakująca diagnoza. Co się stanie, gdy niepoprawny optymista będzie musiał się skonfrontować z nieuleczalną chor",
       "poster": "https://image.tmdb.org/t/p/w500/jI9WfVDDq2xmxu77nTHeM6PZuHV.jpg",
       "background": "https://image.tmdb.org/t/p/w1280/wQiXDEzfU8pydakr5yZ01bhlN30.jpg",
       "releaseInfo": "2023",
@@ -57,6 +41,22 @@
       "imdbRating": "7.4",
       "genres": [
         "Dokumentalny",
+        "Historyczny"
+      ]
+    },
+    {
+      "id": "tt3031654",
+      "type": "movie",
+      "name": "Ennio",
+      "posterShape": "poster",
+      "description": "Portret Ennio Morricone, najpopularniejszego i najbardziej płodnego kompozytora filmowego XX wieku, ulubieńca międzynarodowej publiczności, dwukrotnego zdobywcy Oscara i autora ponad pięciuset niezapomnianych partytur.",
+      "poster": "https://image.tmdb.org/t/p/w500/4nVy5CpU94O1bfBFXsDx67x2C4a.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/iytQNneOp4lNSKktRh9T6Fo3UXk.jpg",
+      "releaseInfo": "2022",
+      "imdbRating": "8.2",
+      "genres": [
+        "Dokumentalny",
+        "Muzyczny",
         "Historyczny"
       ]
     },

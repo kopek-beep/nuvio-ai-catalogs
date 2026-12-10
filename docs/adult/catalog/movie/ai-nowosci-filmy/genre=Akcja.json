@@ -1,27 +1,11 @@
 {
   "metas": [
     {
-      "id": "tt36983905",
-      "type": "movie",
-      "name": "Rebelia",
-      "posterShape": "poster",
-      "description": "✨ AI Pick: Brudny dramat historyczny o walce z tyranią w XIV-wiecznej Anglii ogarniętej zarazą.\n\nW spustoszonej przez epidemię dżumy XIV-wiecznej Anglii młody mężczyzna występuje przeciwko tyranii Ryszarda II, rozpoczynając rebelię, która przechodzi do historii.",
-      "poster": "https://image.tmdb.org/t/p/w500/gS1iCN2jQ7Eb5apRHqA8yrhQFj0.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/kAlAFblqBI6aGXItR4DRpT5Tozg.jpg",
-      "releaseInfo": "2026",
-      "imdbRating": "6.2",
-      "genres": [
-        "Akcja",
-        "Dramat",
-        "Historyczny"
-      ]
-    },
-    {
       "id": "tt39390497",
       "type": "movie",
       "name": "Pojmanie El Chapo",
       "posterShape": "poster",
-      "description": "✨ AI Pick: Gęsty od napięcia i bezwzględny kryminał ukazujący kulisy dramatycznej obławy na meksykańskiego barona narkotykowego.\n\nDwaj meksykańscy agenci muszą przetrwać ostatnie godziny swojej służby po tym, jak pokrzyżowali plany przywódcy kartelu w tym dramacie policyjnym zainspirowanym prawdziwymi wydarzeniami.",
+      "description": "✨ AI Pick: Bezwzględne kino gangsterskie ukazujące brutalną rzeczywistość karteli i walkę o przetrwanie.\n\nDwaj meksykańscy agenci muszą przetrwać ostatnie godziny swojej służby po tym, jak pokrzyżowali plany przywódcy kartelu w tym dramacie policyjnym zainspirowanym prawdziwymi wydarzeniami.",
       "poster": "https://image.tmdb.org/t/p/w500/my8euQR37XeJ8lfLz3XgBR03R45.jpg",
       "background": "https://image.tmdb.org/t/p/w1280/c4U96GrPRfnNrS01mBtqnocvlLJ.jpg",
       "releaseInfo": "2026",
@@ -30,6 +14,22 @@
         "Kryminał",
         "Akcja",
         "Thriller"
+      ]
+    },
+    {
+      "id": "tt36983905",
+      "type": "movie",
+      "name": "Rebelia",
+      "posterShape": "poster",
+      "description": "✨ AI Pick: Surowa opowieść historyczna o buncie przeciwko tyranii w mrocznych czasach średniowiecza.\n\nW spustoszonej przez epidemię dżumy XIV-wiecznej Anglii młody mężczyzna występuje przeciwko tyranii Ryszarda II, rozpoczynając rebelię, która przechodzi do historii.",
+      "poster": "https://image.tmdb.org/t/p/w500/gS1iCN2jQ7Eb5apRHqA8yrhQFj0.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/kAlAFblqBI6aGXItR4DRpT5Tozg.jpg",
+      "releaseInfo": "2026",
+      "imdbRating": "6.2",
+      "genres": [
+        "Akcja",
+        "Dramat",
+        "Historyczny"
       ]
     },
     {
@@ -62,21 +62,6 @@
         "Przygodowy",
         "Akcja",
         "Fantasy"
-      ]
-    },
-    {
-      "id": "tt28014327",
-      "type": "movie",
-      "name": "Katastrofa w duecie",
-      "posterShape": "poster",
-      "description": "Jest zimna wojna. Pilot marynarki wojennej USA w wyniku tajnej misji zostaje uwięziony za liniami wroga. Jego jedyną szansą na przeżycie jest zawarcie sojuszu z ekscentrycznym byłym agentem KGB.",
-      "poster": "https://image.tmdb.org/t/p/w500/fZy8RBq5sbQqE4yABltRJ0fILpd.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/g7Ccid5kuD7A8hXWlsQiNfwOxaD.jpg",
-      "releaseInfo": "2026",
-      "imdbRating": "6.8",
-      "genres": [
-        "Akcja",
-        "Komedia"
       ]
     },
     {

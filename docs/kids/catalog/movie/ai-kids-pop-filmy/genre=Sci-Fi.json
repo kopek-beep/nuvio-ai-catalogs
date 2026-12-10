@@ -1,23 +1,6 @@
 {
   "metas": [
     {
-      "id": "tt1690953",
-      "type": "movie",
-      "name": "Minionki rozrabiają",
-      "posterShape": "poster",
-      "description": "🔊 PL dubbing lub lektor\n\nW domku na przedmieściu mieszka sobie Gru wraz z córeczkami i całą gromadką Minionków. Gru nie jest już superprzestępcą, lecz wytwórcą dżemów i żelek. Minionki dzielnie pomagają mu w pracy, objadając się galaretkami i innymi słodkościami. A",
-      "poster": "https://image.tmdb.org/t/p/w500/mJ82nEBXigTX9Uhh9atsKPfdWXo.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/uD267eSiACfWLxp47t3gYymOQRj.jpg",
-      "releaseInfo": "2013",
-      "imdbRating": "7.3",
-      "genres": [
-        "Animacja",
-        "Komedia",
-        "Familijny",
-        "Sci-Fi"
-      ]
-    },
-    {
       "id": "tt26443616",
       "type": "movie",
       "name": "Hopnięci",
@@ -30,6 +13,23 @@
       "genres": [
         "Animacja",
         "Przygodowy",
+        "Komedia",
+        "Familijny",
+        "Sci-Fi"
+      ]
+    },
+    {
+      "id": "tt1690953",
+      "type": "movie",
+      "name": "Minionki rozrabiają",
+      "posterShape": "poster",
+      "description": "🔊 PL dubbing lub lektor\n\nW domku na przedmieściu mieszka sobie Gru wraz z córeczkami i całą gromadką Minionków. Gru nie jest już superprzestępcą, lecz wytwórcą dżemów i żelek. Minionki dzielnie pomagają mu w pracy, objadając się galaretkami i innymi słodkościami. A",
+      "poster": "https://image.tmdb.org/t/p/w500/mJ82nEBXigTX9Uhh9atsKPfdWXo.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/uD267eSiACfWLxp47t3gYymOQRj.jpg",
+      "releaseInfo": "2013",
+      "imdbRating": "7.3",
+      "genres": [
+        "Animacja",
         "Komedia",
         "Familijny",
         "Sci-Fi"
@@ -72,6 +72,23 @@
       ]
     },
     {
+      "id": "tt18259086",
+      "type": "movie",
+      "name": "Sonic 3. Szybki jak błyskawica",
+      "posterShape": "poster",
+      "description": "📝 PL lektor lub napisy\n\nSonic, Knuckles i Tails ponownie łączą siły przeciwko potężnemu nowemu przeciwnikowi, Shadowowi. Shadow to tajemniczy złoczyńca z mocami niepodobnymi do niczego, z czym mieli do czynienia wcześniej. Drużyna Sonica musi szukać nieprawdopodob",
+      "poster": "https://image.tmdb.org/t/p/w500/jB2YMUEq4xbQAcL2q1mhCcPeEFP.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/zOpe0eHsq0A2NvNyBbtT6sj53qV.jpg",
+      "releaseInfo": "2024",
+      "imdbRating": "6.8",
+      "genres": [
+        "Akcja",
+        "Sci-Fi",
+        "Komedia",
+        "Familijny"
+      ]
+    },
+    {
       "id": "tt8864596",
       "type": "movie",
       "name": "Transformers: Początek",
@@ -103,40 +120,6 @@
         "Familijny",
         "Komedia",
         "Sci-Fi"
-      ]
-    },
-    {
-      "id": "tt0892782",
-      "type": "movie",
-      "name": "Potwory kontra Obcy",
-      "posterShape": "poster",
-      "description": "🎙️ PL dubbing prawdopodobny · 📺 Netflix, Apple TV Store, YouTube\n\nZnakomita animacja 3D dla wszystkich. Susan Murphy to nowoczesna dziewczyna z Kalifornii, która podczas swojego wymarzonego ślubu zostaje uderzona przez... meteor, co powoduje że rośnie do niewiarygodnych rozmiarów 49 stóp. Susan trafia do",
-      "poster": "https://image.tmdb.org/t/p/w500/dFBfn6GFLu27DzKjIJv7jDzDwEG.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/fbxZeJEcyf76oEQIGmotlclwmiH.jpg",
-      "releaseInfo": "2009",
-      "imdbRating": "6.4",
-      "genres": [
-        "Animacja",
-        "Familijny",
-        "Przygodowy",
-        "Sci-Fi"
-      ]
-    },
-    {
-      "id": "tt18259086",
-      "type": "movie",
-      "name": "Sonic 3. Szybki jak błyskawica",
-      "posterShape": "poster",
-      "description": "📝 PL lektor lub napisy\n\nSonic, Knuckles i Tails ponownie łączą siły przeciwko potężnemu nowemu przeciwnikowi, Shadowowi. Shadow to tajemniczy złoczyńca z mocami niepodobnymi do niczego, z czym mieli do czynienia wcześniej. Drużyna Sonica musi szukać nieprawdopodob",
-      "poster": "https://image.tmdb.org/t/p/w500/jB2YMUEq4xbQAcL2q1mhCcPeEFP.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/zOpe0eHsq0A2NvNyBbtT6sj53qV.jpg",
-      "releaseInfo": "2024",
-      "imdbRating": "6.8",
-      "genres": [
-        "Akcja",
-        "Sci-Fi",
-        "Komedia",
-        "Familijny"
       ]
     },
     {
