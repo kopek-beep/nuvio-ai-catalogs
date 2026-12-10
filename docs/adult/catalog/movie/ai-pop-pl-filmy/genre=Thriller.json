@@ -5,7 +5,7 @@
       "type": "movie",
       "name": "Siedem",
       "posterShape": "poster",
-      "description": "✨ AI Pick: Mroczny, naturalistyczny thriller zanurzony w gęstym klimacie moralnego zepsucia.\n\nOdchodzący na emeryturę stary policyjny wyga William Somerset ma przekazać swoje obowiązki młodemu detektywowi Davidovi Millsowi. Różni ich wszystko: spokój, rozsądek, zmęczenie życiem i zawodem Somerseta kontrastuje z energią, porywczością",
+      "description": "✨ AI Pick: Mroczny, surowy kryminał badający najgłębsze zakamarki ludzkiej nikczemności.\n\nOdchodzący na emeryturę stary policyjny wyga William Somerset ma przekazać swoje obowiązki młodemu detektywowi Davidovi Millsowi. Różni ich wszystko: spokój, rozsądek, zmęczenie życiem i zawodem Somerseta kontrastuje z energią, porywczością",
       "poster": "https://image.tmdb.org/t/p/w500/jKstsinBR4nXRzmOItLjmpt9CQ4.jpg",
       "background": "https://image.tmdb.org/t/p/w1280/jwBs4djVIe9Kz3Vu9rsI9aEEKWU.jpg",
       "releaseInfo": "1995",
@@ -21,7 +21,7 @@
       "type": "movie",
       "name": "Joker",
       "posterShape": "poster",
-      "description": "✨ AI Pick: Gęsty, ponury dramat społeczny ukazujący bolesny upadek psychiczny jednostki.\n\nHistoria jednego z cieszących się najgorszą sławą super-przestępców uniwersum DC — Jokera po raz pierwszy na wielkim ekranie. Przedstawiony przez Phillipsa obraz kultowego czarnego charakteru, Arthura Flecka, człowieka zepchniętego na margi",
+      "description": "✨ AI Pick: Brutalne, psychologiczne studium alienacji i rozpadu więzi społecznych.\n\nHistoria jednego z cieszących się najgorszą sławą super-przestępców uniwersum DC — Jokera po raz pierwszy na wielkim ekranie. Przedstawiony przez Phillipsa obraz kultowego czarnego charakteru, Arthura Flecka, człowieka zepchniętego na margi",
       "poster": "https://image.tmdb.org/t/p/w500/opwCl56Zi8mextLETtM3d0ryVFU.jpg",
       "background": "https://image.tmdb.org/t/p/w1280/rlay2M5QYvi6igbGcFjq8jxeusY.jpg",
       "releaseInfo": "2019",
@@ -33,74 +33,11 @@
       ]
     },
     {
-      "id": "tt2582802",
-      "type": "movie",
-      "name": "Whiplash",
-      "posterShape": "poster",
-      "description": "✨ AI Pick: Wycieńczający, brutalny pojedynek psychologiczny o dążeniu do perfekcji za wszelką cenę.\n\nAndrew (Miles Teller) jest utalentowanym młodym perkusistą, uczniem konserwatorium muzycznego na Manhattanie. Chłopak marzy o wielkiej karierze. Aby zrealizować plany, postanawia dołączyć do szkolnej orkiestry jazzowej prowadzonej przez okr",
-      "poster": "https://image.tmdb.org/t/p/w500/4Twi6WFaiGHc0SrIhdtZRNt45xg.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/fRGxZuo7jJUWQsVg9PREb98Aclp.jpg",
-      "releaseInfo": "2014",
-      "imdbRating": "8.5",
-      "genres": [
-        "Dramat",
-        "Muzyczny",
-        "Thriller"
-      ]
-    },
-    {
-      "id": "tt0361748",
-      "type": "movie",
-      "name": "Bękarty wojny",
-      "posterShape": "poster",
-      "description": "✨ AI Pick: Nacisk na psychologiczne napięcie i brutalne wojenne realia okupowanej Europy.\n\nAkcja filmu rozpoczyna się w okupowanej Francji podczas egzekucji rodziny Shosanny Dreyfus, której dziewczyna jest świadkiem. Egzekucji dokonuje nazistowski pułkownik Hans Landa. Shosannie udaje się uciec i wyjechać do Paryża, gdzie, jako w",
-      "poster": "https://image.tmdb.org/t/p/w500/xYoYYRo0vZNa0VJAOvXtfRPCi3S.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/bMJxwgLyD47CDQ6BFCT2AMMlID7.jpg",
-      "releaseInfo": "2009",
-      "imdbRating": "8.4",
-      "genres": [
-        "Dramat",
-        "Thriller",
-        "Wojenny"
-      ]
-    },
-    {
-      "id": "tt0083658",
-      "type": "movie",
-      "name": "Łowca androidów",
-      "posterShape": "poster",
-      "description": "✨ AI Pick: Powolny, gęsty neo-noir o moralnej szarości i poszukiwaniu definicji człowieczeństwa.\n\n\"Blade Runner\" opowiada o historii jednego z Łowców Androidów, Ricka Deckarda. Replikanci, bo tak nazwano tych androidów, byli używani do niebezpiecznych badań i kolonizacji innych planet. Po krwawym buncie zespołu androidów na pozaziemskie",
-      "poster": "https://image.tmdb.org/t/p/w500/ulibbSdDYniRyx110vhrJyNd3GL.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/2spEHYDcyE9r9mS7AFEscfKVDzO.jpg",
-      "releaseInfo": "1982",
-      "imdbRating": "8.1",
-      "genres": [
-        "Sci-Fi",
-        "Dramat",
-        "Thriller"
-      ]
-    },
-    {
-      "id": "tt0081505",
-      "type": "movie",
-      "name": "Lśnienie",
-      "posterShape": "poster",
-      "description": "✨ AI Pick: Klaustrofobiczne studium izolacji, szaleństwa i powolnego rozpadu więzi rodzinnych.\n\nJack Torrance (Jack Nicholson) pracuje jako dozorca hotelu Panorama w górach stanu Kolorado. Pensjonat jest zamknięty na zimę, więc Jack z rodziną są jedynymi mieszkańcami budynku. Kiedy burze śnieżne blokują familię Torrance'ów w hotelu, D",
-      "poster": "https://image.tmdb.org/t/p/w500/lMniGq1BYnHOdhEiLOQxGYAKATC.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/AdKA2F1SzYPhSZdEbjH1Zh75UVQ.jpg",
-      "releaseInfo": "1980",
-      "imdbRating": "8.4",
-      "genres": [
-        "Horror",
-        "Thriller"
-      ]
-    },
-    {
       "id": "tt0110912",
       "type": "movie",
       "name": "Pulp Fiction",
       "posterShape": "poster",
-      "description": "✨ AI Pick: Kryminalna klasyka o organicznym tempie i moralnie niejednoznacznych postaciach.\n\nPłatni mordercy, Jules i Vincent, dostają zlecenie, by odzyskać z rąk przypadkowych rabusiów tajemniczą walizkę bossa mafii. Nie dość tego, Vincent dostaje kolejną robotę - na czas nieobecności gangstera w mieście ma zaopiekować się jego po",
+      "description": "✨ AI Pick: Kultowy kryminał o barwnym podziemiu pełnym moralnej dwuznaczności.\n\nPłatni mordercy, Jules i Vincent, dostają zlecenie, by odzyskać z rąk przypadkowych rabusiów tajemniczą walizkę bossa mafii. Nie dość tego, Vincent dostaje kolejną robotę - na czas nieobecności gangstera w mieście ma zaopiekować się jego po",
       "poster": "https://image.tmdb.org/t/p/w500/5Whi9po8MTPyUTxAioXfyXGHNQE.jpg",
       "background": "https://image.tmdb.org/t/p/w1280/suaEOtk1N1sgg2MTM7oZd2cfVp3.jpg",
       "releaseInfo": "1994",
@@ -112,11 +49,58 @@
       ]
     },
     {
+      "id": "tt0361748",
+      "type": "movie",
+      "name": "Bękarty wojny",
+      "posterShape": "poster",
+      "description": "✨ AI Pick: Bezwzględne, pełne napięcia kino wojenne z wybitnymi kreacjami aktorskimi.\n\nAkcja filmu rozpoczyna się w okupowanej Francji podczas egzekucji rodziny Shosanny Dreyfus, której dziewczyna jest świadkiem. Egzekucji dokonuje nazistowski pułkownik Hans Landa. Shosannie udaje się uciec i wyjechać do Paryża, gdzie, jako w",
+      "poster": "https://image.tmdb.org/t/p/w500/xYoYYRo0vZNa0VJAOvXtfRPCi3S.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/bMJxwgLyD47CDQ6BFCT2AMMlID7.jpg",
+      "releaseInfo": "2009",
+      "imdbRating": "8.4",
+      "genres": [
+        "Dramat",
+        "Thriller",
+        "Wojenny"
+      ]
+    },
+    {
+      "id": "tt0081505",
+      "type": "movie",
+      "name": "Lśnienie",
+      "posterShape": "poster",
+      "description": "✨ AI Pick: Gęsty, klaustrofobiczny thriller psychologiczny o postępującym szaleństwie.\n\nJack Torrance (Jack Nicholson) pracuje jako dozorca hotelu Panorama w górach stanu Kolorado. Pensjonat jest zamknięty na zimę, więc Jack z rodziną są jedynymi mieszkańcami budynku. Kiedy burze śnieżne blokują familię Torrance'ów w hotelu, D",
+      "poster": "https://image.tmdb.org/t/p/w500/lMniGq1BYnHOdhEiLOQxGYAKATC.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/AdKA2F1SzYPhSZdEbjH1Zh75UVQ.jpg",
+      "releaseInfo": "1980",
+      "imdbRating": "8.4",
+      "genres": [
+        "Horror",
+        "Thriller"
+      ]
+    },
+    {
+      "id": "tt2582802",
+      "type": "movie",
+      "name": "Whiplash",
+      "posterShape": "poster",
+      "description": "✨ AI Pick: Bezlitosne, psychologiczne starcie ambicji z toksyczną dyscypliną.\n\nAndrew (Miles Teller) jest utalentowanym młodym perkusistą, uczniem konserwatorium muzycznego na Manhattanie. Chłopak marzy o wielkiej karierze. Aby zrealizować plany, postanawia dołączyć do szkolnej orkiestry jazzowej prowadzonej przez okr",
+      "poster": "https://image.tmdb.org/t/p/w500/4Twi6WFaiGHc0SrIhdtZRNt45xg.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/fRGxZuo7jJUWQsVg9PREb98Aclp.jpg",
+      "releaseInfo": "2014",
+      "imdbRating": "8.5",
+      "genres": [
+        "Dramat",
+        "Muzyczny",
+        "Thriller"
+      ]
+    },
+    {
       "id": "tt0137523",
       "type": "movie",
       "name": "Podziemny krąg",
       "posterShape": "poster",
-      "description": "✨ AI Pick: Mroczna, bezkompromisowa diagnoza społeczna i brutalna psychologiczna szara strefa.\n\nCierpiący na bezsenność mężczyzna poznaje gardzącego konsumpcyjnym stylem życia Tylera Durdena, który jest jego zupełnym przeciwieństwem.",
+      "description": "✨ AI Pick: Buntowniczy, bezkompromisowy portret kryzysu tożsamości i męskości.\n\nCierpiący na bezsenność mężczyzna poznaje gardzącego konsumpcyjnym stylem życia Tylera Durdena, który jest jego zupełnym przeciwieństwem.",
       "poster": "https://image.tmdb.org/t/p/w500/efBb4gjjKneUoBVgfFOUu2OwihS.jpg",
       "background": "https://image.tmdb.org/t/p/w1280/c6OLXfKAk5BKeR6broC8pYiCquX.jpg",
       "releaseInfo": "1999",
@@ -127,27 +111,11 @@
       ]
     },
     {
-      "id": "tt30144839",
-      "type": "movie",
-      "name": "Jedna bitwa po drugiej",
-      "posterShape": "poster",
-      "description": "✨ AI Pick: Gęsty, bezkompromisowy thriller kryminalny o konsekwencjach dawnych radykalnych wyborów.\n\nPo 16 latach od udanego ataku na więzienie, przeprowadzonego na zlecenie grupy rewolucjonistów, ich były lider Bob Ferguson ukrywa się na pustyni, starając się uciec przed swoim śmiertelnym wrogiem - pułkownikiem Stevenem Lockjawem. Gdy jeg",
-      "poster": "https://image.tmdb.org/t/p/w500/iOyZtndmwT80IRt1esLpisXPDy.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/hiazLNa1UXuX35OTnMQRKOx3eTk.jpg",
-      "releaseInfo": "2025",
-      "imdbRating": "7.6",
-      "genres": [
-        "Thriller",
-        "Kryminał",
-        "Komedia"
-      ]
-    },
-    {
       "id": "tt1877830",
       "type": "movie",
       "name": "Batman",
       "posterShape": "poster",
-      "description": "✨ AI Pick: Ponura, powolna i duszna opowieść detektywistyczna w skorumpowanym świecie Gotham.\n\nDwa lata pod postacią Batmana i strach w sercach kryminalistów sprawiły, że Bruce Wayne ujrzał najmroczniejsze oblicze Gotham City. Mając u boku jedynie garstkę zaufanych sojuszników - w tym Alfreda Pennywortha i porucznika Jamesa Gordona -",
+      "description": "✨ AI Pick: Mroczny, brudny neo-noir z naciskiem na śledztwo i psychologię zbrodni.\n\nDwa lata pod postacią Batmana i strach w sercach kryminalistów sprawiły, że Bruce Wayne ujrzał najmroczniejsze oblicze Gotham City. Mając u boku jedynie garstkę zaufanych sojuszników - w tym Alfreda Pennywortha i porucznika Jamesa Gordona -",
       "poster": "https://image.tmdb.org/t/p/w500/qpqCvFzHH8GfAteK4pkuT4Hwlhi.jpg",
       "background": "https://image.tmdb.org/t/p/w1280/rvtdN5XkWAfGX6xDuPL6yYS2seK.jpg",
       "releaseInfo": "2022",
@@ -155,6 +123,37 @@
       "genres": [
         "Kryminał",
         "Tajemnica",
+        "Thriller"
+      ]
+    },
+    {
+      "id": "tt0083658",
+      "type": "movie",
+      "name": "Łowca androidów",
+      "posterShape": "poster",
+      "description": "✨ AI Pick: Filozoficzny, powolny kryminał neo-noir badający istotę człowieczeństwa.\n\n\"Blade Runner\" opowiada o historii jednego z Łowców Androidów, Ricka Deckarda. Replikanci, bo tak nazwano tych androidów, byli używani do niebezpiecznych badań i kolonizacji innych planet. Po krwawym buncie zespołu androidów na pozaziemskie",
+      "poster": "https://image.tmdb.org/t/p/w500/ulibbSdDYniRyx110vhrJyNd3GL.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/2spEHYDcyE9r9mS7AFEscfKVDzO.jpg",
+      "releaseInfo": "1982",
+      "imdbRating": "8.1",
+      "genres": [
+        "Sci-Fi",
+        "Dramat",
+        "Thriller"
+      ]
+    },
+    {
+      "id": "tt0095016",
+      "type": "movie",
+      "name": "Szklana pułapka",
+      "posterShape": "poster",
+      "description": "Nakatomi Plaza, Los Angeles. Trwa gwiazdkowe przyjęcie dla pracowników Nakatomi Corporation. Radosny nastrój zmienia się w paraliżujący strach, kiedy w ciągu kilku minut budynek zostaje opanowany przez grupę terrorystów z Hansem Gruberem (A",
+      "poster": "https://image.tmdb.org/t/p/w500/qGQYMBuC3A6s6Jp3tHuDUCk09ZC.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/bvk2AAH64lP2YZs02Q3jskfHT8j.jpg",
+      "releaseInfo": "1988",
+      "imdbRating": "8.2",
+      "genres": [
+        "Akcja",
         "Thriller"
       ]
     },
@@ -175,18 +174,19 @@
       ]
     },
     {
-      "id": "tt0095016",
+      "id": "tt30144839",
       "type": "movie",
-      "name": "Szklana pułapka",
+      "name": "Jedna bitwa po drugiej",
       "posterShape": "poster",
-      "description": "Nakatomi Plaza, Los Angeles. Trwa gwiazdkowe przyjęcie dla pracowników Nakatomi Corporation. Radosny nastrój zmienia się w paraliżujący strach, kiedy w ciągu kilku minut budynek zostaje opanowany przez grupę terrorystów z Hansem Gruberem (A",
-      "poster": "https://image.tmdb.org/t/p/w500/qGQYMBuC3A6s6Jp3tHuDUCk09ZC.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/bvk2AAH64lP2YZs02Q3jskfHT8j.jpg",
-      "releaseInfo": "1988",
-      "imdbRating": "8.2",
+      "description": "Po 16 latach od udanego ataku na więzienie, przeprowadzonego na zlecenie grupy rewolucjonistów, ich były lider Bob Ferguson ukrywa się na pustyni, starając się uciec przed swoim śmiertelnym wrogiem - pułkownikiem Stevenem Lockjawem. Gdy jeg",
+      "poster": "https://image.tmdb.org/t/p/w500/iOyZtndmwT80IRt1esLpisXPDy.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/hiazLNa1UXuX35OTnMQRKOx3eTk.jpg",
+      "releaseInfo": "2025",
+      "imdbRating": "7.6",
       "genres": [
-        "Akcja",
-        "Thriller"
+        "Thriller",
+        "Kryminał",
+        "Komedia"
       ]
     },
     {
@@ -301,22 +301,6 @@
       ]
     },
     {
-      "id": "tt0455944",
-      "type": "movie",
-      "name": "Bez Litości",
-      "posterShape": "poster",
-      "description": "W filmie \"Bez Litości\" Denzel Washington gra McCalla, człowieka, który odciął się od tajemniczej przeszłości, by rozpocząć nowe, spokojne życie. Ale kiedy spotyka Teri, młodą dziewczynę, zmuszoną do współpracy przez niebezpiecznych rosyjski",
-      "poster": "https://image.tmdb.org/t/p/w500/7PKBuArHuRvvfkbu6GxhGyoBdKl.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/9vAoubhoZE8aSkUZoSfxs3UWZhO.jpg",
-      "releaseInfo": "2014",
-      "imdbRating": "7.3",
-      "genres": [
-        "Thriller",
-        "Akcja",
-        "Kryminał"
-      ]
-    },
-    {
       "id": "tt7131622",
       "type": "movie",
       "name": "Pewnego razu… w Hollywood",
@@ -330,6 +314,22 @@
         "Komedia",
         "Dramat",
         "Thriller"
+      ]
+    },
+    {
+      "id": "tt0455944",
+      "type": "movie",
+      "name": "Bez Litości",
+      "posterShape": "poster",
+      "description": "W filmie \"Bez Litości\" Denzel Washington gra McCalla, człowieka, który odciął się od tajemniczej przeszłości, by rozpocząć nowe, spokojne życie. Ale kiedy spotyka Teri, młodą dziewczynę, zmuszoną do współpracy przez niebezpiecznych rosyjski",
+      "poster": "https://image.tmdb.org/t/p/w500/7PKBuArHuRvvfkbu6GxhGyoBdKl.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/9vAoubhoZE8aSkUZoSfxs3UWZhO.jpg",
+      "releaseInfo": "2014",
+      "imdbRating": "7.3",
+      "genres": [
+        "Thriller",
+        "Akcja",
+        "Kryminał"
       ]
     },
     {

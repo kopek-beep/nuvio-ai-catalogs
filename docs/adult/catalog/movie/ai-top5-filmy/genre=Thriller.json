@@ -5,7 +5,7 @@
       "type": "movie",
       "name": "Anatomia upadku",
       "posterShape": "poster",
-      "description": "✨ AI Pick: Znakomity francuski dramat psychologiczny rozkładający relacje na czynniki pierwsze.\n\nGdy spokojne życie rodziny we francuskich Alpach przerywa tragedia, a żonę podejrzewa się o zabójstwo męża, ich pozornie szczęśliwy związek zostaje poddany wnikliwej - i brutalnej - wiwisekcji.",
+      "description": "✨ AI Pick: Gęsty dramat sądowy mistrzowsko obnażający rozpad relacji i moralne szarości.\n\nGdy spokojne życie rodziny we francuskich Alpach przerywa tragedia, a żonę podejrzewa się o zabójstwo męża, ich pozornie szczęśliwy związek zostaje poddany wnikliwej - i brutalnej - wiwisekcji.",
       "poster": "https://image.tmdb.org/t/p/w500/w0lVbJFCYA5Nz8rdpBIHHnZi7Xq.jpg",
       "background": "https://image.tmdb.org/t/p/w1280/lDVl2jf6VB8ODl1olZ6FLvOV1gX.jpg",
       "releaseInfo": "2023",
@@ -21,7 +21,7 @@
       "type": "movie",
       "name": "Niebo nad Normandią",
       "posterShape": "poster",
-      "description": "✨ AI Pick: Wojenny thriller skupiony na chłodnej kalkulacji i zakulisowej prawdzie historycznej.\n\n72 godziny przed lądowaniem w Normandii, losy świata mają zależeć od… pogody. Wojna to nie tylko bitwy, to w szczególności strategie i decyzje, których skutki odczuć mogą miliony. Pracujący dla brytyjskiej armii meteorolog James Stagg musi",
+      "description": "✨ AI Pick: Pełna napięcia, militarna układanka w przededniu lądowania aliantów.\n\n72 godziny przed lądowaniem w Normandii, losy świata mają zależeć od… pogody. Wojna to nie tylko bitwy, to w szczególności strategie i decyzje, których skutki odczuć mogą miliony. Pracujący dla brytyjskiej armii meteorolog James Stagg musi",
       "poster": "https://image.tmdb.org/t/p/w500/xNe7pYodPHrK3MxwYpFSoxlvrOY.jpg",
       "background": "https://image.tmdb.org/t/p/w1280/apfyLCPVFttB8oXcsLJ7q0NSFLx.jpg",
       "releaseInfo": "2026",
@@ -30,37 +30,6 @@
         "Thriller",
         "Historyczny",
         "Wojenny"
-      ]
-    },
-    {
-      "id": "tt12300742",
-      "type": "movie",
-      "name": "Bugonia",
-      "posterShape": "poster",
-      "description": "Wpływowa dyrektor generalna wielkiej korporacji zostaje porwana przez dwóch mężczyzn, którzy mają bzika na punkcie teorii spiskowych. Uważają, że kobieta jest kosmitką, a ich plan zakłada ratunek Ziemi przed domniemaną inwazją obcych.",
-      "poster": "https://image.tmdb.org/t/p/w500/inKvg8MT59w7wsxq1MggjTZqROn.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/tN3pTxkQoP96wtaEahYuRVdUWb2.jpg",
-      "releaseInfo": "2025",
-      "imdbRating": "7.4",
-      "genres": [
-        "Sci-Fi",
-        "Thriller",
-        "Komedia"
-      ]
-    },
-    {
-      "id": "tt32916440",
-      "type": "movie",
-      "name": "Wielki Marty",
-      "posterShape": "poster",
-      "description": "Marty chce być gwiazdą. Nagnie więc wszystkie reguły, wejdzie w sojusze z ludźmi, od których powinien trzymać się z daleka, gotów będzie uwieść każdą kobietę, byleby tylko zrealizować swoje marzenie o wielkości.",
-      "poster": "https://image.tmdb.org/t/p/w500/owy4NDDpDL0akInVTYjS8RFBDrY.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/qKWDHofjMHPSEOTLaixkC9ZmjTT.jpg",
-      "releaseInfo": "2025",
-      "imdbRating": "7.5",
-      "genres": [
-        "Dramat",
-        "Thriller"
       ]
     },
     {
@@ -91,6 +60,21 @@
       "genres": [
         "Wojenny",
         "Akcja",
+        "Thriller"
+      ]
+    },
+    {
+      "id": "tt32916440",
+      "type": "movie",
+      "name": "Wielki Marty",
+      "posterShape": "poster",
+      "description": "Marty chce być gwiazdą. Nagnie więc wszystkie reguły, wejdzie w sojusze z ludźmi, od których powinien trzymać się z daleka, gotów będzie uwieść każdą kobietę, byleby tylko zrealizować swoje marzenie o wielkości.",
+      "poster": "https://image.tmdb.org/t/p/w500/owy4NDDpDL0akInVTYjS8RFBDrY.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/qKWDHofjMHPSEOTLaixkC9ZmjTT.jpg",
+      "releaseInfo": "2025",
+      "imdbRating": "7.5",
+      "genres": [
+        "Dramat",
         "Thriller"
       ]
     },

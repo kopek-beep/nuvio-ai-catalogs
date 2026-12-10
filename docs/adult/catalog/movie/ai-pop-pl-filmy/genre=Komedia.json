@@ -5,7 +5,7 @@
       "type": "movie",
       "name": "Pulp Fiction",
       "posterShape": "poster",
-      "description": "✨ AI Pick: Kryminalna klasyka o organicznym tempie i moralnie niejednoznacznych postaciach.\n\nPłatni mordercy, Jules i Vincent, dostają zlecenie, by odzyskać z rąk przypadkowych rabusiów tajemniczą walizkę bossa mafii. Nie dość tego, Vincent dostaje kolejną robotę - na czas nieobecności gangstera w mieście ma zaopiekować się jego po",
+      "description": "✨ AI Pick: Kultowy kryminał o barwnym podziemiu pełnym moralnej dwuznaczności.\n\nPłatni mordercy, Jules i Vincent, dostają zlecenie, by odzyskać z rąk przypadkowych rabusiów tajemniczą walizkę bossa mafii. Nie dość tego, Vincent dostaje kolejną robotę - na czas nieobecności gangstera w mieście ma zaopiekować się jego po",
       "poster": "https://image.tmdb.org/t/p/w500/5Whi9po8MTPyUTxAioXfyXGHNQE.jpg",
       "background": "https://image.tmdb.org/t/p/w1280/suaEOtk1N1sgg2MTM7oZd2cfVp3.jpg",
       "releaseInfo": "1994",
@@ -21,7 +21,7 @@
       "type": "movie",
       "name": "Jedna bitwa po drugiej",
       "posterShape": "poster",
-      "description": "✨ AI Pick: Gęsty, bezkompromisowy thriller kryminalny o konsekwencjach dawnych radykalnych wyborów.\n\nPo 16 latach od udanego ataku na więzienie, przeprowadzonego na zlecenie grupy rewolucjonistów, ich były lider Bob Ferguson ukrywa się na pustyni, starając się uciec przed swoim śmiertelnym wrogiem - pułkownikiem Stevenem Lockjawem. Gdy jeg",
+      "description": "Po 16 latach od udanego ataku na więzienie, przeprowadzonego na zlecenie grupy rewolucjonistów, ich były lider Bob Ferguson ukrywa się na pustyni, starając się uciec przed swoim śmiertelnym wrogiem - pułkownikiem Stevenem Lockjawem. Gdy jeg",
       "poster": "https://image.tmdb.org/t/p/w500/iOyZtndmwT80IRt1esLpisXPDy.jpg",
       "background": "https://image.tmdb.org/t/p/w1280/hiazLNa1UXuX35OTnMQRKOx3eTk.jpg",
       "releaseInfo": "2025",
@@ -30,22 +30,6 @@
         "Thriller",
         "Kryminał",
         "Komedia"
-      ]
-    },
-    {
-      "id": "tt0109830",
-      "type": "movie",
-      "name": "Forrest Gump",
-      "posterShape": "poster",
-      "description": "W ciągu trzech burzliwych dekad, Forrest zmienia się z lekceważonego inwalidy w gwiazdę amerykańskiego futbolu; z bohatera wojny w Wietnamie staje się królem krewetek; od honorów Białego Domu przechodzi w ramiona ukochanej. Jest odzwiercied",
-      "poster": "https://image.tmdb.org/t/p/w500/iixrNXX79OR7knBx1i9S51PfVlz.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/66Kn4XWhkuPkJxOJyPEx4U2CUfN.jpg",
-      "releaseInfo": "1994",
-      "imdbRating": "8.8",
-      "genres": [
-        "Komedia",
-        "Dramat",
-        "Romans"
       ]
     },
     {
@@ -175,19 +159,20 @@
       ]
     },
     {
-      "id": "tt14173636",
+      "id": "tt14948432",
       "type": "movie",
-      "name": "Zaproszenie",
+      "name": "Czerwona jedynka",
       "posterShape": "poster",
-      "description": "Małżeństwo Joe i Angeli wisi na włosku. Kiedy zapraszają na kolację swoich tajemniczych sąsiadów z mieszkania powyżej, wieczór przybiera zupełnie nieoczekiwany obrót. Czy na nowo rozpalili między sobą iskrę, czy też zapalili lont, który dop",
-      "poster": "https://image.tmdb.org/t/p/w500/a1ZdjJ5fG8XVOPUI9639X3L6OkJ.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/lEwqBGNR65KZv6Ej5ufcmhZu2y2.jpg",
-      "releaseInfo": "2026",
-      "imdbRating": "7.4",
+      "description": "Kiedy Święty Mikołaj – kryptonim: CZERWONA JEDYNKA – zostaje porwany, szef ochrony bieguna północnego musi podjąć współpracę z owianym najgorszą na świecie sławą łowcą nagród. Ich pełne akcji zadanie zabierze ich w podróż po świecie, a wszy",
+      "poster": "https://image.tmdb.org/t/p/w500/8xfBpl0zisD9wgEvJ1o1egHx5Ep.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/rOmUuQEZfPXglwFs5ELLLUDKodL.jpg",
+      "releaseInfo": "2024",
+      "imdbRating": "6.2",
       "genres": [
+        "Akcja",
+        "Przygodowy",
         "Komedia",
-        "Dramat",
-        "Romans"
+        "Fantasy"
       ]
     },
     {
@@ -203,23 +188,6 @@
       "genres": [
         "Dramat",
         "Komedia"
-      ]
-    },
-    {
-      "id": "tt14948432",
-      "type": "movie",
-      "name": "Czerwona jedynka",
-      "posterShape": "poster",
-      "description": "Kiedy Święty Mikołaj – kryptonim: CZERWONA JEDYNKA – zostaje porwany, szef ochrony bieguna północnego musi podjąć współpracę z owianym najgorszą na świecie sławą łowcą nagród. Ich pełne akcji zadanie zabierze ich w podróż po świecie, a wszy",
-      "poster": "https://image.tmdb.org/t/p/w500/8xfBpl0zisD9wgEvJ1o1egHx5Ep.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/rOmUuQEZfPXglwFs5ELLLUDKodL.jpg",
-      "releaseInfo": "2024",
-      "imdbRating": "6.2",
-      "genres": [
-        "Akcja",
-        "Przygodowy",
-        "Komedia",
-        "Fantasy"
       ]
     },
     {
@@ -299,6 +267,22 @@
         "Komedia",
         "Tajemnica",
         "Familijny"
+      ]
+    },
+    {
+      "id": "tt33071426",
+      "type": "movie",
+      "name": "Drama",
+      "posterShape": "poster",
+      "description": "Pozornie idealna para przechodzi kryzys, gdy na kilka dni przed ślubem na jaw wychodzą skrywane tajemnice.",
+      "poster": "https://image.tmdb.org/t/p/w500/hLh6Ivz2Iyl0dr1QGN11GMiFYIh.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/1oKLEA9JOhvaBwLpqjROisvWMy7.jpg",
+      "releaseInfo": "2026",
+      "imdbRating": "7.1",
+      "genres": [
+        "Romans",
+        "Komedia",
+        "Dramat"
       ]
     },
     {
@@ -394,22 +378,6 @@
         "Komedia",
         "Familijny",
         "Fantasy"
-      ]
-    },
-    {
-      "id": "tt35298123",
-      "type": "movie",
-      "name": "Miłość, śmierć i dojrzewanie w Camp Miasma",
-      "posterShape": "poster",
-      "description": "Po latach nieudanych kontynuacji franczyzy „Camp Miasma” młoda reżyserka obsadza dawną „final girl” serii w swoim projekcie. Wkrótce ich relacja wymyka się spod kontroli.",
-      "poster": "https://image.tmdb.org/t/p/w500/jwbVm2KTB5KOLauXkmJAegzZnhg.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/c3N1tHx6cKmhbv7Gt8M4cwHWPUZ.jpg",
-      "releaseInfo": "2026",
-      "imdbRating": "6.4",
-      "genres": [
-        "Komedia",
-        "Horror",
-        "Romans"
       ]
     },
     {

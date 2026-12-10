@@ -1,11 +1,27 @@
 {
   "metas": [
     {
+      "id": "tt1014762",
+      "type": "movie",
+      "name": "Home - S.O.S. Ziemia!",
+      "posterShape": "poster",
+      "description": "✨ AI Pick: Niezwykły dokument pokazujący piękno naszej planety i potęgę dzikiej natury.\n\n🔊 PL dubbing lub lektor · 📺 Amazon Prime Video, GuideDoc, CDA Premium\n\nPodróż przez wszystkie kontynenty, której celem ma być zwrócenie uwagi świata na problemy oraz zagrożenia środowiska naturalnego: globalne ocieplenie, umierające lasy, wymieranie gatunków zwierząt, a także roślin oraz kończące się zasoby na",
+      "poster": "https://image.tmdb.org/t/p/w500/eAJQgFHFA9QUvvoCPOT9bXPGXUP.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/1WKtWXw6yfi5yGknLSvmJLhLa0R.jpg",
+      "releaseInfo": "2009",
+      "imdbRating": "8.5",
+      "genres": [
+        "Dokumentalny",
+        "Dramat",
+        "Familijny"
+      ]
+    },
+    {
       "id": "tt15339456",
       "type": "movie",
       "name": "Marcel Muszelka w różowych bucikach",
       "posterShape": "poster",
-      "description": "✨ AI Pick: Urocza i oryginalna opowieść o małej muszelce poszukującej rodziny.\n\n🎙️ PL dubbing prawdopodobny · 📺 Apple TV Store, Amazon Video, Rakuten TV\n\nMarcel to urocza muszelka o wzroście jednego cala, która wiedzie barwne życie ze swoją babcią Connie i ich ulubieńcem Alanem. Kiedyś byli częścią całej społeczności muszelek, teraz żyją samotnie jako jedyni ocalali z tajemniczej tragedii. A",
+      "description": "🎙️ PL dubbing prawdopodobny · 📺 Apple TV Store, Amazon Video, Rakuten TV\n\nMarcel to urocza muszelka o wzroście jednego cala, która wiedzie barwne życie ze swoją babcią Connie i ich ulubieńcem Alanem. Kiedyś byli częścią całej społeczności muszelek, teraz żyją samotnie jako jedyni ocalali z tajemniczej tragedii. A",
       "poster": "https://image.tmdb.org/t/p/w500/ynzqRYXPcllkgYyaKqUl2hgYGI8.jpg",
       "background": "https://image.tmdb.org/t/p/w1280/9BdKWHQP9bmWnAhziBAX7IUT9Gi.jpg",
       "releaseInfo": "2022",
@@ -23,7 +39,7 @@
       "type": "movie",
       "name": "Książę Egiptu",
       "posterShape": "poster",
-      "description": "✨ AI Pick: Klasyczna, epicka animacja o przygodach Mojżesza w starożytnym Egipcie.\n\n🎙️ PL dubbing prawdopodobny · 📺 Apple TV Store, Amazon Video, CHILI\n\nFilm animowany podejmujący tematykę biblijną. Historia dwu młodych ludzi, którzy wychowywali  się razem, przekonani o tym, że są braćmi. Stopniowo ich drogi się rozchodzą: jeden zostaje faraonem, drugi - przywódcą Żydów w Egipcie.",
+      "description": "🎙️ PL dubbing prawdopodobny · 📺 Apple TV Store, Amazon Video, CHILI\n\nFilm animowany podejmujący tematykę biblijną. Historia dwu młodych ludzi, którzy wychowywali  się razem, przekonani o tym, że są braćmi. Stopniowo ich drogi się rozchodzą: jeden zostaje faraonem, drugi - przywódcą Żydów w Egipcie.",
       "poster": "https://image.tmdb.org/t/p/w500/xwrii4JHvurF41StfcIswKZNv2J.jpg",
       "background": "https://image.tmdb.org/t/p/w1280/565DYYXgdRYMiETLi2EDx4p7s92.jpg",
       "releaseInfo": "1998",
@@ -31,36 +47,6 @@
       "genres": [
         "Przygodowy",
         "Animacja",
-        "Dramat",
-        "Familijny"
-      ]
-    },
-    {
-      "id": "tt2543472",
-      "type": "movie",
-      "name": "Cudowny chłopak",
-      "posterShape": "poster",
-      "description": "✨ AI Pick: Inspirująca i poruszająca historia o akceptacji i sile charakteru.\n\n🔊 PL dubbing lub lektor · 📺 Amazon Prime Video, CDA Premium, Player\n\nDla 10-letniego Auggiego nie ma niczego bardziej niezwykłego niż \"zwykły dzień w szkole\". Urodzony z licznymi deformacjami twarzy, dotąd uczył się w domu pod okiem mamy. Teraz jednak, zaczynając 5 klasę w normalnej szkole, ma nadzieję, że k",
-      "poster": "https://image.tmdb.org/t/p/w500/1O0u7eHpylSA3Yqp0wXAFS74O1e.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/b7xQ5fuyVO4c24igizCfPgF6n7q.jpg",
-      "releaseInfo": "2017",
-      "imdbRating": "7.9",
-      "genres": [
-        "Familijny",
-        "Dramat"
-      ]
-    },
-    {
-      "id": "tt0085466",
-      "type": "movie",
-      "name": "Dzień kolibra",
-      "posterShape": "poster",
-      "description": "🎙️ Polski oryginał\n\nZaniedbywany przez rodziców Sławek przystaje do bandy chuliganów. Tajemniczy nowy sąsiad usiłuje wyciągnąć chłopca z nieodpowiedniego towarzystwa.",
-      "poster": "https://image.tmdb.org/t/p/w500/30uJyKEBp49PayuIzzwlXUxWwy8.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/wREtnYCwEGMkIIGNBJQhYgHUt2V.jpg",
-      "releaseInfo": "1984",
-      "imdbRating": "6.7",
-      "genres": [
         "Dramat",
         "Familijny"
       ]
@@ -81,22 +67,6 @@
       ]
     },
     {
-      "id": "tt1014762",
-      "type": "movie",
-      "name": "Home - S.O.S. Ziemia!",
-      "posterShape": "poster",
-      "description": "🔊 PL dubbing lub lektor · 📺 Amazon Prime Video, GuideDoc, CDA Premium\n\nPodróż przez wszystkie kontynenty, której celem ma być zwrócenie uwagi świata na problemy oraz zagrożenia środowiska naturalnego: globalne ocieplenie, umierające lasy, wymieranie gatunków zwierząt, a także roślin oraz kończące się zasoby na",
-      "poster": "https://image.tmdb.org/t/p/w500/eAJQgFHFA9QUvvoCPOT9bXPGXUP.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/1WKtWXw6yfi5yGknLSvmJLhLa0R.jpg",
-      "releaseInfo": "2009",
-      "imdbRating": "8.5",
-      "genres": [
-        "Dokumentalny",
-        "Dramat",
-        "Familijny"
-      ]
-    },
-    {
       "id": "tt0110767",
       "type": "movie",
       "name": "Panna z mokrą głową",
@@ -109,20 +79,6 @@
         "Dramat",
         "Familijny",
         "Przygodowy"
-      ]
-    },
-    {
-      "id": "tt0405721",
-      "type": "movie",
-      "name": "Awantura o Basię",
-      "posterShape": "poster",
-      "description": "🎙️ Polski oryginał\n\nPiętnastoletnia Basia dowiaduje się, że państwo Olszowscy nie są jej prawdziwymi rodzicami. Dziewczyna pragnie dowiedzieć się w jaki sposób trafiła do przybranej rodziny. Poszukiwanie tożsamości będzie przyczyną wielu awantur. W finale zwyc",
-      "poster": "https://image.tmdb.org/t/p/w500/rbxrMbmKCFZKEWkM0dngdLD1OLm.jpg",
-      "releaseInfo": "1995",
-      "imdbRating": "5.6",
-      "genres": [
-        "Familijny",
-        "Dramat"
       ]
     },
     {
@@ -145,6 +101,21 @@
       ]
     },
     {
+      "id": "tt2543472",
+      "type": "movie",
+      "name": "Cudowny chłopak",
+      "posterShape": "poster",
+      "description": "🔊 PL dubbing lub lektor · 📺 Amazon Prime Video, CDA Premium, Player\n\nDla 10-letniego Auggiego nie ma niczego bardziej niezwykłego niż \"zwykły dzień w szkole\". Urodzony z licznymi deformacjami twarzy, dotąd uczył się w domu pod okiem mamy. Teraz jednak, zaczynając 5 klasę w normalnej szkole, ma nadzieję, że k",
+      "poster": "https://image.tmdb.org/t/p/w500/1O0u7eHpylSA3Yqp0wXAFS74O1e.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/b7xQ5fuyVO4c24igizCfPgF6n7q.jpg",
+      "releaseInfo": "2017",
+      "imdbRating": "7.9",
+      "genres": [
+        "Familijny",
+        "Dramat"
+      ]
+    },
+    {
       "id": "tt0108037",
       "type": "movie",
       "name": "Amatorzy sportu",
@@ -158,6 +129,21 @@
         "Familijny",
         "Komedia",
         "Dramat"
+      ]
+    },
+    {
+      "id": "tt0085466",
+      "type": "movie",
+      "name": "Dzień kolibra",
+      "posterShape": "poster",
+      "description": "🎙️ Polski oryginał\n\nZaniedbywany przez rodziców Sławek przystaje do bandy chuliganów. Tajemniczy nowy sąsiad usiłuje wyciągnąć chłopca z nieodpowiedniego towarzystwa.",
+      "poster": "https://image.tmdb.org/t/p/w500/30uJyKEBp49PayuIzzwlXUxWwy8.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/wREtnYCwEGMkIIGNBJQhYgHUt2V.jpg",
+      "releaseInfo": "1984",
+      "imdbRating": "6.7",
+      "genres": [
+        "Dramat",
+        "Familijny"
       ]
     },
     {
@@ -177,18 +163,16 @@
       ]
     },
     {
-      "id": "tt8385474",
+      "id": "tt0405721",
       "type": "movie",
-      "name": "Był sobie pies 2",
+      "name": "Awantura o Basię",
       "posterShape": "poster",
-      "description": "🔊 PL dubbing lub lektor · 📺 CDA Premium, Polsat Box Go, Player\n\nBailey jest uroczym psem, który ludzkiego towarzystwa potrzebuje jak nikt inny. Ale czasem trzeba się nieźle nabiegać, żeby za nimi nadążyć. Tym razem psi przyjaciel ma pilnować CJ - wnuczkę Ethana. Dopóki dziewczynka jest mała, zadanie idz",
-      "poster": "https://image.tmdb.org/t/p/w500/2IUAABiSFIkvazyKqxSePqfaFUO.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/i109vzdCkG7W3H9FxHmfpZjgh61.jpg",
-      "releaseInfo": "2019",
-      "imdbRating": "7.5",
+      "description": "🎙️ Polski oryginał\n\nPiętnastoletnia Basia dowiaduje się, że państwo Olszowscy nie są jej prawdziwymi rodzicami. Dziewczyna pragnie dowiedzieć się w jaki sposób trafiła do przybranej rodziny. Poszukiwanie tożsamości będzie przyczyną wielu awantur. W finale zwyc",
+      "poster": "https://image.tmdb.org/t/p/w500/rbxrMbmKCFZKEWkM0dngdLD1OLm.jpg",
+      "releaseInfo": "1995",
+      "imdbRating": "5.6",
       "genres": [
         "Familijny",
-        "Przygodowy",
         "Dramat"
       ]
     },
@@ -208,35 +192,19 @@
       ]
     },
     {
-      "id": "tt0116583",
+      "id": "tt8385474",
       "type": "movie",
-      "name": "Dzwonnik z Notre Dame",
+      "name": "Był sobie pies 2",
       "posterShape": "poster",
-      "description": "🎙️ PL dubbing prawdopodobny · 📺 Disney Plus, Apple TV Store, YouTube\n\nNad średniowiecznym Paryżem góruje katedra Notre Dame. Lalkarz Clopin śpiewa piosenkę o losach Quasimodo, tajemniczego dzwonnika z Notre Dame. Quasimodo jest dzieckiem cyganki, która zgineła z ręki okrutnego sędziego, opętanego ideą oczyszc",
-      "poster": "https://image.tmdb.org/t/p/w500/ovoMoEQG50KtECc0SrJ25C6rdkr.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/k4HIk81b03lLeNo7I0dHxD3VPKD.jpg",
-      "releaseInfo": "1996",
-      "imdbRating": "7.0",
+      "description": "🔊 PL dubbing lub lektor · 📺 CDA Premium, Polsat Box Go, Player\n\nBailey jest uroczym psem, który ludzkiego towarzystwa potrzebuje jak nikt inny. Ale czasem trzeba się nieźle nabiegać, żeby za nimi nadążyć. Tym razem psi przyjaciel ma pilnować CJ - wnuczkę Ethana. Dopóki dziewczynka jest mała, zadanie idz",
+      "poster": "https://image.tmdb.org/t/p/w500/2IUAABiSFIkvazyKqxSePqfaFUO.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/i109vzdCkG7W3H9FxHmfpZjgh61.jpg",
+      "releaseInfo": "2019",
+      "imdbRating": "7.5",
       "genres": [
-        "Dramat",
-        "Animacja",
-        "Familijny"
-      ]
-    },
-    {
-      "id": "tt0113670",
-      "type": "movie",
-      "name": "Mała księżniczka",
-      "posterShape": "poster",
-      "description": "🔊 PL dubbing lub lektor · 📺 YouTube, Amazon Video, CHILI\n\nKiedy jej ojciec zapisuje się do wojska, by walczyć po stronie Brytyjczyków w I wojnie światowej, młoda Sara Crewe udaje się do Nowego Jorku, aby uczęszczać do tego samego internatu, w którym uczyła się jej zmarła matka. Wkrótce staje w kon",
-      "poster": "https://image.tmdb.org/t/p/w500/ujozHCLCz97NU1PlHPM1hMqJz4A.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/tcMVpjdEpsXrbPtVrSmh4uDBSiy.jpg",
-      "releaseInfo": "1995",
-      "imdbRating": "7.6",
-      "genres": [
-        "Dramat",
         "Familijny",
-        "Fantasy"
+        "Przygodowy",
+        "Dramat"
       ]
     },
     {
@@ -258,19 +226,19 @@
       ]
     },
     {
-      "id": "tt3661394",
+      "id": "tt0113670",
       "type": "movie",
-      "name": "Jedyny i niepowtarzalny Ivan",
+      "name": "Mała księżniczka",
       "posterShape": "poster",
-      "description": "🔊 PL dubbing lub lektor · 📺 Apple TV Store, YouTube, Amazon Video\n\nIvan to potężny goryl, który razem ze słonicą Stellą i psem Bobem żyje w podmiejskiej galerii handlowej. Jego wspomnienia z dżungli, gdzie go schwytano, są bardzo mgliste. Ale zostają wydobyte z odmętów pamięci, kiedy do grupy dołącza słoni",
-      "poster": "https://image.tmdb.org/t/p/w500/wDOyGAiTaXvjKGmnmXsoFO7zItt.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/umRu7cN3wIf1kRbCdhQkx6cVGZN.jpg",
-      "releaseInfo": "2020",
-      "imdbRating": "6.6",
+      "description": "🔊 PL dubbing lub lektor · 📺 YouTube, Amazon Video, CHILI\n\nKiedy jej ojciec zapisuje się do wojska, by walczyć po stronie Brytyjczyków w I wojnie światowej, młoda Sara Crewe udaje się do Nowego Jorku, aby uczęszczać do tego samego internatu, w którym uczyła się jej zmarła matka. Wkrótce staje w kon",
+      "poster": "https://image.tmdb.org/t/p/w500/ujozHCLCz97NU1PlHPM1hMqJz4A.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/tcMVpjdEpsXrbPtVrSmh4uDBSiy.jpg",
+      "releaseInfo": "1995",
+      "imdbRating": "7.6",
       "genres": [
+        "Dramat",
         "Familijny",
-        "Komedia",
-        "Dramat"
+        "Fantasy"
       ]
     },
     {
@@ -302,6 +270,22 @@
         "Przygodowy",
         "Fantasy",
         "Familijny",
+        "Dramat"
+      ]
+    },
+    {
+      "id": "tt3661394",
+      "type": "movie",
+      "name": "Jedyny i niepowtarzalny Ivan",
+      "posterShape": "poster",
+      "description": "🔊 PL dubbing lub lektor · 📺 Apple TV Store, YouTube, Amazon Video\n\nIvan to potężny goryl, który razem ze słonicą Stellą i psem Bobem żyje w podmiejskiej galerii handlowej. Jego wspomnienia z dżungli, gdzie go schwytano, są bardzo mgliste. Ale zostają wydobyte z odmętów pamięci, kiedy do grupy dołącza słoni",
+      "poster": "https://image.tmdb.org/t/p/w500/wDOyGAiTaXvjKGmnmXsoFO7zItt.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/umRu7cN3wIf1kRbCdhQkx6cVGZN.jpg",
+      "releaseInfo": "2020",
+      "imdbRating": "6.6",
+      "genres": [
+        "Familijny",
+        "Komedia",
         "Dramat"
       ]
     },

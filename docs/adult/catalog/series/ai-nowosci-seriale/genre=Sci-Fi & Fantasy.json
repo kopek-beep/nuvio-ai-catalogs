@@ -1,6 +1,53 @@
 {
   "metas": [
     {
+      "id": "tt26545992",
+      "type": "series",
+      "name": "Latarnie",
+      "posterShape": "poster",
+      "description": "[W trakcie · 1 sez.]\n\nStewart i Jordan, kosmiczni strażnicy, zostają wciągnięci w mroczną zagadkę na Ziemi.",
+      "poster": "https://image.tmdb.org/t/p/w500/yUUE9mESkC9N6LQdoekJPXjx2II.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/wJjnJbVUwPz0GADAgpFt9nWtzUu.jpg",
+      "releaseInfo": "2026",
+      "imdbRating": "7.7",
+      "genres": [
+        "Dramat",
+        "Tajemnica",
+        "Sci-Fi & Fantasy"
+      ]
+    },
+    {
+      "id": "tt11540908",
+      "type": "series",
+      "name": "Carrie",
+      "posterShape": "poster",
+      "description": "[W trakcie · 2 sez.]\n\nZ powodu nagłej, przedwczesnej śmierci ojca Carrie zderza się z brutalną rzeczywistością publicznego liceum, gdzie jest zmuszona zmierzyć się z nękaniem w social mediach - skandalem, który wstrząsa całą społecznością, ciągłą presją i okruci",
+      "poster": "https://image.tmdb.org/t/p/w500/6mUMquPQBFJGqTACS3Azkwwrx8d.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/9yCJtipMeDe8uAdSJKvw8BnYfRz.jpg",
+      "releaseInfo": "2026",
+      "imdbRating": "7.8",
+      "genres": [
+        "Tajemnica",
+        "Dramat",
+        "Sci-Fi & Fantasy"
+      ]
+    },
+    {
+      "id": "tt23112594",
+      "type": "series",
+      "name": "VisionQuest",
+      "posterShape": "poster",
+      "description": "[Miniserial · 8 odc.]\n\nZresetowany Vision ukrywa się przed tymi, którzy chcieli wykorzystać go jako broń. Szukając sensu, współpracuje z postaciami wygenerowanymi przez AI, w tym z otoczonym złą sławą Ultronem. Jego cicha egzystencja kończy się wraz z nałożeniem",
+      "poster": "https://image.tmdb.org/t/p/w500/WGyAyBPncfuu8MZhLY9RtfZPM0.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/uoXXbN2PrOxH6UKyP7kYwmGpAAP.jpg",
+      "releaseInfo": "2026",
+      "imdbRating": "7.6",
+      "genres": [
+        "Sci-Fi & Fantasy",
+        "Dramat"
+      ]
+    },
+    {
       "id": "tt39980704",
       "type": "series",
       "name": "Jaga",
@@ -59,53 +106,6 @@
       "genres": [
         "Komedia",
         "Sci-Fi & Fantasy"
-      ]
-    },
-    {
-      "id": "tt26545992",
-      "type": "series",
-      "name": "Latarnie",
-      "posterShape": "poster",
-      "description": "[W trakcie · 1 sez.]\n\nStewart i Jordan, kosmiczni strażnicy, zostają wciągnięci w mroczną zagadkę na Ziemi.",
-      "poster": "https://image.tmdb.org/t/p/w500/yUUE9mESkC9N6LQdoekJPXjx2II.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/wJjnJbVUwPz0GADAgpFt9nWtzUu.jpg",
-      "releaseInfo": "2026",
-      "imdbRating": "7.7",
-      "genres": [
-        "Dramat",
-        "Tajemnica",
-        "Sci-Fi & Fantasy"
-      ]
-    },
-    {
-      "id": "tt11540908",
-      "type": "series",
-      "name": "Carrie",
-      "posterShape": "poster",
-      "description": "[W trakcie · 2 sez.]\n\nZ powodu nagłej, przedwczesnej śmierci ojca Carrie zderza się z brutalną rzeczywistością publicznego liceum, gdzie jest zmuszona zmierzyć się z nękaniem w social mediach - skandalem, który wstrząsa całą społecznością, ciągłą presją i okruci",
-      "poster": "https://image.tmdb.org/t/p/w500/6mUMquPQBFJGqTACS3Azkwwrx8d.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/9yCJtipMeDe8uAdSJKvw8BnYfRz.jpg",
-      "releaseInfo": "2026",
-      "imdbRating": "7.8",
-      "genres": [
-        "Tajemnica",
-        "Dramat",
-        "Sci-Fi & Fantasy"
-      ]
-    },
-    {
-      "id": "tt23112594",
-      "type": "series",
-      "name": "VisionQuest",
-      "posterShape": "poster",
-      "description": "[Miniserial · 8 odc.]\n\nZresetowany Vision ukrywa się przed tymi, którzy chcieli wykorzystać go jako broń. Szukając sensu, współpracuje z postaciami wygenerowanymi przez AI, w tym z otoczonym złą sławą Ultronem. Jego cicha egzystencja kończy się wraz z nałożeniem",
-      "poster": "https://image.tmdb.org/t/p/w500/WGyAyBPncfuu8MZhLY9RtfZPM0.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/uoXXbN2PrOxH6UKyP7kYwmGpAAP.jpg",
-      "releaseInfo": "2026",
-      "imdbRating": "7.6",
-      "genres": [
-        "Sci-Fi & Fantasy",
-        "Dramat"
       ]
     },
     {

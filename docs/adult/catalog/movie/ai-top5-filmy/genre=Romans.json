@@ -17,21 +17,6 @@
       ]
     },
     {
-      "id": "tt14905854",
-      "type": "movie",
-      "name": "Hamnet",
-      "posterShape": "poster",
-      "description": "Poruszająca historia miłości Williama, ambitnego dramaturga i jego żony Agnes. Ich idylliczne życie zostaje zburzone, gdy wybucha epidemia dżumy, która dotyka ich dzieci, Hamneta i Judith. Po latach William pisze nową sztukę zatytułowaną Ha",
-      "poster": "https://image.tmdb.org/t/p/w500/vbeyOZm2bvBXcbgPD3v6o94epPX.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/yt9m5CiU2MZkQoNl1kqLPODNR4t.jpg",
-      "releaseInfo": "2025",
-      "imdbRating": "7.8",
-      "genres": [
-        "Dramat",
-        "Romans"
-      ]
-    },
-    {
       "id": "tt15245268",
       "type": "movie",
       "name": "Młode serca",
@@ -40,6 +25,21 @@
       "poster": "https://image.tmdb.org/t/p/w500/xsApLXxqTG5uorAZRF0kJi0oXfR.jpg",
       "background": "https://image.tmdb.org/t/p/w1280/3HaqAPZ0C8n6Hd5T86U53yJlBAN.jpg",
       "releaseInfo": "2024",
+      "imdbRating": "7.8",
+      "genres": [
+        "Dramat",
+        "Romans"
+      ]
+    },
+    {
+      "id": "tt14905854",
+      "type": "movie",
+      "name": "Hamnet",
+      "posterShape": "poster",
+      "description": "Poruszająca historia miłości Williama, ambitnego dramaturga i jego żony Agnes. Ich idylliczne życie zostaje zburzone, gdy wybucha epidemia dżumy, która dotyka ich dzieci, Hamneta i Judith. Po latach William pisze nową sztukę zatytułowaną Ha",
+      "poster": "https://image.tmdb.org/t/p/w500/vbeyOZm2bvBXcbgPD3v6o94epPX.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/yt9m5CiU2MZkQoNl1kqLPODNR4t.jpg",
+      "releaseInfo": "2025",
       "imdbRating": "7.8",
       "genres": [
         "Dramat",
@@ -62,22 +62,6 @@
       ]
     },
     {
-      "id": "tt11365186",
-      "type": "movie",
-      "name": "Redeeming Love",
-      "posterShape": "poster",
-      "description": "Oparta na bestsellerowej opowieści autorstwa Francine Rivers, Redeeming Love to porywająca opowieść o bezgranicznej miłości i wytrwałości. Burzliwy związek młodej pary musi stawić czoła surowym realiom kalifornijskiej gorączki złota połowy",
-      "poster": "https://image.tmdb.org/t/p/w500/2iu0lBF7sfAioLfSnSJtdKxlms6.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/lD8dFIk9wDEvOwZw0RB47e346io.jpg",
-      "releaseInfo": "2022",
-      "imdbRating": "6.8",
-      "genres": [
-        "Romans",
-        "Dramat",
-        "Western"
-      ]
-    },
-    {
       "id": "tt9411972",
       "type": "movie",
       "name": "Gdzie śpiewają raki",
@@ -91,6 +75,22 @@
         "Dramat",
         "Tajemnica",
         "Romans"
+      ]
+    },
+    {
+      "id": "tt11365186",
+      "type": "movie",
+      "name": "Redeeming Love",
+      "posterShape": "poster",
+      "description": "Oparta na bestsellerowej opowieści autorstwa Francine Rivers, Redeeming Love to porywająca opowieść o bezgranicznej miłości i wytrwałości. Burzliwy związek młodej pary musi stawić czoła surowym realiom kalifornijskiej gorączki złota połowy",
+      "poster": "https://image.tmdb.org/t/p/w500/2iu0lBF7sfAioLfSnSJtdKxlms6.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/lD8dFIk9wDEvOwZw0RB47e346io.jpg",
+      "releaseInfo": "2022",
+      "imdbRating": "6.8",
+      "genres": [
+        "Romans",
+        "Dramat",
+        "Western"
       ]
     },
     {

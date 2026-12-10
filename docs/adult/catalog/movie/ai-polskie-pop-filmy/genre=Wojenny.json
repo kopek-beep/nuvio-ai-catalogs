@@ -1,26 +1,11 @@
 {
   "metas": [
     {
-      "id": "tt0050585",
-      "type": "movie",
-      "name": "Kanał",
-      "posterShape": "poster",
-      "description": "✨ AI Pick: Bezwzględna i klaustrofobiczna prawda o Powstaniu Warszawskim.\n\nPowstanie Warszawskie. Tragiczne losy żołnierzy oddziału AK, którzy z pozycji na Mokotowie usiłują przedostać się kanałami do walczącego jeszcze Śródmieścia. Wszystkich czeka śmierć. Dowódca \"Zadra\" wraca do kanału, bo oszukany przez tchórz",
-      "poster": "https://image.tmdb.org/t/p/w500/xQ8yk1V4Z2EwEtoAUdwOExCp02B.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/kfuJtNiY3aevZHzSMA007pbVWqH.jpg",
-      "releaseInfo": "1957",
-      "imdbRating": "7.9",
-      "genres": [
-        "Wojenny",
-        "Dramat"
-      ]
-    },
-    {
       "id": "tt11369540",
       "type": "movie",
       "name": "Mistrz",
       "posterShape": "poster",
-      "description": "✨ AI Pick: Brutalny, surowy dramat o walce o przetrwanie w nieludzkich warunkach Auschwitz.\n\nRok 1940. Do nowo utworzonego obozu koncentracyjnego KL Auschwitz trafia pierwszy transport polskich więźniów. Jednym z nich jest Tadeusz \"Teddy\" Pietrzykowski - przedwojenny mistrz Warszawy w boksie. Kiedy sprowokowany wygrywa walkę z bezw",
+      "description": "✨ AI Pick: Poruszający, surowy dramat wojenny o nieludzkich realiach obozowych.\n\nRok 1940. Do nowo utworzonego obozu koncentracyjnego KL Auschwitz trafia pierwszy transport polskich więźniów. Jednym z nich jest Tadeusz \"Teddy\" Pietrzykowski - przedwojenny mistrz Warszawy w boksie. Kiedy sprowokowany wygrywa walkę z bezw",
       "poster": "https://image.tmdb.org/t/p/w500/fggrrfXcZ0bC7Y26JDvCRkUZkZw.jpg",
       "background": "https://image.tmdb.org/t/p/w1280/6vGRmwpzZY9qEKWV5u1vcRMtlv1.jpg",
       "releaseInfo": "2021",
@@ -36,7 +21,7 @@
       "type": "movie",
       "name": "Popiół i diament",
       "posterShape": "poster",
-      "description": "✨ AI Pick: Kultowy, tragiczny dramat o moralnym rozdrożu polskiego powojennego podziemia.\n\nMłody akowiec, Maciek Chełmicki, otrzymuje rozkaz zastrzelenia sekretarza KW PPR. Zbieg okoliczności powoduje, że zabija kogoś innego. Spotykając się twarzą w twarz ze swoją ofiarą doznaje szoku. Staje przed koniecznością powtórzenia zamach",
+      "description": "✨ AI Pick: Klasyczny, tragiczny dramat o powojennych dylematach moralnych młodych konspiratorów.\n\nMłody akowiec, Maciek Chełmicki, otrzymuje rozkaz zastrzelenia sekretarza KW PPR. Zbieg okoliczności powoduje, że zabija kogoś innego. Spotykając się twarzą w twarz ze swoją ofiarą doznaje szoku. Staje przed koniecznością powtórzenia zamach",
       "poster": "https://image.tmdb.org/t/p/w500/66yNLyK66WgySI7sZLXUfa7NRHp.jpg",
       "background": "https://image.tmdb.org/t/p/w1280/1QlZ3Kge4bCH01V3VibxckeVIiu.jpg",
       "releaseInfo": "1958",
@@ -45,6 +30,21 @@
         "Dramat",
         "Wojenny",
         "Romans"
+      ]
+    },
+    {
+      "id": "tt0050585",
+      "type": "movie",
+      "name": "Kanał",
+      "posterShape": "poster",
+      "description": "✨ AI Pick: Przygnębiający, naturalistyczny obraz heroizmu i ostatecznego upadku w kanałach.\n\nPowstanie Warszawskie. Tragiczne losy żołnierzy oddziału AK, którzy z pozycji na Mokotowie usiłują przedostać się kanałami do walczącego jeszcze Śródmieścia. Wszystkich czeka śmierć. Dowódca \"Zadra\" wraca do kanału, bo oszukany przez tchórz",
+      "poster": "https://image.tmdb.org/t/p/w500/xQ8yk1V4Z2EwEtoAUdwOExCp02B.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/kfuJtNiY3aevZHzSMA007pbVWqH.jpg",
+      "releaseInfo": "1957",
+      "imdbRating": "7.9",
+      "genres": [
+        "Wojenny",
+        "Dramat"
       ]
     },
     {
@@ -128,22 +128,6 @@
       ]
     },
     {
-      "id": "tt0357037",
-      "type": "movie",
-      "name": "Pornografia",
-      "posterShape": "poster",
-      "description": "Okupowana Polska, rok 1943. Fryderyk, reżyser, i Witold, pisarz, wyruszają do majątku Hipolita, znajomego Witolda. W spokojnej atmosferze prowincji, gdzie niemal udaje się zapomnieć o trwającej wojnie, mężczyźni zaczynają toczyć tajemniczą,",
-      "poster": "https://image.tmdb.org/t/p/w500/3m20ys4C39K17RNbJ5e8M5P47fI.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/5sV4j5o4hkOnUzvWrUJm9JnwbS8.jpg",
-      "releaseInfo": "2003",
-      "imdbRating": "6.1",
-      "genres": [
-        "Historyczny",
-        "Wojenny",
-        "Romans"
-      ]
-    },
-    {
       "id": "tt0067885",
       "type": "movie",
       "name": "Trzecia część nocy",
@@ -157,6 +141,22 @@
         "Wojenny",
         "Dramat",
         "Horror"
+      ]
+    },
+    {
+      "id": "tt0357037",
+      "type": "movie",
+      "name": "Pornografia",
+      "posterShape": "poster",
+      "description": "Okupowana Polska, rok 1943. Fryderyk, reżyser, i Witold, pisarz, wyruszają do majątku Hipolita, znajomego Witolda. W spokojnej atmosferze prowincji, gdzie niemal udaje się zapomnieć o trwającej wojnie, mężczyźni zaczynają toczyć tajemniczą,",
+      "poster": "https://image.tmdb.org/t/p/w500/3m20ys4C39K17RNbJ5e8M5P47fI.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/5sV4j5o4hkOnUzvWrUJm9JnwbS8.jpg",
+      "releaseInfo": "2003",
+      "imdbRating": "6.1",
+      "genres": [
+        "Historyczny",
+        "Wojenny",
+        "Romans"
       ]
     },
     {

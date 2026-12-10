@@ -5,7 +5,7 @@
       "type": "movie",
       "name": "Krótki film o zabijaniu",
       "posterShape": "poster",
-      "description": "✨ AI Pick: Bezwzględny, naturalistyczny portret zbrodni i kary bez taniego dydaktyzmu.\n\nJacek Łazar przyjeżdża do Warszawy. Na peryferiach miasta morduje taksówkarza. Chłopaka broni początkujący adwokat, Piotr Balicki.",
+      "description": "✨ AI Pick: Bezwzględne, naturalistyczne i chłodne spojrzenie na naturę zbrodni i kary.\n\nJacek Łazar przyjeżdża do Warszawy. Na peryferiach miasta morduje taksówkarza. Chłopaka broni początkujący adwokat, Piotr Balicki.",
       "poster": "https://image.tmdb.org/t/p/w500/a37TeDJ3QQ5nRCndwseRhvj0LsZ.jpg",
       "background": "https://image.tmdb.org/t/p/w1280/wsZm5xX4r2ARPsjz5sRxHh3hA6D.jpg",
       "releaseInfo": "1988",
@@ -20,7 +20,7 @@
       "type": "movie",
       "name": "Przesłuchanie",
       "posterShape": "poster",
-      "description": "✨ AI Pick: Jedno z najmocniejszych rozliczeń z totalitarnym terrorem w polskim kinie.\n\nArtystka kabaretowa zostaje upita w restauracji przez dwóch mężczyzn, a następnie przewieziona do więzienia. SB żąda od niej zeznań obciążających kolegę z zespołu. W ciągu długich miesięcy okrutnego śledztwa trwa zmaganie oprawców z ofiarą,",
+      "description": "✨ AI Pick: Wstrząsający, klaustrofobiczny dramat o totalitarnym terrorze i niszczeniu człowieka.\n\nArtystka kabaretowa zostaje upita w restauracji przez dwóch mężczyzn, a następnie przewieziona do więzienia. SB żąda od niej zeznań obciążających kolegę z zespołu. W ciągu długich miesięcy okrutnego śledztwa trwa zmaganie oprawców z ofiarą,",
       "poster": "https://image.tmdb.org/t/p/w500/diRFffvdByzXJySKniYeFPKuwbs.jpg",
       "background": "https://image.tmdb.org/t/p/w1280/hTkBjpiUjzhrJEBE6b25hMfA9CW.jpg",
       "releaseInfo": "1989",
@@ -36,7 +36,7 @@
       "type": "movie",
       "name": "Hiacynt",
       "posterShape": "poster",
-      "description": "✨ AI Pick: Mroczny kryminał z epoki PRL obnażający niewygodne społecznie prawdy.\n\nThriller osadzony w latach 80., który opowie kryminalną historię śledztwa prowadzonego w sprawie seryjnego mordercy gejów. Jego głównym bohaterem będzie Robert, młody milicjant \"z zasadami\", który wpada na trop groźnego przestępcy. W toku ś",
+      "description": "✨ AI Pick: Mroczny, odważny kryminał z lat 80. badający skomplikowane relacje i tajemnice.\n\nThriller osadzony w latach 80., który opowie kryminalną historię śledztwa prowadzonego w sprawie seryjnego mordercy gejów. Jego głównym bohaterem będzie Robert, młody milicjant \"z zasadami\", który wpada na trop groźnego przestępcy. W toku ś",
       "poster": "https://image.tmdb.org/t/p/w500/pXwRtzeYMi7cw6ed13FfCVAWZKI.jpg",
       "background": "https://image.tmdb.org/t/p/w1280/r2HDWSKdG2gVFg4shNJpjLIYgEW.jpg",
       "releaseInfo": "2021",
@@ -45,6 +45,22 @@
         "Thriller",
         "Kryminał",
         "Tajemnica"
+      ]
+    },
+    {
+      "id": "tt10886166",
+      "type": "movie",
+      "name": "365 dni",
+      "posterShape": "poster",
+      "description": "Kobieta zostaje porwana przez nieznoszącego sprzeciwu szefa mafii, który daje jej 365 dni na to, by go pokochała.",
+      "poster": "https://image.tmdb.org/t/p/w500/ibaDBJBAvWd4J5lzfbpq1PJ6ZU1.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/29mZ5bR5m2w3xuvwJH7BHMFQQwH.jpg",
+      "releaseInfo": "2020",
+      "imdbRating": "3.3",
+      "genres": [
+        "Romans",
+        "Dramat",
+        "Kryminał"
       ]
     },
     {

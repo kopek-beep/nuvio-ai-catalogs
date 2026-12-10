@@ -5,7 +5,7 @@
       "type": "movie",
       "name": "Druga Furioza",
       "posterShape": "poster",
-      "description": "✨ AI Pick: Bezwzględny, surowy świat brutalnych gangów i bezkompromisowej walki o przetrwanie.\n\nPo zabójstwie szefa Furiozy, Golden chwyta za stery brutalnego i budzącego postrach gangu chuliganów, zamierzając rozwinąć skrzydła poza granicami kraju.",
+      "description": "✨ AI Pick: Bezwzględny, surowy kryminał o gangach i trudnych wyborach w szarej strefie.\n\nPo zabójstwie szefa Furiozy, Golden chwyta za stery brutalnego i budzącego postrach gangu chuliganów, zamierzając rozwinąć skrzydła poza granicami kraju.",
       "poster": "https://image.tmdb.org/t/p/w500/yOLnV1lM3NuMsgYwIhz454fQRgt.jpg",
       "background": "https://image.tmdb.org/t/p/w1280/2yo2k8CmgZxfBQYAZ8TnHIYzEme.jpg",
       "releaseInfo": "2025",
@@ -21,7 +21,7 @@
       "type": "movie",
       "name": "Kolory zła: Czerwień",
       "posterShape": "poster",
-      "description": "✨ AI Pick: Mroczny i gęsty kryminał z Trójmiasta stawiający na psychologiczną autentyczność i tajemnicę.\n\nTrójmiejska plaża staje się miejscem dramatycznego odkrycia, gdy morze wyrzuca na brzeg ciało młodej dziewczyny. Nietypowe okaleczenia ofiary wskazują na morderstwo. Na czele dochodzenia staje ambitny i nieustępliwy prokurator, Leopold Bils",
+      "description": "✨ AI Pick: Trójmiejski, mroczny thriller kryminalny badający mroczne zakamarki ludzkiej natury.\n\nTrójmiejska plaża staje się miejscem dramatycznego odkrycia, gdy morze wyrzuca na brzeg ciało młodej dziewczyny. Nietypowe okaleczenia ofiary wskazują na morderstwo. Na czele dochodzenia staje ambitny i nieustępliwy prokurator, Leopold Bils",
       "poster": "https://image.tmdb.org/t/p/w500/itctXNhSAokPBITlz5WtqF64gxQ.jpg",
       "background": "https://image.tmdb.org/t/p/w1280/cLXvsCO4KfWSLaXPnJF9GL0NKeg.jpg",
       "releaseInfo": "2024",
@@ -37,7 +37,7 @@
       "type": "movie",
       "name": "Freestyle",
       "posterShape": "poster",
-      "description": "✨ AI Pick: Brutalny i twardy obraz ulicznej rzeczywistości bez zbędnego patosu.\n\nPróbując zarobić na nagranie debiutanckiej płyty, obiecujący uliczny raper i jego przyjaciel wpadają w tarapaty, kiedy duża transakcja sprzedaży narkotyków kończy się dla nich totalną katastrofą.",
+      "description": "✨ AI Pick: Surowy, uliczny kryminał pełen napięcia i buntu przeciwko rzeczywistości.\n\nPróbując zarobić na nagranie debiutanckiej płyty, obiecujący uliczny raper i jego przyjaciel wpadają w tarapaty, kiedy duża transakcja sprzedaży narkotyków kończy się dla nich totalną katastrofą.",
       "poster": "https://image.tmdb.org/t/p/w500/x6HrGmmpVUX8XBI9Vg4hbSsdBCX.jpg",
       "background": "https://image.tmdb.org/t/p/w1280/xsnpgM2Si1hG7daLP1XE7uAfKKH.jpg",
       "releaseInfo": "2023",
@@ -49,11 +49,25 @@
       ]
     },
     {
+      "id": "tt32245158",
+      "type": "movie",
+      "name": "Napad",
+      "posterShape": "poster",
+      "description": "✨ AI Pick: Mroczny polski kryminał z dawnych lat z silnym naciskiem na realizm.\n\nProkuratorka szuka pomocy u zwolnionego ze służby policjanta, oferując mu szansę na powrót do dawnego życia w zamian za rozwiązanie sprawy napadu na bank.",
+      "poster": "https://image.tmdb.org/t/p/w500/rg5mbCEUGHormBTeGqVVWxiwZg2.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/ycOPrw6Pr4i7GBvryrrgTNYiD5u.jpg",
+      "releaseInfo": "2024",
+      "imdbRating": "6.3",
+      "genres": [
+        "Kryminał"
+      ]
+    },
+    {
       "id": "tt16453244",
       "type": "movie",
       "name": "Jak pokochałam gangstera",
       "posterShape": "poster",
-      "description": "✨ AI Pick: Bezwzględna opowieść o wzlocie i upadku wielkiego polskiego gangstera.\n\nTajemnicza kobieta opowiada o wzlocie i upadku Nikodema „Nikosia” Skotarczaka, jednego z największych gangsterów w historii Polski.",
+      "description": "✨ AI Pick: Skomplikowana biografia przestępcza zanurzona w brutalnej polskiej rzeczywistości.\n\nTajemnicza kobieta opowiada o wzlocie i upadku Nikodema „Nikosia” Skotarczaka, jednego z największych gangsterów w historii Polski.",
       "poster": "https://image.tmdb.org/t/p/w500/soi6il6kwDZHUZSndc1HE91nGdz.jpg",
       "background": "https://image.tmdb.org/t/p/w1280/xJq12neztP7mfDNorwkJGSMbIB4.jpg",
       "releaseInfo": "2022",
@@ -62,20 +76,6 @@
         "Kryminał",
         "Akcja",
         "Dramat"
-      ]
-    },
-    {
-      "id": "tt32245158",
-      "type": "movie",
-      "name": "Napad",
-      "posterShape": "poster",
-      "description": "Prokuratorka szuka pomocy u zwolnionego ze służby policjanta, oferując mu szansę na powrót do dawnego życia w zamian za rozwiązanie sprawy napadu na bank.",
-      "poster": "https://image.tmdb.org/t/p/w500/rg5mbCEUGHormBTeGqVVWxiwZg2.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/ycOPrw6Pr4i7GBvryrrgTNYiD5u.jpg",
-      "releaseInfo": "2024",
-      "imdbRating": "6.3",
-      "genres": [
-        "Kryminał"
       ]
     }
   ]

@@ -5,7 +5,7 @@
       "type": "movie",
       "name": "Krótki film o miłości",
       "posterShape": "poster",
-      "description": "✨ AI Pick: Arcydzieło Kieślowskiego o samotności i złożoności ludzkiej psychiki z gęstą atmosferą.\n\nTomek ma dziewiętnaście lat, jest młodym, wrażliwym człowiekiem. Mieszka u matki swojego przyjaciela, który wyjechał z misją wojskową do Syrii. Wieczorami przez lunetę podgląda mieszkającą w pobliżu Magdę, piękną, dojrzałą kobietę. Odziera",
+      "description": "✨ AI Pick: Bezkompromisowe studium samotności i trudnej, obsesyjnej bliskości.\n\nTomek ma dziewiętnaście lat, jest młodym, wrażliwym człowiekiem. Mieszka u matki swojego przyjaciela, który wyjechał z misją wojskową do Syrii. Wieczorami przez lunetę podgląda mieszkającą w pobliżu Magdę, piękną, dojrzałą kobietę. Odziera",
       "poster": "https://image.tmdb.org/t/p/w500/ymx57aOHCwfIvZGmaGQFJ1HD32i.jpg",
       "background": "https://image.tmdb.org/t/p/w1280/mvPL6z8QFhmk67n6o7sNmU2J1fd.jpg",
       "releaseInfo": "1988",
@@ -16,11 +16,27 @@
       ]
     },
     {
+      "id": "tt6543652",
+      "type": "movie",
+      "name": "Zimna wojna",
+      "posterShape": "poster",
+      "description": "✨ AI Pick: Gęsty dramat o niemożliwej miłości w cieniu bezwzględnego systemu politycznego.\n\nKiedy dyrektor muzyczny nawiązuje z piosenkarką niemożliwy romans, próbuje ją nakłonić do ucieczki z komunistycznej Polski w czasie zimnej wojny lat 50. ubiegłego wieku.",
+      "poster": "https://image.tmdb.org/t/p/w500/sGOfmWtt51jREOH6qh25hLJrS7h.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/5z8LDc5XIxP57cUCHIsIkYFmVZf.jpg",
+      "releaseInfo": "2018",
+      "imdbRating": "7.5",
+      "genres": [
+        "Romans",
+        "Muzyczny",
+        "Dramat"
+      ]
+    },
+    {
       "id": "tt0052080",
       "type": "movie",
       "name": "Popiół i diament",
       "posterShape": "poster",
-      "description": "✨ AI Pick: Kultowy, tragiczny dramat o moralnym rozdrożu polskiego powojennego podziemia.\n\nMłody akowiec, Maciek Chełmicki, otrzymuje rozkaz zastrzelenia sekretarza KW PPR. Zbieg okoliczności powoduje, że zabija kogoś innego. Spotykając się twarzą w twarz ze swoją ofiarą doznaje szoku. Staje przed koniecznością powtórzenia zamach",
+      "description": "✨ AI Pick: Klasyczny, tragiczny dramat o powojennych dylematach moralnych młodych konspiratorów.\n\nMłody akowiec, Maciek Chełmicki, otrzymuje rozkaz zastrzelenia sekretarza KW PPR. Zbieg okoliczności powoduje, że zabija kogoś innego. Spotykając się twarzą w twarz ze swoją ofiarą doznaje szoku. Staje przed koniecznością powtórzenia zamach",
       "poster": "https://image.tmdb.org/t/p/w500/66yNLyK66WgySI7sZLXUfa7NRHp.jpg",
       "background": "https://image.tmdb.org/t/p/w1280/1QlZ3Kge4bCH01V3VibxckeVIiu.jpg",
       "releaseInfo": "1958",
@@ -32,19 +48,19 @@
       ]
     },
     {
-      "id": "tt6543652",
+      "id": "tt10886166",
       "type": "movie",
-      "name": "Zimna wojna",
+      "name": "365 dni",
       "posterShape": "poster",
-      "description": "✨ AI Pick: Złożony psychologicznie dramat o miłości w cieniu stalinowskiego reżimu.\n\nKiedy dyrektor muzyczny nawiązuje z piosenkarką niemożliwy romans, próbuje ją nakłonić do ucieczki z komunistycznej Polski w czasie zimnej wojny lat 50. ubiegłego wieku.",
-      "poster": "https://image.tmdb.org/t/p/w500/sGOfmWtt51jREOH6qh25hLJrS7h.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/5z8LDc5XIxP57cUCHIsIkYFmVZf.jpg",
-      "releaseInfo": "2018",
-      "imdbRating": "7.5",
+      "description": "Kobieta zostaje porwana przez nieznoszącego sprzeciwu szefa mafii, który daje jej 365 dni na to, by go pokochała.",
+      "poster": "https://image.tmdb.org/t/p/w500/ibaDBJBAvWd4J5lzfbpq1PJ6ZU1.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/29mZ5bR5m2w3xuvwJH7BHMFQQwH.jpg",
+      "releaseInfo": "2020",
+      "imdbRating": "3.3",
       "genres": [
         "Romans",
-        "Muzyczny",
-        "Dramat"
+        "Dramat",
+        "Kryminał"
       ]
     },
     {

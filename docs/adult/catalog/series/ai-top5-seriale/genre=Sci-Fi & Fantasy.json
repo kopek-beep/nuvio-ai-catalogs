@@ -5,7 +5,7 @@
       "type": "series",
       "name": "Gwiezdne wojny: Andor",
       "posterShape": "poster",
-      "description": "✨ AI Pick: Dojrzałe, politycznie złożone studium oporu i walki z totalitarną tyranią.\n\n[Zakończony · 2 sez.]\n\nW niebezpiecznych czasach, pełnych intryg i zdrady, Cassian Andor przystępuje do walki z tyranią Imperium Galaktycznego. Wkrótce staje się bohaterem Rebelii.",
+      "description": "✨ AI Pick: Surowe, realistyczne i dojrzałe kino szpiegowskie o narodzinach buntu.\n\n[Zakończony · 2 sez.]\n\nW niebezpiecznych czasach, pełnych intryg i zdrady, Cassian Andor przystępuje do walki z tyranią Imperium Galaktycznego. Wkrótce staje się bohaterem Rebelii.",
       "poster": "https://image.tmdb.org/t/p/w500/xtFRHGrFbCjWgEmpHAcdhDUbC3L.jpg",
       "background": "https://image.tmdb.org/t/p/w1280/ajztm40qDPqMONaSJhQ2PaNe2Xd.jpg",
       "releaseInfo": "2022",
@@ -33,6 +33,21 @@
       ]
     },
     {
+      "id": "tt11737520",
+      "type": "series",
+      "name": "One Piece",
+      "posterShape": "poster",
+      "description": "[W trakcie · 3 sez.]\n\nMłody pirat w nieodłącznym słomkowym kapeluszu Monkey D. Luffy i jego załoga wyruszają na poszukiwanie skarbu.",
+      "poster": "https://image.tmdb.org/t/p/w500/blWCPEqDGLBuLB9u89CxP9ORQP4.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/qD211Hb5XwFxrszzBBe5EUYJerh.jpg",
+      "releaseInfo": "2023",
+      "imdbRating": "8.3",
+      "genres": [
+        "Akcja i Przygoda",
+        "Sci-Fi & Fantasy"
+      ]
+    },
+    {
       "id": "tt12637874",
       "type": "series",
       "name": "Fallout",
@@ -46,21 +61,6 @@
         "Akcja i Przygoda",
         "Sci-Fi & Fantasy",
         "Dramat"
-      ]
-    },
-    {
-      "id": "tt11737520",
-      "type": "series",
-      "name": "One Piece",
-      "posterShape": "poster",
-      "description": "[W trakcie · 3 sez.]\n\nMłody pirat w nieodłącznym słomkowym kapeluszu Monkey D. Luffy i jego załoga wyruszają na poszukiwanie skarbu.",
-      "poster": "https://image.tmdb.org/t/p/w500/blWCPEqDGLBuLB9u89CxP9ORQP4.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/qD211Hb5XwFxrszzBBe5EUYJerh.jpg",
-      "releaseInfo": "2023",
-      "imdbRating": "8.3",
-      "genres": [
-        "Akcja i Przygoda",
-        "Sci-Fi & Fantasy"
       ]
     },
     {

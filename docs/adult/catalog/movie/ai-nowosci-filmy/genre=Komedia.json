@@ -5,7 +5,7 @@
       "type": "movie",
       "name": "Tony",
       "posterShape": "poster",
-      "description": "Młody Anthony Bourdain podczas upalnego lata 1976 roku odkrywa swoją pasję, powołanie i to, kim tak naprawdę jest.",
+      "description": "✨ AI Pick: Realistyczny, pozbawiony zbędnego patosu portret młodego człowieka szukającego drogi.\n\nMłody Anthony Bourdain podczas upalnego lata 1976 roku odkrywa swoją pasję, powołanie i to, kim tak naprawdę jest.",
       "poster": "https://image.tmdb.org/t/p/w500/uwZF5guNR5EnXkjIVTk4UPTVGiS.jpg",
       "background": "https://image.tmdb.org/t/p/w1280/uQvz6NdyhoWE6dMurFn0BriLIv9.jpg",
       "releaseInfo": "2026",
@@ -13,6 +13,22 @@
       "genres": [
         "Dramat",
         "Komedia"
+      ]
+    },
+    {
+      "id": "tt14173636",
+      "type": "movie",
+      "name": "Zaproszenie",
+      "posterShape": "poster",
+      "description": "Małżeństwo Joe i Angeli wisi na włosku. Kiedy zapraszają na kolację swoich tajemniczych sąsiadów z mieszkania powyżej, wieczór przybiera zupełnie nieoczekiwany obrót. Czy na nowo rozpalili między sobą iskrę, czy też zapalili lont, który dop",
+      "poster": "https://image.tmdb.org/t/p/w500/a1ZdjJ5fG8XVOPUI9639X3L6OkJ.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/lEwqBGNR65KZv6Ej5ufcmhZu2y2.jpg",
+      "releaseInfo": "2026",
+      "imdbRating": "7.4",
+      "genres": [
+        "Komedia",
+        "Dramat",
+        "Romans"
       ]
     },
     {
@@ -47,6 +63,22 @@
       ]
     },
     {
+      "id": "tt37281055",
+      "type": "movie",
+      "name": "Buddy",
+      "posterShape": "poster",
+      "description": "Grupa dzieci zostaje uwięziona w surrealistycznym serialu dla dzieci.",
+      "poster": "https://image.tmdb.org/t/p/w500/1BdZbNvl1SfrrX8J9X5tQzN6Ivu.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/ytoLEl5yDaxB8AtZ52uKWjaQ9ql.jpg",
+      "releaseInfo": "2026",
+      "imdbRating": "6.5",
+      "genres": [
+        "Horror",
+        "Komedia",
+        "Fantasy"
+      ]
+    },
+    {
       "id": "tt36980182",
       "type": "movie",
       "name": "The Incomer",
@@ -59,21 +91,6 @@
       "genres": [
         "Komedia",
         "Dramat"
-      ]
-    },
-    {
-      "id": "tt35854741",
-      "type": "movie",
-      "name": "Moscas",
-      "posterShape": "poster",
-      "description": "Kiedy Olga musi wynająć pokój w swoim mieszkaniu ojcu, nawiązuje nietypową więź z jego dziewięcioletnim synem, gdy niespodziewanie ich losy się splatają.",
-      "poster": "https://image.tmdb.org/t/p/w500/zBwSaw3sEwqH9vSijiPbUdbHNQz.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/dlVvlYfvpD05KYbKFxEUvskvWWd.jpg",
-      "releaseInfo": "2026",
-      "imdbRating": "7.3",
-      "genres": [
-        "Dramat",
-        "Komedia"
       ]
     },
     {
@@ -90,6 +107,21 @@
         "Akcja",
         "Komedia",
         "Thriller"
+      ]
+    },
+    {
+      "id": "tt35854741",
+      "type": "movie",
+      "name": "Moscas",
+      "posterShape": "poster",
+      "description": "Kiedy Olga musi wynająć pokój w swoim mieszkaniu ojcu, nawiązuje nietypową więź z jego dziewięcioletnim synem, gdy niespodziewanie ich losy się splatają.",
+      "poster": "https://image.tmdb.org/t/p/w500/zBwSaw3sEwqH9vSijiPbUdbHNQz.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/dlVvlYfvpD05KYbKFxEUvskvWWd.jpg",
+      "releaseInfo": "2026",
+      "imdbRating": "7.3",
+      "genres": [
+        "Dramat",
+        "Komedia"
       ]
     },
     {

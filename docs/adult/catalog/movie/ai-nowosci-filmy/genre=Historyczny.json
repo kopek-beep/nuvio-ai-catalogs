@@ -5,7 +5,7 @@
       "type": "movie",
       "name": "Rebelia",
       "posterShape": "poster",
-      "description": "✨ AI Pick: Bezwzględny, surowy obraz XIV-wiecznej Anglii ogarniętej dűumą i tyranią.\n\nW spustoszonej przez epidemię dżumy XIV-wiecznej Anglii młody mężczyzna występuje przeciwko tyranii Ryszarda II, rozpoczynając rebelię, która przechodzi do historii.",
+      "description": "✨ AI Pick: Ponura prawda historyczna i bunt przeciw tyranii w Anglii spustoszonej czarną śmiercią.\n\nW spustoszonej przez epidemię dżumy XIV-wiecznej Anglii młody mężczyzna występuje przeciwko tyranii Ryszarda II, rozpoczynając rebelię, która przechodzi do historii.",
       "poster": "https://image.tmdb.org/t/p/w500/gS1iCN2jQ7Eb5apRHqA8yrhQFj0.jpg",
       "background": "https://image.tmdb.org/t/p/w1280/kAlAFblqBI6aGXItR4DRpT5Tozg.jpg",
       "releaseInfo": "2026",
@@ -17,11 +17,26 @@
       ]
     },
     {
+      "id": "tt15095848",
+      "type": "movie",
+      "name": "Być człowiekiem: historia Judy Heumann",
+      "posterShape": "poster",
+      "description": "Nieustępliwa, buntownicza i mająca już dość bycia traktowaną jak ciężar, Judy Heumann przekształca swoje oburzenie w rewolucję. W 1977 roku wraz z ponad setką innych aktywistów walczących o prawa osób z niepełnosprawnościami z hukiem uderza",
+      "poster": "https://image.tmdb.org/t/p/w500/u77wLiH63UJiwfQsrUmHF4nXq0z.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/25aB8RXP4mfQLFRSuEEhk0d0sTC.jpg",
+      "releaseInfo": "2026",
+      "imdbRating": "6.9",
+      "genres": [
+        "Dramat",
+        "Historyczny"
+      ]
+    },
+    {
       "id": "tt6262770",
       "type": "movie",
       "name": "Tenzing",
       "posterShape": "poster",
-      "description": "✨ AI Pick: Oparta na faktach, wymagająca wyprawa w surowe warunki wysokog\u0000rskie.\n\nZdeterminowany człowiek wyrusza na pełną wyzwań wyprawę i stawia czoła przeciwnościom, by spełnić swoje marzenie i jako pierwszy zdobyć szczyt Mount Everest.",
+      "description": "Zdeterminowany człowiek wyrusza na pełną wyzwań wyprawę i stawia czoła przeciwnościom, by spełnić swoje marzenie i jako pierwszy zdobyć szczyt Mount Everest.",
       "poster": "https://image.tmdb.org/t/p/w500/eI0QW02PYqhnmIvLRdn9vrfVVP7.jpg",
       "background": "https://image.tmdb.org/t/p/w1280/tKvVgMfM6GS4AGZn2KhP8bX1mJm.jpg",
       "releaseInfo": "2026",
@@ -30,21 +45,6 @@
         "Dramat",
         "Historyczny",
         "Przygodowy"
-      ]
-    },
-    {
-      "id": "tt15095848",
-      "type": "movie",
-      "name": "Być człowiekiem: historia Judy Heumann",
-      "posterShape": "poster",
-      "description": "✨ AI Pick: Oparta na faktach historia bezkompromisowej walki z systemem i uprzedzeniami.\n\nNieustępliwa, buntownicza i mająca już dość bycia traktowaną jak ciężar, Judy Heumann przekształca swoje oburzenie w rewolucję. W 1977 roku wraz z ponad setką innych aktywistów walczących o prawa osób z niepełnosprawnościami z hukiem uderza",
-      "poster": "https://image.tmdb.org/t/p/w500/u77wLiH63UJiwfQsrUmHF4nXq0z.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/25aB8RXP4mfQLFRSuEEhk0d0sTC.jpg",
-      "releaseInfo": "2026",
-      "imdbRating": "6.9",
-      "genres": [
-        "Dramat",
-        "Historyczny"
       ]
     },
     {

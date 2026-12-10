@@ -1,6 +1,21 @@
 {
   "metas": [
     {
+      "id": "tt9213874",
+      "type": "movie",
+      "name": "Hodowla",
+      "posterShape": "poster",
+      "description": "HodowlaRussell to młody naukowiec ze świetnymi pomysłami na ratowanie populacji pszczół i tragicznym stanem konta – nikt nie chce finansować ani jego badań, ani też jego utrzymania. Do czasu. Pewnego dnia do Russella zgłasza się Patti (znan",
+      "poster": "https://image.tmdb.org/t/p/w500/k7lUJOVMwE6xJs8DnYI9Hca4qYN.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/jUZPTTNTlom7VaSesvAZpnL4IGe.jpg",
+      "releaseInfo": "2026",
+      "imdbRating": "6.1",
+      "genres": [
+        "Horror",
+        "Thriller"
+      ]
+    },
+    {
       "id": "tt35538033",
       "type": "movie",
       "name": "Resident Evil",
@@ -17,18 +32,19 @@
       ]
     },
     {
-      "id": "tt9213874",
+      "id": "tt37281055",
       "type": "movie",
-      "name": "Hodowla",
+      "name": "Buddy",
       "posterShape": "poster",
-      "description": "HodowlaRussell to młody naukowiec ze świetnymi pomysłami na ratowanie populacji pszczół i tragicznym stanem konta – nikt nie chce finansować ani jego badań, ani też jego utrzymania. Do czasu. Pewnego dnia do Russella zgłasza się Patti (znan",
-      "poster": "https://image.tmdb.org/t/p/w500/k7lUJOVMwE6xJs8DnYI9Hca4qYN.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/jUZPTTNTlom7VaSesvAZpnL4IGe.jpg",
+      "description": "Grupa dzieci zostaje uwięziona w surrealistycznym serialu dla dzieci.",
+      "poster": "https://image.tmdb.org/t/p/w500/1BdZbNvl1SfrrX8J9X5tQzN6Ivu.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/ytoLEl5yDaxB8AtZ52uKWjaQ9ql.jpg",
       "releaseInfo": "2026",
-      "imdbRating": "6.1",
+      "imdbRating": "6.5",
       "genres": [
         "Horror",
-        "Thriller"
+        "Komedia",
+        "Fantasy"
       ]
     },
     {

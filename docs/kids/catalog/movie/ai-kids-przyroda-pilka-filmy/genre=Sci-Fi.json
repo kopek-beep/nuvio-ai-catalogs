@@ -5,7 +5,7 @@
       "type": "movie",
       "name": "Dziki robot",
       "posterShape": "poster",
-      "description": "✨ AI Pick: Niezwykła opowieść o robocie Rozz i dzikiej przyrodzie, która uczy empatii i sztuki przetrwania.\n\n🔊 PL dubbing lub lektor\n\nROZZUM jest robotem, jednostką 7134. Rozbija się na niezamieszkanej wyspie i musi nauczyć dostosowywać do surowego otoczenia. Stopniowo zaczyna budować relacje z tamtejszymi zwierzętami i staje się również przybranym rodzicem osieroconej gę",
+      "description": "✨ AI Pick: Zachwycająca i pełna emocji animacja o robocie, który musi odnaleźć się na dzikiej wyspie.\n\n🔊 PL dubbing lub lektor\n\nROZZUM jest robotem, jednostką 7134. Rozbija się na niezamieszkanej wyspie i musi nauczyć dostosowywać do surowego otoczenia. Stopniowo zaczyna budować relacje z tamtejszymi zwierzętami i staje się również przybranym rodzicem osieroconej gę",
       "poster": "https://image.tmdb.org/t/p/w500/FTd11HGc8FfkBChRCrFAxtjJJm.jpg",
       "background": "https://image.tmdb.org/t/p/w1280/1pmXyN3sKeYoUhu5VBZiDU4BX21.jpg",
       "releaseInfo": "2024",
@@ -22,7 +22,7 @@
       "type": "movie",
       "name": "WALL·E",
       "posterShape": "poster",
-      "description": "✨ AI Pick: Wzruszająca i mądra wyprawa małego robota przez kosmos, która inspiruje do dbania o naszą planetę.\n\n🔊 PL dubbing lub lektor\n\nCo się stanie, jeżeli ludzie opuszczą kiedyś Ziemię i pozostanie na niej jedynie mały robot? WALL.E (Wysypiskowy Automat Likwidująco Lewarujący. E-klasa) przez siedemset lat w samotności oczyszcza Ziemię z odpadów pozostawionych przez ludzi",
+      "description": "✨ AI Pick: Kultowa i wzruszająca animacja o małym robicie WALL·E, który wyrusza w wielką kosmiczną przygodę.\n\n🔊 PL dubbing lub lektor\n\nCo się stanie, jeżeli ludzie opuszczą kiedyś Ziemię i pozostanie na niej jedynie mały robot? WALL.E (Wysypiskowy Automat Likwidująco Lewarujący. E-klasa) przez siedemset lat w samotności oczyszcza Ziemię z odpadów pozostawionych przez ludzi",
       "poster": "https://image.tmdb.org/t/p/w500/hbhFnRzzg6ZDmm8YAmxBnQpQIPh.jpg",
       "background": "https://image.tmdb.org/t/p/w1280/nYs4ZwnJBK4AgljhvzwNz7fpr3E.jpg",
       "releaseInfo": "2008",
@@ -34,29 +34,11 @@
       ]
     },
     {
-      "id": "tt0117705",
-      "type": "movie",
-      "name": "Kosmiczny mecz",
-      "posterShape": "poster",
-      "description": "✨ AI Pick: Koszykówka, gwiazdy sportu i Zwariowane Melodie w pełnym humoru pojedynku o losy Ziemi!\n\n🔊 PL dubbing lub lektor\n\nKrólik Bugs wraz z przyjaciółmi stawia czoła zrzędliwym przybyszom z obcej planety, których niecne zamiary mogą wszystkim przysporzyć poważnych tarapatów. Pokraczni kosmici zamierzają porwać i przenieść postaci Looney Tunes na ponurą i najn",
-      "poster": "https://image.tmdb.org/t/p/w500/zqC24qoRCGVrOCX6RzAd82osajR.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/lWybXICZZpxnSvWSOW53XxTERUg.jpg",
-      "releaseInfo": "1996",
-      "imdbRating": "6.5",
-      "genres": [
-        "Familijny",
-        "Sci-Fi",
-        "Fantasy",
-        "Komedia",
-        "Animacja"
-      ]
-    },
-    {
       "id": "tt0129167",
       "type": "movie",
       "name": "Stalowy gigant",
       "posterShape": "poster",
-      "description": "✨ AI Pick: Poruszająca i pełna emocji historia przyjaźni chłopca z potężnym kosmicznym robotem.\n\n🔊 PL dubbing lub lektor\n\nJest 1957 rok. Trwa zimna wojna. W małym miasteczku rybak opowiada o potężnym człowieku całym ze stali, który mieszka w morzu. Nikt poza pewnym chłopcem nie wierzy w bajania staruszka. I to jemu właśnie udaje się odnaleźć szesnastometrowego",
+      "description": "✨ AI Pick: Wciągająca i emocjonująca historia niezwykłej przyjaźni chłopca z wielkim metalowym robotem.\n\n🔊 PL dubbing lub lektor\n\nJest 1957 rok. Trwa zimna wojna. W małym miasteczku rybak opowiada o potężnym człowieku całym ze stali, który mieszka w morzu. Nikt poza pewnym chłopcem nie wierzy w bajania staruszka. I to jemu właśnie udaje się odnaleźć szesnastometrowego",
       "poster": "https://image.tmdb.org/t/p/w500/95QUGuG8XOiSRsG2gw4nTZj4jZC.jpg",
       "background": "https://image.tmdb.org/t/p/w1280/gZ78dyRH9hXeH94ASjuvD9Vw4b5.jpg",
       "releaseInfo": "1999",
@@ -67,6 +49,42 @@
         "Familijny",
         "Sci-Fi",
         "Przygodowy"
+      ]
+    },
+    {
+      "id": "tt0133240",
+      "type": "movie",
+      "name": "Planeta skarbów",
+      "posterShape": "poster",
+      "description": "✨ AI Pick: Klasyczna, kosmiczna opowieść Disneya pełna odkryć, piratów i niesamowitych przygód.\n\n🔊 PL dubbing lub lektor\n\nW ręce 15-letniego Jima Hawkinsa wpada przypadkowo mapa wskazująca miejsce ukrycia legendarnego skarbu. Rozpoczynają się wielkie poszukiwania. Jim, jako chłopiec okrętowy, wyrusza w fantastyczną, międzygalaktyczną podróż na pokładzie kosmic",
+      "poster": "https://image.tmdb.org/t/p/w500/3JVR9A6NFF4mpnR22mgfRSwgM3b.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/f2opsSUSiMdEp6AiY2sbC8QPd8S.jpg",
+      "releaseInfo": "2002",
+      "imdbRating": "7.2",
+      "genres": [
+        "Sci-Fi",
+        "Przygodowy",
+        "Animacja",
+        "Familijny",
+        "Fantasy"
+      ]
+    },
+    {
+      "id": "tt2224026",
+      "type": "movie",
+      "name": "Dom",
+      "posterShape": "poster",
+      "description": "🔊 PL dubbing lub lektor\n\nKomedia animowana w polskiej wersji językowej zrealizowana w studio Dreamworks Animation, w którym powstały takie przeboje, jak \"Shrek\" i \"Madagaskar\". Ekscentryczny przybysz z kosmosu, który doprowadza wszystkich do szału swym wiecznym opt",
+      "poster": "https://image.tmdb.org/t/p/w500/7FVFi7PSDFn7A7YMutu53NrxX0n.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/gnkBzJVH2zicIopP2fHf4kRElne.jpg",
+      "releaseInfo": "2015",
+      "imdbRating": "6.5",
+      "genres": [
+        "Fantasy",
+        "Komedia",
+        "Animacja",
+        "Sci-Fi",
+        "Familijny"
       ]
     },
     {
@@ -107,21 +125,58 @@
       ]
     },
     {
-      "id": "tt0133240",
+      "id": "tt7133686",
       "type": "movie",
-      "name": "Planeta skarbów",
+      "name": "Nowa generacja",
       "posterShape": "poster",
-      "description": "🔊 PL dubbing lub lektor\n\nW ręce 15-letniego Jima Hawkinsa wpada przypadkowo mapa wskazująca miejsce ukrycia legendarnego skarbu. Rozpoczynają się wielkie poszukiwania. Jim, jako chłopiec okrętowy, wyrusza w fantastyczną, międzygalaktyczną podróż na pokładzie kosmic",
-      "poster": "https://image.tmdb.org/t/p/w500/3JVR9A6NFF4mpnR22mgfRSwgM3b.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/f2opsSUSiMdEp6AiY2sbC8QPd8S.jpg",
-      "releaseInfo": "2002",
-      "imdbRating": "7.2",
+      "description": "🔊 PL dubbing lub lektor\n\nSamotna Mai przez przypadek budzi tajnego robota i nawiązuje z nim wyjątkową więź. Wspólnie nowi znajomi stają do walki z łobuzami i udaremniają nikczemny plan.",
+      "poster": "https://image.tmdb.org/t/p/w500/hUDDo5MPWM6rc6COQYhaoRNqvhE.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/iohOuTT3OAuvzkiNPFSL7fUWhD6.jpg",
+      "releaseInfo": "2018",
+      "imdbRating": "6.6",
       "genres": [
+        "Animacja",
+        "Akcja",
+        "Przygodowy",
+        "Komedia",
+        "Familijny",
+        "Sci-Fi"
+      ]
+    },
+    {
+      "id": "tt0120913",
+      "type": "movie",
+      "name": "Titan: Nowa Ziemia",
+      "posterShape": "poster",
+      "description": "🔊 PL dubbing lub lektor\n\nJest rok 3028. W wyniku inwazji Obcych Ziemia została niszczona a jej nieliczni ocaleli mieszkańcy opuścili planetę. Wśród nich jest Cale, nastolatek, który dzięki mapie swojego ojca może zaprowadzić rozbitków do miejsca, gdzie ukryty jest",
+      "poster": "https://image.tmdb.org/t/p/w500/eyf0iVLV8MdEmPdQAEZClN6IfJc.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/t0VWB5Kc5o38w5YYgzReArrGiZ8.jpg",
+      "releaseInfo": "2000",
+      "imdbRating": "6.6",
+      "genres": [
+        "Animacja",
         "Sci-Fi",
         "Przygodowy",
-        "Animacja",
         "Familijny",
-        "Fantasy"
+        "Akcja"
+      ]
+    },
+    {
+      "id": "tt0117705",
+      "type": "movie",
+      "name": "Kosmiczny mecz",
+      "posterShape": "poster",
+      "description": "🔊 PL dubbing lub lektor\n\nKrólik Bugs wraz z przyjaciółmi stawia czoła zrzędliwym przybyszom z obcej planety, których niecne zamiary mogą wszystkim przysporzyć poważnych tarapatów. Pokraczni kosmici zamierzają porwać i przenieść postaci Looney Tunes na ponurą i najn",
+      "poster": "https://image.tmdb.org/t/p/w500/zqC24qoRCGVrOCX6RzAd82osajR.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/lWybXICZZpxnSvWSOW53XxTERUg.jpg",
+      "releaseInfo": "1996",
+      "imdbRating": "6.5",
+      "genres": [
+        "Familijny",
+        "Sci-Fi",
+        "Fantasy",
+        "Komedia",
+        "Animacja"
       ]
     },
     {
@@ -145,43 +200,6 @@
       ]
     },
     {
-      "id": "tt7133686",
-      "type": "movie",
-      "name": "Nowa generacja",
-      "posterShape": "poster",
-      "description": "🔊 PL dubbing lub lektor\n\nSamotna Mai przez przypadek budzi tajnego robota i nawiązuje z nim wyjątkową więź. Wspólnie nowi znajomi stają do walki z łobuzami i udaremniają nikczemny plan.",
-      "poster": "https://image.tmdb.org/t/p/w500/hUDDo5MPWM6rc6COQYhaoRNqvhE.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/iohOuTT3OAuvzkiNPFSL7fUWhD6.jpg",
-      "releaseInfo": "2018",
-      "imdbRating": "6.6",
-      "genres": [
-        "Animacja",
-        "Akcja",
-        "Przygodowy",
-        "Komedia",
-        "Familijny",
-        "Sci-Fi"
-      ]
-    },
-    {
-      "id": "tt2224026",
-      "type": "movie",
-      "name": "Dom",
-      "posterShape": "poster",
-      "description": "🔊 PL dubbing lub lektor\n\nKomedia animowana w polskiej wersji językowej zrealizowana w studio Dreamworks Animation, w którym powstały takie przeboje, jak \"Shrek\" i \"Madagaskar\". Ekscentryczny przybysz z kosmosu, który doprowadza wszystkich do szału swym wiecznym opt",
-      "poster": "https://image.tmdb.org/t/p/w500/7FVFi7PSDFn7A7YMutu53NrxX0n.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/gnkBzJVH2zicIopP2fHf4kRElne.jpg",
-      "releaseInfo": "2015",
-      "imdbRating": "6.5",
-      "genres": [
-        "Fantasy",
-        "Komedia",
-        "Animacja",
-        "Sci-Fi",
-        "Familijny"
-      ]
-    },
-    {
       "id": "tt0375568",
       "type": "movie",
       "name": "Astro Boy",
@@ -196,24 +214,6 @@
         "Akcja",
         "Familijny",
         "Sci-Fi"
-      ]
-    },
-    {
-      "id": "tt0120913",
-      "type": "movie",
-      "name": "Titan: Nowa Ziemia",
-      "posterShape": "poster",
-      "description": "🔊 PL dubbing lub lektor\n\nJest rok 3028. W wyniku inwazji Obcych Ziemia została niszczona a jej nieliczni ocaleli mieszkańcy opuścili planetę. Wśród nich jest Cale, nastolatek, który dzięki mapie swojego ojca może zaprowadzić rozbitków do miejsca, gdzie ukryty jest",
-      "poster": "https://image.tmdb.org/t/p/w500/eyf0iVLV8MdEmPdQAEZClN6IfJc.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/t0VWB5Kc5o38w5YYgzReArrGiZ8.jpg",
-      "releaseInfo": "2000",
-      "imdbRating": "6.6",
-      "genres": [
-        "Animacja",
-        "Sci-Fi",
-        "Przygodowy",
-        "Familijny",
-        "Akcja"
       ]
     },
     {

@@ -1,27 +1,11 @@
 {
   "metas": [
     {
-      "id": "tt13210838",
-      "type": "series",
-      "name": "Dżentelmeni",
-      "posterShape": "poster",
-      "description": "✨ AI Pick: Cyniczny, brytyjski świat gangsterski pełen przemocy, czarnego humoru i bezwzględnych interesów.\n\n[W trakcie · 3 sez.]\n\nKiedy arystokrata Eddie dziedziczy rodzinną posiadłość, odkrywa, że jest ona siedzibą narkotykowego imperium, a jego właściciele nigdzie się nie wybierają.",
-      "poster": "https://image.tmdb.org/t/p/w500/uNr3wjTfyLBtK8g7IovVk5Lnaz7.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/yG1wltFmkX5c5ocACKfpX0tp3SY.jpg",
-      "releaseInfo": "2024",
-      "imdbRating": "8.1",
-      "genres": [
-        "Komedia",
-        "Dramat",
-        "Kryminał"
-      ]
-    },
-    {
       "id": "tt27846061",
       "type": "series",
       "name": "Ludwig",
       "posterShape": "poster",
-      "description": "✨ AI Pick: Brytyjski dramat kryminalny o ekscentrycznym umyśle i surowej, izolowanej egzystencji.\n\n[W trakcie · 2 sez.]\n\nJohn Taylor żyje w cichej samotności, projektując łamigłówki pod pseudonimem \"Ludwig\". Kiedy jego identyczny bliźniak, James, znika z powierzchni ziemi, John przejmuje tożsamość brata, aby odkryć jego miejsce pobytu.",
+      "description": "✨ AI Pick: Brytyjski dramat detektywistyczny z silnym naciskiem na rozwiązywanie zagadek.\n\n[W trakcie · 2 sez.]\n\nJohn Taylor żyje w cichej samotności, projektując łamigłówki pod pseudonimem \"Ludwig\". Kiedy jego identyczny bliźniak, James, znika z powierzchni ziemi, John przejmuje tożsamość brata, aby odkryć jego miejsce pobytu.",
       "poster": "https://image.tmdb.org/t/p/w500/6xpAG4tJKhRT6y2Uxw2nAJareoQ.jpg",
       "background": "https://image.tmdb.org/t/p/w1280/9HQnJdzu92M81huqyT9jQQyaU6P.jpg",
       "releaseInfo": "2024",
@@ -34,19 +18,33 @@
       ]
     },
     {
-      "id": "tt33332385",
+      "id": "tt13210838",
       "type": "series",
-      "name": "Wdowia Zatoka",
+      "name": "Dżentelmeni",
       "posterShape": "poster",
-      "description": "[W trakcie · 2 sez.]\n\nBurmistrz z Nowej Anglii postanawia przekształcić swoje miasteczko w atrakcję turystyczną – choć miejscowi ostrzegają go, że jest przeklęte.",
-      "poster": "https://image.tmdb.org/t/p/w500/2ar5GY4bzIAjmqGcpX9D74H1fSv.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/yx0sfeYOoXol2fjT22SXo9YyviI.jpg",
-      "releaseInfo": "2026",
+      "description": "✨ AI Pick: Brytyjski kryminał pełen specyficznego humoru i brutalnych porachunków mafijnych.\n\n[W trakcie · 3 sez.]\n\nKiedy arystokrata Eddie dziedziczy rodzinną posiadłość, odkrywa, że jest ona siedzibą narkotykowego imperium, a jego właściciele nigdzie się nie wybierają.",
+      "poster": "https://image.tmdb.org/t/p/w500/uNr3wjTfyLBtK8g7IovVk5Lnaz7.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/yG1wltFmkX5c5ocACKfpX0tp3SY.jpg",
+      "releaseInfo": "2024",
       "imdbRating": "8.1",
       "genres": [
-        "Dramat",
         "Komedia",
-        "Tajemnica"
+        "Dramat",
+        "Kryminał"
+      ]
+    },
+    {
+      "id": "tt40197357",
+      "type": "series",
+      "name": "Hoży doktorzy - powrót",
+      "posterShape": "poster",
+      "description": "[W trakcie · 2 sez.]\n\nJohn \"J.D.\" Dorian wraca do szpitala Świętego Serca, a wraz z nim jego najlepszy przyjaciel, dr Christopher Turk oraz dr Elliot Reid.",
+      "poster": "https://image.tmdb.org/t/p/w500/y2velw40ysIsJA0FATkhwpP4YQW.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/qkxgja3V0eSjQYX8oLKidRVJ2Md.jpg",
+      "releaseInfo": "2026",
+      "imdbRating": "8.2",
+      "genres": [
+        "Komedia"
       ]
     },
     {
@@ -95,17 +93,19 @@
       ]
     },
     {
-      "id": "tt40197357",
+      "id": "tt33332385",
       "type": "series",
-      "name": "Hoży doktorzy - powrót",
+      "name": "Wdowia Zatoka",
       "posterShape": "poster",
-      "description": "[W trakcie · 2 sez.]\n\nJohn \"J.D.\" Dorian wraca do szpitala Świętego Serca, a wraz z nim jego najlepszy przyjaciel, dr Christopher Turk oraz dr Elliot Reid.",
-      "poster": "https://image.tmdb.org/t/p/w500/y2velw40ysIsJA0FATkhwpP4YQW.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/qkxgja3V0eSjQYX8oLKidRVJ2Md.jpg",
+      "description": "[W trakcie · 2 sez.]\n\nBurmistrz z Nowej Anglii postanawia przekształcić swoje miasteczko w atrakcję turystyczną – choć miejscowi ostrzegają go, że jest przeklęte.",
+      "poster": "https://image.tmdb.org/t/p/w500/2ar5GY4bzIAjmqGcpX9D74H1fSv.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/yx0sfeYOoXol2fjT22SXo9YyviI.jpg",
       "releaseInfo": "2026",
-      "imdbRating": "8.2",
+      "imdbRating": "8.1",
       "genres": [
-        "Komedia"
+        "Dramat",
+        "Komedia",
+        "Tajemnica"
       ]
     },
     {
@@ -345,6 +345,21 @@
       ]
     },
     {
+      "id": "tt19500224",
+      "type": "series",
+      "name": "Based on a True Story",
+      "posterShape": "poster",
+      "description": "[Anulowany · 2 sez.]\n\nAgentka nieruchomości, były gwiazdor tenisa oraz zwykły hydraulik próbują zarobić na podcaście true crime.",
+      "poster": "https://image.tmdb.org/t/p/w500/5xPLk78TFStBi1dQAlG2mnoSK60.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/yVWlvUHX02ARZte4aBep6GPkkck.jpg",
+      "releaseInfo": "2023",
+      "imdbRating": "7.1",
+      "genres": [
+        "Komedia",
+        "Dramat"
+      ]
+    },
+    {
       "id": "tt10611608",
       "type": "series",
       "name": "Filuś i Kubuś",
@@ -358,21 +373,6 @@
         "Animacja",
         "Komedia",
         "Familijny"
-      ]
-    },
-    {
-      "id": "tt19500224",
-      "type": "series",
-      "name": "Based on a True Story",
-      "posterShape": "poster",
-      "description": "[Anulowany · 2 sez.]\n\nAgentka nieruchomości, były gwiazdor tenisa oraz zwykły hydraulik próbują zarobić na podcaście true crime.",
-      "poster": "https://image.tmdb.org/t/p/w500/5xPLk78TFStBi1dQAlG2mnoSK60.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/yVWlvUHX02ARZte4aBep6GPkkck.jpg",
-      "releaseInfo": "2023",
-      "imdbRating": "7.1",
-      "genres": [
-        "Komedia",
-        "Dramat"
       ]
     },
     {
@@ -481,6 +481,22 @@
       "genres": [
         "Komedia",
         "Kryminał"
+      ]
+    },
+    {
+      "id": "tt26545971",
+      "type": "series",
+      "name": "Hanno ucciso l'Uomo Ragno - La leggendaria storia degli 883",
+      "posterShape": "poster",
+      "description": "[Zakończony · 1 sez.]\n\nPod koniec lat osiemdziesiątych, w małym włoskim miasteczku Pavia, nastoletni Max znajduje ukojenie w komiksach i amerykańskiej muzyce, wyróżniając się jako nonkonformista w miejscu, w którym nie ma nic buntowniczego. Po zaniedbaniu szkoły",
+      "poster": "https://image.tmdb.org/t/p/w500/q7AkRxRGiD2s0lO8xY6RbVSPWFl.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/jG2fzeE4ubL6OWg37Z0qmbBUk3u.jpg",
+      "releaseInfo": "2024",
+      "imdbRating": "8.1",
+      "genres": [
+        "Komedia",
+        "Dramat",
+        "Dokumentalny"
       ]
     }
   ]

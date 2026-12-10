@@ -74,11 +74,11 @@
           "options": [
             "Familijny",
             "Animacja",
-            "Komedia",
             "Przygodowy",
+            "Komedia",
             "Fantasy",
-            "Dramat",
             "Akcja",
+            "Dramat",
             "Sci-Fi"
           ],
           "isRequired": false
@@ -118,8 +118,8 @@
             "Przygodowy",
             "Komedia",
             "Sci-Fi",
-            "Fantasy",
-            "Dramat"
+            "Dramat",
+            "Fantasy"
           ],
           "isRequired": false
         }
@@ -135,10 +135,10 @@
           "options": [
             "Dokumentalny",
             "Animacja",
-            "Kids",
             "Familijny",
-            "Akcja i Przygoda",
+            "Kids",
             "Sci-Fi & Fantasy",
+            "Akcja i Przygoda",
             "Komedia"
           ],
           "isRequired": false
