@@ -1,11 +1,27 @@
 {
   "metas": [
     {
+      "id": "tt0113277",
+      "type": "movie",
+      "name": "Gorączka",
+      "posterShape": "poster",
+      "description": "✨ AI Pick: Bezwzględny klasyk kina kryminalnego z bezbłędnym studium psychologicznym postaci.\n\nKiedy Al Pacino i Robert De Niro wyrównują rachunki, \"Gorączka\" gwałtownie wzrasta. Film w reżyserii i na podstawie scenariusza Michaela Manna składa się z niesamowitych ujęć, w których scenę napadu na bank Mike Clark z \"USA Today\" nazwał \"",
+      "poster": "https://image.tmdb.org/t/p/w500/ksc8jAUScgrtXomBPnoXLlktEV.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/uI22JkEMediWyiRqhllNqeeGtW0.jpg",
+      "releaseInfo": "1995",
+      "imdbRating": "8.3",
+      "genres": [
+        "Kryminał",
+        "Dramat",
+        "Akcja"
+      ]
+    },
+    {
       "id": "tt0172495",
       "type": "movie",
       "name": "Gladiator",
       "posterShape": "poster",
-      "description": "✨ AI Pick: Monumentalne kino historyczne pełne brutalnych intryg i bezwzględnych walk.\n\nGenerał Maximus zakończył kolejną udaną wyprawę wojenną. Zmuszony do ucieczki przez zazdrosnego o jego wpływy u Cesarza dziedzica tronu Commodusa, Maximus trafia do niewoli i zostaje gladiatorem. Powraca do Rzymu z zamiarem pomszczenia śmie",
+      "description": "✨ AI Pick: Brutalna opowieść o zemście, honorze i przetrwaniu w realiach rzymskiego imperium.\n\nGenerał Maximus zakończył kolejną udaną wyprawę wojenną. Zmuszony do ucieczki przez zazdrosnego o jego wpływy u Cesarza dziedzica tronu Commodusa, Maximus trafia do niewoli i zostaje gladiatorem. Powraca do Rzymu z zamiarem pomszczenia śmie",
       "poster": "https://image.tmdb.org/t/p/w500/1f0U34P6OFPXvfQta556VfXZqiC.jpg",
       "background": "https://image.tmdb.org/t/p/w1280/Ar7QuJ7sJEiC0oP3I8fKBKIQD9u.jpg",
       "releaseInfo": "2000",
@@ -21,7 +37,7 @@
       "type": "movie",
       "name": "Batman - Początek",
       "posterShape": "poster",
-      "description": "✨ AI Pick: Surowe, ugruntowane w realizmie psychologicznym narodziny filmowej legendy.\n\n\"Batman Początek\", dzieło cenionego reżysera Christophera Nolana, odkrywa tajemnicę narodzin legendarnego Mrocznego Rycerza. Po tragicznej śmierci rodziców, rozczarowany życiem spadkobierca fortuny Wayne'ów, Bruce (Christian Bale), podróżuj",
+      "description": "\"Batman Początek\", dzieło cenionego reżysera Christophera Nolana, odkrywa tajemnicę narodzin legendarnego Mrocznego Rycerza. Po tragicznej śmierci rodziców, rozczarowany życiem spadkobierca fortuny Wayne'ów, Bruce (Christian Bale), podróżuj",
       "poster": "https://image.tmdb.org/t/p/w500/cub46jQ4bLQYYbpbSL9Q24wofS2.jpg",
       "background": "https://image.tmdb.org/t/p/w1280/9IIBboV7MCT0bTxzXHmWK1Hq558.jpg",
       "releaseInfo": "2005",
@@ -30,6 +46,21 @@
         "Dramat",
         "Kryminał",
         "Akcja"
+      ]
+    },
+    {
+      "id": "tt0095016",
+      "type": "movie",
+      "name": "Szklana pułapka",
+      "posterShape": "poster",
+      "description": "Nakatomi Plaza, Los Angeles. Trwa gwiazdkowe przyjęcie dla pracowników Nakatomi Corporation. Radosny nastrój zmienia się w paraliżujący strach, kiedy w ciągu kilku minut budynek zostaje opanowany przez grupę terrorystów z Hansem Gruberem (A",
+      "poster": "https://image.tmdb.org/t/p/w500/qGQYMBuC3A6s6Jp3tHuDUCk09ZC.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/bvk2AAH64lP2YZs02Q3jskfHT8j.jpg",
+      "releaseInfo": "1988",
+      "imdbRating": "8.2",
+      "genres": [
+        "Akcja",
+        "Thriller"
       ]
     },
     {
@@ -64,34 +95,35 @@
       ]
     },
     {
-      "id": "tt31193180",
+      "id": "tt0120737",
       "type": "movie",
-      "name": "Grzesznicy",
+      "name": "Władca Pierścieni: Drużyna Pierścienia",
       "posterShape": "poster",
-      "description": "Chcąc zostawić za sobą burzliwą przeszłość, bracia bliźniacy wracają do rodzinnego miasta, żeby zacząć życie od nowa. Na miejscu przekonują się, że czeka na nich jeszcze gorsze zło.",
-      "poster": "https://image.tmdb.org/t/p/w500/xX737WktKAaCfPMTPVZMqyQna2Y.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/sqkSVOijtdqP1yPQ8vZidxXFauQ.jpg",
-      "releaseInfo": "2025",
-      "imdbRating": "7.5",
+      "description": "Ekranizacja pierwszej części trylogii Tolkiena, \"Drużyna Pierścienia\" zapoznaje widzów z czarodziejskim światem Śródziemia i jego mieszkańcami - ludźmi, hobbitami, elfami, krasnoludami, czarodziejami, trollami i orkami. W tej części trylogi",
+      "poster": "https://image.tmdb.org/t/p/w500/bjWRzhXUXTNPnwptBkXQzCflVBE.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/oiwc338EoBgS4sEI2ixAny4KQKg.jpg",
+      "releaseInfo": "2001",
+      "imdbRating": "8.9",
       "genres": [
-        "Horror",
-        "Akcja",
-        "Thriller"
+        "Przygodowy",
+        "Fantasy",
+        "Akcja"
       ]
     },
     {
-      "id": "tt0095016",
+      "id": "tt0076759",
       "type": "movie",
-      "name": "Szklana pułapka",
+      "name": "Gwiezdne wojny",
       "posterShape": "poster",
-      "description": "Nakatomi Plaza, Los Angeles. Trwa gwiazdkowe przyjęcie dla pracowników Nakatomi Corporation. Radosny nastrój zmienia się w paraliżujący strach, kiedy w ciągu kilku minut budynek zostaje opanowany przez grupę terrorystów z Hansem Gruberem (A",
-      "poster": "https://image.tmdb.org/t/p/w500/qGQYMBuC3A6s6Jp3tHuDUCk09ZC.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/bvk2AAH64lP2YZs02Q3jskfHT8j.jpg",
-      "releaseInfo": "1988",
-      "imdbRating": "8.2",
+      "description": "Gwiezdne wojny: Część IV - Nowa nadzieja  Rycerze Jedi zostali wytępieni, a Imperium żelazną ręka sprawuje rządy nad całą galaktyką. Mała grupa Rebeliantów podejmuje walkę kradnąc tajne plany najpotężniejszej broni Imperium - tzw. Gwiazdy Ś",
+      "poster": "https://image.tmdb.org/t/p/w500/A9GSgK58GgzllTIi7eZ2BjqvOwF.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/zqkmTXzjkAgXmEWLRsY4UpTWCeo.jpg",
+      "releaseInfo": "1977",
+      "imdbRating": "8.6",
       "genres": [
+        "Przygodowy",
         "Akcja",
-        "Thriller"
+        "Sci-Fi"
       ]
     },
     {
@@ -112,6 +144,38 @@
       ]
     },
     {
+      "id": "tt20969586",
+      "type": "movie",
+      "name": "Thunderbolts*",
+      "posterShape": "poster",
+      "description": "Grupa złoczyńców zostaje zrekrutowana przez rząd, aby wykonać tajną misję. Współpraca pod presją pokaże, czy złoczyńcy potrafią stać się bohaterami, zanim dosięgnie ich przeszłość.",
+      "poster": "https://image.tmdb.org/t/p/w500/5lUC0WJjwJtB5AO9v8NV6ZzfrIh.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/rthMuZfFv4fqEU4JVbgSW9wQ8rs.jpg",
+      "releaseInfo": "2025",
+      "imdbRating": "7.1",
+      "genres": [
+        "Akcja",
+        "Sci-Fi",
+        "Przygodowy"
+      ]
+    },
+    {
+      "id": "tt31193180",
+      "type": "movie",
+      "name": "Grzesznicy",
+      "posterShape": "poster",
+      "description": "Chcąc zostawić za sobą burzliwą przeszłość, bracia bliźniacy wracają do rodzinnego miasta, żeby zacząć życie od nowa. Na miejscu przekonują się, że czeka na nich jeszcze gorsze zło.",
+      "poster": "https://image.tmdb.org/t/p/w500/xX737WktKAaCfPMTPVZMqyQna2Y.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/sqkSVOijtdqP1yPQ8vZidxXFauQ.jpg",
+      "releaseInfo": "2025",
+      "imdbRating": "7.5",
+      "genres": [
+        "Horror",
+        "Akcja",
+        "Thriller"
+      ]
+    },
+    {
       "id": "tt0145487",
       "type": "movie",
       "name": "Spider-Man",
@@ -124,38 +188,6 @@
       "genres": [
         "Akcja",
         "Sci-Fi"
-      ]
-    },
-    {
-      "id": "tt0903624",
-      "type": "movie",
-      "name": "Hobbit: Niezwykła podróż",
-      "posterShape": "poster",
-      "description": "Akcja rozgrywa się na 77 lat przed wydarzeniami z \"Władcy Pierścieni\", opowiada historię niziołka Bilba Bagginsa, który za namową czarodzieja Gandalfa i krasnoluda Thorina Dębowej Tarczy wyrusza, aby pomóc w znalezieniu Arcykamienia Thraina",
-      "poster": "https://image.tmdb.org/t/p/w500/z8QVNWqPxJQtOUIz5zEZBIJ28cF.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/xyXmtuvsoM5J3yNad0nvcetpBdY.jpg",
-      "releaseInfo": "2012",
-      "imdbRating": "7.8",
-      "genres": [
-        "Przygodowy",
-        "Fantasy",
-        "Akcja"
-      ]
-    },
-    {
-      "id": "tt0113277",
-      "type": "movie",
-      "name": "Gorączka",
-      "posterShape": "poster",
-      "description": "Kiedy Al Pacino i Robert De Niro wyrównują rachunki, \"Gorączka\" gwałtownie wzrasta. Film w reżyserii i na podstawie scenariusza Michaela Manna składa się z niesamowitych ujęć, w których scenę napadu na bank Mike Clark z \"USA Today\" nazwał \"",
-      "poster": "https://image.tmdb.org/t/p/w500/ksc8jAUScgrtXomBPnoXLlktEV.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/uI22JkEMediWyiRqhllNqeeGtW0.jpg",
-      "releaseInfo": "1995",
-      "imdbRating": "8.3",
-      "genres": [
-        "Kryminał",
-        "Dramat",
-        "Akcja"
       ]
     },
     {
@@ -224,22 +256,6 @@
       ]
     },
     {
-      "id": "tt0455944",
-      "type": "movie",
-      "name": "Bez Litości",
-      "posterShape": "poster",
-      "description": "W filmie \"Bez Litości\" Denzel Washington gra McCalla, człowieka, który odciął się od tajemniczej przeszłości, by rozpocząć nowe, spokojne życie. Ale kiedy spotyka Teri, młodą dziewczynę, zmuszoną do współpracy przez niebezpiecznych rosyjski",
-      "poster": "https://image.tmdb.org/t/p/w500/7PKBuArHuRvvfkbu6GxhGyoBdKl.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/9vAoubhoZE8aSkUZoSfxs3UWZhO.jpg",
-      "releaseInfo": "2014",
-      "imdbRating": "7.3",
-      "genres": [
-        "Thriller",
-        "Akcja",
-        "Kryminał"
-      ]
-    },
-    {
       "id": "tt0325980",
       "type": "movie",
       "name": "Piraci z Karaibów. Klątwa Czarnej Perły",
@@ -256,18 +272,35 @@
       ]
     },
     {
-      "id": "tt16311594",
+      "id": "tt0455944",
       "type": "movie",
-      "name": "F1: Film",
+      "name": "Bez Litości",
       "posterShape": "poster",
-      "description": "Legenda wyścigów, Sonny Hayes, powraca z emerytury, aby poprowadzić podupadły zespół Formuły 1 i zostać mentorem młodego, utalentowanego kierowcy, jednocześnie walcząc o kolejną szansę na zdobycie chwały.",
-      "poster": "https://image.tmdb.org/t/p/w500/3smWUC3KBq4ifvrmrt6OZTTb8Z5.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/lkDYN0whyE82mcM20rwtwjbniKF.jpg",
-      "releaseInfo": "2025",
-      "imdbRating": "7.6",
+      "description": "W filmie \"Bez Litości\" Denzel Washington gra McCalla, człowieka, który odciął się od tajemniczej przeszłości, by rozpocząć nowe, spokojne życie. Ale kiedy spotyka Teri, młodą dziewczynę, zmuszoną do współpracy przez niebezpiecznych rosyjski",
+      "poster": "https://image.tmdb.org/t/p/w500/7PKBuArHuRvvfkbu6GxhGyoBdKl.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/9vAoubhoZE8aSkUZoSfxs3UWZhO.jpg",
+      "releaseInfo": "2014",
+      "imdbRating": "7.3",
       "genres": [
+        "Thriller",
         "Akcja",
-        "Dramat"
+        "Kryminał"
+      ]
+    },
+    {
+      "id": "tt5950044",
+      "type": "movie",
+      "name": "Superman",
+      "posterShape": "poster",
+      "description": "Superman, dziennikarz z Metropolis, wyrusza w podróż, aby pogodzić swoje kryptońskie dziedzictwo z ludzkim wychowaniem jako Clark Kent.",
+      "poster": "https://image.tmdb.org/t/p/w500/g2e0gcSTFcyPkBqs3vKK1YpqBsy.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/eGX66zonvc4bXg3rM08RUxdYSDx.jpg",
+      "releaseInfo": "2025",
+      "imdbRating": "7.0",
+      "genres": [
+        "Sci-Fi",
+        "Przygodowy",
+        "Akcja"
       ]
     },
     {
@@ -287,19 +320,18 @@
       ]
     },
     {
-      "id": "tt5950044",
+      "id": "tt16311594",
       "type": "movie",
-      "name": "Superman",
+      "name": "F1: Film",
       "posterShape": "poster",
-      "description": "Superman, dziennikarz z Metropolis, wyrusza w podróż, aby pogodzić swoje kryptońskie dziedzictwo z ludzkim wychowaniem jako Clark Kent.",
-      "poster": "https://image.tmdb.org/t/p/w500/g2e0gcSTFcyPkBqs3vKK1YpqBsy.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/eGX66zonvc4bXg3rM08RUxdYSDx.jpg",
+      "description": "Legenda wyścigów, Sonny Hayes, powraca z emerytury, aby poprowadzić podupadły zespół Formuły 1 i zostać mentorem młodego, utalentowanego kierowcy, jednocześnie walcząc o kolejną szansę na zdobycie chwały.",
+      "poster": "https://image.tmdb.org/t/p/w500/3smWUC3KBq4ifvrmrt6OZTTb8Z5.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/lkDYN0whyE82mcM20rwtwjbniKF.jpg",
       "releaseInfo": "2025",
-      "imdbRating": "7.0",
+      "imdbRating": "7.6",
       "genres": [
-        "Sci-Fi",
-        "Przygodowy",
-        "Akcja"
+        "Akcja",
+        "Dramat"
       ]
     },
     {
@@ -336,35 +368,19 @@
       ]
     },
     {
-      "id": "tt30825738",
+      "id": "tt0086250",
       "type": "movie",
-      "name": "Gwiezdne wojny: Mandalorian i Grogu",
+      "name": "Człowiek z blizną",
       "posterShape": "poster",
-      "description": "Złowieszcze Imperium upadło, a imperialni watażkowie rozpierzchli się po Galaktyce. Kiełkująca Nowa Republika pragnie ochronić wszystko, o co walczyła Rebelia. Werbuje więc legendarnego łowcę nagród, Mandalorianina Din Djarina i jego młodeg",
-      "poster": "https://image.tmdb.org/t/p/w500/ftHUyDqg1LGQhcvj4mWKuXnXpZO.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/ysLlsAxwgNSxBWHCgTKJrmjxpRQ.jpg",
-      "releaseInfo": "2026",
-      "imdbRating": "6.7",
+      "description": "Al Pacino w roli niezapomnianego Tony’ego Montany, jednego z najbardziej bezwzględnych gangsterów w historii kina. Wyreżyserowany przez Briana De Palmę i wyprodukowany przez Martina Bergmana (twórcy filmowej wersji legendarnego \"Ojca chrzes",
+      "poster": "https://image.tmdb.org/t/p/w500/en0c1qbCGC0WEBviAhGfmlyJjIH.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/cCvp5Sni75agCtyJkNOMapORUQV.jpg",
+      "releaseInfo": "1983",
+      "imdbRating": "8.3",
       "genres": [
         "Akcja",
-        "Przygodowy",
-        "Sci-Fi"
-      ]
-    },
-    {
-      "id": "tt12593682",
-      "type": "movie",
-      "name": "Bullet Train",
-      "posterShape": "poster",
-      "description": "Płatny zabójca, działający pod pseudonimem Ladybug, przyjmuje różne zlecenia i ma za sobą kilka nieudanych prób, jednak chce w końcu spokojnie wykonywać swoją pracę. W superszybkim pociągu jadącym z Tokio do Morioki musi zmierzyć się ze śmi",
-      "poster": "https://image.tmdb.org/t/p/w500/hh8KE9FZlnYmkILoZj2fraIN3yx.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/y2Ca1neKke2mGPMaHzlCNDVZqsK.jpg",
-      "releaseInfo": "2022",
-      "imdbRating": "7.3",
-      "genres": [
-        "Akcja",
-        "Komedia",
-        "Thriller"
+        "Kryminał",
+        "Dramat"
       ]
     },
     {
@@ -384,22 +400,6 @@
       ]
     },
     {
-      "id": "tt6723592",
-      "type": "movie",
-      "name": "Tenet",
-      "posterShape": "poster",
-      "description": "Agent CIA (John David Washington) zwany Protagonistą, pewnego dnia zostaje zwerbowany do tajemniczej organizacji Tenet. Jego głównym zadaniem staje się wytropienie niebezpiecznych ludzi powiązanych z technologią służącą do manipulacji czase",
-      "poster": "https://image.tmdb.org/t/p/w500/IveefzhRc6Zdd5gzQw3VFjitZP.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/mQOUyqDybTqxl73hO5LujCZsM1o.jpg",
-      "releaseInfo": "2020",
-      "imdbRating": "7.3",
-      "genres": [
-        "Akcja",
-        "Thriller",
-        "Sci-Fi"
-      ]
-    },
-    {
       "id": "tt12003946",
       "type": "movie",
       "name": "Dzika noc",
@@ -412,6 +412,22 @@
       "genres": [
         "Akcja",
         "Komedia"
+      ]
+    },
+    {
+      "id": "tt30825738",
+      "type": "movie",
+      "name": "Gwiezdne wojny: Mandalorian i Grogu",
+      "posterShape": "poster",
+      "description": "Złowieszcze Imperium upadło, a imperialni watażkowie rozpierzchli się po Galaktyce. Kiełkująca Nowa Republika pragnie ochronić wszystko, o co walczyła Rebelia. Werbuje więc legendarnego łowcę nagród, Mandalorianina Din Djarina i jego młodeg",
+      "poster": "https://image.tmdb.org/t/p/w500/ftHUyDqg1LGQhcvj4mWKuXnXpZO.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/ysLlsAxwgNSxBWHCgTKJrmjxpRQ.jpg",
+      "releaseInfo": "2026",
+      "imdbRating": "6.7",
+      "genres": [
+        "Akcja",
+        "Przygodowy",
+        "Sci-Fi"
       ]
     },
     {
@@ -447,22 +463,6 @@
       ]
     },
     {
-      "id": "tt1211837",
-      "type": "movie",
-      "name": "Doktor Strange",
-      "posterShape": "poster",
-      "description": "‌Stephen Strange (Benedict Cumberbatch) jest aroganckim i ambitnym neurochirurgiem. Jego życie wywraca się do góry nogami, gdy w wypadku samochodowym doznaje kontuzji rąk. Po nieudanych próbach wyleczenia szuka porady u Jonathana (Benjamin",
-      "poster": "https://image.tmdb.org/t/p/w500/xo3HkJBvxqPUpPzTlRte7ThDBp9.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/kkoiH8ZWxJ9WSAjOadGtuHUQxbm.jpg",
-      "releaseInfo": "2016",
-      "imdbRating": "7.5",
-      "genres": [
-        "Fantasy",
-        "Przygodowy",
-        "Akcja"
-      ]
-    },
-    {
       "id": "tt0948470",
       "type": "movie",
       "name": "Niesamowity Spider-Man",
@@ -476,6 +476,22 @@
         "Akcja",
         "Przygodowy",
         "Sci-Fi"
+      ]
+    },
+    {
+      "id": "tt1211837",
+      "type": "movie",
+      "name": "Doktor Strange",
+      "posterShape": "poster",
+      "description": "‌Stephen Strange (Benedict Cumberbatch) jest aroganckim i ambitnym neurochirurgiem. Jego życie wywraca się do góry nogami, gdy w wypadku samochodowym doznaje kontuzji rąk. Po nieudanych próbach wyleczenia szuka porady u Jonathana (Benjamin",
+      "poster": "https://image.tmdb.org/t/p/w500/xo3HkJBvxqPUpPzTlRte7ThDBp9.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/kkoiH8ZWxJ9WSAjOadGtuHUQxbm.jpg",
+      "releaseInfo": "2016",
+      "imdbRating": "7.5",
+      "genres": [
+        "Fantasy",
+        "Przygodowy",
+        "Akcja"
       ]
     },
     {
@@ -494,6 +510,22 @@
       ]
     },
     {
+      "id": "tt0800369",
+      "type": "movie",
+      "name": "Thor",
+      "posterShape": "poster",
+      "description": "Thor (Chris Hemsworth) to potężny, lecz niezwykle arogancki wojownik. Jego działania doprowadzają do zaostrzenia zażegnanego niegdyś konfliktu. Jego ojciec, Odyn (Anthony Hopkins), najwyższy spośród bogów, poirytowany zachowaniem syna wyrzu",
+      "poster": "https://image.tmdb.org/t/p/w500/prSfAi1xGrhLQNxVSUFh61xQ4Qy.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/1wOu8rdvPxU1ObHi20VcRhfNpbo.jpg",
+      "releaseInfo": "2011",
+      "imdbRating": "7.0",
+      "genres": [
+        "Przygodowy",
+        "Fantasy",
+        "Akcja"
+      ]
+    },
+    {
       "id": "tt32357218",
       "type": "movie",
       "name": "Samotnik",
@@ -507,6 +539,22 @@
         "Akcja",
         "Kryminał",
         "Thriller"
+      ]
+    },
+    {
+      "id": "tt14539740",
+      "type": "movie",
+      "name": "Godzilla i Kong: Nowe imperium",
+      "posterShape": "poster",
+      "description": "Nowa odsłona stawia potężnego Konga i przerażającą Godzillę w obliczu kolosalnego, śmiertelnego zagrożenia ukrytego w naszym świecie, które zagraża istnieniu ich i naszego gatunku.",
+      "poster": "https://image.tmdb.org/t/p/w500/25duPqZXJk262QHc0qKZv20FtZY.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/gvLG3Fnznkxl4SmYfcK8gUuqxM8.jpg",
+      "releaseInfo": "2024",
+      "imdbRating": "6.0",
+      "genres": [
+        "Akcja",
+        "Przygodowy",
+        "Sci-Fi"
       ]
     }
   ]

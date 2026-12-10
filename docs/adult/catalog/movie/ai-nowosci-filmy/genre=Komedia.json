@@ -5,7 +5,7 @@
       "type": "movie",
       "name": "Tony",
       "posterShape": "poster",
-      "description": "✨ AI Pick: Autentyczny dramat biograficzny ukazujący formowanie się niezwykłego charakteru.\n\nMłody Anthony Bourdain podczas upalnego lata 1976 roku odkrywa swoją pasję, powołanie i to, kim tak naprawdę jest.",
+      "description": "Młody Anthony Bourdain podczas upalnego lata 1976 roku odkrywa swoją pasję, powołanie i to, kim tak naprawdę jest.",
       "poster": "https://image.tmdb.org/t/p/w500/uwZF5guNR5EnXkjIVTk4UPTVGiS.jpg",
       "background": "https://image.tmdb.org/t/p/w1280/uQvz6NdyhoWE6dMurFn0BriLIv9.jpg",
       "releaseInfo": "2026",
@@ -16,18 +16,34 @@
       ]
     },
     {
-      "id": "tt36955518",
+      "id": "tt28014327",
       "type": "movie",
-      "name": "Jim Queen à la Recherche de la Chloroqueer",
+      "name": "Katastrofa w duecie",
       "posterShape": "poster",
-      "description": "When Heterosis, a mysterious virus that turns gay men straight, sweeps through the Parisian gay scene, Jim, the six-packed sovereign of the Gym Queens, goes from Pride royalty to social outcast. With only Lucien, a freshly-out twink with mo",
-      "poster": "https://image.tmdb.org/t/p/w500/nvmGrOzolKlW1z90rLudSjPm9cG.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/vQw05sfFEVCVpysDAU5C8NU1gMO.jpg",
+      "description": "Jest zimna wojna. Pilot marynarki wojennej USA w wyniku tajnej misji zostaje uwięziony za liniami wroga. Jego jedyną szansą na przeżycie jest zawarcie sojuszu z ekscentrycznym byłym agentem KGB.",
+      "poster": "https://image.tmdb.org/t/p/w500/fZy8RBq5sbQqE4yABltRJ0fILpd.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/g7Ccid5kuD7A8hXWlsQiNfwOxaD.jpg",
       "releaseInfo": "2026",
-      "imdbRating": "7.6",
+      "imdbRating": "6.8",
       "genres": [
-        "Animacja",
+        "Akcja",
         "Komedia"
+      ]
+    },
+    {
+      "id": "tt31450459",
+      "type": "movie",
+      "name": "Digger",
+      "posterShape": "poster",
+      "description": "Najpotężniejszy człowiek na świecie wyrusza na desperacką misję, by udowodnić, że jest wybawcą ludzkości zanim katastrofa, którą sam wywołał, zniszczy wszystko.",
+      "poster": "https://image.tmdb.org/t/p/w500/2aN8UGVhTSGYP6EggPkzoAelDmJ.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/rrII8v7ExyX9KzyHopW6B9mfrOD.jpg",
+      "releaseInfo": "2026",
+      "imdbRating": "7.5",
+      "genres": [
+        "Komedia",
+        "Dramat",
+        "Sci-Fi"
       ]
     },
     {

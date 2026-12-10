@@ -5,7 +5,7 @@
       "type": "movie",
       "name": "Filip",
       "posterShape": "poster",
-      "description": "✨ AI Pick: Bezwzględnie naturalistyczny i brutalny dramat wojenny o walce o przetrwanie w warszawskim getcie.\n\nRok 1941, warszawskie getto. Filip, młody polski Żyd, ze swoją ukochaną Sarą przygotowują się do występu w kabarecie, by zarobić na utrzymanie rodziny. Podczas premiery dochodzi do strzelaniny, podczas której ginie Sara i siedzący na widown",
+      "description": "✨ AI Pick: Brutalna prawda historyczna i bezkompromisowy obraz wojennego dramatu w warszawskim getcie.\n\nRok 1941, warszawskie getto. Filip, młody polski Żyd, ze swoją ukochaną Sarą przygotowują się do występu w kabarecie, by zarobić na utrzymanie rodziny. Podczas premiery dochodzi do strzelaniny, podczas której ginie Sara i siedzący na widown",
       "poster": "https://image.tmdb.org/t/p/w500/tu8XMqMlAmNnBCo1xQ0IVj34wxz.jpg",
       "background": "https://image.tmdb.org/t/p/w1280/nDA3a2iQLYJs53kgcKHO5ZzQdnl.jpg",
       "releaseInfo": "2023",
@@ -17,17 +17,46 @@
       ]
     },
     {
-      "id": "tt27722543",
+      "id": "tt5934552",
       "type": "movie",
-      "name": "Zielona granica",
+      "name": "Powrót do tamtych dni",
       "posterShape": "poster",
-      "description": "✨ AI Pick: Gęsty, wstrząsający realizmem społecznym dramat o bezwzględnych realiach na granicy polsko-białoruskiej.\n\nPo przeprowadzce na Podlasie psycholożka Julia staje się mimowolnym świadkiem i uczestnikiem dramatycznych wydarzeń na granicy polsko-białoruskiej. Świadoma ryzyka i konsekwencji prawnych, przyłącza się do grupy aktywistów pomagających ucho",
-      "poster": "https://image.tmdb.org/t/p/w500/g6GVJuMuO77fgku9bu3suGqWhxu.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/2LtjLdQwy4VPW8ajCFbgf90KOE6.jpg",
-      "releaseInfo": "2023",
-      "imdbRating": "6.4",
+      "description": "✨ AI Pick: Poruszający dramat o dorastaniu w cieniu trudnych realiów transformacji i tęsknoty.\n\nTomek mieszka sam z matką, bo jego ojciec Alek wyjechał do USA za pieniędzmi. Niespodziewanie mężczyzna pojawia się w domu z naręczem prezentów, ale nie wyjaśnia powodu swojego powrotu. Wszyscy wydają się szczęśliwi, jednak coś niepokojąceg",
+      "poster": "https://image.tmdb.org/t/p/w500/kWikFq2XOCidE4MDUdE39PmJFP8.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/pwxtl8eTBFqHGcbUPboG1cGl4bp.jpg",
+      "releaseInfo": "2021",
+      "imdbRating": "7.2",
       "genres": [
         "Dramat"
+      ]
+    },
+    {
+      "id": "tt32244931",
+      "type": "movie",
+      "name": "Bokser",
+      "posterShape": "poster",
+      "description": "✨ AI Pick: Surowy dramat o ucieczce z komunistycznej Polski i cenie, jaką płaci się za marzenia.\n\nObiecujący młody pięściarz, wspierany jedynie przez żonę, ucieka z komunistycznej Polski w pogoni za marzeniem zostania najlepszym bokserem w historii.",
+      "poster": "https://image.tmdb.org/t/p/w500/6m2YA3FyqmTgIlYMBMYrENfrihY.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/83NiekHNOZkLbPdjd5KTIOE92Tn.jpg",
+      "releaseInfo": "2024",
+      "imdbRating": "6.5",
+      "genres": [
+        "Dramat"
+      ]
+    },
+    {
+      "id": "tt26596953",
+      "type": "movie",
+      "name": "Znachor",
+      "posterShape": "poster",
+      "description": "✨ AI Pick: Głęboko humanistyczny dramat o odzyskiwaniu tożsamości i ludzkiej godności.\n\nRenomowany niegdyś chirurg, który stracił rodzinę i pamięć, dostaje szansę na nowe życie, gdy po latach spotyka swoją córkę.",
+      "poster": "https://image.tmdb.org/t/p/w500/fEA2roeQTXxI5q84xyPITzdkFs0.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/j1bOCozOQOxJpk0iAQbJDS2w8OJ.jpg",
+      "releaseInfo": "2023",
+      "imdbRating": "7.5",
+      "genres": [
+        "Dramat",
+        "Romans"
       ]
     },
     {
@@ -35,7 +64,7 @@
       "type": "movie",
       "name": "Jak pokochałam gangstera",
       "posterShape": "poster",
-      "description": "✨ AI Pick: Złożone, bezkompromisowe kino gangsterskie ukazujące mechanizmy polskiego świata przestępczego.\n\nTajemnicza kobieta opowiada o wzlocie i upadku Nikodema „Nikosia” Skotarczaka, jednego z największych gangsterów w historii Polski.",
+      "description": "✨ AI Pick: Bezwzględna opowieść o wzlocie i upadku wielkiego polskiego gangstera.\n\nTajemnicza kobieta opowiada o wzlocie i upadku Nikodema „Nikosia” Skotarczaka, jednego z największych gangsterów w historii Polski.",
       "poster": "https://image.tmdb.org/t/p/w500/soi6il6kwDZHUZSndc1HE91nGdz.jpg",
       "background": "https://image.tmdb.org/t/p/w1280/xJq12neztP7mfDNorwkJGSMbIB4.jpg",
       "releaseInfo": "2022",
@@ -47,17 +76,18 @@
       ]
     },
     {
-      "id": "tt15538570",
+      "id": "tt14618302",
       "type": "movie",
-      "name": "Johnny",
+      "name": "Simona Kossak",
       "posterShape": "poster",
-      "description": "✨ AI Pick: Autentyczny psychologicznie dramat o skomplikowanych ludzkich wyborach w obliczu ostateczności.\n\nSkazany na prace społeczne w hospicjum młody przestępca zaprzyjaźnia się z pełnym empatii księdzem, który całkowicie zmienia jego życie.",
-      "poster": "https://image.tmdb.org/t/p/w500/6UoWEfDbLm8q9VtrnLRp0ORzbNd.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/vE1xunq8lo9B0AvPkvvadOOiRIw.jpg",
-      "releaseInfo": "2022",
-      "imdbRating": "7.1",
+      "description": "✨ AI Pick: Pogłębiony portret niezależnej kobiety w trudnych realiach polskiej przyrody i historii.\n\nSimona Kossak, córka malarza Jerzego Kossaka i wnuczka Wojciecha, pozbawiona talentu, który od pokoleń definiuje jej rodzinę, dorasta nie zaznając ciepła ze strony despotycznej matki. Gdy po studiach rzuca wszystko – dom, tradycję, społeczn",
+      "poster": "https://image.tmdb.org/t/p/w500/3oicBWwYFI5vn2RLhtGkIcKDCJD.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/adZULPH2GmNTpGwXVci7f0CRLRC.jpg",
+      "releaseInfo": "2024",
+      "imdbRating": "6.0",
       "genres": [
-        "Dramat"
+        "Dramat",
+        "Historyczny"
       ]
     },
     {
@@ -65,7 +95,7 @@
       "type": "movie",
       "name": "Raport Pileckiego",
       "posterShape": "poster",
-      "description": "✨ AI Pick: Monumentalna, oparta na faktach historia rotmistrza Pileckiego zmagającego się z totalitaryzmem.\n\nHistoria wielkiego bohatera drugiej wojny światowej – rotmistrza Witolda Pileckiego, który po zakończeniu działań zbrojnych próbował przeciwstawiać się narzuconej Polsce sowieckiej dominacji. W jego życiorysie niezwykle dramatycznie widać h",
+      "description": "✨ AI Pick: Wstrząsający, naturalistyczny portret heroizmu i niezłomności rotmistrza Pileckiego.\n\nHistoria wielkiego bohatera drugiej wojny światowej – rotmistrza Witolda Pileckiego, który po zakończeniu działań zbrojnych próbował przeciwstawiać się narzuconej Polsce sowieckiej dominacji. W jego życiorysie niezwykle dramatycznie widać h",
       "poster": "https://image.tmdb.org/t/p/w500/iF2QomEVHtiCClCRQGWoj7Fmv1q.jpg",
       "background": "https://image.tmdb.org/t/p/w1280/vHJGWNMp66JZ4tigV8ZyXbSXiIu.jpg",
       "releaseInfo": "2023",
@@ -77,47 +107,31 @@
       ]
     },
     {
-      "id": "tt14618302",
+      "id": "tt15538570",
       "type": "movie",
-      "name": "Simona Kossak",
+      "name": "Johnny",
       "posterShape": "poster",
-      "description": "✨ AI Pick: Głęboki dramat biograficzny o bezkompromisowej naturalistce i jej walce z mentalnością.\n\nSimona Kossak, córka malarza Jerzego Kossaka i wnuczka Wojciecha, pozbawiona talentu, który od pokoleń definiuje jej rodzinę, dorasta nie zaznając ciepła ze strony despotycznej matki. Gdy po studiach rzuca wszystko – dom, tradycję, społeczn",
-      "poster": "https://image.tmdb.org/t/p/w500/3oicBWwYFI5vn2RLhtGkIcKDCJD.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/adZULPH2GmNTpGwXVci7f0CRLRC.jpg",
-      "releaseInfo": "2024",
-      "imdbRating": "6.0",
-      "genres": [
-        "Dramat",
-        "Historyczny"
-      ]
-    },
-    {
-      "id": "tt32244931",
-      "type": "movie",
-      "name": "Bokser",
-      "posterShape": "poster",
-      "description": "✨ AI Pick: Surowa opowieść o determinacji, walce z systemem i trudnych wyborach młodego pięściarza.\n\nObiecujący młody pięściarz, wspierany jedynie przez żonę, ucieka z komunistycznej Polski w pogoni za marzeniem zostania najlepszym bokserem w historii.",
-      "poster": "https://image.tmdb.org/t/p/w500/6m2YA3FyqmTgIlYMBMYrENfrihY.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/83NiekHNOZkLbPdjd5KTIOE92Tn.jpg",
-      "releaseInfo": "2024",
-      "imdbRating": "6.5",
+      "description": "✨ AI Pick: Poruszająca opowieść o moralnych wyborach, empatii i kruchości ludzkiego życia.\n\nSkazany na prace społeczne w hospicjum młody przestępca zaprzyjaźnia się z pełnym empatii księdzem, który całkowicie zmienia jego życie.",
+      "poster": "https://image.tmdb.org/t/p/w500/6UoWEfDbLm8q9VtrnLRp0ORzbNd.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/vE1xunq8lo9B0AvPkvvadOOiRIw.jpg",
+      "releaseInfo": "2022",
+      "imdbRating": "7.1",
       "genres": [
         "Dramat"
       ]
     },
     {
-      "id": "tt26746630",
+      "id": "tt27722543",
       "type": "movie",
-      "name": "Kobieta z...",
+      "name": "Zielona granica",
       "posterShape": "poster",
-      "description": "✨ AI Pick: Wnikliwy dramat społeczny o skomplikowanej tożsamości na tle polskiej transformacji.\n\nNa tle polskiej transformacji z komunizmu do kapitalizmu film obejmuje 45 lat życia Anieli Wesoły i jej podróż do wolności osobistej jako transpłciowej kobiety.",
-      "poster": "https://image.tmdb.org/t/p/w500/hX4l7OzM0gk4fgniJTtCKe4RpGH.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/stoiYoe9tpzYx7sp9zicM5c0c5F.jpg",
-      "releaseInfo": "2024",
-      "imdbRating": "6.6",
+      "description": "✨ AI Pick: Bezwzględny i bolesny realizm społeczny na polsko-białoruskiej granicy.\n\nPo przeprowadzce na Podlasie psycholożka Julia staje się mimowolnym świadkiem i uczestnikiem dramatycznych wydarzeń na granicy polsko-białoruskiej. Świadoma ryzyka i konsekwencji prawnych, przyłącza się do grupy aktywistów pomagających ucho",
+      "poster": "https://image.tmdb.org/t/p/w500/g6GVJuMuO77fgku9bu3suGqWhxu.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/2LtjLdQwy4VPW8ajCFbgf90KOE6.jpg",
+      "releaseInfo": "2023",
+      "imdbRating": "6.4",
       "genres": [
-        "Dramat",
-        "Historyczny"
+        "Dramat"
       ]
     },
     {
@@ -125,7 +139,7 @@
       "type": "movie",
       "name": "Czerwone maki",
       "posterShape": "poster",
-      "description": "✨ AI Pick: Surowe i brutalne kino wojenne ukazujące piekło bitwy pod Monte Cassino oczami zesłańca.\n\nHistorię legendarnej bitwy oglądamy oczami Jędrka – chłopaka, który przeszedł przez piekło łagrów i opuścił Rosję wraz z Armią Andersa jako jedna z tysięcy sierot. Wkrótce na froncie ma dojść do decydującego ataku na klasztor położony na wz",
+      "description": "✨ AI Pick: Piekło łagrów i brutalne realia historyczne legendarnej bitwy o Monte Cassino.\n\nHistorię legendarnej bitwy oglądamy oczami Jędrka – chłopaka, który przeszedł przez piekło łagrów i opuścił Rosję wraz z Armią Andersa jako jedna z tysięcy sierot. Wkrótce na froncie ma dojść do decydującego ataku na klasztor położony na wz",
       "poster": "https://image.tmdb.org/t/p/w500/5pAoi915pahEpjlgUsB7TmfEZ1s.jpg",
       "background": "https://image.tmdb.org/t/p/w1280/2eh30IElzzBKSiGPnGReT6PgXFk.jpg",
       "releaseInfo": "2024",
@@ -134,50 +148,6 @@
         "Dramat",
         "Historyczny",
         "Wojenny"
-      ]
-    },
-    {
-      "id": "tt5934552",
-      "type": "movie",
-      "name": "Powrót do tamtych dni",
-      "posterShape": "poster",
-      "description": "✨ AI Pick: Przejmujący dramat rodzinny osadzony w realiach trudnej polskiej transformacji ustrojowej.\n\nTomek mieszka sam z matką, bo jego ojciec Alek wyjechał do USA za pieniędzmi. Niespodziewanie mężczyzna pojawia się w domu z naręczem prezentów, ale nie wyjaśnia powodu swojego powrotu. Wszyscy wydają się szczęśliwi, jednak coś niepokojąceg",
-      "poster": "https://image.tmdb.org/t/p/w500/kWikFq2XOCidE4MDUdE39PmJFP8.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/pwxtl8eTBFqHGcbUPboG1cGl4bp.jpg",
-      "releaseInfo": "2021",
-      "imdbRating": "7.2",
-      "genres": [
-        "Dramat"
-      ]
-    },
-    {
-      "id": "tt26596953",
-      "type": "movie",
-      "name": "Znachor",
-      "posterShape": "poster",
-      "description": "Renomowany niegdyś chirurg, który stracił rodzinę i pamięć, dostaje szansę na nowe życie, gdy po latach spotyka swoją córkę.",
-      "poster": "https://image.tmdb.org/t/p/w500/fEA2roeQTXxI5q84xyPITzdkFs0.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/j1bOCozOQOxJpk0iAQbJDS2w8OJ.jpg",
-      "releaseInfo": "2023",
-      "imdbRating": "7.5",
-      "genres": [
-        "Dramat",
-        "Romans"
-      ]
-    },
-    {
-      "id": "tt33307315",
-      "type": "movie",
-      "name": "Rozwodnicy",
-      "posterShape": "poster",
-      "description": "Dwie dekady po rozwodzie i obraniu osobnych życiowych ścieżek, para byłych małżonków, rozpoczyna starania, aby uzyskać oficjalne orzeczenie nieważności ich krótkiego małżeństwa. Ze zdziwieniem odkrywają, że znaleźli się w niekończącej się s",
-      "poster": "https://image.tmdb.org/t/p/w500/eJiS7LTgdpF9ApvqVQTCvP0DgJH.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/f0BTMdFY2o7nltxywM09Tlqvh27.jpg",
-      "releaseInfo": "2024",
-      "imdbRating": "5.9",
-      "genres": [
-        "Komedia",
-        "Dramat"
       ]
     },
     {
@@ -197,33 +167,47 @@
       ]
     },
     {
-      "id": "tt33030245",
+      "id": "tt33307315",
       "type": "movie",
-      "name": "To nie mój film",
+      "name": "Rozwodnicy",
       "posterShape": "poster",
-      "description": "Po wielu latach związku Wanda i Janek są w kryzysie. Po kolejnej kłótni podejmują decyzję – udają się na wyprawę ostatniej szansy. Kupują sanki i ruszają brzegiem zimowego Bałtyku. Jeśli nie zejdą z plaży i nie złamią zasad podróży, zostaną",
-      "poster": "https://image.tmdb.org/t/p/w500/pcdZsBZGB6tkLcBI8VpSmGt3I8a.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/qQRZPX24ax2mNRRU2LdJxdi1PDt.jpg",
+      "description": "Dwie dekady po rozwodzie i obraniu osobnych życiowych ścieżek, para byłych małżonków, rozpoczyna starania, aby uzyskać oficjalne orzeczenie nieważności ich krótkiego małżeństwa. Ze zdziwieniem odkrywają, że znaleźli się w niekończącej się s",
+      "poster": "https://image.tmdb.org/t/p/w500/eJiS7LTgdpF9ApvqVQTCvP0DgJH.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/f0BTMdFY2o7nltxywM09Tlqvh27.jpg",
       "releaseInfo": "2024",
-      "imdbRating": "6.6",
+      "imdbRating": "5.9",
       "genres": [
         "Komedia",
         "Dramat"
       ]
     },
     {
-      "id": "tt26548664",
+      "id": "tt15655826",
       "type": "movie",
-      "name": "Dzisiaj śpisz ze mną",
+      "name": "Słoń",
       "posterShape": "poster",
-      "description": "Nina ma poukładane życie: dobrą pracę, piękne córki i kochającego męża. Jednak z czasem czar w jej związku prysł. Kiedy małżeństwo Niny przeżywa kryzys, kobieta przypadkowo spotyka w pracy młodego i przystojnego stażystę. Jan wywraca jej św",
-      "poster": "https://image.tmdb.org/t/p/w500/eAm55DC4e72sP3Ovk2OiP40lcw.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/tpu9ILyknA4oE3vYUfPK7C4Aztw.jpg",
-      "releaseInfo": "2023",
-      "imdbRating": "3.9",
+      "description": "Chłopak z podhalańskiej wsi zakochuje się w mężczyźnie, który wrócił w rodzinne strony na pogrzeb ojca.",
+      "poster": "https://image.tmdb.org/t/p/w500/gWZIM3CagPVpeuUqgLN5h1v9Q4r.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/zUL6ReqL9Jz5mldMpCh6wCWTcfF.jpg",
+      "releaseInfo": "2022",
+      "imdbRating": "6.7",
       "genres": [
-        "Romans",
         "Dramat"
+      ]
+    },
+    {
+      "id": "tt36154132",
+      "type": "movie",
+      "name": "Ministranci",
+      "posterShape": "poster",
+      "description": "Grupa nastoletnich ministrantów, postanawia wdrożyć własny, nietypowy plan odnowy moralnej. Uzbrojeni w młodzieńczy bunt i własną interpretację Pisma Świętego zakładają podsłuch… w konfesjonale, aby lepiej poznać swoich sąsiadów. Zamaskowan",
+      "poster": "https://image.tmdb.org/t/p/w500/5s5ucjU72GyNf3kiQlmP4OlvdqD.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/hCiqaS1w1tS7Ag2W1AC7R5MiDJC.jpg",
+      "releaseInfo": "2025",
+      "imdbRating": "6.8",
+      "genres": [
+        "Dramat",
+        "Komedia"
       ]
     },
     {
@@ -242,16 +226,48 @@
       ]
     },
     {
-      "id": "tt15655826",
+      "id": "tt26548664",
       "type": "movie",
-      "name": "Słoń",
+      "name": "Dzisiaj śpisz ze mną",
       "posterShape": "poster",
-      "description": "Chłopak z podhalańskiej wsi zakochuje się w mężczyźnie, który wrócił w rodzinne strony na pogrzeb ojca.",
-      "poster": "https://image.tmdb.org/t/p/w500/gWZIM3CagPVpeuUqgLN5h1v9Q4r.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/zUL6ReqL9Jz5mldMpCh6wCWTcfF.jpg",
-      "releaseInfo": "2022",
-      "imdbRating": "6.7",
+      "description": "Nina ma poukładane życie: dobrą pracę, piękne córki i kochającego męża. Jednak z czasem czar w jej związku prysł. Kiedy małżeństwo Niny przeżywa kryzys, kobieta przypadkowo spotyka w pracy młodego i przystojnego stażystę. Jan wywraca jej św",
+      "poster": "https://image.tmdb.org/t/p/w500/eAm55DC4e72sP3Ovk2OiP40lcw.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/tpu9ILyknA4oE3vYUfPK7C4Aztw.jpg",
+      "releaseInfo": "2023",
+      "imdbRating": "3.9",
       "genres": [
+        "Romans",
+        "Dramat"
+      ]
+    },
+    {
+      "id": "tt10651230",
+      "type": "movie",
+      "name": "Chłopi",
+      "posterShape": "poster",
+      "description": "📌 Z Twojej listy Do Obejrzenia\n\nNa tle zmieniających się pór roku i sezonowych prac polowych rozgrywają się losy rodziny Borynów i pięknej, tajemniczej Jagny. To właśnie kobiety, w szczególności tragiczna postać Jagny, znajdą się w sercu fabuły. Unikalny mikroświat wiejsk",
+      "poster": "https://image.tmdb.org/t/p/w500/wMkXVCDdQDWAV8dTZKUO1O3T8Mq.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/6U6F2OnHTLs1Pxk8ZVDCRbd3a76.jpg",
+      "releaseInfo": "2023",
+      "imdbRating": "7.5",
+      "genres": [
+        "Animacja",
+        "Historyczny",
+        "Dramat"
+      ]
+    },
+    {
+      "id": "tt33030245",
+      "type": "movie",
+      "name": "To nie mój film",
+      "posterShape": "poster",
+      "description": "Po wielu latach związku Wanda i Janek są w kryzysie. Po kolejnej kłótni podejmują decyzję – udają się na wyprawę ostatniej szansy. Kupują sanki i ruszają brzegiem zimowego Bałtyku. Jeśli nie zejdą z plaży i nie złamią zasad podróży, zostaną",
+      "poster": "https://image.tmdb.org/t/p/w500/pcdZsBZGB6tkLcBI8VpSmGt3I8a.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/qQRZPX24ax2mNRRU2LdJxdi1PDt.jpg",
+      "releaseInfo": "2024",
+      "imdbRating": "6.6",
+      "genres": [
+        "Komedia",
         "Dramat"
       ]
     },
@@ -270,18 +286,18 @@
       ]
     },
     {
-      "id": "tt36154132",
+      "id": "tt26746630",
       "type": "movie",
-      "name": "Ministranci",
+      "name": "Kobieta z...",
       "posterShape": "poster",
-      "description": "Grupa nastoletnich ministrantów, postanawia wdrożyć własny, nietypowy plan odnowy moralnej. Uzbrojeni w młodzieńczy bunt i własną interpretację Pisma Świętego zakładają podsłuch… w konfesjonale, aby lepiej poznać swoich sąsiadów. Zamaskowan",
-      "poster": "https://image.tmdb.org/t/p/w500/5s5ucjU72GyNf3kiQlmP4OlvdqD.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/hCiqaS1w1tS7Ag2W1AC7R5MiDJC.jpg",
-      "releaseInfo": "2025",
-      "imdbRating": "6.8",
+      "description": "Na tle polskiej transformacji z komunizmu do kapitalizmu film obejmuje 45 lat życia Anieli Wesoły i jej podróż do wolności osobistej jako transpłciowej kobiety.",
+      "poster": "https://image.tmdb.org/t/p/w500/hX4l7OzM0gk4fgniJTtCKe4RpGH.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/stoiYoe9tpzYx7sp9zicM5c0c5F.jpg",
+      "releaseInfo": "2024",
+      "imdbRating": "6.6",
       "genres": [
         "Dramat",
-        "Komedia"
+        "Historyczny"
       ]
     }
   ]

@@ -1,17 +1,48 @@
 {
   "metas": [
     {
-      "id": "tt10172266",
+      "id": "tt14230458",
       "type": "movie",
-      "name": "Red, White & Royal Blue",
+      "name": "Biedne istoty",
       "posterShape": "poster",
-      "description": "Oparty na bestsellerze New York Timesa film \"Red, White & Royal Blue\" opowiada historię Aleksa, syna prezydent Stanów Zjednoczonych, i Henry’ego, księcia Walii, których wzajemna niechęć zaczyna zagrażać stosunkom amerykańsko-brytyjskim. Kie",
-      "poster": "https://image.tmdb.org/t/p/w500/dD3vhyDRCCT90hf4rldHU6Wu3Va.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/qrnwOY3hpu3oVUUYKRgWJxTtMQ3.jpg",
+      "description": "\"Biedne istoty\" w reżyserii Yorgosa Lanthimosa to niesamowita opowieść o ewolucji Belli Baxter (Emma Stone), młodej kobiety, która zostaje przywrócona do życia przez genialnego i niekonwencjonalnego naukowca, doktora Godwina Baxtera (Willem",
+      "poster": "https://image.tmdb.org/t/p/w500/avGy3y80hhM9D6wfXXOuzEKIME0.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/zh6IdheEYinU4TPtorWsjx6qPQE.jpg",
       "releaseInfo": "2023",
-      "imdbRating": "7.0",
+      "imdbRating": "7.7",
       "genres": [
-        "Komedia",
+        "Sci-Fi",
+        "Romans",
+        "Komedia"
+      ]
+    },
+    {
+      "id": "tt14905854",
+      "type": "movie",
+      "name": "Hamnet",
+      "posterShape": "poster",
+      "description": "Poruszająca historia miłości Williama, ambitnego dramaturga i jego żony Agnes. Ich idylliczne życie zostaje zburzone, gdy wybucha epidemia dżumy, która dotyka ich dzieci, Hamneta i Judith. Po latach William pisze nową sztukę zatytułowaną Ha",
+      "poster": "https://image.tmdb.org/t/p/w500/vbeyOZm2bvBXcbgPD3v6o94epPX.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/yt9m5CiU2MZkQoNl1kqLPODNR4t.jpg",
+      "releaseInfo": "2025",
+      "imdbRating": "7.8",
+      "genres": [
+        "Dramat",
+        "Romans"
+      ]
+    },
+    {
+      "id": "tt15245268",
+      "type": "movie",
+      "name": "Młode serca",
+      "posterShape": "poster",
+      "description": "Czternastoletni chłopak odkrywa, że czuje się zauroczony swoim nowym sąsiadem, Aleksandrem, który wkracza do jego życia i budzi uczucia, o których istnieniu nie miał pojęcia. To pierwsze miłosne uniesienie szybko staje się dla niego czymś g",
+      "poster": "https://image.tmdb.org/t/p/w500/xsApLXxqTG5uorAZRF0kJi0oXfR.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/3HaqAPZ0C8n6Hd5T86U53yJlBAN.jpg",
+      "releaseInfo": "2024",
+      "imdbRating": "7.8",
+      "genres": [
+        "Dramat",
         "Romans"
       ]
     },
@@ -79,21 +110,6 @@
       ]
     },
     {
-      "id": "tt9058654",
-      "type": "movie",
-      "name": "Kolacja po amerykańsku",
-      "posterShape": "poster",
-      "description": "Z całej galerii nietuzinkowych osobowości, jakie przewijają się przez \"Dinner in America\", na pierwszy plan wysuwają się Simon oraz Patty. On jest typem buntownika bez (?) powodu, mającego wyraźne problemy z przestrzeganiem obowiązujących z",
-      "poster": "https://image.tmdb.org/t/p/w500/t63UhnHaWQGcuE3pViuW3LSjBJj.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/cOPonfWB5T2jE8eo10OSHQNSRXr.jpg",
-      "releaseInfo": "2022",
-      "imdbRating": "7.5",
-      "genres": [
-        "Romans",
-        "Komedia"
-      ]
-    },
-    {
       "id": "tt33296751",
       "type": "movie",
       "name": "Stroiciel sejfów",
@@ -107,6 +123,21 @@
         "Kryminał",
         "Romans",
         "Muzyczny"
+      ]
+    },
+    {
+      "id": "tt9058654",
+      "type": "movie",
+      "name": "Kolacja po amerykańsku",
+      "posterShape": "poster",
+      "description": "Z całej galerii nietuzinkowych osobowości, jakie przewijają się przez \"Dinner in America\", na pierwszy plan wysuwają się Simon oraz Patty. On jest typem buntownika bez (?) powodu, mającego wyraźne problemy z przestrzeganiem obowiązujących z",
+      "poster": "https://image.tmdb.org/t/p/w500/t63UhnHaWQGcuE3pViuW3LSjBJj.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/cOPonfWB5T2jE8eo10OSHQNSRXr.jpg",
+      "releaseInfo": "2022",
+      "imdbRating": "7.5",
+      "genres": [
+        "Romans",
+        "Komedia"
       ]
     },
     {

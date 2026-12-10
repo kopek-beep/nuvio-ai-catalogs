@@ -1,6 +1,22 @@
 {
   "metas": [
     {
+      "id": "tt35538033",
+      "type": "movie",
+      "name": "Resident Evil",
+      "posterShape": "poster",
+      "description": "Bryan pracuje jako kurier medyczny, przewożąc organy między szpitalami na potrzeby przeszczepów. Późną zimową nocą otrzymuje zlecenie dostarczenia pojemnika do szpitala Raccoon General Hospital w Raccoon City w Kolorado. Podczas jazdy przez",
+      "poster": "https://image.tmdb.org/t/p/w500/gAgWJhUSQWCgtKR8170nMkYlBda.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/vqNSvCFknXObgqn7nOFrJVEeGht.jpg",
+      "releaseInfo": "2026",
+      "imdbRating": "7.4",
+      "genres": [
+        "Horror",
+        "Sci-Fi",
+        "Przygodowy"
+      ]
+    },
+    {
       "id": "tt9213874",
       "type": "movie",
       "name": "Hodowla",

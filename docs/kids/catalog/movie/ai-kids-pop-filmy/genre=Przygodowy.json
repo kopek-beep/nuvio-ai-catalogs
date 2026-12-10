@@ -5,7 +5,7 @@
       "type": "movie",
       "name": "Jak wytresować smoka",
       "posterShape": "poster",
-      "description": "✨ AI Pick: Chłopak i jego smok w jednej z najlepszych przygodowych animacji wszech czasów.\n\n🔊 PL dubbing lub lektor\n\nProducenci \"Shreka\", „Madagaskaru\" i „Kung Fu Pandy\" przedstawiają film na podstawie książki Cressidy Cowell  „Jak wytresować smoka\", której akcja rozgrywa się w świecie Wikingów i dzikich smoków. Bohaterem filmu jest nastoletni Wiking mies",
+      "description": "✨ AI Pick: Porywająca, pełna emocji opowieść o przyjaźni chłopca z niezwykłym smokiem.\n\n🔊 PL dubbing lub lektor\n\nProducenci \"Shreka\", „Madagaskaru\" i „Kung Fu Pandy\" przedstawiają film na podstawie książki Cressidy Cowell  „Jak wytresować smoka\", której akcja rozgrywa się w świecie Wikingów i dzikich smoków. Bohaterem filmu jest nastoletni Wiking mies",
       "poster": "https://image.tmdb.org/t/p/w500/hQnJzbvV0zFLwrCgzpz3coC3sdZ.jpg",
       "background": "https://image.tmdb.org/t/p/w1280/59vDC1BuEQvti24OMr0ZvtAK6R1.jpg",
       "releaseInfo": "2010",
@@ -18,11 +18,63 @@
       ]
     },
     {
+      "id": "tt2380307",
+      "type": "movie",
+      "name": "Coco",
+      "posterShape": "poster",
+      "description": "✨ AI Pick: Kolorowa i wzruszająca animacja o muzycznej pasji i rodzinnych więzach.\n\n🎙️ PL dubbing prawdopodobny · 📺 Disney Plus, Apple TV Store, Player\n\nFilm opowiada o historii małego chłopca - Miguela, który próbuje rozwiązać pewną tajemnicę rodzinną. Za sprawą nieoczekiwanych wydarzeń dochodzi do spotkania chłopca i rodziny, żywej jak i martwej.",
+      "poster": "https://image.tmdb.org/t/p/w500/yMapvyFKryN8lgR1o0wD4tsCUw3.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/g7CHF8gTLGooTbP4GznIGwaqAGL.jpg",
+      "releaseInfo": "2017",
+      "imdbRating": "8.4",
+      "genres": [
+        "Familijny",
+        "Animacja",
+        "Muzyczny",
+        "Przygodowy"
+      ]
+    },
+    {
+      "id": "tt0126029",
+      "type": "movie",
+      "name": "Shrek",
+      "posterShape": "poster",
+      "description": "✨ AI Pick: Kultowa i zabawna komedia o zielonym ogrze, który podbił serca chłopców.\n\n🔊 PL dubbing lub lektor\n\nShrek – samotny ogr zostaje wciągnięty w konflikt z Lordem Farquaadem przez wygnane postaci z bajek. Shrek aby ratować swój spokój musi ocalić księżniczkę Fionę z rąk smoka. Towarzyszy mu napotkany przypadkiem gadający Osioł.",
+      "poster": "https://image.tmdb.org/t/p/w500/zscUsmzDJFZjUY8f8BQqMSWlmNQ.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/2Biv1mSzaaxWOqvcnDZn4GcYEAb.jpg",
+      "releaseInfo": "2001",
+      "imdbRating": "7.9",
+      "genres": [
+        "Animacja",
+        "Komedia",
+        "Fantasy",
+        "Przygodowy",
+        "Familijny"
+      ]
+    },
+    {
+      "id": "tt0338348",
+      "type": "movie",
+      "name": "Ekspres Polarny",
+      "posterShape": "poster",
+      "description": "✨ AI Pick: Magiczna podróż Eksprem Polarnym wprost do krainy Świętego Mikołaja!\n\n🔊 PL dubbing lub lektor\n\nHistoria 8-letniego chłopca, który zaczyna tracić wiarę w istnienie Świętego Mikołaja. W Wigilię Bożego Narodzenia zostaje obudzony przez nadjeżdżający pociąg. Osobliwy pan Konduktor zaprasza chłopca w niezwykłą podróż na sam Biegun Północn",
+      "poster": "https://image.tmdb.org/t/p/w500/eK41MZ2LOPqLXOvLh7zILRXs96c.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/jtOvTVlkF8TlaOq94oNXRc9u2yp.jpg",
+      "releaseInfo": "2004",
+      "imdbRating": "6.6",
+      "genres": [
+        "Przygodowy",
+        "Animacja",
+        "Familijny",
+        "Fantasy"
+      ]
+    },
+    {
       "id": "tt0114709",
       "type": "movie",
       "name": "Toy Story",
       "posterShape": "poster",
-      "description": "✨ AI Pick: Klasyk o sekretnym życiu zabawek, które ożywają, gdy nikt nie patrzy.\n\n🔊 PL dubbing lub lektor\n\nW świecie zabawek Andy'ego, których niekwestionowanym liderem był dotychczas kowboj Chudy, pojawia się nowa zabawka - astronauta Buzz.",
+      "description": "✨ AI Pick: Niezapomniana klasyka o sekretnym życiu zabawek Andy'ego.\n\n🔊 PL dubbing lub lektor\n\nW świecie zabawek Andy'ego, których niekwestionowanym liderem był dotychczas kowboj Chudy, pojawia się nowa zabawka - astronauta Buzz.",
       "poster": "https://image.tmdb.org/t/p/w500/94tkkZYlr35UC4JzrtiACfpF6Ua.jpg",
       "background": "https://image.tmdb.org/t/p/w1280/8AqWECiUHnz1Crj69uB9vhiK9Le.jpg",
       "releaseInfo": "1995",
@@ -39,7 +91,7 @@
       "type": "movie",
       "name": "W głowie się nie mieści",
       "posterShape": "poster",
-      "description": "✨ AI Pick: Błyskotliwa podróż do wnętrza ludzkiego umysłu od studia Pixar.\n\n🔊 PL dubbing lub lektor\n\nNajnowsza produkcja studia Disney/Pixar zabierze was w szaloną podróż w głąb umysłu. W Centrum dowodzenia, znajdującym się w głowie 11-letniej Riley, praca wre w najlepsze. Dziewczynką kieruje 5 pracujących w pocie czoła emocji pod dowództw",
+      "description": "✨ AI Pick: Pomysłowa i zabawna podróż do wnętrza ludzkiego umysłu i emocji.\n\n🔊 PL dubbing lub lektor\n\nNajnowsza produkcja studia Disney/Pixar zabierze was w szaloną podróż w głąb umysłu. W Centrum dowodzenia, znajdującym się w głowie 11-letniej Riley, praca wre w najlepsze. Dziewczynką kieruje 5 pracujących w pocie czoła emocji pod dowództw",
       "poster": "https://image.tmdb.org/t/p/w500/hf0z2LV69XedGf2RAGfOtgLaIo.jpg",
       "background": "https://image.tmdb.org/t/p/w1280/jJKZaTBNenlFclQyjrnvzkRmvWE.jpg",
       "releaseInfo": "2015",
@@ -53,11 +105,79 @@
       ]
     },
     {
+      "id": "tt26443597",
+      "type": "movie",
+      "name": "Zwierzogród 2",
+      "posterShape": "poster",
+      "description": "✨ AI Pick: Detektywi Judy i Nick wracają w nowej, policyjnej intrydze w Zwierzogrodzie.\n\n🔊 PL dubbing lub lektor\n\nDetektywi Judy Hops i Nick Bajer depczą po piętach pewnemu nieuchwytnemu gadowi, który zjawia się w mieście ssaków i wywraca je do góry nogami. Aby rozgryźć tę sprawę, policjanci muszą buszować incognito po nieznanych im dzielnicach, któryc",
+      "poster": "https://image.tmdb.org/t/p/w500/udItqAGszUs9zFLfMmkshexTNiP.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/lgotja3xMoJZbynwHfcQcJAEMWH.jpg",
+      "releaseInfo": "2025",
+      "imdbRating": "7.3",
+      "genres": [
+        "Przygodowy",
+        "Animacja",
+        "Komedia",
+        "Tajemnica",
+        "Familijny"
+      ]
+    },
+    {
+      "id": "tt0317705",
+      "type": "movie",
+      "name": "Iniemamocni",
+      "posterShape": "poster",
+      "description": "✨ AI Pick: Dynamiczna i widowiskowa opowieść o rodzinie superbohaterów.\n\n🔊 PL dubbing lub lektor\n\nPan Parr, kiedyś znany powszechnie jako \"Iniemamocny\", oraz jego żona Helen, prowadzą życie emerytowanej pary superbohaterów. Zostali zmuszeni do zaniechania swej działalności piętnaście lat wcześniej i dziś spokojnie mieszkają na przedmieś",
+      "poster": "https://image.tmdb.org/t/p/w500/40JNHA9ACAimzP8fFoD8Lf80Eee.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/lxwzY9vNwjDgxWKt3zZ6zcU6rEJ.jpg",
+      "releaseInfo": "2004",
+      "imdbRating": "8.0",
+      "genres": [
+        "Akcja",
+        "Przygodowy",
+        "Animacja",
+        "Familijny"
+      ]
+    },
+    {
+      "id": "tt0266543",
+      "type": "movie",
+      "name": "Gdzie jest Nemo",
+      "posterShape": "poster",
+      "description": "✨ AI Pick: Podwodna, wielka wyprawa w poszukiwaniu małej rybki Nemo.\n\n🔊 PL dubbing lub lektor\n\nWielką Rafę Koralową zamieszkują kolorowe rybki zwane błazenkami. Jedną z nich o imieniu Marlin spotyka tragedia. Drapieżna ryba pożera mu żonę - Coral i prawie wszystkie jajeczka ikry, z których miały młode błazenki. Ocalał jedynie jeden m",
+      "poster": "https://image.tmdb.org/t/p/w500/81ULtY262mzmTR8PagVdNApcoHp.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/eCynaAOgYYiw5yN5lBwz3IxqvaW.jpg",
+      "releaseInfo": "2003",
+      "imdbRating": "8.2",
+      "genres": [
+        "Animacja",
+        "Familijny",
+        "Przygodowy"
+      ]
+    },
+    {
+      "id": "tt1049413",
+      "type": "movie",
+      "name": "Odlot",
+      "posterShape": "poster",
+      "description": "✨ AI Pick: Wzruszająca i szalona podniebna podróż domkiem na balonach.\n\n🔊 PL dubbing lub lektor\n\nPewnego dnia Carl Fredricksen postanawia zrealizować marzenie swego życia i wyrusza w podróż do tajemniczej krainy w Ameryce Południowej. Nie byłoby w tym nic dziwnego, gdyby nie fakt, że Carl podróżuje we własnym domu unoszonym przez setki",
+      "poster": "https://image.tmdb.org/t/p/w500/j7SZNJiHi8tKPfuit1NLEBJUfeB.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/hGGC9gKo7CFE3fW07RA587e5kol.jpg",
+      "releaseInfo": "2009",
+      "imdbRating": "8.3",
+      "genres": [
+        "Animacja",
+        "Komedia",
+        "Familijny",
+        "Przygodowy"
+      ]
+    },
+    {
       "id": "tt3915174",
       "type": "movie",
       "name": "Kot w butach: Ostatnie życzenie",
       "posterShape": "poster",
-      "description": "✨ AI Pick: Brawurowy, dynamiczny powrót Kota w Butach po nowe życie i przygody.\n\n🔊 PL dubbing lub lektor\n\nKot w Butach odkryje, że jest pasjonatem przygód. Wykorzystał już wszystkie swoje osiem z dziewięciu istnień. Postanawia wyruszyć w podróż, aby znaleźć mityczne „Ostatnie Życzenie” i przywrócić swoje dziewięć żyć.",
+      "description": "✨ AI Pick: Brawurowe i widowiskowe przygody Kota w Butach z mnóstwem akcji.\n\n🔊 PL dubbing lub lektor\n\nKot w Butach odkryje, że jest pasjonatem przygód. Wykorzystał już wszystkie swoje osiem z dziewięciu istnień. Postanawia wyruszyć w podróż, aby znaleźć mityczne „Ostatnie Życzenie” i przywrócić swoje dziewięć żyć.",
       "poster": "https://image.tmdb.org/t/p/w500/1AX2JluOHZTJva3OhpJ5jYdiSCE.jpg",
       "background": "https://image.tmdb.org/t/p/w1280/jr8tSoJGj33XLgFBy6lmZhpGQNu.jpg",
       "releaseInfo": "2022",
@@ -71,45 +191,11 @@
       ]
     },
     {
-      "id": "tt1049413",
-      "type": "movie",
-      "name": "Odlot",
-      "posterShape": "poster",
-      "description": "✨ AI Pick: Wzruszająca wyprawa domem na balonach do dzikiej dżungli.\n\n🔊 PL dubbing lub lektor\n\nPewnego dnia Carl Fredricksen postanawia zrealizować marzenie swego życia i wyrusza w podróż do tajemniczej krainy w Ameryce Południowej. Nie byłoby w tym nic dziwnego, gdyby nie fakt, że Carl podróżuje we własnym domu unoszonym przez setki",
-      "poster": "https://image.tmdb.org/t/p/w500/j7SZNJiHi8tKPfuit1NLEBJUfeB.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/hGGC9gKo7CFE3fW07RA587e5kol.jpg",
-      "releaseInfo": "2009",
-      "imdbRating": "8.3",
-      "genres": [
-        "Animacja",
-        "Komedia",
-        "Familijny",
-        "Przygodowy"
-      ]
-    },
-    {
-      "id": "tt0317705",
-      "type": "movie",
-      "name": "Iniemamocni",
-      "posterShape": "poster",
-      "description": "✨ AI Pick: Rodzina superbohaterów w pełnej akcji i humoru komedii.\n\n🔊 PL dubbing lub lektor\n\nPan Parr, kiedyś znany powszechnie jako \"Iniemamocny\", oraz jego żona Helen, prowadzą życie emerytowanej pary superbohaterów. Zostali zmuszeni do zaniechania swej działalności piętnaście lat wcześniej i dziś spokojnie mieszkają na przedmieś",
-      "poster": "https://image.tmdb.org/t/p/w500/40JNHA9ACAimzP8fFoD8Lf80Eee.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/lxwzY9vNwjDgxWKt3zZ6zcU6rEJ.jpg",
-      "releaseInfo": "2004",
-      "imdbRating": "8.0",
-      "genres": [
-        "Akcja",
-        "Przygodowy",
-        "Animacja",
-        "Familijny"
-      ]
-    },
-    {
       "id": "tt6718170",
       "type": "movie",
       "name": "Super Mario Bros. Film",
       "posterShape": "poster",
-      "description": "✨ AI Pick: Energetyczna podróż do świata kultowych gier hydraulików z Nintendo.\n\n🔊 PL dubbing lub lektor\n\nPodczas pracy pod ziemią przy naprawie głównej rury wodociągowej, brooklyńscy hydraulicy i jednocześnie bracia Mario i Luigi zostają wciągnięci do tajemniczej rury i trafiają do magicznego, nieznanego świata. Gdy jednak zostają rozdzieleni,",
+      "description": "✨ AI Pick: Energetyczna i kolorowa przygoda hydraulików w grzybowym królestwie.\n\n🔊 PL dubbing lub lektor\n\nPodczas pracy pod ziemią przy naprawie głównej rury wodociągowej, brooklyńscy hydraulicy i jednocześnie bracia Mario i Luigi zostają wciągnięci do tajemniczej rury i trafiają do magicznego, nieznanego świata. Gdy jednak zostają rozdzieleni,",
       "poster": "https://image.tmdb.org/t/p/w500/sLE6bkOri1h0T2VFZAp5rDxyIUN.jpg",
       "background": "https://image.tmdb.org/t/p/w1280/9n2tJBplPbgR2ca05hS5CKXwP2c.jpg",
       "releaseInfo": "2023",
@@ -123,54 +209,19 @@
       ]
     },
     {
-      "id": "tt0338348",
+      "id": "tt22022452",
       "type": "movie",
-      "name": "Ekspres Polarny",
+      "name": "W głowie się nie mieści 2",
       "posterShape": "poster",
-      "description": "✨ AI Pick: Magiczny świąteczny pociąg zabiera chłopca w niezapomnianą podróż.\n\n🔊 PL dubbing lub lektor\n\nHistoria 8-letniego chłopca, który zaczyna tracić wiarę w istnienie Świętego Mikołaja. W Wigilię Bożego Narodzenia zostaje obudzony przez nadjeżdżający pociąg. Osobliwy pan Konduktor zaprasza chłopca w niezwykłą podróż na sam Biegun Północn",
-      "poster": "https://image.tmdb.org/t/p/w500/eK41MZ2LOPqLXOvLh7zILRXs96c.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/jtOvTVlkF8TlaOq94oNXRc9u2yp.jpg",
-      "releaseInfo": "2004",
-      "imdbRating": "6.6",
+      "description": "🔊 PL dubbing lub lektor\n\nW głowie się nie mieści 2 to powrót do umysłu Riley, obecnie świeżo upieczonej nastolatki. Centrala sterowania przechodzi gruntowny remont, bo pojawiły się nowe Emocje! Radość, Smutek, Złość, Strach i Odraza, które dotąd z powodzeniem kiero",
+      "poster": "https://image.tmdb.org/t/p/w500/qMOsTBu0FMqSLigMEvyxt6gU3nP.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/p5ozvmdgsmbWe0H8Xk7Rc8SCwAB.jpg",
+      "releaseInfo": "2024",
+      "imdbRating": "7.5",
       "genres": [
+        "Animacja",
         "Przygodowy",
-        "Animacja",
-        "Familijny",
-        "Fantasy"
-      ]
-    },
-    {
-      "id": "tt1772341",
-      "type": "movie",
-      "name": "Ralph Demolka",
-      "posterShape": "poster",
-      "description": "✨ AI Pick: Czarny charakter z gry arcade szuka przyjaźni i odmiany losu.\n\n🔊 PL dubbing lub lektor\n\nRalph na co dzień jest czarnym charakterem w grze komputerowej. Jednak w głębi duszy to miły i ciepły facet, mający po prostu dość swojej roboty, która nie zjednuje mu przyjaciół. Pewnego dnia postanawia udowodnić, że on też nadaje się na p",
-      "poster": "https://image.tmdb.org/t/p/w500/jipRzlspN2ntMB6ziOXIS3U7ezD.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/3IFRjBDwtk0DlIsDfJ2zEzLjUBi.jpg",
-      "releaseInfo": "2012",
-      "imdbRating": "7.7",
-      "genres": [
-        "Familijny",
-        "Animacja",
         "Komedia",
-        "Przygodowy"
-      ]
-    },
-    {
-      "id": "tt0126029",
-      "type": "movie",
-      "name": "Shrek",
-      "posterShape": "poster",
-      "description": "✨ AI Pick: Klasyczna bajka o zielonym ogrze, która bawi kolejne pokolenia chłopców.\n\n🔊 PL dubbing lub lektor\n\nShrek – samotny ogr zostaje wciągnięty w konflikt z Lordem Farquaadem przez wygnane postaci z bajek. Shrek aby ratować swój spokój musi ocalić księżniczkę Fionę z rąk smoka. Towarzyszy mu napotkany przypadkiem gadający Osioł.",
-      "poster": "https://image.tmdb.org/t/p/w500/zscUsmzDJFZjUY8f8BQqMSWlmNQ.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/2Biv1mSzaaxWOqvcnDZn4GcYEAb.jpg",
-      "releaseInfo": "2001",
-      "imdbRating": "7.9",
-      "genres": [
-        "Animacja",
-        "Komedia",
-        "Fantasy",
-        "Przygodowy",
         "Familijny"
       ]
     },
@@ -179,7 +230,7 @@
       "type": "movie",
       "name": "Zwierzogród",
       "posterShape": "poster",
-      "description": "✨ AI Pick: Kryminalna zagadka w mieście zwierzaków od twórców Disneya.\n\n🔊 PL dubbing lub lektor\n\nZwierzogrodu nie można pomylić z żadnym innym miastem. Jest to jedyna w swoim rodzaju współczesna metropolia zamieszkiwana wyłącznie przez zwierzęta. W Zwierzogrodzie nie jest ważne, jakim stworzeniem jesteś – czy to największym z lwów, czy",
+      "description": "🔊 PL dubbing lub lektor\n\nZwierzogrodu nie można pomylić z żadnym innym miastem. Jest to jedyna w swoim rodzaju współczesna metropolia zamieszkiwana wyłącznie przez zwierzęta. W Zwierzogrodzie nie jest ważne, jakim stworzeniem jesteś – czy to największym z lwów, czy",
       "poster": "https://image.tmdb.org/t/p/w500/kTPaxxk7FlV0J77U2ztywjGf8Sb.jpg",
       "background": "https://image.tmdb.org/t/p/w1280/9tOkjBEiiGcaClgJFtwocStZvIT.jpg",
       "releaseInfo": "2016",
@@ -192,18 +243,19 @@
       ]
     },
     {
-      "id": "tt0266543",
+      "id": "tt1772341",
       "type": "movie",
-      "name": "Gdzie jest Nemo",
+      "name": "Ralph Demolka",
       "posterShape": "poster",
-      "description": "✨ AI Pick: Podwodna wyprawa ojca na ratunek małej rybce w Wielkiej Rafie.\n\n🔊 PL dubbing lub lektor\n\nWielką Rafę Koralową zamieszkują kolorowe rybki zwane błazenkami. Jedną z nich o imieniu Marlin spotyka tragedia. Drapieżna ryba pożera mu żonę - Coral i prawie wszystkie jajeczka ikry, z których miały młode błazenki. Ocalał jedynie jeden m",
-      "poster": "https://image.tmdb.org/t/p/w500/81ULtY262mzmTR8PagVdNApcoHp.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/eCynaAOgYYiw5yN5lBwz3IxqvaW.jpg",
-      "releaseInfo": "2003",
-      "imdbRating": "8.2",
+      "description": "🔊 PL dubbing lub lektor\n\nRalph na co dzień jest czarnym charakterem w grze komputerowej. Jednak w głębi duszy to miły i ciepły facet, mający po prostu dość swojej roboty, która nie zjednuje mu przyjaciół. Pewnego dnia postanawia udowodnić, że on też nadaje się na p",
+      "poster": "https://image.tmdb.org/t/p/w500/jipRzlspN2ntMB6ziOXIS3U7ezD.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/3IFRjBDwtk0DlIsDfJ2zEzLjUBi.jpg",
+      "releaseInfo": "2012",
+      "imdbRating": "7.7",
       "genres": [
-        "Animacja",
         "Familijny",
+        "Animacja",
+        "Komedia",
         "Przygodowy"
       ]
     },
@@ -312,23 +364,6 @@
       ]
     },
     {
-      "id": "tt1979376",
-      "type": "movie",
-      "name": "Toy Story 4",
-      "posterShape": "poster",
-      "description": "🔊 PL dubbing lub lektor\n\nChudy zawsze znał swoje miejsce na świecie. Jego życie, jak na prawdziwego szeryfa przystało, kręciło się wokół opieki nad Andym, a później Bonni. Gdy pewnego dnia w pokoju Bonni pojawia się nowa zabawka, Sztuciek, nikt nawet nie przypuszcz",
-      "poster": "https://image.tmdb.org/t/p/w500/fT9rBJqGFTgKVCPFS113pBqqMrT.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/q62bpQ67qaXY0u6b2wFEnQYIbPd.jpg",
-      "releaseInfo": "2019",
-      "imdbRating": "7.6",
-      "genres": [
-        "Familijny",
-        "Komedia",
-        "Animacja",
-        "Przygodowy"
-      ]
-    },
-    {
       "id": "tt1216475",
       "type": "movie",
       "name": "Auta 2",
@@ -343,6 +378,23 @@
         "Familijny",
         "Przygodowy",
         "Komedia"
+      ]
+    },
+    {
+      "id": "tt1979376",
+      "type": "movie",
+      "name": "Toy Story 4",
+      "posterShape": "poster",
+      "description": "🔊 PL dubbing lub lektor\n\nChudy zawsze znał swoje miejsce na świecie. Jego życie, jak na prawdziwego szeryfa przystało, kręciło się wokół opieki nad Andym, a później Bonni. Gdy pewnego dnia w pokoju Bonni pojawia się nowa zabawka, Sztuciek, nikt nawet nie przypuszcz",
+      "poster": "https://image.tmdb.org/t/p/w500/fT9rBJqGFTgKVCPFS113pBqqMrT.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/q62bpQ67qaXY0u6b2wFEnQYIbPd.jpg",
+      "releaseInfo": "2019",
+      "imdbRating": "7.6",
+      "genres": [
+        "Familijny",
+        "Komedia",
+        "Animacja",
+        "Przygodowy"
       ]
     },
     {
@@ -397,58 +449,6 @@
       ]
     },
     {
-      "id": "tt26443597",
-      "type": "movie",
-      "name": "Zwierzogród 2",
-      "posterShape": "poster",
-      "description": "🔊 PL dubbing lub lektor\n\nDetektywi Judy Hops i Nick Bajer depczą po piętach pewnemu nieuchwytnemu gadowi, który zjawia się w mieście ssaków i wywraca je do góry nogami. Aby rozgryźć tę sprawę, policjanci muszą buszować incognito po nieznanych im dzielnicach, któryc",
-      "poster": "https://image.tmdb.org/t/p/w500/udItqAGszUs9zFLfMmkshexTNiP.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/lgotja3xMoJZbynwHfcQcJAEMWH.jpg",
-      "releaseInfo": "2025",
-      "imdbRating": "7.3",
-      "genres": [
-        "Przygodowy",
-        "Animacja",
-        "Komedia",
-        "Tajemnica",
-        "Familijny"
-      ]
-    },
-    {
-      "id": "tt22022452",
-      "type": "movie",
-      "name": "W głowie się nie mieści 2",
-      "posterShape": "poster",
-      "description": "🔊 PL dubbing lub lektor\n\nW głowie się nie mieści 2 to powrót do umysłu Riley, obecnie świeżo upieczonej nastolatki. Centrala sterowania przechodzi gruntowny remont, bo pojawiły się nowe Emocje! Radość, Smutek, Złość, Strach i Odraza, które dotąd z powodzeniem kiero",
-      "poster": "https://image.tmdb.org/t/p/w500/qMOsTBu0FMqSLigMEvyxt6gU3nP.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/p5ozvmdgsmbWe0H8Xk7Rc8SCwAB.jpg",
-      "releaseInfo": "2024",
-      "imdbRating": "7.5",
-      "genres": [
-        "Animacja",
-        "Przygodowy",
-        "Komedia",
-        "Familijny"
-      ]
-    },
-    {
-      "id": "tt2380307",
-      "type": "movie",
-      "name": "Coco",
-      "posterShape": "poster",
-      "description": "🎙️ PL dubbing prawdopodobny · 📺 Disney Plus, Apple TV Store, Player\n\nFilm opowiada o historii małego chłopca - Miguela, który próbuje rozwiązać pewną tajemnicę rodzinną. Za sprawą nieoczekiwanych wydarzeń dochodzi do spotkania chłopca i rodziny, żywej jak i martwej.",
-      "poster": "https://image.tmdb.org/t/p/w500/yMapvyFKryN8lgR1o0wD4tsCUw3.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/g7CHF8gTLGooTbP4GznIGwaqAGL.jpg",
-      "releaseInfo": "2017",
-      "imdbRating": "8.4",
-      "genres": [
-        "Familijny",
-        "Animacja",
-        "Muzyczny",
-        "Przygodowy"
-      ]
-    },
-    {
       "id": "tt0363771",
       "type": "movie",
       "name": "Opowieści z Narnii: Lew, Czarownica i stara szafa",
@@ -497,22 +497,6 @@
       ]
     },
     {
-      "id": "tt2386490",
-      "type": "movie",
-      "name": "Jak wytresować smoka 3",
-      "posterShape": "poster",
-      "description": "🔊 PL dubbing lub lektor\n\nCo rozpoczęło się nietypową przyjaźnią między nastoletnim wikingiem a straszliwą Nocną Furią, stało się epicką trylogią, która odmieniła ich życie. W następnym rozdziale, Czkawka i Szczerbatek w końcu odkryją swoje prawdziwe przeznaczenia:",
-      "poster": "https://image.tmdb.org/t/p/w500/i2bSSOVmhJjBJt0ymResCmKoHT9.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/h3KN24PrOheHVYs9ypuOIdFBEpX.jpg",
-      "releaseInfo": "2019",
-      "imdbRating": "7.4",
-      "genres": [
-        "Animacja",
-        "Familijny",
-        "Przygodowy"
-      ]
-    },
-    {
       "id": "tt0069104",
       "type": "movie",
       "name": "Podróż za jeden uśmiech",
@@ -525,23 +509,6 @@
       "genres": [
         "Familijny",
         "Przygodowy"
-      ]
-    },
-    {
-      "id": "tt4772188",
-      "type": "movie",
-      "name": "Flow",
-      "posterShape": "poster",
-      "description": "🔊 PL dubbing lub lektor\n\nNadchodzi wielka powódź. Dom kota zostaje zniszczony, więc wspólnie z kapibarą, lemurem, ptakiem i psem muszą teraz nawigować łodzią w poszukiwaniu suchego lądu, a także polegać na zaufaniu, odwadze i sprycie, aby przetrwać niebezpieczeństw",
-      "poster": "https://image.tmdb.org/t/p/w500/jAiMt4gKZIb9VaX7kx9cYUBanMq.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/pZfpUMEJzw9BZHtXuZzzOrRxtMa.jpg",
-      "releaseInfo": "2024",
-      "imdbRating": "7.8",
-      "genres": [
-        "Przygodowy",
-        "Animacja",
-        "Familijny",
-        "Fantasy"
       ]
     },
     {
@@ -562,6 +529,24 @@
       ]
     },
     {
+      "id": "tt0120917",
+      "type": "movie",
+      "name": "Nowe szaty króla",
+      "posterShape": "poster",
+      "description": "🔊 PL dubbing lub lektor\n\nArogancki i wyniosły król Cuzco zostaje zamieniony w lamę przez swą przebiegłą doradczynię Yzmę i jej giermka Kronka, którzy chcą pozbawić go tronu i sami przejąć rządy nad królestwem. Teraz król, który wcześniej miał wszystko jest uzależni",
+      "poster": "https://image.tmdb.org/t/p/w500/tXbXosTijXbK4k1BRPczFVMIOQN.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/mZj8EUr6F1x2PWZjKPxaeYd5WRw.jpg",
+      "releaseInfo": "2000",
+      "imdbRating": "7.4",
+      "genres": [
+        "Przygodowy",
+        "Animacja",
+        "Komedia",
+        "Familijny",
+        "Fantasy"
+      ]
+    },
+    {
       "id": "tt12869464",
       "type": "movie",
       "name": "Skarbek i tajemnica magicznego sreberka",
@@ -575,6 +560,22 @@
         "Familijny",
         "Przygodowy",
         "Fantasy"
+      ]
+    },
+    {
+      "id": "tt2386490",
+      "type": "movie",
+      "name": "Jak wytresować smoka 3",
+      "posterShape": "poster",
+      "description": "🔊 PL dubbing lub lektor\n\nCo rozpoczęło się nietypową przyjaźnią między nastoletnim wikingiem a straszliwą Nocną Furią, stało się epicką trylogią, która odmieniła ich życie. W następnym rozdziale, Czkawka i Szczerbatek w końcu odkryją swoje prawdziwe przeznaczenia:",
+      "poster": "https://image.tmdb.org/t/p/w500/i2bSSOVmhJjBJt0ymResCmKoHT9.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/h3KN24PrOheHVYs9ypuOIdFBEpX.jpg",
+      "releaseInfo": "2019",
+      "imdbRating": "7.4",
+      "genres": [
+        "Animacja",
+        "Familijny",
+        "Przygodowy"
       ]
     },
     {
@@ -592,24 +593,6 @@
         "Animacja",
         "Komedia",
         "Familijny"
-      ]
-    },
-    {
-      "id": "tt0120917",
-      "type": "movie",
-      "name": "Nowe szaty króla",
-      "posterShape": "poster",
-      "description": "🔊 PL dubbing lub lektor\n\nArogancki i wyniosły król Cuzco zostaje zamieniony w lamę przez swą przebiegłą doradczynię Yzmę i jej giermka Kronka, którzy chcą pozbawić go tronu i sami przejąć rządy nad królestwem. Teraz król, który wcześniej miał wszystko jest uzależni",
-      "poster": "https://image.tmdb.org/t/p/w500/tXbXosTijXbK4k1BRPczFVMIOQN.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/mZj8EUr6F1x2PWZjKPxaeYd5WRw.jpg",
-      "releaseInfo": "2000",
-      "imdbRating": "7.4",
-      "genres": [
-        "Przygodowy",
-        "Animacja",
-        "Komedia",
-        "Familijny",
-        "Fantasy"
       ]
     },
     {
@@ -681,6 +664,23 @@
       ]
     },
     {
+      "id": "tt3606756",
+      "type": "movie",
+      "name": "Iniemamocni 2",
+      "posterShape": "poster",
+      "description": "🔊 PL dubbing lub lektor\n\nW rodzinie Iniemamocnych przyszła kolej na zmiany! Podczas gdy Helen rozwija swoją karierę zawodową, jej mąż Bob zostaje w domu z dziećmi realizując się w zaciszu domowych pieleszy. Ta nowa sytuacja jest trudna dla wszystkich, a pączkujące",
+      "poster": "https://image.tmdb.org/t/p/w500/xmLadOFQEibY0XFQ28NGf7AP76a.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/mabuNsGJgRuCTuGqjFkWe1xdu19.jpg",
+      "releaseInfo": "2018",
+      "imdbRating": "7.5",
+      "genres": [
+        "Akcja",
+        "Przygodowy",
+        "Animacja",
+        "Familijny"
+      ]
+    },
+    {
       "id": "tt26743210",
       "type": "movie",
       "name": "Jak wytresować smoka",
@@ -730,24 +730,6 @@
       ]
     },
     {
-      "id": "tt14855468",
-      "type": "movie",
-      "name": "Tamte święta",
-      "posterShape": "poster",
-      "description": "🔊 PL dubbing lub lektor\n\nMieszkańcy Wellington-on-Sea przeżywają pamiętne święta, gdy śnieżyca stulecia zakłóca wszystkim plany — także Świętemu Mikołajowi.",
-      "poster": "https://image.tmdb.org/t/p/w500/eUYhAzvIstKIQfGWdsr3wS4kAPM.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/1rpyQcniNIJgsE0wKLOqPk2n7b7.jpg",
-      "releaseInfo": "2024",
-      "imdbRating": "6.8",
-      "genres": [
-        "Animacja",
-        "Komedia",
-        "Familijny",
-        "Fantasy",
-        "Przygodowy"
-      ]
-    },
-    {
       "id": "tt35840784",
       "type": "movie",
       "name": "O psie, który jeździł koleją 2",
@@ -775,6 +757,24 @@
       "genres": [
         "Przygodowy",
         "Familijny"
+      ]
+    },
+    {
+      "id": "tt14855468",
+      "type": "movie",
+      "name": "Tamte święta",
+      "posterShape": "poster",
+      "description": "🔊 PL dubbing lub lektor\n\nMieszkańcy Wellington-on-Sea przeżywają pamiętne święta, gdy śnieżyca stulecia zakłóca wszystkim plany — także Świętemu Mikołajowi.",
+      "poster": "https://image.tmdb.org/t/p/w500/eUYhAzvIstKIQfGWdsr3wS4kAPM.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/1rpyQcniNIJgsE0wKLOqPk2n7b7.jpg",
+      "releaseInfo": "2024",
+      "imdbRating": "6.8",
+      "genres": [
+        "Animacja",
+        "Komedia",
+        "Familijny",
+        "Fantasy",
+        "Przygodowy"
       ]
     },
     {
@@ -896,24 +896,6 @@
       ]
     },
     {
-      "id": "tt0892791",
-      "type": "movie",
-      "name": "Shrek Forever",
-      "posterShape": "poster",
-      "description": "🔊 PL dubbing lub lektor\n\nCzym zajmują się ogry, kiedy już rozprawią się ze straszliwym smokiem, poślubią piękną królewnę i ocalą królestwo teścia? Shrek został pantoflarzem. Małorolni nie uciekają już przed nim z krzykiem. Dziś proszą, żeby podpisał im się na widła",
-      "poster": "https://image.tmdb.org/t/p/w500/mAn7hsIH0HgVVQOylvldl1HzySE.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/uzzTystB8lL0mRDII5Sfs5HxgkI.jpg",
-      "releaseInfo": "2010",
-      "imdbRating": "6.4",
-      "genres": [
-        "Komedia",
-        "Przygodowy",
-        "Fantasy",
-        "Animacja",
-        "Familijny"
-      ]
-    },
-    {
       "id": "tt0367594",
       "type": "movie",
       "name": "Charlie i fabryka czekolady",
@@ -931,19 +913,20 @@
       ]
     },
     {
-      "id": "tt0432283",
+      "id": "tt0892791",
       "type": "movie",
-      "name": "Fantastyczny Pan Lis",
+      "name": "Shrek Forever",
       "posterShape": "poster",
-      "description": "🔊 PL dubbing lub lektor\n\nFarmerzy z małego miasteczka postanawiają pozbyć się wykradającego im zbiory przebiegłego lisa i wypowiadają wojnę rudemu drapieżnikowi.",
-      "poster": "https://image.tmdb.org/t/p/w500/oITj1HUSBheqhHdSVYVCwPQ23tl.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/xRxSLhhjPG2D8l0BXi0KdN4IvPt.jpg",
-      "releaseInfo": "2009",
-      "imdbRating": "7.9",
+      "description": "🔊 PL dubbing lub lektor\n\nCzym zajmują się ogry, kiedy już rozprawią się ze straszliwym smokiem, poślubią piękną królewnę i ocalą królestwo teścia? Shrek został pantoflarzem. Małorolni nie uciekają już przed nim z krzykiem. Dziś proszą, żeby podpisał im się na widła",
+      "poster": "https://image.tmdb.org/t/p/w500/mAn7hsIH0HgVVQOylvldl1HzySE.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/uzzTystB8lL0mRDII5Sfs5HxgkI.jpg",
+      "releaseInfo": "2010",
+      "imdbRating": "6.4",
       "genres": [
-        "Przygodowy",
-        "Animacja",
         "Komedia",
+        "Przygodowy",
+        "Fantasy",
+        "Animacja",
         "Familijny"
       ]
     },
@@ -1000,6 +983,23 @@
       ]
     },
     {
+      "id": "tt0432283",
+      "type": "movie",
+      "name": "Fantastyczny Pan Lis",
+      "posterShape": "poster",
+      "description": "🔊 PL dubbing lub lektor\n\nFarmerzy z małego miasteczka postanawiają pozbyć się wykradającego im zbiory przebiegłego lisa i wypowiadają wojnę rudemu drapieżnikowi.",
+      "poster": "https://image.tmdb.org/t/p/w500/oITj1HUSBheqhHdSVYVCwPQ23tl.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/xRxSLhhjPG2D8l0BXi0KdN4IvPt.jpg",
+      "releaseInfo": "2009",
+      "imdbRating": "7.9",
+      "genres": [
+        "Przygodowy",
+        "Animacja",
+        "Komedia",
+        "Familijny"
+      ]
+    },
+    {
       "id": "tt4587656",
       "type": "movie",
       "name": "Pierwsza gwiazdka",
@@ -1015,6 +1015,41 @@
         "Przygodowy",
         "Familijny",
         "Fantasy"
+      ]
+    },
+    {
+      "id": "tt1436562",
+      "type": "movie",
+      "name": "Rio",
+      "posterShape": "poster",
+      "description": "🎙️ PL dubbing prawdopodobny · 📺 Amazon Prime Video, Disney Plus, Apple TV Store\n\nPoczuj rytm...usłysz brzmienie... i uwolnij swojego ducha! Twórcy \"Epoki lodowcowej\" przedstawiają odlotową, animowaną komedię dla całej rodziny.  Blu to egzotyczny ptak, który wierzy, że jest ostatnim przedstawicielem swojego gatunku. Jedn",
+      "poster": "https://image.tmdb.org/t/p/w500/4nJxhUknKV8Gqdhov8pU1YWDYfb.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/yoyLhm534GHsWvx5cNBDhfZdTG7.jpg",
+      "releaseInfo": "2011",
+      "imdbRating": "6.9",
+      "genres": [
+        "Animacja",
+        "Przygodowy",
+        "Komedia",
+        "Familijny"
+      ]
+    },
+    {
+      "id": "tt21692408",
+      "type": "movie",
+      "name": "Kung Fu Panda 4",
+      "posterShape": "poster",
+      "description": "🔊 PL dubbing lub lektor\n\nPo ostatnich niebezpiecznych przygodach, w których pokonał światowej klasy złoczyńców dzięki swojej niezrównanej odwadze i szalonym umiejętnościom sztuk walki, Po, Smoczy Wojownik zostaje wezwany przez przeznaczenie, aby... dać sobie już sp",
+      "poster": "https://image.tmdb.org/t/p/w500/kDp1vUBnMpe8ak4rjgl3cLELqjU.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/3ffPx9jqg0yj9y1KWeagT7D20CB.jpg",
+      "releaseInfo": "2024",
+      "imdbRating": "6.3",
+      "genres": [
+        "Animacja",
+        "Komedia",
+        "Przygodowy",
+        "Akcja",
+        "Familijny"
       ]
     }
   ]

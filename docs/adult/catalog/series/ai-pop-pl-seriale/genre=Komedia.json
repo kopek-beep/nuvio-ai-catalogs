@@ -1,26 +1,11 @@
 {
   "metas": [
     {
-      "id": "tt1190689",
-      "type": "series",
-      "name": "Siostra Jackie",
-      "posterShape": "poster",
-      "description": "✨ AI Pick: Mroczny, pełny wad portret uzależnionej pielgrzymki balansującej na krawędzi.\n\n[Zakończony · 7 sez.]\n\nJackie jest uzależnioną od narkotyków pielęgniarką, która balansuje pomiędzy wymagającym życiem zawodowym a problemami osobistymi.",
-      "poster": "https://image.tmdb.org/t/p/w500/efKrmVB9Jwmh6HxFjED6FyeOUpW.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/lyybuNTSkI4vJZdccpinuj7vxCU.jpg",
-      "releaseInfo": "2009",
-      "imdbRating": "7.9",
-      "genres": [
-        "Dramat",
-        "Komedia"
-      ]
-    },
-    {
       "id": "tt14452776",
       "type": "series",
       "name": "The Bear",
       "posterShape": "poster",
-      "description": "[Zakończony · 5 sez.]\n\nCarmy, młody szef kuchni, powraca do Chicago, aby poprowadzić rodzinny biznes – bar z kanapkami. Próbując odmienić losy baru i siebie samego, pracuje z nieokrzesaną ekipą, która w końcu okazuje się być jego rodziną z wyboru.",
+      "description": "✨ AI Pick: Intensywny, pełen presji środowiskowej dramat o walce z codziennym chaosem w gastronomii.\n\n[Zakończony · 5 sez.]\n\nCarmy, młody szef kuchni, powraca do Chicago, aby poprowadzić rodzinny biznes – bar z kanapkami. Próbując odmienić losy baru i siebie samego, pracuje z nieokrzesaną ekipą, która w końcu okazuje się być jego rodziną z wyboru.",
       "poster": "https://image.tmdb.org/t/p/w500/eKfVzzEazSIjJMrw9ADa2x8ksLz.jpg",
       "background": "https://image.tmdb.org/t/p/w1280/aJtG4txtmiRHwAAqENQHZvBs6kY.jpg",
       "releaseInfo": "2022",
@@ -103,6 +88,20 @@
       ]
     },
     {
+      "id": "tt0460649",
+      "type": "series",
+      "name": "Jak poznałem waszą matkę",
+      "posterShape": "poster",
+      "description": "[Zakończony · 9 sez.]\n\n\"How I Met Your Mother\" to telewizyjny serial komediowy, opowiadający o (nie)szczęśliwych próbach \"zdobycia\" odpowiedniej narzeczonej przez Teda, głównego bohatera. Poznajemy go w momencie, kiedy jego najlepszy przyjaciel Marshall, student",
+      "poster": "https://image.tmdb.org/t/p/w500/b34jPzmB0wZy7EjUZoleXOl2RRI.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/3f8aW6vcYRP6mTZdgXm83BiuB9t.jpg",
+      "releaseInfo": "2005",
+      "imdbRating": "8.3",
+      "genres": [
+        "Komedia"
+      ]
+    },
+    {
       "id": "tt0098904",
       "type": "series",
       "name": "Kroniki Seinfelda",
@@ -126,20 +125,6 @@
       "background": "https://image.tmdb.org/t/p/w1280/coHpOy9OJyFiHWeH36cSHMpLUHC.jpg",
       "releaseInfo": "2003",
       "imdbRating": "7.1",
-      "genres": [
-        "Komedia"
-      ]
-    },
-    {
-      "id": "tt0460649",
-      "type": "series",
-      "name": "Jak poznałem waszą matkę",
-      "posterShape": "poster",
-      "description": "[Zakończony · 9 sez.]\n\n\"How I Met Your Mother\" to telewizyjny serial komediowy, opowiadający o (nie)szczęśliwych próbach \"zdobycia\" odpowiedniej narzeczonej przez Teda, głównego bohatera. Poznajemy go w momencie, kiedy jego najlepszy przyjaciel Marshall, student",
-      "poster": "https://image.tmdb.org/t/p/w500/b34jPzmB0wZy7EjUZoleXOl2RRI.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/3f8aW6vcYRP6mTZdgXm83BiuB9t.jpg",
-      "releaseInfo": "2005",
-      "imdbRating": "8.3",
       "genres": [
         "Komedia"
       ]
@@ -173,37 +158,18 @@
       ]
     },
     {
-      "id": "tt0115082",
+      "id": "tt1190689",
       "type": "series",
-      "name": "Trzecia planeta od słońca",
+      "name": "Siostra Jackie",
       "posterShape": "poster",
-      "description": "[Zakończony · 6 sez.]\n\nPrzezabawne perypetie pozaziemskiej załogi kosmicznej, która przybrawszy ludzką postać ma za zadanie na tyle w topić się w otoczenie, by jak najlepiej móc się do niego dostosować głównie pod kątem stosunków społeczno-kulturowych. Niestety i",
-      "poster": "https://image.tmdb.org/t/p/w500/7lEGpKkLnjT3ADanCNHnpSEOaU4.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/adsc78pBssCRr3iTgzxgdCPI1v2.jpg",
-      "releaseInfo": "1996",
-      "imdbRating": "7.8",
+      "description": "[Zakończony · 7 sez.]\n\nJackie jest uzależnioną od narkotyków pielęgniarką, która balansuje pomiędzy wymagającym życiem zawodowym a problemami osobistymi.",
+      "poster": "https://image.tmdb.org/t/p/w500/efKrmVB9Jwmh6HxFjED6FyeOUpW.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/lyybuNTSkI4vJZdccpinuj7vxCU.jpg",
+      "releaseInfo": "2009",
+      "imdbRating": "7.9",
       "genres": [
-        "Familijny",
-        "Sci-Fi & Fantasy",
-        "Komedia",
-        "Dramat"
-      ]
-    },
-    {
-      "id": "tt2861424",
-      "type": "series",
-      "name": "Rick i Morty",
-      "posterShape": "poster",
-      "description": "[W trakcie · 9 sez.]\n\nGłównymi bohaterami są dziadek i wnuczek. Dziadek, Rick, to szalony wynalazca, który podróżuje przez odległe światy z taką swobodą, z jaką inni dziadkowie spacerują po parku. Wnuczek, Morty, to zwykły dzieciak, zakochany w koleżance z klasy",
-      "poster": "https://image.tmdb.org/t/p/w500/uoWZzv4ZAE3va25VmscOjymXr2o.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/iFOkrSrJRwE27PwbyQeYLlMJXzw.jpg",
-      "releaseInfo": "2013",
-      "imdbRating": "9.0",
-      "genres": [
-        "Animacja",
-        "Komedia",
-        "Sci-Fi & Fantasy",
-        "Akcja i Przygoda"
+        "Dramat",
+        "Komedia"
       ]
     },
     {
@@ -253,38 +219,6 @@
       ]
     },
     {
-      "id": "tt0149460",
-      "type": "series",
-      "name": "Futurama",
-      "posterShape": "poster",
-      "description": "[Zakończony · 11 sez.]\n\nPhilip J. Fry przez przypadek hibernuje się i budzi w odległej przyszłości, gdzie poznaje krewnego, profesora Hubert J. Farnswortha, który postanawia zatrudnić chłopaka jako kuriera.",
-      "poster": "https://image.tmdb.org/t/p/w500/eM8bbTn8C8vUwwS6upzzm7gX31u.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/4xKG4S1IyLIglHbCYGJDsptgQNh.jpg",
-      "releaseInfo": "1999",
-      "imdbRating": "8.5",
-      "genres": [
-        "Animacja",
-        "Komedia",
-        "Sci-Fi & Fantasy"
-      ]
-    },
-    {
-      "id": "tt11691774",
-      "type": "series",
-      "name": "Zbrodnie po sąsiedzku",
-      "posterShape": "poster",
-      "description": "[W trakcie · 6 sez.]\n\nSerial śledzi losy trójki nieznajomych, których łączy obsesja na punkcie true cime i którzy nagle wplątują się w prawdziwą zbrodnię, gdy badają tajemniczą śmierć sąsiada z ich nowojorskiego apartamentowca.",
-      "poster": "https://image.tmdb.org/t/p/w500/wNHmsspHALZ7D9FVdGQU4sxaq85.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/WCnEPf4ZNPjszndmrFlDxZ5Uvd.jpg",
-      "releaseInfo": "2021",
-      "imdbRating": "8.0",
-      "genres": [
-        "Komedia",
-        "Tajemnica",
-        "Kryminał"
-      ]
-    },
-    {
       "id": "tt0410975",
       "type": "series",
       "name": "Gotowe na wszystko",
@@ -316,6 +250,22 @@
       ]
     },
     {
+      "id": "tt11691774",
+      "type": "series",
+      "name": "Zbrodnie po sąsiedzku",
+      "posterShape": "poster",
+      "description": "[W trakcie · 6 sez.]\n\nSerial śledzi losy trójki nieznajomych, których łączy obsesja na punkcie true cime i którzy nagle wplątują się w prawdziwą zbrodnię, gdy badają tajemniczą śmierć sąsiada z ich nowojorskiego apartamentowca.",
+      "poster": "https://image.tmdb.org/t/p/w500/wNHmsspHALZ7D9FVdGQU4sxaq85.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/WCnEPf4ZNPjszndmrFlDxZ5Uvd.jpg",
+      "releaseInfo": "2021",
+      "imdbRating": "8.0",
+      "genres": [
+        "Komedia",
+        "Tajemnica",
+        "Kryminał"
+      ]
+    },
+    {
       "id": "tt2467372",
       "type": "series",
       "name": "Brooklyn 9-9",
@@ -325,6 +275,21 @@
       "background": "https://image.tmdb.org/t/p/w1280/9AeiA1XtP5sel2tAf9LaGeUjhDb.jpg",
       "releaseInfo": "2013",
       "imdbRating": "8.4",
+      "genres": [
+        "Komedia",
+        "Kryminał"
+      ]
+    },
+    {
+      "id": "tt15203646",
+      "type": "series",
+      "name": "Małpi biznes",
+      "posterShape": "poster",
+      "description": "[W trakcie · 2 sez.]\n\nByły detektyw, a obecnie kontroler w branży gastronomicznej na południowej Florydzie zostaje wciągnięty w świat pełen chciwości i korupcji, gdy turysta znajduje odcięte ramię podczas wędkowania. Pojawia się też małpa.",
+      "poster": "https://image.tmdb.org/t/p/w500/gU96A8DOp7uheyDSfJGAKwlQgXk.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/p9pvP3f2e5IeR6HOwqwumEU38lh.jpg",
+      "releaseInfo": "2024",
+      "imdbRating": "7.4",
       "genres": [
         "Komedia",
         "Kryminał"
@@ -347,6 +312,20 @@
       ]
     },
     {
+      "id": "tt0285403",
+      "type": "series",
+      "name": "Hoży doktorzy",
+      "posterShape": "poster",
+      "description": "[Anulowany · 9 sez.]\n\nW nierealnym świecie Szpitala Świętego Serca marzyciel dr John Dorian uczy się medycyny i zawiera nowe przyjaźnie.",
+      "poster": "https://image.tmdb.org/t/p/w500/mrioCYVwa6Ztfj7gbDG5wyQWkRE.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/rRKTV46DKVP8AfdCQDyQMAtJeCl.jpg",
+      "releaseInfo": "2001",
+      "imdbRating": "8.4",
+      "genres": [
+        "Komedia"
+      ]
+    },
+    {
       "id": "tt4834232",
       "type": "series",
       "name": "Critical Role",
@@ -364,16 +343,17 @@
       ]
     },
     {
-      "id": "tt0285403",
+      "id": "tt0305095",
       "type": "series",
-      "name": "Hoży doktorzy",
+      "name": "Die Rosenheim-Cops",
       "posterShape": "poster",
-      "description": "[Anulowany · 9 sez.]\n\nW nierealnym świecie Szpitala Świętego Serca marzyciel dr John Dorian uczy się medycyny i zawiera nowe przyjaźnie.",
-      "poster": "https://image.tmdb.org/t/p/w500/mrioCYVwa6Ztfj7gbDG5wyQWkRE.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/rRKTV46DKVP8AfdCQDyQMAtJeCl.jpg",
-      "releaseInfo": "2001",
-      "imdbRating": "8.4",
+      "description": "[W trakcie · 26 sez.]\n\nA team of inspectors investigates murders in and around the small Upper Bavarian town of Rosenheim, and they still have plenty of time to see idyllic landscapes and luxurious pre-alpine villas and enjoy sumptuous Bavarian fare with beer.",
+      "poster": "https://image.tmdb.org/t/p/w500/kAhi0xY6gIEMvHtmChC44pBwOWG.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/4oAB2qs7lwfhw1BaUmp7xkryM7E.jpg",
+      "releaseInfo": "2002",
+      "imdbRating": "6.2",
       "genres": [
+        "Kryminał",
         "Komedia"
       ]
     },
@@ -393,21 +373,6 @@
       ]
     },
     {
-      "id": "tt0305095",
-      "type": "series",
-      "name": "Die Rosenheim-Cops",
-      "posterShape": "poster",
-      "description": "[W trakcie · 26 sez.]\n\nA team of inspectors investigates murders in and around the small Upper Bavarian town of Rosenheim, and they still have plenty of time to see idyllic landscapes and luxurious pre-alpine villas and enjoy sumptuous Bavarian fare with beer.",
-      "poster": "https://image.tmdb.org/t/p/w500/kAhi0xY6gIEMvHtmChC44pBwOWG.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/4oAB2qs7lwfhw1BaUmp7xkryM7E.jpg",
-      "releaseInfo": "2002",
-      "imdbRating": "6.2",
-      "genres": [
-        "Kryminał",
-        "Komedia"
-      ]
-    },
-    {
       "id": "tt0118375",
       "type": "series",
       "name": "Bobby kontra wapniaki",
@@ -423,23 +388,6 @@
       ]
     },
     {
-      "id": "tt1888075",
-      "type": "series",
-      "name": "Śmierć pod palmami",
-      "posterShape": "poster",
-      "description": "[W trakcie · 15 sez.]\n\nDetektyw Richard Poole zostaje przeniesiony z Londynu na Saint-Marie na Karaibach, gdzie klimat mu raczej nie odpowiada.",
-      "poster": "https://image.tmdb.org/t/p/w500/ftLTZzhAz0QryY9J5wZTCRot5Q3.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/nCwAmyCcA6w1ZFjKrmwCRPiy4gt.jpg",
-      "releaseInfo": "2011",
-      "imdbRating": "7.8",
-      "genres": [
-        "Komedia",
-        "Kryminał",
-        "Dramat",
-        "Tajemnica"
-      ]
-    },
-    {
       "id": "tt10986410",
       "type": "series",
       "name": "Ted Lasso",
@@ -449,21 +397,6 @@
       "background": "https://image.tmdb.org/t/p/w1280/nE94ejEbzNCU48bW1oju0dqBONz.jpg",
       "releaseInfo": "2020",
       "imdbRating": "8.7",
-      "genres": [
-        "Dramat",
-        "Komedia"
-      ]
-    },
-    {
-      "id": "tt0247102",
-      "type": "series",
-      "name": "Przyjaciółki",
-      "posterShape": "poster",
-      "description": "[Zakończony · 8 sez.]\n\nA friend group of black women face life's tests and triumphs together. From dating to divorce, and friends to family to relationships, Joan, Maya, Lynn and Toni support each other despite their differing backgrounds.",
-      "poster": "https://image.tmdb.org/t/p/w500/buFnsyWEg4pPR7dco5Vbsm6HCIY.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/lJEItmoc7bdqvA0yS5quuBIwW0N.jpg",
-      "releaseInfo": "2000",
-      "imdbRating": "7.5",
       "genres": [
         "Dramat",
         "Komedia"
@@ -502,35 +435,19 @@
       ]
     },
     {
-      "id": "tt1710308",
+      "id": "tt0206512",
       "type": "series",
-      "name": "Zwyczajny serial",
+      "name": "SpongeBob Kanciastoporty",
       "posterShape": "poster",
-      "description": "[Zakończony · 8 sez.]\n\nMordechaj i Rigbi to dwaj najlepsi kumple, którzy przenoszą problemy i nudy swojej szarej pracy do super miejsc.",
-      "poster": "https://image.tmdb.org/t/p/w500/8ASxUq1SqHAvZIblccBHTFr2nop.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/bhF63Jd90gRYyTHd4y5GCGA2vX6.jpg",
-      "releaseInfo": "2010",
-      "imdbRating": "8.6",
+      "description": "[W trakcie · 18 sez.]\n\nSpongeBob Kanciastoporty, czyli zabawna gąbka, która nosi kanciaste portki i mieszka w domku z ananasa na dnie Oceanu, w miejscowości Bikini Dolne. Jego największą życiową ambicją jest bycie najlepszym w Oceanie kucharzem, specjalistą w sma",
+      "poster": "https://image.tmdb.org/t/p/w500/nqclsLs0QXNJHbrAghwgBDOMhSu.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/f3f5OzzYd8m3zN47DAjKs0sbx00.jpg",
+      "releaseInfo": "1999",
+      "imdbRating": "8.2",
       "genres": [
         "Animacja",
         "Komedia",
-        "Akcja i Przygoda",
-        "Sci-Fi & Fantasy"
-      ]
-    },
-    {
-      "id": "tt15203646",
-      "type": "series",
-      "name": "Małpi biznes",
-      "posterShape": "poster",
-      "description": "[W trakcie · 2 sez.]\n\nByły detektyw, a obecnie kontroler w branży gastronomicznej na południowej Florydzie zostaje wciągnięty w świat pełen chciwości i korupcji, gdy turysta znajduje odcięte ramię podczas wędkowania. Pojawia się też małpa.",
-      "poster": "https://image.tmdb.org/t/p/w500/gU96A8DOp7uheyDSfJGAKwlQgXk.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/p9pvP3f2e5IeR6HOwqwumEU38lh.jpg",
-      "releaseInfo": "2024",
-      "imdbRating": "7.4",
-      "genres": [
-        "Komedia",
-        "Kryminał"
+        "Familijny"
       ]
     },
     {
@@ -548,36 +465,36 @@
       ]
     },
     {
-      "id": "tt0312172",
+      "id": "tt1710308",
       "type": "series",
-      "name": "Detektyw Monk",
+      "name": "Zwyczajny serial",
       "posterShape": "poster",
-      "description": "[Zakończony · 8 sez.]\n\nAdrian Monk jest bardzo dobrym detektywem. Cierpi on jednak na pewne zaburzenie psychiczne, które pojawiło się po tragicznym i nierozwikłanym morderstwie żony. Przez to też skończył swoją karierę jako policjant w wydziale zabójstw. Monk nab",
-      "poster": "https://image.tmdb.org/t/p/w500/3axGMbUecXXOPSeG47v2i9wK5y5.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/dMY7XUfEAK0Rl8hsgc8ufEOaiZ2.jpg",
-      "releaseInfo": "2002",
-      "imdbRating": "8.1",
-      "genres": [
-        "Dramat",
-        "Komedia",
-        "Kryminał",
-        "Tajemnica"
-      ]
-    },
-    {
-      "id": "tt0206512",
-      "type": "series",
-      "name": "SpongeBob Kanciastoporty",
-      "posterShape": "poster",
-      "description": "[W trakcie · 18 sez.]\n\nSpongeBob Kanciastoporty, czyli zabawna gąbka, która nosi kanciaste portki i mieszka w domku z ananasa na dnie Oceanu, w miejscowości Bikini Dolne. Jego największą życiową ambicją jest bycie najlepszym w Oceanie kucharzem, specjalistą w sma",
-      "poster": "https://image.tmdb.org/t/p/w500/nqclsLs0QXNJHbrAghwgBDOMhSu.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/f3f5OzzYd8m3zN47DAjKs0sbx00.jpg",
-      "releaseInfo": "1999",
-      "imdbRating": "8.2",
+      "description": "[Zakończony · 8 sez.]\n\nMordechaj i Rigbi to dwaj najlepsi kumple, którzy przenoszą problemy i nudy swojej szarej pracy do super miejsc.",
+      "poster": "https://image.tmdb.org/t/p/w500/8ASxUq1SqHAvZIblccBHTFr2nop.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/bhF63Jd90gRYyTHd4y5GCGA2vX6.jpg",
+      "releaseInfo": "2010",
+      "imdbRating": "8.6",
       "genres": [
         "Animacja",
         "Komedia",
-        "Familijny"
+        "Akcja i Przygoda",
+        "Sci-Fi & Fantasy"
+      ]
+    },
+    {
+      "id": "tt0149460",
+      "type": "series",
+      "name": "Futurama",
+      "posterShape": "poster",
+      "description": "[Zakończony · 11 sez.]\n\nPhilip J. Fry przez przypadek hibernuje się i budzi w odległej przyszłości, gdzie poznaje krewnego, profesora Hubert J. Farnswortha, który postanawia zatrudnić chłopaka jako kuriera.",
+      "poster": "https://image.tmdb.org/t/p/w500/eM8bbTn8C8vUwwS6upzzm7gX31u.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/4xKG4S1IyLIglHbCYGJDsptgQNh.jpg",
+      "releaseInfo": "1999",
+      "imdbRating": "8.5",
+      "genres": [
+        "Animacja",
+        "Komedia",
+        "Sci-Fi & Fantasy"
       ]
     }
   ]

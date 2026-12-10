@@ -5,7 +5,7 @@
       "type": "movie",
       "name": "LEGO® Przygoda",
       "posterShape": "poster",
-      "description": "✨ AI Pick: Pełna akcji i humoru animacja LEGO z niesamowitym klockowym światem.\n\n🔊 PL dubbing lub lektor\n\nPierwszy pełnometrażowy film kinowy, przedstawiający przygody postaci ze świata klocków LEGO. Opowiada historię Emmeta, zwyczajnej, niewychylającej się i zupełnie przeciętnej minifigurki LEGO, którą przypadkowo wzięto za bardzo niezwykłą po",
+      "description": "✨ AI Pick: Kreatywna, przezabawna jazda bez trzymanki w świecie klocków LEGO, gdzie każdy może być bohaterem.\n\n🔊 PL dubbing lub lektor\n\nPierwszy pełnometrażowy film kinowy, przedstawiający przygody postaci ze świata klocków LEGO. Opowiada historię Emmeta, zwyczajnej, niewychylającej się i zupełnie przeciętnej minifigurki LEGO, którą przypadkowo wzięto za bardzo niezwykłą po",
       "poster": "https://image.tmdb.org/t/p/w500/uJjhjdgHYHBqfOhcw8r2CCQCtV2.jpg",
       "background": "https://image.tmdb.org/t/p/w1280/6gI1dAkOaUQ6659OdRPsTLlsem5.jpg",
       "releaseInfo": "2014",
@@ -23,7 +23,7 @@
       "type": "movie",
       "name": "Kosmiczny mecz",
       "posterShape": "poster",
-      "description": "✨ AI Pick: Szalony mecz koszykówki z Królikiem Bugsem i animowanymi gwiazdami.\n\n🔊 PL dubbing lub lektor\n\nKrólik Bugs wraz z przyjaciółmi stawia czoła zrzędliwym przybyszom z obcej planety, których niecne zamiary mogą wszystkim przysporzyć poważnych tarapatów. Pokraczni kosmici zamierzają porwać i przenieść postaci Looney Tunes na ponurą i najn",
+      "description": "✨ AI Pick: Koszykówka, gwiazdy sportu i Zwariowane Melodie w pełnym humoru pojedynku o losy Ziemi!\n\n🔊 PL dubbing lub lektor\n\nKrólik Bugs wraz z przyjaciółmi stawia czoła zrzędliwym przybyszom z obcej planety, których niecne zamiary mogą wszystkim przysporzyć poważnych tarapatów. Pokraczni kosmici zamierzają porwać i przenieść postaci Looney Tunes na ponurą i najn",
       "poster": "https://image.tmdb.org/t/p/w500/zqC24qoRCGVrOCX6RzAd82osajR.jpg",
       "background": "https://image.tmdb.org/t/p/w1280/lWybXICZZpxnSvWSOW53XxTERUg.jpg",
       "releaseInfo": "1996",
@@ -37,21 +37,20 @@
       ]
     },
     {
-      "id": "tt28650488",
+      "id": "tt4772188",
       "type": "movie",
-      "name": "Super Mario  Galaxy Film",
+      "name": "Flow",
       "posterShape": "poster",
-      "description": "🔊 PL dubbing lub lektor\n\nMario i Luigi spotykają i szybko zaprzyjaźniają się z Yoshim, po czym wyruszają wraz z Księżniczką Peach i Toadem na przygodę w kosmosie i całej galaktyce. Stają naprzeciwko syna Bowsera, Bowsera Juniora, i poznają Rosalinę.",
-      "poster": "https://image.tmdb.org/t/p/w500/e3D2CQcSbpYq2zswNKbiTxwqD92.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/kxQiIJ4gVcD3K6o14MJ72p5yRcE.jpg",
-      "releaseInfo": "2026",
-      "imdbRating": "6.2",
+      "description": "🔊 PL dubbing lub lektor\n\nNadchodzi wielka powódź. Dom kota zostaje zniszczony, więc wspólnie z kapibarą, lemurem, ptakiem i psem muszą teraz nawigować łodzią w poszukiwaniu suchego lądu, a także polegać na zaufaniu, odwadze i sprycie, aby przetrwać niebezpieczeństw",
+      "poster": "https://image.tmdb.org/t/p/w500/jAiMt4gKZIb9VaX7kx9cYUBanMq.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/pZfpUMEJzw9BZHtXuZzzOrRxtMa.jpg",
+      "releaseInfo": "2024",
+      "imdbRating": "7.8",
       "genres": [
-        "Familijny",
-        "Komedia",
         "Przygodowy",
-        "Fantasy",
-        "Animacja"
+        "Animacja",
+        "Familijny",
+        "Fantasy"
       ]
     },
     {
@@ -87,6 +86,24 @@
         "Komedia",
         "Familijny",
         "Fantasy"
+      ]
+    },
+    {
+      "id": "tt28650488",
+      "type": "movie",
+      "name": "Super Mario  Galaxy Film",
+      "posterShape": "poster",
+      "description": "🔊 PL dubbing lub lektor\n\nMario i Luigi spotykają i szybko zaprzyjaźniają się z Yoshim, po czym wyruszają wraz z Księżniczką Peach i Toadem na przygodę w kosmosie i całej galaktyce. Stają naprzeciwko syna Bowsera, Bowsera Juniora, i poznają Rosalinę.",
+      "poster": "https://image.tmdb.org/t/p/w500/e3D2CQcSbpYq2zswNKbiTxwqD92.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/kxQiIJ4gVcD3K6o14MJ72p5yRcE.jpg",
+      "releaseInfo": "2026",
+      "imdbRating": "6.2",
+      "genres": [
+        "Familijny",
+        "Komedia",
+        "Przygodowy",
+        "Fantasy",
+        "Animacja"
       ]
     },
     {

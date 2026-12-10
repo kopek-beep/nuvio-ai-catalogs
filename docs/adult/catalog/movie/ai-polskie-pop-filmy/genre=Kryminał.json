@@ -1,11 +1,26 @@
 {
   "metas": [
     {
+      "id": "tt0095468",
+      "type": "movie",
+      "name": "Krótki film o zabijaniu",
+      "posterShape": "poster",
+      "description": "✨ AI Pick: Bezwzględny, naturalistyczny portret zbrodni i kary bez taniego dydaktyzmu.\n\nJacek Łazar przyjeżdża do Warszawy. Na peryferiach miasta morduje taksówkarza. Chłopaka broni początkujący adwokat, Piotr Balicki.",
+      "poster": "https://image.tmdb.org/t/p/w500/a37TeDJ3QQ5nRCndwseRhvj0LsZ.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/wsZm5xX4r2ARPsjz5sRxHh3hA6D.jpg",
+      "releaseInfo": "1988",
+      "imdbRating": "7.9",
+      "genres": [
+        "Kryminał",
+        "Dramat"
+      ]
+    },
+    {
       "id": "tt0084548",
       "type": "movie",
       "name": "Przesłuchanie",
       "posterShape": "poster",
-      "description": "✨ AI Pick: Wstrząsający, naturalistyczny dramat polityczny o bezdusznym aparacie represji PRL.\n\nArtystka kabaretowa zostaje upita w restauracji przez dwóch mężczyzn, a następnie przewieziona do więzienia. SB żąda od niej zeznań obciążających kolegę z zespołu. W ciągu długich miesięcy okrutnego śledztwa trwa zmaganie oprawców z ofiarą,",
+      "description": "✨ AI Pick: Jedno z najmocniejszych rozliczeń z totalitarnym terrorem w polskim kinie.\n\nArtystka kabaretowa zostaje upita w restauracji przez dwóch mężczyzn, a następnie przewieziona do więzienia. SB żąda od niej zeznań obciążających kolegę z zespołu. W ciągu długich miesięcy okrutnego śledztwa trwa zmaganie oprawców z ofiarą,",
       "poster": "https://image.tmdb.org/t/p/w500/diRFffvdByzXJySKniYeFPKuwbs.jpg",
       "background": "https://image.tmdb.org/t/p/w1280/hTkBjpiUjzhrJEBE6b25hMfA9CW.jpg",
       "releaseInfo": "1989",
@@ -17,41 +32,11 @@
       ]
     },
     {
-      "id": "tt0095468",
-      "type": "movie",
-      "name": "Krótki film o zabijaniu",
-      "posterShape": "poster",
-      "description": "✨ AI Pick: Bezlitosne, surowe studium zbrodni i kary w bezkompromisowej moralnie Warszawie.\n\nJacek Łazar przyjeżdża do Warszawy. Na peryferiach miasta morduje taksówkarza. Chłopaka broni początkujący adwokat, Piotr Balicki.",
-      "poster": "https://image.tmdb.org/t/p/w500/a37TeDJ3QQ5nRCndwseRhvj0LsZ.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/wsZm5xX4r2ARPsjz5sRxHh3hA6D.jpg",
-      "releaseInfo": "1988",
-      "imdbRating": "7.9",
-      "genres": [
-        "Kryminał",
-        "Dramat"
-      ]
-    },
-    {
-      "id": "tt10804178",
-      "type": "movie",
-      "name": "Jak zostałem gangsterem. Historia prawdziwa",
-      "posterShape": "poster",
-      "description": "✨ AI Pick: Surowe, dynamiczne i bezkompromisowe kino gangsterskie o polskim półświatku.\n\nAkcja filmu zaczyna się w latach 70. – już wtedy młody Bohater wie, że adrenalina smakuje bardziej niż mleko w proszku. Z czasem odkrywa też pragnienie pieniędzy, władzy i bycia ponad prawem. Rozpoczyna się transformacja, a jego gangsterski",
-      "poster": "https://image.tmdb.org/t/p/w500/kXfR0pprbVDKejYvppgO1U7XN4C.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/pHvHLrbvMogNMH1l7Uon3VzE3px.jpg",
-      "releaseInfo": "2019",
-      "imdbRating": "6.9",
-      "genres": [
-        "Kryminał",
-        "Akcja"
-      ]
-    },
-    {
       "id": "tt14315584",
       "type": "movie",
       "name": "Hiacynt",
       "posterShape": "poster",
-      "description": "✨ AI Pick: Duszny, mroczny thriller kryminalny osadzony w realiach PRL-owskich prześladowań.\n\nThriller osadzony w latach 80., który opowie kryminalną historię śledztwa prowadzonego w sprawie seryjnego mordercy gejów. Jego głównym bohaterem będzie Robert, młody milicjant \"z zasadami\", który wpada na trop groźnego przestępcy. W toku ś",
+      "description": "✨ AI Pick: Mroczny kryminał z epoki PRL obnażający niewygodne społecznie prawdy.\n\nThriller osadzony w latach 80., który opowie kryminalną historię śledztwa prowadzonego w sprawie seryjnego mordercy gejów. Jego głównym bohaterem będzie Robert, młody milicjant \"z zasadami\", który wpada na trop groźnego przestępcy. W toku ś",
       "poster": "https://image.tmdb.org/t/p/w500/pXwRtzeYMi7cw6ed13FfCVAWZKI.jpg",
       "background": "https://image.tmdb.org/t/p/w1280/r2HDWSKdG2gVFg4shNJpjLIYgEW.jpg",
       "releaseInfo": "2021",
@@ -63,35 +48,18 @@
       ]
     },
     {
-      "id": "tt0083271",
+      "id": "tt10804178",
       "type": "movie",
-      "name": "Vabank",
+      "name": "Jak zostałem gangsterem. Historia prawdziwa",
       "posterShape": "poster",
-      "description": "✨ AI Pick: Klasyczny, inteligentny polski kryminał gangsterski z niezapomnianym klimatem retro.\n\nDoświadczony kasiarz Henryk Kwinto zbiera grupę włamywaczy, aby obrobić bank Gustawa Kramera. Skok na kasę jest zarazem elementem osobistej zemsty na prezesie banku.",
-      "poster": "https://image.tmdb.org/t/p/w500/9dJWToqtIghRBkC62CldV4JMdeH.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/y4tFR7iZTPJ2pREvDTlTkauvWZ5.jpg",
-      "releaseInfo": "1981",
-      "imdbRating": "7.8",
+      "description": "Akcja filmu zaczyna się w latach 70. – już wtedy młody Bohater wie, że adrenalina smakuje bardziej niż mleko w proszku. Z czasem odkrywa też pragnienie pieniędzy, władzy i bycia ponad prawem. Rozpoczyna się transformacja, a jego gangsterski",
+      "poster": "https://image.tmdb.org/t/p/w500/kXfR0pprbVDKejYvppgO1U7XN4C.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/pHvHLrbvMogNMH1l7Uon3VzE3px.jpg",
+      "releaseInfo": "2019",
+      "imdbRating": "6.9",
       "genres": [
         "Kryminał",
-        "Komedia",
-        "Historyczny"
-      ]
-    },
-    {
-      "id": "tt10886166",
-      "type": "movie",
-      "name": "365 dni",
-      "posterShape": "poster",
-      "description": "Kobieta zostaje porwana przez nieznoszącego sprzeciwu szefa mafii, który daje jej 365 dni na to, by go pokochała.",
-      "poster": "https://image.tmdb.org/t/p/w500/ibaDBJBAvWd4J5lzfbpq1PJ6ZU1.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/29mZ5bR5m2w3xuvwJH7BHMFQQwH.jpg",
-      "releaseInfo": "2020",
-      "imdbRating": "3.3",
-      "genres": [
-        "Romans",
-        "Dramat",
-        "Kryminał"
+        "Akcja"
       ]
     },
     {
@@ -108,6 +76,22 @@
         "Komedia",
         "Kryminał",
         "Akcja"
+      ]
+    },
+    {
+      "id": "tt0083271",
+      "type": "movie",
+      "name": "Vabank",
+      "posterShape": "poster",
+      "description": "Doświadczony kasiarz Henryk Kwinto zbiera grupę włamywaczy, aby obrobić bank Gustawa Kramera. Skok na kasę jest zarazem elementem osobistej zemsty na prezesie banku.",
+      "poster": "https://image.tmdb.org/t/p/w500/9dJWToqtIghRBkC62CldV4JMdeH.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/y4tFR7iZTPJ2pREvDTlTkauvWZ5.jpg",
+      "releaseInfo": "1981",
+      "imdbRating": "7.8",
+      "genres": [
+        "Kryminał",
+        "Komedia",
+        "Historyczny"
       ]
     },
     {
@@ -143,22 +127,6 @@
       ]
     },
     {
-      "id": "tt13377488",
-      "type": "movie",
-      "name": "W jak morderstwo",
-      "posterShape": "poster",
-      "description": "Magda odkrywa w parku ciało zamordowanej kobiety. Denatka ma na szyi wisiorek w kształcie litery „W” – identyczny, jak ten należący do jej dawno zaginionej przyjaciółki, Weroniki. Wkrótce po tym angażuje się w śledztwo w tej sprawie, które",
-      "poster": "https://image.tmdb.org/t/p/w500/97tkxQGokSUlLezKX0dupJrNpmi.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/wJrvNljE4lZDd5D7cIxi6xAVVZL.jpg",
-      "releaseInfo": "2021",
-      "imdbRating": "5.5",
-      "genres": [
-        "Kryminał",
-        "Komedia",
-        "Tajemnica"
-      ]
-    },
-    {
       "id": "tt14741860",
       "type": "movie",
       "name": "Niebezpieczni dżentelmeni",
@@ -175,21 +143,6 @@
       ]
     },
     {
-      "id": "tt0129774",
-      "type": "movie",
-      "name": "Bandyta",
-      "posterShape": "poster",
-      "description": "Recydywista Brute w ramach resocjalizacji pracuje w rumuńskim domu dziecka. Początkowo brutalny i cyniczny, stopniowo zaczyna angażować się w losy mieszkańców placówki, zwłaszcza jednego chłopca, którego chce uratować przed okrutnym losem.",
-      "poster": "https://image.tmdb.org/t/p/w500/70K4s4ei10oOkyY6njEoJB1mjF9.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/8Ysny0nV6HLrPGc26E1kIXzXYr3.jpg",
-      "releaseInfo": "1997",
-      "imdbRating": "6.4",
-      "genres": [
-        "Dramat",
-        "Kryminał"
-      ]
-    },
-    {
       "id": "tt0105185",
       "type": "movie",
       "name": "Psy",
@@ -203,6 +156,37 @@
         "Kryminał",
         "Thriller",
         "Dramat"
+      ]
+    },
+    {
+      "id": "tt13377488",
+      "type": "movie",
+      "name": "W jak morderstwo",
+      "posterShape": "poster",
+      "description": "Magda odkrywa w parku ciało zamordowanej kobiety. Denatka ma na szyi wisiorek w kształcie litery „W” – identyczny, jak ten należący do jej dawno zaginionej przyjaciółki, Weroniki. Wkrótce po tym angażuje się w śledztwo w tej sprawie, które",
+      "poster": "https://image.tmdb.org/t/p/w500/97tkxQGokSUlLezKX0dupJrNpmi.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/wJrvNljE4lZDd5D7cIxi6xAVVZL.jpg",
+      "releaseInfo": "2021",
+      "imdbRating": "5.5",
+      "genres": [
+        "Kryminał",
+        "Komedia",
+        "Tajemnica"
+      ]
+    },
+    {
+      "id": "tt0129774",
+      "type": "movie",
+      "name": "Bandyta",
+      "posterShape": "poster",
+      "description": "Recydywista Brute w ramach resocjalizacji pracuje w rumuńskim domu dziecka. Początkowo brutalny i cyniczny, stopniowo zaczyna angażować się w losy mieszkańców placówki, zwłaszcza jednego chłopca, którego chce uratować przed okrutnym losem.",
+      "poster": "https://image.tmdb.org/t/p/w500/70K4s4ei10oOkyY6njEoJB1mjF9.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/8Ysny0nV6HLrPGc26E1kIXzXYr3.jpg",
+      "releaseInfo": "1997",
+      "imdbRating": "6.4",
+      "genres": [
+        "Dramat",
+        "Kryminał"
       ]
     },
     {
@@ -237,6 +221,23 @@
       ]
     },
     {
+      "id": "tt0076750",
+      "type": "movie",
+      "name": "Sprawa Gorgonowej",
+      "posterShape": "poster",
+      "description": "Historia dochodzenia i rozprawy sądowej głośnego zabójstwa, do którego doszło w latach 30 -tych.  30 grudnia 1931 roku w willi inż. Henryka Zaremby w Brzuchowicach k. Lwowa zamordowana została jego siedemnastoletnia córka. O morderstwo oska",
+      "poster": "https://image.tmdb.org/t/p/w500/upsgVMb5mH4dJM49nN9t5QHKDC9.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/iPZs8xvfgePktAiPNXfb1buIGLw.jpg",
+      "releaseInfo": "1977",
+      "imdbRating": "7.1",
+      "genres": [
+        "Dramat",
+        "Kryminał",
+        "Tajemnica",
+        "Historyczny"
+      ]
+    },
+    {
       "id": "tt0425622",
       "type": "movie",
       "name": "Vinci",
@@ -249,6 +250,22 @@
       "genres": [
         "Kryminał",
         "Komedia"
+      ]
+    },
+    {
+      "id": "tt1225290",
+      "type": "movie",
+      "name": "Cztery noce z Anną",
+      "posterShape": "poster",
+      "description": "W szpitalu w prowincjonalnym miasteczku pracuje pielęgniarka Anna  i zakochany w niej Leon. Kobieta ledwie zauważa introwertycznego adoratora. On tymczasem podejmuje próby zbliżenia się do niej. Leon odurza Annę środkami nasennymi, a w nocy",
+      "poster": "https://image.tmdb.org/t/p/w500/zjHBloUb1KS02bCGoydBPeUBAge.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/wKx6ApPLUO5yHqg2On9tB30p9wG.jpg",
+      "releaseInfo": "2008",
+      "imdbRating": "6.8",
+      "genres": [
+        "Kryminał",
+        "Dramat",
+        "Thriller"
       ]
     }
   ]

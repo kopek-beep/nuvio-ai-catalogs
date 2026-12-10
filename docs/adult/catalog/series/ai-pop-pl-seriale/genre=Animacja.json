@@ -1,23 +1,6 @@
 {
   "metas": [
     {
-      "id": "tt2861424",
-      "type": "series",
-      "name": "Rick i Morty",
-      "posterShape": "poster",
-      "description": "[W trakcie · 9 sez.]\n\nGłównymi bohaterami są dziadek i wnuczek. Dziadek, Rick, to szalony wynalazca, który podróżuje przez odległe światy z taką swobodą, z jaką inni dziadkowie spacerują po parku. Wnuczek, Morty, to zwykły dzieciak, zakochany w koleżance z klasy",
-      "poster": "https://image.tmdb.org/t/p/w500/uoWZzv4ZAE3va25VmscOjymXr2o.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/iFOkrSrJRwE27PwbyQeYLlMJXzw.jpg",
-      "releaseInfo": "2013",
-      "imdbRating": "9.0",
-      "genres": [
-        "Animacja",
-        "Komedia",
-        "Sci-Fi & Fantasy",
-        "Akcja i Przygoda"
-      ]
-    },
-    {
       "id": "tt0852863",
       "type": "series",
       "name": "Fineasz i Ferb",
@@ -35,18 +18,18 @@
       ]
     },
     {
-      "id": "tt0149460",
+      "id": "tt1695360",
       "type": "series",
-      "name": "Futurama",
+      "name": "Legenda Korry",
       "posterShape": "poster",
-      "description": "[Zakończony · 11 sez.]\n\nPhilip J. Fry przez przypadek hibernuje się i budzi w odległej przyszłości, gdzie poznaje krewnego, profesora Hubert J. Farnswortha, który postanawia zatrudnić chłopaka jako kuriera.",
-      "poster": "https://image.tmdb.org/t/p/w500/eM8bbTn8C8vUwwS6upzzm7gX31u.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/4xKG4S1IyLIglHbCYGJDsptgQNh.jpg",
-      "releaseInfo": "1999",
-      "imdbRating": "8.5",
+      "description": "[Zakończony · 4 sez.]\n\nAvatar Aang, pokonując władcę ognia, wprowadził świat w najdłuższy okres pokoju i rozwoju gospodarczo - technologicznego. Teraz po jego śmierci, tą samą ścieżką podąża Korra, młoda dziewczyna o nieprzejednanej woli walki i wybuchowym charak",
+      "poster": "https://image.tmdb.org/t/p/w500/pbIytFb4K9dh9kUBNgMotuhdQsl.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/bauKfP3CX5JPAXpmveOlPG1pngC.jpg",
+      "releaseInfo": "2012",
+      "imdbRating": "8.3",
       "genres": [
         "Animacja",
-        "Komedia",
+        "Akcja i Przygoda",
         "Sci-Fi & Fantasy"
       ]
     },
@@ -63,6 +46,39 @@
       "genres": [
         "Animacja",
         "Komedia"
+      ]
+    },
+    {
+      "id": "tt6741278",
+      "type": "series",
+      "name": "NIEZWYCIĘŻONY",
+      "posterShape": "poster",
+      "description": "[W trakcie · 5 sez.]\n\nKiedy 17-letni Mark Grayson odziedzicza po ojcu supermoce, dołącza do niego w gronie najpotężniejszych superbohaterów na Ziemi. To spełnienie jego największych marzeń – ale wszystko zmienia się po pewnym wstrząsającym wydarzeniu.",
+      "poster": "https://image.tmdb.org/t/p/w500/lqUV2HyORKA4zdPCl7sGzgL9jXA.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/o5QLdLh4SDkY4yDncW0qTZXETdD.jpg",
+      "releaseInfo": "2021",
+      "imdbRating": "8.7",
+      "genres": [
+        "Animacja",
+        "Sci-Fi & Fantasy",
+        "Akcja i Przygoda"
+      ]
+    },
+    {
+      "id": "tt0103359",
+      "type": "series",
+      "name": "Batman",
+      "posterShape": "poster",
+      "description": "[Zakończony · 4 sez.]\n\nSerial przedstawia Batmana jako detektywa, który stawia czoła różnorodnym przeciwnikom, takim jak Joker, Pingwin, Dwie Twarze czy Trujący Bluszcz. Każdy odcinek to odrębna opowieść, ukazująca zarówno zmagania Batmana z przestępcami, jak i j",
+      "poster": "https://image.tmdb.org/t/p/w500/r8h0j2We1jGBMopY8sSviibG7kE.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/4QnFxk03yAn7U2ZTL5oMCCqxlPc.jpg",
+      "releaseInfo": "1992",
+      "imdbRating": "9.0",
+      "genres": [
+        "Akcja i Przygoda",
+        "Animacja",
+        "Dramat",
+        "Tajemnica"
       ]
     },
     {
@@ -112,19 +128,19 @@
       ]
     },
     {
-      "id": "tt1695360",
+      "id": "tt0206512",
       "type": "series",
-      "name": "Legenda Korry",
+      "name": "SpongeBob Kanciastoporty",
       "posterShape": "poster",
-      "description": "[Zakończony · 4 sez.]\n\nAvatar Aang, pokonując władcę ognia, wprowadził świat w najdłuższy okres pokoju i rozwoju gospodarczo - technologicznego. Teraz po jego śmierci, tą samą ścieżką podąża Korra, młoda dziewczyna o nieprzejednanej woli walki i wybuchowym charak",
-      "poster": "https://image.tmdb.org/t/p/w500/pbIytFb4K9dh9kUBNgMotuhdQsl.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/bauKfP3CX5JPAXpmveOlPG1pngC.jpg",
-      "releaseInfo": "2012",
-      "imdbRating": "8.3",
+      "description": "[W trakcie · 18 sez.]\n\nSpongeBob Kanciastoporty, czyli zabawna gąbka, która nosi kanciaste portki i mieszka w domku z ananasa na dnie Oceanu, w miejscowości Bikini Dolne. Jego największą życiową ambicją jest bycie najlepszym w Oceanie kucharzem, specjalistą w sma",
+      "poster": "https://image.tmdb.org/t/p/w500/nqclsLs0QXNJHbrAghwgBDOMhSu.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/f3f5OzzYd8m3zN47DAjKs0sbx00.jpg",
+      "releaseInfo": "1999",
+      "imdbRating": "8.2",
       "genres": [
         "Animacja",
-        "Akcja i Przygoda",
-        "Sci-Fi & Fantasy"
+        "Komedia",
+        "Familijny"
       ]
     },
     {
@@ -145,19 +161,19 @@
       ]
     },
     {
-      "id": "tt0206512",
+      "id": "tt0149460",
       "type": "series",
-      "name": "SpongeBob Kanciastoporty",
+      "name": "Futurama",
       "posterShape": "poster",
-      "description": "[W trakcie · 18 sez.]\n\nSpongeBob Kanciastoporty, czyli zabawna gąbka, która nosi kanciaste portki i mieszka w domku z ananasa na dnie Oceanu, w miejscowości Bikini Dolne. Jego największą życiową ambicją jest bycie najlepszym w Oceanie kucharzem, specjalistą w sma",
-      "poster": "https://image.tmdb.org/t/p/w500/nqclsLs0QXNJHbrAghwgBDOMhSu.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/f3f5OzzYd8m3zN47DAjKs0sbx00.jpg",
+      "description": "[Zakończony · 11 sez.]\n\nPhilip J. Fry przez przypadek hibernuje się i budzi w odległej przyszłości, gdzie poznaje krewnego, profesora Hubert J. Farnswortha, który postanawia zatrudnić chłopaka jako kuriera.",
+      "poster": "https://image.tmdb.org/t/p/w500/eM8bbTn8C8vUwwS6upzzm7gX31u.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/4xKG4S1IyLIglHbCYGJDsptgQNh.jpg",
       "releaseInfo": "1999",
-      "imdbRating": "8.2",
+      "imdbRating": "8.5",
       "genres": [
         "Animacja",
         "Komedia",
-        "Familijny"
+        "Sci-Fi & Fantasy"
       ]
     }
   ]
