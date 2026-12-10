@@ -2,7 +2,7 @@ name: Refresh AI Catalogshttps://github.com/kopek-beep/nuvio-ai-catalogs/tree/ma
 
 on:
   schedule:
-    # Runs daily at 03:00 UTC (04:00 CET / 05:00 CEST)
+    # Runs daily at 03:17 UTC (04:17 CET / 05:17 CEST) — off the top of the hour
     - cron: "17 3 * * *"
   workflow_dispatch:
 
