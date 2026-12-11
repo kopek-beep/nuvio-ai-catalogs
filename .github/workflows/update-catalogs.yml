@@ -1,9 +1,13 @@
-name: Refresh AI Catalogshttps://github.com/kopek-beep/nuvio-ai-catalogs/tree/main/state
+name: Refresh AI Catalogs
 
 on:
   schedule:
-    # Runs daily at 03:17 UTC (04:17 CET / 05:17 CEST) — off the top of the hour
+    # Primary run 03:17 UTC (04:17 CET / 05:17 CEST) — off the top of the hour
     - cron: "17 3 * * *"
+    # Backup run 03:47 UTC — GitHub may drop a scheduled run under load;
+    # the guard below makes this a no-op (deploy only) if the primary run
+    # already committed today's catalogs.
+    - cron: "47 3 * * *"
   workflow_dispatch:
 
 permissions:
@@ -24,17 +28,35 @@ jobs:
     steps:
       - name: Checkout repository
         uses: actions/checkout@v5
+        with:
+          # Enough history for the guard below to see today's bot commit
+          fetch-depth: 10
+
+      - name: Check whether today's catalogs are already committed
+        id: guard
+        run: |
+          TODAY=$(date -u +'%Y-%m-%d')
+          # Manual runs always regenerate; the guard only dedupes scheduled runs
+          if [ "${{ github.event_name }}" = "schedule" ] && git log --since="${TODAY}T00:00:00Z" --author="github-actions\[bot\]" --oneline | grep -q .; then
+            echo "already_done=true" >> "$GITHUB_OUTPUT"
+            echo "Bot commit for ${TODAY} already exists — skipping generation, deploy only."
+          else
+            echo "already_done=false" >> "$GITHUB_OUTPUT"
+          fi
 
       - name: Set up Python 3.12
+        if: steps.guard.outputs.already_done == 'false'
         uses: actions/setup-python@v6
         with:
           python-version: "3.12"
           cache: "pip"
 
       - name: Install dependencies
+        if: steps.guard.outputs.already_done == 'false'
         run: pip install -r requirements.txt
 
       - name: Generate AI recommendations & Nuvio catalogs
+        if: steps.guard.outputs.already_done == 'false'
         env:
           SIMKL_CLIENT_ID: ${{ secrets.SIMKL_CLIENT_ID }}
           SIMKL_REFRESH_TOKEN: ${{ secrets.SIMKL_REFRESH_TOKEN }}
@@ -44,6 +66,7 @@ jobs:
         run: python src/recommend.py
 
       - name: Commit updated catalogs and learning state
+        if: steps.guard.outputs.already_done == 'false'
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
