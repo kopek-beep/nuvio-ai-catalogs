@@ -5,7 +5,7 @@
       "type": "movie",
       "name": "Duchy Inisherin",
       "posterShape": "poster",
-      "description": "✨ AI Pick: Mroczne, powolne studium samotności i rozpadu wieloletniej przyjaźni.\n\n\"Duchy Inisherin\" to opowieść o losach dwójki przyjaciół, którzy znają się od kołyski: Pádraica (Colin Farrell) i Colma (Brendan Gleeson). Akcja filmu rozgrywa się na malowniczej wyspie położonej na zachód od wybrzeży Irlandii. Pewnego dnia",
+      "description": "✨ AI Pick: Kameralny dramat o rozpadzie wieloletniej relacji na odległej, surowej irlandzkiej wyspie.\n\n\"Duchy Inisherin\" to opowieść o losach dwójki przyjaciół, którzy znają się od kołyski: Pádraica (Colin Farrell) i Colma (Brendan Gleeson). Akcja filmu rozgrywa się na malowniczej wyspie położonej na zachód od wybrzeży Irlandii. Pewnego dnia",
       "poster": "https://image.tmdb.org/t/p/w500/ui5Gh6X8N1PGuHiYOV8Z9Te7CYj.jpg",
       "background": "https://image.tmdb.org/t/p/w1280/1vXD5HXqkhvsXFHE7KmCPZGPR1e.jpg",
       "releaseInfo": "2022",
@@ -20,7 +20,7 @@
       "type": "movie",
       "name": "Jutro będzie nasze",
       "posterShape": "poster",
-      "description": "✨ AI Pick: Słodko-gorzki, surowy portret życia kobiety w powojennych Włoszech.\n\nW powojennych Włoszech rodzina typowej gospodyni domowej Delii jest w chaosie z powodu zbliżających się zaręczyn ukochanej pierworodnej Marcelli. Nadejście tajemniczego listu sprawi jednak, że Delia odważy się stawić czoła znęcającemu się n",
+      "description": "W powojennych Włoszech rodzina typowej gospodyni domowej Delii jest w chaosie z powodu zbliżających się zaręczyn ukochanej pierworodnej Marcelli. Nadejście tajemniczego listu sprawi jednak, że Delia odważy się stawić czoła znęcającemu się n",
       "poster": "https://image.tmdb.org/t/p/w500/nIYvUAsLI5YKNtKMb7KB87rE4sZ.jpg",
       "background": "https://image.tmdb.org/t/p/w1280/fNXUCk54vGcoKr34olN14ohUSFY.jpg",
       "releaseInfo": "2023",
@@ -47,37 +47,6 @@
       ]
     },
     {
-      "id": "tt14230458",
-      "type": "movie",
-      "name": "Biedne istoty",
-      "posterShape": "poster",
-      "description": "\"Biedne istoty\" w reżyserii Yorgosa Lanthimosa to niesamowita opowieść o ewolucji Belli Baxter (Emma Stone), młodej kobiety, która zostaje przywrócona do życia przez genialnego i niekonwencjonalnego naukowca, doktora Godwina Baxtera (Willem",
-      "poster": "https://image.tmdb.org/t/p/w500/avGy3y80hhM9D6wfXXOuzEKIME0.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/zh6IdheEYinU4TPtorWsjx6qPQE.jpg",
-      "releaseInfo": "2023",
-      "imdbRating": "7.7",
-      "genres": [
-        "Sci-Fi",
-        "Romans",
-        "Komedia"
-      ]
-    },
-    {
-      "id": "tt22526100",
-      "type": "movie",
-      "name": "The Love Hypothesis",
-      "posterShape": "poster",
-      "description": "Oparty na bestsellerze „New York Timesa\" film „The Love Hypothesis\" opowiada o Olive, doktorantce, która pod wpływem impulsu całuje najbardziej onieśmielającego profesora na wydziale, Adama Carlsena. Ich obopólna potrzeba nawiązania fikcyjn",
-      "poster": "https://image.tmdb.org/t/p/w500/vfZxVHextAGC70zrNhS8lsROqP1.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/o7Oy9Gbx1CCyaweL8xUhtMW4Puq.jpg",
-      "releaseInfo": "2026",
-      "imdbRating": "6.8",
-      "genres": [
-        "Romans",
-        "Komedia"
-      ]
-    },
-    {
       "id": "tt12076762",
       "type": "movie",
       "name": "Cuando sea joven",
@@ -90,22 +59,6 @@
       "genres": [
         "Komedia",
         "Fantasy"
-      ]
-    },
-    {
-      "id": "tt23770030",
-      "type": "movie",
-      "name": "Pamiętnik ślimaka",
-      "posterShape": "poster",
-      "description": "Grace Pudel to samotna outsiderka z pasją do zbierania ozdobnych ślimaków i ogromną miłością do książek. W młodym wieku, gdy zostaje rozdzielona ze swoim bratem bliźniakiem Gilbertem, Grace pogrąża się w spirali lęków i niepokoju. Nadzieja",
-      "poster": "https://image.tmdb.org/t/p/w500/woaN8CbloH0akyX0E72ayxlJAB4.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/jl2YIADk391yc6Qjy9JhgCRkHJk.jpg",
-      "releaseInfo": "2024",
-      "imdbRating": "7.8",
-      "genres": [
-        "Animacja",
-        "Komedia",
-        "Dramat"
       ]
     },
     {
@@ -122,6 +75,22 @@
         "Przygodowy",
         "Fantasy",
         "Komedia"
+      ]
+    },
+    {
+      "id": "tt23770030",
+      "type": "movie",
+      "name": "Pamiętnik ślimaka",
+      "posterShape": "poster",
+      "description": "Grace Pudel to samotna outsiderka z pasją do zbierania ozdobnych ślimaków i ogromną miłością do książek. W młodym wieku, gdy zostaje rozdzielona ze swoim bratem bliźniakiem Gilbertem, Grace pogrąża się w spirali lęków i niepokoju. Nadzieja",
+      "poster": "https://image.tmdb.org/t/p/w500/woaN8CbloH0akyX0E72ayxlJAB4.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/jl2YIADk391yc6Qjy9JhgCRkHJk.jpg",
+      "releaseInfo": "2024",
+      "imdbRating": "7.8",
+      "genres": [
+        "Animacja",
+        "Komedia",
+        "Dramat"
       ]
     },
     {
@@ -152,22 +121,6 @@
       "genres": [
         "Dramat",
         "Komedia"
-      ]
-    },
-    {
-      "id": "tt10375624",
-      "type": "movie",
-      "name": "Wiadomości dla Isabelle",
-      "posterShape": "poster",
-      "description": "Zabawne wyznania młodej kobiety nagrywane na pocztę głosową jej zmarłej siostry przez przypadek trafiają do nieznajomego, który zaczyna się w niej zakochiwać.",
-      "poster": "https://image.tmdb.org/t/p/w500/canZTWSxACSnAluir3dCtMxKpA1.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/2WU6Y6aonzD6uAaCmNnEFlesxxJ.jpg",
-      "releaseInfo": "2026",
-      "imdbRating": "7.2",
-      "genres": [
-        "Romans",
-        "Komedia",
-        "Dramat"
       ]
     },
     {

@@ -1,26 +1,11 @@
 {
   "metas": [
     {
-      "id": "tt1096980",
-      "type": "series",
-      "name": "Pitbull",
-      "posterShape": "poster",
-      "description": "✨ AI Pick: Absolutny klasyk polskiego kina policyjnego o brutalnej i surowej prawdzie.\n\n[Zakończony · 3 sez.]\n\nStadion Dziesięciolecia w Warszawie zasłynął jako największy jarmark w Europie, gdzie można upłynnić niemal wszystko, pozbyć się trefnego towaru. Tu ściągają uczciwi handlarze, ale też cwaniacy, drobni kanciarze i zorganizowane grupy przest",
-      "poster": "https://image.tmdb.org/t/p/w500/vU0kLyAfdqynoYicwGuqXNkFewR.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/cAHmOikzna6FISOYimVmzpa0hN4.jpg",
-      "releaseInfo": "2005",
-      "imdbRating": "8.3",
-      "genres": [
-        "Dramat",
-        "Akcja i Przygoda"
-      ]
-    },
-    {
       "id": "tt0988049",
       "type": "series",
       "name": "Glina",
       "posterShape": "poster",
-      "description": "✨ AI Pick: Jeden z najlepszych, najbardziej realistycznych polskich seriali kryminalnych.\n\n[Zakończony · 2 sez.]\n\nAndrzej Gajewski, oficer z wydziału zabójstw, jest człowiekiem uczciwym, nie znosi kompromisów i układów. Dla pracy poświecił życie prywatne. Rozstał się z żoną, która mieszka z ich córką Julią, studentką prawa. Najbliższymi współpracownika",
+      "description": "✨ AI Pick: Głęboko realistyczny, daleki od patosu dramat o zmęczonych gliniarzach.\n\n[Zakończony · 2 sez.]\n\nAndrzej Gajewski, oficer z wydziału zabójstw, jest człowiekiem uczciwym, nie znosi kompromisów i układów. Dla pracy poświecił życie prywatne. Rozstał się z żoną, która mieszka z ich córką Julią, studentką prawa. Najbliższymi współpracownika",
       "poster": "https://image.tmdb.org/t/p/w500/8sjBWg5y43zZxeyY8XKBkHswy2q.jpg",
       "background": "https://image.tmdb.org/t/p/w1280/5TT1WHwcFwIUMkDfQ3VF0Ci3ipR.jpg",
       "releaseInfo": "2004",
@@ -32,11 +17,26 @@
       ]
     },
     {
+      "id": "tt1096980",
+      "type": "series",
+      "name": "Pitbull",
+      "posterShape": "poster",
+      "description": "✨ AI Pick: Absolutny kanon bezkompromisowego, surowego polskiego kina policyjnego.\n\n[Zakończony · 3 sez.]\n\nStadion Dziesięciolecia w Warszawie zasłynął jako największy jarmark w Europie, gdzie można upłynnić niemal wszystko, pozbyć się trefnego towaru. Tu ściągają uczciwi handlarze, ale też cwaniacy, drobni kanciarze i zorganizowane grupy przest",
+      "poster": "https://image.tmdb.org/t/p/w500/vU0kLyAfdqynoYicwGuqXNkFewR.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/cAHmOikzna6FISOYimVmzpa0hN4.jpg",
+      "releaseInfo": "2005",
+      "imdbRating": "8.3",
+      "genres": [
+        "Dramat",
+        "Akcja i Przygoda"
+      ]
+    },
+    {
       "id": "tt2190324",
       "type": "series",
       "name": "Krew z krwi",
       "posterShape": "poster",
-      "description": "✨ AI Pick: Bezwzględny dramat kryminalny o walce kobiety o przetrwanie w świecie gangu.\n\n[Miniserial · 28 odc.]\n\nPo śmierci męża-gangstera Carmen zostaje zmuszona do przejęcia jego interesów i walki o bezpieczeństwo swojej rodziny.",
+      "description": "✨ AI Pick: Napięta historia kobiety zmuszonej wejść w brutalny świat mafii.\n\n[Miniserial · 28 odc.]\n\nPo śmierci męża-gangstera Carmen zostaje zmuszona do przejęcia jego interesów i walki o bezpieczeństwo swojej rodziny.",
       "poster": "https://image.tmdb.org/t/p/w500/ibfVSv3gMVoD6xvQdHwua1yuFxy.jpg",
       "background": "https://image.tmdb.org/t/p/w1280/2ya8NPssTKGEUHcnvXoq9dsRNRp.jpg",
       "releaseInfo": "2012",
@@ -67,7 +67,7 @@
       "type": "series",
       "name": "Stawka większa niż życie",
       "posterShape": "poster",
-      "description": "✨ AI Pick: Klasyczny, wciągający serial wojenny z motywem podwójnej gry.\n\n[Zakończony · 1 sez.]\n\nAkcja zaczyna się w roku 1941. Młody Polak Stanisław Kolicki rozpoczyna współpracę z wywiadem radzieckim. Przedostaje się na stronę sojusznika i przekazuje informacje o koncentracji niemieckich wojsk wzdłuż granicy. W tym samym czasie wywia",
+      "description": "[Zakończony · 1 sez.]\n\nAkcja zaczyna się w roku 1941. Młody Polak Stanisław Kolicki rozpoczyna współpracę z wywiadem radzieckim. Przedostaje się na stronę sojusznika i przekazuje informacje o koncentracji niemieckich wojsk wzdłuż granicy. W tym samym czasie wywia",
       "poster": "https://image.tmdb.org/t/p/w500/8u4pMkQZHg8N17cngL0ah8qVZOG.jpg",
       "background": "https://image.tmdb.org/t/p/w1280/58LHPb9efTQOCIlsUyTeYfRmHo0.jpg",
       "releaseInfo": "1968",
@@ -110,6 +110,21 @@
       ]
     },
     {
+      "id": "tt0389602",
+      "type": "series",
+      "name": "Czarne chmury",
+      "posterShape": "poster",
+      "description": "[Miniserial · 10 odc.]\n\nPierwszy polski serial spod znaku \"płaszcza i szpady\". Osią fabuły stały się dramatyczne epizody z walk o utrzymanie przy Polsce Prus Książęcych. Całość skonstruowana na zasadzie powieści-rzeki, składa się z dziesięciu godzinnych odcinków.",
+      "poster": "https://image.tmdb.org/t/p/w500/jMBfR0afNkh5wUaLFJCOWTZv8Vx.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/nABhPzN3Ion6p77hltZpfXX3uJW.jpg",
+      "releaseInfo": "1973",
+      "imdbRating": "7.5",
+      "genres": [
+        "Dramat",
+        "Akcja i Przygoda"
+      ]
+    },
+    {
       "id": "tt36895254",
       "type": "series",
       "name": "Akademia Pana Kleksa: wersja rozszerzona",
@@ -142,17 +157,20 @@
       ]
     },
     {
-      "id": "tt0389602",
+      "id": "tt13979288",
       "type": "series",
-      "name": "Czarne chmury",
+      "name": "Kajko i Kokosz",
       "posterShape": "poster",
-      "description": "[Miniserial · 10 odc.]\n\nPierwszy polski serial spod znaku \"płaszcza i szpady\". Osią fabuły stały się dramatyczne epizody z walk o utrzymanie przy Polsce Prus Książęcych. Całość skonstruowana na zasadzie powieści-rzeki, składa się z dziesięciu godzinnych odcinków.",
-      "poster": "https://image.tmdb.org/t/p/w500/jMBfR0afNkh5wUaLFJCOWTZv8Vx.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/nABhPzN3Ion6p77hltZpfXX3uJW.jpg",
-      "releaseInfo": "1973",
-      "imdbRating": "7.5",
+      "description": "[W trakcie · 3 sez.]\n\nSprytny Kajko i potężny, lecz lękliwy Kokosz to dwaj słowiańscy wojowie, którzy na co dzień dbają o bezpieczeństwo grodu Mirmiłowo. Spokój osady nieustannie zakłócają Zbójcerze – bezwzględny, choć niezwykle pechowy zakon militarny pod wodzą",
+      "poster": "https://image.tmdb.org/t/p/w500/gCaXyDxZrPXKw2nP2x5JpkMEOTb.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/2huUTK4yuwnkZValk3XVGt6ukHm.jpg",
+      "releaseInfo": "2021",
+      "imdbRating": "6.3",
       "genres": [
-        "Dramat",
+        "Animacja",
+        "Familijny",
+        "Sci-Fi & Fantasy",
+        "Komedia",
         "Akcja i Przygoda"
       ]
     },
@@ -170,24 +188,6 @@
         "War & Politics",
         "Akcja i Przygoda",
         "Kryminał"
-      ]
-    },
-    {
-      "id": "tt13979288",
-      "type": "series",
-      "name": "Kajko i Kokosz",
-      "posterShape": "poster",
-      "description": "[W trakcie · 3 sez.]\n\nSprytny Kajko i potężny, lecz lękliwy Kokosz to dwaj słowiańscy wojowie, którzy na co dzień dbają o bezpieczeństwo grodu Mirmiłowo. Spokój osady nieustannie zakłócają Zbójcerze – bezwzględny, choć niezwykle pechowy zakon militarny pod wodzą",
-      "poster": "https://image.tmdb.org/t/p/w500/gCaXyDxZrPXKw2nP2x5JpkMEOTb.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/2huUTK4yuwnkZValk3XVGt6ukHm.jpg",
-      "releaseInfo": "2021",
-      "imdbRating": "6.3",
-      "genres": [
-        "Animacja",
-        "Familijny",
-        "Sci-Fi & Fantasy",
-        "Komedia",
-        "Akcja i Przygoda"
       ]
     },
     {
@@ -236,6 +236,21 @@
         "Dramat",
         "Akcja i Przygoda",
         "War & Politics"
+      ]
+    },
+    {
+      "id": "tt0069104",
+      "type": "series",
+      "name": "Podróż za jeden uśmiech",
+      "posterShape": "poster",
+      "description": "[Miniserial · 7 odc.]\n\nBohaterami są dwaj kuzyni, Duduś i Poldek. Po zakończeniu roku szkolnego wyjeżdżają na wakacje nad morze. Ojciec Poldka musi pilnie wyjechać służbowo, a ciotka Ania wybiera w ostatniej chwili wyjazd z ukochanym – chłopcy ruszą w podróż sami",
+      "poster": "https://image.tmdb.org/t/p/w500/rUPb2qjhACCOr27k33hqkZptgpr.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/a5WMZIPN1KljiPbJJgsZ0fQFa3i.jpg",
+      "releaseInfo": "1972",
+      "imdbRating": "7.4",
+      "genres": [
+        "Akcja i Przygoda",
+        "Familijny"
       ]
     }
   ]

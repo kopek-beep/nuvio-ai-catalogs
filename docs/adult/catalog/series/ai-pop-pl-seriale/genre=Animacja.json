@@ -1,6 +1,23 @@
 {
   "metas": [
     {
+      "id": "tt2861424",
+      "type": "series",
+      "name": "Rick i Morty",
+      "posterShape": "poster",
+      "description": "[W trakcie · 9 sez.]\n\nGłównymi bohaterami są dziadek i wnuczek. Dziadek, Rick, to szalony wynalazca, który podróżuje przez odległe światy z taką swobodą, z jaką inni dziadkowie spacerują po parku. Wnuczek, Morty, to zwykły dzieciak, zakochany w koleżance z klasy",
+      "poster": "https://image.tmdb.org/t/p/w500/uoWZzv4ZAE3va25VmscOjymXr2o.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/iFOkrSrJRwE27PwbyQeYLlMJXzw.jpg",
+      "releaseInfo": "2013",
+      "imdbRating": "9.0",
+      "genres": [
+        "Animacja",
+        "Komedia",
+        "Sci-Fi & Fantasy",
+        "Akcja i Przygoda"
+      ]
+    },
+    {
       "id": "tt0852863",
       "type": "series",
       "name": "Fineasz i Ferb",
@@ -49,37 +66,6 @@
       ]
     },
     {
-      "id": "tt1561755",
-      "type": "series",
-      "name": "Bob's Burgers",
-      "posterShape": "poster",
-      "description": "[W trakcie · 16 sez.]\n\nSerial opowiada o wzlotach i upadkach Boba, który wraz z pomocą żony i trójki dzieci prowadzi restaurację Bob’s Burgers. Bob ma wielkie plany, jednak jego rodzina nie daje sobie rady z prowadzeniem interesu. Pomimo kiepskiej lokalizacji i b",
-      "poster": "https://image.tmdb.org/t/p/w500/iIHsQe3Qjs3NH62HdamyQEPeqTR.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/2AVPwdHJsF044jT39akgLxxv2zx.jpg",
-      "releaseInfo": "2011",
-      "imdbRating": "8.2",
-      "genres": [
-        "Animacja",
-        "Komedia"
-      ]
-    },
-    {
-      "id": "tt6741278",
-      "type": "series",
-      "name": "NIEZWYCIĘŻONY",
-      "posterShape": "poster",
-      "description": "[W trakcie · 5 sez.]\n\nKiedy 17-letni Mark Grayson odziedzicza po ojcu supermoce, dołącza do niego w gronie najpotężniejszych superbohaterów na Ziemi. To spełnienie jego największych marzeń – ale wszystko zmienia się po pewnym wstrząsającym wydarzeniu.",
-      "poster": "https://image.tmdb.org/t/p/w500/lqUV2HyORKA4zdPCl7sGzgL9jXA.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/o5QLdLh4SDkY4yDncW0qTZXETdD.jpg",
-      "releaseInfo": "2021",
-      "imdbRating": "8.7",
-      "genres": [
-        "Animacja",
-        "Sci-Fi & Fantasy",
-        "Akcja i Przygoda"
-      ]
-    },
-    {
       "id": "tt0118375",
       "type": "series",
       "name": "Bobby kontra wapniaki",
@@ -89,6 +75,21 @@
       "background": "https://image.tmdb.org/t/p/w1280/4CSdS9p0AhLhxCo1hGuQINiE2Sa.jpg",
       "releaseInfo": "1997",
       "imdbRating": "7.6",
+      "genres": [
+        "Animacja",
+        "Komedia"
+      ]
+    },
+    {
+      "id": "tt1561755",
+      "type": "series",
+      "name": "Bob's Burgers",
+      "posterShape": "poster",
+      "description": "[W trakcie · 16 sez.]\n\nSerial opowiada o wzlotach i upadkach Boba, który wraz z pomocą żony i trójki dzieci prowadzi restaurację Bob’s Burgers. Bob ma wielkie plany, jednak jego rodzina nie daje sobie rady z prowadzeniem interesu. Pomimo kiepskiej lokalizacji i b",
+      "poster": "https://image.tmdb.org/t/p/w500/iIHsQe3Qjs3NH62HdamyQEPeqTR.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/2AVPwdHJsF044jT39akgLxxv2zx.jpg",
+      "releaseInfo": "2011",
+      "imdbRating": "8.2",
       "genres": [
         "Animacja",
         "Komedia"
@@ -141,6 +142,22 @@
         "Animacja",
         "Komedia",
         "Sci-Fi & Fantasy"
+      ]
+    },
+    {
+      "id": "tt0206512",
+      "type": "series",
+      "name": "SpongeBob Kanciastoporty",
+      "posterShape": "poster",
+      "description": "[W trakcie · 18 sez.]\n\nSpongeBob Kanciastoporty, czyli zabawna gąbka, która nosi kanciaste portki i mieszka w domku z ananasa na dnie Oceanu, w miejscowości Bikini Dolne. Jego największą życiową ambicją jest bycie najlepszym w Oceanie kucharzem, specjalistą w sma",
+      "poster": "https://image.tmdb.org/t/p/w500/nqclsLs0QXNJHbrAghwgBDOMhSu.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/f3f5OzzYd8m3zN47DAjKs0sbx00.jpg",
+      "releaseInfo": "1999",
+      "imdbRating": "8.2",
+      "genres": [
+        "Animacja",
+        "Komedia",
+        "Familijny"
       ]
     }
   ]

@@ -5,7 +5,7 @@
       "type": "series",
       "name": "Rojst",
       "posterShape": "poster",
-      "description": "✨ AI Pick: Gęsty, ponury kryminał retro osadzony w dusznych realiach lat 80.\n\n[Zakończony · 3 sez.]\n\nMiasteczkiem wstrząsa podwójne morderstwo. Gazeta „Kurier wieczorny\" przekazuje sprawę dwóm dziennikarzom, Witoldowi Wanyczowi oraz Piotrowi Zarzyckiemu. Dziennikarze rozpoczynają śledztwo na własną rękę.",
+      "description": "✨ AI Pick: Kultowy, gęsty klimat mrocznej polskiej prowincji i echa przeszłości.\n\n[Zakończony · 3 sez.]\n\nMiasteczkiem wstrząsa podwójne morderstwo. Gazeta „Kurier wieczorny\" przekazuje sprawę dwóm dziennikarzom, Witoldowi Wanyczowi oraz Piotrowi Zarzyckiemu. Dziennikarze rozpoczynają śledztwo na własną rękę.",
       "poster": "https://image.tmdb.org/t/p/w500/1AdqTJuBldsmHo7wHdW7gj8hA29.jpg",
       "background": "https://image.tmdb.org/t/p/w1280/4s2fWx42djw8qtYPbk9whNukpg0.jpg",
       "releaseInfo": "2018",
@@ -21,7 +21,7 @@
       "type": "series",
       "name": "Pakt",
       "posterShape": "poster",
-      "description": "✨ AI Pick: Współczesny, gęsty dramat śledczy uwikłany w polityczne układy.\n\n[Zakończony · 2 sez.]\n\nNieustępliwy dziennikarz śledczy wpada na trop powiązań na najwyższych szczeblach władzy.",
+      "description": "✨ AI Pick: Inteligentny thriller polityczny o korupcji na najwyższych szczeblach.\n\n[Zakończony · 2 sez.]\n\nNieustępliwy dziennikarz śledczy wpada na trop powiązań na najwyższych szczeblach władzy.",
       "poster": "https://image.tmdb.org/t/p/w500/b3v62ueEmrr9026OhyiKmJ11s0r.jpg",
       "background": "https://image.tmdb.org/t/p/w1280/fMwxffFMr2CW2qrSTLOPEJLCPkB.jpg",
       "releaseInfo": "2015",
@@ -37,7 +37,7 @@
       "type": "series",
       "name": "1983",
       "posterShape": "poster",
-      "description": "✨ AI Pick: Mroczna, alternatywna wizja historii Polski w gęstym klimacie political fiction.\n\n[Miniserial · 8 odc.]\n\nAtak terrorystyczny z 1983 roku pogrzebał polskie nadzieje na wyzwolenie i zapobiegł upadkowi ZSRR. 20 lat później zimna wojna trwa w najlepsze. Student prawa i skompromitowany oficer śledczy odkrywają spisek, który pozwolił utrzymać żelazn",
+      "description": "✨ AI Pick: Alternatywna historia Polski w ciężkim, dystopijnym klimacie szpiegowskim.\n\n[Miniserial · 8 odc.]\n\nAtak terrorystyczny z 1983 roku pogrzebał polskie nadzieje na wyzwolenie i zapobiegł upadkowi ZSRR. 20 lat później zimna wojna trwa w najlepsze. Student prawa i skompromitowany oficer śledczy odkrywają spisek, który pozwolił utrzymać żelazn",
       "poster": "https://image.tmdb.org/t/p/w500/zv2R0UvZ93hpeNcIkSKDeHtQC3S.jpg",
       "background": "https://image.tmdb.org/t/p/w1280/fFeUzsieVuARo6a3CQqw2dMw5T4.jpg",
       "releaseInfo": "2018",
@@ -64,22 +64,6 @@
       ]
     },
     {
-      "id": "tt14831240",
-      "type": "series",
-      "name": "Pajęczyna",
-      "posterShape": "poster",
-      "description": "[Miniserial · 7 odc.]\n\nPełen napięcia thriller, którego akcja toczy się równolegle w dwóch czasach: w 1978 oraz w 2010 roku.",
-      "poster": "https://image.tmdb.org/t/p/w500/A8xArv1Pw72Wkoi1O8cECKEAYiR.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/9yGtENGLzUfQqsvw4RNNsaiZwz1.jpg",
-      "releaseInfo": "2021",
-      "imdbRating": "6.9",
-      "genres": [
-        "Dramat",
-        "Kryminał",
-        "Tajemnica"
-      ]
-    },
-    {
       "id": "tt13495314",
       "type": "series",
       "name": "Otwórz oczy",
@@ -93,6 +77,22 @@
         "Sci-Fi & Fantasy",
         "Tajemnica",
         "Dramat"
+      ]
+    },
+    {
+      "id": "tt14831240",
+      "type": "series",
+      "name": "Pajęczyna",
+      "posterShape": "poster",
+      "description": "[Miniserial · 7 odc.]\n\nPełen napięcia thriller, którego akcja toczy się równolegle w dwóch czasach: w 1978 oraz w 2010 roku.",
+      "poster": "https://image.tmdb.org/t/p/w500/A8xArv1Pw72Wkoi1O8cECKEAYiR.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/9yGtENGLzUfQqsvw4RNNsaiZwz1.jpg",
+      "releaseInfo": "2021",
+      "imdbRating": "6.9",
+      "genres": [
+        "Dramat",
+        "Kryminał",
+        "Tajemnica"
       ]
     }
   ]

@@ -1,28 +1,11 @@
 {
   "metas": [
     {
-      "id": "tt0317705",
-      "type": "movie",
-      "name": "Iniemamocni",
-      "posterShape": "poster",
-      "description": "✨ AI Pick: Niezwykła rodzina superbohaterów wkracza do akcji w pełnej humoru przygodzie!\n\n🔊 PL dubbing lub lektor\n\nPan Parr, kiedyś znany powszechnie jako \"Iniemamocny\", oraz jego żona Helen, prowadzą życie emerytowanej pary superbohaterów. Zostali zmuszeni do zaniechania swej działalności piętnaście lat wcześniej i dziś spokojnie mieszkają na przedmieś",
-      "poster": "https://image.tmdb.org/t/p/w500/40JNHA9ACAimzP8fFoD8Lf80Eee.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/lxwzY9vNwjDgxWKt3zZ6zcU6rEJ.jpg",
-      "releaseInfo": "2004",
-      "imdbRating": "8.0",
-      "genres": [
-        "Akcja",
-        "Przygodowy",
-        "Animacja",
-        "Familijny"
-      ]
-    },
-    {
       "id": "tt0441773",
       "type": "movie",
       "name": "Kung Fu Panda",
       "posterShape": "poster",
-      "description": "✨ AI Pick: Zabawna i porywająca historia niezdarnej pandy, która zostaje mistrzem kung-fu.\n\n🔊 PL dubbing lub lektor\n\nOsadzona w legendarnym świecie starożytnych Chin, jest to opowieść o Po, bohaterze mimo woli, który wkracza w hermetyczny świat mistrzów sztuk walki ucząc się, że nie ma niczego niemożliwego, dla tego kto wierzy w sukces.",
+      "description": "✨ AI Pick: Śmieszna i pełna akcji opowieść o niezdarnym pandzie zostającym mistrzem kung-fu.\n\n🔊 PL dubbing lub lektor\n\nOsadzona w legendarnym świecie starożytnych Chin, jest to opowieść o Po, bohaterze mimo woli, który wkracza w hermetyczny świat mistrzów sztuk walki ucząc się, że nie ma niczego niemożliwego, dla tego kto wierzy w sukces.",
       "poster": "https://image.tmdb.org/t/p/w500/wWt4JYXTg5Wr3xBW2phBrMKgp3x.jpg",
       "background": "https://image.tmdb.org/t/p/w1280/qdthf9WrRDSaIkGVQGhhJ9pz1hn.jpg",
       "releaseInfo": "2008",
@@ -35,11 +18,28 @@
       ]
     },
     {
+      "id": "tt0317705",
+      "type": "movie",
+      "name": "Iniemamocni",
+      "posterShape": "poster",
+      "description": "✨ AI Pick: Świetne kino akcji z udziałem całej rodziny superbohaterów.\n\n🔊 PL dubbing lub lektor\n\nPan Parr, kiedyś znany powszechnie jako \"Iniemamocny\", oraz jego żona Helen, prowadzą życie emerytowanej pary superbohaterów. Zostali zmuszeni do zaniechania swej działalności piętnaście lat wcześniej i dziś spokojnie mieszkają na przedmieś",
+      "poster": "https://image.tmdb.org/t/p/w500/40JNHA9ACAimzP8fFoD8Lf80Eee.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/lxwzY9vNwjDgxWKt3zZ6zcU6rEJ.jpg",
+      "releaseInfo": "2004",
+      "imdbRating": "8.0",
+      "genres": [
+        "Akcja",
+        "Przygodowy",
+        "Animacja",
+        "Familijny"
+      ]
+    },
+    {
       "id": "tt1646971",
       "type": "movie",
       "name": "Jak wytresować smoka 2",
       "posterShape": "poster",
-      "description": "✨ AI Pick: Jeszcze więcej emocji, nowych smoków i wielkich podniebnych bitew!\n\n🔊 PL dubbing lub lektor\n\nW drugim rozdziale porywającej trylogii JAK WYTRESOWAĆ SMOKA powracamy do fantastycznego świata Czkawki i Szczerbatka w pięć lat po tym, jak udało im się zjednoczyć smoki i wikingów na wyspie Berk. Podczas gdy Astrid i pozostali biorą udzia",
+      "description": "🔊 PL dubbing lub lektor\n\nW drugim rozdziale porywającej trylogii JAK WYTRESOWAĆ SMOKA powracamy do fantastycznego świata Czkawki i Szczerbatka w pięć lat po tym, jak udało im się zjednoczyć smoki i wikingów na wyspie Berk. Podczas gdy Astrid i pozostali biorą udzia",
       "poster": "https://image.tmdb.org/t/p/w500/7wtG5mCra9HoNu8PWb9cAukQ03f.jpg",
       "background": "https://image.tmdb.org/t/p/w1280/8AAuJtCzaibYkbE0QVHc8EBsELB.jpg",
       "releaseInfo": "2014",
@@ -71,24 +71,6 @@
       ]
     },
     {
-      "id": "tt5109280",
-      "type": "movie",
-      "name": "Raya i ostatni smok",
-      "posterShape": "poster",
-      "description": "🔊 PL dubbing lub lektor\n\nNowy film Walt Disney Animation Studios – „Raya i ostatni smok” zabiera nas w podróż do mitycznej Kumandry, krainy, w której kiedyś, dawno, żyli obok siebie ludzie i smoki. Później, gdy światu zaczęła grozić zagłada, smoki poświęciły się dl",
-      "poster": "https://image.tmdb.org/t/p/w500/2tGKWLmGfC7Y1Vy5a4mUgHEfsqj.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/zmX7ObPaRfiCmY6LMalUb1bJDKj.jpg",
-      "releaseInfo": "2021",
-      "imdbRating": "7.3",
-      "genres": [
-        "Animacja",
-        "Akcja",
-        "Przygodowy",
-        "Fantasy",
-        "Familijny"
-      ]
-    },
-    {
       "id": "tt26743210",
       "type": "movie",
       "name": "Jak wytresować smoka",
@@ -106,20 +88,20 @@
       ]
     },
     {
-      "id": "tt21692408",
+      "id": "tt5109280",
       "type": "movie",
-      "name": "Kung Fu Panda 4",
+      "name": "Raya i ostatni smok",
       "posterShape": "poster",
-      "description": "🔊 PL dubbing lub lektor\n\nPo ostatnich niebezpiecznych przygodach, w których pokonał światowej klasy złoczyńców dzięki swojej niezrównanej odwadze i szalonym umiejętnościom sztuk walki, Po, Smoczy Wojownik zostaje wezwany przez przeznaczenie, aby... dać sobie już sp",
-      "poster": "https://image.tmdb.org/t/p/w500/kDp1vUBnMpe8ak4rjgl3cLELqjU.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/3ffPx9jqg0yj9y1KWeagT7D20CB.jpg",
-      "releaseInfo": "2024",
-      "imdbRating": "6.3",
+      "description": "🔊 PL dubbing lub lektor\n\nNowy film Walt Disney Animation Studios – „Raya i ostatni smok” zabiera nas w podróż do mitycznej Kumandry, krainy, w której kiedyś, dawno, żyli obok siebie ludzie i smoki. Później, gdy światu zaczęła grozić zagłada, smoki poświęciły się dl",
+      "poster": "https://image.tmdb.org/t/p/w500/2tGKWLmGfC7Y1Vy5a4mUgHEfsqj.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/zmX7ObPaRfiCmY6LMalUb1bJDKj.jpg",
+      "releaseInfo": "2021",
+      "imdbRating": "7.3",
       "genres": [
         "Animacja",
-        "Komedia",
-        "Przygodowy",
         "Akcja",
+        "Przygodowy",
+        "Fantasy",
         "Familijny"
       ]
     },
@@ -149,11 +131,29 @@
       "poster": "https://image.tmdb.org/t/p/w500/jB2YMUEq4xbQAcL2q1mhCcPeEFP.jpg",
       "background": "https://image.tmdb.org/t/p/w1280/zOpe0eHsq0A2NvNyBbtT6sj53qV.jpg",
       "releaseInfo": "2024",
-      "imdbRating": "6.8",
+      "imdbRating": "6.9",
       "genres": [
         "Akcja",
         "Sci-Fi",
         "Komedia",
+        "Familijny"
+      ]
+    },
+    {
+      "id": "tt21692408",
+      "type": "movie",
+      "name": "Kung Fu Panda 4",
+      "posterShape": "poster",
+      "description": "🔊 PL dubbing lub lektor\n\nPo ostatnich niebezpiecznych przygodach, w których pokonał światowej klasy złoczyńców dzięki swojej niezrównanej odwadze i szalonym umiejętnościom sztuk walki, Po, Smoczy Wojownik zostaje wezwany przez przeznaczenie, aby... dać sobie już sp",
+      "poster": "https://image.tmdb.org/t/p/w500/kDp1vUBnMpe8ak4rjgl3cLELqjU.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/3ffPx9jqg0yj9y1KWeagT7D20CB.jpg",
+      "releaseInfo": "2024",
+      "imdbRating": "6.3",
+      "genres": [
+        "Animacja",
+        "Komedia",
+        "Przygodowy",
+        "Akcja",
         "Familijny"
       ]
     },
@@ -205,24 +205,6 @@
       "genres": [
         "Akcja",
         "Sci-Fi",
-        "Komedia",
-        "Familijny"
-      ]
-    },
-    {
-      "id": "tt0448694",
-      "type": "movie",
-      "name": "Kot w butach",
-      "posterShape": "poster",
-      "description": "🔊 PL dubbing lub lektor\n\nPrzygody uwielbianego przez wszystkich kota… przyjaciela Shreka… Kot w Butach, który jako mistrz fechtunku organizuje napad, którego celem jest kradzież mitycznej gęsi znoszącej złote jaja. Główną rywalką Kota będzie Kitty Kociłapka. Zanim",
-      "poster": "https://image.tmdb.org/t/p/w500/bAhcjn8JukfJ56OYdvds2d5EgEU.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/c5MCkebYhFuhmi32x760HfcvLIO.jpg",
-      "releaseInfo": "2011",
-      "imdbRating": "6.6",
-      "genres": [
-        "Akcja",
-        "Przygodowy",
-        "Animacja",
         "Komedia",
         "Familijny"
       ]

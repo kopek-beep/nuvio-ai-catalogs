@@ -1,11 +1,27 @@
 {
   "metas": [
     {
+      "id": "tt0052080",
+      "type": "movie",
+      "name": "Popiół i diament",
+      "posterShape": "poster",
+      "description": "✨ AI Pick: Arcydzieło polskiej szkoły filmowej badające moralne rozdroża i tragizm pokolenia czasów wojennych.\n\nMłody akowiec, Maciek Chełmicki, otrzymuje rozkaz zastrzelenia sekretarza KW PPR. Zbieg okoliczności powoduje, że zabija kogoś innego. Spotykając się twarzą w twarz ze swoją ofiarą doznaje szoku. Staje przed koniecznością powtórzenia zamach",
+      "poster": "https://image.tmdb.org/t/p/w500/66yNLyK66WgySI7sZLXUfa7NRHp.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/1QlZ3Kge4bCH01V3VibxckeVIiu.jpg",
+      "releaseInfo": "1958",
+      "imdbRating": "7.7",
+      "genres": [
+        "Dramat",
+        "Wojenny",
+        "Romans"
+      ]
+    },
+    {
       "id": "tt0095467",
       "type": "movie",
       "name": "Krótki film o miłości",
       "posterShape": "poster",
-      "description": "✨ AI Pick: Bezkompromisowe studium samotności i trudnej, obsesyjnej bliskości.\n\nTomek ma dziewiętnaście lat, jest młodym, wrażliwym człowiekiem. Mieszka u matki swojego przyjaciela, który wyjechał z misją wojskową do Syrii. Wieczorami przez lunetę podgląda mieszkającą w pobliżu Magdę, piękną, dojrzałą kobietę. Odziera",
+      "description": "✨ AI Pick: Wnikliwe, powolne studiowanie ludzkiej samotności, obsesji i moralnej wrażliwości.\n\nTomek ma dziewiętnaście lat, jest młodym, wrażliwym człowiekiem. Mieszka u matki swojego przyjaciela, który wyjechał z misją wojskową do Syrii. Wieczorami przez lunetę podgląda mieszkającą w pobliżu Magdę, piękną, dojrzałą kobietę. Odziera",
       "poster": "https://image.tmdb.org/t/p/w500/ymx57aOHCwfIvZGmaGQFJ1HD32i.jpg",
       "background": "https://image.tmdb.org/t/p/w1280/mvPL6z8QFhmk67n6o7sNmU2J1fd.jpg",
       "releaseInfo": "1988",
@@ -20,7 +36,7 @@
       "type": "movie",
       "name": "Zimna wojna",
       "posterShape": "poster",
-      "description": "✨ AI Pick: Gęsty dramat o niemożliwej miłości w cieniu bezwzględnego systemu politycznego.\n\nKiedy dyrektor muzyczny nawiązuje z piosenkarką niemożliwy romans, próbuje ją nakłonić do ucieczki z komunistycznej Polski w czasie zimnej wojny lat 50. ubiegłego wieku.",
+      "description": "✨ AI Pick: Bezwzględna historia miłosna osadzona w cieniu politycznej opresji i emigracyjnego dramatu.\n\nKiedy dyrektor muzyczny nawiązuje z piosenkarką niemożliwy romans, próbuje ją nakłonić do ucieczki z komunistycznej Polski w czasie zimnej wojny lat 50. ubiegłego wieku.",
       "poster": "https://image.tmdb.org/t/p/w500/sGOfmWtt51jREOH6qh25hLJrS7h.jpg",
       "background": "https://image.tmdb.org/t/p/w1280/5z8LDc5XIxP57cUCHIsIkYFmVZf.jpg",
       "releaseInfo": "2018",
@@ -29,22 +45,6 @@
         "Romans",
         "Muzyczny",
         "Dramat"
-      ]
-    },
-    {
-      "id": "tt0052080",
-      "type": "movie",
-      "name": "Popiół i diament",
-      "posterShape": "poster",
-      "description": "✨ AI Pick: Klasyczny, tragiczny dramat o powojennych dylematach moralnych młodych konspiratorów.\n\nMłody akowiec, Maciek Chełmicki, otrzymuje rozkaz zastrzelenia sekretarza KW PPR. Zbieg okoliczności powoduje, że zabija kogoś innego. Spotykając się twarzą w twarz ze swoją ofiarą doznaje szoku. Staje przed koniecznością powtórzenia zamach",
-      "poster": "https://image.tmdb.org/t/p/w500/66yNLyK66WgySI7sZLXUfa7NRHp.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/1QlZ3Kge4bCH01V3VibxckeVIiu.jpg",
-      "releaseInfo": "1958",
-      "imdbRating": "7.7",
-      "genres": [
-        "Dramat",
-        "Wojenny",
-        "Romans"
       ]
     },
     {
@@ -181,21 +181,6 @@
       "background": "https://image.tmdb.org/t/p/w1280/jWdAGowjvKTEveFHteaMYJi0L8W.jpg",
       "releaseInfo": "2008",
       "imdbRating": "5.9",
-      "genres": [
-        "Komedia",
-        "Romans"
-      ]
-    },
-    {
-      "id": "tt5127398",
-      "type": "movie",
-      "name": "Planeta Singli",
-      "posterShape": "poster",
-      "description": "Ania jest uroczą, romantyczną, ale niezbyt pewną siebie nauczycielką, poszukującą idealnego mężczyzny na internetowych portalach randkowych. Przypadkiem, w walentynkowy wieczór, spotyka showmana Tomka, który prowadzi najpopularniejszy i naj",
-      "poster": "https://image.tmdb.org/t/p/w500/7bePLXgvcpj2xlQfT9CUwVE7QLy.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/yyWMsx7mqnHtuOk7afwXuKONucH.jpg",
-      "releaseInfo": "2016",
-      "imdbRating": "6.8",
       "genres": [
         "Komedia",
         "Romans"

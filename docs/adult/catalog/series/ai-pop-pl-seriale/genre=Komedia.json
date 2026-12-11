@@ -1,15 +1,30 @@
 {
   "metas": [
     {
-      "id": "tt1190689",
+      "id": "tt7660850",
       "type": "series",
-      "name": "Siostra Jackie",
+      "name": "Sukcesja",
       "posterShape": "poster",
-      "description": "✨ AI Pick: Gorzki i surowy portret uzależnionej pielęgniarki balansującej na krawędzi.\n\n[Zakończony · 7 sez.]\n\nJackie jest uzależnioną od narkotyków pielęgniarką, która balansuje pomiędzy wymagającym życiem zawodowym a problemami osobistymi.",
-      "poster": "https://image.tmdb.org/t/p/w500/efKrmVB9Jwmh6HxFjED6FyeOUpW.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/lyybuNTSkI4vJZdccpinuj7vxCU.jpg",
-      "releaseInfo": "2009",
-      "imdbRating": "7.9",
+      "description": "✨ AI Pick: Bezwzględna gra o władzę i toksyczne relacje w rodzinie właścicieli mediów.\n\n[Zakończony · 4 sez.]\n\nNieprzejednany i wpływowy Logan Roy twardą ręką zarządza należącą do rodziny, globalną korporacją medialną. Kendall Roy, jego starszy syn z drugiego małżeństwa, jest obecnie prezesem jednego z oddziałów firmy i oczywistym kandydatem na nast",
+      "poster": "https://image.tmdb.org/t/p/w500/3ahUzoluN5CCZJFuErT0hLRam3H.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/d87JXX3DLkRJMfm5StCmmnmhHuX.jpg",
+      "releaseInfo": "2018",
+      "imdbRating": "8.8",
+      "genres": [
+        "Dramat",
+        "Komedia"
+      ]
+    },
+    {
+      "id": "tt14452776",
+      "type": "series",
+      "name": "The Bear",
+      "posterShape": "poster",
+      "description": "✨ AI Pick: Dramat kulinarny pełen presji środowiskowej, nerwowego tempa i psychologicznego realizmu.\n\n[Zakończony · 5 sez.]\n\nCarmy, młody szef kuchni, powraca do Chicago, aby poprowadzić rodzinny biznes – bar z kanapkami. Próbując odmienić losy baru i siebie samego, pracuje z nieokrzesaną ekipą, która w końcu okazuje się być jego rodziną z wyboru.",
+      "poster": "https://image.tmdb.org/t/p/w500/eKfVzzEazSIjJMrw9ADa2x8ksLz.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/aJtG4txtmiRHwAAqENQHZvBs6kY.jpg",
+      "releaseInfo": "2022",
+      "imdbRating": "8.5",
       "genres": [
         "Dramat",
         "Komedia"
@@ -32,21 +47,6 @@
       ]
     },
     {
-      "id": "tt14452776",
-      "type": "series",
-      "name": "The Bear",
-      "posterShape": "poster",
-      "description": "[Zakończony · 5 sez.]\n\nCarmy, młody szef kuchni, powraca do Chicago, aby poprowadzić rodzinny biznes – bar z kanapkami. Próbując odmienić losy baru i siebie samego, pracuje z nieokrzesaną ekipą, która w końcu okazuje się być jego rodziną z wyboru.",
-      "poster": "https://image.tmdb.org/t/p/w500/eKfVzzEazSIjJMrw9ADa2x8ksLz.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/aJtG4txtmiRHwAAqENQHZvBs6kY.jpg",
-      "releaseInfo": "2022",
-      "imdbRating": "8.5",
-      "genres": [
-        "Dramat",
-        "Komedia"
-      ]
-    },
-    {
       "id": "tt0386676",
       "type": "series",
       "name": "Biuro",
@@ -56,6 +56,35 @@
       "background": "https://image.tmdb.org/t/p/w1280/bY2J2Jq8rSrKm5xCFtzYzqFh44o.jpg",
       "releaseInfo": "2005",
       "imdbRating": "9.0",
+      "genres": [
+        "Komedia"
+      ]
+    },
+    {
+      "id": "tt10986410",
+      "type": "series",
+      "name": "Ted Lasso",
+      "posterShape": "poster",
+      "description": "[W trakcie · 4 sez.]\n\nTed Lasso, trener futbolu amerykańskiego, przeprowadza się do Anglii, by, pomimo braku doświadczenia, prowadzić drużynę piłkarską. Czy cyniczni zawodnicy i zwątpieni kibice docenią metody Teda?",
+      "poster": "https://image.tmdb.org/t/p/w500/uRHsiw1wLxPHFXkkv4Ix1s0O6f4.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/nE94ejEbzNCU48bW1oju0dqBONz.jpg",
+      "releaseInfo": "2020",
+      "imdbRating": "8.7",
+      "genres": [
+        "Dramat",
+        "Komedia"
+      ]
+    },
+    {
+      "id": "tt1442437",
+      "type": "series",
+      "name": "Współczesna rodzina",
+      "posterShape": "poster",
+      "description": "[Zakończony · 11 sez.]\n\nSerial opowiada o losach wielopokoleniowej i wielokulturowej amerykańskiej rodziny, której głową jest Jay Pritchett. Jay przeżywa kryzys wieku średniego i po rozwodzie żeni się z dużo od siebie młodszą Kolumbijką, Glorią, adoptując przy oka",
+      "poster": "https://image.tmdb.org/t/p/w500/9vAuFHqJpuwav4MUW7JbC4BbXf8.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/nO7EzksrBzlNpAg5rgv8HzaBIkx.jpg",
+      "releaseInfo": "2009",
+      "imdbRating": "8.5",
       "genres": [
         "Komedia"
       ]
@@ -89,34 +118,6 @@
       ]
     },
     {
-      "id": "tt1442437",
-      "type": "series",
-      "name": "Współczesna rodzina",
-      "posterShape": "poster",
-      "description": "[Zakończony · 11 sez.]\n\nSerial opowiada o losach wielopokoleniowej i wielokulturowej amerykańskiej rodziny, której głową jest Jay Pritchett. Jay przeżywa kryzys wieku średniego i po rozwodzie żeni się z dużo od siebie młodszą Kolumbijką, Glorią, adoptując przy oka",
-      "poster": "https://image.tmdb.org/t/p/w500/9vAuFHqJpuwav4MUW7JbC4BbXf8.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/nO7EzksrBzlNpAg5rgv8HzaBIkx.jpg",
-      "releaseInfo": "2009",
-      "imdbRating": "8.5",
-      "genres": [
-        "Komedia"
-      ]
-    },
-    {
-      "id": "tt0460649",
-      "type": "series",
-      "name": "Jak poznałem waszą matkę",
-      "posterShape": "poster",
-      "description": "[Zakończony · 9 sez.]\n\n\"How I Met Your Mother\" to telewizyjny serial komediowy, opowiadający o (nie)szczęśliwych próbach \"zdobycia\" odpowiedniej narzeczonej przez Teda, głównego bohatera. Poznajemy go w momencie, kiedy jego najlepszy przyjaciel Marshall, student",
-      "poster": "https://image.tmdb.org/t/p/w500/b34jPzmB0wZy7EjUZoleXOl2RRI.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/3f8aW6vcYRP6mTZdgXm83BiuB9t.jpg",
-      "releaseInfo": "2005",
-      "imdbRating": "8.3",
-      "genres": [
-        "Komedia"
-      ]
-    },
-    {
       "id": "tt0098904",
       "type": "series",
       "name": "Kroniki Seinfelda",
@@ -126,20 +127,6 @@
       "background": "https://image.tmdb.org/t/p/w1280/tMRdEsMg9MyXAkcufK9YJEeIaNW.jpg",
       "releaseInfo": "1989",
       "imdbRating": "8.8",
-      "genres": [
-        "Komedia"
-      ]
-    },
-    {
-      "id": "tt1826940",
-      "type": "series",
-      "name": "Jess i chłopaki",
-      "posterShape": "poster",
-      "description": "[Zakończony · 7 sez.]\n\nSerial w komediowy sposób opowiada o przejściach, z jakimi Jessica Day musi poradzić sobie po tym, jak jej chłopak niespodziewanie z nią zerwał. Pomagają jej w tym trzej nowi współlokatorzy: barman Nick, profesjonalny uwodziciel Schmidt i b",
-      "poster": "https://image.tmdb.org/t/p/w500/zCphfbBOn8pev73mu4PslbUgnuL.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/959IFVeGqz2M6qGvQ1RxN2r6Mq6.jpg",
-      "releaseInfo": "2011",
-      "imdbRating": "7.8",
       "genres": [
         "Komedia"
       ]
@@ -159,6 +146,20 @@
       ]
     },
     {
+      "id": "tt0460649",
+      "type": "series",
+      "name": "Jak poznałem waszą matkę",
+      "posterShape": "poster",
+      "description": "[Zakończony · 9 sez.]\n\n\"How I Met Your Mother\" to telewizyjny serial komediowy, opowiadający o (nie)szczęśliwych próbach \"zdobycia\" odpowiedniej narzeczonej przez Teda, głównego bohatera. Poznajemy go w momencie, kiedy jego najlepszy przyjaciel Marshall, student",
+      "poster": "https://image.tmdb.org/t/p/w500/b34jPzmB0wZy7EjUZoleXOl2RRI.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/3f8aW6vcYRP6mTZdgXm83BiuB9t.jpg",
+      "releaseInfo": "2005",
+      "imdbRating": "8.3",
+      "genres": [
+        "Komedia"
+      ]
+    },
+    {
       "id": "tt1439629",
       "type": "series",
       "name": "Community",
@@ -168,6 +169,20 @@
       "background": "https://image.tmdb.org/t/p/w1280/1xRfgONYmK3T6FSmbtcuo8eyxVt.jpg",
       "releaseInfo": "2009",
       "imdbRating": "8.5",
+      "genres": [
+        "Komedia"
+      ]
+    },
+    {
+      "id": "tt1826940",
+      "type": "series",
+      "name": "Jess i chłopaki",
+      "posterShape": "poster",
+      "description": "[Zakończony · 7 sez.]\n\nSerial w komediowy sposób opowiada o przejściach, z jakimi Jessica Day musi poradzić sobie po tym, jak jej chłopak niespodziewanie z nią zerwał. Pomagają jej w tym trzej nowi współlokatorzy: barman Nick, profesjonalny uwodziciel Schmidt i b",
+      "poster": "https://image.tmdb.org/t/p/w500/zCphfbBOn8pev73mu4PslbUgnuL.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/959IFVeGqz2M6qGvQ1RxN2r6Mq6.jpg",
+      "releaseInfo": "2011",
+      "imdbRating": "7.8",
       "genres": [
         "Komedia"
       ]
@@ -184,6 +199,37 @@
       "imdbRating": "8.5",
       "genres": [
         "Dramat",
+        "Komedia"
+      ]
+    },
+    {
+      "id": "tt2861424",
+      "type": "series",
+      "name": "Rick i Morty",
+      "posterShape": "poster",
+      "description": "[W trakcie · 9 sez.]\n\nGłównymi bohaterami są dziadek i wnuczek. Dziadek, Rick, to szalony wynalazca, który podróżuje przez odległe światy z taką swobodą, z jaką inni dziadkowie spacerują po parku. Wnuczek, Morty, to zwykły dzieciak, zakochany w koleżance z klasy",
+      "poster": "https://image.tmdb.org/t/p/w500/uoWZzv4ZAE3va25VmscOjymXr2o.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/iFOkrSrJRwE27PwbyQeYLlMJXzw.jpg",
+      "releaseInfo": "2013",
+      "imdbRating": "9.0",
+      "genres": [
+        "Animacja",
+        "Komedia",
+        "Sci-Fi & Fantasy",
+        "Akcja i Przygoda"
+      ]
+    },
+    {
+      "id": "tt4087032",
+      "type": "series",
+      "name": "Good Mythical Morning",
+      "posterShape": "poster",
+      "description": "[W trakcie · 31 sez.]\n\nTwo \"Internetainers\" (Rhett & Link) go far out and do the weirdest things, giving you a daily dose of casual comedy every Monday-Friday.",
+      "poster": "https://image.tmdb.org/t/p/w500/jMpBQr2aNOFAI6wsC47zsOG6qOh.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/hvFCS0dMeC3ffiF4uYTKzUAkvYL.jpg",
+      "releaseInfo": "2012",
+      "imdbRating": "8.7",
+      "genres": [
         "Komedia"
       ]
     },
@@ -205,17 +251,19 @@
       ]
     },
     {
-      "id": "tt4087032",
+      "id": "tt11691774",
       "type": "series",
-      "name": "Good Mythical Morning",
+      "name": "Zbrodnie po sąsiedzku",
       "posterShape": "poster",
-      "description": "[W trakcie · 31 sez.]\n\nTwo \"Internetainers\" (Rhett & Link) go far out and do the weirdest things, giving you a daily dose of casual comedy every Monday-Friday.",
-      "poster": "https://image.tmdb.org/t/p/w500/jMpBQr2aNOFAI6wsC47zsOG6qOh.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/hvFCS0dMeC3ffiF4uYTKzUAkvYL.jpg",
-      "releaseInfo": "2012",
-      "imdbRating": "8.7",
+      "description": "[W trakcie · 6 sez.]\n\nSerial śledzi losy trójki nieznajomych, których łączy obsesja na punkcie true cime i którzy nagle wplątują się w prawdziwą zbrodnię, gdy badają tajemniczą śmierć sąsiada z ich nowojorskiego apartamentowca.",
+      "poster": "https://image.tmdb.org/t/p/w500/wNHmsspHALZ7D9FVdGQU4sxaq85.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/WCnEPf4ZNPjszndmrFlDxZ5Uvd.jpg",
+      "releaseInfo": "2021",
+      "imdbRating": "8.0",
       "genres": [
-        "Komedia"
+        "Komedia",
+        "Tajemnica",
+        "Kryminał"
       ]
     },
     {
@@ -259,37 +307,6 @@
       "background": "https://image.tmdb.org/t/p/w1280/9AeiA1XtP5sel2tAf9LaGeUjhDb.jpg",
       "releaseInfo": "2013",
       "imdbRating": "8.4",
-      "genres": [
-        "Komedia",
-        "Kryminał"
-      ]
-    },
-    {
-      "id": "tt11691774",
-      "type": "series",
-      "name": "Zbrodnie po sąsiedzku",
-      "posterShape": "poster",
-      "description": "[W trakcie · 6 sez.]\n\nSerial śledzi losy trójki nieznajomych, których łączy obsesja na punkcie true cime i którzy nagle wplątują się w prawdziwą zbrodnię, gdy badają tajemniczą śmierć sąsiada z ich nowojorskiego apartamentowca.",
-      "poster": "https://image.tmdb.org/t/p/w500/wNHmsspHALZ7D9FVdGQU4sxaq85.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/WCnEPf4ZNPjszndmrFlDxZ5Uvd.jpg",
-      "releaseInfo": "2021",
-      "imdbRating": "8.0",
-      "genres": [
-        "Komedia",
-        "Tajemnica",
-        "Kryminał"
-      ]
-    },
-    {
-      "id": "tt15203646",
-      "type": "series",
-      "name": "Małpi biznes",
-      "posterShape": "poster",
-      "description": "[W trakcie · 2 sez.]\n\nByły detektyw, a obecnie kontroler w branży gastronomicznej na południowej Florydzie zostaje wciągnięty w świat pełen chciwości i korupcji, gdy turysta znajduje odcięte ramię podczas wędkowania. Pojawia się też małpa.",
-      "poster": "https://image.tmdb.org/t/p/w500/gU96A8DOp7uheyDSfJGAKwlQgXk.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/p9pvP3f2e5IeR6HOwqwumEU38lh.jpg",
-      "releaseInfo": "2024",
-      "imdbRating": "7.4",
       "genres": [
         "Komedia",
         "Kryminał"
@@ -343,15 +360,15 @@
       ]
     },
     {
-      "id": "tt1561755",
+      "id": "tt0118375",
       "type": "series",
-      "name": "Bob's Burgers",
+      "name": "Bobby kontra wapniaki",
       "posterShape": "poster",
-      "description": "[W trakcie · 16 sez.]\n\nSerial opowiada o wzlotach i upadkach Boba, który wraz z pomocą żony i trójki dzieci prowadzi restaurację Bob’s Burgers. Bob ma wielkie plany, jednak jego rodzina nie daje sobie rady z prowadzeniem interesu. Pomimo kiepskiej lokalizacji i b",
-      "poster": "https://image.tmdb.org/t/p/w500/iIHsQe3Qjs3NH62HdamyQEPeqTR.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/2AVPwdHJsF044jT39akgLxxv2zx.jpg",
-      "releaseInfo": "2011",
-      "imdbRating": "8.2",
+      "description": "[W trakcie · 15 sez.]\n\nSerial przedstawia życie i czasy Hanka Hilla oraz jego rodziny i sąsiadów zamieszkujących przedmieścia fikcyjnego miasteczka Arlen. Hank jest pracowitym, oddanym rodzinie mężczyzną, który pracuje na stanowisku zastępcy kierownika w firmie S",
+      "poster": "https://image.tmdb.org/t/p/w500/c0ZcXh05uWbIwbghZyNFfyLvBY0.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/4CSdS9p0AhLhxCo1hGuQINiE2Sa.jpg",
+      "releaseInfo": "1997",
+      "imdbRating": "7.6",
       "genres": [
         "Animacja",
         "Komedia"
@@ -373,32 +390,17 @@
       ]
     },
     {
-      "id": "tt0118375",
+      "id": "tt1561755",
       "type": "series",
-      "name": "Bobby kontra wapniaki",
+      "name": "Bob's Burgers",
       "posterShape": "poster",
-      "description": "[W trakcie · 15 sez.]\n\nSerial przedstawia życie i czasy Hanka Hilla oraz jego rodziny i sąsiadów zamieszkujących przedmieścia fikcyjnego miasteczka Arlen. Hank jest pracowitym, oddanym rodzinie mężczyzną, który pracuje na stanowisku zastępcy kierownika w firmie S",
-      "poster": "https://image.tmdb.org/t/p/w500/c0ZcXh05uWbIwbghZyNFfyLvBY0.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/4CSdS9p0AhLhxCo1hGuQINiE2Sa.jpg",
-      "releaseInfo": "1997",
-      "imdbRating": "7.6",
+      "description": "[W trakcie · 16 sez.]\n\nSerial opowiada o wzlotach i upadkach Boba, który wraz z pomocą żony i trójki dzieci prowadzi restaurację Bob’s Burgers. Bob ma wielkie plany, jednak jego rodzina nie daje sobie rady z prowadzeniem interesu. Pomimo kiepskiej lokalizacji i b",
+      "poster": "https://image.tmdb.org/t/p/w500/iIHsQe3Qjs3NH62HdamyQEPeqTR.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/2AVPwdHJsF044jT39akgLxxv2zx.jpg",
+      "releaseInfo": "2011",
+      "imdbRating": "8.2",
       "genres": [
         "Animacja",
-        "Komedia"
-      ]
-    },
-    {
-      "id": "tt10986410",
-      "type": "series",
-      "name": "Ted Lasso",
-      "posterShape": "poster",
-      "description": "[W trakcie · 4 sez.]\n\nTed Lasso, trener futbolu amerykańskiego, przeprowadza się do Anglii, by, pomimo braku doświadczenia, prowadzić drużynę piłkarską. Czy cyniczni zawodnicy i zwątpieni kibice docenią metody Teda?",
-      "poster": "https://image.tmdb.org/t/p/w500/uRHsiw1wLxPHFXkkv4Ix1s0O6f4.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/nE94ejEbzNCU48bW1oju0dqBONz.jpg",
-      "releaseInfo": "2020",
-      "imdbRating": "8.7",
-      "genres": [
-        "Dramat",
         "Komedia"
       ]
     },
@@ -420,18 +422,33 @@
       ]
     },
     {
-      "id": "tt0106004",
+      "id": "tt0247102",
       "type": "series",
-      "name": "Frasier",
+      "name": "Przyjaciółki",
       "posterShape": "poster",
-      "description": "[Zakończony · 11 sez.]\n\nEkscentryczny terapeuta z Bostonu przeprowadza się do Seattle, aby zacząć życie od nowa. Dzieli się wiedzą w swoim programie radiowym i przeżywa problemy w życiu prywatnym.",
-      "poster": "https://image.tmdb.org/t/p/w500/gYAb6GCVEFsU9hzMCG5rxaxoIv3.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/4FqKFhF4BrNsrK3EdRpVJofVqCp.jpg",
-      "releaseInfo": "1993",
-      "imdbRating": "8.2",
+      "description": "[Zakończony · 8 sez.]\n\nA friend group of black women face life's tests and triumphs together. From dating to divorce, and friends to family to relationships, Joan, Maya, Lynn and Toni support each other despite their differing backgrounds.",
+      "poster": "https://image.tmdb.org/t/p/w500/buFnsyWEg4pPR7dco5Vbsm6HCIY.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/lJEItmoc7bdqvA0yS5quuBIwW0N.jpg",
+      "releaseInfo": "2000",
+      "imdbRating": "7.5",
+      "genres": [
+        "Dramat",
+        "Komedia"
+      ]
+    },
+    {
+      "id": "tt15203646",
+      "type": "series",
+      "name": "Małpi biznes",
+      "posterShape": "poster",
+      "description": "[W trakcie · 2 sez.]\n\nByły detektyw, a obecnie kontroler w branży gastronomicznej na południowej Florydzie zostaje wciągnięty w świat pełen chciwości i korupcji, gdy turysta znajduje odcięte ramię podczas wędkowania. Pojawia się też małpa.",
+      "poster": "https://image.tmdb.org/t/p/w500/gU96A8DOp7uheyDSfJGAKwlQgXk.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/p9pvP3f2e5IeR6HOwqwumEU38lh.jpg",
+      "releaseInfo": "2024",
+      "imdbRating": "7.4",
       "genres": [
         "Komedia",
-        "Familijny"
+        "Kryminał"
       ]
     },
     {
@@ -452,17 +469,18 @@
       ]
     },
     {
-      "id": "tt0264235",
+      "id": "tt0106004",
       "type": "series",
-      "name": "Pohamuj entuzjazm",
+      "name": "Frasier",
       "posterShape": "poster",
-      "description": "[Zakończony · 12 sez.]\n\nZwariowana, nieskryptowana komiczna wizja Larry'ego Davida, który gra samego siebie w równoległym wszechświecie, w którym nie może zrobić niczego dobrze, a według jego standardów nikt inny nie może.",
-      "poster": "https://image.tmdb.org/t/p/w500/70uCNlHhlDEspgmYm71kLTzyjGB.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/u98PeujOJCXCowph9mxRzo9Nw1s.jpg",
-      "releaseInfo": "2000",
-      "imdbRating": "8.8",
+      "description": "[Zakończony · 11 sez.]\n\nEkscentryczny terapeuta z Bostonu przeprowadza się do Seattle, aby zacząć życie od nowa. Dzieli się wiedzą w swoim programie radiowym i przeżywa problemy w życiu prywatnym.",
+      "poster": "https://image.tmdb.org/t/p/w500/gYAb6GCVEFsU9hzMCG5rxaxoIv3.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/4FqKFhF4BrNsrK3EdRpVJofVqCp.jpg",
+      "releaseInfo": "1993",
+      "imdbRating": "8.2",
       "genres": [
-        "Komedia"
+        "Komedia",
+        "Familijny"
       ]
     },
     {
@@ -483,6 +501,37 @@
       ]
     },
     {
+      "id": "tt0264235",
+      "type": "series",
+      "name": "Pohamuj entuzjazm",
+      "posterShape": "poster",
+      "description": "[Zakończony · 12 sez.]\n\nZwariowana, nieskryptowana komiczna wizja Larry'ego Davida, który gra samego siebie w równoległym wszechświecie, w którym nie może zrobić niczego dobrze, a według jego standardów nikt inny nie może.",
+      "poster": "https://image.tmdb.org/t/p/w500/70uCNlHhlDEspgmYm71kLTzyjGB.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/u98PeujOJCXCowph9mxRzo9Nw1s.jpg",
+      "releaseInfo": "2000",
+      "imdbRating": "8.8",
+      "genres": [
+        "Komedia"
+      ]
+    },
+    {
+      "id": "tt0312172",
+      "type": "series",
+      "name": "Detektyw Monk",
+      "posterShape": "poster",
+      "description": "[Zakończony · 8 sez.]\n\nAdrian Monk jest bardzo dobrym detektywem. Cierpi on jednak na pewne zaburzenie psychiczne, które pojawiło się po tragicznym i nierozwikłanym morderstwie żony. Przez to też skończył swoją karierę jako policjant w wydziale zabójstw. Monk nab",
+      "poster": "https://image.tmdb.org/t/p/w500/3axGMbUecXXOPSeG47v2i9wK5y5.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/dMY7XUfEAK0Rl8hsgc8ufEOaiZ2.jpg",
+      "releaseInfo": "2002",
+      "imdbRating": "8.1",
+      "genres": [
+        "Dramat",
+        "Komedia",
+        "Kryminał",
+        "Tajemnica"
+      ]
+    },
+    {
       "id": "tt0149460",
       "type": "series",
       "name": "Futurama",
@@ -496,6 +545,38 @@
         "Animacja",
         "Komedia",
         "Sci-Fi & Fantasy"
+      ]
+    },
+    {
+      "id": "tt0206512",
+      "type": "series",
+      "name": "SpongeBob Kanciastoporty",
+      "posterShape": "poster",
+      "description": "[W trakcie · 18 sez.]\n\nSpongeBob Kanciastoporty, czyli zabawna gąbka, która nosi kanciaste portki i mieszka w domku z ananasa na dnie Oceanu, w miejscowości Bikini Dolne. Jego największą życiową ambicją jest bycie najlepszym w Oceanie kucharzem, specjalistą w sma",
+      "poster": "https://image.tmdb.org/t/p/w500/nqclsLs0QXNJHbrAghwgBDOMhSu.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/f3f5OzzYd8m3zN47DAjKs0sbx00.jpg",
+      "releaseInfo": "1999",
+      "imdbRating": "8.2",
+      "genres": [
+        "Animacja",
+        "Komedia",
+        "Familijny"
+      ]
+    },
+    {
+      "id": "tt6226232",
+      "type": "series",
+      "name": "Młody Sheldon",
+      "posterShape": "poster",
+      "description": "[Zakończony · 7 sez.]\n\nDzieciństwo Sheldona Coopera - geniusza znanego z serialu „Teoria wielkiego podrywu”.",
+      "poster": "https://image.tmdb.org/t/p/w500/rRcNivaUUlH7DLWA0WcZsr3UBDX.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/nlDBlCtorM7nx130wYnfR5ZmyLX.jpg",
+      "releaseInfo": "2017",
+      "imdbRating": "7.8",
+      "genres": [
+        "Komedia",
+        "Familijny",
+        "Dramat"
       ]
     }
   ]
