@@ -5,7 +5,7 @@
       "type": "movie",
       "name": "Kolory zła: Czerwień",
       "posterShape": "poster",
-      "description": "✨ AI Pick: Mroczny i tajemniczy kryminał z Trójmiasta, skupiony na ludzkich słabościach i mrocznych zakamarkach psychiki.\n\nTrójmiejska plaża staje się miejscem dramatycznego odkrycia, gdy morze wyrzuca na brzeg ciało młodej dziewczyny. Nietypowe okaleczenia ofiary wskazują na morderstwo. Na czele dochodzenia staje ambitny i nieustępliwy prokurator, Leopold Bils",
+      "description": "✨ AI Pick: Trójmiejski kryminał z mrocznym klimatem i skomplikowaną warstwą moralną.\n\nTrójmiejska plaża staje się miejscem dramatycznego odkrycia, gdy morze wyrzuca na brzeg ciało młodej dziewczyny. Nietypowe okaleczenia ofiary wskazują na morderstwo. Na czele dochodzenia staje ambitny i nieustępliwy prokurator, Leopold Bils",
       "poster": "https://image.tmdb.org/t/p/w500/itctXNhSAokPBITlz5WtqF64gxQ.jpg",
       "background": "https://image.tmdb.org/t/p/w1280/cLXvsCO4KfWSLaXPnJF9GL0NKeg.jpg",
       "releaseInfo": "2024",
@@ -21,7 +21,7 @@
       "type": "movie",
       "name": "Napad",
       "posterShape": "poster",
-      "description": "✨ AI Pick: Ponury kryminał osadzony w mrocznych realiach, w którym dawne grzechy powracają ze zdwojoną siłą.\n\nProkuratorka szuka pomocy u zwolnionego ze służby policjanta, oferując mu szansę na powrót do dawnego życia w zamian za rozwiązanie sprawy napadu na bank.",
+      "description": "✨ AI Pick: Surowy kryminał o skomplikowanych powiązaniach dawnego systemu i sprawiedliwości.\n\nProkuratorka szuka pomocy u zwolnionego ze służby policjanta, oferując mu szansę na powrót do dawnego życia w zamian za rozwiązanie sprawy napadu na bank.",
       "poster": "https://image.tmdb.org/t/p/w500/rg5mbCEUGHormBTeGqVVWxiwZg2.jpg",
       "background": "https://image.tmdb.org/t/p/w1280/ycOPrw6Pr4i7GBvryrrgTNYiD5u.jpg",
       "releaseInfo": "2024",
@@ -31,27 +31,11 @@
       ]
     },
     {
-      "id": "tt28366647",
-      "type": "movie",
-      "name": "Freestyle",
-      "posterShape": "poster",
-      "description": "✨ AI Pick: Uliczny dramat kryminalny o desperackiej walce o przetrwanie i realizacji marzeń.\n\nPróbując zarobić na nagranie debiutanckiej płyty, obiecujący uliczny raper i jego przyjaciel wpadają w tarapaty, kiedy duża transakcja sprzedaży narkotyków kończy się dla nich totalną katastrofą.",
-      "poster": "https://image.tmdb.org/t/p/w500/x6HrGmmpVUX8XBI9Vg4hbSsdBCX.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/xsnpgM2Si1hG7daLP1XE7uAfKKH.jpg",
-      "releaseInfo": "2023",
-      "imdbRating": "4.8",
-      "genres": [
-        "Kryminał",
-        "Akcja",
-        "Thriller"
-      ]
-    },
-    {
       "id": "tt16453244",
       "type": "movie",
       "name": "Jak pokochałam gangstera",
       "posterShape": "poster",
-      "description": "✨ AI Pick: Złożona i bezkompromisowa historia wzlotu oraz upadku polskiego świata przestępczego.\n\nTajemnicza kobieta opowiada o wzlocie i upadku Nikodema „Nikosia” Skotarczaka, jednego z największych gangsterów w historii Polski.",
+      "description": "✨ AI Pick: Mroczna opowieść kryminalna o wzlocie i upadku polskiego świata przestępczego.\n\nTajemnicza kobieta opowiada o wzlocie i upadku Nikodema „Nikosia” Skotarczaka, jednego z największych gangsterów w historii Polski.",
       "poster": "https://image.tmdb.org/t/p/w500/soi6il6kwDZHUZSndc1HE91nGdz.jpg",
       "background": "https://image.tmdb.org/t/p/w1280/xJq12neztP7mfDNorwkJGSMbIB4.jpg",
       "releaseInfo": "2022",
@@ -60,6 +44,22 @@
         "Kryminał",
         "Akcja",
         "Dramat"
+      ]
+    },
+    {
+      "id": "tt28366647",
+      "type": "movie",
+      "name": "Freestyle",
+      "posterShape": "poster",
+      "description": "Próbując zarobić na nagranie debiutanckiej płyty, obiecujący uliczny raper i jego przyjaciel wpadają w tarapaty, kiedy duża transakcja sprzedaży narkotyków kończy się dla nich totalną katastrofą.",
+      "poster": "https://image.tmdb.org/t/p/w500/x6HrGmmpVUX8XBI9Vg4hbSsdBCX.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/xsnpgM2Si1hG7daLP1XE7uAfKKH.jpg",
+      "releaseInfo": "2023",
+      "imdbRating": "4.8",
+      "genres": [
+        "Kryminał",
+        "Akcja",
+        "Thriller"
       ]
     },
     {

@@ -5,7 +5,7 @@
       "type": "movie",
       "name": "Przymierze",
       "posterShape": "poster",
-      "description": "✨ AI Pick: Surowe kino wojenne o braterstwie i zmaganiach na zgliszczach afgańskiego konfliktu.\n\nPodczas swojej ostatniej tury w Afganistanie sierżant John Kinley wraz ze swoim oddziałem wpadają w zasadzkę. Afgański tłumacz Ahmed ratuje życie Johna i razem udaje im się dotrzeć na amerykańską ziemię. Po jakimś czasie Kinley dowiaduje si",
+      "description": "✨ AI Pick: Surowa opowieść o braterstwie broni, lojalności i przetrwaniu w strefie konfliktu.\n\nPodczas swojej ostatniej tury w Afganistanie sierżant John Kinley wraz ze swoim oddziałem wpadają w zasadzkę. Afgański tłumacz Ahmed ratuje życie Johna i razem udaje im się dotrzeć na amerykańską ziemię. Po jakimś czasie Kinley dowiaduje si",
       "poster": "https://image.tmdb.org/t/p/w500/kVG8zFFYrpyYLoHChuEeOGAd6Ru.jpg",
       "background": "https://image.tmdb.org/t/p/w1280/eTvN54pd83TrSEOz6wbsXEJktCV.jpg",
       "releaseInfo": "2023",
@@ -21,7 +21,7 @@
       "type": "movie",
       "name": "Anatomia upadku",
       "posterShape": "poster",
-      "description": "✨ AI Pick: Gęsty dramat sądowy w alpejskiej scenerii, rozkładający na czynniki pierwsze psychikę ludzką.\n\nGdy spokojne życie rodziny we francuskich Alpach przerywa tragedia, a żonę podejrzewa się o zabójstwo męża, ich pozornie szczęśliwy związek zostaje poddany wnikliwej - i brutalnej - wiwisekcji.",
+      "description": "✨ AI Pick: Wnikliwe studium moralnej szarej strefy i rozpadu relacji w alpejskiej scenerii.\n\nGdy spokojne życie rodziny we francuskich Alpach przerywa tragedia, a żonę podejrzewa się o zabójstwo męża, ich pozornie szczęśliwy związek zostaje poddany wnikliwej - i brutalnej - wiwisekcji.",
       "poster": "https://image.tmdb.org/t/p/w500/w0lVbJFCYA5Nz8rdpBIHHnZi7Xq.jpg",
       "background": "https://image.tmdb.org/t/p/w1280/lDVl2jf6VB8ODl1olZ6FLvOV1gX.jpg",
       "releaseInfo": "2023",
@@ -30,22 +30,6 @@
         "Thriller",
         "Tajemnica",
         "Kryminał"
-      ]
-    },
-    {
-      "id": "tt32547691",
-      "type": "movie",
-      "name": "Niebo nad Normandią",
-      "posterShape": "poster",
-      "description": "✨ AI Pick: Napięcie i polityczne zakulisowe dramaty na chwilę przed lądowaniem w Normandii.\n\n72 godziny przed lądowaniem w Normandii, losy świata mają zależeć od… pogody. Wojna to nie tylko bitwy, to w szczególności strategie i decyzje, których skutki odczuć mogą miliony. Pracujący dla brytyjskiej armii meteorolog James Stagg musi",
-      "poster": "https://image.tmdb.org/t/p/w500/xNe7pYodPHrK3MxwYpFSoxlvrOY.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/apfyLCPVFttB8oXcsLJ7q0NSFLx.jpg",
-      "releaseInfo": "2026",
-      "imdbRating": "7.3",
-      "genres": [
-        "Thriller",
-        "Historyczny",
-        "Wojenny"
       ]
     },
     {
@@ -61,6 +45,22 @@
       "genres": [
         "Dramat",
         "Thriller"
+      ]
+    },
+    {
+      "id": "tt32547691",
+      "type": "movie",
+      "name": "Niebo nad Normandią",
+      "posterShape": "poster",
+      "description": "72 godziny przed lądowaniem w Normandii, losy świata mają zależeć od… pogody. Wojna to nie tylko bitwy, to w szczególności strategie i decyzje, których skutki odczuć mogą miliony. Pracujący dla brytyjskiej armii meteorolog James Stagg musi",
+      "poster": "https://image.tmdb.org/t/p/w500/xNe7pYodPHrK3MxwYpFSoxlvrOY.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/apfyLCPVFttB8oXcsLJ7q0NSFLx.jpg",
+      "releaseInfo": "2026",
+      "imdbRating": "7.3",
+      "genres": [
+        "Thriller",
+        "Historyczny",
+        "Wojenny"
       ]
     },
     {
@@ -93,6 +93,21 @@
       "genres": [
         "Akcja",
         "Wojenny",
+        "Thriller"
+      ]
+    },
+    {
+      "id": "tt32430579",
+      "type": "movie",
+      "name": "Crime 101",
+      "posterShape": "poster",
+      "description": "Historia trzech nieznajomych, którzy znajdują się w punkcie zwrotnym swojego życia, a ich drogi krzyżują się, gdy ekscytujący i ryzykowny napad na wielomilionową sumę kusi ich obietnicą zmiany życia. W miarę jak stawka rośnie, bohaterowie s",
+      "poster": "https://image.tmdb.org/t/p/w500/tVvpFIoteRHNnoZMhdnwIVwJpCA.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/kKF4gEiBDArhONlCcunHVgBp3bA.jpg",
+      "releaseInfo": "2026",
+      "imdbRating": "6.8",
+      "genres": [
+        "Kryminał",
         "Thriller"
       ]
     },

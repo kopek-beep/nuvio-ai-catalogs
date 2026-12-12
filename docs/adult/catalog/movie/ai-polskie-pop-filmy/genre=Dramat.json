@@ -1,19 +1,33 @@
 {
   "metas": [
     {
-      "id": "tt0084548",
+      "id": "tt0095467",
       "type": "movie",
-      "name": "Przesłuchanie",
+      "name": "Krótki film o miłości",
       "posterShape": "poster",
-      "description": "✨ AI Pick: Bezkompromisowy, gęsty dramat psychologiczny i polityczny, obnażający brutalną prawdę systemu komunistycznego.\n\nArtystka kabaretowa zostaje upita w restauracji przez dwóch mężczyzn, a następnie przewieziona do więzienia. SB żąda od niej zeznań obciążających kolegę z zespołu. W ciągu długich miesięcy okrutnego śledztwa trwa zmaganie oprawców z ofiarą,",
-      "poster": "https://image.tmdb.org/t/p/w500/diRFffvdByzXJySKniYeFPKuwbs.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/hTkBjpiUjzhrJEBE6b25hMfA9CW.jpg",
-      "releaseInfo": "1989",
-      "imdbRating": "7.9",
+      "description": "✨ AI Pick: Arcydzieło Kieślowskiego badające granice intymności, samotności i moralnych wyborów.\n\nTomek ma dziewiętnaście lat, jest młodym, wrażliwym człowiekiem. Mieszka u matki swojego przyjaciela, który wyjechał z misją wojskową do Syrii. Wieczorami przez lunetę podgląda mieszkającą w pobliżu Magdę, piękną, dojrzałą kobietę. Odziera",
+      "poster": "https://image.tmdb.org/t/p/w500/ymx57aOHCwfIvZGmaGQFJ1HD32i.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/mvPL6z8QFhmk67n6o7sNmU2J1fd.jpg",
+      "releaseInfo": "1988",
+      "imdbRating": "8.1",
       "genres": [
         "Dramat",
-        "Thriller",
-        "Kryminał"
+        "Romans"
+      ]
+    },
+    {
+      "id": "tt0095468",
+      "type": "movie",
+      "name": "Krótki film o zabijaniu",
+      "posterShape": "poster",
+      "description": "✨ AI Pick: Bezwzględne, naturalistyczne studium zbrodni i kary w surowym klimacie.\n\nJacek Łazar przyjeżdża do Warszawy. Na peryferiach miasta morduje taksówkarza. Chłopaka broni początkujący adwokat, Piotr Balicki.",
+      "poster": "https://image.tmdb.org/t/p/w500/a37TeDJ3QQ5nRCndwseRhvj0LsZ.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/wsZm5xX4r2ARPsjz5sRxHh3hA6D.jpg",
+      "releaseInfo": "1988",
+      "imdbRating": "7.9",
+      "genres": [
+        "Kryminał",
+        "Dramat"
       ]
     },
     {
@@ -21,7 +35,7 @@
       "type": "movie",
       "name": "Popiół i diament",
       "posterShape": "poster",
-      "description": "✨ AI Pick: Arcydzieło polskiej szkoły filmowej badające moralne rozdroża i tragizm pokolenia czasów wojennych.\n\nMłody akowiec, Maciek Chełmicki, otrzymuje rozkaz zastrzelenia sekretarza KW PPR. Zbieg okoliczności powoduje, że zabija kogoś innego. Spotykając się twarzą w twarz ze swoją ofiarą doznaje szoku. Staje przed koniecznością powtórzenia zamach",
+      "description": "✨ AI Pick: Kamień milowy polskiego kina wojenczego z niezapomnianą rolą Zbigniewa Cybulskiego.\n\nMłody akowiec, Maciek Chełmicki, otrzymuje rozkaz zastrzelenia sekretarza KW PPR. Zbieg okoliczności powoduje, że zabija kogoś innego. Spotykając się twarzą w twarz ze swoją ofiarą doznaje szoku. Staje przed koniecznością powtórzenia zamach",
       "poster": "https://image.tmdb.org/t/p/w500/66yNLyK66WgySI7sZLXUfa7NRHp.jpg",
       "background": "https://image.tmdb.org/t/p/w1280/1QlZ3Kge4bCH01V3VibxckeVIiu.jpg",
       "releaseInfo": "1958",
@@ -33,49 +47,63 @@
       ]
     },
     {
-      "id": "tt0095468",
+      "id": "tt2718492",
       "type": "movie",
-      "name": "Krótki film o zabijaniu",
+      "name": "Ida",
       "posterShape": "poster",
-      "description": "✨ AI Pick: Wstrząsający, naturalistyczny portret bezsensownej zbrodni i surowego mechanizmu kary.\n\nJacek Łazar przyjeżdża do Warszawy. Na peryferiach miasta morduje taksówkarza. Chłopaka broni początkujący adwokat, Piotr Balicki.",
-      "poster": "https://image.tmdb.org/t/p/w500/a37TeDJ3QQ5nRCndwseRhvj0LsZ.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/wsZm5xX4r2ARPsjz5sRxHh3hA6D.jpg",
-      "releaseInfo": "1988",
-      "imdbRating": "7.9",
+      "description": "✨ AI Pick: Głęboko refleksyjny obraz Polski lat 60., pełny egzystencjalnego ciężaru.\n\nPolska, 1962 rok. Anna jest w nowicjacie, została umieszczona w klasztorze jako sierota. Zanim przyjmie święcenia musi odwiedzić Wandę, jej jedyną krewną. Wanda mówi Annie, że jest Żydówką. Obie kobiety zaczynają podróż, która nie tylko ma",
+      "poster": "https://image.tmdb.org/t/p/w500/rQnBiFyHeSDxSaIgZpDaK52lflZ.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/c9SvfYLJyai34bafR1AvqD9vAJi.jpg",
+      "releaseInfo": "2013",
+      "imdbRating": "7.4",
       "genres": [
-        "Kryminał",
         "Dramat"
       ]
     },
     {
-      "id": "tt0095467",
+      "id": "tt6543652",
       "type": "movie",
-      "name": "Krótki film o miłości",
+      "name": "Zimna wojna",
       "posterShape": "poster",
-      "description": "✨ AI Pick: Wnikliwe, powolne studiowanie ludzkiej samotności, obsesji i moralnej wrażliwości.\n\nTomek ma dziewiętnaście lat, jest młodym, wrażliwym człowiekiem. Mieszka u matki swojego przyjaciela, który wyjechał z misją wojskową do Syrii. Wieczorami przez lunetę podgląda mieszkającą w pobliżu Magdę, piękną, dojrzałą kobietę. Odziera",
-      "poster": "https://image.tmdb.org/t/p/w500/ymx57aOHCwfIvZGmaGQFJ1HD32i.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/mvPL6z8QFhmk67n6o7sNmU2J1fd.jpg",
-      "releaseInfo": "1988",
-      "imdbRating": "8.1",
+      "description": "✨ AI Pick: Wizualnie oszałamiający dramat o niemożliwej miłości w cieniu stalinowskiego reżimu.\n\nKiedy dyrektor muzyczny nawiązuje z piosenkarką niemożliwy romans, próbuje ją nakłonić do ucieczki z komunistycznej Polski w czasie zimnej wojny lat 50. ubiegłego wieku.",
+      "poster": "https://image.tmdb.org/t/p/w500/sGOfmWtt51jREOH6qh25hLJrS7h.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/5z8LDc5XIxP57cUCHIsIkYFmVZf.jpg",
+      "releaseInfo": "2018",
+      "imdbRating": "7.5",
       "genres": [
-        "Dramat",
-        "Romans"
+        "Romans",
+        "Muzyczny",
+        "Dramat"
       ]
     },
     {
-      "id": "tt13473548",
+      "id": "tt0084548",
       "type": "movie",
-      "name": "Żeby nie było śladów",
+      "name": "Przesłuchanie",
       "posterShape": "poster",
-      "description": "✨ AI Pick: Dramatyczna i wierna historycznie opowieść o bezwzględnej machinie państwowej i stanie wojennym.\n\nFilm opowiadający o kulisach jednej z najsłynniejszych i najbardziej dramatycznych zbrodni stanu wojennego popełnionej w maju 1983 roku. Zatrzymanie i pobicie przez funkcjonariuszy ZOMO warszawskiego maturzysty – Grzegorza Przemyka zapocząt",
-      "poster": "https://image.tmdb.org/t/p/w500/8sWGrpOF43LrFgbdTuoIlxu46Ea.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/twHsTWlh6U38BZRRA4Aue2P2iEu.jpg",
-      "releaseInfo": "2021",
-      "imdbRating": "7.1",
+      "description": "✨ AI Pick: Bezkompromisowy, wstrząsający dramat więzienny oparty na autentycznych traumach.\n\nArtystka kabaretowa zostaje upita w restauracji przez dwóch mężczyzn, a następnie przewieziona do więzienia. SB żąda od niej zeznań obciążających kolegę z zespołu. W ciągu długich miesięcy okrutnego śledztwa trwa zmaganie oprawców z ofiarą,",
+      "poster": "https://image.tmdb.org/t/p/w500/diRFffvdByzXJySKniYeFPKuwbs.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/hTkBjpiUjzhrJEBE6b25hMfA9CW.jpg",
+      "releaseInfo": "1989",
+      "imdbRating": "7.9",
       "genres": [
         "Dramat",
-        "Historyczny",
-        "Thriller"
+        "Thriller",
+        "Kryminał"
+      ]
+    },
+    {
+      "id": "tt0084549",
+      "type": "movie",
+      "name": "Przypadek",
+      "posterShape": "poster",
+      "description": "✨ AI Pick: Filozoficzne rozważanie nad ludzkim losem, przypadkiem i determinizmem.\n\nWitek decyduje się przerwać studia, które wybrał pod presją ojca i chce wyjechać do Warszawy. Usiłuje zdążyć na pociąg do stolicy - ten jakże krótki moment na peronie jest kluczowy dla całego filmu. Fabuła przedstawia trzy wersje życiorysu",
+      "poster": "https://image.tmdb.org/t/p/w500/e9GW7hk4yv8QgpNnLSmtqHea2kF.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/eTSRN1Bwce60rpAORwkKbPRDT6V.jpg",
+      "releaseInfo": "1987",
+      "imdbRating": "7.7",
+      "genres": [
+        "Dramat"
       ]
     },
     {
@@ -83,7 +111,7 @@
       "type": "movie",
       "name": "Amator",
       "posterShape": "poster",
-      "description": "✨ AI Pick: Inteligentna, powolna analiza medium filmu i jego wpływu na moralność oraz postawę człowieka.\n\nFilip Mosz jest zaopatrzeniowcem w zakładzie przemysłowym w podkrakowskim miasteczku. Momentem przełomowym w jego życiu staje się kupno amatorskiej kamery filmowej. Wieść o zakupie obiega zakład pracy. Filip otrzymuje propozycję nakręcenia",
+      "description": "✨ AI Pick: Kultowe dzieło Kieślowskiego o etyce twórcy i presji cenzury w PRL-u.\n\nFilip Mosz jest zaopatrzeniowcem w zakładzie przemysłowym w podkrakowskim miasteczku. Momentem przełomowym w jego życiu staje się kupno amatorskiej kamery filmowej. Wieść o zakupie obiega zakład pracy. Filip otrzymuje propozycję nakręcenia",
       "poster": "https://image.tmdb.org/t/p/w500/pDh0YMJQqVV1nuBRnkQbIg911Xw.jpg",
       "background": "https://image.tmdb.org/t/p/w1280/zMzh7y3bcvFdHxPFedOOp8zFgOS.jpg",
       "releaseInfo": "1979",
@@ -93,19 +121,17 @@
       ]
     },
     {
-      "id": "tt2785288",
+      "id": "tt0075902",
       "type": "movie",
-      "name": "Jack Strong",
+      "name": "Człowiek z marmuru",
       "posterShape": "poster",
-      "description": "✨ AI Pick: Napięty thriller historyczny oparty na faktach o zdradzie, szpiegostwie i presji zimnej wojny.\n\nOparta na faktach opowieść o pułkowniku Ryszardzie Kuklińskim, który – będąc w samym środku systemu – samotnie podejmuje batalię przeciw Sowietom. Planując manewry Układu Warszawskiego, orientuje się, że Amerykanie odpowiedzą zmasowanym kon",
-      "poster": "https://image.tmdb.org/t/p/w500/3FT7StSXatyHwphNDjSlenA1KMb.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/92cSSC6uGZdqGDd3JHLDdvxtSL0.jpg",
-      "releaseInfo": "2014",
-      "imdbRating": "7.0",
+      "description": "✨ AI Pick: Monumentalny dramat społeczny obnażający mechanizmy propagandy i systemu.\n\nRok 1976. Agnieszka, dyplomantka szkoły filmowej, realizuje film o przodowniku pracy z lat 50-tych. Rozpoczyna prywatne śledztwo, mające ustalić przyczyny sukcesu i nagłego upadku.",
+      "poster": "https://image.tmdb.org/t/p/w500/iCAc0Eyxa1Gd3DqsoxfD3Pvl0re.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/36zif7dloaMlMUzrIW5xf1ymqV2.jpg",
+      "releaseInfo": "1977",
+      "imdbRating": "7.6",
       "genres": [
-        "Dramat",
-        "Historyczny",
-        "Thriller"
+        "Dramat"
       ]
     },
     {
@@ -113,7 +139,7 @@
       "type": "movie",
       "name": "Kanał",
       "posterShape": "poster",
-      "description": "✨ AI Pick: Monumentalny i tragiczny obraz Powstania Warszawskiego w klaustrofobicznych kanałach stolicy.\n\nPowstanie Warszawskie. Tragiczne losy żołnierzy oddziału AK, którzy z pozycji na Mokotowie usiłują przedostać się kanałami do walczącego jeszcze Śródmieścia. Wszystkich czeka śmierć. Dowódca \"Zadra\" wraca do kanału, bo oszukany przez tchórz",
+      "description": "✨ AI Pick: Tragiczny, naturalistyczny portret powstańców walczących w kanałach stolicy.\n\nPowstanie Warszawskie. Tragiczne losy żołnierzy oddziału AK, którzy z pozycji na Mokotowie usiłują przedostać się kanałami do walczącego jeszcze Śródmieścia. Wszystkich czeka śmierć. Dowódca \"Zadra\" wraca do kanału, bo oszukany przez tchórz",
       "poster": "https://image.tmdb.org/t/p/w500/xQ8yk1V4Z2EwEtoAUdwOExCp02B.jpg",
       "background": "https://image.tmdb.org/t/p/w1280/kfuJtNiY3aevZHzSMA007pbVWqH.jpg",
       "releaseInfo": "1957",
@@ -128,7 +154,7 @@
       "type": "movie",
       "name": "Matka Joanna od Aniołów",
       "posterShape": "poster",
-      "description": "✨ AI Pick: Gotycki, gęsty dramat psychologiczny o opętaniu i skomplikowanych zakamarkach ludzkiej natury.\n\nScenariusz tego filmu powstał na motywach znanego opowiadania Jarosława Iwaszkiewicza. Akcja utworu literackiego i filmu toczy się w XVIII wieku na Smoleńszczyźnie, w położonym na odludziu klasztorze. Miejscowe zakonnice, wraz z ich przeory",
+      "description": "✨ AI Pick: Mroczny, gotycki dramat psychologiczny o opętaniu, winie i ludzkich słabościach.\n\nScenariusz tego filmu powstał na motywach znanego opowiadania Jarosława Iwaszkiewicza. Akcja utworu literackiego i filmu toczy się w XVIII wieku na Smoleńszczyźnie, w położonym na odludziu klasztorze. Miejscowe zakonnice, wraz z ich przeory",
       "poster": "https://image.tmdb.org/t/p/w500/xEHzExZixuMqe3vsB1OpVCpPQJT.jpg",
       "background": "https://image.tmdb.org/t/p/w1280/ZOzAhvwmumXKEkQ7Ufaf6UgSF0.jpg",
       "releaseInfo": "1961",
@@ -139,49 +165,51 @@
       ]
     },
     {
-      "id": "tt6543652",
+      "id": "tt0099949",
       "type": "movie",
-      "name": "Zimna wojna",
+      "name": "Korczak",
       "posterShape": "poster",
-      "description": "✨ AI Pick: Bezwzględna historia miłosna osadzona w cieniu politycznej opresji i emigracyjnego dramatu.\n\nKiedy dyrektor muzyczny nawiązuje z piosenkarką niemożliwy romans, próbuje ją nakłonić do ucieczki z komunistycznej Polski w czasie zimnej wojny lat 50. ubiegłego wieku.",
-      "poster": "https://image.tmdb.org/t/p/w500/sGOfmWtt51jREOH6qh25hLJrS7h.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/5z8LDc5XIxP57cUCHIsIkYFmVZf.jpg",
-      "releaseInfo": "2018",
-      "imdbRating": "7.5",
-      "genres": [
-        "Romans",
-        "Muzyczny",
-        "Dramat"
-      ]
-    },
-    {
-      "id": "tt2718492",
-      "type": "movie",
-      "name": "Ida",
-      "posterShape": "poster",
-      "description": "✨ AI Pick: Kameralne, minimalistyczne arcydzieło o poszukiwaniu tożsamości w Polsce lat sześćdziesiątych.\n\nPolska, 1962 rok. Anna jest w nowicjacie, została umieszczona w klasztorze jako sierota. Zanim przyjmie święcenia musi odwiedzić Wandę, jej jedyną krewną. Wanda mówi Annie, że jest Żydówką. Obie kobiety zaczynają podróż, która nie tylko ma",
-      "poster": "https://image.tmdb.org/t/p/w500/rQnBiFyHeSDxSaIgZpDaK52lflZ.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/c9SvfYLJyai34bafR1AvqD9vAJi.jpg",
-      "releaseInfo": "2013",
+      "description": "✨ AI Pick: Poruszający, humanistyczny testament wielkiego pedagoga w realiach wojny.\n\nJanusz Korczak przed wojną znany był głównie dzięki swym audycjom radiowym. Gdy w 1936 roku jego program został zdjęty z anteny, doktor poświęcił się całkowicie opiece nad sierotami. Gdy wybuchła wojna Korczak znalazł się w warszawskim getc",
+      "poster": "https://image.tmdb.org/t/p/w500/oCrjLiap6UXaqqD18s7ZziwJlwV.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/4lV7RWF2XnoWlExYQM0ibfVS4or.jpg",
+      "releaseInfo": "1990",
       "imdbRating": "7.4",
-      "genres": [
-        "Dramat"
-      ]
-    },
-    {
-      "id": "tt11369540",
-      "type": "movie",
-      "name": "Mistrz",
-      "posterShape": "poster",
-      "description": "✨ AI Pick: Surowa opowieść o przetrwaniu w nieludzkich realiach obozu koncentracyjnego KL Auschwitz.\n\nRok 1940. Do nowo utworzonego obozu koncentracyjnego KL Auschwitz trafia pierwszy transport polskich więźniów. Jednym z nich jest Tadeusz \"Teddy\" Pietrzykowski - przedwojenny mistrz Warszawy w boksie. Kiedy sprowokowany wygrywa walkę z bezw",
-      "poster": "https://image.tmdb.org/t/p/w500/fggrrfXcZ0bC7Y26JDvCRkUZkZw.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/6vGRmwpzZY9qEKWV5u1vcRMtlv1.jpg",
-      "releaseInfo": "2021",
-      "imdbRating": "6.8",
       "genres": [
         "Dramat",
         "Historyczny",
         "Wojenny"
+      ]
+    },
+    {
+      "id": "tt13473548",
+      "type": "movie",
+      "name": "Żeby nie było śladów",
+      "posterShape": "poster",
+      "description": "✨ AI Pick: Wstrząsający dramat historyczny obnażający mechanizmy zbrodni stanu wojennego.\n\nFilm opowiadający o kulisach jednej z najsłynniejszych i najbardziej dramatycznych zbrodni stanu wojennego popełnionej w maju 1983 roku. Zatrzymanie i pobicie przez funkcjonariuszy ZOMO warszawskiego maturzysty – Grzegorza Przemyka zapocząt",
+      "poster": "https://image.tmdb.org/t/p/w500/8sWGrpOF43LrFgbdTuoIlxu46Ea.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/twHsTWlh6U38BZRRA4Aue2P2iEu.jpg",
+      "releaseInfo": "2021",
+      "imdbRating": "7.1",
+      "genres": [
+        "Dramat",
+        "Historyczny",
+        "Thriller"
+      ]
+    },
+    {
+      "id": "tt2785288",
+      "type": "movie",
+      "name": "Jack Strong",
+      "posterShape": "poster",
+      "description": "✨ AI Pick: Napiętnowany autentyzmem thriller szpiegowski o pułkowniku Kuklińskim.\n\nOparta na faktach opowieść o pułkowniku Ryszardzie Kuklińskim, który – będąc w samym środku systemu – samotnie podejmuje batalię przeciw Sowietom. Planując manewry Układu Warszawskiego, orientuje się, że Amerykanie odpowiedzą zmasowanym kon",
+      "poster": "https://image.tmdb.org/t/p/w500/3FT7StSXatyHwphNDjSlenA1KMb.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/92cSSC6uGZdqGDd3JHLDdvxtSL0.jpg",
+      "releaseInfo": "2014",
+      "imdbRating": "7.0",
+      "genres": [
+        "Dramat",
+        "Historyczny",
+        "Thriller"
       ]
     },
     {
@@ -201,80 +229,6 @@
       ]
     },
     {
-      "id": "tt5936692",
-      "type": "movie",
-      "name": "Ostatnia rodzina",
-      "posterShape": "poster",
-      "description": "✨ AI Pick: Przygnębiające, dogłębne studium relacji rodzinnych, sztuki i narastającego szaleństwa.\n\nUznany malarz-surrealista i jego ofiarna żona próbują poskromić własne demony, a przy tym nie spuścić z oka niestabilnego emocjonalnie syna.",
-      "poster": "https://image.tmdb.org/t/p/w500/r4gu2Dr7SVNhtSThtRfV4RgCuZM.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/cLj1rpBxQU35G8lAn8WxQygBy3D.jpg",
-      "releaseInfo": "2016",
-      "imdbRating": "7.4",
-      "genres": [
-        "Dramat",
-        "Historyczny"
-      ]
-    },
-    {
-      "id": "tt0070628",
-      "type": "movie",
-      "name": "Sanatorium pod Klepsydrą",
-      "posterShape": "poster",
-      "description": "Józef odwiedza sanatorium doktora Gotarda, w którym leczył się jego zmarły ojciec. W tym niezwykłym miejscu przenosi się w przeszłość, którą bezskutecznie próbuje przywrócić w realnym życiu.",
-      "poster": "https://image.tmdb.org/t/p/w500/5HmhN7E6v7TaLPZKn2LmupAVavu.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/ljvMYpPSsW51rRABYkyNLnDvfvb.jpg",
-      "releaseInfo": "1973",
-      "imdbRating": "7.4",
-      "genres": [
-        "Dramat",
-        "Fantasy",
-        "Horror"
-      ]
-    },
-    {
-      "id": "tt0084549",
-      "type": "movie",
-      "name": "Przypadek",
-      "posterShape": "poster",
-      "description": "Witek decyduje się przerwać studia, które wybrał pod presją ojca i chce wyjechać do Warszawy. Usiłuje zdążyć na pociąg do stolicy - ten jakże krótki moment na peronie jest kluczowy dla całego filmu. Fabuła przedstawia trzy wersje życiorysu",
-      "poster": "https://image.tmdb.org/t/p/w500/e9GW7hk4yv8QgpNnLSmtqHea2kF.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/eTSRN1Bwce60rpAORwkKbPRDT6V.jpg",
-      "releaseInfo": "1987",
-      "imdbRating": "7.7",
-      "genres": [
-        "Dramat"
-      ]
-    },
-    {
-      "id": "tt0075902",
-      "type": "movie",
-      "name": "Człowiek z marmuru",
-      "posterShape": "poster",
-      "description": "Rok 1976. Agnieszka, dyplomantka szkoły filmowej, realizuje film o przodowniku pracy z lat 50-tych. Rozpoczyna prywatne śledztwo, mające ustalić przyczyny sukcesu i nagłego upadku.",
-      "poster": "https://image.tmdb.org/t/p/w500/iCAc0Eyxa1Gd3DqsoxfD3Pvl0re.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/36zif7dloaMlMUzrIW5xf1ymqV2.jpg",
-      "releaseInfo": "1977",
-      "imdbRating": "7.6",
-      "genres": [
-        "Dramat"
-      ]
-    },
-    {
-      "id": "tt0060401",
-      "type": "movie",
-      "name": "Faraon",
-      "posterShape": "poster",
-      "description": "Młody, ambitny faraon chce odzyskać władzę z rąk kapłanów, których kontrola nad świątyniami i zbożem w Egipcie zagraża jego panowaniu.",
-      "poster": "https://image.tmdb.org/t/p/w500/ln2CgJI4Exj144I46iG8n5PocnO.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/oHxgUzwwLv0a9EQfsmnUxaoFVSC.jpg",
-      "releaseInfo": "1966",
-      "imdbRating": "7.3",
-      "genres": [
-        "Historyczny",
-        "Dramat"
-      ]
-    },
-    {
       "id": "tt0056291",
       "type": "movie",
       "name": "Nóż w wodzie",
@@ -287,6 +241,21 @@
       "genres": [
         "Dramat",
         "Thriller"
+      ]
+    },
+    {
+      "id": "tt5936692",
+      "type": "movie",
+      "name": "Ostatnia rodzina",
+      "posterShape": "poster",
+      "description": "Uznany malarz-surrealista i jego ofiarna żona próbują poskromić własne demony, a przy tym nie spuścić z oka niestabilnego emocjonalnie syna.",
+      "poster": "https://image.tmdb.org/t/p/w500/r4gu2Dr7SVNhtSThtRfV4RgCuZM.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/cLj1rpBxQU35G8lAn8WxQygBy3D.jpg",
+      "releaseInfo": "2016",
+      "imdbRating": "7.4",
+      "genres": [
+        "Dramat",
+        "Historyczny"
       ]
     },
     {
@@ -303,6 +272,37 @@
         "Dramat",
         "Komedia",
         "Historyczny"
+      ]
+    },
+    {
+      "id": "tt11369540",
+      "type": "movie",
+      "name": "Mistrz",
+      "posterShape": "poster",
+      "description": "Rok 1940. Do nowo utworzonego obozu koncentracyjnego KL Auschwitz trafia pierwszy transport polskich więźniów. Jednym z nich jest Tadeusz \"Teddy\" Pietrzykowski - przedwojenny mistrz Warszawy w boksie. Kiedy sprowokowany wygrywa walkę z bezw",
+      "poster": "https://image.tmdb.org/t/p/w500/fggrrfXcZ0bC7Y26JDvCRkUZkZw.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/6vGRmwpzZY9qEKWV5u1vcRMtlv1.jpg",
+      "releaseInfo": "2021",
+      "imdbRating": "6.8",
+      "genres": [
+        "Dramat",
+        "Historyczny",
+        "Wojenny"
+      ]
+    },
+    {
+      "id": "tt0093593",
+      "type": "movie",
+      "name": "Na Srebrnym Globie",
+      "posterShape": "poster",
+      "description": "Na jakiejś planecie . . . Jeździec przywozi kosmonautom tajemniczy przedmiot, który spadł z nieba. Rozpoznają oni system przekaźnikowy sprzed kilkudziesięciu lat. Schodzą do starej hali komputerów, gdzie odczytują wideo-pamiętnik rozpoczyna",
+      "poster": "https://image.tmdb.org/t/p/w500/r2Mj0Kbpe00y3csBcRJCZ9VFVbn.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/5nZ0ax5n5k9MogcGX3IxVjlCMRt.jpg",
+      "releaseInfo": "1989",
+      "imdbRating": "7.1",
+      "genres": [
+        "Sci-Fi",
+        "Dramat"
       ]
     },
     {
@@ -353,37 +353,6 @@
       ]
     },
     {
-      "id": "tt0093593",
-      "type": "movie",
-      "name": "Na Srebrnym Globie",
-      "posterShape": "poster",
-      "description": "Na jakiejś planecie . . . Jeździec przywozi kosmonautom tajemniczy przedmiot, który spadł z nieba. Rozpoznają oni system przekaźnikowy sprzed kilkudziesięciu lat. Schodzą do starej hali komputerów, gdzie odczytują wideo-pamiętnik rozpoczyna",
-      "poster": "https://image.tmdb.org/t/p/w500/r2Mj0Kbpe00y3csBcRJCZ9VFVbn.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/5nZ0ax5n5k9MogcGX3IxVjlCMRt.jpg",
-      "releaseInfo": "1989",
-      "imdbRating": "7.1",
-      "genres": [
-        "Sci-Fi",
-        "Dramat"
-      ]
-    },
-    {
-      "id": "tt0099949",
-      "type": "movie",
-      "name": "Korczak",
-      "posterShape": "poster",
-      "description": "Janusz Korczak przed wojną znany był głównie dzięki swym audycjom radiowym. Gdy w 1936 roku jego program został zdjęty z anteny, doktor poświęcił się całkowicie opiece nad sierotami. Gdy wybuchła wojna Korczak znalazł się w warszawskim getc",
-      "poster": "https://image.tmdb.org/t/p/w500/oCrjLiap6UXaqqD18s7ZziwJlwV.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/4lV7RWF2XnoWlExYQM0ibfVS4or.jpg",
-      "releaseInfo": "1990",
-      "imdbRating": "7.4",
-      "genres": [
-        "Dramat",
-        "Historyczny",
-        "Wojenny"
-      ]
-    },
-    {
       "id": "tt30235784",
       "type": "movie",
       "name": "Zima pod znakiem wrony",
@@ -396,6 +365,36 @@
       "genres": [
         "Dramat",
         "Thriller"
+      ]
+    },
+    {
+      "id": "tt0060401",
+      "type": "movie",
+      "name": "Faraon",
+      "posterShape": "poster",
+      "description": "Młody, ambitny faraon chce odzyskać władzę z rąk kapłanów, których kontrola nad świątyniami i zbożem w Egipcie zagraża jego panowaniu.",
+      "poster": "https://image.tmdb.org/t/p/w500/ln2CgJI4Exj144I46iG8n5PocnO.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/oHxgUzwwLv0a9EQfsmnUxaoFVSC.jpg",
+      "releaseInfo": "1966",
+      "imdbRating": "7.3",
+      "genres": [
+        "Historyczny",
+        "Dramat"
+      ]
+    },
+    {
+      "id": "tt27989255",
+      "type": "movie",
+      "name": "W nich cała nadzieja",
+      "posterShape": "poster",
+      "description": "W rzeczywistości postapokaliptycznej Ewa walczy nie tylko o przetrwanie, ale i zmaga się z dotkliwą samotnością. Prawdziwy dramat zaczyna się, kiedy przez absurdalną sytuację wchodzi w konflikt z robotem, swoim jedynym towarzyszem.",
+      "poster": "https://image.tmdb.org/t/p/w500/hkhIo2pds2VbW6vBx6VEK60GK2K.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/tzbYCxJ8hgCXStHihwNGWe1Fdpr.jpg",
+      "releaseInfo": "2023",
+      "imdbRating": "5.5",
+      "genres": [
+        "Dramat",
+        "Sci-Fi"
       ]
     },
     {
@@ -414,18 +413,19 @@
       ]
     },
     {
-      "id": "tt27989255",
+      "id": "tt5475734",
       "type": "movie",
-      "name": "W nich cała nadzieja",
+      "name": "Dywizjon 303. Historia prawdziwa",
       "posterShape": "poster",
-      "description": "W rzeczywistości postapokaliptycznej Ewa walczy nie tylko o przetrwanie, ale i zmaga się z dotkliwą samotnością. Prawdziwy dramat zaczyna się, kiedy przez absurdalną sytuację wchodzi w konflikt z robotem, swoim jedynym towarzyszem.",
-      "poster": "https://image.tmdb.org/t/p/w500/hkhIo2pds2VbW6vBx6VEK60GK2K.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/tzbYCxJ8hgCXStHihwNGWe1Fdpr.jpg",
-      "releaseInfo": "2023",
+      "description": "Film to prawdziwa historia polskich asów przestworzy, inspirowana bestsellerem Arkadego Fiedlera o tym samym tytule. Polscy lotnicy, początkowo niedoceniani i wyśmiewani, stają się legendą. W ramach Królewskich Sił Powietrznych Wielkiej Bry",
+      "poster": "https://image.tmdb.org/t/p/w500/6hOWgc4TiZMzw68UGne9RbrVOdW.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/sbkSGGHFtTfKMVIkYLBVWXWTX57.jpg",
+      "releaseInfo": "2018",
       "imdbRating": "5.5",
       "genres": [
+        "Wojenny",
         "Dramat",
-        "Sci-Fi"
+        "Historyczny"
       ]
     },
     {
@@ -461,19 +461,19 @@
       ]
     },
     {
-      "id": "tt5475734",
+      "id": "tt0070628",
       "type": "movie",
-      "name": "Dywizjon 303. Historia prawdziwa",
+      "name": "Sanatorium pod Klepsydrą",
       "posterShape": "poster",
-      "description": "Film to prawdziwa historia polskich asów przestworzy, inspirowana bestsellerem Arkadego Fiedlera o tym samym tytule. Polscy lotnicy, początkowo niedoceniani i wyśmiewani, stają się legendą. W ramach Królewskich Sił Powietrznych Wielkiej Bry",
-      "poster": "https://image.tmdb.org/t/p/w500/6hOWgc4TiZMzw68UGne9RbrVOdW.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/sbkSGGHFtTfKMVIkYLBVWXWTX57.jpg",
-      "releaseInfo": "2018",
-      "imdbRating": "5.5",
+      "description": "Józef odwiedza sanatorium doktora Gotarda, w którym leczył się jego zmarły ojciec. W tym niezwykłym miejscu przenosi się w przeszłość, którą bezskutecznie próbuje przywrócić w realnym życiu.",
+      "poster": "https://image.tmdb.org/t/p/w500/5HmhN7E6v7TaLPZKn2LmupAVavu.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/ljvMYpPSsW51rRABYkyNLnDvfvb.jpg",
+      "releaseInfo": "1973",
+      "imdbRating": "7.4",
       "genres": [
-        "Wojenny",
         "Dramat",
-        "Historyczny"
+        "Fantasy",
+        "Horror"
       ]
     },
     {
@@ -493,20 +493,6 @@
       ]
     },
     {
-      "id": "tt3092552",
-      "type": "movie",
-      "name": "Chce się żyć",
-      "posterShape": "poster",
-      "description": "Kiedy Mateusz przyszedł na świat, lekarze wydali na niego wyrok, uznając go za \"roślinę\". Jednak rodzice chłopca nigdy nie pogodzili się z diagnozą, wierząc, że mimo problemów z komunikacją, ich syn jest w pełni sprawny intelektualnie. Mate",
-      "poster": "https://image.tmdb.org/t/p/w500/aAXXmGkILRWbtFH9x8hvtjknn4i.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/ui1nbPcT6AlkoCQ9WLROB2br0yb.jpg",
-      "releaseInfo": "2013",
-      "imdbRating": "7.6",
-      "genres": [
-        "Dramat"
-      ]
-    },
-    {
       "id": "tt6737766",
       "type": "movie",
       "name": "Najlepszy",
@@ -519,6 +505,20 @@
       "genres": [
         "Dramat",
         "Historyczny"
+      ]
+    },
+    {
+      "id": "tt3092552",
+      "type": "movie",
+      "name": "Chce się żyć",
+      "posterShape": "poster",
+      "description": "Kiedy Mateusz przyszedł na świat, lekarze wydali na niego wyrok, uznając go za \"roślinę\". Jednak rodzice chłopca nigdy nie pogodzili się z diagnozą, wierząc, że mimo problemów z komunikacją, ich syn jest w pełni sprawny intelektualnie. Mate",
+      "poster": "https://image.tmdb.org/t/p/w500/aAXXmGkILRWbtFH9x8hvtjknn4i.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/ui1nbPcT6AlkoCQ9WLROB2br0yb.jpg",
+      "releaseInfo": "2013",
+      "imdbRating": "7.6",
+      "genres": [
+        "Dramat"
       ]
     },
     {
@@ -583,6 +583,21 @@
       ]
     },
     {
+      "id": "tt12443946",
+      "type": "movie",
+      "name": "Sweat",
+      "posterShape": "poster",
+      "description": "Opowiada o trzech dniach z życia Sylwii Zając, influencerki fitness, która dzięki popularności w mediach społecznościowych zyskała status celebrytki. W internecie ma setki tysięcy followersów, w realu otacza ją grupa lojalnych współpracowni",
+      "poster": "https://image.tmdb.org/t/p/w500/oeAGbCZ77zVfJAHhhsWfGewKle6.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/qMwhUTSPYNags3VzVY0Zke5MBc3.jpg",
+      "releaseInfo": "2020",
+      "imdbRating": "6.5",
+      "genres": [
+        "Dramat",
+        "Thriller"
+      ]
+    },
+    {
       "id": "tt0105185",
       "type": "movie",
       "name": "Psy",
@@ -595,20 +610,6 @@
       "genres": [
         "Kryminał",
         "Thriller",
-        "Dramat"
-      ]
-    },
-    {
-      "id": "tt0086961",
-      "type": "movie",
-      "name": "Bez końca",
-      "posterShape": "poster",
-      "description": "Po śmierci mecenasa Antoniego Zyro, wdowę po nim Urszulę odwiedza Joanna, żona robotnika oskarżonego o kierowanie strajkiem. Zyro był adwokatem Dariusza, Joanna prosi Urszulę o pomoc. Ta wertując notes męża i listę adwokacką wskazuje na mec",
-      "poster": "https://image.tmdb.org/t/p/w500/9L92cHw17f4V79q1JmGiRPpKtLr.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/xjcQI6O8xZCFtLVjp2IckYgDqV6.jpg",
-      "releaseInfo": "1985",
-      "imdbRating": "7.3",
-      "genres": [
         "Dramat"
       ]
     },
@@ -628,18 +629,17 @@
       ]
     },
     {
-      "id": "tt12443946",
+      "id": "tt0086961",
       "type": "movie",
-      "name": "Sweat",
+      "name": "Bez końca",
       "posterShape": "poster",
-      "description": "Opowiada o trzech dniach z życia Sylwii Zając, influencerki fitness, która dzięki popularności w mediach społecznościowych zyskała status celebrytki. W internecie ma setki tysięcy followersów, w realu otacza ją grupa lojalnych współpracowni",
-      "poster": "https://image.tmdb.org/t/p/w500/oeAGbCZ77zVfJAHhhsWfGewKle6.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/qMwhUTSPYNags3VzVY0Zke5MBc3.jpg",
-      "releaseInfo": "2020",
-      "imdbRating": "6.5",
+      "description": "Po śmierci mecenasa Antoniego Zyro, wdowę po nim Urszulę odwiedza Joanna, żona robotnika oskarżonego o kierowanie strajkiem. Zyro był adwokatem Dariusza, Joanna prosi Urszulę o pomoc. Ta wertując notes męża i listę adwokacką wskazuje na mec",
+      "poster": "https://image.tmdb.org/t/p/w500/9L92cHw17f4V79q1JmGiRPpKtLr.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/xjcQI6O8xZCFtLVjp2IckYgDqV6.jpg",
+      "releaseInfo": "1985",
+      "imdbRating": "7.3",
       "genres": [
-        "Dramat",
-        "Thriller"
+        "Dramat"
       ]
     },
     {
@@ -658,19 +658,18 @@
       ]
     },
     {
-      "id": "tt0050359",
+      "id": "tt11368998",
       "type": "movie",
-      "name": "Eroica: Symfonia bohaterska w dwóch częściach",
+      "name": "25 lat niewinności",
       "posterShape": "poster",
-      "description": "Dzidziuś Górkiewicz, warszawski cwaniak nieoczekiwanie zostaje wciągnięty w powstanie warszawskie. Z kolei w jenieckim oflagu swój dramat przeżywają polscy oficerowie. Mity narodowe okazują się równie potrzebne, co fałszywe.",
-      "poster": "https://image.tmdb.org/t/p/w500/uWiEsDfapHS1F3gLh6VUUywo0q.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/pkSTm0EmVHNwSmzP8JodHCRE7AM.jpg",
-      "releaseInfo": "1958",
-      "imdbRating": "7.3",
+      "description": "Tomasz Komenda miał 23 lata, kiedy jego normalne życie zostało brutalnie przerwane. Z dnia na dzień został zatrzymany, wtrącony do więzienia i oskarżony o morderstwo. Kolejne ekspertyzy potwierdziły jego udział w zbrodni, a wszelkie dowody",
+      "poster": "https://image.tmdb.org/t/p/w500/6oXa0N66BiqaBtzGFpxbp7p8Fnh.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/sSVDsoRNMzp2bkxJPsqMw5B7c4a.jpg",
+      "releaseInfo": "2020",
+      "imdbRating": "7.5",
       "genres": [
-        "Komedia",
         "Dramat",
-        "Wojenny"
+        "Historyczny"
       ]
     },
     {
@@ -689,21 +688,6 @@
       ]
     },
     {
-      "id": "tt11368998",
-      "type": "movie",
-      "name": "25 lat niewinności",
-      "posterShape": "poster",
-      "description": "Tomasz Komenda miał 23 lata, kiedy jego normalne życie zostało brutalnie przerwane. Z dnia na dzień został zatrzymany, wtrącony do więzienia i oskarżony o morderstwo. Kolejne ekspertyzy potwierdziły jego udział w zbrodni, a wszelkie dowody",
-      "poster": "https://image.tmdb.org/t/p/w500/6oXa0N66BiqaBtzGFpxbp7p8Fnh.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/sSVDsoRNMzp2bkxJPsqMw5B7c4a.jpg",
-      "releaseInfo": "2020",
-      "imdbRating": "7.5",
-      "genres": [
-        "Dramat",
-        "Historyczny"
-      ]
-    },
-    {
       "id": "tt0103340",
       "type": "movie",
       "name": "Życie za życie. Maksymilian Kolbe",
@@ -718,17 +702,18 @@
       ]
     },
     {
-      "id": "tt0040674",
+      "id": "tt0060150",
       "type": "movie",
-      "name": "Ostatni etap",
+      "name": "Bariera",
       "posterShape": "poster",
-      "description": "Polska podczas II wojny światowej. Martha Weiss, Żydówka, przybywa wraz z rodziną do obozu zagłady w Auschwitz. Zostaje przydzielona do roli tłumacza, ale jej bliscy nie mają tyle szczęścia.",
-      "poster": "https://image.tmdb.org/t/p/w500/swromcGry9Vb40cAUZZ2lrt76YZ.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/6Z6telDoUjTwozYqMBRD0FrJFkw.jpg",
-      "releaseInfo": "1948",
-      "imdbRating": "7.3",
+      "description": "Dramat psychologiczny, którego bohater - młody, współczesny człowiek - usiłuje pokonać dzielące go od świata bariery: wieku, pieniądza, starych kultów, konwencji i hierarchii. Bohater rzuca studia, dom akademicki. \"Kiedy brałem stypendium,",
+      "poster": "https://image.tmdb.org/t/p/w500/v8h0iTUJKxnYN9j5Ze6gfkWsj6N.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/pBw0tfdVot0vTlETRSKCcOzwxpW.jpg",
+      "releaseInfo": "1966",
+      "imdbRating": "6.8",
       "genres": [
-        "Dramat"
+        "Dramat",
+        "Romans"
       ]
     },
     {
@@ -741,6 +726,20 @@
       "background": "https://image.tmdb.org/t/p/w1280/AfZA0tDL6sfkGHNLo9CDKV2gTjO.jpg",
       "releaseInfo": "1958",
       "imdbRating": "7.6",
+      "genres": [
+        "Dramat"
+      ]
+    },
+    {
+      "id": "tt0040674",
+      "type": "movie",
+      "name": "Ostatni etap",
+      "posterShape": "poster",
+      "description": "Polska podczas II wojny światowej. Martha Weiss, Żydówka, przybywa wraz z rodziną do obozu zagłady w Auschwitz. Zostaje przydzielona do roli tłumacza, ale jej bliscy nie mają tyle szczęścia.",
+      "poster": "https://image.tmdb.org/t/p/w500/swromcGry9Vb40cAUZZ2lrt76YZ.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/6Z6telDoUjTwozYqMBRD0FrJFkw.jpg",
+      "releaseInfo": "1948",
+      "imdbRating": "7.3",
       "genres": [
         "Dramat"
       ]
@@ -764,22 +763,6 @@
       ]
     },
     {
-      "id": "tt0272263",
-      "type": "movie",
-      "name": "Przedwiośnie",
-      "posterShape": "poster",
-      "description": "Opowieść o buncie, miłości i dojrzewaniu. Burzliwa historia młodego człowieka, którego namiętnością były kobiety i historia. Ekranizacja powieści Stefana Żeromskiego pod tym samym tytułem, jednej z najważniejszych pozycji literatury polskie",
-      "poster": "https://image.tmdb.org/t/p/w500/itSxBNZySCtsmKKCfbqsQXtkt16.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/5qiQ0t9vjt0AlkknKUJuad4w9Qq.jpg",
-      "releaseInfo": "2001",
-      "imdbRating": "4.7",
-      "genres": [
-        "Dramat",
-        "Historyczny",
-        "Wojenny"
-      ]
-    },
-    {
       "id": "tt1097242",
       "type": "movie",
       "name": "Jutro idziemy do kina",
@@ -796,34 +779,18 @@
       ]
     },
     {
-      "id": "tt1514837",
+      "id": "tt2719094",
       "type": "movie",
-      "name": "Rewers",
+      "name": "Papusza",
       "posterShape": "poster",
-      "description": "Lata 50. XX w. Pochodząca z inteligenckiej rodziny Sabina Jankowska pracuje w dziale poezji w redakcji warszawskiego wydawnictwa. Mieszka z matką i babką. Choć skończyła trzydzieści lat, u jej boku nie ma mężczyzny. Matka postanawia znaleźć",
-      "poster": "https://image.tmdb.org/t/p/w500/lmU9wqNlBvNLKx1GsZo6G0hstzP.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/bKokMgTPVNqU4YZUUydzY6kCf5y.jpg",
-      "releaseInfo": "2009",
-      "imdbRating": "7.0",
+      "description": "Oparta na faktach dramatyczna historia pierwszej romskiej - cygańskiej - poetki, kobiety świadomej swojego autorskiego głosu. Pierwszej, która zapisała swoje wiersze oraz pierwszej tłumaczonej na polski i wydanej w oficjalnym obiegu - dzięk",
+      "poster": "https://image.tmdb.org/t/p/w500/1BuBu3zyxQGmr1UhQMWbUbddw5U.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/zzyl2ro4ayqnCJsVvexWJq7laAN.jpg",
+      "releaseInfo": "2013",
+      "imdbRating": "7.4",
       "genres": [
-        "Komedia",
         "Dramat",
-        "Thriller",
-        "Romans"
-      ]
-    },
-    {
-      "id": "tt5333110",
-      "type": "movie",
-      "name": "Zjednoczone stany miłości",
-      "posterShape": "poster",
-      "description": "Na osiedlu bloków krzyżują się drogi czterech kobiet. Każde M to odrębna, pełna nadziei i rozczarowań historia. Z ciszą klatki schodowej kontrastują kłótnie młodej matki z mężem i płacz wyemancypowanej dyrektor szkoły za utraconym kochankie",
-      "poster": "https://image.tmdb.org/t/p/w500/eIVXnlRTXGgqDhxG1eMdtG7lNtp.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/kc0uAHlznvSZhe7uAcZs6fuQCtv.jpg",
-      "releaseInfo": "2016",
-      "imdbRating": "6.1",
-      "genres": [
-        "Dramat"
+        "Historyczny"
       ]
     },
     {
@@ -842,18 +809,16 @@
       ]
     },
     {
-      "id": "tt14319068",
+      "id": "tt5333110",
       "type": "movie",
-      "name": "Small World",
+      "name": "Zjednoczone stany miłości",
       "posterShape": "poster",
-      "description": "W tajemniczych okolicznościach, sprzed rodzinnego domu, zostaje uprowadzona dziewczynka. Jedynym śladem zajścia pozostaje widziana w okolicy rosyjska ciężarówka. Matka dziewczynki, wspierana przez policjanta Roberta, wyrusza w pościg, ale n",
-      "poster": "https://image.tmdb.org/t/p/w500/ykgqDzMNiXfPgGBrLSNdGfzMEZR.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/mtUYpuzDHAMAdR3KVPJ48KpXh6K.jpg",
-      "releaseInfo": "2021",
-      "imdbRating": "5.6",
+      "description": "Na osiedlu bloków krzyżują się drogi czterech kobiet. Każde M to odrębna, pełna nadziei i rozczarowań historia. Z ciszą klatki schodowej kontrastują kłótnie młodej matki z mężem i płacz wyemancypowanej dyrektor szkoły za utraconym kochankie",
+      "poster": "https://image.tmdb.org/t/p/w500/eIVXnlRTXGgqDhxG1eMdtG7lNtp.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/kc0uAHlznvSZhe7uAcZs6fuQCtv.jpg",
+      "releaseInfo": "2016",
+      "imdbRating": "6.1",
       "genres": [
-        "Kryminał",
-        "Akcja",
         "Dramat"
       ]
     },
@@ -890,21 +855,6 @@
       ]
     },
     {
-      "id": "tt5186236",
-      "type": "movie",
-      "name": "Powidoki",
-      "posterShape": "poster",
-      "description": "Intymny zapis ostatniego okresu życia pioniera awangardy w Polsce lat 20. i 30. XX w. Głównym bohaterem jest artysta, który nie poddał się obowiązującemu socrealizmowi i doświadczył dramatycznych skutków swoich wyborów. Opowieść o tym, jak",
-      "poster": "https://image.tmdb.org/t/p/w500/wQLCoJN7Ua3Q0GGi2nlf8Bcu74D.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/vqI9awXaqs64a9wW8DwjgIWa5Gj.jpg",
-      "releaseInfo": "2016",
-      "imdbRating": "7.0",
-      "genres": [
-        "Dramat",
-        "Historyczny"
-      ]
-    },
-    {
       "id": "tt0079696",
       "type": "movie",
       "name": "Panny z Wilka",
@@ -920,18 +870,34 @@
       ]
     },
     {
-      "id": "tt2719094",
+      "id": "tt5186236",
       "type": "movie",
-      "name": "Papusza",
+      "name": "Powidoki",
       "posterShape": "poster",
-      "description": "Oparta na faktach dramatyczna historia pierwszej romskiej - cygańskiej - poetki, kobiety świadomej swojego autorskiego głosu. Pierwszej, która zapisała swoje wiersze oraz pierwszej tłumaczonej na polski i wydanej w oficjalnym obiegu - dzięk",
-      "poster": "https://image.tmdb.org/t/p/w500/1BuBu3zyxQGmr1UhQMWbUbddw5U.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/zzyl2ro4ayqnCJsVvexWJq7laAN.jpg",
-      "releaseInfo": "2013",
-      "imdbRating": "7.4",
+      "description": "Intymny zapis ostatniego okresu życia pioniera awangardy w Polsce lat 20. i 30. XX w. Głównym bohaterem jest artysta, który nie poddał się obowiązującemu socrealizmowi i doświadczył dramatycznych skutków swoich wyborów. Opowieść o tym, jak",
+      "poster": "https://image.tmdb.org/t/p/w500/wQLCoJN7Ua3Q0GGi2nlf8Bcu74D.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/vqI9awXaqs64a9wW8DwjgIWa5Gj.jpg",
+      "releaseInfo": "2016",
+      "imdbRating": "7.0",
       "genres": [
         "Dramat",
         "Historyczny"
+      ]
+    },
+    {
+      "id": "tt14319068",
+      "type": "movie",
+      "name": "Small World",
+      "posterShape": "poster",
+      "description": "W tajemniczych okolicznościach, sprzed rodzinnego domu, zostaje uprowadzona dziewczynka. Jedynym śladem zajścia pozostaje widziana w okolicy rosyjska ciężarówka. Matka dziewczynki, wspierana przez policjanta Roberta, wyrusza w pościg, ale n",
+      "poster": "https://image.tmdb.org/t/p/w500/ykgqDzMNiXfPgGBrLSNdGfzMEZR.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/mtUYpuzDHAMAdR3KVPJ48KpXh6K.jpg",
+      "releaseInfo": "2021",
+      "imdbRating": "5.6",
+      "genres": [
+        "Kryminał",
+        "Akcja",
+        "Dramat"
       ]
     },
     {
@@ -981,6 +947,22 @@
       ]
     },
     {
+      "id": "tt0272263",
+      "type": "movie",
+      "name": "Przedwiośnie",
+      "posterShape": "poster",
+      "description": "Opowieść o buncie, miłości i dojrzewaniu. Burzliwa historia młodego człowieka, którego namiętnością były kobiety i historia. Ekranizacja powieści Stefana Żeromskiego pod tym samym tytułem, jednej z najważniejszych pozycji literatury polskie",
+      "poster": "https://image.tmdb.org/t/p/w500/itSxBNZySCtsmKKCfbqsQXtkt16.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/5qiQ0t9vjt0AlkknKUJuad4w9Qq.jpg",
+      "releaseInfo": "2001",
+      "imdbRating": "4.7",
+      "genres": [
+        "Dramat",
+        "Historyczny",
+        "Wojenny"
+      ]
+    },
+    {
       "id": "tt0096740",
       "type": "movie",
       "name": "300 mil do nieba",
@@ -1007,6 +989,37 @@
       "genres": [
         "Dramat",
         "Historyczny"
+      ]
+    },
+    {
+      "id": "tt0111221",
+      "type": "movie",
+      "name": "Śmierć jak kromka chleba",
+      "posterShape": "poster",
+      "description": "Katowice, noc z 12 na 13 grudnia 1981 roku. Jednostki wojskowe zajmują strategiczne punkty miasta. Grupa zomowców, rozbijając związkową ochronę, wyciąga z mieszkania przewodniczącego Komisji Zakładowej NSZZ Solidarność w kopalni \"Wujek\". Wi",
+      "poster": "https://image.tmdb.org/t/p/w500/6HQYw6ETNEsKQAsN8Qef3YXe9Py.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/6Wn7od1n5ID4eMLTjacmRdjxb4I.jpg",
+      "releaseInfo": "1994",
+      "imdbRating": "6.9",
+      "genres": [
+        "Dramat",
+        "Historyczny"
+      ]
+    },
+    {
+      "id": "tt0260522",
+      "type": "movie",
+      "name": "W pustyni i w puszczy",
+      "posterShape": "poster",
+      "description": "Ekranizacja jednej z najsłynniejszych powieści Henryka Sienkiewicza. Przedstawiająca losy dwójki dzieci, Stasia Tarkowskiego i Nel Rawlinson, którzy zostali porwani na czarnym lądzie. Udaje im się jednak uciec porywaczom i przemierzając Afr",
+      "poster": "https://image.tmdb.org/t/p/w500/okE9T0BOQTyqTDwVg6dYVtvUow5.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/hJKdIzXMpYIU9VM5G3W3Og91gDM.jpg",
+      "releaseInfo": "2001",
+      "imdbRating": "5.3",
+      "genres": [
+        "Przygodowy",
+        "Historyczny",
+        "Dramat"
       ]
     }
   ]

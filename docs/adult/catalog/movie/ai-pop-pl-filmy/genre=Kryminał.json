@@ -5,7 +5,7 @@
       "type": "movie",
       "name": "Siedem",
       "posterShape": "poster",
-      "description": "✨ AI Pick: Ponury, gęsty thriller kryminalny o mrocznych zakamarkach psychiki i brudnym mieście.\n\nOdchodzący na emeryturę stary policyjny wyga William Somerset ma przekazać swoje obowiązki młodemu detektywowi Davidovi Millsowi. Różni ich wszystko: spokój, rozsądek, zmęczenie życiem i zawodem Somerseta kontrastuje z energią, porywczością",
+      "description": "✨ AI Pick: Bezwzględny, mroczny kryminał o moralnej zgniliznę i obsesyjnym poszukiwaniu prawdy.\n\nOdchodzący na emeryturę stary policyjny wyga William Somerset ma przekazać swoje obowiązki młodemu detektywowi Davidovi Millsowi. Różni ich wszystko: spokój, rozsądek, zmęczenie życiem i zawodem Somerseta kontrastuje z energią, porywczością",
       "poster": "https://image.tmdb.org/t/p/w500/jKstsinBR4nXRzmOItLjmpt9CQ4.jpg",
       "background": "https://image.tmdb.org/t/p/w1280/jwBs4djVIe9Kz3Vu9rsI9aEEKWU.jpg",
       "releaseInfo": "1995",
@@ -17,11 +17,26 @@
       ]
     },
     {
+      "id": "tt0099685",
+      "type": "movie",
+      "name": "Chłopcy z ferajny",
+      "posterShape": "poster",
+      "description": "✨ AI Pick: Autentyczny, surowy portret środowiska przestępczego pozbawiony taniego hollywoodzkiego lukru.\n\nW filmie \"Chłopcy z ferajny\" w formie epizodów opowiedziana zostaje autentyczna historia kariery nowojorskiego mafiozo, Henry'ego Hilla (Ray Liotta), który w ciągu 30 lat, od popełniającego małe przestępstwa gangstera, dochodzi do kierownic",
+      "poster": "https://image.tmdb.org/t/p/w500/m9taboMOrt6h7sTLkGfOBSqp3qr.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/6qgSKYgkHLL0vAVbsqRfo8KmZgL.jpg",
+      "releaseInfo": "1990",
+      "imdbRating": "8.7",
+      "genres": [
+        "Dramat",
+        "Kryminał"
+      ]
+    },
+    {
       "id": "tt7286456",
       "type": "movie",
       "name": "Joker",
       "posterShape": "poster",
-      "description": "✨ AI Pick: Mroczne, naturalistyczne studium upadku jednostki spychanej na margines społeczny.\n\nHistoria jednego z cieszących się najgorszą sławą super-przestępców uniwersum DC — Jokera po raz pierwszy na wielkim ekranie. Przedstawiony przez Phillipsa obraz kultowego czarnego charakteru, Arthura Flecka, człowieka zepchniętego na margi",
+      "description": "✨ AI Pick: Przygnębiające studium odrzucenia, traumy i społecznej znieczulicy prowadzącej do przemocy.\n\nHistoria jednego z cieszących się najgorszą sławą super-przestępców uniwersum DC — Jokera po raz pierwszy na wielkim ekranie. Przedstawiony przez Phillipsa obraz kultowego czarnego charakteru, Arthura Flecka, człowieka zepchniętego na margi",
       "poster": "https://image.tmdb.org/t/p/w500/opwCl56Zi8mextLETtM3d0ryVFU.jpg",
       "background": "https://image.tmdb.org/t/p/w1280/rlay2M5QYvi6igbGcFjq8jxeusY.jpg",
       "releaseInfo": "2019",
@@ -33,27 +48,11 @@
       ]
     },
     {
-      "id": "tt0372784",
-      "type": "movie",
-      "name": "Batman - Początek",
-      "posterShape": "poster",
-      "description": "✨ AI Pick: Psychologiczne narodziny mrocznego mściciela oparte na realizmie i traumie.\n\n\"Batman Początek\", dzieło cenionego reżysera Christophera Nolana, odkrywa tajemnicę narodzin legendarnego Mrocznego Rycerza. Po tragicznej śmierci rodziców, rozczarowany życiem spadkobierca fortuny Wayne'ów, Bruce (Christian Bale), podróżuj",
-      "poster": "https://image.tmdb.org/t/p/w500/cub46jQ4bLQYYbpbSL9Q24wofS2.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/9IIBboV7MCT0bTxzXHmWK1Hq558.jpg",
-      "releaseInfo": "2005",
-      "imdbRating": "8.2",
-      "genres": [
-        "Dramat",
-        "Kryminał",
-        "Akcja"
-      ]
-    },
-    {
       "id": "tt0110912",
       "type": "movie",
       "name": "Pulp Fiction",
       "posterShape": "poster",
-      "description": "✨ AI Pick: Klasyczny, przesiąknięty cynizmem kryminał z kultowymi dialogami i szarą strefą.\n\nPłatni mordercy, Jules i Vincent, dostają zlecenie, by odzyskać z rąk przypadkowych rabusiów tajemniczą walizkę bossa mafii. Nie dość tego, Vincent dostaje kolejną robotę - na czas nieobecności gangstera w mieście ma zaopiekować się jego po",
+      "description": "✨ AI Pick: Kultowy, surowy kryminał o pogmatwanych losach ludzi z marginesu.\n\nPłatni mordercy, Jules i Vincent, dostają zlecenie, by odzyskać z rąk przypadkowych rabusiów tajemniczą walizkę bossa mafii. Nie dość tego, Vincent dostaje kolejną robotę - na czas nieobecności gangstera w mieście ma zaopiekować się jego po",
       "poster": "https://image.tmdb.org/t/p/w500/5Whi9po8MTPyUTxAioXfyXGHNQE.jpg",
       "background": "https://image.tmdb.org/t/p/w1280/suaEOtk1N1sgg2MTM7oZd2cfVp3.jpg",
       "releaseInfo": "1994",
@@ -69,7 +68,7 @@
       "type": "movie",
       "name": "Batman",
       "posterShape": "poster",
-      "description": "✨ AI Pick: Brudny, policyjny kryminał o skorumpowanym i zepsutym do szpiku kości Gotham.\n\nDwa lata pod postacią Batmana i strach w sercach kryminalistów sprawiły, że Bruce Wayne ujrzał najmroczniejsze oblicze Gotham City. Mając u boku jedynie garstkę zaufanych sojuszników - w tym Alfreda Pennywortha i porucznika Jamesa Gordona -",
+      "description": "✨ AI Pick: Mroczny, realistyczny kryminał noir skupiający się na korupcji i mrocznym obliczu miasta.\n\nDwa lata pod postacią Batmana i strach w sercach kryminalistów sprawiły, że Bruce Wayne ujrzał najmroczniejsze oblicze Gotham City. Mając u boku jedynie garstkę zaufanych sojuszników - w tym Alfreda Pennywortha i porucznika Jamesa Gordona -",
       "poster": "https://image.tmdb.org/t/p/w500/qpqCvFzHH8GfAteK4pkuT4Hwlhi.jpg",
       "background": "https://image.tmdb.org/t/p/w1280/rvtdN5XkWAfGX6xDuPL6yYS2seK.jpg",
       "releaseInfo": "2022",
@@ -85,7 +84,7 @@
       "type": "movie",
       "name": "Incepcja",
       "posterShape": "poster",
-      "description": "✨ AI Pick: Zawiła, intelektualnie angażująca podróż w głąb ludzkiej podświadomości.\n\nDom Cobb jest niezwykle sprawnym złodziejem, mistrzem w wydobywaniu wartościowych sekretów ukrytych głęboko w świadomości podczas fazy snu, kiedy umysł jest najbardziej wrażliwy. Wyjątkowe umiejętności Cobba uczyniły z niego ważnego gracza",
+      "description": "Dom Cobb jest niezwykle sprawnym złodziejem, mistrzem w wydobywaniu wartościowych sekretów ukrytych głęboko w świadomości podczas fazy snu, kiedy umysł jest najbardziej wrażliwy. Wyjątkowe umiejętności Cobba uczyniły z niego ważnego gracza",
       "poster": "https://image.tmdb.org/t/p/w500/efvcvRgOAZgFC2hrPUa6YqrE1KG.jpg",
       "background": "https://image.tmdb.org/t/p/w1280/8ZTVqvKDQ8emSGUEMjsS4yHAwrp.jpg",
       "releaseInfo": "2010",
@@ -97,18 +96,19 @@
       ]
     },
     {
-      "id": "tt0099685",
+      "id": "tt0372784",
       "type": "movie",
-      "name": "Chłopcy z ferajny",
+      "name": "Batman - Początek",
       "posterShape": "poster",
-      "description": "W filmie \"Chłopcy z ferajny\" w formie epizodów opowiedziana zostaje autentyczna historia kariery nowojorskiego mafiozo, Henry'ego Hilla (Ray Liotta), który w ciągu 30 lat, od popełniającego małe przestępstwa gangstera, dochodzi do kierownic",
-      "poster": "https://image.tmdb.org/t/p/w500/m9taboMOrt6h7sTLkGfOBSqp3qr.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/6qgSKYgkHLL0vAVbsqRfo8KmZgL.jpg",
-      "releaseInfo": "1990",
-      "imdbRating": "8.7",
+      "description": "✨ AI Pick: Poważne, ugruntowane w realizmie narodziny ikony jako studium radzenia sobie z traumą.\n\n\"Batman Początek\", dzieło cenionego reżysera Christophera Nolana, odkrywa tajemnicę narodzin legendarnego Mrocznego Rycerza. Po tragicznej śmierci rodziców, rozczarowany życiem spadkobierca fortuny Wayne'ów, Bruce (Christian Bale), podróżuj",
+      "poster": "https://image.tmdb.org/t/p/w500/cub46jQ4bLQYYbpbSL9Q24wofS2.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/9IIBboV7MCT0bTxzXHmWK1Hq558.jpg",
+      "releaseInfo": "2005",
+      "imdbRating": "8.2",
       "genres": [
         "Dramat",
-        "Kryminał"
+        "Kryminał",
+        "Akcja"
       ]
     },
     {
@@ -160,6 +160,21 @@
       ]
     },
     {
+      "id": "tt0266697",
+      "type": "movie",
+      "name": "Kill Bill",
+      "posterShape": "poster",
+      "description": "Panna Młoda (Uma Thurman), należąca niegdyś do płatnych zabójców, a która obecnie spodziewa się dziecka, zostaje zdradzona w dniu swojego ślubu przez swojego szefa (David Carradine). Cudem unika śmierci, mimo iż została postrzelona w głowę.",
+      "poster": "https://image.tmdb.org/t/p/w500/v7TaX8kXMXs5yFFGR41guUDNcnB.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/iffzIhuLAO38Po6sh1s6ZEVwlNL.jpg",
+      "releaseInfo": "2003",
+      "imdbRating": "8.2",
+      "genres": [
+        "Akcja",
+        "Kryminał"
+      ]
+    },
+    {
       "id": "tt0455944",
       "type": "movie",
       "name": "Bez Litości",
@@ -173,22 +188,6 @@
         "Thriller",
         "Akcja",
         "Kryminał"
-      ]
-    },
-    {
-      "id": "tt5537002",
-      "type": "movie",
-      "name": "Czas krwawego księżyca",
-      "posterShape": "poster",
-      "description": "Gdy w latach 20. XX wieku w Oklahomie zostają odkryte złoża ropy na terenie zamieszkałym przez Osedżiów, ktoś zaczyna mordować członków plemienia, aż do akcji wkracza FBI, by rozwiązać zagadkę.",
-      "poster": "https://image.tmdb.org/t/p/w500/oA1EDzdHhAMkslPxtiVIRW4T3I4.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/jwjCWMPWSQ7h3sqG4mqI7pMEZu0.jpg",
-      "releaseInfo": "2023",
-      "imdbRating": "7.5",
-      "genres": [
-        "Kryminał",
-        "Historyczny",
-        "Dramat"
       ]
     },
     {

@@ -1,27 +1,11 @@
 {
   "metas": [
     {
-      "id": "tt36983905",
-      "type": "movie",
-      "name": "Rebelia",
-      "posterShape": "poster",
-      "description": "✨ AI Pick: Brutalna, historyczna opowieść o buncie przeciwko tyranii w średniowiecznej Europie.\n\nW spustoszonej przez epidemię dżumy XIV-wiecznej Anglii młody mężczyzna występuje przeciwko tyranii Ryszarda II, rozpoczynając rebelię, która przechodzi do historii.",
-      "poster": "https://image.tmdb.org/t/p/w500/gS1iCN2jQ7Eb5apRHqA8yrhQFj0.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/kAlAFblqBI6aGXItR4DRpT5Tozg.jpg",
-      "releaseInfo": "2026",
-      "imdbRating": "6.2",
-      "genres": [
-        "Akcja",
-        "Dramat",
-        "Historyczny"
-      ]
-    },
-    {
       "id": "tt6262770",
       "type": "movie",
       "name": "Tenzing",
       "posterShape": "poster",
-      "description": "✨ AI Pick: Wyczerpująca wyprawa pełna niebezpieczeństw i walki z własnymi słabościami.\n\nZdeterminowany człowiek wyrusza na pełną wyzwań wyprawę i stawia czoła przeciwnościom, by spełnić swoje marzenie i jako pierwszy zdobyć szczyt Mount Everest.",
+      "description": "✨ AI Pick: Tenzing ukazuje surową walkę człowieka z bezwzględnymi siłami natury.\n\nZdeterminowany człowiek wyrusza na pełną wyzwań wyprawę i stawia czoła przeciwnościom, by spełnić swoje marzenie i jako pierwszy zdobyć szczyt Mount Everest.",
       "poster": "https://image.tmdb.org/t/p/w500/eI0QW02PYqhnmIvLRdn9vrfVVP7.jpg",
       "background": "https://image.tmdb.org/t/p/w1280/tKvVgMfM6GS4AGZn2KhP8bX1mJm.jpg",
       "releaseInfo": "2026",
@@ -30,6 +14,22 @@
         "Dramat",
         "Historyczny",
         "Przygodowy"
+      ]
+    },
+    {
+      "id": "tt36983905",
+      "type": "movie",
+      "name": "Rebelia",
+      "posterShape": "poster",
+      "description": "✨ AI Pick: Rebelia osadzona w realiach historycznych pokazuje walkę z bezwzględną tyranią.\n\nW spustoszonej przez epidemię dżumy XIV-wiecznej Anglii młody mężczyzna występuje przeciwko tyranii Ryszarda II, rozpoczynając rebelię, która przechodzi do historii.",
+      "poster": "https://image.tmdb.org/t/p/w500/gS1iCN2jQ7Eb5apRHqA8yrhQFj0.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/kAlAFblqBI6aGXItR4DRpT5Tozg.jpg",
+      "releaseInfo": "2026",
+      "imdbRating": "6.2",
+      "genres": [
+        "Akcja",
+        "Dramat",
+        "Historyczny"
       ]
     },
     {

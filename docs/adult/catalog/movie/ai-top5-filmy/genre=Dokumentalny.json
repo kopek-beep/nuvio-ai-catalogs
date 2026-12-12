@@ -5,7 +5,7 @@
       "type": "movie",
       "name": "20 dni w Mariupolu",
       "posterShape": "poster",
-      "description": "✨ AI Pick: Bezkompromisowy, bolesny dokument o Zagładzie w Mariupolu skąpany w namacalnym realizmie.\n\nBezkompromisowy dokument, którego nie da się zapomnieć: wstrząsająca relacja dokumentująca zagładę tytułowego miasta, autorstwa jedynego dziennikarza, który pozostał w nim do końca. Film Czernowa, który z narażeniem życia rejestrował rosyjs",
+      "description": "✨ AI Pick: Wstrząsający, surowy dokument bezkompromisowo ukazujący piekło wojny i ludzką determinację.\n\nBezkompromisowy dokument, którego nie da się zapomnieć: wstrząsająca relacja dokumentująca zagładę tytułowego miasta, autorstwa jedynego dziennikarza, który pozostał w nim do końca. Film Czernowa, który z narażeniem życia rejestrował rosyjs",
       "poster": "https://image.tmdb.org/t/p/w500/zIRp1IeuPh4GgqFCH3y0DQuY9xP.jpg",
       "background": "https://image.tmdb.org/t/p/w1280/986n9SAXsuxpPJzFAWK3azPknX0.jpg",
       "releaseInfo": "2023",
@@ -20,7 +20,7 @@
       "type": "movie",
       "name": "Ennio",
       "posterShape": "poster",
-      "description": "✨ AI Pick: Wyczerpujący i wciągający portret legendarnego kompozytora Ennio Morricone.\n\nPortret Ennio Morricone, najpopularniejszego i najbardziej płodnego kompozytora filmowego XX wieku, ulubieńca międzynarodowej publiczności, dwukrotnego zdobywcy Oscara i autora ponad pięciuset niezapomnianych partytur.",
+      "description": "✨ AI Pick: Pogłębiony dokument portretujący geniusza muzycznego i jego monumentalny dorobek.\n\nPortret Ennio Morricone, najpopularniejszego i najbardziej płodnego kompozytora filmowego XX wieku, ulubieńca międzynarodowej publiczności, dwukrotnego zdobywcy Oscara i autora ponad pięciuset niezapomnianych partytur.",
       "poster": "https://image.tmdb.org/t/p/w500/4nVy5CpU94O1bfBFXsDx67x2C4a.jpg",
       "background": "https://image.tmdb.org/t/p/w1280/iytQNneOp4lNSKktRh9T6Fo3UXk.jpg",
       "releaseInfo": "2022",
@@ -28,21 +28,6 @@
       "genres": [
         "Dokumentalny",
         "Muzyczny",
-        "Historyczny"
-      ]
-    },
-    {
-      "id": "tt28240284",
-      "type": "movie",
-      "name": "To End All War: Oppenheimer & the Atomic Bomb",
-      "posterShape": "poster",
-      "description": "Dowiedz się, jak nieustępliwa determinacja jednego człowieka i wynalezienie bomby atomowej na zawsze zmieniły charakter wojny, doprowadziły do ​​śmierci setek tysięcy ludzi i wywołały masową histerię.",
-      "poster": "https://image.tmdb.org/t/p/w500/xwkYWcs8aypUtk3xDRUh0ndo4GA.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/wBuMF4MmmF3XDaTpvx3gNWbq0tR.jpg",
-      "releaseInfo": "2023",
-      "imdbRating": "7.4",
-      "genres": [
-        "Dokumentalny",
         "Historyczny"
       ]
     },
@@ -58,6 +43,21 @@
       "imdbRating": "8.1",
       "genres": [
         "Dokumentalny"
+      ]
+    },
+    {
+      "id": "tt28240284",
+      "type": "movie",
+      "name": "To End All War: Oppenheimer & the Atomic Bomb",
+      "posterShape": "poster",
+      "description": "Dowiedz się, jak nieustępliwa determinacja jednego człowieka i wynalezienie bomby atomowej na zawsze zmieniły charakter wojny, doprowadziły do ​​śmierci setek tysięcy ludzi i wywołały masową histerię.",
+      "poster": "https://image.tmdb.org/t/p/w500/xwkYWcs8aypUtk3xDRUh0ndo4GA.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/wBuMF4MmmF3XDaTpvx3gNWbq0tR.jpg",
+      "releaseInfo": "2023",
+      "imdbRating": "7.4",
+      "genres": [
+        "Dokumentalny",
+        "Historyczny"
       ]
     },
     {

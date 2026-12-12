@@ -1,21 +1,6 @@
 {
   "metas": [
     {
-      "id": "tt26581740",
-      "type": "movie",
-      "name": "Zniknięcia",
-      "posterShape": "poster",
-      "description": "Dzieci z jednej klasy, poza jednym chłopcem, tajemniczo przepadają bez wieści tej samej nocy. Rozpoczyna się śledztwo, które szybko odmienia życie ich nauczycielki, Justine Gandy w koszmar. Społeczność miasteczka odwraca się od niej, a dyre",
-      "poster": "https://image.tmdb.org/t/p/w500/fr5qImekooiYvI3VYijy6cRvcPF.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/8VyTWJrNEyV2MTWvniDVp0MpOAe.jpg",
-      "releaseInfo": "2025",
-      "imdbRating": "7.4",
-      "genres": [
-        "Horror",
-        "Tajemnica"
-      ]
-    },
-    {
       "id": "tt1312221",
       "type": "movie",
       "name": "Frankenstein",
@@ -29,6 +14,21 @@
         "Dramat",
         "Fantasy",
         "Horror"
+      ]
+    },
+    {
+      "id": "tt26581740",
+      "type": "movie",
+      "name": "Zniknięcia",
+      "posterShape": "poster",
+      "description": "Dzieci z jednej klasy, poza jednym chłopcem, tajemniczo przepadają bez wieści tej samej nocy. Rozpoczyna się śledztwo, które szybko odmienia życie ich nauczycielki, Justine Gandy w koszmar. Społeczność miasteczka odwraca się od niej, a dyre",
+      "poster": "https://image.tmdb.org/t/p/w500/fr5qImekooiYvI3VYijy6cRvcPF.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/8VyTWJrNEyV2MTWvniDVp0MpOAe.jpg",
+      "releaseInfo": "2025",
+      "imdbRating": "7.4",
+      "genres": [
+        "Horror",
+        "Tajemnica"
       ]
     },
     {
@@ -92,6 +92,20 @@
       "genres": [
         "Horror",
         "Sci-Fi"
+      ]
+    },
+    {
+      "id": "tt32246771",
+      "type": "movie",
+      "name": "Oddaj ją",
+      "posterShape": "poster",
+      "description": "Historia rodzeństwa, które odkrywa przerażające rytuały w odosobnionym domu ich nowej matki zastępczej.",
+      "poster": "https://image.tmdb.org/t/p/w500/86MUZOp7wEtADjXdiyLpfBp35G5.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/2IIKts2A9vnUdM9tTC76B8tDmuZ.jpg",
+      "releaseInfo": "2025",
+      "imdbRating": "7.1",
+      "genres": [
+        "Horror"
       ]
     },
     {

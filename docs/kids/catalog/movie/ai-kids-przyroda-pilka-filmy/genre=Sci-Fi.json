@@ -22,7 +22,7 @@
       "type": "movie",
       "name": "WALL·E",
       "posterShape": "poster",
-      "description": "✨ AI Pick: Wspaniała animacja o małym robocie o wielkim sercu i jego kosmicznej misji.\n\n🔊 PL dubbing lub lektor\n\nCo się stanie, jeżeli ludzie opuszczą kiedyś Ziemię i pozostanie na niej jedynie mały robot? WALL.E (Wysypiskowy Automat Likwidująco Lewarujący. E-klasa) przez siedemset lat w samotności oczyszcza Ziemię z odpadów pozostawionych przez ludzi",
+      "description": "✨ AI Pick: Wspaniała animacja o małym robocie WALL·E, który wyrusza w wielką kosmiczną przygodę.\n\n🔊 PL dubbing lub lektor\n\nCo się stanie, jeżeli ludzie opuszczą kiedyś Ziemię i pozostanie na niej jedynie mały robot? WALL.E (Wysypiskowy Automat Likwidująco Lewarujący. E-klasa) przez siedemset lat w samotności oczyszcza Ziemię z odpadów pozostawionych przez ludzi",
       "poster": "https://image.tmdb.org/t/p/w500/hbhFnRzzg6ZDmm8YAmxBnQpQIPh.jpg",
       "background": "https://image.tmdb.org/t/p/w1280/nYs4ZwnJBK4AgljhvzwNz7fpr3E.jpg",
       "releaseInfo": "2008",
@@ -34,23 +34,38 @@
       ]
     },
     {
-      "id": "tt0293092",
+      "id": "tt0129167",
       "type": "movie",
-      "name": "Laboratorium Dextera: Wyprawa w przyszłość",
+      "name": "Stalowy gigant",
       "posterShape": "poster",
-      "description": "🔊 PL dubbing lub lektor\n\nGenialny Dexter wychodzi z siebie... dosłownie i wkracza w historię. Chłopiec ratuje przyszłość świata w dex-tremalnym, trzymającym w napięciu filmie animowanym. Dexter rozpoczyna podróż w daleką przyszłość, ponieważ chce odzyskać swój wsze",
-      "poster": "https://image.tmdb.org/t/p/w500/C1I8Ms5XQLdGkF40M1Jr3F5jnV.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/m5annmG2kgJdIt0VmjNcLArSfAC.jpg",
+      "description": "✨ AI Pick: Wzruszająca i ekscytująca historia o przyjaźni chłopca z wielkim stalowym gigantem.\n\n🔊 PL dubbing lub lektor\n\nJest 1957 rok. Trwa zimna wojna. W małym miasteczku rybak opowiada o potężnym człowieku całym ze stali, który mieszka w morzu. Nikt poza pewnym chłopcem nie wierzy w bajania staruszka. I to jemu właśnie udaje się odnaleźć szesnastometrowego",
+      "poster": "https://image.tmdb.org/t/p/w500/95QUGuG8XOiSRsG2gw4nTZj4jZC.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/gZ78dyRH9hXeH94ASjuvD9Vw4b5.jpg",
       "releaseInfo": "1999",
-      "imdbRating": "7.4",
+      "imdbRating": "8.1",
+      "genres": [
+        "Animacja",
+        "Dramat",
+        "Familijny",
+        "Sci-Fi",
+        "Przygodowy"
+      ]
+    },
+    {
+      "id": "tt0358082",
+      "type": "movie",
+      "name": "Roboty",
+      "posterShape": "poster",
+      "description": "✨ AI Pick: Barwna historia młodego wynalazcy i jego przygód w Robotowicach.\n\n🎙️ PL dubbing prawdopodobny · 📺 Disney Plus, Apple TV Store, YouTube\n\nRoboty to historia młodego wynalazcy Radka Dekiela, który wyjeżdża do Robotowic, by tam spotkać się ze swym idolem i mistrzem Spawalskim. W drodze poznaje cała grupę nowych przyjaciół i razem stawiają czoła samozwańczemu tyranowi Brzeszczot",
+      "poster": "https://image.tmdb.org/t/p/w500/bqJVeZRX8yICMCcWDpRmHCRWlDz.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/8p4gCdDT55PMY3UMDvo6ybzMrai.jpg",
+      "releaseInfo": "2005",
+      "imdbRating": "6.4",
       "genres": [
         "Animacja",
         "Komedia",
         "Familijny",
-        "Sci-Fi",
-        "film TV",
-        "Akcja",
-        "Dramat"
+        "Sci-Fi"
       ]
     },
     {
@@ -58,7 +73,7 @@
       "type": "movie",
       "name": "Planeta skarbów",
       "posterShape": "poster",
-      "description": "🔊 PL dubbing lub lektor\n\nW ręce 15-letniego Jima Hawkinsa wpada przypadkowo mapa wskazująca miejsce ukrycia legendarnego skarbu. Rozpoczynają się wielkie poszukiwania. Jim, jako chłopiec okrętowy, wyrusza w fantastyczną, międzygalaktyczną podróż na pokładzie kosmic",
+      "description": "✨ AI Pick: Kosmiczna wyspa skarbów i niezwykła przygoda młodego bohatera.\n\n🔊 PL dubbing lub lektor\n\nW ręce 15-letniego Jima Hawkinsa wpada przypadkowo mapa wskazująca miejsce ukrycia legendarnego skarbu. Rozpoczynają się wielkie poszukiwania. Jim, jako chłopiec okrętowy, wyrusza w fantastyczną, międzygalaktyczną podróż na pokładzie kosmic",
       "poster": "https://image.tmdb.org/t/p/w500/3JVR9A6NFF4mpnR22mgfRSwgM3b.jpg",
       "background": "https://image.tmdb.org/t/p/w1280/f2opsSUSiMdEp6AiY2sbC8QPd8S.jpg",
       "releaseInfo": "2002",
@@ -91,41 +106,6 @@
       ]
     },
     {
-      "id": "tt0358082",
-      "type": "movie",
-      "name": "Roboty",
-      "posterShape": "poster",
-      "description": "🎙️ PL dubbing prawdopodobny · 📺 Disney Plus, Apple TV Store, YouTube\n\nRoboty to historia młodego wynalazcy Radka Dekiela, który wyjeżdża do Robotowic, by tam spotkać się ze swym idolem i mistrzem Spawalskim. W drodze poznaje cała grupę nowych przyjaciół i razem stawiają czoła samozwańczemu tyranowi Brzeszczot",
-      "poster": "https://image.tmdb.org/t/p/w500/bqJVeZRX8yICMCcWDpRmHCRWlDz.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/8p4gCdDT55PMY3UMDvo6ybzMrai.jpg",
-      "releaseInfo": "2005",
-      "imdbRating": "6.4",
-      "genres": [
-        "Animacja",
-        "Komedia",
-        "Familijny",
-        "Sci-Fi"
-      ]
-    },
-    {
-      "id": "tt0129167",
-      "type": "movie",
-      "name": "Stalowy gigant",
-      "posterShape": "poster",
-      "description": "🔊 PL dubbing lub lektor\n\nJest 1957 rok. Trwa zimna wojna. W małym miasteczku rybak opowiada o potężnym człowieku całym ze stali, który mieszka w morzu. Nikt poza pewnym chłopcem nie wierzy w bajania staruszka. I to jemu właśnie udaje się odnaleźć szesnastometrowego",
-      "poster": "https://image.tmdb.org/t/p/w500/95QUGuG8XOiSRsG2gw4nTZj4jZC.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/gZ78dyRH9hXeH94ASjuvD9Vw4b5.jpg",
-      "releaseInfo": "1999",
-      "imdbRating": "8.1",
-      "genres": [
-        "Animacja",
-        "Dramat",
-        "Familijny",
-        "Sci-Fi",
-        "Przygodowy"
-      ]
-    },
-    {
       "id": "tt0117705",
       "type": "movie",
       "name": "Kosmiczny mecz",
@@ -141,6 +121,26 @@
         "Fantasy",
         "Komedia",
         "Animacja"
+      ]
+    },
+    {
+      "id": "tt0293092",
+      "type": "movie",
+      "name": "Laboratorium Dextera: Wyprawa w przyszłość",
+      "posterShape": "poster",
+      "description": "🔊 PL dubbing lub lektor\n\nGenialny Dexter wychodzi z siebie... dosłownie i wkracza w historię. Chłopiec ratuje przyszłość świata w dex-tremalnym, trzymającym w napięciu filmie animowanym. Dexter rozpoczyna podróż w daleką przyszłość, ponieważ chce odzyskać swój wsze",
+      "poster": "https://image.tmdb.org/t/p/w500/C1I8Ms5XQLdGkF40M1Jr3F5jnV.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/m5annmG2kgJdIt0VmjNcLArSfAC.jpg",
+      "releaseInfo": "1999",
+      "imdbRating": "7.4",
+      "genres": [
+        "Animacja",
+        "Komedia",
+        "Familijny",
+        "Sci-Fi",
+        "film TV",
+        "Akcja",
+        "Dramat"
       ]
     },
     {
@@ -179,24 +179,6 @@
       ]
     },
     {
-      "id": "tt0120913",
-      "type": "movie",
-      "name": "Titan: Nowa Ziemia",
-      "posterShape": "poster",
-      "description": "🔊 PL dubbing lub lektor\n\nJest rok 3028. W wyniku inwazji Obcych Ziemia została niszczona a jej nieliczni ocaleli mieszkańcy opuścili planetę. Wśród nich jest Cale, nastolatek, który dzięki mapie swojego ojca może zaprowadzić rozbitków do miejsca, gdzie ukryty jest",
-      "poster": "https://image.tmdb.org/t/p/w500/eyf0iVLV8MdEmPdQAEZClN6IfJc.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/t0VWB5Kc5o38w5YYgzReArrGiZ8.jpg",
-      "releaseInfo": "2000",
-      "imdbRating": "6.6",
-      "genres": [
-        "Animacja",
-        "Sci-Fi",
-        "Przygodowy",
-        "Familijny",
-        "Akcja"
-      ]
-    },
-    {
       "id": "tt0181196",
       "type": "movie",
       "name": "Buzz Astral Strażnik Kosmosu: Początek Przygody",
@@ -214,6 +196,24 @@
         "Familijny",
         "Sci-Fi",
         "film TV"
+      ]
+    },
+    {
+      "id": "tt0120913",
+      "type": "movie",
+      "name": "Titan: Nowa Ziemia",
+      "posterShape": "poster",
+      "description": "🔊 PL dubbing lub lektor\n\nJest rok 3028. W wyniku inwazji Obcych Ziemia została niszczona a jej nieliczni ocaleli mieszkańcy opuścili planetę. Wśród nich jest Cale, nastolatek, który dzięki mapie swojego ojca może zaprowadzić rozbitków do miejsca, gdzie ukryty jest",
+      "poster": "https://image.tmdb.org/t/p/w500/eyf0iVLV8MdEmPdQAEZClN6IfJc.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/t0VWB5Kc5o38w5YYgzReArrGiZ8.jpg",
+      "releaseInfo": "2000",
+      "imdbRating": "6.6",
+      "genres": [
+        "Animacja",
+        "Sci-Fi",
+        "Przygodowy",
+        "Familijny",
+        "Akcja"
       ]
     },
     {

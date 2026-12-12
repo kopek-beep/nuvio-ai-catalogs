@@ -1,26 +1,11 @@
 {
   "metas": [
     {
-      "id": "tt36980182",
-      "type": "movie",
-      "name": "The Incomer",
-      "posterShape": "poster",
-      "description": "Na wyspie Orkady rodzeństwo Isla i Sandy polują na ptaki i rozmawiają z mitycznymi istotami, walcząc jednocześnie z przybyszami. Ich życie zmienia się, gdy Daniel, niezdarny urzędnik, przybywa, by ich przenieść.",
-      "poster": "https://image.tmdb.org/t/p/w500/iccroKK1eUTdCnLfmp7I3YXwAKF.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/e5PVIoe27b1jdDXHlz975J7p3FH.jpg",
-      "releaseInfo": "2026",
-      "imdbRating": "7.0",
-      "genres": [
-        "Komedia",
-        "Dramat"
-      ]
-    },
-    {
       "id": "tt33095251",
       "type": "movie",
       "name": "Tony",
       "posterShape": "poster",
-      "description": "Młody Anthony Bourdain podczas upalnego lata 1976 roku odkrywa swoją pasję, powołanie i to, kim tak naprawdę jest.",
+      "description": "✨ AI Pick: Tony portretuje buntowniczą młodość naznaczoną poszukiwaniem własnej drogi.\n\nMłody Anthony Bourdain podczas upalnego lata 1976 roku odkrywa swoją pasję, powołanie i to, kim tak naprawdę jest.",
       "poster": "https://image.tmdb.org/t/p/w500/uwZF5guNR5EnXkjIVTk4UPTVGiS.jpg",
       "background": "https://image.tmdb.org/t/p/w1280/uQvz6NdyhoWE6dMurFn0BriLIv9.jpg",
       "releaseInfo": "2026",
@@ -31,18 +16,33 @@
       ]
     },
     {
-      "id": "tt28014327",
+      "id": "tt6611324",
       "type": "movie",
-      "name": "Katastrofa w duecie",
+      "name": "W te święta mam cię na oku",
       "posterShape": "poster",
-      "description": "Jest zimna wojna. Pilot marynarki wojennej USA w wyniku tajnej misji zostaje uwięziony za liniami wroga. Jego jedyną szansą na przeżycie jest zawarcie sojuszu z ekscentrycznym byłym agentem KGB.",
-      "poster": "https://image.tmdb.org/t/p/w500/fZy8RBq5sbQqE4yABltRJ0fILpd.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/g7Ccid5kuD7A8hXWlsQiNfwOxaD.jpg",
+      "description": "Kiedy bezkompromisowy ochroniarz zostaje przydzielony do ochrony uroczej gwiazdy filmów akcji, szybko zaczyna między nimi iskrzyć, na jaw wychodzą sekrety, a święta stają się o wiele bardziej skomplikowane.",
+      "poster": "https://image.tmdb.org/t/p/w500/fNp5a5ipYDZrveetzywa9k5Sv2P.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/qHvap0vpfTBIbv7cnR0OyBRqQHG.jpg",
       "releaseInfo": "2026",
-      "imdbRating": "6.8",
+      "imdbRating": "6.1",
       "genres": [
-        "Akcja",
+        "Romans",
         "Komedia"
+      ]
+    },
+    {
+      "id": "tt38515310",
+      "type": "movie",
+      "name": "O psie, który uratował święta",
+      "posterShape": "poster",
+      "description": "Gdy problem zdrowotny rozdziela rodzinę Gossów, zdeterminowany pies Winstead robi wszystko, aby połączyć swoich ludzi przed Wigilią.",
+      "poster": "https://image.tmdb.org/t/p/w500/zvsNAohDHRWcGvbPSD7r3WojpKb.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/hhQT0TySg3LXCE8BEPpfPJ5zJA2.jpg",
+      "releaseInfo": "2026",
+      "imdbRating": "6.4",
+      "genres": [
+        "Komedia",
+        "Dramat"
       ]
     },
     {
@@ -62,36 +62,6 @@
       ]
     },
     {
-      "id": "tt38515310",
-      "type": "movie",
-      "name": "O psie, który uratował święta",
-      "posterShape": "poster",
-      "description": "Gdy problem zdrowotny rozdziela rodzinę Gossów, zdeterminowany pies Winstead robi wszystko, aby połączyć swoich ludzi przed Wigilią.",
-      "poster": "https://image.tmdb.org/t/p/w500/zvsNAohDHRWcGvbPSD7r3WojpKb.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/hhQT0TySg3LXCE8BEPpfPJ5zJA2.jpg",
-      "releaseInfo": "2026",
-      "imdbRating": "6.4",
-      "genres": [
-        "Komedia",
-        "Dramat"
-      ]
-    },
-    {
-      "id": "tt6611324",
-      "type": "movie",
-      "name": "W te święta mam cię na oku",
-      "posterShape": "poster",
-      "description": "Kiedy bezkompromisowy ochroniarz zostaje przydzielony do ochrony uroczej gwiazdy filmów akcji, szybko zaczyna między nimi iskrzyć, na jaw wychodzą sekrety, a święta stają się o wiele bardziej skomplikowane.",
-      "poster": "https://image.tmdb.org/t/p/w500/fNp5a5ipYDZrveetzywa9k5Sv2P.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/qHvap0vpfTBIbv7cnR0OyBRqQHG.jpg",
-      "releaseInfo": "2026",
-      "imdbRating": "6.1",
-      "genres": [
-        "Romans",
-        "Komedia"
-      ]
-    },
-    {
       "id": "tt22526100",
       "type": "movie",
       "name": "The Love Hypothesis",
@@ -107,35 +77,17 @@
       ]
     },
     {
-      "id": "tt14173636",
+      "id": "tt37764533",
       "type": "movie",
-      "name": "Zaproszenie",
+      "name": "Tres de más",
       "posterShape": "poster",
-      "description": "Małżeństwo Joe i Angeli wisi na włosku. Kiedy zapraszają na kolację swoich tajemniczych sąsiadów z mieszkania powyżej, wieczór przybiera zupełnie nieoczekiwany obrót. Czy na nowo rozpalili między sobą iskrę, czy też zapalili lont, który dop",
-      "poster": "https://image.tmdb.org/t/p/w500/a1ZdjJ5fG8XVOPUI9639X3L6OkJ.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/lEwqBGNR65KZv6Ej5ufcmhZu2y2.jpg",
+      "description": "Julia and Ernesto's perfect relationship, careers, and child-free life are upended when they wake to find three kids calling them mom and dad. They must learn to parent while discovering the children's origins.",
+      "poster": "https://image.tmdb.org/t/p/w500/bG87VicPzkGtlrl9v2oXS56oeIL.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/bERXJB7QSf3T8hlwN8RCzWToTAM.jpg",
       "releaseInfo": "2026",
-      "imdbRating": "7.4",
+      "imdbRating": "5.1",
       "genres": [
-        "Komedia",
-        "Dramat",
-        "Romans"
-      ]
-    },
-    {
-      "id": "tt10375624",
-      "type": "movie",
-      "name": "Wiadomości dla Isabelle",
-      "posterShape": "poster",
-      "description": "Zabawne wyznania młodej kobiety nagrywane na pocztę głosową jej zmarłej siostry przez przypadek trafiają do nieznajomego, który zaczyna się w niej zakochiwać.",
-      "poster": "https://image.tmdb.org/t/p/w500/canZTWSxACSnAluir3dCtMxKpA1.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/2WU6Y6aonzD6uAaCmNnEFlesxxJ.jpg",
-      "releaseInfo": "2026",
-      "imdbRating": "7.2",
-      "genres": [
-        "Romans",
-        "Komedia",
-        "Dramat"
+        "Komedia"
       ]
     },
     {
@@ -155,20 +107,6 @@
       ]
     },
     {
-      "id": "tt37764533",
-      "type": "movie",
-      "name": "Tres de más",
-      "posterShape": "poster",
-      "description": "Julia and Ernesto's perfect relationship, careers, and child-free life are upended when they wake to find three kids calling them mom and dad. They must learn to parent while discovering the children's origins.",
-      "poster": "https://image.tmdb.org/t/p/w500/bG87VicPzkGtlrl9v2oXS56oeIL.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/bERXJB7QSf3T8hlwN8RCzWToTAM.jpg",
-      "releaseInfo": "2026",
-      "imdbRating": "5.1",
-      "genres": [
-        "Komedia"
-      ]
-    },
-    {
       "id": "tt37281055",
       "type": "movie",
       "name": "Buddy",
@@ -185,6 +123,51 @@
       ]
     },
     {
+      "id": "tt28014327",
+      "type": "movie",
+      "name": "Katastrofa w duecie",
+      "posterShape": "poster",
+      "description": "Jest zimna wojna. Pilot marynarki wojennej USA w wyniku tajnej misji zostaje uwięziony za liniami wroga. Jego jedyną szansą na przeżycie jest zawarcie sojuszu z ekscentrycznym byłym agentem KGB.",
+      "poster": "https://image.tmdb.org/t/p/w500/fZy8RBq5sbQqE4yABltRJ0fILpd.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/g7Ccid5kuD7A8hXWlsQiNfwOxaD.jpg",
+      "releaseInfo": "2026",
+      "imdbRating": "6.8",
+      "genres": [
+        "Akcja",
+        "Komedia"
+      ]
+    },
+    {
+      "id": "tt10375624",
+      "type": "movie",
+      "name": "Wiadomości dla Isabelle",
+      "posterShape": "poster",
+      "description": "Zabawne wyznania młodej kobiety nagrywane na pocztę głosową jej zmarłej siostry przez przypadek trafiają do nieznajomego, który zaczyna się w niej zakochiwać.",
+      "poster": "https://image.tmdb.org/t/p/w500/canZTWSxACSnAluir3dCtMxKpA1.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/2WU6Y6aonzD6uAaCmNnEFlesxxJ.jpg",
+      "releaseInfo": "2026",
+      "imdbRating": "7.2",
+      "genres": [
+        "Romans",
+        "Komedia",
+        "Dramat"
+      ]
+    },
+    {
+      "id": "tt37593192",
+      "type": "movie",
+      "name": "Zły dzień",
+      "posterShape": "poster",
+      "description": "W jednym z najgorszych i najbardziej szalonych dni swojego życia samotna matka Joy walczy o dotrzymanie małej obietnicy danej córce. Komedia z Cameron Diaz w roli głównej.",
+      "poster": "https://image.tmdb.org/t/p/w500/3fyvYNmYKlMBscYnmlMJ5BaXyAQ.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/a1Vxv9ExM4LyyQukguWqlQrx8xe.jpg",
+      "releaseInfo": "2026",
+      "imdbRating": "6.8",
+      "genres": [
+        "Komedia"
+      ]
+    },
+    {
       "id": "tt31349844",
       "type": "movie",
       "name": "Runner",
@@ -198,6 +181,22 @@
         "Akcja",
         "Komedia",
         "Thriller"
+      ]
+    },
+    {
+      "id": "tt14173636",
+      "type": "movie",
+      "name": "Zaproszenie",
+      "posterShape": "poster",
+      "description": "Małżeństwo Joe i Angeli wisi na włosku. Kiedy zapraszają na kolację swoich tajemniczych sąsiadów z mieszkania powyżej, wieczór przybiera zupełnie nieoczekiwany obrót. Czy na nowo rozpalili między sobą iskrę, czy też zapalili lont, który dop",
+      "poster": "https://image.tmdb.org/t/p/w500/a1ZdjJ5fG8XVOPUI9639X3L6OkJ.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/lEwqBGNR65KZv6Ej5ufcmhZu2y2.jpg",
+      "releaseInfo": "2026",
+      "imdbRating": "7.4",
+      "genres": [
+        "Komedia",
+        "Dramat",
+        "Romans"
       ]
     },
     {
@@ -257,6 +256,21 @@
       "genres": [
         "Komedia",
         "Romans"
+      ]
+    },
+    {
+      "id": "tt39368153",
+      "type": "movie",
+      "name": "Tombé du ciel",
+      "posterShape": "poster",
+      "description": "Ilyes wiedzie szczęśliwe życie na przedmieściach Roubaix. Jego jedynym problemem jest egzamin maturalny. Po dwukrotnej oblanej porażce, to jego ostatnia szansa, by zdać i w końcu uszczęśliwić rodziców. Jednak podczas egzaminu próbnego wybuc",
+      "poster": "https://image.tmdb.org/t/p/w500/gOnDCEcVrLGXZQPmJGZvCPDHPc0.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/41i8pni06WdVZrnTeSRBixpNSfS.jpg",
+      "releaseInfo": "2026",
+      "imdbRating": "4.7",
+      "genres": [
+        "Komedia",
+        "Familijny"
       ]
     },
     {

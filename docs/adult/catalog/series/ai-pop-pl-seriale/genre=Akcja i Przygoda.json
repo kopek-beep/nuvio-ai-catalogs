@@ -1,53 +1,6 @@
 {
   "metas": [
     {
-      "id": "tt7631058",
-      "type": "series",
-      "name": "Władca Pierścieni: Pierścienie Władzy",
-      "posterShape": "poster",
-      "description": "[W trakcie · 3 sez.]\n\nAkcja serialu nie będzie skupiać się na wydarzeniach znanych już z filmu. Osadzona zostanie w Drugiej Erze Sródziemia, w czasach, gdy Sauron dochodził do władzy, a my poznamy nowych bohaterów i zobaczymy kilku już znanych. Ujrzymy też wiele",
-      "poster": "https://image.tmdb.org/t/p/w500/2i3IdggcknnGeiPyn7qajWkGZrU.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/uVOcz7JBOuZxsx9IYpx6Ah174LX.jpg",
-      "releaseInfo": "2022",
-      "imdbRating": "6.8",
-      "genres": [
-        "Akcja i Przygoda",
-        "Sci-Fi & Fantasy"
-      ]
-    },
-    {
-      "id": "tt0364845",
-      "type": "series",
-      "name": "Agenci NCIS",
-      "posterShape": "poster",
-      "description": "[W trakcie · 24 sez.]\n\nSerial opowiadający o grupie agentów specjalnych, którzy prowadzą śledztwa kryminalne w obrębie amerykańskiej marynarki wojennej i Marines. Grupie agentów przewodzi Leroy Jethro Gibbs (Mark Harmon, Zakręcony piątek, Córka prezydenta). W jej",
-      "poster": "https://image.tmdb.org/t/p/w500/y4fGncqELtnvRQuwSpuH8LncZqU.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/rHKRZCBpDFSNc45kzyf665LJYp3.jpg",
-      "releaseInfo": "2003",
-      "imdbRating": "7.8",
-      "genres": [
-        "Kryminał",
-        "Dramat",
-        "Akcja i Przygoda"
-      ]
-    },
-    {
-      "id": "tt4574334",
-      "type": "series",
-      "name": "Stranger Things",
-      "posterShape": "poster",
-      "description": "[Zakończony · 5 sez.]\n\nW małym miasteczku znika chłopiec. Wkrótce mieszkańcy odkrywają tajemnicę sekretnych eksperymentów, przerażających sił nadprzyrodzonych i małej dziwnej dziewczynki.",
-      "poster": "https://image.tmdb.org/t/p/w500/uOOtwVbSr4QDjAGIifLDwpb2Pdl.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/9P4IIMYY3HifqeruZq0ZZ9g7YUi.jpg",
-      "releaseInfo": "2016",
-      "imdbRating": "8.6",
-      "genres": [
-        "Akcja i Przygoda",
-        "Tajemnica",
-        "Sci-Fi & Fantasy"
-      ]
-    },
-    {
       "id": "tt5622316",
       "type": "series",
       "name": "The Chosen. Wybrani",
@@ -80,6 +33,21 @@
       ]
     },
     {
+      "id": "tt7631058",
+      "type": "series",
+      "name": "Władca Pierścieni: Pierścienie Władzy",
+      "posterShape": "poster",
+      "description": "[W trakcie · 3 sez.]\n\nAkcja serialu nie będzie skupiać się na wydarzeniach znanych już z filmu. Osadzona zostanie w Drugiej Erze Sródziemia, w czasach, gdy Sauron dochodził do władzy, a my poznamy nowych bohaterów i zobaczymy kilku już znanych. Ujrzymy też wiele",
+      "poster": "https://image.tmdb.org/t/p/w500/2i3IdggcknnGeiPyn7qajWkGZrU.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/uVOcz7JBOuZxsx9IYpx6Ah174LX.jpg",
+      "releaseInfo": "2022",
+      "imdbRating": "6.8",
+      "genres": [
+        "Akcja i Przygoda",
+        "Sci-Fi & Fantasy"
+      ]
+    },
+    {
       "id": "tt2861424",
       "type": "series",
       "name": "Rick i Morty",
@@ -97,18 +65,35 @@
       ]
     },
     {
-      "id": "tt9288030",
+      "id": "tt0364845",
       "type": "series",
-      "name": "Reacher",
+      "name": "Agenci NCIS",
       "posterShape": "poster",
-      "description": "[W trakcie · 4 sez.]\n\nGdy oficer żandarmerii wojskowej w stanie spoczynku zostaje aresztowany za morderstwo, którego nie popełnił, okazuje się, że trafił w sam środek spisku pełnego umoczonych gliniarzy, podejrzanych biznesmenów i knujących polityków. Teraz musi",
-      "poster": "https://image.tmdb.org/t/p/w500/f1VCQIG2iCyOookdgOzwtUpwWC0.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/pF0qkRsrHkdYadPWY9AMeFZfcwk.jpg",
-      "releaseInfo": "2022",
-      "imdbRating": "8.0",
+      "description": "[W trakcie · 24 sez.]\n\nSerial opowiadający o grupie agentów specjalnych, którzy prowadzą śledztwa kryminalne w obrębie amerykańskiej marynarki wojennej i Marines. Grupie agentów przewodzi Leroy Jethro Gibbs (Mark Harmon, Zakręcony piątek, Córka prezydenta). W jej",
+      "poster": "https://image.tmdb.org/t/p/w500/y4fGncqELtnvRQuwSpuH8LncZqU.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/rHKRZCBpDFSNc45kzyf665LJYp3.jpg",
+      "releaseInfo": "2003",
+      "imdbRating": "7.8",
+      "genres": [
+        "Kryminał",
+        "Dramat",
+        "Akcja i Przygoda"
+      ]
+    },
+    {
+      "id": "tt4574334",
+      "type": "series",
+      "name": "Stranger Things",
+      "posterShape": "poster",
+      "description": "[Zakończony · 5 sez.]\n\nW małym miasteczku znika chłopiec. Wkrótce mieszkańcy odkrywają tajemnicę sekretnych eksperymentów, przerażających sił nadprzyrodzonych i małej dziwnej dziewczynki.",
+      "poster": "https://image.tmdb.org/t/p/w500/uOOtwVbSr4QDjAGIifLDwpb2Pdl.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/9P4IIMYY3HifqeruZq0ZZ9g7YUi.jpg",
+      "releaseInfo": "2016",
+      "imdbRating": "8.6",
       "genres": [
         "Akcja i Przygoda",
-        "Kryminał"
+        "Tajemnica",
+        "Sci-Fi & Fantasy"
       ]
     },
     {
@@ -158,22 +143,6 @@
       "imdbRating": "8.4",
       "genres": [
         "Dramat",
-        "Akcja i Przygoda",
-        "Sci-Fi & Fantasy"
-      ]
-    },
-    {
-      "id": "tt1695360",
-      "type": "series",
-      "name": "Legenda Korry",
-      "posterShape": "poster",
-      "description": "[Zakończony · 4 sez.]\n\nAvatar Aang, pokonując władcę ognia, wprowadził świat w najdłuższy okres pokoju i rozwoju gospodarczo - technologicznego. Teraz po jego śmierci, tą samą ścieżką podąża Korra, młoda dziewczyna o nieprzejednanej woli walki i wybuchowym charak",
-      "poster": "https://image.tmdb.org/t/p/w500/pbIytFb4K9dh9kUBNgMotuhdQsl.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/bauKfP3CX5JPAXpmveOlPG1pngC.jpg",
-      "releaseInfo": "2012",
-      "imdbRating": "8.3",
-      "genres": [
-        "Animacja",
         "Akcja i Przygoda",
         "Sci-Fi & Fantasy"
       ]
@@ -239,6 +208,52 @@
       "imdbRating": "8.3",
       "genres": [
         "Tajemnica",
+        "Akcja i Przygoda",
+        "Dramat"
+      ]
+    },
+    {
+      "id": "tt9288030",
+      "type": "series",
+      "name": "Reacher",
+      "posterShape": "poster",
+      "description": "[W trakcie · 4 sez.]\n\nGdy oficer żandarmerii wojskowej w stanie spoczynku zostaje aresztowany za morderstwo, którego nie popełnił, okazuje się, że trafił w sam środek spisku pełnego umoczonych gliniarzy, podejrzanych biznesmenów i knujących polityków. Teraz musi",
+      "poster": "https://image.tmdb.org/t/p/w500/f1VCQIG2iCyOookdgOzwtUpwWC0.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/pF0qkRsrHkdYadPWY9AMeFZfcwk.jpg",
+      "releaseInfo": "2022",
+      "imdbRating": "8.0",
+      "genres": [
+        "Akcja i Przygoda",
+        "Kryminał"
+      ]
+    },
+    {
+      "id": "tt1190634",
+      "type": "series",
+      "name": "The Boys",
+      "posterShape": "poster",
+      "description": "[Zakończony · 5 sez.]\n\nProdukcja jest oparta na popularnej serii komiksów autorstwa Gartha Ennisa oraz Daricka Robertsona. Serial opowiada historię tytułowej, tajnej grupy agentów, która została powołana, aby kontrolować zachowania superbohaterów, które stają się",
+      "poster": "https://image.tmdb.org/t/p/w500/in1R2dDc421JxsoRWaIIAqVI2KE.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/bq28ajZaoMyzEIm6REelqyqtEDZ.jpg",
+      "releaseInfo": "2019",
+      "imdbRating": "8.5",
+      "genres": [
+        "Sci-Fi & Fantasy",
+        "Akcja i Przygoda"
+      ]
+    },
+    {
+      "id": "tt7491982",
+      "type": "series",
+      "name": "FBI",
+      "posterShape": "poster",
+      "description": "[W trakcie · 9 sez.]\n\nSeria przedstawia pracę FBI, stacjonującego w Nowym Jorku. Głównymi bohaterami są agentka specjalna Maggie Bell oraz jej partner Omar Adom, którzy dzielnie walczą z nowojorską przestępczością.",
+      "poster": "https://image.tmdb.org/t/p/w500/br3xWBUu7W0dXsMev0XXVvoMxuE.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/j9nU0GHNakbQhoFCDE61OrvMjTC.jpg",
+      "releaseInfo": "2018",
+      "imdbRating": "7.1",
+      "genres": [
+        "Kryminał",
         "Akcja i Przygoda",
         "Dramat"
       ]

@@ -5,7 +5,7 @@
       "type": "movie",
       "name": "Popiół i diament",
       "posterShape": "poster",
-      "description": "✨ AI Pick: Arcydzieło polskiej szkoły filmowej badające moralne rozdroża i tragizm pokolenia czasów wojennych.\n\nMłody akowiec, Maciek Chełmicki, otrzymuje rozkaz zastrzelenia sekretarza KW PPR. Zbieg okoliczności powoduje, że zabija kogoś innego. Spotykając się twarzą w twarz ze swoją ofiarą doznaje szoku. Staje przed koniecznością powtórzenia zamach",
+      "description": "✨ AI Pick: Kamień milowy polskiego kina wojenczego z niezapomnianą rolą Zbigniewa Cybulskiego.\n\nMłody akowiec, Maciek Chełmicki, otrzymuje rozkaz zastrzelenia sekretarza KW PPR. Zbieg okoliczności powoduje, że zabija kogoś innego. Spotykając się twarzą w twarz ze swoją ofiarą doznaje szoku. Staje przed koniecznością powtórzenia zamach",
       "poster": "https://image.tmdb.org/t/p/w500/66yNLyK66WgySI7sZLXUfa7NRHp.jpg",
       "background": "https://image.tmdb.org/t/p/w1280/1QlZ3Kge4bCH01V3VibxckeVIiu.jpg",
       "releaseInfo": "1958",
@@ -21,7 +21,7 @@
       "type": "movie",
       "name": "Kanał",
       "posterShape": "poster",
-      "description": "✨ AI Pick: Monumentalny i tragiczny obraz Powstania Warszawskiego w klaustrofobicznych kanałach stolicy.\n\nPowstanie Warszawskie. Tragiczne losy żołnierzy oddziału AK, którzy z pozycji na Mokotowie usiłują przedostać się kanałami do walczącego jeszcze Śródmieścia. Wszystkich czeka śmierć. Dowódca \"Zadra\" wraca do kanału, bo oszukany przez tchórz",
+      "description": "✨ AI Pick: Tragiczny, naturalistyczny portret powstańców walczących w kanałach stolicy.\n\nPowstanie Warszawskie. Tragiczne losy żołnierzy oddziału AK, którzy z pozycji na Mokotowie usiłują przedostać się kanałami do walczącego jeszcze Śródmieścia. Wszystkich czeka śmierć. Dowódca \"Zadra\" wraca do kanału, bo oszukany przez tchórz",
       "poster": "https://image.tmdb.org/t/p/w500/xQ8yk1V4Z2EwEtoAUdwOExCp02B.jpg",
       "background": "https://image.tmdb.org/t/p/w1280/kfuJtNiY3aevZHzSMA007pbVWqH.jpg",
       "releaseInfo": "1957",
@@ -32,11 +32,27 @@
       ]
     },
     {
+      "id": "tt0099949",
+      "type": "movie",
+      "name": "Korczak",
+      "posterShape": "poster",
+      "description": "✨ AI Pick: Poruszający, humanistyczny testament wielkiego pedagoga w realiach wojny.\n\nJanusz Korczak przed wojną znany był głównie dzięki swym audycjom radiowym. Gdy w 1936 roku jego program został zdjęty z anteny, doktor poświęcił się całkowicie opiece nad sierotami. Gdy wybuchła wojna Korczak znalazł się w warszawskim getc",
+      "poster": "https://image.tmdb.org/t/p/w500/oCrjLiap6UXaqqD18s7ZziwJlwV.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/4lV7RWF2XnoWlExYQM0ibfVS4or.jpg",
+      "releaseInfo": "1990",
+      "imdbRating": "7.4",
+      "genres": [
+        "Dramat",
+        "Historyczny",
+        "Wojenny"
+      ]
+    },
+    {
       "id": "tt11369540",
       "type": "movie",
       "name": "Mistrz",
       "posterShape": "poster",
-      "description": "✨ AI Pick: Surowa opowieść o przetrwaniu w nieludzkich realiach obozu koncentracyjnego KL Auschwitz.\n\nRok 1940. Do nowo utworzonego obozu koncentracyjnego KL Auschwitz trafia pierwszy transport polskich więźniów. Jednym z nich jest Tadeusz \"Teddy\" Pietrzykowski - przedwojenny mistrz Warszawy w boksie. Kiedy sprowokowany wygrywa walkę z bezw",
+      "description": "Rok 1940. Do nowo utworzonego obozu koncentracyjnego KL Auschwitz trafia pierwszy transport polskich więźniów. Jednym z nich jest Tadeusz \"Teddy\" Pietrzykowski - przedwojenny mistrz Warszawy w boksie. Kiedy sprowokowany wygrywa walkę z bezw",
       "poster": "https://image.tmdb.org/t/p/w500/fggrrfXcZ0bC7Y26JDvCRkUZkZw.jpg",
       "background": "https://image.tmdb.org/t/p/w1280/6vGRmwpzZY9qEKWV5u1vcRMtlv1.jpg",
       "releaseInfo": "2021",
@@ -64,22 +80,6 @@
       ]
     },
     {
-      "id": "tt0099949",
-      "type": "movie",
-      "name": "Korczak",
-      "posterShape": "poster",
-      "description": "Janusz Korczak przed wojną znany był głównie dzięki swym audycjom radiowym. Gdy w 1936 roku jego program został zdjęty z anteny, doktor poświęcił się całkowicie opiece nad sierotami. Gdy wybuchła wojna Korczak znalazł się w warszawskim getc",
-      "poster": "https://image.tmdb.org/t/p/w500/oCrjLiap6UXaqqD18s7ZziwJlwV.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/4lV7RWF2XnoWlExYQM0ibfVS4or.jpg",
-      "releaseInfo": "1990",
-      "imdbRating": "7.4",
-      "genres": [
-        "Dramat",
-        "Historyczny",
-        "Wojenny"
-      ]
-    },
-    {
       "id": "tt8706988",
       "type": "movie",
       "name": "Kurier",
@@ -93,22 +93,6 @@
         "Historyczny",
         "Akcja",
         "Wojenny"
-      ]
-    },
-    {
-      "id": "tt0065908",
-      "type": "movie",
-      "name": "Jak rozpętałem drugą wojnę światową: Cz. 1 - Ucieczka",
-      "posterShape": "poster",
-      "description": "Film \"Jak rozpętałem II wojnę światową\" jest adaptacją popularnej powieści Kazimierza Sławińskiego \"Przygody kanoniera Dolasa\". Wojenna farsa o pechowym szeregowcu Franku Dolasie, który chce koniecznie zabłysnąć bohaterskimi czynami, ale pl",
-      "poster": "https://image.tmdb.org/t/p/w500/2smM51Pz6Bt2jjabd7UPyVkM4wu.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/gujTminHou8yfdVhJxn4wiGuTpR.jpg",
-      "releaseInfo": "1970",
-      "imdbRating": "8.0",
-      "genres": [
-        "Komedia",
-        "Wojenny",
-        "Przygodowy"
       ]
     },
     {
@@ -128,19 +112,19 @@
       ]
     },
     {
-      "id": "tt0357037",
+      "id": "tt0065908",
       "type": "movie",
-      "name": "Pornografia",
+      "name": "Jak rozpętałem drugą wojnę światową: Cz. 1 - Ucieczka",
       "posterShape": "poster",
-      "description": "Okupowana Polska, rok 1943. Fryderyk, reżyser, i Witold, pisarz, wyruszają do majątku Hipolita, znajomego Witolda. W spokojnej atmosferze prowincji, gdzie niemal udaje się zapomnieć o trwającej wojnie, mężczyźni zaczynają toczyć tajemniczą,",
-      "poster": "https://image.tmdb.org/t/p/w500/3m20ys4C39K17RNbJ5e8M5P47fI.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/5sV4j5o4hkOnUzvWrUJm9JnwbS8.jpg",
-      "releaseInfo": "2003",
-      "imdbRating": "6.1",
+      "description": "Film \"Jak rozpętałem II wojnę światową\" jest adaptacją popularnej powieści Kazimierza Sławińskiego \"Przygody kanoniera Dolasa\". Wojenna farsa o pechowym szeregowcu Franku Dolasie, który chce koniecznie zabłysnąć bohaterskimi czynami, ale pl",
+      "poster": "https://image.tmdb.org/t/p/w500/2smM51Pz6Bt2jjabd7UPyVkM4wu.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/gujTminHou8yfdVhJxn4wiGuTpR.jpg",
+      "releaseInfo": "1970",
+      "imdbRating": "8.0",
       "genres": [
-        "Historyczny",
+        "Komedia",
         "Wojenny",
-        "Romans"
+        "Przygodowy"
       ]
     },
     {
@@ -160,19 +144,19 @@
       ]
     },
     {
-      "id": "tt0050359",
+      "id": "tt0357037",
       "type": "movie",
-      "name": "Eroica: Symfonia bohaterska w dwóch częściach",
+      "name": "Pornografia",
       "posterShape": "poster",
-      "description": "Dzidziuś Górkiewicz, warszawski cwaniak nieoczekiwanie zostaje wciągnięty w powstanie warszawskie. Z kolei w jenieckim oflagu swój dramat przeżywają polscy oficerowie. Mity narodowe okazują się równie potrzebne, co fałszywe.",
-      "poster": "https://image.tmdb.org/t/p/w500/uWiEsDfapHS1F3gLh6VUUywo0q.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/pkSTm0EmVHNwSmzP8JodHCRE7AM.jpg",
-      "releaseInfo": "1958",
-      "imdbRating": "7.3",
+      "description": "Okupowana Polska, rok 1943. Fryderyk, reżyser, i Witold, pisarz, wyruszają do majątku Hipolita, znajomego Witolda. W spokojnej atmosferze prowincji, gdzie niemal udaje się zapomnieć o trwającej wojnie, mężczyźni zaczynają toczyć tajemniczą,",
+      "poster": "https://image.tmdb.org/t/p/w500/3m20ys4C39K17RNbJ5e8M5P47fI.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/5sV4j5o4hkOnUzvWrUJm9JnwbS8.jpg",
+      "releaseInfo": "2003",
+      "imdbRating": "6.1",
       "genres": [
-        "Komedia",
-        "Dramat",
-        "Wojenny"
+        "Historyczny",
+        "Wojenny",
+        "Romans"
       ]
     },
     {
@@ -210,19 +194,33 @@
       ]
     },
     {
-      "id": "tt7203520",
+      "id": "tt0064912",
       "type": "movie",
-      "name": "Wilkołak",
+      "name": "Rzeczpospolita babska",
       "posterShape": "poster",
-      "description": "Lato 1945 roku. Dla ośmiorga dzieci wyzwolonych z obozu Gross-Rosen zostaje utworzony prowizoryczny sierociniec w opuszczonym pałacu wśród lasów. Ich opiekunką staje się dwudziestoletnia Hanka, również była więźniarka. Po okropieństwach obo",
-      "poster": "https://image.tmdb.org/t/p/w500/bYEV5w6mDeWSi0KQ57D1VfUhdlm.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/264l5unkfbaHeUEv0J4HbaUUyxJ.jpg",
-      "releaseInfo": "2019",
-      "imdbRating": "6.0",
+      "description": "Wiosna 1945 roku. Na Ziemie Odzyskane przyjeżdża grupa zdemobilizowanych młodych kobiet z dywizji im. Tadeusza Kościuszki. Choć są już w cywilu, porucznik Krystyna utrzymuje nadal wojskowy rygor. Dziewczyny postanawiają wspólnie zagospodaro",
+      "poster": "https://image.tmdb.org/t/p/w500/hXrBxnFrX4rh0sbUGmi9AwPRmHt.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/eln7OT4eWsiQkKOIhBKLIQ9f2Id.jpg",
+      "releaseInfo": "1969",
+      "imdbRating": "6.3",
       "genres": [
-        "Horror",
+        "Komedia",
+        "Wojenny"
+      ]
+    },
+    {
+      "id": "tt0048500",
+      "type": "movie",
+      "name": "Pokolenie",
+      "posterShape": "poster",
+      "description": "Film opowiada o zwycięstwach, poświęceniach, goryczy i ofiarach grupy młodych idealistów, którzy na progu dorosłości muszą sprostać najtrudniejszym wyzwaniom. Akcja toczy się w czasie okupacji, a tematem są dramatyczne wybory oraz rozterki",
+      "poster": "https://image.tmdb.org/t/p/w500/scQZlYRRxyU8CjExJ3MI5ISA1wx.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/oYWj1Ppws88DMcjizbQQx0ggAV3.jpg",
+      "releaseInfo": "1955",
+      "imdbRating": "7.1",
+      "genres": [
         "Wojenny",
-        "Historyczny"
+        "Dramat"
       ]
     },
     {
@@ -242,18 +240,19 @@
       ]
     },
     {
-      "id": "tt0048500",
+      "id": "tt7203520",
       "type": "movie",
-      "name": "Pokolenie",
+      "name": "Wilkołak",
       "posterShape": "poster",
-      "description": "Film opowiada o zwycięstwach, poświęceniach, goryczy i ofiarach grupy młodych idealistów, którzy na progu dorosłości muszą sprostać najtrudniejszym wyzwaniom. Akcja toczy się w czasie okupacji, a tematem są dramatyczne wybory oraz rozterki",
-      "poster": "https://image.tmdb.org/t/p/w500/scQZlYRRxyU8CjExJ3MI5ISA1wx.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/oYWj1Ppws88DMcjizbQQx0ggAV3.jpg",
-      "releaseInfo": "1955",
-      "imdbRating": "7.1",
+      "description": "Lato 1945 roku. Dla ośmiorga dzieci wyzwolonych z obozu Gross-Rosen zostaje utworzony prowizoryczny sierociniec w opuszczonym pałacu wśród lasów. Ich opiekunką staje się dwudziestoletnia Hanka, również była więźniarka. Po okropieństwach obo",
+      "poster": "https://image.tmdb.org/t/p/w500/bYEV5w6mDeWSi0KQ57D1VfUhdlm.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/264l5unkfbaHeUEv0J4HbaUUyxJ.jpg",
+      "releaseInfo": "2019",
+      "imdbRating": "6.0",
       "genres": [
+        "Horror",
         "Wojenny",
-        "Dramat"
+        "Historyczny"
       ]
     }
   ]

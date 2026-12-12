@@ -111,19 +111,21 @@
       ]
     },
     {
-      "id": "tt2235542",
+      "id": "tt2586070",
       "type": "movie",
-      "name": "Scooby-Doo: Wielka draka wilkołaka",
+      "name": "Scooby-Doo i maska Błękitnego Sokoła",
       "posterShape": "poster",
-      "description": "🎙️ PL dubbing prawdopodobny · 📺 Apple TV Store, Amazon Video, Rakuten TV\n\nNajnowsza opowieść o losach czteronożnego bohatera rozgrywa się w… cyrku. Tutaj Tajemniczej Spółki jeszcze nie było! Scooby-Doo wraz ze swoją wierną, nieustraszoną drużyną stara się rozwikłać zagadkę tajemniczego wilkołaka, który nawiedza a",
-      "poster": "https://image.tmdb.org/t/p/w500/8B140s7kPBy4FgEVP4mo5llGaE2.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/e4FPEArBE5sChp2ZGBgxP7UdsXL.jpg",
+      "description": "🎙️ PL dubbing prawdopodobny · 📺 Apple TV Store, YouTube, Amazon Video\n\nNowy film pełnometrażowy. Bohaterska i zagadkowa przygoda Scooby-Doo na Zjeździe Komiksomaniaków w słonecznej Kalifornii! Główną atrakcją wydarzenia są bohaterowie popularnych komiksów - Herculoids, Frankenstein Młodszy i Kosmiczny Duch. Zb",
+      "poster": "https://image.tmdb.org/t/p/w500/qcSjTyzy1IOt2W7nR4X3uWUx2xj.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/ypDqQFcJUq2AZ6roVB6O5Nxac75.jpg",
       "releaseInfo": "2012",
-      "imdbRating": "6.7",
+      "imdbRating": "6.6",
       "genres": [
-        "Familijny",
         "Animacja",
         "Komedia",
+        "Fantasy",
+        "Przygodowy",
+        "Familijny",
         "Tajemnica"
       ]
     },
@@ -146,25 +148,6 @@
       ]
     },
     {
-      "id": "tt2586070",
-      "type": "movie",
-      "name": "Scooby-Doo i maska Błękitnego Sokoła",
-      "posterShape": "poster",
-      "description": "🎙️ PL dubbing prawdopodobny · 📺 Apple TV Store, YouTube, Amazon Video\n\nNowy film pełnometrażowy. Bohaterska i zagadkowa przygoda Scooby-Doo na Zjeździe Komiksomaniaków w słonecznej Kalifornii! Główną atrakcją wydarzenia są bohaterowie popularnych komiksów - Herculoids, Frankenstein Młodszy i Kosmiczny Duch. Zb",
-      "poster": "https://image.tmdb.org/t/p/w500/qcSjTyzy1IOt2W7nR4X3uWUx2xj.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/ypDqQFcJUq2AZ6roVB6O5Nxac75.jpg",
-      "releaseInfo": "2012",
-      "imdbRating": "6.6",
-      "genres": [
-        "Animacja",
-        "Komedia",
-        "Fantasy",
-        "Przygodowy",
-        "Familijny",
-        "Tajemnica"
-      ]
-    },
-    {
       "id": "tt3025994",
       "type": "movie",
       "name": "Scooby-Doo! Upiór w operze",
@@ -177,6 +160,23 @@
       "genres": [
         "Familijny",
         "Przygodowy",
+        "Animacja",
+        "Komedia",
+        "Tajemnica"
+      ]
+    },
+    {
+      "id": "tt2235542",
+      "type": "movie",
+      "name": "Scooby-Doo: Wielka draka wilkołaka",
+      "posterShape": "poster",
+      "description": "🎙️ PL dubbing prawdopodobny · 📺 Apple TV Store, Amazon Video, Rakuten TV\n\nNajnowsza opowieść o losach czteronożnego bohatera rozgrywa się w… cyrku. Tutaj Tajemniczej Spółki jeszcze nie było! Scooby-Doo wraz ze swoją wierną, nieustraszoną drużyną stara się rozwikłać zagadkę tajemniczego wilkołaka, który nawiedza a",
+      "poster": "https://image.tmdb.org/t/p/w500/8B140s7kPBy4FgEVP4mo5llGaE2.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/e4FPEArBE5sChp2ZGBgxP7UdsXL.jpg",
+      "releaseInfo": "2012",
+      "imdbRating": "6.7",
+      "genres": [
+        "Familijny",
         "Animacja",
         "Komedia",
         "Tajemnica"

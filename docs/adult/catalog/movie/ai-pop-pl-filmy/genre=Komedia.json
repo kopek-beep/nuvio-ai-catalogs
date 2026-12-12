@@ -5,7 +5,7 @@
       "type": "movie",
       "name": "Pulp Fiction",
       "posterShape": "poster",
-      "description": "✨ AI Pick: Klasyczny, przesiąknięty cynizmem kryminał z kultowymi dialogami i szarą strefą.\n\nPłatni mordercy, Jules i Vincent, dostają zlecenie, by odzyskać z rąk przypadkowych rabusiów tajemniczą walizkę bossa mafii. Nie dość tego, Vincent dostaje kolejną robotę - na czas nieobecności gangstera w mieście ma zaopiekować się jego po",
+      "description": "✨ AI Pick: Kultowy, surowy kryminał o pogmatwanych losach ludzi z marginesu.\n\nPłatni mordercy, Jules i Vincent, dostają zlecenie, by odzyskać z rąk przypadkowych rabusiów tajemniczą walizkę bossa mafii. Nie dość tego, Vincent dostaje kolejną robotę - na czas nieobecności gangstera w mieście ma zaopiekować się jego po",
       "poster": "https://image.tmdb.org/t/p/w500/5Whi9po8MTPyUTxAioXfyXGHNQE.jpg",
       "background": "https://image.tmdb.org/t/p/w1280/suaEOtk1N1sgg2MTM7oZd2cfVp3.jpg",
       "releaseInfo": "1994",
@@ -33,22 +33,6 @@
       ]
     },
     {
-      "id": "tt30144839",
-      "type": "movie",
-      "name": "Jedna bitwa po drugiej",
-      "posterShape": "poster",
-      "description": "Po 16 latach od udanego ataku na więzienie, przeprowadzonego na zlecenie grupy rewolucjonistów, ich były lider Bob Ferguson ukrywa się na pustyni, starając się uciec przed swoim śmiertelnym wrogiem - pułkownikiem Stevenem Lockjawem. Gdy jeg",
-      "poster": "https://image.tmdb.org/t/p/w500/iOyZtndmwT80IRt1esLpisXPDy.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/hiazLNa1UXuX35OTnMQRKOx3eTk.jpg",
-      "releaseInfo": "2025",
-      "imdbRating": "7.6",
-      "genres": [
-        "Thriller",
-        "Kryminał",
-        "Komedia"
-      ]
-    },
-    {
       "id": "tt0088763",
       "type": "movie",
       "name": "Powrót do przyszłości",
@@ -62,6 +46,22 @@
         "Przygodowy",
         "Komedia",
         "Sci-Fi"
+      ]
+    },
+    {
+      "id": "tt30144839",
+      "type": "movie",
+      "name": "Jedna bitwa po drugiej",
+      "posterShape": "poster",
+      "description": "Po 16 latach od udanego ataku na więzienie, przeprowadzonego na zlecenie grupy rewolucjonistów, ich były lider Bob Ferguson ukrywa się na pustyni, starając się uciec przed swoim śmiertelnym wrogiem - pułkownikiem Stevenem Lockjawem. Gdy jeg",
+      "poster": "https://image.tmdb.org/t/p/w500/iOyZtndmwT80IRt1esLpisXPDy.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/hiazLNa1UXuX35OTnMQRKOx3eTk.jpg",
+      "releaseInfo": "2025",
+      "imdbRating": "7.6",
+      "genres": [
+        "Thriller",
+        "Kryminał",
+        "Komedia"
       ]
     },
     {
@@ -318,6 +318,21 @@
       ]
     },
     {
+      "id": "tt2278388",
+      "type": "movie",
+      "name": "Grand Budapest Hotel",
+      "posterShape": "poster",
+      "description": "W okresie międzywojennym Gustave H, konsjerż prestiżowego europejskiego hotelu, zawiera znajomość z młodym boyem imieniem Zero, który zostaje jego zaufanym protegowanym.",
+      "poster": "https://image.tmdb.org/t/p/w500/npptkW8LqZeIlZUDFoUuOykihlQ.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/xHDynIimfsgj0ZOs0j5ma8v1vmM.jpg",
+      "releaseInfo": "2014",
+      "imdbRating": "8.1",
+      "genres": [
+        "Komedia",
+        "Dramat"
+      ]
+    },
+    {
       "id": "tt14205554",
       "type": "movie",
       "name": "K-popowe łowczynie demonów",
@@ -332,21 +347,6 @@
         "Muzyczny",
         "Komedia",
         "Animacja"
-      ]
-    },
-    {
-      "id": "tt2278388",
-      "type": "movie",
-      "name": "Grand Budapest Hotel",
-      "posterShape": "poster",
-      "description": "W okresie międzywojennym Gustave H, konsjerż prestiżowego europejskiego hotelu, zawiera znajomość z młodym boyem imieniem Zero, który zostaje jego zaufanym protegowanym.",
-      "poster": "https://image.tmdb.org/t/p/w500/npptkW8LqZeIlZUDFoUuOykihlQ.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/xHDynIimfsgj0ZOs0j5ma8v1vmM.jpg",
-      "releaseInfo": "2014",
-      "imdbRating": "8.1",
-      "genres": [
-        "Komedia",
-        "Dramat"
       ]
     },
     {

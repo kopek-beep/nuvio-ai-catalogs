@@ -1,39 +1,6 @@
 {
   "metas": [
     {
-      "id": "tt35854736",
-      "type": "series",
-      "name": "Awatar: Siedem Przystani",
-      "posterShape": "poster",
-      "description": "✨ AI Pick: Mroczna historia fantasy skupiona na trudnej ucieczce przed zagrożeniem i presją.\n\n[W trakcie · 2 sez.]\n\nMłoda władczyni ziemi Pavi ucieka przed ludźmi i duchami, którzy uważają ją za zagrożenie dla ludzkości. Wraz ze swoimi sojusznikami wyrusza w niebezpieczną podróż, podczas której odkrywa tajemnice swojego pochodzenia i próbuje ocalić Siede",
-      "poster": "https://image.tmdb.org/t/p/w500/9HaZWkkbVEqH7F9cPWPT3FoN579.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/t2KFGH07Al4XuIZLHRlF1Hj9IJB.jpg",
-      "releaseInfo": "2026",
-      "imdbRating": "8.1",
-      "genres": [
-        "Animacja",
-        "Akcja i Przygoda",
-        "Sci-Fi & Fantasy",
-        "Familijny"
-      ]
-    },
-    {
-      "id": "tt26545992",
-      "type": "series",
-      "name": "Latarnie",
-      "posterShape": "poster",
-      "description": "[W trakcie · 1 sez.]\n\nStewart i Jordan, kosmiczni strażnicy, zostają wciągnięci w mroczną zagadkę na Ziemi.",
-      "poster": "https://image.tmdb.org/t/p/w500/yUUE9mESkC9N6LQdoekJPXjx2II.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/wJjnJbVUwPz0GADAgpFt9nWtzUu.jpg",
-      "releaseInfo": "2026",
-      "imdbRating": "7.7",
-      "genres": [
-        "Dramat",
-        "Tajemnica",
-        "Sci-Fi & Fantasy"
-      ]
-    },
-    {
       "id": "tt23112594",
       "type": "series",
       "name": "VisionQuest",
@@ -62,22 +29,6 @@
         "Tajemnica",
         "Dramat",
         "Sci-Fi & Fantasy"
-      ]
-    },
-    {
-      "id": "tt39980704",
-      "type": "series",
-      "name": "Jaga",
-      "posterShape": "poster",
-      "description": "[W trakcie · 1 sez.]\n\nPrywatny detektyw bada zaginięcie młodego dziedzica rybackiego imperium i odkrywa sieć tajemnic oraz intryg związanych z mroczną legendą Baby Jagi.",
-      "poster": "https://image.tmdb.org/t/p/w500/4JiGXFs7rQiHJO1m39ExECppTh0.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/owhTL4n2r9ryfxyYlhHKt97ogVk.jpg",
-      "releaseInfo": "2026",
-      "imdbRating": "6.4",
-      "genres": [
-        "Dramat",
-        "Sci-Fi & Fantasy",
-        "Tajemnica"
       ]
     },
     {
@@ -122,6 +73,54 @@
       "imdbRating": "6.8",
       "genres": [
         "Komedia",
+        "Sci-Fi & Fantasy"
+      ]
+    },
+    {
+      "id": "tt26545992",
+      "type": "series",
+      "name": "Latarnie",
+      "posterShape": "poster",
+      "description": "[W trakcie · 1 sez.]\n\nStewart i Jordan, kosmiczni strażnicy, zostają wciągnięci w mroczną zagadkę na Ziemi.",
+      "poster": "https://image.tmdb.org/t/p/w500/yUUE9mESkC9N6LQdoekJPXjx2II.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/wJjnJbVUwPz0GADAgpFt9nWtzUu.jpg",
+      "releaseInfo": "2026",
+      "imdbRating": "7.7",
+      "genres": [
+        "Dramat",
+        "Tajemnica",
+        "Sci-Fi & Fantasy"
+      ]
+    },
+    {
+      "id": "tt39980704",
+      "type": "series",
+      "name": "Jaga",
+      "posterShape": "poster",
+      "description": "[W trakcie · 1 sez.]\n\nPrywatny detektyw bada zaginięcie młodego dziedzica rybackiego imperium i odkrywa sieć tajemnic oraz intryg związanych z mroczną legendą Baby Jagi.",
+      "poster": "https://image.tmdb.org/t/p/w500/4JiGXFs7rQiHJO1m39ExECppTh0.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/owhTL4n2r9ryfxyYlhHKt97ogVk.jpg",
+      "releaseInfo": "2026",
+      "imdbRating": "6.4",
+      "genres": [
+        "Dramat",
+        "Sci-Fi & Fantasy",
+        "Tajemnica"
+      ]
+    },
+    {
+      "id": "tt32603995",
+      "type": "series",
+      "name": "Pora na przygodę: Misje poboczne",
+      "posterShape": "poster",
+      "description": "[W trakcie · 2 sez.]\n\nMłody bohater Finn i jego najlepszy przyjaciel-magiczny pies Jake wyruszają na przygody w fantastycznej krainie Ooo — imprezując z ludźmi z chmur i po drodze uderzając zło w tyłek.",
+      "poster": "https://image.tmdb.org/t/p/w500/cAiXiWbUjEbVPATGoLdq1MIdgxq.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/l75H7ymGd96jPWdIjvOXW0qvEM4.jpg",
+      "releaseInfo": "2026",
+      "imdbRating": "7.1",
+      "genres": [
+        "Animacja",
+        "Akcja i Przygoda",
         "Sci-Fi & Fantasy"
       ]
     },

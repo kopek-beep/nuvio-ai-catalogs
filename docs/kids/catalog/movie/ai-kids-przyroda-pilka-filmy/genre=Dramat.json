@@ -5,7 +5,7 @@
       "type": "movie",
       "name": "David Attenborough: Życie na naszej planecie",
       "posterShape": "poster",
-      "description": "✨ AI Pick: Zapierający dech w piersiach dokument sir Davida Attenborough o naszej planecie.\n\n📝 PL lektor lub napisy\n\nLegendarny narrator wspomina swoje życie i opowiada o ewolucji życia na Ziemi, ubolewając nad zanikiem dzikiej przyrody i dzieląc się swoją wizją przyszłości.",
+      "description": "✨ AI Pick: Mistrzowski dokument Davida Attenborough o niezwykłym życiu na naszej planecie.\n\n📝 PL lektor lub napisy\n\nLegendarny narrator wspomina swoje życie i opowiada o ewolucji życia na Ziemi, ubolewając nad zanikiem dzikiej przyrody i dzieląc się swoją wizją przyszłości.",
       "poster": "https://image.tmdb.org/t/p/w500/zSKwyUDKDHiFU5syTTvQRDcGBPS.jpg",
       "background": "https://image.tmdb.org/t/p/w1280/hHL4pwGzYS4njLpXhIjfc9skAQJ.jpg",
       "releaseInfo": "2020",
@@ -16,11 +16,29 @@
       ]
     },
     {
+      "id": "tt0129167",
+      "type": "movie",
+      "name": "Stalowy gigant",
+      "posterShape": "poster",
+      "description": "✨ AI Pick: Wzruszająca i ekscytująca historia o przyjaźni chłopca z wielkim stalowym gigantem.\n\n🔊 PL dubbing lub lektor\n\nJest 1957 rok. Trwa zimna wojna. W małym miasteczku rybak opowiada o potężnym człowieku całym ze stali, który mieszka w morzu. Nikt poza pewnym chłopcem nie wierzy w bajania staruszka. I to jemu właśnie udaje się odnaleźć szesnastometrowego",
+      "poster": "https://image.tmdb.org/t/p/w500/95QUGuG8XOiSRsG2gw4nTZj4jZC.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/gZ78dyRH9hXeH94ASjuvD9Vw4b5.jpg",
+      "releaseInfo": "1999",
+      "imdbRating": "8.1",
+      "genres": [
+        "Animacja",
+        "Dramat",
+        "Familijny",
+        "Sci-Fi",
+        "Przygodowy"
+      ]
+    },
+    {
       "id": "tt3606752",
       "type": "movie",
       "name": "Auta 3",
       "posterShape": "poster",
-      "description": "✨ AI Pick: Trzecia część przygód Zygzaka McQueena w świecie szybkich wyścigów.\n\n🔊 PL dubbing lub lektor\n\nLegenda sportu motorowego, Zygzak McQueen, zostaje zepchnięty na boczny tor przez nową generację ultraszybkich aut. Wrócić do gry pomoże mu młoda, pełna zapału mechaniczka, która obmyśla autorski plan zwycięstwa. I choć na swojej drodze Zyg",
+      "description": "✨ AI Pick: Zygzak McQueen stawia czoła nowej generacji szybkich aut wyścigowych.\n\n🔊 PL dubbing lub lektor\n\nLegenda sportu motorowego, Zygzak McQueen, zostaje zepchnięty na boczny tor przez nową generację ultraszybkich aut. Wrócić do gry pomoże mu młoda, pełna zapału mechaniczka, która obmyśla autorski plan zwycięstwa. I choć na swojej drodze Zyg",
       "poster": "https://image.tmdb.org/t/p/w500/eDhmKpPw8qo0GgVoJY8oNiwckrE.jpg",
       "background": "https://image.tmdb.org/t/p/w1280/wvBO5vBrFQtQpJPWx83JYuysr4f.jpg",
       "releaseInfo": "2017",
@@ -31,6 +49,38 @@
         "Familijny",
         "Przygodowy",
         "Komedia"
+      ]
+    },
+    {
+      "id": "tt0765128",
+      "type": "movie",
+      "name": "Oceany",
+      "posterShape": "poster",
+      "description": "📝 PL lektor lub napisy\n\nEkologiczny dramat/dokument, kręcony na całym świecie. Po części thriller, po części rozważanie nad znikającymi cudami podwodnego świata.",
+      "poster": "https://image.tmdb.org/t/p/w500/kIT3G7QoV1vatMCL8TAA3xnkO2V.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/hZVk7Tc16mkfM3Y53ZQwMQIoolV.jpg",
+      "releaseInfo": "2010",
+      "imdbRating": "7.7",
+      "genres": [
+        "Dokumentalny",
+        "Familijny",
+        "Dramat"
+      ]
+    },
+    {
+      "id": "tt29313285",
+      "type": "movie",
+      "name": "Mała Amelia",
+      "posterShape": "poster",
+      "description": "🔊 PL dubbing lub lektor\n\nAmelia to mała belgijska dziewczynka urodzona w Japonii. Dzięki jej przyjacielowi Nishio-san świat jest pełen przygód i odkryć. Jednak w dniu jej trzecich urodzin pewne wydarzenie zmienia bieg jej życia. Ponieważ dla Amelii w tym wieku staw",
+      "poster": "https://image.tmdb.org/t/p/w500/xx9cOvV8EuVkU65QNlNQwF6b8OF.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/2WCpiFmRqXyu5y7WoZjEa3CJbiI.jpg",
+      "releaseInfo": "2025",
+      "imdbRating": "7.6",
+      "genres": [
+        "Animacja",
+        "Dramat",
+        "Familijny"
       ]
     },
     {
@@ -72,56 +122,6 @@
       ]
     },
     {
-      "id": "tt0129167",
-      "type": "movie",
-      "name": "Stalowy gigant",
-      "posterShape": "poster",
-      "description": "🔊 PL dubbing lub lektor\n\nJest 1957 rok. Trwa zimna wojna. W małym miasteczku rybak opowiada o potężnym człowieku całym ze stali, który mieszka w morzu. Nikt poza pewnym chłopcem nie wierzy w bajania staruszka. I to jemu właśnie udaje się odnaleźć szesnastometrowego",
-      "poster": "https://image.tmdb.org/t/p/w500/95QUGuG8XOiSRsG2gw4nTZj4jZC.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/gZ78dyRH9hXeH94ASjuvD9Vw4b5.jpg",
-      "releaseInfo": "1999",
-      "imdbRating": "8.1",
-      "genres": [
-        "Animacja",
-        "Dramat",
-        "Familijny",
-        "Sci-Fi",
-        "Przygodowy"
-      ]
-    },
-    {
-      "id": "tt0765128",
-      "type": "movie",
-      "name": "Oceany",
-      "posterShape": "poster",
-      "description": "📝 PL lektor lub napisy\n\nEkologiczny dramat/dokument, kręcony na całym świecie. Po części thriller, po części rozważanie nad znikającymi cudami podwodnego świata.",
-      "poster": "https://image.tmdb.org/t/p/w500/kIT3G7QoV1vatMCL8TAA3xnkO2V.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/hZVk7Tc16mkfM3Y53ZQwMQIoolV.jpg",
-      "releaseInfo": "2010",
-      "imdbRating": "7.7",
-      "genres": [
-        "Dokumentalny",
-        "Familijny",
-        "Dramat"
-      ]
-    },
-    {
-      "id": "tt29313285",
-      "type": "movie",
-      "name": "Mała Amelia",
-      "posterShape": "poster",
-      "description": "🔊 PL dubbing lub lektor\n\nAmelia to mała belgijska dziewczynka urodzona w Japonii. Dzięki jej przyjacielowi Nishio-san świat jest pełen przygód i odkryć. Jednak w dniu jej trzecich urodzin pewne wydarzenie zmienia bieg jej życia. Ponieważ dla Amelii w tym wieku staw",
-      "poster": "https://image.tmdb.org/t/p/w500/xx9cOvV8EuVkU65QNlNQwF6b8OF.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/2WCpiFmRqXyu5y7WoZjEa3CJbiI.jpg",
-      "releaseInfo": "2025",
-      "imdbRating": "7.6",
-      "genres": [
-        "Animacja",
-        "Dramat",
-        "Familijny"
-      ]
-    },
-    {
       "id": "tt0130623",
       "type": "movie",
       "name": "Dinozaur",
@@ -154,21 +154,6 @@
       ]
     },
     {
-      "id": "tt0265662",
-      "type": "movie",
-      "name": "Debiutant",
-      "posterShape": "poster",
-      "description": "🔊 PL dubbing lub lektor · 📺 Disney Plus, Amazon Video\n\nOparta na faktach, niezwykła historia Jimmy'ego Morrisa - człowieka, który stał się legendą. Jimmy od dzieciństwa marzył, by zostać gwiazdą baseballu, lecz kontuzja pozbawiła go szans na karierę sportową. Od tego czasu minęło 12 lat, mężczy",
-      "poster": "https://image.tmdb.org/t/p/w500/3Ssoc69vfJ0mtS7nb3cm7pGfPkI.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/gf5ahmfnGuM02RJyoETKQXTLft0.jpg",
-      "releaseInfo": "2002",
-      "imdbRating": "6.9",
-      "genres": [
-        "Dramat",
-        "Familijny"
-      ]
-    },
-    {
       "id": "tt10649016",
       "type": "movie",
       "name": "Linia obrony",
@@ -182,6 +167,21 @@
         "Familijny",
         "Dramat",
         "Historyczny"
+      ]
+    },
+    {
+      "id": "tt0265662",
+      "type": "movie",
+      "name": "Debiutant",
+      "posterShape": "poster",
+      "description": "🔊 PL dubbing lub lektor · 📺 Disney Plus, Amazon Video\n\nOparta na faktach, niezwykła historia Jimmy'ego Morrisa - człowieka, który stał się legendą. Jimmy od dzieciństwa marzył, by zostać gwiazdą baseballu, lecz kontuzja pozbawiła go szans na karierę sportową. Od tego czasu minęło 12 lat, mężczy",
+      "poster": "https://image.tmdb.org/t/p/w500/3Ssoc69vfJ0mtS7nb3cm7pGfPkI.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/gf5ahmfnGuM02RJyoETKQXTLft0.jpg",
+      "releaseInfo": "2002",
+      "imdbRating": "6.9",
+      "genres": [
+        "Dramat",
+        "Familijny"
       ]
     }
   ]

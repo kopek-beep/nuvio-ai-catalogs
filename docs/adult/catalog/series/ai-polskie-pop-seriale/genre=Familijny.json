@@ -1,21 +1,6 @@
 {
   "metas": [
     {
-      "id": "tt1790606",
-      "type": "series",
-      "name": "Włatcy móch",
-      "posterShape": "poster",
-      "description": "[Zakończony · 9 sez.]\n\nWłatcy Móch to opowieść o paczce ośmiolatków z klasy II B. Każdy z nich jest inny. Każdy jest niepowtarzalny. Każdy, to wielka indywidualność. Jest jednak coś co zespala grupę. Rzeczą tą są podobne marzenia. Nie są to jednak typowe marzenia",
-      "poster": "https://image.tmdb.org/t/p/w500/bsTDYatnt68YoPo9sXWI7KD3ns1.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/rpWfujZbfdMP7NIYqzVsGKKmLkz.jpg",
-      "releaseInfo": "2006",
-      "imdbRating": "5.8",
-      "genres": [
-        "Animacja",
-        "Komedia"
-      ]
-    },
-    {
       "id": "tt0486172",
       "type": "series",
       "name": "Opowiadania Muminków",
@@ -32,20 +17,34 @@
       ]
     },
     {
-      "id": "tt13624584",
+      "id": "tt36895254",
       "type": "series",
-      "name": "Bogdan Boner: Egzorcysta",
+      "name": "Akademia Pana Kleksa: wersja rozszerzona",
       "posterShape": "poster",
-      "description": "[W trakcie · 7 sez.]\n\nBogdan Boner, ostro pijący egzorcysta samouk, powraca! Zrobił się jeszcze bardziej pomysłowy, wulgarny i zabójczy, więc demony mają sie czego obawiać.",
-      "poster": "https://image.tmdb.org/t/p/w500/8ed6ObDGwIPRQPvtoFLHgBKlmUU.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/3zgAja3EqdM5pZBEFhgGRrJupgY.jpg",
-      "releaseInfo": "2020",
-      "imdbRating": "6.5",
+      "description": "[Miniserial · 5 odc.]\n\nDwunastolatka przeżywa przygodę życia, gdy odkrywa czarodziejskie korzenie swojej rodziny i otrzymuje niezwykłe zaproszenie do akademii magii!",
+      "poster": "https://image.tmdb.org/t/p/w500/pR63pMcvJyiT7k7f8N0HA8NjP7X.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/l4KlqcpdloNOvGge0ZKeGDu8ZQO.jpg",
+      "releaseInfo": "2024",
+      "imdbRating": "7.5",
       "genres": [
-        "Animacja",
-        "Komedia",
-        "Sci-Fi & Fantasy",
-        "Akcja i Przygoda"
+        "Familijny",
+        "Akcja i Przygoda",
+        "Sci-Fi & Fantasy"
+      ]
+    },
+    {
+      "id": "tt0404667",
+      "type": "series",
+      "name": "Siedem życzeń",
+      "posterShape": "poster",
+      "description": "[Miniserial · 7 odc.]\n\nSerial opowiada o trzynastoletnim chłopcu, który ratuje przed podwórkowymi chuliganami czarnego kota – Rademenesa.\n\nOkazuje się, że nie jest to zwyczajne zwierzę, a mówiący kot. Rademenes, wdzięczny za uratowanie życia, obiecuje spełnić Dar",
+      "poster": "https://image.tmdb.org/t/p/w500/p51jczoeCTuniEsvrsmpITuSOM1.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/vFdG30rWHOV0BJUcxslGWeLJ4RK.jpg",
+      "releaseInfo": "1986",
+      "imdbRating": "7.6",
+      "genres": [
+        "Familijny",
+        "Sci-Fi & Fantasy"
       ]
     },
     {
@@ -93,6 +92,36 @@
       "imdbRating": "7.1",
       "genres": [
         "Animacja",
+        "Familijny"
+      ]
+    },
+    {
+      "id": "tt0069104",
+      "type": "series",
+      "name": "Podróż za jeden uśmiech",
+      "posterShape": "poster",
+      "description": "[Miniserial · 7 odc.]\n\nBohaterami są dwaj kuzyni, Duduś i Poldek. Po zakończeniu roku szkolnego wyjeżdżają na wakacje nad morze. Ojciec Poldka musi pilnie wyjechać służbowo, a ciotka Ania wybiera w ostatniej chwili wyjazd z ukochanym – chłopcy ruszą w podróż sami",
+      "poster": "https://image.tmdb.org/t/p/w500/rUPb2qjhACCOr27k33hqkZptgpr.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/a5WMZIPN1KljiPbJJgsZ0fQFa3i.jpg",
+      "releaseInfo": "1972",
+      "imdbRating": "7.4",
+      "genres": [
+        "Akcja i Przygoda",
+        "Familijny"
+      ]
+    },
+    {
+      "id": "tt0251510",
+      "type": "series",
+      "name": "Tajemnica Sagali",
+      "posterShape": "poster",
+      "description": "[Zakończony · 1 sez.]\n\nBohaterami filmu są dwaj bracia mieszkający w Warszawie: Kuba i Jacek. Muszą odnaleźć siedem części tajemniczego kamienia nazywanego Sagalą. Sagala to obdarzony potężną mocą kamień, który spadł z kosmosu. Przed wiekami, gdy ziemia była raje",
+      "poster": "https://image.tmdb.org/t/p/w500/8812tDBRzSc54OP0jbXECfdSyQg.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/bx6ZdtDSzH9BMq0H2bpzeuZGYlT.jpg",
+      "releaseInfo": "1997",
+      "imdbRating": "6.8",
+      "genres": [
+        "Sci-Fi & Fantasy",
         "Familijny"
       ]
     }

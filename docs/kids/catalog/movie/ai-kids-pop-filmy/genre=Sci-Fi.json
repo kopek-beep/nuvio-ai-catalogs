@@ -89,23 +89,6 @@
       ]
     },
     {
-      "id": "tt18259086",
-      "type": "movie",
-      "name": "Sonic 3. Szybki jak błyskawica",
-      "posterShape": "poster",
-      "description": "📝 PL lektor lub napisy\n\nSonic, Knuckles i Tails ponownie łączą siły przeciwko potężnemu nowemu przeciwnikowi, Shadowowi. Shadow to tajemniczy złoczyńca z mocami niepodobnymi do niczego, z czym mieli do czynienia wcześniej. Drużyna Sonica musi szukać nieprawdopodob",
-      "poster": "https://image.tmdb.org/t/p/w500/jB2YMUEq4xbQAcL2q1mhCcPeEFP.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/zOpe0eHsq0A2NvNyBbtT6sj53qV.jpg",
-      "releaseInfo": "2024",
-      "imdbRating": "6.9",
-      "genres": [
-        "Akcja",
-        "Sci-Fi",
-        "Komedia",
-        "Familijny"
-      ]
-    },
-    {
       "id": "tt5848272",
       "type": "movie",
       "name": "Ralph Demolka w internecie",
@@ -124,20 +107,20 @@
       ]
     },
     {
-      "id": "tt0275847",
+      "id": "tt18259086",
       "type": "movie",
-      "name": "Lilo i Stich",
+      "name": "Sonic 3. Szybki jak błyskawica",
       "posterShape": "poster",
-      "description": "🔊 PL dubbing lub lektor\n\nW wspaniałej scenerii egzotycznych wysp hawajskich, Lilo - samotna mała dziewczynka marzy by poznać prawdziwego przyjaciela. Spotyka Sticha. Lilo nie zdaje sobie sprawy, że wyglądający jak dziwny piesek Stich jest w rzeczywistości niebezpie",
-      "poster": "https://image.tmdb.org/t/p/w500/7bsPTzDJ7WcDZdS2MH2owSCAJow.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/AcxbOWUbwtIEDisfuhNGHQNfnMK.jpg",
-      "releaseInfo": "2002",
-      "imdbRating": "7.4",
+      "description": "📝 PL lektor lub napisy\n\nSonic, Knuckles i Tails ponownie łączą siły przeciwko potężnemu nowemu przeciwnikowi, Shadowowi. Shadow to tajemniczy złoczyńca z mocami niepodobnymi do niczego, z czym mieli do czynienia wcześniej. Drużyna Sonica musi szukać nieprawdopodob",
+      "poster": "https://image.tmdb.org/t/p/w500/jB2YMUEq4xbQAcL2q1mhCcPeEFP.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/zOpe0eHsq0A2NvNyBbtT6sj53qV.jpg",
+      "releaseInfo": "2024",
+      "imdbRating": "6.9",
       "genres": [
-        "Animacja",
-        "Familijny",
+        "Akcja",
+        "Sci-Fi",
         "Komedia",
-        "Sci-Fi"
+        "Familijny"
       ]
     },
     {
@@ -154,6 +137,23 @@
         "Animacja",
         "Familijny",
         "Przygodowy",
+        "Sci-Fi"
+      ]
+    },
+    {
+      "id": "tt0275847",
+      "type": "movie",
+      "name": "Lilo i Stich",
+      "posterShape": "poster",
+      "description": "🔊 PL dubbing lub lektor\n\nW wspaniałej scenerii egzotycznych wysp hawajskich, Lilo - samotna mała dziewczynka marzy by poznać prawdziwego przyjaciela. Spotyka Sticha. Lilo nie zdaje sobie sprawy, że wyglądający jak dziwny piesek Stich jest w rzeczywistości niebezpie",
+      "poster": "https://image.tmdb.org/t/p/w500/7bsPTzDJ7WcDZdS2MH2owSCAJow.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/AcxbOWUbwtIEDisfuhNGHQNfnMK.jpg",
+      "releaseInfo": "2002",
+      "imdbRating": "7.4",
+      "genres": [
+        "Animacja",
+        "Familijny",
+        "Komedia",
         "Sci-Fi"
       ]
     },

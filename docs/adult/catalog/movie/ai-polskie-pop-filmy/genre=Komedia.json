@@ -1,6 +1,22 @@
 {
   "metas": [
     {
+      "id": "tt0083271",
+      "type": "movie",
+      "name": "Vabank",
+      "posterShape": "poster",
+      "description": "✨ AI Pick: Klasyczny polski kryminał retro z genialnym klimatem przedwojennej Warszawy.\n\nDoświadczony kasiarz Henryk Kwinto zbiera grupę włamywaczy, aby obrobić bank Gustawa Kramera. Skok na kasę jest zarazem elementem osobistej zemsty na prezesie banku.",
+      "poster": "https://image.tmdb.org/t/p/w500/9dJWToqtIghRBkC62CldV4JMdeH.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/y4tFR7iZTPJ2pREvDTlTkauvWZ5.jpg",
+      "releaseInfo": "1981",
+      "imdbRating": "7.8",
+      "genres": [
+        "Kryminał",
+        "Komedia",
+        "Historyczny"
+      ]
+    },
+    {
       "id": "tt5370828",
       "type": "movie",
       "name": "Sztuka kochania: Historia Michaliny Wisłockiej",
@@ -48,6 +64,22 @@
       ]
     },
     {
+      "id": "tt13723064",
+      "type": "movie",
+      "name": "Wszyscy moi przyjaciele nie żyją",
+      "posterShape": "poster",
+      "description": "Impreza sylwestrowa grupy młodych ludzi szybko przeradza się w wielki dramat, podczas którego kończą się nadzieje na miłość, a tajemnice wychodzą na jaw.",
+      "poster": "https://image.tmdb.org/t/p/w500/fYsgNphEYGdAAuDM2TUMCpC0Q1v.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/cGJUnIquDE7SZpCS7YDG29roLwL.jpg",
+      "releaseInfo": "2020",
+      "imdbRating": "5.9",
+      "genres": [
+        "Komedia",
+        "Dramat",
+        "Thriller"
+      ]
+    },
+    {
       "id": "tt0065908",
       "type": "movie",
       "name": "Jak rozpętałem drugą wojnę światową: Cz. 1 - Ucieczka",
@@ -64,35 +96,17 @@
       ]
     },
     {
-      "id": "tt0083271",
+      "id": "tt0095452",
       "type": "movie",
-      "name": "Vabank",
+      "name": "Kingsajz",
       "posterShape": "poster",
-      "description": "Doświadczony kasiarz Henryk Kwinto zbiera grupę włamywaczy, aby obrobić bank Gustawa Kramera. Skok na kasę jest zarazem elementem osobistej zemsty na prezesie banku.",
-      "poster": "https://image.tmdb.org/t/p/w500/9dJWToqtIghRBkC62CldV4JMdeH.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/y4tFR7iZTPJ2pREvDTlTkauvWZ5.jpg",
-      "releaseInfo": "1981",
-      "imdbRating": "7.8",
+      "description": "Krasnoludki mieszkają w Szuflandi - piwnicznych pomieszczeniach biblioteki naukowej zawalonych starymi szafkami katalogowymi. Szuflandią rządzi szyszkownik Kilkujadek ze swoją policyjną świtą. Tylko oni mają dostęp do Kingsajzu, a przede ws",
+      "poster": "https://image.tmdb.org/t/p/w500/yxohn09CnLEeDE2rINNxGFkQmQD.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/7tZUw8sD9VcYlO0GrNqhxWGFA6t.jpg",
+      "releaseInfo": "1988",
+      "imdbRating": "7.3",
       "genres": [
-        "Kryminał",
-        "Komedia",
-        "Historyczny"
-      ]
-    },
-    {
-      "id": "tt13723064",
-      "type": "movie",
-      "name": "Wszyscy moi przyjaciele nie żyją",
-      "posterShape": "poster",
-      "description": "Impreza sylwestrowa grupy młodych ludzi szybko przeradza się w wielki dramat, podczas którego kończą się nadzieje na miłość, a tajemnice wychodzą na jaw.",
-      "poster": "https://image.tmdb.org/t/p/w500/fYsgNphEYGdAAuDM2TUMCpC0Q1v.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/cGJUnIquDE7SZpCS7YDG29roLwL.jpg",
-      "releaseInfo": "2020",
-      "imdbRating": "5.9",
-      "genres": [
-        "Komedia",
-        "Dramat",
-        "Thriller"
+        "Komedia"
       ]
     },
     {
@@ -127,36 +141,6 @@
       ]
     },
     {
-      "id": "tt0095452",
-      "type": "movie",
-      "name": "Kingsajz",
-      "posterShape": "poster",
-      "description": "Krasnoludki mieszkają w Szuflandi - piwnicznych pomieszczeniach biblioteki naukowej zawalonych starymi szafkami katalogowymi. Szuflandią rządzi szyszkownik Kilkujadek ze swoją policyjną świtą. Tylko oni mają dostęp do Kingsajzu, a przede ws",
-      "poster": "https://image.tmdb.org/t/p/w500/yxohn09CnLEeDE2rINNxGFkQmQD.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/7tZUw8sD9VcYlO0GrNqhxWGFA6t.jpg",
-      "releaseInfo": "1988",
-      "imdbRating": "7.3",
-      "genres": [
-        "Komedia"
-      ]
-    },
-    {
-      "id": "tt14741860",
-      "type": "movie",
-      "name": "Niebezpieczni dżentelmeni",
-      "posterShape": "poster",
-      "description": "Tadeusz Boy-Żeleński, Witkacy, Joseph Conrad i Bronisław Malinowski, cztery znakomitości zakopiańskiej bohemy, budzą się po mocno zakrapianej, całonocnej imprezie. Głowy pękają im od kaca, nikt nic nie pamięta, a sytuacji nie poprawia znale",
-      "poster": "https://image.tmdb.org/t/p/w500/eOkOcQbDwbKe5ZW9EgWJJZQxBC9.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/2yCy3hUEviStsaTWEKGtIRozf0m.jpg",
-      "releaseInfo": "2023",
-      "imdbRating": "6.1",
-      "genres": [
-        "Komedia",
-        "Kryminał",
-        "Historyczny"
-      ]
-    },
-    {
       "id": "tt13377488",
       "type": "movie",
       "name": "W jak morderstwo",
@@ -170,22 +154,6 @@
         "Kryminał",
         "Komedia",
         "Tajemnica"
-      ]
-    },
-    {
-      "id": "tt0050359",
-      "type": "movie",
-      "name": "Eroica: Symfonia bohaterska w dwóch częściach",
-      "posterShape": "poster",
-      "description": "Dzidziuś Górkiewicz, warszawski cwaniak nieoczekiwanie zostaje wciągnięty w powstanie warszawskie. Z kolei w jenieckim oflagu swój dramat przeżywają polscy oficerowie. Mity narodowe okazują się równie potrzebne, co fałszywe.",
-      "poster": "https://image.tmdb.org/t/p/w500/uWiEsDfapHS1F3gLh6VUUywo0q.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/pkSTm0EmVHNwSmzP8JodHCRE7AM.jpg",
-      "releaseInfo": "1958",
-      "imdbRating": "7.3",
-      "genres": [
-        "Komedia",
-        "Dramat",
-        "Wojenny"
       ]
     },
     {
@@ -235,23 +203,6 @@
       ]
     },
     {
-      "id": "tt1514837",
-      "type": "movie",
-      "name": "Rewers",
-      "posterShape": "poster",
-      "description": "Lata 50. XX w. Pochodząca z inteligenckiej rodziny Sabina Jankowska pracuje w dziale poezji w redakcji warszawskiego wydawnictwa. Mieszka z matką i babką. Choć skończyła trzydzieści lat, u jej boku nie ma mężczyzny. Matka postanawia znaleźć",
-      "poster": "https://image.tmdb.org/t/p/w500/lmU9wqNlBvNLKx1GsZo6G0hstzP.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/bKokMgTPVNqU4YZUUydzY6kCf5y.jpg",
-      "releaseInfo": "2009",
-      "imdbRating": "7.0",
-      "genres": [
-        "Komedia",
-        "Dramat",
-        "Thriller",
-        "Romans"
-      ]
-    },
-    {
       "id": "tt0054119",
       "type": "movie",
       "name": "Niewinni czarodzieje",
@@ -264,6 +215,21 @@
       "genres": [
         "Romans",
         "Komedia"
+      ]
+    },
+    {
+      "id": "tt0064912",
+      "type": "movie",
+      "name": "Rzeczpospolita babska",
+      "posterShape": "poster",
+      "description": "Wiosna 1945 roku. Na Ziemie Odzyskane przyjeżdża grupa zdemobilizowanych młodych kobiet z dywizji im. Tadeusza Kościuszki. Choć są już w cywilu, porucznik Krystyna utrzymuje nadal wojskowy rygor. Dziewczyny postanawiają wspólnie zagospodaro",
+      "poster": "https://image.tmdb.org/t/p/w500/hXrBxnFrX4rh0sbUGmi9AwPRmHt.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/eln7OT4eWsiQkKOIhBKLIQ9f2Id.jpg",
+      "releaseInfo": "1969",
+      "imdbRating": "6.3",
+      "genres": [
+        "Komedia",
+        "Wojenny"
       ]
     },
     {
@@ -296,21 +262,6 @@
       ]
     },
     {
-      "id": "tt2209426",
-      "type": "movie",
-      "name": "Mój rower",
-      "posterShape": "poster",
-      "description": "Mówi się, że mężczyźni nie rozumieją kobiet. A co, jeśli jest jeszcze gorzej i nie rozumieją też siebie nawzajem? Najnowszy komediodramat Piotra Trzaskalskiego, to nietypowy przewodnik po męskim świecie. Dlaczego niezależnie od wieku, gdy f",
-      "poster": "https://image.tmdb.org/t/p/w500/hXbeHx58Ij0ReUYiF7wKkEyxSnA.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/ovWJsSuvzz3fNDJrZgLt4RyvSdE.jpg",
-      "releaseInfo": "2012",
-      "imdbRating": "6.5",
-      "genres": [
-        "Dramat",
-        "Komedia"
-      ]
-    },
-    {
       "id": "tt0425622",
       "type": "movie",
       "name": "Vinci",
@@ -322,6 +273,21 @@
       "imdbRating": "6.9",
       "genres": [
         "Kryminał",
+        "Komedia"
+      ]
+    },
+    {
+      "id": "tt2209426",
+      "type": "movie",
+      "name": "Mój rower",
+      "posterShape": "poster",
+      "description": "Mówi się, że mężczyźni nie rozumieją kobiet. A co, jeśli jest jeszcze gorzej i nie rozumieją też siebie nawzajem? Najnowszy komediodramat Piotra Trzaskalskiego, to nietypowy przewodnik po męskim świecie. Dlaczego niezależnie od wieku, gdy f",
+      "poster": "https://image.tmdb.org/t/p/w500/hXbeHx58Ij0ReUYiF7wKkEyxSnA.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/ovWJsSuvzz3fNDJrZgLt4RyvSdE.jpg",
+      "releaseInfo": "2012",
+      "imdbRating": "6.5",
+      "genres": [
+        "Dramat",
         "Komedia"
       ]
     },
@@ -341,21 +307,6 @@
       ]
     },
     {
-      "id": "tt1344726",
-      "type": "movie",
-      "name": "Ile waży koń trojański?",
-      "posterShape": "poster",
-      "description": "Komedia romantyczna przedstawiająca dosyć surrealistyczne sytuacje z epoki późnego socjalizmu. Zosia, 40-letnia kobieta, w dniu swoich urodzin wypowiada życzenie, by przenieść się do swoich młodzieńczych lat, potem w tajemniczy sposób przen",
-      "poster": "https://image.tmdb.org/t/p/w500/tfWN18B32I683qI0EpAKtZXvYcU.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/jWdAGowjvKTEveFHteaMYJi0L8W.jpg",
-      "releaseInfo": "2008",
-      "imdbRating": "5.9",
-      "genres": [
-        "Komedia",
-        "Romans"
-      ]
-    },
-    {
       "id": "tt0114204",
       "type": "movie",
       "name": "Pułkownik Kwiatkowski",
@@ -368,6 +319,21 @@
       "genres": [
         "Komedia",
         "Historyczny"
+      ]
+    },
+    {
+      "id": "tt5127398",
+      "type": "movie",
+      "name": "Planeta Singli",
+      "posterShape": "poster",
+      "description": "Ania jest uroczą, romantyczną, ale niezbyt pewną siebie nauczycielką, poszukującą idealnego mężczyzny na internetowych portalach randkowych. Przypadkiem, w walentynkowy wieczór, spotyka showmana Tomka, który prowadzi najpopularniejszy i naj",
+      "poster": "https://image.tmdb.org/t/p/w500/7bePLXgvcpj2xlQfT9CUwVE7QLy.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/yyWMsx7mqnHtuOk7afwXuKONucH.jpg",
+      "releaseInfo": "2016",
+      "imdbRating": "6.8",
+      "genres": [
+        "Komedia",
+        "Romans"
       ]
     }
   ]

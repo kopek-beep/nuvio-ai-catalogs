@@ -1,6 +1,22 @@
 {
   "metas": [
     {
+      "id": "tt0120737",
+      "type": "movie",
+      "name": "Władca Pierścieni: Drużyna Pierścienia",
+      "posterShape": "poster",
+      "description": "Ekranizacja pierwszej części trylogii Tolkiena, \"Drużyna Pierścienia\" zapoznaje widzów z czarodziejskim światem Śródziemia i jego mieszkańcami - ludźmi, hobbitami, elfami, krasnoludami, czarodziejami, trollami i orkami. W tej części trylogi",
+      "poster": "https://image.tmdb.org/t/p/w500/bjWRzhXUXTNPnwptBkXQzCflVBE.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/oiwc338EoBgS4sEI2ixAny4KQKg.jpg",
+      "releaseInfo": "2001",
+      "imdbRating": "8.9",
+      "genres": [
+        "Przygodowy",
+        "Fantasy",
+        "Akcja"
+      ]
+    },
+    {
       "id": "tt0903624",
       "type": "movie",
       "name": "Hobbit: Niezwykła podróż",
@@ -162,22 +178,6 @@
         "Muzyczny",
         "Komedia",
         "Animacja"
-      ]
-    },
-    {
-      "id": "tt3731562",
-      "type": "movie",
-      "name": "Kong: Wyspa Czaszki",
-      "posterShape": "poster",
-      "description": "Zespół badawczy składający się z naukowców, żołnierzy i poszukiwaczy przygód wyrusza na tajemniczą i od wieków fascynującą ludzi małą wyspę na Pacyfiku. Niezwykła kraina szybko jednak zaczyna przerażać uczestników ekspedycji. Boleśnie przyj",
-      "poster": "https://image.tmdb.org/t/p/w500/kk4NxgVAA7jbMJgyKmiyfny5ZTV.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/nVodCGKYLpqNC8YwQAbivKlWCgZ.jpg",
-      "releaseInfo": "2017",
-      "imdbRating": "6.7",
-      "genres": [
-        "Akcja",
-        "Przygodowy",
-        "Fantasy"
       ]
     },
     {

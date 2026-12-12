@@ -5,7 +5,7 @@
       "type": "movie",
       "name": "Kung Fu Panda",
       "posterShape": "poster",
-      "description": "✨ AI Pick: Śmieszna i pełna akcji opowieść o niezdarnym pandzie zostającym mistrzem kung-fu.\n\n🔊 PL dubbing lub lektor\n\nOsadzona w legendarnym świecie starożytnych Chin, jest to opowieść o Po, bohaterze mimo woli, który wkracza w hermetyczny świat mistrzów sztuk walki ucząc się, że nie ma niczego niemożliwego, dla tego kto wierzy w sukces.",
+      "description": "✨ AI Pick: Kung Fu Panda i jego mistrzowska droga do zostania wojownikiem.\n\n🔊 PL dubbing lub lektor\n\nOsadzona w legendarnym świecie starożytnych Chin, jest to opowieść o Po, bohaterze mimo woli, który wkracza w hermetyczny świat mistrzów sztuk walki ucząc się, że nie ma niczego niemożliwego, dla tego kto wierzy w sukces.",
       "poster": "https://image.tmdb.org/t/p/w500/wWt4JYXTg5Wr3xBW2phBrMKgp3x.jpg",
       "background": "https://image.tmdb.org/t/p/w1280/qdthf9WrRDSaIkGVQGhhJ9pz1hn.jpg",
       "releaseInfo": "2008",
@@ -22,7 +22,7 @@
       "type": "movie",
       "name": "Iniemamocni",
       "posterShape": "poster",
-      "description": "✨ AI Pick: Świetne kino akcji z udziałem całej rodziny superbohaterów.\n\n🔊 PL dubbing lub lektor\n\nPan Parr, kiedyś znany powszechnie jako \"Iniemamocny\", oraz jego żona Helen, prowadzą życie emerytowanej pary superbohaterów. Zostali zmuszeni do zaniechania swej działalności piętnaście lat wcześniej i dziś spokojnie mieszkają na przedmieś",
+      "description": "✨ AI Pick: Superbohaterska rodzina musi uratować świat przed zagładą.\n\n🔊 PL dubbing lub lektor\n\nPan Parr, kiedyś znany powszechnie jako \"Iniemamocny\", oraz jego żona Helen, prowadzą życie emerytowanej pary superbohaterów. Zostali zmuszeni do zaniechania swej działalności piętnaście lat wcześniej i dziś spokojnie mieszkają na przedmieś",
       "poster": "https://image.tmdb.org/t/p/w500/40JNHA9ACAimzP8fFoD8Lf80Eee.jpg",
       "background": "https://image.tmdb.org/t/p/w1280/lxwzY9vNwjDgxWKt3zZ6zcU6rEJ.jpg",
       "releaseInfo": "2004",
@@ -123,6 +123,24 @@
       ]
     },
     {
+      "id": "tt2267968",
+      "type": "movie",
+      "name": "Kung Fu Panda 3",
+      "posterShape": "poster",
+      "description": "🎙️ PL dubbing prawdopodobny · 📺 Amazon Prime Video, SkyShowtime, Sky Showtime Amazon Channel\n\nPo wyrusza z ojcem do ukrytej przed światem wioski pand. Gdy jednak Chinom zaczyna zagrażać zły duch, Po musi naprędce stworzyć armię zdolną stawić mu czoła.",
+      "poster": "https://image.tmdb.org/t/p/w500/oajNi4Su39WAByHI6EONu8G8HYn.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/s3FiHTdpQVpqIqdBxLLiy40wGut.jpg",
+      "releaseInfo": "2016",
+      "imdbRating": "7.1",
+      "genres": [
+        "Animacja",
+        "Akcja",
+        "Przygodowy",
+        "Komedia",
+        "Familijny"
+      ]
+    },
+    {
       "id": "tt18259086",
       "type": "movie",
       "name": "Sonic 3. Szybki jak błyskawica",
@@ -136,24 +154,6 @@
         "Akcja",
         "Sci-Fi",
         "Komedia",
-        "Familijny"
-      ]
-    },
-    {
-      "id": "tt21692408",
-      "type": "movie",
-      "name": "Kung Fu Panda 4",
-      "posterShape": "poster",
-      "description": "🔊 PL dubbing lub lektor\n\nPo ostatnich niebezpiecznych przygodach, w których pokonał światowej klasy złoczyńców dzięki swojej niezrównanej odwadze i szalonym umiejętnościom sztuk walki, Po, Smoczy Wojownik zostaje wezwany przez przeznaczenie, aby... dać sobie już sp",
-      "poster": "https://image.tmdb.org/t/p/w500/kDp1vUBnMpe8ak4rjgl3cLELqjU.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/3ffPx9jqg0yj9y1KWeagT7D20CB.jpg",
-      "releaseInfo": "2024",
-      "imdbRating": "6.3",
-      "genres": [
-        "Animacja",
-        "Komedia",
-        "Przygodowy",
-        "Akcja",
         "Familijny"
       ]
     },
@@ -173,6 +173,24 @@
         "Komedia",
         "Familijny",
         "Akcja"
+      ]
+    },
+    {
+      "id": "tt21692408",
+      "type": "movie",
+      "name": "Kung Fu Panda 4",
+      "posterShape": "poster",
+      "description": "🔊 PL dubbing lub lektor\n\nPo ostatnich niebezpiecznych przygodach, w których pokonał światowej klasy złoczyńców dzięki swojej niezrównanej odwadze i szalonym umiejętnościom sztuk walki, Po, Smoczy Wojownik zostaje wezwany przez przeznaczenie, aby... dać sobie już sp",
+      "poster": "https://image.tmdb.org/t/p/w500/kDp1vUBnMpe8ak4rjgl3cLELqjU.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/3ffPx9jqg0yj9y1KWeagT7D20CB.jpg",
+      "releaseInfo": "2024",
+      "imdbRating": "6.3",
+      "genres": [
+        "Animacja",
+        "Komedia",
+        "Przygodowy",
+        "Akcja",
+        "Familijny"
       ]
     },
     {

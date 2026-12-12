@@ -5,7 +5,7 @@
       "type": "movie",
       "name": "LEGO® Przygoda",
       "posterShape": "poster",
-      "description": "✨ AI Pick: Kreatywny i pełen humoru film zbudowany z klocków LEGO.\n\n🔊 PL dubbing lub lektor\n\nPierwszy pełnometrażowy film kinowy, przedstawiający przygody postaci ze świata klocków LEGO. Opowiada historię Emmeta, zwyczajnej, niewychylającej się i zupełnie przeciętnej minifigurki LEGO, którą przypadkowo wzięto za bardzo niezwykłą po",
+      "description": "✨ AI Pick: Pełna humoru i kreatywności animacja ze świata klocków LEGO.\n\n🔊 PL dubbing lub lektor\n\nPierwszy pełnometrażowy film kinowy, przedstawiający przygody postaci ze świata klocków LEGO. Opowiada historię Emmeta, zwyczajnej, niewychylającej się i zupełnie przeciętnej minifigurki LEGO, którą przypadkowo wzięto za bardzo niezwykłą po",
       "poster": "https://image.tmdb.org/t/p/w500/uJjhjdgHYHBqfOhcw8r2CCQCtV2.jpg",
       "background": "https://image.tmdb.org/t/p/w1280/6gI1dAkOaUQ6659OdRPsTLlsem5.jpg",
       "releaseInfo": "2014",
@@ -23,12 +23,30 @@
       "type": "movie",
       "name": "Flow",
       "posterShape": "poster",
-      "description": "✨ AI Pick: Piękna wizualnie animacja o przetrwaniu i przyjaźni zwierząt.\n\n🔊 PL dubbing lub lektor\n\nNadchodzi wielka powódź. Dom kota zostaje zniszczony, więc wspólnie z kapibarą, lemurem, ptakiem i psem muszą teraz nawigować łodzią w poszukiwaniu suchego lądu, a także polegać na zaufaniu, odwadze i sprycie, aby przetrwać niebezpieczeństw",
+      "description": "✨ AI Pick: Urokliwa animacja o grupie zwierząt radzących sobie z wielką powodzią.\n\n🔊 PL dubbing lub lektor\n\nNadchodzi wielka powódź. Dom kota zostaje zniszczony, więc wspólnie z kapibarą, lemurem, ptakiem i psem muszą teraz nawigować łodzią w poszukiwaniu suchego lądu, a także polegać na zaufaniu, odwadze i sprycie, aby przetrwać niebezpieczeństw",
       "poster": "https://image.tmdb.org/t/p/w500/jAiMt4gKZIb9VaX7kx9cYUBanMq.jpg",
       "background": "https://image.tmdb.org/t/p/w1280/pZfpUMEJzw9BZHtXuZzzOrRxtMa.jpg",
       "releaseInfo": "2024",
       "imdbRating": "7.8",
       "genres": [
+        "Przygodowy",
+        "Animacja",
+        "Familijny",
+        "Fantasy"
+      ]
+    },
+    {
+      "id": "tt0133240",
+      "type": "movie",
+      "name": "Planeta skarbów",
+      "posterShape": "poster",
+      "description": "✨ AI Pick: Kosmiczna wyspa skarbów i niezwykła przygoda młodego bohatera.\n\n🔊 PL dubbing lub lektor\n\nW ręce 15-letniego Jima Hawkinsa wpada przypadkowo mapa wskazująca miejsce ukrycia legendarnego skarbu. Rozpoczynają się wielkie poszukiwania. Jim, jako chłopiec okrętowy, wyrusza w fantastyczną, międzygalaktyczną podróż na pokładzie kosmic",
+      "poster": "https://image.tmdb.org/t/p/w500/3JVR9A6NFF4mpnR22mgfRSwgM3b.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/f2opsSUSiMdEp6AiY2sbC8QPd8S.jpg",
+      "releaseInfo": "2002",
+      "imdbRating": "7.2",
+      "genres": [
+        "Sci-Fi",
         "Przygodowy",
         "Animacja",
         "Familijny",
@@ -54,24 +72,6 @@
       ]
     },
     {
-      "id": "tt0133240",
-      "type": "movie",
-      "name": "Planeta skarbów",
-      "posterShape": "poster",
-      "description": "🔊 PL dubbing lub lektor\n\nW ręce 15-letniego Jima Hawkinsa wpada przypadkowo mapa wskazująca miejsce ukrycia legendarnego skarbu. Rozpoczynają się wielkie poszukiwania. Jim, jako chłopiec okrętowy, wyrusza w fantastyczną, międzygalaktyczną podróż na pokładzie kosmic",
-      "poster": "https://image.tmdb.org/t/p/w500/3JVR9A6NFF4mpnR22mgfRSwgM3b.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/f2opsSUSiMdEp6AiY2sbC8QPd8S.jpg",
-      "releaseInfo": "2002",
-      "imdbRating": "7.2",
-      "genres": [
-        "Sci-Fi",
-        "Przygodowy",
-        "Animacja",
-        "Familijny",
-        "Fantasy"
-      ]
-    },
-    {
       "id": "tt0345950",
       "type": "movie",
       "name": "SpongeBob Kanciastoporty",
@@ -85,41 +85,6 @@
         "Przygodowy",
         "Animacja",
         "Komedia",
-        "Familijny",
-        "Fantasy"
-      ]
-    },
-    {
-      "id": "tt28650488",
-      "type": "movie",
-      "name": "Super Mario  Galaxy Film",
-      "posterShape": "poster",
-      "description": "🔊 PL dubbing lub lektor\n\nMario i Luigi spotykają i szybko zaprzyjaźniają się z Yoshim, po czym wyruszają wraz z Księżniczką Peach i Toadem na przygodę w kosmosie i całej galaktyce. Stają naprzeciwko syna Bowsera, Bowsera Juniora, i poznają Rosalinę.",
-      "poster": "https://image.tmdb.org/t/p/w500/e3D2CQcSbpYq2zswNKbiTxwqD92.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/kxQiIJ4gVcD3K6o14MJ72p5yRcE.jpg",
-      "releaseInfo": "2026",
-      "imdbRating": "6.2",
-      "genres": [
-        "Familijny",
-        "Komedia",
-        "Przygodowy",
-        "Fantasy",
-        "Animacja"
-      ]
-    },
-    {
-      "id": "tt0848537",
-      "type": "movie",
-      "name": "Tajemnica Zielonego Królestwa",
-      "posterShape": "poster",
-      "description": "🎙️ PL dubbing prawdopodobny · 📺 Disney Plus, Apple TV Store, YouTube\n\nProfesor Bomba jest zwariowanym naukowcem, który pragnie udowodnić, że ukryty przed ludzkim wzrokiem miniaturowy świat niezwykłych istot, zwany Zielonym Królestwem, istnieje naprawdę. Profesor jest jedynym człowiekiem, który wierzy w jego i",
-      "poster": "https://image.tmdb.org/t/p/w500/nk2EEGia1IAFaTovVPz59R1ZkxQ.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/zFyuN8vF2XNSzxIdACES0IyNrhK.jpg",
-      "releaseInfo": "2013",
-      "imdbRating": "6.6",
-      "genres": [
-        "Animacja",
-        "Przygodowy",
         "Familijny",
         "Fantasy"
       ]
@@ -161,14 +126,14 @@
       ]
     },
     {
-      "id": "tt6685538",
+      "id": "tt0848537",
       "type": "movie",
-      "name": "Mavka i strażnicy lasu",
+      "name": "Tajemnica Zielonego Królestwa",
       "posterShape": "poster",
-      "description": "🔊 PL dubbing lub lektor\n\nGdzieś w dalekich ostępach magicznego lasu kryje się źródło życia, którego strzeże urocza wróżka Mavka. Nigdy dotąd żaden człowiek nie zakłócił panującego tu odwiecznego porządku, a zamieszkujące okolicę zwierzęta i mityczne stworzenia nie",
-      "poster": "https://image.tmdb.org/t/p/w500/s0AxyAA9bdJ8IMv3xz2Pm1Bj1or.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/lyHmhoRj3zXSdeCYbs2oOXLCF4K.jpg",
-      "releaseInfo": "2023",
+      "description": "🎙️ PL dubbing prawdopodobny · 📺 Disney Plus, Apple TV Store, YouTube\n\nProfesor Bomba jest zwariowanym naukowcem, który pragnie udowodnić, że ukryty przed ludzkim wzrokiem miniaturowy świat niezwykłych istot, zwany Zielonym Królestwem, istnieje naprawdę. Profesor jest jedynym człowiekiem, który wierzy w jego i",
+      "poster": "https://image.tmdb.org/t/p/w500/nk2EEGia1IAFaTovVPz59R1ZkxQ.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/zFyuN8vF2XNSzxIdACES0IyNrhK.jpg",
+      "releaseInfo": "2013",
       "imdbRating": "6.6",
       "genres": [
         "Animacja",
@@ -191,6 +156,23 @@
         "Fantasy",
         "Familijny",
         "Komedia"
+      ]
+    },
+    {
+      "id": "tt6685538",
+      "type": "movie",
+      "name": "Mavka i strażnicy lasu",
+      "posterShape": "poster",
+      "description": "🔊 PL dubbing lub lektor\n\nGdzieś w dalekich ostępach magicznego lasu kryje się źródło życia, którego strzeże urocza wróżka Mavka. Nigdy dotąd żaden człowiek nie zakłócił panującego tu odwiecznego porządku, a zamieszkujące okolicę zwierzęta i mityczne stworzenia nie",
+      "poster": "https://image.tmdb.org/t/p/w500/s0AxyAA9bdJ8IMv3xz2Pm1Bj1or.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/lyHmhoRj3zXSdeCYbs2oOXLCF4K.jpg",
+      "releaseInfo": "2023",
+      "imdbRating": "6.6",
+      "genres": [
+        "Animacja",
+        "Przygodowy",
+        "Familijny",
+        "Fantasy"
       ]
     },
     {

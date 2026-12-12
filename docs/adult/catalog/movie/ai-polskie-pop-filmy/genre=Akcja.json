@@ -5,7 +5,7 @@
       "type": "movie",
       "name": "Jak zostałem gangsterem. Historia prawdziwa",
       "posterShape": "poster",
-      "description": "✨ AI Pick: Mroczne i realistyczne spojrzenie na kulisy polskiego świata przestępczego minionych dekad.\n\nAkcja filmu zaczyna się w latach 70. – już wtedy młody Bohater wie, że adrenalina smakuje bardziej niż mleko w proszku. Z czasem odkrywa też pragnienie pieniędzy, władzy i bycia ponad prawem. Rozpoczyna się transformacja, a jego gangsterski",
+      "description": "Akcja filmu zaczyna się w latach 70. – już wtedy młody Bohater wie, że adrenalina smakuje bardziej niż mleko w proszku. Z czasem odkrywa też pragnienie pieniędzy, władzy i bycia ponad prawem. Rozpoczyna się transformacja, a jego gangsterski",
       "poster": "https://image.tmdb.org/t/p/w500/kXfR0pprbVDKejYvppgO1U7XN4C.jpg",
       "background": "https://image.tmdb.org/t/p/w1280/pHvHLrbvMogNMH1l7Uon3VzE3px.jpg",
       "releaseInfo": "2019",
@@ -79,36 +79,6 @@
       ]
     },
     {
-      "id": "tt23343786",
-      "type": "movie",
-      "name": "Plan lekcji",
-      "posterShape": "poster",
-      "description": "Po śmierci nauczyciela jego przyjaciel i były policjant podejmuje pracę w szkole, aby zmierzyć się z gangiem podejrzewanym o jego zabójstwo.",
-      "poster": "https://image.tmdb.org/t/p/w500/e4nR9m6nY7HpaaeiEL1ixaYqReq.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/dsWxCsAdsocMNQFbhe39ynAOhBa.jpg",
-      "releaseInfo": "2022",
-      "imdbRating": "5.1",
-      "genres": [
-        "Akcja",
-        "Kryminał"
-      ]
-    },
-    {
-      "id": "tt28290233",
-      "type": "movie",
-      "name": "Operacja: Soulcatcher",
-      "posterShape": "poster",
-      "description": "Najemnik zatrudniony, żeby przechwycić broń zmieniającą ludzi w brutalnych morderców, zaczyna się mścić, gdy ofiarą urządzenia pada jego brat.",
-      "poster": "https://image.tmdb.org/t/p/w500/bwhw9CYte83GwA9sYOvcYs7oDXr.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/oPYJ1artbj7x8zgpJJkQMp0mNTW.jpg",
-      "releaseInfo": "2023",
-      "imdbRating": "3.7",
-      "genres": [
-        "Akcja",
-        "Thriller"
-      ]
-    },
-    {
       "id": "tt3470928",
       "type": "movie",
       "name": "Kamienie na szaniec",
@@ -124,6 +94,21 @@
         "Wojenny",
         "Thriller",
         "Historyczny"
+      ]
+    },
+    {
+      "id": "tt23343786",
+      "type": "movie",
+      "name": "Plan lekcji",
+      "posterShape": "poster",
+      "description": "Po śmierci nauczyciela jego przyjaciel i były policjant podejmuje pracę w szkole, aby zmierzyć się z gangiem podejrzewanym o jego zabójstwo.",
+      "poster": "https://image.tmdb.org/t/p/w500/e4nR9m6nY7HpaaeiEL1ixaYqReq.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/dsWxCsAdsocMNQFbhe39ynAOhBa.jpg",
+      "releaseInfo": "2022",
+      "imdbRating": "5.1",
+      "genres": [
+        "Akcja",
+        "Kryminał"
       ]
     },
     {

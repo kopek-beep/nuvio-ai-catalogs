@@ -1,11 +1,43 @@
 {
   "metas": [
     {
+      "id": "tt0404667",
+      "type": "series",
+      "name": "Siedem życzeń",
+      "posterShape": "poster",
+      "description": "✨ AI Pick: Klasyczny, polski serial o magicznych przygodach chłopaka i czarnego kota.\n\n[Miniserial · 7 odc.] · 🎙️ Polski oryginał\n\nSerial opowiada o trzynastoletnim chłopcu, który ratuje przed podwórkowymi chuliganami czarnego kota – Rademenesa.\n\nOkazuje się, że nie jest to zwyczajne zwierzę, a mówiący kot. Rademenes, wdzięczny za uratowanie życia, obiecuje spełnić Dar",
+      "poster": "https://image.tmdb.org/t/p/w500/p51jczoeCTuniEsvrsmpITuSOM1.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/vFdG30rWHOV0BJUcxslGWeLJ4RK.jpg",
+      "releaseInfo": "1986",
+      "imdbRating": "7.6",
+      "genres": [
+        "Familijny",
+        "Sci-Fi & Fantasy"
+      ]
+    },
+    {
+      "id": "tt2293002",
+      "type": "series",
+      "name": "Ben 10: Omniverse",
+      "posterShape": "poster",
+      "description": "✨ AI Pick: Wciągające starcia z kosmicznymi złoczyńcami i wielowymiarowe przygody.\n\n[Zakończony · 8 sez.] · 🔊 PL dubbing lub lektor\n\nRok po wydarzeniach, które miały miejsce podczas \"Ostatecznej bitwy\" i po zniszczeniu Omnitrixa, 16-letni Ben Tennyson musi stawić czoła nowym wrogom.",
+      "poster": "https://image.tmdb.org/t/p/w500/Re9I5tauOspaJxYCIqRqavKT4F.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/2FCDydVqTYsIO0d16DT32nxm7g8.jpg",
+      "releaseInfo": "2012",
+      "imdbRating": "6.7",
+      "genres": [
+        "Akcja i Przygoda",
+        "Animacja",
+        "Sci-Fi & Fantasy",
+        "Kids"
+      ]
+    },
+    {
       "id": "tt0247827",
       "type": "series",
       "name": "X-Men: Ewolucja",
       "posterShape": "poster",
-      "description": "✨ AI Pick: Wciągający serial animowany o młodocianych mutantach odkrywających swoje supermoce.\n\n[Zakończony · 4 sez.] · 🔊 PL dubbing lub lektor\n\nProfesor Charles Francis X, posiadający umiejętność czytania w myślach, rekrutuje nowych mutantów do Szkoły dla Utalentowanych Młodych Chłopców. Uczniowie przechodzą tam trening pozwalający im używać swoich sił i zapobiegać ich niewłaściwem",
+      "description": "✨ AI Pick: Początki legendarnej grupy młodych mutantów obdarzonych niezwykłymi mocami.\n\n[Zakończony · 4 sez.] · 🔊 PL dubbing lub lektor\n\nProfesor Charles Francis X, posiadający umiejętność czytania w myślach, rekrutuje nowych mutantów do Szkoły dla Utalentowanych Młodych Chłopców. Uczniowie przechodzą tam trening pozwalający im używać swoich sił i zapobiegać ich niewłaściwem",
       "poster": "https://image.tmdb.org/t/p/w500/At5aZIKkN8zHTAXOnQR9D3b7usW.jpg",
       "background": "https://image.tmdb.org/t/p/w1280/ypjekzMRMvdrx4PRA7v1DNyCmTR.jpg",
       "releaseInfo": "2000",
@@ -19,98 +51,11 @@
       ]
     },
     {
-      "id": "tt0105935",
-      "type": "series",
-      "name": "Aladyn",
-      "posterShape": "poster",
-      "description": "✨ AI Pick: Klasyczne i pełne humoru przygody Aladyna i Dżina w egzotycznej krainie.\n\n[Zakończony · 3 sez.] · 🔊 PL dubbing lub lektor\n\nAnimowany serial Disneya oparty na filmie o tym samym tytule. Aladyn i Dżasmina, wraz z Dżinem, sułtanem, papugą Jago i małpką Abu, tworzą zgraną paczkę, która przeciwstawia się siłom zła panoszącym się na ziemiach Agrabahu. Każdy ich dzień",
-      "poster": "https://image.tmdb.org/t/p/w500/nlaiczW81kY46GBdfIcTrBIqr8I.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/jPyKuRjloYkjVWNPtXCrYxtg3Bu.jpg",
-      "releaseInfo": "1994",
-      "imdbRating": "7.3",
-      "genres": [
-        "Akcja i Przygoda",
-        "Animacja",
-        "Komedia",
-        "Sci-Fi & Fantasy",
-        "Kids"
-      ]
-    },
-    {
-      "id": "tt2293002",
-      "type": "series",
-      "name": "Ben 10: Omniverse",
-      "posterShape": "poster",
-      "description": "✨ AI Pick: Kolejna porcja kosmicznych walk i przygód Bena 10 w świecie science-fiction.\n\n[Zakończony · 8 sez.] · 🔊 PL dubbing lub lektor\n\nRok po wydarzeniach, które miały miejsce podczas \"Ostatecznej bitwy\" i po zniszczeniu Omnitrixa, 16-letni Ben Tennyson musi stawić czoła nowym wrogom.",
-      "poster": "https://image.tmdb.org/t/p/w500/Re9I5tauOspaJxYCIqRqavKT4F.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/2FCDydVqTYsIO0d16DT32nxm7g8.jpg",
-      "releaseInfo": "2012",
-      "imdbRating": "6.7",
-      "genres": [
-        "Akcja i Przygoda",
-        "Animacja",
-        "Sci-Fi & Fantasy",
-        "Kids"
-      ]
-    },
-    {
-      "id": "tt0203268",
-      "type": "series",
-      "name": "Srebrny Surfer",
-      "posterShape": "poster",
-      "description": "✨ AI Pick: Kosmiczne podróże i niezwykłe przygody Srebrnego Surfera w obcych galaktykach.\n\n[Anulowany · 1 sez.] · 🎙️ PL dubbing prawdopodobny · 📺 Disney Plus\n\nKosmiczny podróżnik Norrin Radd za nieposłuszeństwo wobec agresora Galactusa zostaje skazany na wieczne poszukiwanie rodzimej planety.",
-      "poster": "https://image.tmdb.org/t/p/w500/reYTtl0c3QvNcCqYDDAZzsiYZrc.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/jTupUx9wdoIKe8BFoP5Z1xzEtno.jpg",
-      "releaseInfo": "1998",
-      "imdbRating": "7.1",
-      "genres": [
-        "Animacja",
-        "Akcja i Przygoda",
-        "Sci-Fi & Fantasy",
-        "Kids"
-      ]
-    },
-    {
-      "id": "tt3952746",
-      "type": "series",
-      "name": "Dodaj magii",
-      "posterShape": "poster",
-      "description": "✨ AI Pick: Magiczna książka kucharska i tajemnice, które wciągają od pierwszego odcinka.\n\n[Zakończony · 3 sez.] · 🎙️ PL dubbing prawdopodobny · 📺 Amazon Prime Video\n\nKelly i jej przyjaciółki natrafiają na tajemniczą książkę kucharską i odkrywają, że zawarte w niej przepisy są całkiem niezwykłe, a nawet magiczne! Starając się wykorzystać magię książki aby uwolnić babcię Kelly od potężnej klątwy, dziewczę",
-      "poster": "https://image.tmdb.org/t/p/w500/v7olj5StoSFVsgkBhOihDaR56eJ.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/fPksNJggRWtEvgcaKccYMZEYrug.jpg",
-      "releaseInfo": "2016",
-      "imdbRating": "8.3",
-      "genres": [
-        "Familijny",
-        "Kids",
-        "Sci-Fi & Fantasy",
-        "Komedia",
-        "Tajemnica"
-      ]
-    },
-    {
-      "id": "tt1622696",
-      "type": "series",
-      "name": "Ben 10: Ultimate Alien",
-      "posterShape": "poster",
-      "description": "✨ AI Pick: Ekscytująca kosmiczna przygoda chłopca z niezwykłym zegarkiem Omnitrix.\n\n[Zakończony · 2 sez.] · 🔊 PL dubbing lub lektor\n\nSekret tożsamości Bena wychodzi na jaw, a on sam staje się wielką gwiazdą. Jednak sława ma swoje ciemne strony… gdy jego dawni wrogowie łączą siły, by zaatakować jego rodzinę. Ben musi użyć nowych mocy, by powalić na łopatki przeciwników!",
-      "poster": "https://image.tmdb.org/t/p/w500/n4KwrlUKO9S4GvOdZzmnz4zOxx7.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/oGEF6kQLGsreSrUtcKg4F2p1Bqz.jpg",
-      "releaseInfo": "2010",
-      "imdbRating": "7.9",
-      "genres": [
-        "Animacja",
-        "Akcja i Przygoda",
-        "Sci-Fi & Fantasy",
-        "Kids"
-      ]
-    },
-    {
       "id": "tt0312109",
       "type": "series",
       "name": "Kryptonim: Klan na drzewie",
       "posterShape": "poster",
-      "description": "[Zakończony · 6 sez.] · 🔊 PL dubbing lub lektor\n\nPiątka mocno zakręconych dzieciaków tworzy sekretną drużynę znaną pod kryptonimem Klan Na Drzewie. Ich zadaniem jest ochrona małolatów przed bezwzględnym światem dorosłych. Numer 1, Nigel Uno, jest charyzmatycznym przywódcą bandy i mistrzem",
+      "description": "✨ AI Pick: Tajny zespół zakręconych dzieciaków stawia czoła codziennym wyzwaniom.\n\n[Zakończony · 6 sez.] · 🔊 PL dubbing lub lektor\n\nPiątka mocno zakręconych dzieciaków tworzy sekretną drużynę znaną pod kryptonimem Klan Na Drzewie. Ich zadaniem jest ochrona małolatów przed bezwzględnym światem dorosłych. Numer 1, Nigel Uno, jest charyzmatycznym przywódcą bandy i mistrzem",
       "poster": "https://image.tmdb.org/t/p/w500/9oTedS82oVnrjHp3BHIpHefuBCG.jpg",
       "background": "https://image.tmdb.org/t/p/w1280/h7rHu5pt9Wzkb7vLGKrA5XD63ge.jpg",
       "releaseInfo": "2002",
@@ -125,52 +70,55 @@
       ]
     },
     {
-      "id": "tt7745956",
+      "id": "tt0105935",
       "type": "series",
-      "name": "She-Ra i księżniczki mocy",
+      "name": "Aladyn",
       "posterShape": "poster",
-      "description": "[Zakończony · 5 sez.] · 🔊 PL dubbing lub lektor\n\nAdora znajduje magiczny miecz i odkrywa, że jest legendarną bohaterką She-Rą. Dołącza więc do sił Rebelii, ale jej najlepsza przyjaciółka pozostaje wierna złej Hordzie.",
-      "poster": "https://image.tmdb.org/t/p/w500/y6YLtlnV5FGh3Mhs5SUc80IQSV5.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/uKG6BOipnZM9XRtrRzDjoq52jab.jpg",
-      "releaseInfo": "2018",
-      "imdbRating": "8.1",
+      "description": "✨ AI Pick: Ekscytujące przygody Aladyna i jego ekipy w pełnej magii baśniowej krainie.\n\n[Zakończony · 3 sez.] · 🔊 PL dubbing lub lektor\n\nAnimowany serial Disneya oparty na filmie o tym samym tytule. Aladyn i Dżasmina, wraz z Dżinem, sułtanem, papugą Jago i małpką Abu, tworzą zgraną paczkę, która przeciwstawia się siłom zła panoszącym się na ziemiach Agrabahu. Każdy ich dzień",
+      "poster": "https://image.tmdb.org/t/p/w500/nlaiczW81kY46GBdfIcTrBIqr8I.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/jPyKuRjloYkjVWNPtXCrYxtg3Bu.jpg",
+      "releaseInfo": "1994",
+      "imdbRating": "7.3",
+      "genres": [
+        "Akcja i Przygoda",
+        "Animacja",
+        "Komedia",
+        "Sci-Fi & Fantasy",
+        "Kids"
+      ]
+    },
+    {
+      "id": "tt0203268",
+      "type": "series",
+      "name": "Srebrny Surfer",
+      "posterShape": "poster",
+      "description": "✨ AI Pick: Kosmiczne podróże po galaktyce w obronie wszechświata przed zagrożeniami.\n\n[Anulowany · 1 sez.] · 🎙️ PL dubbing prawdopodobny · 📺 Disney Plus\n\nKosmiczny podróżnik Norrin Radd za nieposłuszeństwo wobec agresora Galactusa zostaje skazany na wieczne poszukiwanie rodzimej planety.",
+      "poster": "https://image.tmdb.org/t/p/w500/reYTtl0c3QvNcCqYDDAZzsiYZrc.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/jTupUx9wdoIKe8BFoP5Z1xzEtno.jpg",
+      "releaseInfo": "1998",
+      "imdbRating": "7.1",
       "genres": [
         "Animacja",
         "Akcja i Przygoda",
         "Sci-Fi & Fantasy",
-        "Familijny"
+        "Kids"
       ]
     },
     {
-      "id": "tt0175381",
+      "id": "tt1622696",
       "type": "series",
-      "name": "Arabela",
+      "name": "Ben 10: Ultimate Alien",
       "posterShape": "poster",
-      "description": "[Zakończony · 1 sez.] · 🔊 PL dubbing lub lektor · 📺 CDA Premium\n\nKról krainy bajek ma kłopoty - zły czarodziej Rumburak chce zawładnąć jego królestwem i pojąć za żonę ukochaną córkę - Arabelę.\n\nNiespodziewanie z pomocą przychodzą dzieci ze świata realnego.\n\nKarel Majer (Vladimír Menšík) znajduje dzwonecz",
-      "poster": "https://image.tmdb.org/t/p/w500/cLkUjcx2T1bvIPzKBMiGN3b2d1L.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/hMT4V9rFObxGWePM1FBIV96aYRA.jpg",
-      "releaseInfo": "1980",
-      "imdbRating": "8.4",
+      "description": "✨ AI Pick: Kosmiczne moce, niezwykli obcy i superbohaterowie w emocjonującej odsłonie.\n\n[Zakończony · 2 sez.] · 🔊 PL dubbing lub lektor\n\nSekret tożsamości Bena wychodzi na jaw, a on sam staje się wielką gwiazdą. Jednak sława ma swoje ciemne strony… gdy jego dawni wrogowie łączą siły, by zaatakować jego rodzinę. Ben musi użyć nowych mocy, by powalić na łopatki przeciwników!",
+      "poster": "https://image.tmdb.org/t/p/w500/n4KwrlUKO9S4GvOdZzmnz4zOxx7.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/oGEF6kQLGsreSrUtcKg4F2p1Bqz.jpg",
+      "releaseInfo": "2010",
+      "imdbRating": "7.9",
       "genres": [
+        "Animacja",
+        "Akcja i Przygoda",
         "Sci-Fi & Fantasy",
-        "Komedia",
-        "Familijny"
-      ]
-    },
-    {
-      "id": "tt0112174",
-      "type": "series",
-      "name": "Dwa światy",
-      "posterShape": "poster",
-      "description": "[Zakończony · 2 sez.] · 🔊 PL dubbing lub lektor · 📺 TVP\n\nPodczas wycieczki w Góry Błękitne Paul Reynolds trafia przypadkiem do równoległego świata przypominającego średniowieczną Europę, gdzie mierzy się z mistrzami magii.",
-      "poster": "https://image.tmdb.org/t/p/w500/loc9hb3ybciLZNmDzvWMJSFmJ0E.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/3PmwAKpsZuJErjGkVP5BqvYVNP.jpg",
-      "releaseInfo": "1995",
-      "imdbRating": "8.1",
-      "genres": [
-        "Familijny",
-        "Sci-Fi & Fantasy",
-        "Akcja i Przygoda"
+        "Kids"
       ]
     },
     {
@@ -191,54 +139,49 @@
       ]
     },
     {
-      "id": "tt10482560",
+      "id": "tt5118450",
       "type": "series",
-      "name": "Kipo i Dziwozwierze",
+      "name": "Szczury laboratoryjne: Jednostka elitarna",
       "posterShape": "poster",
-      "description": "[Zakończony · 3 sez.] · 🔊 PL dubbing lub lektor\n\nŻyjąca pod kloszem dziewczyna trafia na przyspieszony kurs przetrwania, gdy w wyniku ataku mutanta trafia na powierzchnię, z dala od bezpiecznego podziemnego domu.",
-      "poster": "https://image.tmdb.org/t/p/w500/wY7gl4mPbYIJgdm2YJehDnBKqIB.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/uaCBOSZnFSJtOLWSvxA2NVreGv1.jpg",
-      "releaseInfo": "2020",
-      "imdbRating": "8.3",
+      "description": "[Anulowany · 1 sez.] · 🎙️ PL dubbing prawdopodobny · 📺 Disney Plus\n\nPo tym jak diaboliczny android Marcus Davenport zostaje pokonany na Bionicznej Wyspie Island, Donald wyznacza Chase'owi i Bree nowe zadanie. Szpital Superbohaterów został zniszczony przez dwóch kształtozmieniaczy z zemsty na superbohaterach",
+      "poster": "https://image.tmdb.org/t/p/w500/g5zm08nb0SRS7Pra4iImrQiROzk.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/vh5IfyhVPnsXCQ5wA19pPzQNtYC.jpg",
+      "releaseInfo": "2016",
+      "imdbRating": "6.2",
       "genres": [
-        "Animacja",
-        "Akcja i Przygoda",
-        "Sci-Fi & Fantasy",
-        "Kids"
+        "Komedia",
+        "Kids",
+        "Sci-Fi & Fantasy"
       ]
     },
     {
-      "id": "tt11569530",
+      "id": "tt0175381",
       "type": "series",
-      "name": "Dodaj magii: Miasto tajemnic",
+      "name": "Arabela",
       "posterShape": "poster",
-      "description": "[Miniserial · 10 odc.] · 🎙️ PL dubbing prawdopodobny · 📺 Amazon Prime Video\n\nW telewizyjnej wersji znanego serialu Dodaj magii magiczna książka kucharska zabiera nas do Bay City, gdzie znajduje trójkę nowych opiekunów: przyrodnie rodzeństwo Zoe i Leo oraz ich sąsiadkę z góry – Ish. Każde z nich zaprezentuje wyjątkow",
-      "poster": "https://image.tmdb.org/t/p/w500/qyxOHsLpn6ktH9gFngCV3AHvG9c.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/iuSBGQAW0SvVl8fXNefxK6LwCek.jpg",
-      "releaseInfo": "2020",
-      "imdbRating": "7.2",
+      "description": "[Zakończony · 1 sez.] · 🔊 PL dubbing lub lektor · 📺 CDA Premium\n\nKról krainy bajek ma kłopoty - zły czarodziej Rumburak chce zawładnąć jego królestwem i pojąć za żonę ukochaną córkę - Arabelę.\n\nNiespodziewanie z pomocą przychodzą dzieci ze świata realnego.\n\nKarel Majer (Vladimír Menšík) znajduje dzwonecz",
+      "poster": "https://image.tmdb.org/t/p/w500/cLkUjcx2T1bvIPzKBMiGN3b2d1L.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/hMT4V9rFObxGWePM1FBIV96aYRA.jpg",
+      "releaseInfo": "1980",
+      "imdbRating": "8.4",
       "genres": [
-        "Kids",
         "Sci-Fi & Fantasy",
         "Komedia",
         "Familijny"
       ]
     },
     {
-      "id": "tt6965802",
+      "id": "tt33060942",
       "type": "series",
-      "name": "OK K.O.! Po prostu walcz",
+      "name": "Grzmotomocni: Tajniacy",
       "posterShape": "poster",
-      "description": "[Zakończony · 3 sez.] · 🔊 PL dubbing lub lektor\n\nLakewood Plaza to miasteczko, w którym mieszkają prawie wyłącznie superbohaterowie. Jest również domem chłopca o imieniu K.O., pragnącego stać się najlepszym herosem na świecie. W tym celu stara się on codziennie doskonalić swoje umiejętnoś",
-      "poster": "https://image.tmdb.org/t/p/w500/bIFnNqZGdahoiGnk6MRkXLbZufS.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/sdYoyoGDqonny18r7drUEJirgSG.jpg",
-      "releaseInfo": "2017",
-      "imdbRating": "6.9",
+      "description": "[W trakcie · 1 sez.] · 🎙️ PL dubbing prawdopodobny · 📺 SkyShowtime, Sky Showtime Amazon Channel\n\nPhoebe, Max i Chloe zostają wysłani pod przykrywką do nowego miasta, gdzie czeka ich pełna niebezpieczeństw misja. Gdy sytuacja się komplikuje, trio Grzmotomocnych musi pozostać tam na czas nieokreślony.",
+      "poster": "https://image.tmdb.org/t/p/w500/zeynuCJTLvZBpNYtAzi5clXfBiq.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/yEmGiYvCyJ32xuPZbmytTjXzF4S.jpg",
+      "releaseInfo": "2025",
+      "imdbRating": "8.3",
       "genres": [
-        "Animacja",
-        "Komedia",
         "Akcja i Przygoda",
-        "Familijny",
         "Kids",
         "Sci-Fi & Fantasy"
       ]
@@ -277,6 +220,42 @@
       ]
     },
     {
+      "id": "tt10482560",
+      "type": "series",
+      "name": "Kipo i Dziwozwierze",
+      "posterShape": "poster",
+      "description": "[Zakończony · 3 sez.] · 🔊 PL dubbing lub lektor\n\nŻyjąca pod kloszem dziewczyna trafia na przyspieszony kurs przetrwania, gdy w wyniku ataku mutanta trafia na powierzchnię, z dala od bezpiecznego podziemnego domu.",
+      "poster": "https://image.tmdb.org/t/p/w500/wY7gl4mPbYIJgdm2YJehDnBKqIB.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/uaCBOSZnFSJtOLWSvxA2NVreGv1.jpg",
+      "releaseInfo": "2020",
+      "imdbRating": "8.3",
+      "genres": [
+        "Animacja",
+        "Akcja i Przygoda",
+        "Sci-Fi & Fantasy",
+        "Kids"
+      ]
+    },
+    {
+      "id": "tt6965802",
+      "type": "series",
+      "name": "OK K.O.! Po prostu walcz",
+      "posterShape": "poster",
+      "description": "[Zakończony · 3 sez.] · 🔊 PL dubbing lub lektor\n\nLakewood Plaza to miasteczko, w którym mieszkają prawie wyłącznie superbohaterowie. Jest również domem chłopca o imieniu K.O., pragnącego stać się najlepszym herosem na świecie. W tym celu stara się on codziennie doskonalić swoje umiejętnoś",
+      "poster": "https://image.tmdb.org/t/p/w500/bIFnNqZGdahoiGnk6MRkXLbZufS.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/sdYoyoGDqonny18r7drUEJirgSG.jpg",
+      "releaseInfo": "2017",
+      "imdbRating": "6.9",
+      "genres": [
+        "Animacja",
+        "Komedia",
+        "Akcja i Przygoda",
+        "Familijny",
+        "Kids",
+        "Sci-Fi & Fantasy"
+      ]
+    },
+    {
       "id": "tt12415378",
       "type": "series",
       "name": "Monkie Kid",
@@ -295,88 +274,54 @@
       ]
     },
     {
-      "id": "tt0404667",
+      "id": "tt11569530",
       "type": "series",
-      "name": "Siedem życzeń",
+      "name": "Dodaj magii: Miasto tajemnic",
       "posterShape": "poster",
-      "description": "[Miniserial · 7 odc.] · 🎙️ Polski oryginał\n\nSerial opowiada o trzynastoletnim chłopcu, który ratuje przed podwórkowymi chuliganami czarnego kota – Rademenesa.\n\nOkazuje się, że nie jest to zwyczajne zwierzę, a mówiący kot. Rademenes, wdzięczny za uratowanie życia, obiecuje spełnić Dar",
-      "poster": "https://image.tmdb.org/t/p/w500/p51jczoeCTuniEsvrsmpITuSOM1.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/vFdG30rWHOV0BJUcxslGWeLJ4RK.jpg",
-      "releaseInfo": "1986",
-      "imdbRating": "7.6",
+      "description": "[Miniserial · 10 odc.] · 🎙️ PL dubbing prawdopodobny · 📺 Amazon Prime Video\n\nW telewizyjnej wersji znanego serialu Dodaj magii magiczna książka kucharska zabiera nas do Bay City, gdzie znajduje trójkę nowych opiekunów: przyrodnie rodzeństwo Zoe i Leo oraz ich sąsiadkę z góry – Ish. Każde z nich zaprezentuje wyjątkow",
+      "poster": "https://image.tmdb.org/t/p/w500/qyxOHsLpn6ktH9gFngCV3AHvG9c.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/iuSBGQAW0SvVl8fXNefxK6LwCek.jpg",
+      "releaseInfo": "2020",
+      "imdbRating": "7.2",
       "genres": [
-        "Familijny",
-        "Sci-Fi & Fantasy"
-      ]
-    },
-    {
-      "id": "tt5118450",
-      "type": "series",
-      "name": "Szczury laboratoryjne: Jednostka elitarna",
-      "posterShape": "poster",
-      "description": "[Anulowany · 1 sez.] · 🎙️ PL dubbing prawdopodobny · 📺 Disney Plus\n\nPo tym jak diaboliczny android Marcus Davenport zostaje pokonany na Bionicznej Wyspie Island, Donald wyznacza Chase'owi i Bree nowe zadanie. Szpital Superbohaterów został zniszczony przez dwóch kształtozmieniaczy z zemsty na superbohaterach",
-      "poster": "https://image.tmdb.org/t/p/w500/g5zm08nb0SRS7Pra4iImrQiROzk.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/vh5IfyhVPnsXCQ5wA19pPzQNtYC.jpg",
-      "releaseInfo": "2016",
-      "imdbRating": "6.2",
-      "genres": [
-        "Komedia",
         "Kids",
-        "Sci-Fi & Fantasy"
-      ]
-    },
-    {
-      "id": "tt8050740",
-      "type": "series",
-      "name": "Płazowyż",
-      "posterShape": "poster",
-      "description": "[Zakończony · 3 sez.] · 🔊 PL dubbing lub lektor\n\nPrzygody trzynastoletniej Anny Zaradnej, która zostaje w magiczny sposób przeniesiona do dzikiej, bagiennej krainy, w której mieszkają gadające żaby.",
-      "poster": "https://image.tmdb.org/t/p/w500/zvtSA6N05tuzv70oQVRtBV69VMR.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/jSTglzkXYPMOI6sNdXGqGM02AP2.jpg",
-      "releaseInfo": "2019",
-      "imdbRating": "8.3",
-      "genres": [
-        "Animacja",
-        "Akcja i Przygoda",
-        "Komedia",
         "Sci-Fi & Fantasy",
+        "Komedia",
         "Familijny"
       ]
     },
     {
-      "id": "tt0081933",
+      "id": "tt3952746",
       "type": "series",
-      "name": "Smerfy",
+      "name": "Dodaj magii",
       "posterShape": "poster",
-      "description": "[Zakończony · 9 sez.] · 🔊 PL dubbing lub lektor\n\nSmurfy to małe niebieskie postacie, żyjące w domkach o kształcie muchomorów. Przewodzi nimi Papa Smurf, który ma ponad 534 lata. W świecie Smurfów niemal każdy się czymś innym zajmuję. Spotkamy Osiłka, Smurfetkę, Malarza, Poetę, Marzyciela,",
-      "poster": "https://image.tmdb.org/t/p/w500/fQle0yNDWZuViV1S6KC1r7wDQQJ.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/1szJqm8ksrwbPheLfEZn2ohTGbg.jpg",
-      "releaseInfo": "1981",
-      "imdbRating": "7.2",
+      "description": "[Zakończony · 3 sez.] · 🎙️ PL dubbing prawdopodobny · 📺 Amazon Prime Video\n\nKelly i jej przyjaciółki natrafiają na tajemniczą książkę kucharską i odkrywają, że zawarte w niej przepisy są całkiem niezwykłe, a nawet magiczne! Starając się wykorzystać magię książki aby uwolnić babcię Kelly od potężnej klątwy, dziewczę",
+      "poster": "https://image.tmdb.org/t/p/w500/v7olj5StoSFVsgkBhOihDaR56eJ.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/fPksNJggRWtEvgcaKccYMZEYrug.jpg",
+      "releaseInfo": "2016",
+      "imdbRating": "8.3",
       "genres": [
-        "Animacja",
         "Familijny",
-        "Sci-Fi & Fantasy",
         "Kids",
-        "Komedia"
+        "Sci-Fi & Fantasy",
+        "Komedia",
+        "Tajemnica"
       ]
     },
     {
-      "id": "tt1055335",
+      "id": "tt0112174",
       "type": "series",
-      "name": "Transformers: Animated",
+      "name": "Dwa światy",
       "posterShape": "poster",
-      "description": "[Zakończony · 3 sez.] · 🔊 PL dubbing lub lektor\n\nZłe Decepticony pojawiły się w Detroit. Dzięki wszechpotężnej Allspark Megatron może go użyć do przekształcenia wszystkich ziemskich robotów w Decepticony. Jednak Optimus Prime i jego Autoboty przybywają i planują powstrzymać Megatrona i je",
-      "poster": "https://image.tmdb.org/t/p/w500/kZkn34WF6AIYlPP2w1iR6g0gcIZ.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/oMSLTx2LcQug67O2OD06lLB0xNS.jpg",
-      "releaseInfo": "2007",
-      "imdbRating": "6.8",
+      "description": "[Zakończony · 2 sez.] · 🔊 PL dubbing lub lektor · 📺 TVP\n\nPodczas wycieczki w Góry Błękitne Paul Reynolds trafia przypadkiem do równoległego świata przypominającego średniowieczną Europę, gdzie mierzy się z mistrzami magii.",
+      "poster": "https://image.tmdb.org/t/p/w500/loc9hb3ybciLZNmDzvWMJSFmJ0E.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/3PmwAKpsZuJErjGkVP5BqvYVNP.jpg",
+      "releaseInfo": "1995",
+      "imdbRating": "8.1",
       "genres": [
-        "Akcja i Przygoda",
-        "Animacja",
         "Familijny",
         "Sci-Fi & Fantasy",
-        "Kids"
+        "Akcja i Przygoda"
       ]
     },
     {

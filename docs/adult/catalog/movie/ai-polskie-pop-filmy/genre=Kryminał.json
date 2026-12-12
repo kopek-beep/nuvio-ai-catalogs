@@ -1,11 +1,26 @@
 {
   "metas": [
     {
+      "id": "tt0095468",
+      "type": "movie",
+      "name": "Krótki film o zabijaniu",
+      "posterShape": "poster",
+      "description": "✨ AI Pick: Bezwzględne, naturalistyczne studium zbrodni i kary w surowym klimacie.\n\nJacek Łazar przyjeżdża do Warszawy. Na peryferiach miasta morduje taksówkarza. Chłopaka broni początkujący adwokat, Piotr Balicki.",
+      "poster": "https://image.tmdb.org/t/p/w500/a37TeDJ3QQ5nRCndwseRhvj0LsZ.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/wsZm5xX4r2ARPsjz5sRxHh3hA6D.jpg",
+      "releaseInfo": "1988",
+      "imdbRating": "7.9",
+      "genres": [
+        "Kryminał",
+        "Dramat"
+      ]
+    },
+    {
       "id": "tt0084548",
       "type": "movie",
       "name": "Przesłuchanie",
       "posterShape": "poster",
-      "description": "✨ AI Pick: Bezkompromisowy, gęsty dramat psychologiczny i polityczny, obnażający brutalną prawdę systemu komunistycznego.\n\nArtystka kabaretowa zostaje upita w restauracji przez dwóch mężczyzn, a następnie przewieziona do więzienia. SB żąda od niej zeznań obciążających kolegę z zespołu. W ciągu długich miesięcy okrutnego śledztwa trwa zmaganie oprawców z ofiarą,",
+      "description": "✨ AI Pick: Bezkompromisowy, wstrząsający dramat więzienny oparty na autentycznych traumach.\n\nArtystka kabaretowa zostaje upita w restauracji przez dwóch mężczyzn, a następnie przewieziona do więzienia. SB żąda od niej zeznań obciążających kolegę z zespołu. W ciągu długich miesięcy okrutnego śledztwa trwa zmaganie oprawców z ofiarą,",
       "poster": "https://image.tmdb.org/t/p/w500/diRFffvdByzXJySKniYeFPKuwbs.jpg",
       "background": "https://image.tmdb.org/t/p/w1280/hTkBjpiUjzhrJEBE6b25hMfA9CW.jpg",
       "releaseInfo": "1989",
@@ -17,18 +32,19 @@
       ]
     },
     {
-      "id": "tt0095468",
+      "id": "tt0083271",
       "type": "movie",
-      "name": "Krótki film o zabijaniu",
+      "name": "Vabank",
       "posterShape": "poster",
-      "description": "✨ AI Pick: Wstrząsający, naturalistyczny portret bezsensownej zbrodni i surowego mechanizmu kary.\n\nJacek Łazar przyjeżdża do Warszawy. Na peryferiach miasta morduje taksówkarza. Chłopaka broni początkujący adwokat, Piotr Balicki.",
-      "poster": "https://image.tmdb.org/t/p/w500/a37TeDJ3QQ5nRCndwseRhvj0LsZ.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/wsZm5xX4r2ARPsjz5sRxHh3hA6D.jpg",
-      "releaseInfo": "1988",
-      "imdbRating": "7.9",
+      "description": "✨ AI Pick: Klasyczny polski kryminał retro z genialnym klimatem przedwojennej Warszawy.\n\nDoświadczony kasiarz Henryk Kwinto zbiera grupę włamywaczy, aby obrobić bank Gustawa Kramera. Skok na kasę jest zarazem elementem osobistej zemsty na prezesie banku.",
+      "poster": "https://image.tmdb.org/t/p/w500/9dJWToqtIghRBkC62CldV4JMdeH.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/y4tFR7iZTPJ2pREvDTlTkauvWZ5.jpg",
+      "releaseInfo": "1981",
+      "imdbRating": "7.8",
       "genres": [
         "Kryminał",
-        "Dramat"
+        "Komedia",
+        "Historyczny"
       ]
     },
     {
@@ -36,7 +52,7 @@
       "type": "movie",
       "name": "Jak zostałem gangsterem. Historia prawdziwa",
       "posterShape": "poster",
-      "description": "✨ AI Pick: Mroczne i realistyczne spojrzenie na kulisy polskiego świata przestępczego minionych dekad.\n\nAkcja filmu zaczyna się w latach 70. – już wtedy młody Bohater wie, że adrenalina smakuje bardziej niż mleko w proszku. Z czasem odkrywa też pragnienie pieniędzy, władzy i bycia ponad prawem. Rozpoczyna się transformacja, a jego gangsterski",
+      "description": "Akcja filmu zaczyna się w latach 70. – już wtedy młody Bohater wie, że adrenalina smakuje bardziej niż mleko w proszku. Z czasem odkrywa też pragnienie pieniędzy, władzy i bycia ponad prawem. Rozpoczyna się transformacja, a jego gangsterski",
       "poster": "https://image.tmdb.org/t/p/w500/kXfR0pprbVDKejYvppgO1U7XN4C.jpg",
       "background": "https://image.tmdb.org/t/p/w1280/pHvHLrbvMogNMH1l7Uon3VzE3px.jpg",
       "releaseInfo": "2019",
@@ -44,22 +60,6 @@
       "genres": [
         "Kryminał",
         "Akcja"
-      ]
-    },
-    {
-      "id": "tt14315584",
-      "type": "movie",
-      "name": "Hiacynt",
-      "posterShape": "poster",
-      "description": "✨ AI Pick: Kryminał retro badający moralną szarą strefę i homofobię w PRL-u.\n\nThriller osadzony w latach 80., który opowie kryminalną historię śledztwa prowadzonego w sprawie seryjnego mordercy gejów. Jego głównym bohaterem będzie Robert, młody milicjant \"z zasadami\", który wpada na trop groźnego przestępcy. W toku ś",
-      "poster": "https://image.tmdb.org/t/p/w500/pXwRtzeYMi7cw6ed13FfCVAWZKI.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/r2HDWSKdG2gVFg4shNJpjLIYgEW.jpg",
-      "releaseInfo": "2021",
-      "imdbRating": "6.8",
-      "genres": [
-        "Thriller",
-        "Kryminał",
-        "Tajemnica"
       ]
     },
     {
@@ -79,19 +79,19 @@
       ]
     },
     {
-      "id": "tt0083271",
+      "id": "tt14315584",
       "type": "movie",
-      "name": "Vabank",
+      "name": "Hiacynt",
       "posterShape": "poster",
-      "description": "Doświadczony kasiarz Henryk Kwinto zbiera grupę włamywaczy, aby obrobić bank Gustawa Kramera. Skok na kasę jest zarazem elementem osobistej zemsty na prezesie banku.",
-      "poster": "https://image.tmdb.org/t/p/w500/9dJWToqtIghRBkC62CldV4JMdeH.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/y4tFR7iZTPJ2pREvDTlTkauvWZ5.jpg",
-      "releaseInfo": "1981",
-      "imdbRating": "7.8",
+      "description": "Thriller osadzony w latach 80., który opowie kryminalną historię śledztwa prowadzonego w sprawie seryjnego mordercy gejów. Jego głównym bohaterem będzie Robert, młody milicjant \"z zasadami\", który wpada na trop groźnego przestępcy. W toku ś",
+      "poster": "https://image.tmdb.org/t/p/w500/pXwRtzeYMi7cw6ed13FfCVAWZKI.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/r2HDWSKdG2gVFg4shNJpjLIYgEW.jpg",
+      "releaseInfo": "2021",
+      "imdbRating": "6.8",
       "genres": [
+        "Thriller",
         "Kryminał",
-        "Komedia",
-        "Historyczny"
+        "Tajemnica"
       ]
     },
     {
@@ -127,22 +127,6 @@
       ]
     },
     {
-      "id": "tt0105185",
-      "type": "movie",
-      "name": "Psy",
-      "posterShape": "poster",
-      "description": "Grupa funkcjonariuszy Służby Bezpieczeństwa zostaje po weryfikacji przeniesiona do policji i rozpoczyna walkę ze zorganizowaną grupą groźnych przestępców. Główny bohater, Franz, z wykształcenia prawnik, swoją \"karierę\" w SB i stabilną pozyc",
-      "poster": "https://image.tmdb.org/t/p/w500/hyMnhtGLlsCs6qFPAc6wh130epN.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/sPSLFoxI747wwdxsX2d1rDBLI4z.jpg",
-      "releaseInfo": "1992",
-      "imdbRating": "7.6",
-      "genres": [
-        "Kryminał",
-        "Thriller",
-        "Dramat"
-      ]
-    },
-    {
       "id": "tt5328350",
       "type": "movie",
       "name": "Pokot",
@@ -159,19 +143,19 @@
       ]
     },
     {
-      "id": "tt14741860",
+      "id": "tt0105185",
       "type": "movie",
-      "name": "Niebezpieczni dżentelmeni",
+      "name": "Psy",
       "posterShape": "poster",
-      "description": "Tadeusz Boy-Żeleński, Witkacy, Joseph Conrad i Bronisław Malinowski, cztery znakomitości zakopiańskiej bohemy, budzą się po mocno zakrapianej, całonocnej imprezie. Głowy pękają im od kaca, nikt nic nie pamięta, a sytuacji nie poprawia znale",
-      "poster": "https://image.tmdb.org/t/p/w500/eOkOcQbDwbKe5ZW9EgWJJZQxBC9.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/2yCy3hUEviStsaTWEKGtIRozf0m.jpg",
-      "releaseInfo": "2023",
-      "imdbRating": "6.1",
+      "description": "Grupa funkcjonariuszy Służby Bezpieczeństwa zostaje po weryfikacji przeniesiona do policji i rozpoczyna walkę ze zorganizowaną grupą groźnych przestępców. Główny bohater, Franz, z wykształcenia prawnik, swoją \"karierę\" w SB i stabilną pozyc",
+      "poster": "https://image.tmdb.org/t/p/w500/hyMnhtGLlsCs6qFPAc6wh130epN.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/sPSLFoxI747wwdxsX2d1rDBLI4z.jpg",
+      "releaseInfo": "1992",
+      "imdbRating": "7.6",
       "genres": [
-        "Komedia",
         "Kryminał",
-        "Historyczny"
+        "Thriller",
+        "Dramat"
       ]
     },
     {
@@ -221,22 +205,6 @@
       ]
     },
     {
-      "id": "tt14319068",
-      "type": "movie",
-      "name": "Small World",
-      "posterShape": "poster",
-      "description": "W tajemniczych okolicznościach, sprzed rodzinnego domu, zostaje uprowadzona dziewczynka. Jedynym śladem zajścia pozostaje widziana w okolicy rosyjska ciężarówka. Matka dziewczynki, wspierana przez policjanta Roberta, wyrusza w pościg, ale n",
-      "poster": "https://image.tmdb.org/t/p/w500/ykgqDzMNiXfPgGBrLSNdGfzMEZR.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/mtUYpuzDHAMAdR3KVPJ48KpXh6K.jpg",
-      "releaseInfo": "2021",
-      "imdbRating": "5.6",
-      "genres": [
-        "Kryminał",
-        "Akcja",
-        "Dramat"
-      ]
-    },
-    {
       "id": "tt0076750",
       "type": "movie",
       "name": "Sprawa Gorgonowej",
@@ -266,6 +234,22 @@
       "genres": [
         "Kryminał",
         "Komedia"
+      ]
+    },
+    {
+      "id": "tt14319068",
+      "type": "movie",
+      "name": "Small World",
+      "posterShape": "poster",
+      "description": "W tajemniczych okolicznościach, sprzed rodzinnego domu, zostaje uprowadzona dziewczynka. Jedynym śladem zajścia pozostaje widziana w okolicy rosyjska ciężarówka. Matka dziewczynki, wspierana przez policjanta Roberta, wyrusza w pościg, ale n",
+      "poster": "https://image.tmdb.org/t/p/w500/ykgqDzMNiXfPgGBrLSNdGfzMEZR.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/mtUYpuzDHAMAdR3KVPJ48KpXh6K.jpg",
+      "releaseInfo": "2021",
+      "imdbRating": "5.6",
+      "genres": [
+        "Kryminał",
+        "Akcja",
+        "Dramat"
       ]
     },
     {

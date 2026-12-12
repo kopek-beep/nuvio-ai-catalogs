@@ -1,6 +1,37 @@
 {
   "metas": [
     {
+      "id": "tt37214564",
+      "type": "series",
+      "name": "Światłocień",
+      "posterShape": "poster",
+      "description": "[W trakcie · 1 sez.]\n\nGdy w muzeum znalezione zostają zwłoki, konsultant sztuki musi wykorzystać swoje umiejętności, by pomóc policji rozwiązać tajemnicę związaną z jego przeszłością.",
+      "poster": "https://image.tmdb.org/t/p/w500/eqVuH9hvWtnQzn6wkNgeTbz4oOR.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/wM62vjwgxjQTlXX76xmQS1T49O2.jpg",
+      "releaseInfo": "2026",
+      "imdbRating": "7.2",
+      "genres": [
+        "Komedia",
+        "Kryminał"
+      ]
+    },
+    {
+      "id": "tt21952924",
+      "type": "series",
+      "name": "Ściema",
+      "posterShape": "poster",
+      "description": "[W trakcie · 1 sez.]\n\nPo przebudzeniu z dziwnego wypadku samochodowego nastoletni Sonny odkrywa, że jego matka (Ellen) została zastąpiona przez oszustkę. Nikt jednak mu nie wierzy, ponieważ otoczenie nie dostrzega żadnej zmiany",
+      "poster": "https://image.tmdb.org/t/p/w500/aCYq7bBuJoKH3Qi4ZjRBEeKygMk.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/roUD5m2nj6k88azMFsiqBae29cr.jpg",
+      "releaseInfo": "2026",
+      "imdbRating": "6.7",
+      "genres": [
+        "Komedia",
+        "Dramat",
+        "Tajemnica"
+      ]
+    },
+    {
       "id": "tt47021035",
       "type": "series",
       "name": "Kino oczami Cunk",
@@ -28,22 +59,6 @@
       "genres": [
         "Komedia",
         "Sci-Fi & Fantasy"
-      ]
-    },
-    {
-      "id": "tt21952924",
-      "type": "series",
-      "name": "Ściema",
-      "posterShape": "poster",
-      "description": "[W trakcie · 1 sez.]\n\nPo przebudzeniu z dziwnego wypadku samochodowego nastoletni Sonny odkrywa, że jego matka (Ellen) została zastąpiona przez oszustkę. Nikt jednak mu nie wierzy, ponieważ otoczenie nie dostrzega żadnej zmiany",
-      "poster": "https://image.tmdb.org/t/p/w500/aCYq7bBuJoKH3Qi4ZjRBEeKygMk.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/roUD5m2nj6k88azMFsiqBae29cr.jpg",
-      "releaseInfo": "2026",
-      "imdbRating": "6.7",
-      "genres": [
-        "Komedia",
-        "Dramat",
-        "Tajemnica"
       ]
     },
     {
@@ -91,21 +106,6 @@
       ]
     },
     {
-      "id": "tt37214564",
-      "type": "series",
-      "name": "Światłocień",
-      "posterShape": "poster",
-      "description": "[W trakcie · 1 sez.]\n\nGdy w muzeum znalezione zostają zwłoki, konsultant sztuki musi wykorzystać swoje umiejętności, by pomóc policji rozwiązać tajemnicę związaną z jego przeszłością.",
-      "poster": "https://image.tmdb.org/t/p/w500/eqVuH9hvWtnQzn6wkNgeTbz4oOR.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/wM62vjwgxjQTlXX76xmQS1T49O2.jpg",
-      "releaseInfo": "2026",
-      "imdbRating": "7.2",
-      "genres": [
-        "Komedia",
-        "Kryminał"
-      ]
-    },
-    {
       "id": "tt6773088",
       "type": "series",
       "name": "Bracia",
@@ -115,6 +115,20 @@
       "background": "https://image.tmdb.org/t/p/w1280/aLE7R8QZPpTiWZS48PS22i2OWbl.jpg",
       "releaseInfo": "2026",
       "imdbRating": "6.2",
+      "genres": [
+        "Komedia"
+      ]
+    },
+    {
+      "id": "tt42026819",
+      "type": "series",
+      "name": "Nord Sud Ovest Est: La leggendaria storia degli 883",
+      "posterShape": "poster",
+      "description": "[Miniserial · 8 odc.]\n\nThe story of the 883 continues in this second season.",
+      "poster": "https://image.tmdb.org/t/p/w500/pkkbp6idHq6CQ2DWl99OkN61fR0.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/fNu0AVhD2OZYinlAG7XoYIB294Y.jpg",
+      "releaseInfo": "2026",
+      "imdbRating": "8.3",
       "genres": [
         "Komedia"
       ]
@@ -132,20 +146,6 @@
       "genres": [
         "Komedia",
         "Dramat"
-      ]
-    },
-    {
-      "id": "tt42026819",
-      "type": "series",
-      "name": "Nord Sud Ovest Est: La leggendaria storia degli 883",
-      "posterShape": "poster",
-      "description": "[Miniserial · 8 odc.]\n\nThe story of the 883 continues in this second season.",
-      "poster": "https://image.tmdb.org/t/p/w500/pkkbp6idHq6CQ2DWl99OkN61fR0.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/fNu0AVhD2OZYinlAG7XoYIB294Y.jpg",
-      "releaseInfo": "2026",
-      "imdbRating": "8.3",
-      "genres": [
-        "Komedia"
       ]
     },
     {
@@ -211,20 +211,6 @@
       ]
     },
     {
-      "id": "tt42220724",
-      "type": "series",
-      "name": "Najniższa krajowa",
-      "posterShape": "poster",
-      "description": "[W trakcie · 1 sez.]\n\nW tym serialu opartym na viralowych shortach grupa nastolatków prowadzi lokalną pizzerię, godząc to ze szkołą, szalonym szefem i najniższą krajową.",
-      "poster": "https://image.tmdb.org/t/p/w500/iTVhDUbzUFUJ18jrcYM4rw7qGk.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/tJSM9kwCWHXgoYbrfmJ2vwiizWq.jpg",
-      "releaseInfo": "2026",
-      "imdbRating": "6.7",
-      "genres": [
-        "Komedia"
-      ]
-    },
-    {
       "id": "tt38629193",
       "type": "series",
       "name": "Olivia",
@@ -238,6 +224,20 @@
         "Komedia",
         "Familijny",
         "Dramat"
+      ]
+    },
+    {
+      "id": "tt42220724",
+      "type": "series",
+      "name": "Najniższa krajowa",
+      "posterShape": "poster",
+      "description": "[W trakcie · 1 sez.]\n\nW tym serialu opartym na viralowych shortach grupa nastolatków prowadzi lokalną pizzerię, godząc to ze szkołą, szalonym szefem i najniższą krajową.",
+      "poster": "https://image.tmdb.org/t/p/w500/iTVhDUbzUFUJ18jrcYM4rw7qGk.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/tJSM9kwCWHXgoYbrfmJ2vwiizWq.jpg",
+      "releaseInfo": "2026",
+      "imdbRating": "6.7",
+      "genres": [
+        "Komedia"
       ]
     },
     {
@@ -270,21 +270,6 @@
       ]
     },
     {
-      "id": "tt35949226",
-      "type": "series",
-      "name": "Druga młodość",
-      "posterShape": "poster",
-      "description": "[W trakcie · 1 sez.]\n\nKomediowa produkcja HBO Original przedstawia losy 50-letniej rozwódki o imieniu Alex, która po rozstaniu próbuje na nowo ułożyć swoje życie i otworzyć się na miłość. Jej codzienne zmagania z randkowaniem i szukaniem szczęścia przeplatają si",
-      "poster": "https://image.tmdb.org/t/p/w500/ka3JOx3vjeVYD8QUHX5xzPVEfOj.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/eVKE0nXSQYn5NpcIXThMs7wsIgE.jpg",
-      "releaseInfo": "2026",
-      "imdbRating": "6.8",
-      "genres": [
-        "Komedia",
-        "Dramat"
-      ]
-    },
-    {
       "id": "tt41559147",
       "type": "series",
       "name": "Moria",
@@ -297,6 +282,21 @@
       "genres": [
         "Dramat",
         "Komedia"
+      ]
+    },
+    {
+      "id": "tt35949226",
+      "type": "series",
+      "name": "Druga młodość",
+      "posterShape": "poster",
+      "description": "[W trakcie · 1 sez.]\n\nKomediowa produkcja HBO Original przedstawia losy 50-letniej rozwódki o imieniu Alex, która po rozstaniu próbuje na nowo ułożyć swoje życie i otworzyć się na miłość. Jej codzienne zmagania z randkowaniem i szukaniem szczęścia przeplatają si",
+      "poster": "https://image.tmdb.org/t/p/w500/ka3JOx3vjeVYD8QUHX5xzPVEfOj.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/eVKE0nXSQYn5NpcIXThMs7wsIgE.jpg",
+      "releaseInfo": "2026",
+      "imdbRating": "6.8",
+      "genres": [
+        "Komedia",
+        "Dramat"
       ]
     },
     {

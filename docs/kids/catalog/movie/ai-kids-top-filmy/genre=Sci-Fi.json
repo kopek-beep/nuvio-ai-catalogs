@@ -1,11 +1,30 @@
 {
   "metas": [
     {
+      "id": "tt19500164",
+      "type": "movie",
+      "name": "Nimona",
+      "posterShape": "poster",
+      "description": "✨ AI Pick: Wciągająca opowieść o rycerzu i sprytnej zmiennokształtnej bohaterce.\n\n🔊 PL dubbing lub lektor\n\nRycerz wplątany w tragiczną zbrodnię łączy siły z waleczną zmiennokształtną nastolatką, aby oczyścić swoje imię. Ale co jeśli to ona jest potworem, którego ma zgładzić?",
+      "poster": "https://image.tmdb.org/t/p/w500/2NQljeavtfl22207D1kxLpa4LS3.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/sidvlo7V8VMyskNKGwua0Tarbol.jpg",
+      "releaseInfo": "2023",
+      "imdbRating": "7.5",
+      "genres": [
+        "Animacja",
+        "Familijny",
+        "Fantasy",
+        "Przygodowy",
+        "Sci-Fi",
+        "Akcja"
+      ]
+    },
+    {
       "id": "tt0098058",
       "type": "movie",
       "name": "Pan Samochodzik i praskie tajemnice",
       "posterShape": "poster",
-      "description": "✨ AI Pick: Klasyczna polska przygoda pana Samochodzika w malowniczej Pradze.\n\n🎙️ Polski oryginał\n\nW młodzieżowej konwencji przygody pana Samochodzika w Pradze - osnute na intrydze związanej z postacią Davida Katza.",
+      "description": "✨ AI Pick: Klasyczne polskie przygody Pana Samochodzika w Pradze.\n\n🎙️ Polski oryginał\n\nW młodzieżowej konwencji przygody pana Samochodzika w Pradze - osnute na intrydze związanej z postacią Davida Katza.",
       "poster": "https://image.tmdb.org/t/p/w500/ckc87DS3IINVcRoEsYcAA4mgsIj.jpg",
       "releaseInfo": "1989",
       "imdbRating": "4.6",
@@ -13,22 +32,6 @@
         "Familijny",
         "Sci-Fi",
         "Przygodowy"
-      ]
-    },
-    {
-      "id": "tt0107454",
-      "type": "movie",
-      "name": "Łowca. Ostatnie starcie",
-      "posterShape": "poster",
-      "description": "🎙️ Polski oryginał\n\nJanik jest zapalonym graczem gier komputerowych. Jego ojciec jest biznesmenem i nie ma czasu zbyt wiele czasu dla syna. Pewnego dnia w ich życiu pojawiają się Thorn i Gaeth, dwa czarne charaktery, które określają siebie jako przedstawicieli",
-      "poster": "https://image.tmdb.org/t/p/w500/3FfQwXlNsxNMOXM89EiSQOosZLP.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/c6R3YYE2enO5rhxJAV65DRNMlcQ.jpg",
-      "releaseInfo": "1994",
-      "imdbRating": "4.0",
-      "genres": [
-        "Familijny",
-        "Sci-Fi",
-        "film TV"
       ]
     },
     {
@@ -47,22 +50,19 @@
       ]
     },
     {
-      "id": "tt19500164",
+      "id": "tt0107454",
       "type": "movie",
-      "name": "Nimona",
+      "name": "Łowca. Ostatnie starcie",
       "posterShape": "poster",
-      "description": "🔊 PL dubbing lub lektor\n\nRycerz wplątany w tragiczną zbrodnię łączy siły z waleczną zmiennokształtną nastolatką, aby oczyścić swoje imię. Ale co jeśli to ona jest potworem, którego ma zgładzić?",
-      "poster": "https://image.tmdb.org/t/p/w500/2NQljeavtfl22207D1kxLpa4LS3.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/sidvlo7V8VMyskNKGwua0Tarbol.jpg",
-      "releaseInfo": "2023",
-      "imdbRating": "7.5",
+      "description": "🎙️ Polski oryginał\n\nJanik jest zapalonym graczem gier komputerowych. Jego ojciec jest biznesmenem i nie ma czasu zbyt wiele czasu dla syna. Pewnego dnia w ich życiu pojawiają się Thorn i Gaeth, dwa czarne charaktery, które określają siebie jako przedstawicieli",
+      "poster": "https://image.tmdb.org/t/p/w500/3FfQwXlNsxNMOXM89EiSQOosZLP.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/c6R3YYE2enO5rhxJAV65DRNMlcQ.jpg",
+      "releaseInfo": "1994",
+      "imdbRating": "4.0",
       "genres": [
-        "Animacja",
         "Familijny",
-        "Fantasy",
-        "Przygodowy",
         "Sci-Fi",
-        "Akcja"
+        "film TV"
       ]
     },
     {
@@ -99,6 +99,23 @@
         "Familijny",
         "Animacja",
         "Akcja"
+      ]
+    },
+    {
+      "id": "tt14883538",
+      "type": "movie",
+      "name": "Arco",
+      "posterShape": "poster",
+      "description": "🎙️ PL dubbing prawdopodobny · 📺 CANAL+, Polsat Box Go, Player\n\nA co jeśli tęcze byłyby mężczyznami i kobietami z przyszłości, którzy przybyli, aby obserwować przeszłość? Dziesięcioletni Arco żyje w odległej przyszłości, w roku 2932. Podczas swojego pierwszego lotu w tęczowym kombinezonie zbacza z kursu",
+      "poster": "https://image.tmdb.org/t/p/w500/chOWYb1m95QKVWg4R1cydCDkYVv.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/7qSUxLjtgU97nSGNzvw8rdNJ0FT.jpg",
+      "releaseInfo": "2025",
+      "imdbRating": "7.2",
+      "genres": [
+        "Przygodowy",
+        "Animacja",
+        "Familijny",
+        "Sci-Fi"
       ]
     },
     {
@@ -156,23 +173,6 @@
       ]
     },
     {
-      "id": "tt14883538",
-      "type": "movie",
-      "name": "Arco",
-      "posterShape": "poster",
-      "description": "🎙️ PL dubbing prawdopodobny · 📺 CANAL+, Polsat Box Go, Player\n\nA co jeśli tęcze byłyby mężczyznami i kobietami z przyszłości, którzy przybyli, aby obserwować przeszłość? Dziesięcioletni Arco żyje w odległej przyszłości, w roku 2932. Podczas swojego pierwszego lotu w tęczowym kombinezonie zbacza z kursu",
-      "poster": "https://image.tmdb.org/t/p/w500/chOWYb1m95QKVWg4R1cydCDkYVv.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/7qSUxLjtgU97nSGNzvw8rdNJ0FT.jpg",
-      "releaseInfo": "2025",
-      "imdbRating": "7.2",
-      "genres": [
-        "Przygodowy",
-        "Animacja",
-        "Familijny",
-        "Sci-Fi"
-      ]
-    },
-    {
       "id": "tt15352542",
       "type": "movie",
       "name": "Looney Tunes. Porky i Daffy ratują świat",
@@ -191,6 +191,22 @@
       ]
     },
     {
+      "id": "tt11655566",
+      "type": "movie",
+      "name": "Lilo i Stich",
+      "posterShape": "poster",
+      "description": "📝 PL lektor lub napisy\n\nSzalenie zabawna i wzruszająca historia samotnej dziewczyny z Hawajów i zbiegłego kosmity, który pomaga jej pojednać się z rozbitą rodziną.",
+      "poster": "https://image.tmdb.org/t/p/w500/bsvtqtXdlO5i7sdt0igQyu40OqF.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/7Zx3wDG5bBtcfk8lcnCWDOLM4Y4.jpg",
+      "releaseInfo": "2025",
+      "imdbRating": "6.7",
+      "genres": [
+        "Familijny",
+        "Sci-Fi",
+        "Komedia"
+      ]
+    },
+    {
       "id": "tt3919322",
       "type": "movie",
       "name": "Scooby Doo i Frankenstrachy",
@@ -206,22 +222,6 @@
         "Tajemnica",
         "Komedia",
         "Sci-Fi"
-      ]
-    },
-    {
-      "id": "tt11655566",
-      "type": "movie",
-      "name": "Lilo i Stich",
-      "posterShape": "poster",
-      "description": "📝 PL lektor lub napisy\n\nSzalenie zabawna i wzruszająca historia samotnej dziewczyny z Hawajów i zbiegłego kosmity, który pomaga jej pojednać się z rozbitą rodziną.",
-      "poster": "https://image.tmdb.org/t/p/w500/bsvtqtXdlO5i7sdt0igQyu40OqF.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/7Zx3wDG5bBtcfk8lcnCWDOLM4Y4.jpg",
-      "releaseInfo": "2025",
-      "imdbRating": "6.7",
-      "genres": [
-        "Familijny",
-        "Sci-Fi",
-        "Komedia"
       ]
     }
   ]

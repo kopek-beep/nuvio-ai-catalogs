@@ -5,7 +5,7 @@
       "type": "movie",
       "name": "Przesłuchanie",
       "posterShape": "poster",
-      "description": "✨ AI Pick: Bezkompromisowy, gęsty dramat psychologiczny i polityczny, obnażający brutalną prawdę systemu komunistycznego.\n\nArtystka kabaretowa zostaje upita w restauracji przez dwóch mężczyzn, a następnie przewieziona do więzienia. SB żąda od niej zeznań obciążających kolegę z zespołu. W ciągu długich miesięcy okrutnego śledztwa trwa zmaganie oprawców z ofiarą,",
+      "description": "✨ AI Pick: Bezkompromisowy, wstrząsający dramat więzienny oparty na autentycznych traumach.\n\nArtystka kabaretowa zostaje upita w restauracji przez dwóch mężczyzn, a następnie przewieziona do więzienia. SB żąda od niej zeznań obciążających kolegę z zespołu. W ciągu długich miesięcy okrutnego śledztwa trwa zmaganie oprawców z ofiarą,",
       "poster": "https://image.tmdb.org/t/p/w500/diRFffvdByzXJySKniYeFPKuwbs.jpg",
       "background": "https://image.tmdb.org/t/p/w1280/hTkBjpiUjzhrJEBE6b25hMfA9CW.jpg",
       "releaseInfo": "1989",
@@ -21,7 +21,7 @@
       "type": "movie",
       "name": "Żeby nie było śladów",
       "posterShape": "poster",
-      "description": "✨ AI Pick: Dramatyczna i wierna historycznie opowieść o bezwzględnej machinie państwowej i stanie wojennym.\n\nFilm opowiadający o kulisach jednej z najsłynniejszych i najbardziej dramatycznych zbrodni stanu wojennego popełnionej w maju 1983 roku. Zatrzymanie i pobicie przez funkcjonariuszy ZOMO warszawskiego maturzysty – Grzegorza Przemyka zapocząt",
+      "description": "✨ AI Pick: Wstrząsający dramat historyczny obnażający mechanizmy zbrodni stanu wojennego.\n\nFilm opowiadający o kulisach jednej z najsłynniejszych i najbardziej dramatycznych zbrodni stanu wojennego popełnionej w maju 1983 roku. Zatrzymanie i pobicie przez funkcjonariuszy ZOMO warszawskiego maturzysty – Grzegorza Przemyka zapocząt",
       "poster": "https://image.tmdb.org/t/p/w500/8sWGrpOF43LrFgbdTuoIlxu46Ea.jpg",
       "background": "https://image.tmdb.org/t/p/w1280/twHsTWlh6U38BZRRA4Aue2P2iEu.jpg",
       "releaseInfo": "2021",
@@ -37,7 +37,7 @@
       "type": "movie",
       "name": "Jack Strong",
       "posterShape": "poster",
-      "description": "✨ AI Pick: Napięty thriller historyczny oparty na faktach o zdradzie, szpiegostwie i presji zimnej wojny.\n\nOparta na faktach opowieść o pułkowniku Ryszardzie Kuklińskim, który – będąc w samym środku systemu – samotnie podejmuje batalię przeciw Sowietom. Planując manewry Układu Warszawskiego, orientuje się, że Amerykanie odpowiedzą zmasowanym kon",
+      "description": "✨ AI Pick: Napiętnowany autentyzmem thriller szpiegowski o pułkowniku Kuklińskim.\n\nOparta na faktach opowieść o pułkowniku Ryszardzie Kuklińskim, który – będąc w samym środku systemu – samotnie podejmuje batalię przeciw Sowietom. Planując manewry Układu Warszawskiego, orientuje się, że Amerykanie odpowiedzą zmasowanym kon",
       "poster": "https://image.tmdb.org/t/p/w500/3FT7StSXatyHwphNDjSlenA1KMb.jpg",
       "background": "https://image.tmdb.org/t/p/w1280/92cSSC6uGZdqGDd3JHLDdvxtSL0.jpg",
       "releaseInfo": "2014",
@@ -46,22 +46,6 @@
         "Dramat",
         "Historyczny",
         "Thriller"
-      ]
-    },
-    {
-      "id": "tt14315584",
-      "type": "movie",
-      "name": "Hiacynt",
-      "posterShape": "poster",
-      "description": "✨ AI Pick: Kryminał retro badający moralną szarą strefę i homofobię w PRL-u.\n\nThriller osadzony w latach 80., który opowie kryminalną historię śledztwa prowadzonego w sprawie seryjnego mordercy gejów. Jego głównym bohaterem będzie Robert, młody milicjant \"z zasadami\", który wpada na trop groźnego przestępcy. W toku ś",
-      "poster": "https://image.tmdb.org/t/p/w500/pXwRtzeYMi7cw6ed13FfCVAWZKI.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/r2HDWSKdG2gVFg4shNJpjLIYgEW.jpg",
-      "releaseInfo": "2021",
-      "imdbRating": "6.8",
-      "genres": [
-        "Thriller",
-        "Kryminał",
-        "Tajemnica"
       ]
     },
     {
@@ -77,6 +61,22 @@
       "genres": [
         "Dramat",
         "Thriller"
+      ]
+    },
+    {
+      "id": "tt14315584",
+      "type": "movie",
+      "name": "Hiacynt",
+      "posterShape": "poster",
+      "description": "Thriller osadzony w latach 80., który opowie kryminalną historię śledztwa prowadzonego w sprawie seryjnego mordercy gejów. Jego głównym bohaterem będzie Robert, młody milicjant \"z zasadami\", który wpada na trop groźnego przestępcy. W toku ś",
+      "poster": "https://image.tmdb.org/t/p/w500/pXwRtzeYMi7cw6ed13FfCVAWZKI.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/r2HDWSKdG2gVFg4shNJpjLIYgEW.jpg",
+      "releaseInfo": "2021",
+      "imdbRating": "6.8",
+      "genres": [
+        "Thriller",
+        "Kryminał",
+        "Tajemnica"
       ]
     },
     {
@@ -173,19 +173,18 @@
       ]
     },
     {
-      "id": "tt0105185",
+      "id": "tt12443946",
       "type": "movie",
-      "name": "Psy",
+      "name": "Sweat",
       "posterShape": "poster",
-      "description": "Grupa funkcjonariuszy Służby Bezpieczeństwa zostaje po weryfikacji przeniesiona do policji i rozpoczyna walkę ze zorganizowaną grupą groźnych przestępców. Główny bohater, Franz, z wykształcenia prawnik, swoją \"karierę\" w SB i stabilną pozyc",
-      "poster": "https://image.tmdb.org/t/p/w500/hyMnhtGLlsCs6qFPAc6wh130epN.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/sPSLFoxI747wwdxsX2d1rDBLI4z.jpg",
-      "releaseInfo": "1992",
-      "imdbRating": "7.6",
+      "description": "Opowiada o trzech dniach z życia Sylwii Zając, influencerki fitness, która dzięki popularności w mediach społecznościowych zyskała status celebrytki. W internecie ma setki tysięcy followersów, w realu otacza ją grupa lojalnych współpracowni",
+      "poster": "https://image.tmdb.org/t/p/w500/oeAGbCZ77zVfJAHhhsWfGewKle6.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/qMwhUTSPYNags3VzVY0Zke5MBc3.jpg",
+      "releaseInfo": "2020",
+      "imdbRating": "6.5",
       "genres": [
-        "Kryminał",
-        "Thriller",
-        "Dramat"
+        "Dramat",
+        "Thriller"
       ]
     },
     {
@@ -205,18 +204,19 @@
       ]
     },
     {
-      "id": "tt12443946",
+      "id": "tt0105185",
       "type": "movie",
-      "name": "Sweat",
+      "name": "Psy",
       "posterShape": "poster",
-      "description": "Opowiada o trzech dniach z życia Sylwii Zając, influencerki fitness, która dzięki popularności w mediach społecznościowych zyskała status celebrytki. W internecie ma setki tysięcy followersów, w realu otacza ją grupa lojalnych współpracowni",
-      "poster": "https://image.tmdb.org/t/p/w500/oeAGbCZ77zVfJAHhhsWfGewKle6.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/qMwhUTSPYNags3VzVY0Zke5MBc3.jpg",
-      "releaseInfo": "2020",
-      "imdbRating": "6.5",
+      "description": "Grupa funkcjonariuszy Służby Bezpieczeństwa zostaje po weryfikacji przeniesiona do policji i rozpoczyna walkę ze zorganizowaną grupą groźnych przestępców. Główny bohater, Franz, z wykształcenia prawnik, swoją \"karierę\" w SB i stabilną pozyc",
+      "poster": "https://image.tmdb.org/t/p/w500/hyMnhtGLlsCs6qFPAc6wh130epN.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/sPSLFoxI747wwdxsX2d1rDBLI4z.jpg",
+      "releaseInfo": "1992",
+      "imdbRating": "7.6",
       "genres": [
-        "Dramat",
-        "Thriller"
+        "Kryminał",
+        "Thriller",
+        "Dramat"
       ]
     },
     {
@@ -250,21 +250,6 @@
       ]
     },
     {
-      "id": "tt28290233",
-      "type": "movie",
-      "name": "Operacja: Soulcatcher",
-      "posterShape": "poster",
-      "description": "Najemnik zatrudniony, żeby przechwycić broń zmieniającą ludzi w brutalnych morderców, zaczyna się mścić, gdy ofiarą urządzenia pada jego brat.",
-      "poster": "https://image.tmdb.org/t/p/w500/bwhw9CYte83GwA9sYOvcYs7oDXr.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/oPYJ1artbj7x8zgpJJkQMp0mNTW.jpg",
-      "releaseInfo": "2023",
-      "imdbRating": "3.7",
-      "genres": [
-        "Akcja",
-        "Thriller"
-      ]
-    },
-    {
       "id": "tt3470928",
       "type": "movie",
       "name": "Kamienie na szaniec",
@@ -280,23 +265,6 @@
         "Wojenny",
         "Thriller",
         "Historyczny"
-      ]
-    },
-    {
-      "id": "tt1514837",
-      "type": "movie",
-      "name": "Rewers",
-      "posterShape": "poster",
-      "description": "Lata 50. XX w. Pochodząca z inteligenckiej rodziny Sabina Jankowska pracuje w dziale poezji w redakcji warszawskiego wydawnictwa. Mieszka z matką i babką. Choć skończyła trzydzieści lat, u jej boku nie ma mężczyzny. Matka postanawia znaleźć",
-      "poster": "https://image.tmdb.org/t/p/w500/lmU9wqNlBvNLKx1GsZo6G0hstzP.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/bKokMgTPVNqU4YZUUydzY6kCf5y.jpg",
-      "releaseInfo": "2009",
-      "imdbRating": "7.0",
-      "genres": [
-        "Komedia",
-        "Dramat",
-        "Thriller",
-        "Romans"
       ]
     },
     {
