@@ -5,7 +5,7 @@
       "type": "movie",
       "name": "Gladiator",
       "posterShape": "poster",
-      "description": "✨ AI Pick: Monumentalny dramat historyczny o honorze, zdradzie i walce na rzymskiej Arenie.\n\nGenerał Maximus zakończył kolejną udaną wyprawę wojenną. Zmuszony do ucieczki przez zazdrosnego o jego wpływy u Cesarza dziedzica tronu Commodusa, Maximus trafia do niewoli i zostaje gladiatorem. Powraca do Rzymu z zamiarem pomszczenia śmie",
+      "description": "✨ AI Pick: Dojrzały, bezkompromisowy dramat historyczny o zemście i politycznej bezwzględności.\n\nGenerał Maximus zakończył kolejną udaną wyprawę wojenną. Zmuszony do ucieczki przez zazdrosnego o jego wpływy u Cesarza dziedzica tronu Commodusa, Maximus trafia do niewoli i zostaje gladiatorem. Powraca do Rzymu z zamiarem pomszczenia śmie",
       "poster": "https://image.tmdb.org/t/p/w500/1f0U34P6OFPXvfQta556VfXZqiC.jpg",
       "background": "https://image.tmdb.org/t/p/w1280/Ar7QuJ7sJEiC0oP3I8fKBKIQD9u.jpg",
       "releaseInfo": "2000",
@@ -17,19 +17,19 @@
       ]
     },
     {
-      "id": "tt0120737",
+      "id": "tt0062622",
       "type": "movie",
-      "name": "Władca Pierścieni: Drużyna Pierścienia",
+      "name": "2001: Odyseja kosmiczna",
       "posterShape": "poster",
-      "description": "Ekranizacja pierwszej części trylogii Tolkiena, \"Drużyna Pierścienia\" zapoznaje widzów z czarodziejskim światem Śródziemia i jego mieszkańcami - ludźmi, hobbitami, elfami, krasnoludami, czarodziejami, trollami i orkami. W tej części trylogi",
-      "poster": "https://image.tmdb.org/t/p/w500/bjWRzhXUXTNPnwptBkXQzCflVBE.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/oiwc338EoBgS4sEI2ixAny4KQKg.jpg",
-      "releaseInfo": "2001",
-      "imdbRating": "8.9",
+      "description": "\"2001: Odyseja kosmiczna\" to wyprawa w krainę jutra, mapa ludzkiego przeznaczenia, droga do nieskończoności i fascynująca opowieść o starciu człowieka z maszyną - arcydzieło sztuki filmowej, które wyróżniono Oscarem za efekty specjalne. Ins",
+      "poster": "https://image.tmdb.org/t/p/w500/z5m9wsdN9qDP3zrxAiB76Zmui1q.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/w5IDXtifKntw0ajv2co7jFlTQDM.jpg",
+      "releaseInfo": "1968",
+      "imdbRating": "8.3",
       "genres": [
-        "Przygodowy",
-        "Fantasy",
-        "Akcja"
+        "Sci-Fi",
+        "Tajemnica",
+        "Przygodowy"
       ]
     },
     {
@@ -64,38 +64,6 @@
       ]
     },
     {
-      "id": "tt10676052",
-      "type": "movie",
-      "name": "Fantastyczna 4: Pierwsze kroki",
-      "posterShape": "poster",
-      "description": "Na tle tętniącego życiem, retrofuturystycznego świata inspirowanego latami 60. XX wieku, Pierwsza Rodzina Marvela jest zmuszona pogodzić rolę bohaterów z siłą więzi rodzinnych, broniąc jednocześnie Ziemi przed żarłocznym bogiem kosmosu o im",
-      "poster": "https://image.tmdb.org/t/p/w500/A22uCKwag8Yve79Hwc46nXWXHFw.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/s94NjfKkcSczZ1FembwmQZwsuwY.jpg",
-      "releaseInfo": "2025",
-      "imdbRating": "6.8",
-      "genres": [
-        "Sci-Fi",
-        "Przygodowy",
-        "Akcja"
-      ]
-    },
-    {
-      "id": "tt35538033",
-      "type": "movie",
-      "name": "Resident Evil",
-      "posterShape": "poster",
-      "description": "Bryan pracuje jako kurier medyczny, przewożąc organy między szpitalami na potrzeby przeszczepów. Późną zimową nocą otrzymuje zlecenie dostarczenia pojemnika do szpitala Raccoon General Hospital w Raccoon City w Kolorado. Podczas jazdy przez",
-      "poster": "https://image.tmdb.org/t/p/w500/gAgWJhUSQWCgtKR8170nMkYlBda.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/vqNSvCFknXObgqn7nOFrJVEeGht.jpg",
-      "releaseInfo": "2026",
-      "imdbRating": "7.4",
-      "genres": [
-        "Horror",
-        "Sci-Fi",
-        "Przygodowy"
-      ]
-    },
-    {
       "id": "tt0903624",
       "type": "movie",
       "name": "Hobbit: Niezwykła podróż",
@@ -109,6 +77,22 @@
         "Przygodowy",
         "Fantasy",
         "Akcja"
+      ]
+    },
+    {
+      "id": "tt0499549",
+      "type": "movie",
+      "name": "Avatar",
+      "posterShape": "poster",
+      "description": "Rok 2154. Jake Sully, sparaliżowany były żołnierz piechoty morskiej, otrzymuje szansę odzyskania zdrowego ciała. Musi jednak wziąć udział w specjalnym programie militarnym. Ma trafić na Pandorę, planetę zamieszkiwaną przez Na'vi - człekopod",
+      "poster": "https://image.tmdb.org/t/p/w500/6DfNtptjkIrevq4mDAB0XDXT0NO.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/vL5LR6WdxWPjLPFRLe133jXWsh5.jpg",
+      "releaseInfo": "2009",
+      "imdbRating": "7.9",
+      "genres": [
+        "Sci-Fi",
+        "Akcja",
+        "Przygodowy"
       ]
     },
     {
@@ -129,18 +113,18 @@
       ]
     },
     {
-      "id": "tt0062622",
+      "id": "tt3659388",
       "type": "movie",
-      "name": "2001: Odyseja kosmiczna",
+      "name": "Marsjanin",
       "posterShape": "poster",
-      "description": "\"2001: Odyseja kosmiczna\" to wyprawa w krainę jutra, mapa ludzkiego przeznaczenia, droga do nieskończoności i fascynująca opowieść o starciu człowieka z maszyną - arcydzieło sztuki filmowej, które wyróżniono Oscarem za efekty specjalne. Ins",
-      "poster": "https://image.tmdb.org/t/p/w500/z5m9wsdN9qDP3zrxAiB76Zmui1q.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/w5IDXtifKntw0ajv2co7jFlTQDM.jpg",
-      "releaseInfo": "1968",
-      "imdbRating": "8.3",
+      "description": "Potężna burza piaskowa sprawia, że sześcioosobowa marsjańska ekspedycja, w której skład wchodzi Mark Watney (Matt Damon), musi ratować się ucieczką z Czerwonej Planety. Kiedy ciężko ranny Mark odzyskuje przytomność, stwierdza, że został na",
+      "poster": "https://image.tmdb.org/t/p/w500/qS3n6AJD302spmHx5TSs88ICAMo.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/lzMS0CI3FLQYC5EgJoWeIaEt0lm.jpg",
+      "releaseInfo": "2015",
+      "imdbRating": "8.0",
       "genres": [
         "Sci-Fi",
-        "Tajemnica",
+        "Dramat",
         "Przygodowy"
       ]
     },
@@ -157,22 +141,6 @@
       "genres": [
         "Horror",
         "Thriller",
-        "Przygodowy"
-      ]
-    },
-    {
-      "id": "tt3659388",
-      "type": "movie",
-      "name": "Marsjanin",
-      "posterShape": "poster",
-      "description": "Potężna burza piaskowa sprawia, że sześcioosobowa marsjańska ekspedycja, w której skład wchodzi Mark Watney (Matt Damon), musi ratować się ucieczką z Czerwonej Planety. Kiedy ciężko ranny Mark odzyskuje przytomność, stwierdza, że został na",
-      "poster": "https://image.tmdb.org/t/p/w500/qS3n6AJD302spmHx5TSs88ICAMo.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/lzMS0CI3FLQYC5EgJoWeIaEt0lm.jpg",
-      "releaseInfo": "2015",
-      "imdbRating": "8.0",
-      "genres": [
-        "Sci-Fi",
-        "Dramat",
         "Przygodowy"
       ]
     },
@@ -257,22 +225,6 @@
       ]
     },
     {
-      "id": "tt5950044",
-      "type": "movie",
-      "name": "Superman",
-      "posterShape": "poster",
-      "description": "Superman, dziennikarz z Metropolis, wyrusza w podróż, aby pogodzić swoje kryptońskie dziedzictwo z ludzkim wychowaniem jako Clark Kent.",
-      "poster": "https://image.tmdb.org/t/p/w500/g2e0gcSTFcyPkBqs3vKK1YpqBsy.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/eGX66zonvc4bXg3rM08RUxdYSDx.jpg",
-      "releaseInfo": "2025",
-      "imdbRating": "7.0",
-      "genres": [
-        "Sci-Fi",
-        "Przygodowy",
-        "Akcja"
-      ]
-    },
-    {
       "id": "tt14948432",
       "type": "movie",
       "name": "Czerwona jedynka",
@@ -290,19 +242,19 @@
       ]
     },
     {
-      "id": "tt1517268",
+      "id": "tt5950044",
       "type": "movie",
-      "name": "Barbie",
+      "name": "Superman",
       "posterShape": "poster",
-      "description": "Barbieland to bajkowa kraina, w której każda Barbie odnosi niesamowite sukcesy, wiodąc bajkowe życie pełne zabawy, brokatu i pięknych kreacji! Nieodłącznym elementem codzienności każdej lalki jest radość i tocząca się dookoła niej egzystenc",
-      "poster": "https://image.tmdb.org/t/p/w500/iuFNMS8U5cb6xfzi51Dbkovj7vM.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/1esAE8sLJRWWFsLLeh5r3g2WanI.jpg",
-      "releaseInfo": "2023",
-      "imdbRating": "6.8",
+      "description": "Superman, dziennikarz z Metropolis, wyrusza w podróż, aby pogodzić swoje kryptońskie dziedzictwo z ludzkim wychowaniem jako Clark Kent.",
+      "poster": "https://image.tmdb.org/t/p/w500/g2e0gcSTFcyPkBqs3vKK1YpqBsy.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/eGX66zonvc4bXg3rM08RUxdYSDx.jpg",
+      "releaseInfo": "2025",
+      "imdbRating": "7.0",
       "genres": [
-        "Komedia",
+        "Sci-Fi",
         "Przygodowy",
-        "Fantasy"
+        "Akcja"
       ]
     },
     {
@@ -319,6 +271,22 @@
         "Przygodowy",
         "Komedia",
         "Familijny",
+        "Fantasy"
+      ]
+    },
+    {
+      "id": "tt1517268",
+      "type": "movie",
+      "name": "Barbie",
+      "posterShape": "poster",
+      "description": "Barbieland to bajkowa kraina, w której każda Barbie odnosi niesamowite sukcesy, wiodąc bajkowe życie pełne zabawy, brokatu i pięknych kreacji! Nieodłącznym elementem codzienności każdej lalki jest radość i tocząca się dookoła niej egzystenc",
+      "poster": "https://image.tmdb.org/t/p/w500/iuFNMS8U5cb6xfzi51Dbkovj7vM.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/1esAE8sLJRWWFsLLeh5r3g2WanI.jpg",
+      "releaseInfo": "2023",
+      "imdbRating": "6.8",
+      "genres": [
+        "Komedia",
+        "Przygodowy",
         "Fantasy"
       ]
     },
@@ -402,6 +370,23 @@
       ]
     },
     {
+      "id": "tt26743210",
+      "type": "movie",
+      "name": "Jak wytresować smoka",
+      "posterShape": "poster",
+      "description": "Na surowej wyspie Berk, gdzie wikingowie i smoki są zaciekłymi wrogami od pokoleń, Czkawka wyróżnia się, rzucając wyzwanie wiekom tradycji, gdy zaprzyjaźnia się z Szczerbatkiem, budzącym grozę smokiem Nocnej Furii. Ich nieprawdopodobna więź",
+      "poster": "https://image.tmdb.org/t/p/w500/qzkgpqhSSJiJVCSXU2OwwCOUSqu.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/8J6UlIFcU7eZfq9iCLbgc8Auklg.jpg",
+      "releaseInfo": "2025",
+      "imdbRating": "7.7",
+      "genres": [
+        "Fantasy",
+        "Familijny",
+        "Akcja",
+        "Przygodowy"
+      ]
+    },
+    {
       "id": "tt1211837",
       "type": "movie",
       "name": "Doktor Strange",
@@ -478,22 +463,6 @@
         "Sci-Fi",
         "Akcja",
         "Przygodowy"
-      ]
-    },
-    {
-      "id": "tt14539740",
-      "type": "movie",
-      "name": "Godzilla i Kong: Nowe imperium",
-      "posterShape": "poster",
-      "description": "Nowa odsłona stawia potężnego Konga i przerażającą Godzillę w obliczu kolosalnego, śmiertelnego zagrożenia ukrytego w naszym świecie, które zagraża istnieniu ich i naszego gatunku.",
-      "poster": "https://image.tmdb.org/t/p/w500/25duPqZXJk262QHc0qKZv20FtZY.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/gvLG3Fnznkxl4SmYfcK8gUuqxM8.jpg",
-      "releaseInfo": "2024",
-      "imdbRating": "6.0",
-      "genres": [
-        "Akcja",
-        "Przygodowy",
-        "Sci-Fi"
       ]
     }
   ]

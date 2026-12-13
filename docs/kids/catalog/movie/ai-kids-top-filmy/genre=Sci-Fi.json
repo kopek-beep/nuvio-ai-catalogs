@@ -1,11 +1,26 @@
 {
   "metas": [
     {
+      "id": "tt0098058",
+      "type": "movie",
+      "name": "Pan Samochodzik i praskie tajemnice",
+      "posterShape": "poster",
+      "description": "🎙️ Polski oryginał\n\nW młodzieżowej konwencji przygody pana Samochodzika w Pradze - osnute na intrydze związanej z postacią Davida Katza.",
+      "poster": "https://image.tmdb.org/t/p/w500/ckc87DS3IINVcRoEsYcAA4mgsIj.jpg",
+      "releaseInfo": "1989",
+      "imdbRating": "4.6",
+      "genres": [
+        "Familijny",
+        "Sci-Fi",
+        "Przygodowy"
+      ]
+    },
+    {
       "id": "tt19500164",
       "type": "movie",
       "name": "Nimona",
       "posterShape": "poster",
-      "description": "✨ AI Pick: Wciągająca opowieść o rycerzu i sprytnej zmiennokształtnej bohaterce.\n\n🔊 PL dubbing lub lektor\n\nRycerz wplątany w tragiczną zbrodnię łączy siły z waleczną zmiennokształtną nastolatką, aby oczyścić swoje imię. Ale co jeśli to ona jest potworem, którego ma zgładzić?",
+      "description": "🔊 PL dubbing lub lektor\n\nRycerz wplątany w tragiczną zbrodnię łączy siły z waleczną zmiennokształtną nastolatką, aby oczyścić swoje imię. Ale co jeśli to ona jest potworem, którego ma zgładzić?",
       "poster": "https://image.tmdb.org/t/p/w500/2NQljeavtfl22207D1kxLpa4LS3.jpg",
       "background": "https://image.tmdb.org/t/p/w1280/sidvlo7V8VMyskNKGwua0Tarbol.jpg",
       "releaseInfo": "2023",
@@ -17,36 +32,6 @@
         "Przygodowy",
         "Sci-Fi",
         "Akcja"
-      ]
-    },
-    {
-      "id": "tt0098058",
-      "type": "movie",
-      "name": "Pan Samochodzik i praskie tajemnice",
-      "posterShape": "poster",
-      "description": "✨ AI Pick: Klasyczne polskie przygody Pana Samochodzika w Pradze.\n\n🎙️ Polski oryginał\n\nW młodzieżowej konwencji przygody pana Samochodzika w Pradze - osnute na intrydze związanej z postacią Davida Katza.",
-      "poster": "https://image.tmdb.org/t/p/w500/ckc87DS3IINVcRoEsYcAA4mgsIj.jpg",
-      "releaseInfo": "1989",
-      "imdbRating": "4.6",
-      "genres": [
-        "Familijny",
-        "Sci-Fi",
-        "Przygodowy"
-      ]
-    },
-    {
-      "id": "tt0105430",
-      "type": "movie",
-      "name": "Smacznego, telewizorku",
-      "posterShape": "poster",
-      "description": "🎙️ Polski oryginał\n\nThe TV-obsessed burgomaster of a Polish town and his equally addicted wife are literally sucked into their set, vanishing from the living room. Their three bewildered children must band together to pull Mom and Dad back out of the televisio",
-      "poster": "https://image.tmdb.org/t/p/w500/6ou7fOgICnKwJPm2F91ADh7bZjT.jpg",
-      "releaseInfo": "1992",
-      "imdbRating": "5.0",
-      "genres": [
-        "Komedia",
-        "Familijny",
-        "Sci-Fi"
       ]
     },
     {
@@ -66,21 +51,17 @@
       ]
     },
     {
-      "id": "tt4215766",
+      "id": "tt0105430",
       "type": "movie",
-      "name": "Scooby-Doo! Pora księżycowego potwora",
+      "name": "Smacznego, telewizorku",
       "posterShape": "poster",
-      "description": "🎙️ PL dubbing prawdopodobny · 📺 Apple TV Store, Amazon Video, CHILI\n\nPo wygraniu pięciu ostatnich miejsc w loterii, Scooby-Doo, Kudłaty, Fred, Daphne i Velma wyruszają w przestrzeń w zupełnie nowym statku miliardera Sly Barona, o nazwie Sly Star One. Wszystko jest bardzo zabawne, do momentu w którym obce sił",
-      "poster": "https://image.tmdb.org/t/p/w500/gwyT0ljh8mVViwO6N5p4ACcIsW5.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/m4nLaQmnppjbxozI55OHtda5rOl.jpg",
-      "releaseInfo": "2015",
-      "imdbRating": "6.4",
+      "description": "🎙️ Polski oryginał\n\nThe TV-obsessed burgomaster of a Polish town and his equally addicted wife are literally sucked into their set, vanishing from the living room. Their three bewildered children must band together to pull Mom and Dad back out of the televisio",
+      "poster": "https://image.tmdb.org/t/p/w500/6ou7fOgICnKwJPm2F91ADh7bZjT.jpg",
+      "releaseInfo": "1992",
+      "imdbRating": "5.0",
       "genres": [
-        "Przygodowy",
-        "Animacja",
-        "Familijny",
         "Komedia",
-        "Tajemnica",
+        "Familijny",
         "Sci-Fi"
       ]
     },
@@ -99,23 +80,6 @@
         "Familijny",
         "Animacja",
         "Akcja"
-      ]
-    },
-    {
-      "id": "tt14883538",
-      "type": "movie",
-      "name": "Arco",
-      "posterShape": "poster",
-      "description": "🎙️ PL dubbing prawdopodobny · 📺 CANAL+, Polsat Box Go, Player\n\nA co jeśli tęcze byłyby mężczyznami i kobietami z przyszłości, którzy przybyli, aby obserwować przeszłość? Dziesięcioletni Arco żyje w odległej przyszłości, w roku 2932. Podczas swojego pierwszego lotu w tęczowym kombinezonie zbacza z kursu",
-      "poster": "https://image.tmdb.org/t/p/w500/chOWYb1m95QKVWg4R1cydCDkYVv.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/7qSUxLjtgU97nSGNzvw8rdNJ0FT.jpg",
-      "releaseInfo": "2025",
-      "imdbRating": "7.2",
-      "genres": [
-        "Przygodowy",
-        "Animacja",
-        "Familijny",
-        "Sci-Fi"
       ]
     },
     {
@@ -138,21 +102,22 @@
       ]
     },
     {
-      "id": "tt4900148",
+      "id": "tt4215766",
       "type": "movie",
-      "name": "Elio",
+      "name": "Scooby-Doo! Pora księżycowego potwora",
       "posterShape": "poster",
-      "description": "🔊 PL dubbing lub lektor\n\nElio, słabszy zawodnik z bujną wyobraźnią, zostaje nieumyślnie przesłany do Komuny, międzyplanetarnej organizacji zrzeszającej przedstawicieli z odległych galaktyk. Elio, błędnie zidentyfikowany jako ambasador Ziemi w reszcie wszechświata i",
-      "poster": "https://image.tmdb.org/t/p/w500/wV8V92x1Tp1FDSMAHjRC6RGFiSn.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/ukPu5xYOBAnh5H46uK4aQOirW2b.jpg",
-      "releaseInfo": "2025",
-      "imdbRating": "6.6",
+      "description": "🎙️ PL dubbing prawdopodobny · 📺 Apple TV Store, Amazon Video, CHILI\n\nPo wygraniu pięciu ostatnich miejsc w loterii, Scooby-Doo, Kudłaty, Fred, Daphne i Velma wyruszają w przestrzeń w zupełnie nowym statku miliardera Sly Barona, o nazwie Sly Star One. Wszystko jest bardzo zabawne, do momentu w którym obce sił",
+      "poster": "https://image.tmdb.org/t/p/w500/gwyT0ljh8mVViwO6N5p4ACcIsW5.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/m4nLaQmnppjbxozI55OHtda5rOl.jpg",
+      "releaseInfo": "2015",
+      "imdbRating": "6.4",
       "genres": [
-        "Animacja",
         "Przygodowy",
-        "Sci-Fi",
+        "Animacja",
         "Familijny",
-        "Komedia"
+        "Komedia",
+        "Tajemnica",
+        "Sci-Fi"
       ]
     },
     {
@@ -169,6 +134,23 @@
         "Animacja",
         "Familijny",
         "Przygodowy",
+        "Sci-Fi"
+      ]
+    },
+    {
+      "id": "tt14883538",
+      "type": "movie",
+      "name": "Arco",
+      "posterShape": "poster",
+      "description": "🎙️ PL dubbing prawdopodobny · 📺 CANAL+, Polsat Box Go, Player\n\nA co jeśli tęcze byłyby mężczyznami i kobietami z przyszłości, którzy przybyli, aby obserwować przeszłość? Dziesięcioletni Arco żyje w odległej przyszłości, w roku 2932. Podczas swojego pierwszego lotu w tęczowym kombinezonie zbacza z kursu",
+      "poster": "https://image.tmdb.org/t/p/w500/chOWYb1m95QKVWg4R1cydCDkYVv.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/7qSUxLjtgU97nSGNzvw8rdNJ0FT.jpg",
+      "releaseInfo": "2025",
+      "imdbRating": "7.2",
+      "genres": [
+        "Przygodowy",
+        "Animacja",
+        "Familijny",
         "Sci-Fi"
       ]
     },
@@ -222,6 +204,41 @@
         "Tajemnica",
         "Komedia",
         "Sci-Fi"
+      ]
+    },
+    {
+      "id": "tt4900148",
+      "type": "movie",
+      "name": "Elio",
+      "posterShape": "poster",
+      "description": "🔊 PL dubbing lub lektor\n\nElio, słabszy zawodnik z bujną wyobraźnią, zostaje nieumyślnie przesłany do Komuny, międzyplanetarnej organizacji zrzeszającej przedstawicieli z odległych galaktyk. Elio, błędnie zidentyfikowany jako ambasador Ziemi w reszcie wszechświata i",
+      "poster": "https://image.tmdb.org/t/p/w500/wV8V92x1Tp1FDSMAHjRC6RGFiSn.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/ukPu5xYOBAnh5H46uK4aQOirW2b.jpg",
+      "releaseInfo": "2025",
+      "imdbRating": "6.6",
+      "genres": [
+        "Animacja",
+        "Przygodowy",
+        "Sci-Fi",
+        "Familijny",
+        "Komedia"
+      ]
+    },
+    {
+      "id": "tt3794354",
+      "type": "movie",
+      "name": "Sonic. Szybki jak błyskawica",
+      "posterShape": "poster",
+      "description": "🔊 PL dubbing lub lektor · 📺 Netflix, SkyShowtime, CDA Premium\n\nNajszybsze na świecie, pewne siebie i nieco bezczelne humanoidalne stworzenie przeżywa kolejne przygody na Ziemi. Sonic, będąc jeszcze dzieckiem, przyciąga niechcianą uwagę na swoje nadprzyrodzone zdolności. Wkrótce staje się ofiarą zamasko",
+      "poster": "https://image.tmdb.org/t/p/w500/f3sbTJHAGjtKV3P96VYCUZv56N8.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/stmYfCUGd8Iy6kAMBr6AmWqx8Bq.jpg",
+      "releaseInfo": "2020",
+      "imdbRating": "6.5",
+      "genres": [
+        "Akcja",
+        "Sci-Fi",
+        "Komedia",
+        "Familijny"
       ]
     }
   ]

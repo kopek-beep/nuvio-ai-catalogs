@@ -5,7 +5,7 @@
       "type": "series",
       "name": "Gwiezdne wojny: Andor",
       "posterShape": "poster",
-      "description": "✨ AI Pick: Ciężki, realistyczny dramat o bezwzględnym aparacie tyranii.\n\n[Zakończony · 2 sez.]\n\nW niebezpiecznych czasach, pełnych intryg i zdrady, Cassian Andor przystępuje do walki z tyranią Imperium Galaktycznego. Wkrótce staje się bohaterem Rebelii.",
+      "description": "✨ AI Pick: Mroczny, dojrzały thriller polityczny o moralnych kosztach walki z opresją.\n\n[Zakończony · 2 sez.]\n\nW niebezpiecznych czasach, pełnych intryg i zdrady, Cassian Andor przystępuje do walki z tyranią Imperium Galaktycznego. Wkrótce staje się bohaterem Rebelii.",
       "poster": "https://image.tmdb.org/t/p/w500/xtFRHGrFbCjWgEmpHAcdhDUbC3L.jpg",
       "background": "https://image.tmdb.org/t/p/w1280/ajztm40qDPqMONaSJhQ2PaNe2Xd.jpg",
       "releaseInfo": "2022",
@@ -32,19 +32,20 @@
       ]
     },
     {
-      "id": "tt18923754",
+      "id": "tt15248880",
       "type": "series",
-      "name": "Daredevil: Odrodzenie",
+      "name": "Pora na przygodę: Fionna i Cake",
       "posterShape": "poster",
-      "description": "[W trakcie · 2 sez.]\n\nMatt Murdock, niewidomy prawnik o szczególnych zdolnościach, walczy o sprawiedliwość w swojej ruchliwej kancelarii prawnej, podczas gdy były szef mafii Wilson Fisk realizuje własne polityczne przedsięwzięcia w Nowym Jorku. Kiedy ich dawne t",
-      "poster": "https://image.tmdb.org/t/p/w500/wMSkblLfoQf5AHWMSQP1ln9LwkU.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/qrTAc0ZtQ859Qu5O8cixJzNJpQs.jpg",
-      "releaseInfo": "2025",
-      "imdbRating": "8.1",
+      "description": "[W trakcie · 2 sez.]\n\nFionna i Cake - z pomocą byłego Króla Lodu, Simona Petrikova - wyruszają w pełną przygód podróż do multiwersum.",
+      "poster": "https://image.tmdb.org/t/p/w500/k9HyoS3cVO03rG0RJTLneYhDdwv.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/vRAM2el4bAygzUWfwXdt34E71Ee.jpg",
+      "releaseInfo": "2023",
+      "imdbRating": "8.6",
       "genres": [
-        "Dramat",
+        "Animacja",
         "Akcja i Przygoda",
-        "Kryminał"
+        "Komedia",
+        "Sci-Fi & Fantasy"
       ]
     },
     {
@@ -61,6 +62,38 @@
         "Dramat",
         "Akcja i Przygoda",
         "Tajemnica"
+      ]
+    },
+    {
+      "id": "tt13146488",
+      "type": "series",
+      "name": "Peacemaker",
+      "posterShape": "poster",
+      "description": "[Zakończony · 2 sez.]\n\nHistoria superbohatera, który oddany jest idei niesienia pokoju na świecie do tego stopnia, że gotów jest w tym celu zabić każdego.",
+      "poster": "https://image.tmdb.org/t/p/w500/gQOmcGn8iVzZokm8syauK8NBISd.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/aJcUU3LMlqMKBi8L3eaxGfAbd4G.jpg",
+      "releaseInfo": "2022",
+      "imdbRating": "8.2",
+      "genres": [
+        "Akcja i Przygoda",
+        "Sci-Fi & Fantasy",
+        "Komedia"
+      ]
+    },
+    {
+      "id": "tt18923754",
+      "type": "series",
+      "name": "Daredevil: Odrodzenie",
+      "posterShape": "poster",
+      "description": "[W trakcie · 2 sez.]\n\nMatt Murdock, niewidomy prawnik o szczególnych zdolnościach, walczy o sprawiedliwość w swojej ruchliwej kancelarii prawnej, podczas gdy były szef mafii Wilson Fisk realizuje własne polityczne przedsięwzięcia w Nowym Jorku. Kiedy ich dawne t",
+      "poster": "https://image.tmdb.org/t/p/w500/wMSkblLfoQf5AHWMSQP1ln9LwkU.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/qrTAc0ZtQ859Qu5O8cixJzNJpQs.jpg",
+      "releaseInfo": "2025",
+      "imdbRating": "8.1",
+      "genres": [
+        "Dramat",
+        "Akcja i Przygoda",
+        "Kryminał"
       ]
     },
     {
@@ -238,6 +271,22 @@
         "Sci-Fi & Fantasy",
         "Akcja i Przygoda",
         "Dramat"
+      ]
+    },
+    {
+      "id": "tt14681924",
+      "type": "series",
+      "name": "Moje przygody z Supermanem",
+      "posterShape": "poster",
+      "description": "[W trakcie · 3 sez.]\n\nClark Kent, Lois Lane i Jimmy Olsen ratują swoje miasto przed siłami, które chcą je zniszczyć.",
+      "poster": "https://image.tmdb.org/t/p/w500/5tSYQF3VEnn7qtnnWMtOmjCZn2u.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/oqjqeOsF2D0APsiHdoE2VI88fbd.jpg",
+      "releaseInfo": "2023",
+      "imdbRating": "7.6",
+      "genres": [
+        "Animacja",
+        "Akcja i Przygoda",
+        "Sci-Fi & Fantasy"
       ]
     }
   ]

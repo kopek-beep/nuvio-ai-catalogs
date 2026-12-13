@@ -1,26 +1,11 @@
 {
   "metas": [
     {
-      "id": "tt0095467",
-      "type": "movie",
-      "name": "Krótki film o miłości",
-      "posterShape": "poster",
-      "description": "✨ AI Pick: Arcydzieło Kieślowskiego badające granice intymności, samotności i moralnych wyborów.\n\nTomek ma dziewiętnaście lat, jest młodym, wrażliwym człowiekiem. Mieszka u matki swojego przyjaciela, który wyjechał z misją wojskową do Syrii. Wieczorami przez lunetę podgląda mieszkającą w pobliżu Magdę, piękną, dojrzałą kobietę. Odziera",
-      "poster": "https://image.tmdb.org/t/p/w500/ymx57aOHCwfIvZGmaGQFJ1HD32i.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/mvPL6z8QFhmk67n6o7sNmU2J1fd.jpg",
-      "releaseInfo": "1988",
-      "imdbRating": "8.1",
-      "genres": [
-        "Dramat",
-        "Romans"
-      ]
-    },
-    {
       "id": "tt0052080",
       "type": "movie",
       "name": "Popiół i diament",
       "posterShape": "poster",
-      "description": "✨ AI Pick: Kamień milowy polskiego kina wojenczego z niezapomnianą rolą Zbigniewa Cybulskiego.\n\nMłody akowiec, Maciek Chełmicki, otrzymuje rozkaz zastrzelenia sekretarza KW PPR. Zbieg okoliczności powoduje, że zabija kogoś innego. Spotykając się twarzą w twarz ze swoją ofiarą doznaje szoku. Staje przed koniecznością powtórzenia zamach",
+      "description": "✨ AI Pick: Żelazna klasyka o moralnym rozdarciu akowca i tragicznych wyborach u progu nowego ładu.\n\nMłody akowiec, Maciek Chełmicki, otrzymuje rozkaz zastrzelenia sekretarza KW PPR. Zbieg okoliczności powoduje, że zabija kogoś innego. Spotykając się twarzą w twarz ze swoją ofiarą doznaje szoku. Staje przed koniecznością powtórzenia zamach",
       "poster": "https://image.tmdb.org/t/p/w500/66yNLyK66WgySI7sZLXUfa7NRHp.jpg",
       "background": "https://image.tmdb.org/t/p/w1280/1QlZ3Kge4bCH01V3VibxckeVIiu.jpg",
       "releaseInfo": "1958",
@@ -36,7 +21,7 @@
       "type": "movie",
       "name": "Zimna wojna",
       "posterShape": "poster",
-      "description": "✨ AI Pick: Wizualnie oszałamiający dramat o niemożliwej miłości w cieniu stalinowskiego reżimu.\n\nKiedy dyrektor muzyczny nawiązuje z piosenkarką niemożliwy romans, próbuje ją nakłonić do ucieczki z komunistycznej Polski w czasie zimnej wojny lat 50. ubiegłego wieku.",
+      "description": "✨ AI Pick: Surowy, gorzki romans uwikłany w polityczne sidła żelaznej kurtyny.\n\nKiedy dyrektor muzyczny nawiązuje z piosenkarką niemożliwy romans, próbuje ją nakłonić do ucieczki z komunistycznej Polski w czasie zimnej wojny lat 50. ubiegłego wieku.",
       "poster": "https://image.tmdb.org/t/p/w500/sGOfmWtt51jREOH6qh25hLJrS7h.jpg",
       "background": "https://image.tmdb.org/t/p/w1280/5z8LDc5XIxP57cUCHIsIkYFmVZf.jpg",
       "releaseInfo": "2018",
@@ -48,19 +33,33 @@
       ]
     },
     {
-      "id": "tt10886166",
+      "id": "tt0095467",
       "type": "movie",
-      "name": "365 dni",
+      "name": "Krótki film o miłości",
       "posterShape": "poster",
-      "description": "Kobieta zostaje porwana przez nieznoszącego sprzeciwu szefa mafii, który daje jej 365 dni na to, by go pokochała.",
-      "poster": "https://image.tmdb.org/t/p/w500/ibaDBJBAvWd4J5lzfbpq1PJ6ZU1.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/29mZ5bR5m2w3xuvwJH7BHMFQQwH.jpg",
-      "releaseInfo": "2020",
-      "imdbRating": "3.3",
+      "description": "Tomek ma dziewiętnaście lat, jest młodym, wrażliwym człowiekiem. Mieszka u matki swojego przyjaciela, który wyjechał z misją wojskową do Syrii. Wieczorami przez lunetę podgląda mieszkającą w pobliżu Magdę, piękną, dojrzałą kobietę. Odziera",
+      "poster": "https://image.tmdb.org/t/p/w500/ymx57aOHCwfIvZGmaGQFJ1HD32i.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/mvPL6z8QFhmk67n6o7sNmU2J1fd.jpg",
+      "releaseInfo": "1988",
+      "imdbRating": "8.1",
+      "genres": [
+        "Dramat",
+        "Romans"
+      ]
+    },
+    {
+      "id": "tt26548664",
+      "type": "movie",
+      "name": "Dzisiaj śpisz ze mną",
+      "posterShape": "poster",
+      "description": "Nina ma poukładane życie: dobrą pracę, piękne córki i kochającego męża. Jednak z czasem czar w jej związku prysł. Kiedy małżeństwo Niny przeżywa kryzys, kobieta przypadkowo spotyka w pracy młodego i przystojnego stażystę. Jan wywraca jej św",
+      "poster": "https://image.tmdb.org/t/p/w500/eAm55DC4e72sP3Ovk2OiP40lcw.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/tpu9ILyknA4oE3vYUfPK7C4Aztw.jpg",
+      "releaseInfo": "2023",
+      "imdbRating": "3.9",
       "genres": [
         "Romans",
-        "Dramat",
-        "Kryminał"
+        "Dramat"
       ]
     },
     {
@@ -110,6 +109,21 @@
       ]
     },
     {
+      "id": "tt21249656",
+      "type": "movie",
+      "name": "Heaven in Hell",
+      "posterShape": "poster",
+      "description": "Olgę i Maksa dzieli 15 lat różnicy. Ona kobieta sukcesu o ugruntowanej pozycji, matka dorosłej córki, on przystojny, młody mężczyzna czerpiący z życia garściami i żyjący chwilą. Zdawać by się mogło, że te dwa odmienne światy nigdy się nie s",
+      "poster": "https://image.tmdb.org/t/p/w500/uMXzvOWa9gDHnRZpi72zey0ggec.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/kZp27WIiHtrrvyQAJpy22UXNlkt.jpg",
+      "releaseInfo": "2023",
+      "imdbRating": "4.0",
+      "genres": [
+        "Dramat",
+        "Romans"
+      ]
+    },
+    {
       "id": "tt0060150",
       "type": "movie",
       "name": "Bariera",
@@ -140,15 +154,15 @@
       ]
     },
     {
-      "id": "tt5268648",
+      "id": "tt5127398",
       "type": "movie",
-      "name": "Listy do M. 2",
+      "name": "Planeta Singli",
       "posterShape": "poster",
-      "description": "Od wydarzeń znanych z „Listów do M” minęły równo cztery lata i wszyscy bohaterowie przygotowują się do kolejnej Wigilii. Mikołaj, który znalazł szczęście u boku Doris, wciąż nie może zdecydować się na oświadczyny, co prowokuje jego syna Kos",
-      "poster": "https://image.tmdb.org/t/p/w500/sBhIcqMRMNfXlyGa9KXQjC0GhTq.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/hoJC8IUBg26pjR58MoYtTW8XSwG.jpg",
-      "releaseInfo": "2015",
-      "imdbRating": "5.6",
+      "description": "Ania jest uroczą, romantyczną, ale niezbyt pewną siebie nauczycielką, poszukującą idealnego mężczyzny na internetowych portalach randkowych. Przypadkiem, w walentynkowy wieczór, spotyka showmana Tomka, który prowadzi najpopularniejszy i naj",
+      "poster": "https://image.tmdb.org/t/p/w500/7bePLXgvcpj2xlQfT9CUwVE7QLy.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/yyWMsx7mqnHtuOk7afwXuKONucH.jpg",
+      "releaseInfo": "2016",
+      "imdbRating": "6.8",
       "genres": [
         "Komedia",
         "Romans"
@@ -170,18 +184,34 @@
       ]
     },
     {
-      "id": "tt5127398",
+      "id": "tt5268648",
       "type": "movie",
-      "name": "Planeta Singli",
+      "name": "Listy do M. 2",
       "posterShape": "poster",
-      "description": "Ania jest uroczą, romantyczną, ale niezbyt pewną siebie nauczycielką, poszukującą idealnego mężczyzny na internetowych portalach randkowych. Przypadkiem, w walentynkowy wieczór, spotyka showmana Tomka, który prowadzi najpopularniejszy i naj",
-      "poster": "https://image.tmdb.org/t/p/w500/7bePLXgvcpj2xlQfT9CUwVE7QLy.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/yyWMsx7mqnHtuOk7afwXuKONucH.jpg",
-      "releaseInfo": "2016",
-      "imdbRating": "6.8",
+      "description": "Od wydarzeń znanych z „Listów do M” minęły równo cztery lata i wszyscy bohaterowie przygotowują się do kolejnej Wigilii. Mikołaj, który znalazł szczęście u boku Doris, wciąż nie może zdecydować się na oświadczyny, co prowokuje jego syna Kos",
+      "poster": "https://image.tmdb.org/t/p/w500/sBhIcqMRMNfXlyGa9KXQjC0GhTq.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/hoJC8IUBg26pjR58MoYtTW8XSwG.jpg",
+      "releaseInfo": "2015",
+      "imdbRating": "5.6",
       "genres": [
         "Komedia",
         "Romans"
+      ]
+    },
+    {
+      "id": "tt6712374",
+      "type": "movie",
+      "name": "Kamerdyner",
+      "posterShape": "poster",
+      "description": "Mateusz, nisko urodzony i wychowany wśród arystokratów sierota cierpi z powodu zakazanej miłości, podczas gdy trzy narody walczą o kontrolę nad jego okolicą na przestrzeni 40 lat.",
+      "poster": "https://image.tmdb.org/t/p/w500/zAvSaKtVWphTUb7OegxgAFgsEoB.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/iRO3LX9fPBTxjhZtM1KikWPf9w.jpg",
+      "releaseInfo": "2018",
+      "imdbRating": "6.2",
+      "genres": [
+        "Historyczny",
+        "Romans",
+        "Wojenny"
       ]
     }
   ]

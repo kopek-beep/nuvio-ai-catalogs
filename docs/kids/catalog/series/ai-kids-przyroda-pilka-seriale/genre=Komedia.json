@@ -5,7 +5,7 @@
       "type": "series",
       "name": "Wielka Szóstka: Serial",
       "posterShape": "poster",
-      "description": "✨ AI Pick: Dalsze przygody genialnych bohaterów z Wielkiej Szóstki i ich robota.\n\n[Zakończony · 3 sez.] · 🔊 PL dubbing lub lektor\n\nAkcja serialu animowanego Big Hero 6 The Series rozpoczyna się zaraz po wydarzeniach z filmu Wielka Szóstka. Produkcja opowiada o dalszych przygodach 14-letniego geniusza, Hiro i jego przyjaciela-robota Baymaxa. Chłopiec musi odnaleźć się j",
+      "description": "✨ AI Pick: Nowe technologie, robotyka i superbohaterowie rozwiązujący naukowe zagadki.\n\n[Zakończony · 3 sez.] · 🔊 PL dubbing lub lektor\n\nAkcja serialu animowanego Big Hero 6 The Series rozpoczyna się zaraz po wydarzeniach z filmu Wielka Szóstka. Produkcja opowiada o dalszych przygodach 14-letniego geniusza, Hiro i jego przyjaciela-robota Baymaxa. Chłopiec musi odnaleźć się j",
       "poster": "https://image.tmdb.org/t/p/w500/u84K5W6H5Rc75tOBzzPE6gH2K6.jpg",
       "background": "https://image.tmdb.org/t/p/w1280/mCt3coepPkF6QlDQSO9tqI46yIV.jpg",
       "releaseInfo": "2017",
@@ -19,27 +19,11 @@
       ]
     },
     {
-      "id": "tt1178508",
-      "type": "series",
-      "name": "Futbol uliczny",
-      "posterShape": "poster",
-      "description": "✨ AI Pick: Dynamiczny i wciągający serial animowany o pasji do futbolu ulicznego.\n\n[W trakcie · 5 sez.] · 🔊 PL dubbing lub lektor\n\nTag and his friends live for one thing: Street Football! They meet every day to play in the street. Thanks to this passion that goes beyond the sports fields, they find the strength to face their everyday problems.",
-      "poster": "https://image.tmdb.org/t/p/w500/mQMulfPHPpi7GCvw0z8Q1tAGWyP.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/mWXv9NIH7PTIflKpqCciT89frkQ.jpg",
-      "releaseInfo": "2005",
-      "imdbRating": "7.2",
-      "genres": [
-        "Animacja",
-        "Kids",
-        "Komedia"
-      ]
-    },
-    {
       "id": "tt0112123",
       "type": "series",
       "name": "Pinky i Mózg",
       "posterShape": "poster",
-      "description": "[Zakończony · 4 sez.] · 🔊 PL dubbing lub lektor\n\nGłówni bohaterowie to dwie laboratoryjne białe myszki, które każdego wieczoru próbują opanować świat. Mózg – jego marzeniem jest zawładnąć światem, więc ciągle wymyśla nowe plany. Pinky – jest całkiem inny niż Mózg. Lubi się bawić. Jest wys",
+      "description": "✨ AI Pick: Dwie laboratoryjne myszy i ich przezabawne, pseudonaukowe plany podboju świata.\n\n[Zakończony · 4 sez.] · 🔊 PL dubbing lub lektor\n\nGłówni bohaterowie to dwie laboratoryjne białe myszki, które każdego wieczoru próbują opanować świat. Mózg – jego marzeniem jest zawładnąć światem, więc ciągle wymyśla nowe plany. Pinky – jest całkiem inny niż Mózg. Lubi się bawić. Jest wys",
       "poster": "https://image.tmdb.org/t/p/w500/69Hrbgi2qcy8xjcwad94VNHpXLI.jpg",
       "background": "https://image.tmdb.org/t/p/w1280/ifwnVxLzrvMSuTKUxvinpjDNov1.jpg",
       "releaseInfo": "1995",
@@ -48,6 +32,38 @@
         "Animacja",
         "Komedia",
         "Familijny",
+        "Sci-Fi & Fantasy",
+        "Kids"
+      ]
+    },
+    {
+      "id": "tt7939768",
+      "type": "series",
+      "name": "Potężne Kaczory: Sezon na zmiany",
+      "posterShape": "poster",
+      "description": "[Anulowany · 2 sez.] · 📝 PL lektor lub napisy\n\n13-letni Evan zostaje wyrzucony z drużyny hokejowej Potężnych Kaczorów. Po tym wydarzeniu jego mama postanawia założyć własny zespół.",
+      "poster": "https://image.tmdb.org/t/p/w500/jYg9tWkL8hB9fg5GURDHt8SYmhr.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/69I9hAcwE8KZPZxtbOB7zZ6Z9BY.jpg",
+      "releaseInfo": "2021",
+      "imdbRating": "7.2",
+      "genres": [
+        "Familijny",
+        "Komedia"
+      ]
+    },
+    {
+      "id": "tt0376390",
+      "type": "series",
+      "name": "Kaczor Dodgers",
+      "posterShape": "poster",
+      "description": "[Zakończony · 3 sez.] · 🔊 PL dubbing lub lektor\n\nSerial jest swoistą parodią filmów science fiction. Opowiada o dzielnym Kaczorze Dodgersie, który walczy w przestworzach kosmicznych w obronie Ziemi przeciwko Marsjanom i innym zagrożeniom z kosmosu jako kapitan gwiezdnego statku Ziemskiego",
+      "poster": "https://image.tmdb.org/t/p/w500/d2PpdUKSTHSLsnlkScMyHkAxC2i.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/q8Eiw6XBQ9urbaKmP9ChxkjOZmw.jpg",
+      "releaseInfo": "2003",
+      "imdbRating": "7.7",
+      "genres": [
+        "Animacja",
+        "Komedia",
         "Sci-Fi & Fantasy",
         "Kids"
       ]
@@ -70,23 +86,6 @@
       ]
     },
     {
-      "id": "tt0376390",
-      "type": "series",
-      "name": "Kaczor Dodgers",
-      "posterShape": "poster",
-      "description": "[Zakończony · 3 sez.] · 🔊 PL dubbing lub lektor\n\nSerial jest swoistą parodią filmów science fiction. Opowiada o dzielnym Kaczorze Dodgersie, który walczy w przestworzach kosmicznych w obronie Ziemi przeciwko Marsjanom i innym zagrożeniom z kosmosu jako kapitan gwiezdnego statku Ziemskiego",
-      "poster": "https://image.tmdb.org/t/p/w500/d2PpdUKSTHSLsnlkScMyHkAxC2i.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/q8Eiw6XBQ9urbaKmP9ChxkjOZmw.jpg",
-      "releaseInfo": "2003",
-      "imdbRating": "7.7",
-      "genres": [
-        "Animacja",
-        "Komedia",
-        "Sci-Fi & Fantasy",
-        "Kids"
-      ]
-    },
-    {
       "id": "tt0318233",
       "type": "series",
       "name": "Z życia nastoletniego robota",
@@ -105,72 +104,6 @@
       ]
     },
     {
-      "id": "tt3040130",
-      "type": "series",
-      "name": "Desafío Champions Sendokai",
-      "posterShape": "poster",
-      "description": "[Miniserial · 55 odc.]",
-      "poster": "https://image.tmdb.org/t/p/w500/4llYBYXMccsZLoCSWm3sIheQe39.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/uv5U2deliF1kYtbNT5glLFv4Uxb.jpg",
-      "releaseInfo": "2013",
-      "imdbRating": "8.3",
-      "genres": [
-        "Animacja",
-        "Komedia",
-        "Akcja i Przygoda",
-        "Familijny"
-      ]
-    },
-    {
-      "id": "tt0278857",
-      "type": "series",
-      "name": "Dans une galaxie près de chez vous",
-      "posterShape": "poster",
-      "description": "[Zakończony · 4 sez.]\n\nCaptain Charles Patenaude and his crew leave Earth aboard the Romano Fafard in search of a planet that can accommodate the entire population of Earthlings.",
-      "poster": "https://image.tmdb.org/t/p/w500/eCan91bSlSMmRmhXFcfK4AZIZDj.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/lL3Fet9tzP9y216Y7YhWtR8pzqf.jpg",
-      "releaseInfo": "1999",
-      "imdbRating": "8.3",
-      "genres": [
-        "Komedia",
-        "Familijny",
-        "Sci-Fi & Fantasy"
-      ]
-    },
-    {
-      "id": "tt2474952",
-      "type": "series",
-      "name": "Bravest Warriors",
-      "posterShape": "poster",
-      "description": "[Anulowany · 4 sez.]\n\nIn the year 3085, Chris, Beth, Wallow and Danny,  four teenage heroes-for-hire, warp through the universe to save adorable aliens and their worlds using the power of their emotions.",
-      "poster": "https://image.tmdb.org/t/p/w500/2Fjkjr3m6cLB8PKtZOooE3D9Dg8.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/LJ8Hi0ZIZz9EcguKoULFkDcIw7.jpg",
-      "releaseInfo": "2012",
-      "imdbRating": "8.0",
-      "genres": [
-        "Akcja i Przygoda",
-        "Animacja",
-        "Komedia",
-        "Sci-Fi & Fantasy",
-        "Familijny"
-      ]
-    },
-    {
-      "id": "tt7939768",
-      "type": "series",
-      "name": "Potężne Kaczory: Sezon na zmiany",
-      "posterShape": "poster",
-      "description": "[Anulowany · 2 sez.] · 📝 PL lektor lub napisy\n\n13-letni Evan zostaje wyrzucony z drużyny hokejowej Potężnych Kaczorów. Po tym wydarzeniu jego mama postanawia założyć własny zespół.",
-      "poster": "https://image.tmdb.org/t/p/w500/jYg9tWkL8hB9fg5GURDHt8SYmhr.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/69I9hAcwE8KZPZxtbOB7zZ6Z9BY.jpg",
-      "releaseInfo": "2021",
-      "imdbRating": "7.2",
-      "genres": [
-        "Familijny",
-        "Komedia"
-      ]
-    },
-    {
       "id": "tt0244926",
       "type": "series",
       "name": "Rocket Power",
@@ -185,6 +118,22 @@
         "Komedia",
         "Familijny",
         "Kids"
+      ]
+    },
+    {
+      "id": "tt1178508",
+      "type": "series",
+      "name": "Futbol uliczny",
+      "posterShape": "poster",
+      "description": "[W trakcie · 5 sez.] · 🔊 PL dubbing lub lektor\n\nTag and his friends live for one thing: Street Football! They meet every day to play in the street. Thanks to this passion that goes beyond the sports fields, they find the strength to face their everyday problems.",
+      "poster": "https://image.tmdb.org/t/p/w500/mQMulfPHPpi7GCvw0z8Q1tAGWyP.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/mWXv9NIH7PTIflKpqCciT89frkQ.jpg",
+      "releaseInfo": "2005",
+      "imdbRating": "7.2",
+      "genres": [
+        "Animacja",
+        "Kids",
+        "Komedia"
       ]
     },
     {

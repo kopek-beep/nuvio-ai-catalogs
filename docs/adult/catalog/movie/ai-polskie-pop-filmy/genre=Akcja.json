@@ -16,22 +16,6 @@
       ]
     },
     {
-      "id": "tt0097253",
-      "type": "movie",
-      "name": "Deja vu",
-      "posterShape": "poster",
-      "description": "Odessa. Rok 1925. Do portu wpływa statek z Ameryki. Na pokładzie jest wynajęty przez chicagowską mafię Johnny Pollack. Ma zabić Micka Nitscha, gangstera-zdrajcę, który uciekł do ZSRR.",
-      "poster": "https://image.tmdb.org/t/p/w500/wZ8UYRvIeVjC9GjxBMERWvzpt4a.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/rSK9U2acisLsqMpiabzZspcH93D.jpg",
-      "releaseInfo": "1990",
-      "imdbRating": "7.5",
-      "genres": [
-        "Komedia",
-        "Kryminał",
-        "Akcja"
-      ]
-    },
-    {
       "id": "tt8706988",
       "type": "movie",
       "name": "Kurier",
@@ -48,17 +32,18 @@
       ]
     },
     {
-      "id": "tt19724192",
+      "id": "tt0097253",
       "type": "movie",
-      "name": "Dzień Matki",
+      "name": "Deja vu",
       "posterShape": "poster",
-      "description": "Nina, żyjąca w ukryciu była agentka NATO do zadań specjalnych, musi wykorzystać wszystkie swoje śmiercionośne umiejętności, aby uratować syna porwanego przez bezwzględnych gangsterów. Odnalezienie Maksa to dla niej podwójna szansa. Szansa n",
-      "poster": "https://image.tmdb.org/t/p/w500/mYhMXF9XnXSZdKAPEbucjtsnI9C.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/AfiFDBdgRVqmoc0XK2FqeI3WpLL.jpg",
-      "releaseInfo": "2023",
-      "imdbRating": "5.3",
+      "description": "Odessa. Rok 1925. Do portu wpływa statek z Ameryki. Na pokładzie jest wynajęty przez chicagowską mafię Johnny Pollack. Ma zabić Micka Nitscha, gangstera-zdrajcę, który uciekł do ZSRR.",
+      "poster": "https://image.tmdb.org/t/p/w500/wZ8UYRvIeVjC9GjxBMERWvzpt4a.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/rSK9U2acisLsqMpiabzZspcH93D.jpg",
+      "releaseInfo": "1990",
+      "imdbRating": "7.5",
       "genres": [
-        "Thriller",
+        "Komedia",
+        "Kryminał",
         "Akcja"
       ]
     },
@@ -109,6 +94,21 @@
       "genres": [
         "Akcja",
         "Kryminał"
+      ]
+    },
+    {
+      "id": "tt28290233",
+      "type": "movie",
+      "name": "Operacja: Soulcatcher",
+      "posterShape": "poster",
+      "description": "Najemnik zatrudniony, żeby przechwycić broń zmieniającą ludzi w brutalnych morderców, zaczyna się mścić, gdy ofiarą urządzenia pada jego brat.",
+      "poster": "https://image.tmdb.org/t/p/w500/bwhw9CYte83GwA9sYOvcYs7oDXr.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/oPYJ1artbj7x8zgpJJkQMp0mNTW.jpg",
+      "releaseInfo": "2023",
+      "imdbRating": "3.7",
+      "genres": [
+        "Akcja",
+        "Thriller"
       ]
     },
     {
