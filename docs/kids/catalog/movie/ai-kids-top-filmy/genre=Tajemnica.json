@@ -5,7 +5,7 @@
       "type": "movie",
       "name": "Scooby-Doo! Wakacje z duchami",
       "posterShape": "poster",
-      "description": "✨ AI Pick: Wakacje pełne zagadek, śmiechu i tajemniczych potworów.\n\n🎙️ PL dubbing prawdopodobny · 📺 Apple TV Store, YouTube, Amazon Video\n\nWitamy na obozie Mały Łoś - gdzie opiekunowie są przyjaźni, zabawy nigdy się nie kończą, a legend i opowieści jest co nie miara. Co więcej, za każdym razem, gdy ktoś opowiada historię o duchach, potworne stwory naprawdę ożywają! Brygadę Det",
+      "description": "✨ AI Pick: Kultowy pies detektyw i jego paczka rozwiązują biwakową zagadkę potwora z jeziora.\n\n🎙️ PL dubbing prawdopodobny · 📺 Apple TV Store, YouTube, Amazon Video\n\nWitamy na obozie Mały Łoś - gdzie opiekunowie są przyjaźni, zabawy nigdy się nie kończą, a legend i opowieści jest co nie miara. Co więcej, za każdym razem, gdy ktoś opowiada historię o duchach, potworne stwory naprawdę ożywają! Brygadę Det",
       "poster": "https://image.tmdb.org/t/p/w500/eElppb1ZFqcY4F5Sp0b22ugGDC2.jpg",
       "background": "https://image.tmdb.org/t/p/w1280/oVROUaJkzEBAlNbUKnXQiiKbJRf.jpg",
       "releaseInfo": "2010",
@@ -36,25 +36,6 @@
       ]
     },
     {
-      "id": "tt2162709",
-      "type": "movie",
-      "name": "Scooby-Doo! Pogromcy Wampirów",
-      "posterShape": "poster",
-      "description": "🎙️ PL dubbing prawdopodobny · 📺 Apple TV Store, YouTube, CHILI\n\nZupełnie nowy, pełnometrażowy film serii Scooby-Doo! W roli głównej: Wampiry, strachy i… śpiewający Scooby! Kiedy Daphne ma być gwiazdą filmu o wampirach okazuje się, że nie są one tylko fantazją! Czy dzielni pogromcy zagadek dadzą radę wam",
-      "poster": "https://image.tmdb.org/t/p/w500/rgbshmGOSWmMx8G9H0OD2q1Z7Mr.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/d5RN3KFPnMLGtIIHoGpNHUMtbsL.jpg",
-      "releaseInfo": "2012",
-      "imdbRating": "6.3",
-      "genres": [
-        "Familijny",
-        "Animacja",
-        "Tajemnica",
-        "Przygodowy",
-        "Komedia",
-        "Fantasy"
-      ]
-    },
-    {
       "id": "tt13676256",
       "type": "movie",
       "name": "Scooby Doo! i legenda miecza",
@@ -70,6 +51,25 @@
         "Familijny",
         "Tajemnica",
         "Przygodowy",
+        "Fantasy"
+      ]
+    },
+    {
+      "id": "tt2162709",
+      "type": "movie",
+      "name": "Scooby-Doo! Pogromcy Wampirów",
+      "posterShape": "poster",
+      "description": "🎙️ PL dubbing prawdopodobny · 📺 Apple TV Store, YouTube, CHILI\n\nZupełnie nowy, pełnometrażowy film serii Scooby-Doo! W roli głównej: Wampiry, strachy i… śpiewający Scooby! Kiedy Daphne ma być gwiazdą filmu o wampirach okazuje się, że nie są one tylko fantazją! Czy dzielni pogromcy zagadek dadzą radę wam",
+      "poster": "https://image.tmdb.org/t/p/w500/rgbshmGOSWmMx8G9H0OD2q1Z7Mr.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/d5RN3KFPnMLGtIIHoGpNHUMtbsL.jpg",
+      "releaseInfo": "2012",
+      "imdbRating": "6.3",
+      "genres": [
+        "Familijny",
+        "Animacja",
+        "Tajemnica",
+        "Przygodowy",
+        "Komedia",
         "Fantasy"
       ]
     },

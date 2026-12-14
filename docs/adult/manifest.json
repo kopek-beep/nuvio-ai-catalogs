@@ -37,8 +37,8 @@
             "Komedia",
             "Romans",
             "Kryminał",
-            "Akcja",
             "Horror",
+            "Akcja",
             "Historyczny"
           ],
           "isRequired": false
@@ -59,7 +59,6 @@
             "Komedia",
             "Dokumentalny",
             "Sci-Fi & Fantasy",
-            "Animacja",
             "Familijny"
           ],
           "isRequired": false
@@ -79,9 +78,9 @@
             "Komedia",
             "Thriller",
             "Akcja",
-            "Dokumentalny",
             "Romans",
-            "Kryminał"
+            "Horror",
+            "Dokumentalny"
           ],
           "isRequired": false
         }
@@ -96,10 +95,10 @@
           "name": "genre",
           "options": [
             "Dramat",
-            "Komedia",
             "Kryminał",
-            "Sci-Fi & Fantasy",
+            "Komedia",
             "Tajemnica",
+            "Sci-Fi & Fantasy",
             "Akcja i Przygoda",
             "Animacja",
             "Dokumentalny"
@@ -116,12 +115,12 @@
         {
           "name": "genre",
           "options": [
-            "Dramat",
             "Akcja",
+            "Dramat",
             "Przygodowy",
+            "Sci-Fi",
             "Thriller",
             "Komedia",
-            "Sci-Fi",
             "Fantasy",
             "Kryminał"
           ],
@@ -139,8 +138,8 @@
           "options": [
             "Dramat",
             "Kryminał",
-            "Tajemnica",
             "Komedia",
+            "Tajemnica",
             "Sci-Fi & Fantasy",
             "Akcja i Przygoda",
             "Animacja",
@@ -179,7 +178,19 @@
     {
       "type": "movie",
       "id": "ai-pl-top5-filmy",
-      "name": "Polskie Najlepiej Oceniane Filmy (do 5 lat)"
+      "name": "Polskie Najlepiej Oceniane Filmy (do 5 lat)",
+      "extra": [
+        {
+          "name": "genre",
+          "options": [
+            "Dramat",
+            "Historyczny",
+            "Kryminał",
+            "Komedia"
+          ],
+          "isRequired": false
+        }
+      ]
     },
     {
       "type": "series",
@@ -214,7 +225,7 @@
             "Kryminał",
             "Wojenny",
             "Romans",
-            "Akcja"
+            "Tajemnica"
           ],
           "isRequired": false
         }

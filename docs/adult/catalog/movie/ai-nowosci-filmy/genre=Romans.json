@@ -5,7 +5,7 @@
       "type": "movie",
       "name": "Nędznicy",
       "posterShape": "poster",
-      "description": "✨ AI Pick: Klasyczna opowiesc o odkupieniu i spolecznej niesprawiedliwosci u progu rewolucji.\n\nFrancja u progu rewolucji. Jeana Valjeana, dawniej skazaniec, dziś szanowany członek społeczności nie może uciec przed swoją przeszłością. Złowrogi oficer policji i były strażnik więzienny Javert jest zdeterminowany by doprowadzić Valjeana",
+      "description": "✨ AI Pick: Głęboki dramat historyczny o walce z niesprawiedliwością społeczną i moralnych wyborach człowieka.\n\nFrancja u progu rewolucji. Jeana Valjeana, dawniej skazaniec, dziś szanowany członek społeczności nie może uciec przed swoją przeszłością. Złowrogi oficer policji i były strażnik więzienny Javert jest zdeterminowany by doprowadzić Valjeana",
       "poster": "https://image.tmdb.org/t/p/w500/tY3CoBNTCpvJayVRLqIIGDa4Ep8.jpg",
       "background": "https://image.tmdb.org/t/p/w1280/2IAY24dGrbGnafJ3ENXmCDTDvxg.jpg",
       "releaseInfo": "2026",
@@ -33,6 +33,22 @@
       ]
     },
     {
+      "id": "tt10098420",
+      "type": "movie",
+      "name": "Drummer Boy",
+      "posterShape": "poster",
+      "description": "W obliczu amerykańskiej walki o niepodległość młody dobosz, zniewolona kobieta oraz rozdarta wewnętrznymi podziałami rodzina poszukują wolności. Pośród bitew muzyka niesie nadzieję – to głęboko ludzka opowieść o wierze i przebaczeniu.",
+      "poster": "https://image.tmdb.org/t/p/w500/bhjdgMm2fFrysSzVqv5RwRwIbVf.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/5KF459N6jOfRV7kV9XV7ZQdCLKK.jpg",
+      "releaseInfo": "2026",
+      "imdbRating": "7.2",
+      "genres": [
+        "Wojenny",
+        "Romans",
+        "Muzyczny"
+      ]
+    },
+    {
       "id": "tt27672817",
       "type": "movie",
       "name": "Fale",
@@ -41,7 +57,7 @@
       "poster": "https://image.tmdb.org/t/p/w500/3Tv7InnAULXTS76B7apoZ5oYJXD.jpg",
       "background": "https://image.tmdb.org/t/p/w1280/w0NT4cX6nwFeOXnfyTO193phWdR.jpg",
       "releaseInfo": "2026",
-      "imdbRating": "7.2",
+      "imdbRating": "7.1",
       "genres": [
         "Animacja",
         "Romans",

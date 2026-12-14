@@ -5,7 +5,7 @@
       "type": "series",
       "name": "Dżentelmeni",
       "posterShape": "poster",
-      "description": "✨ AI Pick: Gangsterska intryga z ciętym, gorzkim humorem i wyrazistymi postaciami.\n\n[W trakcie · 3 sez.]\n\nKiedy arystokrata Eddie dziedziczy rodzinną posiadłość, odkrywa, że jest ona siedzibą narkotykowego imperium, a jego właściciele nigdzie się nie wybierają.",
+      "description": "✨ AI Pick: Brytyjskie gangsterskie kino z wyrazistym humorem i surowym podziemnym półświatkiem.\n\n[W trakcie · 3 sez.]\n\nKiedy arystokrata Eddie dziedziczy rodzinną posiadłość, odkrywa, że jest ona siedzibą narkotykowego imperium, a jego właściciele nigdzie się nie wybierają.",
       "poster": "https://image.tmdb.org/t/p/w500/uNr3wjTfyLBtK8g7IovVk5Lnaz7.jpg",
       "background": "https://image.tmdb.org/t/p/w1280/yG1wltFmkX5c5ocACKfpX0tp3SY.jpg",
       "releaseInfo": "2024",
@@ -21,7 +21,7 @@
       "type": "series",
       "name": "Ludwig",
       "posterShape": "poster",
-      "description": "✨ AI Pick: Klasyczna zagadka detektywistyczna oparta na cierpliwej dedukcji i intelekcie.\n\n[W trakcie · 2 sez.]\n\nJohn Taylor żyje w cichej samotności, projektując łamigłówki pod pseudonimem \"Ludwig\". Kiedy jego identyczny bliźniak, James, znika z powierzchni ziemi, John przejmuje tożsamość brata, aby odkryć jego miejsce pobytu.",
+      "description": "✨ AI Pick: Zrównoważony brytyjski dramat detektywistyczny z dyskretnym humorem i ciekawą łamigłówką.\n\n[W trakcie · 2 sez.]\n\nJohn Taylor żyje w cichej samotności, projektując łamigłówki pod pseudonimem \"Ludwig\". Kiedy jego identyczny bliźniak, James, znika z powierzchni ziemi, John przejmuje tożsamość brata, aby odkryć jego miejsce pobytu.",
       "poster": "https://image.tmdb.org/t/p/w500/6xpAG4tJKhRT6y2Uxw2nAJareoQ.jpg",
       "background": "https://image.tmdb.org/t/p/w1280/9HQnJdzu92M81huqyT9jQQyaU6P.jpg",
       "releaseInfo": "2024",
@@ -31,37 +31,6 @@
         "Kryminał",
         "Dramat",
         "Komedia"
-      ]
-    },
-    {
-      "id": "tt14452776",
-      "type": "series",
-      "name": "The Bear",
-      "posterShape": "poster",
-      "description": "✨ AI Pick: Surowy, naturalistyczny i psychologicznie intensywny portret walki z chaosem.\n\n[Zakończony · 5 sez.]\n\nCarmy, młody szef kuchni, powraca do Chicago, aby poprowadzić rodzinny biznes – bar z kanapkami. Próbując odmienić losy baru i siebie samego, pracuje z nieokrzesaną ekipą, która w końcu okazuje się być jego rodziną z wyboru.",
-      "poster": "https://image.tmdb.org/t/p/w500/eKfVzzEazSIjJMrw9ADa2x8ksLz.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/aJtG4txtmiRHwAAqENQHZvBs6kY.jpg",
-      "releaseInfo": "2022",
-      "imdbRating": "8.5",
-      "genres": [
-        "Dramat",
-        "Komedia"
-      ]
-    },
-    {
-      "id": "tt33332385",
-      "type": "series",
-      "name": "Wdowia Zatoka",
-      "posterShape": "poster",
-      "description": "[W trakcie · 2 sez.]\n\nBurmistrz z Nowej Anglii postanawia przekształcić swoje miasteczko w atrakcję turystyczną – choć miejscowi ostrzegają go, że jest przeklęte.",
-      "poster": "https://image.tmdb.org/t/p/w500/2ar5GY4bzIAjmqGcpX9D74H1fSv.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/yx0sfeYOoXol2fjT22SXo9YyviI.jpg",
-      "releaseInfo": "2026",
-      "imdbRating": "8.1",
-      "genres": [
-        "Dramat",
-        "Komedia",
-        "Tajemnica"
       ]
     },
     {
@@ -81,20 +50,19 @@
       ]
     },
     {
-      "id": "tt15248880",
+      "id": "tt33332385",
       "type": "series",
-      "name": "Pora na przygodę: Fionna i Cake",
+      "name": "Wdowia Zatoka",
       "posterShape": "poster",
-      "description": "[W trakcie · 2 sez.]\n\nFionna i Cake - z pomocą byłego Króla Lodu, Simona Petrikova - wyruszają w pełną przygód podróż do multiwersum.",
-      "poster": "https://image.tmdb.org/t/p/w500/k9HyoS3cVO03rG0RJTLneYhDdwv.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/vRAM2el4bAygzUWfwXdt34E71Ee.jpg",
-      "releaseInfo": "2023",
-      "imdbRating": "8.6",
+      "description": "[W trakcie · 2 sez.]\n\nBurmistrz z Nowej Anglii postanawia przekształcić swoje miasteczko w atrakcję turystyczną – choć miejscowi ostrzegają go, że jest przeklęte.",
+      "poster": "https://image.tmdb.org/t/p/w500/2ar5GY4bzIAjmqGcpX9D74H1fSv.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/yx0sfeYOoXol2fjT22SXo9YyviI.jpg",
+      "releaseInfo": "2026",
+      "imdbRating": "8.1",
       "genres": [
-        "Animacja",
-        "Akcja i Przygoda",
+        "Dramat",
         "Komedia",
-        "Sci-Fi & Fantasy"
+        "Tajemnica"
       ]
     },
     {
@@ -141,19 +109,19 @@
       ]
     },
     {
-      "id": "tt13146488",
+      "id": "tt30217222",
       "type": "series",
-      "name": "Peacemaker",
+      "name": "Zabijaj uważnie",
       "posterShape": "poster",
-      "description": "[Zakończony · 2 sez.]\n\nHistoria superbohatera, który oddany jest idei niesienia pokoju na świecie do tego stopnia, że gotów jest w tym celu zabić każdego.",
-      "poster": "https://image.tmdb.org/t/p/w500/gQOmcGn8iVzZokm8syauK8NBISd.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/aJcUU3LMlqMKBi8L3eaxGfAbd4G.jpg",
-      "releaseInfo": "2022",
-      "imdbRating": "8.2",
+      "description": "[W trakcie · 2 sez.]\n\nSzukając równowagi między pracą i życiem osobistym, prawnik mafii Björn bierze udział w treningu uważności. Jedną ze strategii, które odkrywa, jest… morderstwo.",
+      "poster": "https://image.tmdb.org/t/p/w500/a9zKbVFZK9qtfngTTxCcQyvVvcc.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/rsLZK4xAw1Oun0T5UWfG213qalP.jpg",
+      "releaseInfo": "2024",
+      "imdbRating": "7.4",
       "genres": [
-        "Akcja i Przygoda",
-        "Sci-Fi & Fantasy",
-        "Komedia"
+        "Dramat",
+        "Komedia",
+        "Kryminał"
       ]
     },
     {
@@ -169,22 +137,6 @@
       "genres": [
         "Komedia",
         "Dramat"
-      ]
-    },
-    {
-      "id": "tt30217222",
-      "type": "series",
-      "name": "Zabijaj uważnie",
-      "posterShape": "poster",
-      "description": "[W trakcie · 2 sez.]\n\nSzukając równowagi między pracą i życiem osobistym, prawnik mafii Björn bierze udział w treningu uważności. Jedną ze strategii, które odkrywa, jest… morderstwo.",
-      "poster": "https://image.tmdb.org/t/p/w500/a9zKbVFZK9qtfngTTxCcQyvVvcc.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/rsLZK4xAw1Oun0T5UWfG213qalP.jpg",
-      "releaseInfo": "2024",
-      "imdbRating": "7.4",
-      "genres": [
-        "Dramat",
-        "Komedia",
-        "Kryminał"
       ]
     },
     {
@@ -205,23 +157,6 @@
       ]
     },
     {
-      "id": "tt32604054",
-      "type": "series",
-      "name": "Zwyczajny Serial: Zaginione Taśmy",
-      "posterShape": "poster",
-      "description": "[W trakcie · 1 sez.]\n\n\"Zaginione taśmy\" odsłaniają niepublikowane, pełne chaosu i humoru przygody Mordechaja, Rigby'ego, Atlety, Papcia i reszty ekipy, pokazując ich najbardziej szalone i tajemnicze historie.",
-      "poster": "https://image.tmdb.org/t/p/w500/ceKQFwc2E63FsfboSPKPGGeV9vo.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/43Tu4TnFO57R6eK6XUBFGJrazrZ.jpg",
-      "releaseInfo": "2026",
-      "imdbRating": "8.7",
-      "genres": [
-        "Animacja",
-        "Komedia",
-        "Akcja i Przygoda",
-        "Sci-Fi & Fantasy"
-      ]
-    },
-    {
       "id": "tt32499579",
       "type": "series",
       "name": "Nawiedzony biznes",
@@ -236,6 +171,20 @@
         "Komedia",
         "Sci-Fi & Fantasy",
         "Akcja i Przygoda"
+      ]
+    },
+    {
+      "id": "tt14824792",
+      "type": "series",
+      "name": "ted",
+      "posterShape": "poster",
+      "description": "[Zakończony · 2 sez.]\n\nGdy chwila sławy mija, Ted, wulgarny miś pluszowy, wprowadza się z powrotem do najlepszego przyjaciela Johna, który mieszka w skromnym mieszkaniu w Bostonie.",
+      "poster": "https://image.tmdb.org/t/p/w500/cPn71YFDENH0JkWUezlsLyWmLfN.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/6yG7sdAnOC9yAljcUPaw2Ixp6wf.jpg",
+      "releaseInfo": "2024",
+      "imdbRating": "7.9",
+      "genres": [
+        "Komedia"
       ]
     },
     {
@@ -254,15 +203,15 @@
       ]
     },
     {
-      "id": "tt14824792",
+      "id": "tt31712841",
       "type": "series",
-      "name": "ted",
+      "name": "¿A qué estás esperando?",
       "posterShape": "poster",
-      "description": "[Zakończony · 2 sez.]\n\nGdy chwila sławy mija, Ted, wulgarny miś pluszowy, wprowadza się z powrotem do najlepszego przyjaciela Johna, który mieszka w skromnym mieszkaniu w Bostonie.",
-      "poster": "https://image.tmdb.org/t/p/w500/cPn71YFDENH0JkWUezlsLyWmLfN.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/6yG7sdAnOC9yAljcUPaw2Ixp6wf.jpg",
+      "description": "[W trakcie · 2 sez.]",
+      "poster": "https://image.tmdb.org/t/p/w500/57492VZEw95jseXa6NKV7Scnvin.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/2wFphmIjWtiah8JVvmdm4DEV8k.jpg",
       "releaseInfo": "2024",
-      "imdbRating": "7.9",
+      "imdbRating": "6.1",
       "genres": [
         "Komedia"
       ]
@@ -285,33 +234,20 @@
       ]
     },
     {
-      "id": "tt31712841",
+      "id": "tt32604054",
       "type": "series",
-      "name": "¿A qué estás esperando?",
+      "name": "Zwyczajny Serial: Zaginione Taśmy",
       "posterShape": "poster",
-      "description": "[W trakcie · 2 sez.]",
-      "poster": "https://image.tmdb.org/t/p/w500/57492VZEw95jseXa6NKV7Scnvin.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/2wFphmIjWtiah8JVvmdm4DEV8k.jpg",
-      "releaseInfo": "2024",
-      "imdbRating": "6.1",
+      "description": "[W trakcie · 1 sez.]\n\n\"Zaginione taśmy\" odsłaniają niepublikowane, pełne chaosu i humoru przygody Mordechaja, Rigby'ego, Atlety, Papcia i reszty ekipy, pokazując ich najbardziej szalone i tajemnicze historie.",
+      "poster": "https://image.tmdb.org/t/p/w500/ceKQFwc2E63FsfboSPKPGGeV9vo.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/43Tu4TnFO57R6eK6XUBFGJrazrZ.jpg",
+      "releaseInfo": "2026",
+      "imdbRating": "8.7",
       "genres": [
-        "Komedia"
-      ]
-    },
-    {
-      "id": "tt12628850",
-      "type": "series",
-      "name": "Harina",
-      "posterShape": "poster",
-      "description": "[W trakcie · 2 sez.]\n\nThe misadventures of Lieutenant Harina and his partner, Officer Ramírez, a very special police couple, who find themselves with the opportunity of a lifetime",
-      "poster": "https://image.tmdb.org/t/p/w500/aqW5UWQ2M13lQWVrGNrUzs3hn2x.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/zCmzFn7T2IWfs7Gb80YYYJSxsyD.jpg",
-      "releaseInfo": "2022",
-      "imdbRating": "7.6",
-      "genres": [
+        "Animacja",
         "Komedia",
         "Akcja i Przygoda",
-        "Kryminał"
+        "Sci-Fi & Fantasy"
       ]
     },
     {
@@ -327,21 +263,6 @@
       "genres": [
         "Dramat",
         "Komedia"
-      ]
-    },
-    {
-      "id": "tt19500224",
-      "type": "series",
-      "name": "Based on a True Story",
-      "posterShape": "poster",
-      "description": "[Anulowany · 2 sez.]\n\nAgentka nieruchomości, były gwiazdor tenisa oraz zwykły hydraulik próbują zarobić na podcaście true crime.",
-      "poster": "https://image.tmdb.org/t/p/w500/5xPLk78TFStBi1dQAlG2mnoSK60.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/yVWlvUHX02ARZte4aBep6GPkkck.jpg",
-      "releaseInfo": "2023",
-      "imdbRating": "7.1",
-      "genres": [
-        "Komedia",
-        "Dramat"
       ]
     },
     {
@@ -361,15 +282,15 @@
       ]
     },
     {
-      "id": "tt23649128",
+      "id": "tt19500224",
       "type": "series",
-      "name": "Studio",
+      "name": "Based on a True Story",
       "posterShape": "poster",
-      "description": "[W trakcie · 2 sez.]\n\nSeth Rogen wciela się w rolę nowo mianowanego szefa studia filmowego. Rozpaczliwie pragnąc akceptacji gwiazd, wraz ze swoim zespołem wykonawczym w Continental Studios musi pogodzić wymagania korporacyjne z twórczymi ambicjami, aby ocalić zn",
-      "poster": "https://image.tmdb.org/t/p/w500/4zPB5pRYR3Y5DJMap1Mo1wISHWZ.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/qqqo3P0txcP5ES3ZQ7YR4SmUwam.jpg",
-      "releaseInfo": "2025",
-      "imdbRating": "8.0",
+      "description": "[Anulowany · 2 sez.]\n\nAgentka nieruchomości, były gwiazdor tenisa oraz zwykły hydraulik próbują zarobić na podcaście true crime.",
+      "poster": "https://image.tmdb.org/t/p/w500/5xPLk78TFStBi1dQAlG2mnoSK60.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/yVWlvUHX02ARZte4aBep6GPkkck.jpg",
+      "releaseInfo": "2023",
+      "imdbRating": "7.1",
       "genres": [
         "Komedia",
         "Dramat"
@@ -406,20 +327,18 @@
       ]
     },
     {
-      "id": "tt29780951",
+      "id": "tt23649128",
       "type": "series",
-      "name": "Wild Cards",
+      "name": "Studio",
       "posterShape": "poster",
-      "description": "[W trakcie · 4 sez.]\n\nZuchwała oszustka i zdegradowany detektyw dostają szansę na odkupienie swoich win. Haczyk? Muszą znaleźć sposób na współpracę, wykorzystując swoje unikalne umiejętności do rozwiązywania przestępstw.",
-      "poster": "https://image.tmdb.org/t/p/w500/lIhkV9LNwViVD2bylPTFQvDD21e.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/iKQm68NeKhrQMV7sbP2Ivmtm1Uk.jpg",
-      "releaseInfo": "2024",
-      "imdbRating": "7.2",
+      "description": "[W trakcie · 2 sez.]\n\nSeth Rogen wciela się w rolę nowo mianowanego szefa studia filmowego. Rozpaczliwie pragnąc akceptacji gwiazd, wraz ze swoim zespołem wykonawczym w Continental Studios musi pogodzić wymagania korporacyjne z twórczymi ambicjami, aby ocalić zn",
+      "poster": "https://image.tmdb.org/t/p/w500/4zPB5pRYR3Y5DJMap1Mo1wISHWZ.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/qqqo3P0txcP5ES3ZQ7YR4SmUwam.jpg",
+      "releaseInfo": "2025",
+      "imdbRating": "8.0",
       "genres": [
-        "Dramat",
         "Komedia",
-        "Tajemnica",
-        "Kryminał"
+        "Dramat"
       ]
     },
     {
@@ -439,6 +358,23 @@
       ]
     },
     {
+      "id": "tt29780951",
+      "type": "series",
+      "name": "Wild Cards",
+      "posterShape": "poster",
+      "description": "[W trakcie · 4 sez.]\n\nZuchwała oszustka i zdegradowany detektyw dostają szansę na odkupienie swoich win. Haczyk? Muszą znaleźć sposób na współpracę, wykorzystując swoje unikalne umiejętności do rozwiązywania przestępstw.",
+      "poster": "https://image.tmdb.org/t/p/w500/lIhkV9LNwViVD2bylPTFQvDD21e.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/iKQm68NeKhrQMV7sbP2Ivmtm1Uk.jpg",
+      "releaseInfo": "2024",
+      "imdbRating": "7.2",
+      "genres": [
+        "Dramat",
+        "Komedia",
+        "Tajemnica",
+        "Kryminał"
+      ]
+    },
+    {
       "id": "tt14362262",
       "type": "series",
       "name": "Szara eminencja",
@@ -451,21 +387,6 @@
       "genres": [
         "Komedia",
         "Dramat"
-      ]
-    },
-    {
-      "id": "tt26670955",
-      "type": "series",
-      "name": "Tajny informator",
-      "posterShape": "poster",
-      "description": "[W trakcie · 2 sez.]\n\nEmerytowany profesor ze smykałką do szpiegowania dostaje nową szansę na ciekawe życie, gdy prywatna detektyw zleca mu pracę pod przykrywką.",
-      "poster": "https://image.tmdb.org/t/p/w500/c09XdTLpLku2tqHt158NZBgC4hi.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/6EObfIe4akZGvCLXwXLJw3kPitQ.jpg",
-      "releaseInfo": "2024",
-      "imdbRating": "7.6",
-      "genres": [
-        "Komedia",
-        "Kryminał"
       ]
     },
     {

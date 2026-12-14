@@ -1,21 +1,6 @@
 {
   "metas": [
     {
-      "id": "tt0397306",
-      "type": "series",
-      "name": "Amerykański tata",
-      "posterShape": "poster",
-      "description": "[W trakcie · 22 sez.]\n\nPrzygody Stana Smitha, niezwykle konserwatywnego agenta CIA i jego rodziny - żona z miłości do Stana ukrywa swoją skłonność do imprezowania. Córka ma wybitnie liberalne poglądy.",
-      "poster": "https://image.tmdb.org/t/p/w500/aRLscf4E9LH6qQwrr9C6c7PGzxU.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/iLhBqngZEjmIqVpnAFCsNtfEf3Z.jpg",
-      "releaseInfo": "2005",
-      "imdbRating": "7.4",
-      "genres": [
-        "Animacja",
-        "Komedia"
-      ]
-    },
-    {
       "id": "tt0852863",
       "type": "series",
       "name": "Fineasz i Ferb",
@@ -33,19 +18,18 @@
       ]
     },
     {
-      "id": "tt0149460",
+      "id": "tt0397306",
       "type": "series",
-      "name": "Futurama",
+      "name": "Amerykański tata",
       "posterShape": "poster",
-      "description": "[Zakończony · 11 sez.]\n\nPhilip J. Fry przez przypadek hibernuje się i budzi w odległej przyszłości, gdzie poznaje krewnego, profesora Hubert J. Farnswortha, który postanawia zatrudnić chłopaka jako kuriera.",
-      "poster": "https://image.tmdb.org/t/p/w500/eM8bbTn8C8vUwwS6upzzm7gX31u.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/4xKG4S1IyLIglHbCYGJDsptgQNh.jpg",
-      "releaseInfo": "1999",
-      "imdbRating": "8.5",
+      "description": "[W trakcie · 22 sez.]\n\nPrzygody Stana Smitha, niezwykle konserwatywnego agenta CIA i jego rodziny - żona z miłości do Stana ukrywa swoją skłonność do imprezowania. Córka ma wybitnie liberalne poglądy.",
+      "poster": "https://image.tmdb.org/t/p/w500/aRLscf4E9LH6qQwrr9C6c7PGzxU.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/iLhBqngZEjmIqVpnAFCsNtfEf3Z.jpg",
+      "releaseInfo": "2005",
+      "imdbRating": "7.4",
       "genres": [
         "Animacja",
-        "Komedia",
-        "Sci-Fi & Fantasy"
+        "Komedia"
       ]
     },
     {
@@ -112,6 +96,22 @@
       ]
     },
     {
+      "id": "tt0149460",
+      "type": "series",
+      "name": "Futurama",
+      "posterShape": "poster",
+      "description": "[Zakończony · 11 sez.]\n\nPhilip J. Fry przez przypadek hibernuje się i budzi w odległej przyszłości, gdzie poznaje krewnego, profesora Hubert J. Farnswortha, który postanawia zatrudnić chłopaka jako kuriera.",
+      "poster": "https://image.tmdb.org/t/p/w500/eM8bbTn8C8vUwwS6upzzm7gX31u.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/4xKG4S1IyLIglHbCYGJDsptgQNh.jpg",
+      "releaseInfo": "1999",
+      "imdbRating": "8.5",
+      "genres": [
+        "Animacja",
+        "Komedia",
+        "Sci-Fi & Fantasy"
+      ]
+    },
+    {
       "id": "tt0103359",
       "type": "series",
       "name": "Batman",
@@ -144,6 +144,24 @@
         "Animacja",
         "Dramat",
         "War & Politics"
+      ]
+    },
+    {
+      "id": "tt1865718",
+      "type": "series",
+      "name": "Wodogrzmoty małe",
+      "posterShape": "poster",
+      "description": "[Zakończony · 2 sez.]\n\nKiedy rodzice Dippera i Mejbel wygrywają bilety na wakacyjny rejs luksusowym statkiem, rodzeństwo trafia do jedynego dyspozycyjnego krewnego – wujka Stana. Nie byłoby w tym nic dziwnego, gdyby nie fakt, że podstarzały wujaszek jest czarną o",
+      "poster": "https://image.tmdb.org/t/p/w500/4J7Wr6zaemzcxEjzmaPwxwP31Jp.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/l0XvAI856XdyDYEfr1njztjH7u0.jpg",
+      "releaseInfo": "2012",
+      "imdbRating": "8.9",
+      "genres": [
+        "Animacja",
+        "Akcja i Przygoda",
+        "Komedia",
+        "Tajemnica",
+        "Familijny"
       ]
     }
   ]

@@ -1,27 +1,11 @@
 {
   "metas": [
     {
-      "id": "tt0482571",
-      "type": "movie",
-      "name": "Prestiż",
-      "posterShape": "poster",
-      "description": "✨ AI Pick: Chłodny, bezlitosny pojedynek obsesji i poświęcenia, trzymający w ciągłym napięciu.\n\nTajemnicza opowieść o dwóch iluzjonistach między którymi rodzi się zażarta rywalizacja, która przeradza się w wojnę na sztuczki i nieposkromione pragnienie odkrycia tajemnic zawodowych rywala. Gdy nadchodzi chwila konfrontacji obu bohaterów",
-      "poster": "https://image.tmdb.org/t/p/w500/osBXpsFTRtpXpnxo81XRceymWNj.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/yaExZh6qE2cfyK3o4kAMEq0mkgy.jpg",
-      "releaseInfo": "2006",
-      "imdbRating": "8.5",
-      "genres": [
-        "Dramat",
-        "Tajemnica",
-        "Sci-Fi"
-      ]
-    },
-    {
       "id": "tt0083658",
       "type": "movie",
       "name": "Łowca androidów",
       "posterShape": "poster",
-      "description": "✨ AI Pick: Niezrównany, posępny klimat i moralna niejednoznaczność w formule czarnego kryminału.\n\n\"Blade Runner\" opowiada o historii jednego z Łowców Androidów, Ricka Deckarda. Replikanci, bo tak nazwano tych androidów, byli używani do niebezpiecznych badań i kolonizacji innych planet. Po krwawym buncie zespołu androidów na pozaziemskie",
+      "description": "✨ AI Pick: Ponury, egzystencjalny neo-noir w brudnym świecie przyszłości, zmuszający do głębokiej refleksji.\n\n\"Blade Runner\" opowiada o historii jednego z Łowców Androidów, Ricka Deckarda. Replikanci, bo tak nazwano tych androidów, byli używani do niebezpiecznych badań i kolonizacji innych planet. Po krwawym buncie zespołu androidów na pozaziemskie",
       "poster": "https://image.tmdb.org/t/p/w500/ulibbSdDYniRyx110vhrJyNd3GL.jpg",
       "background": "https://image.tmdb.org/t/p/w1280/2spEHYDcyE9r9mS7AFEscfKVDzO.jpg",
       "releaseInfo": "1982",
@@ -37,13 +21,29 @@
       "type": "movie",
       "name": "Obcy: 8 pasażer Nostromo",
       "posterShape": "poster",
-      "description": "✨ AI Pick: Surowa, industrialna groza i mistrzowskie budowanie klaustrofobicznego nastroju.\n\nW pierwszym rozdziale przerażającej sagi \"Obcy\", załoga statku Nostromo odpowiada na sygnał wołania o pomoc pochodzący z opustoszałej planety i odkrywa śmiercionośną formę życia, która wykorzystuje ludzkie ciało do swego rozwoju. Teraz wszy",
+      "description": "✨ AI Pick: Surowy, robotniczy realizm w kosmosie przeradzający się w klaustrofobiczny koszmar przetrwania.\n\nW pierwszym rozdziale przerażającej sagi \"Obcy\", załoga statku Nostromo odpowiada na sygnał wołania o pomoc pochodzący z opustoszałej planety i odkrywa śmiercionośną formę życia, która wykorzystuje ludzkie ciało do swego rozwoju. Teraz wszy",
       "poster": "https://image.tmdb.org/t/p/w500/nJmcM3Kw0vOeaErYu9pIzKs9ZRW.jpg",
       "background": "https://image.tmdb.org/t/p/w1280/gZbcm1ADEXuxs1TsBVOBdk4heGI.jpg",
       "releaseInfo": "1979",
       "imdbRating": "8.4",
       "genres": [
         "Horror",
+        "Sci-Fi"
+      ]
+    },
+    {
+      "id": "tt0482571",
+      "type": "movie",
+      "name": "Prestiż",
+      "posterShape": "poster",
+      "description": "✨ AI Pick: Ponura i precyzyjnie skonstruowana opowieść o destrukcyjnej obsesji i cenie poświęcenia.\n\nTajemnicza opowieść o dwóch iluzjonistach między którymi rodzi się zażarta rywalizacja, która przeradza się w wojnę na sztuczki i nieposkromione pragnienie odkrycia tajemnic zawodowych rywala. Gdy nadchodzi chwila konfrontacji obu bohaterów",
+      "poster": "https://image.tmdb.org/t/p/w500/osBXpsFTRtpXpnxo81XRceymWNj.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/yaExZh6qE2cfyK3o4kAMEq0mkgy.jpg",
+      "releaseInfo": "2006",
+      "imdbRating": "8.5",
+      "genres": [
+        "Dramat",
+        "Tajemnica",
         "Sci-Fi"
       ]
     },
@@ -64,6 +64,21 @@
       ]
     },
     {
+      "id": "tt1160419",
+      "type": "movie",
+      "name": "Diuna",
+      "posterShape": "poster",
+      "description": "Diuna opowiada historię niezwykłej, pełnej przygód i emocji podróży Paula Atreidesa (Timothée Chalamet). Temu genialnemu i utalentowanemu młodemu człowiekowi pisane jest wspaniałe przeznaczenie, którego on sam nie jest w stanie pojąć. Najpi",
+      "poster": "https://image.tmdb.org/t/p/w500/4L3Dkdujbrq5EKcrVdWEdTEvhtb.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/xS0g3s4blsiPmtpjjb7chFjI1ip.jpg",
+      "releaseInfo": "2021",
+      "imdbRating": "8.0",
+      "genres": [
+        "Sci-Fi",
+        "Przygodowy"
+      ]
+    },
+    {
       "id": "tt1375666",
       "type": "movie",
       "name": "Incepcja",
@@ -77,21 +92,6 @@
         "Akcja",
         "Sci-Fi",
         "Kryminał"
-      ]
-    },
-    {
-      "id": "tt1160419",
-      "type": "movie",
-      "name": "Diuna",
-      "posterShape": "poster",
-      "description": "Diuna opowiada historię niezwykłej, pełnej przygód i emocji podróży Paula Atreidesa (Timothée Chalamet). Temu genialnemu i utalentowanemu młodemu człowiekowi pisane jest wspaniałe przeznaczenie, którego on sam nie jest w stanie pojąć. Najpi",
-      "poster": "https://image.tmdb.org/t/p/w500/4L3Dkdujbrq5EKcrVdWEdTEvhtb.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/xS0g3s4blsiPmtpjjb7chFjI1ip.jpg",
-      "releaseInfo": "2021",
-      "imdbRating": "8.0",
-      "genres": [
-        "Sci-Fi",
-        "Przygodowy"
       ]
     },
     {
@@ -111,6 +111,21 @@
       ]
     },
     {
+      "id": "tt0133093",
+      "type": "movie",
+      "name": "Matrix",
+      "posterShape": "poster",
+      "description": "Thomas Anderson wiedzie podwójne życie - na co dzień pracuje w koncernie Meta Cortechs jako programista, prywatnie jest genialnym hackerem, działającym pod nickiem Neo. Pewnego dnia nawiązuje z nim kontakt tajemniczy Morfeusz - człowiek, kt",
+      "poster": "https://image.tmdb.org/t/p/w500/xiCMLkZOVlxFbvWJMHuf4FJvnuX.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/tlm8UkiQsitc8rSuIAscQDCnP8d.jpg",
+      "releaseInfo": "1999",
+      "imdbRating": "8.7",
+      "genres": [
+        "Akcja",
+        "Sci-Fi"
+      ]
+    },
+    {
       "id": "tt15047880",
       "type": "movie",
       "name": "Dzień objawienia",
@@ -126,18 +141,18 @@
       ]
     },
     {
-      "id": "tt26657236",
+      "id": "tt0076759",
       "type": "movie",
-      "name": "Backrooms. Bez wyjścia",
+      "name": "Gwiezdne wojny",
       "posterShape": "poster",
-      "description": "Clark natrafia w podziemiach swojego sklepu na przejście do niepokojącej, na pierwszy rzut oka pustej plątaniny niekończących się korytarzy. Kiedy opowiada o tym swojej terapeutce, kobieta uznaje, że mogą to być omamy zapowiadające pogorsze",
-      "poster": "https://image.tmdb.org/t/p/w500/3E9KVlHelP6E0MGVvhV9Hp7yXEi.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/QNE9Ihuas4duMHJYGQgAcuRtXz.jpg",
-      "releaseInfo": "2026",
-      "imdbRating": "6.7",
+      "description": "Gwiezdne wojny: Część IV - Nowa nadzieja  Rycerze Jedi zostali wytępieni, a Imperium żelazną ręka sprawuje rządy nad całą galaktyką. Mała grupa Rebeliantów podejmuje walkę kradnąc tajne plany najpotężniejszej broni Imperium - tzw. Gwiazdy Ś",
+      "poster": "https://image.tmdb.org/t/p/w500/A9GSgK58GgzllTIi7eZ2BjqvOwF.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/zqkmTXzjkAgXmEWLRsY4UpTWCeo.jpg",
+      "releaseInfo": "1977",
+      "imdbRating": "8.6",
       "genres": [
-        "Horror",
-        "Tajemnica",
+        "Przygodowy",
+        "Akcja",
         "Sci-Fi"
       ]
     },
@@ -155,6 +170,22 @@
         "Sci-Fi",
         "Akcja",
         "Przygodowy"
+      ]
+    },
+    {
+      "id": "tt26657236",
+      "type": "movie",
+      "name": "Backrooms. Bez wyjścia",
+      "posterShape": "poster",
+      "description": "Clark natrafia w podziemiach swojego sklepu na przejście do niepokojącej, na pierwszy rzut oka pustej plątaniny niekończących się korytarzy. Kiedy opowiada o tym swojej terapeutce, kobieta uznaje, że mogą to być omamy zapowiadające pogorsze",
+      "poster": "https://image.tmdb.org/t/p/w500/3E9KVlHelP6E0MGVvhV9Hp7yXEi.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/QNE9Ihuas4duMHJYGQgAcuRtXz.jpg",
+      "releaseInfo": "2026",
+      "imdbRating": "6.7",
+      "genres": [
+        "Horror",
+        "Tajemnica",
+        "Sci-Fi"
       ]
     },
     {
@@ -350,6 +381,22 @@
       ]
     },
     {
+      "id": "tt0478970",
+      "type": "movie",
+      "name": "Ant-Man",
+      "posterShape": "poster",
+      "description": "Hank Pym, wybitny naukowiec zostaje zaproszony przez córkę i dawnego protegowanego, Darrena Crossa do siedziby swojej byłej firmy, gdzie uzyskuje informacje o stworzeniu żółtego skafandra, wzorowanego na stroju Ant-Mana, który kiedyś nosił.",
+      "poster": "https://image.tmdb.org/t/p/w500/hdOTyG0b5eaDgMV12H2VCFMQ6cj.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/1K3JmSNUN8OpjYsCjc0Hy0SYxAb.jpg",
+      "releaseInfo": "2015",
+      "imdbRating": "7.2",
+      "genres": [
+        "Sci-Fi",
+        "Przygodowy",
+        "Akcja"
+      ]
+    },
+    {
       "id": "tt0948470",
       "type": "movie",
       "name": "Niesamowity Spider-Man",
@@ -408,6 +455,22 @@
       "imdbRating": "7.1",
       "genres": [
         "Horror",
+        "Sci-Fi"
+      ]
+    },
+    {
+      "id": "tt14539740",
+      "type": "movie",
+      "name": "Godzilla i Kong: Nowe imperium",
+      "posterShape": "poster",
+      "description": "Nowa odsłona stawia potężnego Konga i przerażającą Godzillę w obliczu kolosalnego, śmiertelnego zagrożenia ukrytego w naszym świecie, które zagraża istnieniu ich i naszego gatunku.",
+      "poster": "https://image.tmdb.org/t/p/w500/25duPqZXJk262QHc0qKZv20FtZY.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/gvLG3Fnznkxl4SmYfcK8gUuqxM8.jpg",
+      "releaseInfo": "2024",
+      "imdbRating": "6.0",
+      "genres": [
+        "Akcja",
+        "Przygodowy",
         "Sci-Fi"
       ]
     }

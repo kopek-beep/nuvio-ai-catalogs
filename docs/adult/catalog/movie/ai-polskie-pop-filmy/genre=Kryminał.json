@@ -1,11 +1,26 @@
 {
   "metas": [
     {
+      "id": "tt0095468",
+      "type": "movie",
+      "name": "Krótki film o zabijaniu",
+      "posterShape": "poster",
+      "description": "✨ AI Pick: Bezwzględny, naturalistyczny traktat o naturze zbrodni i kary w brudnych realiach PRL.\n\nJacek Łazar przyjeżdża do Warszawy. Na peryferiach miasta morduje taksówkarza. Chłopaka broni początkujący adwokat, Piotr Balicki.",
+      "poster": "https://image.tmdb.org/t/p/w500/a37TeDJ3QQ5nRCndwseRhvj0LsZ.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/wsZm5xX4r2ARPsjz5sRxHh3hA6D.jpg",
+      "releaseInfo": "1988",
+      "imdbRating": "7.9",
+      "genres": [
+        "Kryminał",
+        "Dramat"
+      ]
+    },
+    {
       "id": "tt0084548",
       "type": "movie",
       "name": "Przesłuchanie",
       "posterShape": "poster",
-      "description": "✨ AI Pick: Wstrząsające, pozbawione jakichkolwiek złudzeń arcydzieło o stalinowskim aparacie przemocy.\n\nArtystka kabaretowa zostaje upita w restauracji przez dwóch mężczyzn, a następnie przewieziona do więzienia. SB żąda od niej zeznań obciążających kolegę z zespołu. W ciągu długich miesięcy okrutnego śledztwa trwa zmaganie oprawców z ofiarą,",
+      "description": "✨ AI Pick: Wstrząsający, bezkompromisowy obraz stalinowskiego terroru i niezłomności ludzkiego ducha.\n\nArtystka kabaretowa zostaje upita w restauracji przez dwóch mężczyzn, a następnie przewieziona do więzienia. SB żąda od niej zeznań obciążających kolegę z zespołu. W ciągu długich miesięcy okrutnego śledztwa trwa zmaganie oprawców z ofiarą,",
       "poster": "https://image.tmdb.org/t/p/w500/diRFffvdByzXJySKniYeFPKuwbs.jpg",
       "background": "https://image.tmdb.org/t/p/w1280/hTkBjpiUjzhrJEBE6b25hMfA9CW.jpg",
       "releaseInfo": "1989",
@@ -17,26 +32,11 @@
       ]
     },
     {
-      "id": "tt0095468",
-      "type": "movie",
-      "name": "Krótki film o zabijaniu",
-      "posterShape": "poster",
-      "description": "✨ AI Pick: Ekstremalnie naturalistyczny, ponury i miażdżący traktat o zbrodni oraz karze.\n\nJacek Łazar przyjeżdża do Warszawy. Na peryferiach miasta morduje taksówkarza. Chłopaka broni początkujący adwokat, Piotr Balicki.",
-      "poster": "https://image.tmdb.org/t/p/w500/a37TeDJ3QQ5nRCndwseRhvj0LsZ.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/wsZm5xX4r2ARPsjz5sRxHh3hA6D.jpg",
-      "releaseInfo": "1988",
-      "imdbRating": "7.9",
-      "genres": [
-        "Kryminał",
-        "Dramat"
-      ]
-    },
-    {
       "id": "tt14315584",
       "type": "movie",
       "name": "Hiacynt",
       "posterShape": "poster",
-      "description": "✨ AI Pick: Mroczny thriller policyjny o milicyjnej opresji i obyczajowej paranoi lat 80.\n\nThriller osadzony w latach 80., który opowie kryminalną historię śledztwa prowadzonego w sprawie seryjnego mordercy gejów. Jego głównym bohaterem będzie Robert, młody milicjant \"z zasadami\", który wpada na trop groźnego przestępcy. W toku ś",
+      "description": "✨ AI Pick: Gęsty thriller proceduralny obnażający cynizm i opresję komunistycznych służb lat 80.\n\nThriller osadzony w latach 80., który opowie kryminalną historię śledztwa prowadzonego w sprawie seryjnego mordercy gejów. Jego głównym bohaterem będzie Robert, młody milicjant \"z zasadami\", który wpada na trop groźnego przestępcy. W toku ś",
       "poster": "https://image.tmdb.org/t/p/w500/pXwRtzeYMi7cw6ed13FfCVAWZKI.jpg",
       "background": "https://image.tmdb.org/t/p/w1280/r2HDWSKdG2gVFg4shNJpjLIYgEW.jpg",
       "releaseInfo": "2021",
@@ -52,7 +52,7 @@
       "type": "movie",
       "name": "Vabank",
       "posterShape": "poster",
-      "description": "Doświadczony kasiarz Henryk Kwinto zbiera grupę włamywaczy, aby obrobić bank Gustawa Kramera. Skok na kasę jest zarazem elementem osobistej zemsty na prezesie banku.",
+      "description": "✨ AI Pick: Klasyczna, inteligentna i precyzyjnie skonstruowana komedia kryminalna w starym stylu.\n\nDoświadczony kasiarz Henryk Kwinto zbiera grupę włamywaczy, aby obrobić bank Gustawa Kramera. Skok na kasę jest zarazem elementem osobistej zemsty na prezesie banku.",
       "poster": "https://image.tmdb.org/t/p/w500/9dJWToqtIghRBkC62CldV4JMdeH.jpg",
       "background": "https://image.tmdb.org/t/p/w1280/y4tFR7iZTPJ2pREvDTlTkauvWZ5.jpg",
       "releaseInfo": "1981",
@@ -151,7 +151,7 @@
       "poster": "https://image.tmdb.org/t/p/w500/eOkOcQbDwbKe5ZW9EgWJJZQxBC9.jpg",
       "background": "https://image.tmdb.org/t/p/w1280/2yCy3hUEviStsaTWEKGtIRozf0m.jpg",
       "releaseInfo": "2023",
-      "imdbRating": "6.1",
+      "imdbRating": "6.0",
       "genres": [
         "Komedia",
         "Kryminał",
@@ -222,21 +222,6 @@
       ]
     },
     {
-      "id": "tt0425622",
-      "type": "movie",
-      "name": "Vinci",
-      "posterShape": "poster",
-      "description": "Po wyjściu z więzienia Cuma, złodziej dzieł sztuki, prosi dawnego wspólnika o pomoc w kradzieży bezcennego obrazu — problem w tym, że jego przyjaciel pracuje teraz dla policji.",
-      "poster": "https://image.tmdb.org/t/p/w500/iaRRMChNuPUcYN22KSg05BjJLBj.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/AgFrceDa45lqEJVj1fi8jTKFOZI.jpg",
-      "releaseInfo": "2004",
-      "imdbRating": "6.9",
-      "genres": [
-        "Kryminał",
-        "Komedia"
-      ]
-    },
-    {
       "id": "tt14319068",
       "type": "movie",
       "name": "Small World",
@@ -253,18 +238,17 @@
       ]
     },
     {
-      "id": "tt1225290",
+      "id": "tt1808641",
       "type": "movie",
-      "name": "Cztery noce z Anną",
+      "name": "Uwikłanie",
       "posterShape": "poster",
-      "description": "W szpitalu w prowincjonalnym miasteczku pracuje pielęgniarka Anna  i zakochany w niej Leon. Kobieta ledwie zauważa introwertycznego adoratora. On tymczasem podejmuje próby zbliżenia się do niej. Leon odurza Annę środkami nasennymi, a w nocy",
-      "poster": "https://image.tmdb.org/t/p/w500/zjHBloUb1KS02bCGoydBPeUBAge.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/wKx6ApPLUO5yHqg2On9tB30p9wG.jpg",
-      "releaseInfo": "2008",
-      "imdbRating": "6.8",
+      "description": "Tropem sprytnego mordercy podążają cyniczny komisarz Smolar i nieustępliwa prokurator Agata Szacka. Duet jaki tworzą jest mieszanką wybuchową nie tylko ze względu na ich temperamenty, ale również z powodu łączącego ich w przeszłości romansu",
+      "poster": "https://image.tmdb.org/t/p/w500/lWS7lttMUjAtTZ0uzQjHTPmMZks.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/AoZJUtZsW0iUIaI8y7UU9jhqUez.jpg",
+      "releaseInfo": "2011",
+      "imdbRating": "6.0",
       "genres": [
         "Kryminał",
-        "Dramat",
         "Thriller"
       ]
     }
