@@ -1,58 +1,11 @@
 {
   "metas": [
     {
-      "id": "tt13473548",
-      "type": "movie",
-      "name": "Żeby nie było śladów",
-      "posterShape": "poster",
-      "description": "✨ AI Pick: Klinicznie precyzyjny, pozbawiony patosu zapis państwowej zbrodni i mataczenia aparatu władzy.\n\nFilm opowiadający o kulisach jednej z najsłynniejszych i najbardziej dramatycznych zbrodni stanu wojennego popełnionej w maju 1983 roku. Zatrzymanie i pobicie przez funkcjonariuszy ZOMO warszawskiego maturzysty – Grzegorza Przemyka zapocząt",
-      "poster": "https://image.tmdb.org/t/p/w500/8sWGrpOF43LrFgbdTuoIlxu46Ea.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/twHsTWlh6U38BZRRA4Aue2P2iEu.jpg",
-      "releaseInfo": "2021",
-      "imdbRating": "7.1",
-      "genres": [
-        "Dramat",
-        "Historyczny",
-        "Thriller"
-      ]
-    },
-    {
-      "id": "tt5936692",
-      "type": "movie",
-      "name": "Ostatnia rodzina",
-      "posterShape": "poster",
-      "description": "✨ AI Pick: Klaustrofobiczny, wybitnie zagrany i bezlitośnie szczery portret skomplikowanej rodziny.\n\nUznany malarz-surrealista i jego ofiarna żona próbują poskromić własne demony, a przy tym nie spuścić z oka niestabilnego emocjonalnie syna.",
-      "poster": "https://image.tmdb.org/t/p/w500/r4gu2Dr7SVNhtSThtRfV4RgCuZM.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/cLj1rpBxQU35G8lAn8WxQygBy3D.jpg",
-      "releaseInfo": "2016",
-      "imdbRating": "7.4",
-      "genres": [
-        "Dramat",
-        "Historyczny"
-      ]
-    },
-    {
-      "id": "tt0083271",
-      "type": "movie",
-      "name": "Vabank",
-      "posterShape": "poster",
-      "description": "✨ AI Pick: Klasyczna, inteligentna i precyzyjnie skonstruowana komedia kryminalna w starym stylu.\n\nDoświadczony kasiarz Henryk Kwinto zbiera grupę włamywaczy, aby obrobić bank Gustawa Kramera. Skok na kasę jest zarazem elementem osobistej zemsty na prezesie banku.",
-      "poster": "https://image.tmdb.org/t/p/w500/9dJWToqtIghRBkC62CldV4JMdeH.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/y4tFR7iZTPJ2pREvDTlTkauvWZ5.jpg",
-      "releaseInfo": "1981",
-      "imdbRating": "7.8",
-      "genres": [
-        "Kryminał",
-        "Komedia",
-        "Historyczny"
-      ]
-    },
-    {
       "id": "tt2785288",
       "type": "movie",
       "name": "Jack Strong",
       "posterShape": "poster",
-      "description": "✨ AI Pick: Rzetelny, trzymający w napięciu i pozbawiony blichtru szpiegowski thriller historyczny.\n\nOparta na faktach opowieść o pułkowniku Ryszardzie Kuklińskim, który – będąc w samym środku systemu – samotnie podejmuje batalię przeciw Sowietom. Planując manewry Układu Warszawskiego, orientuje się, że Amerykanie odpowiedzą zmasowanym kon",
+      "description": "✨ AI Pick: Trzymający w napięciu dramat szpiegowski oparty na faktach o tragicznej misji Kuklińskiego.\n\nOparta na faktach opowieść o pułkowniku Ryszardzie Kuklińskim, który – będąc w samym środku systemu – samotnie podejmuje batalię przeciw Sowietom. Planując manewry Układu Warszawskiego, orientuje się, że Amerykanie odpowiedzą zmasowanym kon",
       "poster": "https://image.tmdb.org/t/p/w500/3FT7StSXatyHwphNDjSlenA1KMb.jpg",
       "background": "https://image.tmdb.org/t/p/w1280/92cSSC6uGZdqGDd3JHLDdvxtSL0.jpg",
       "releaseInfo": "2014",
@@ -64,15 +17,94 @@
       ]
     },
     {
+      "id": "tt0083271",
+      "type": "movie",
+      "name": "Vabank",
+      "posterShape": "poster",
+      "description": "✨ AI Pick: Genialna, błyskotliwa klasyka polskiego kina kryminalnego z niepowtarzalnym klimatem epoki.\n\nDoświadczony kasiarz Henryk Kwinto zbiera grupę włamywaczy, aby obrobić bank Gustawa Kramera. Skok na kasę jest zarazem elementem osobistej zemsty na prezesie banku.",
+      "poster": "https://image.tmdb.org/t/p/w500/9dJWToqtIghRBkC62CldV4JMdeH.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/y4tFR7iZTPJ2pREvDTlTkauvWZ5.jpg",
+      "releaseInfo": "1981",
+      "imdbRating": "7.8",
+      "genres": [
+        "Kryminał",
+        "Komedia",
+        "Historyczny"
+      ]
+    },
+    {
+      "id": "tt13473548",
+      "type": "movie",
+      "name": "Żeby nie było śladów",
+      "posterShape": "poster",
+      "description": "✨ AI Pick: Potężny, faktograficzny cios o bezwzględności władzy i zbrodni popełnionej w stanie wojennym.\n\nFilm opowiadający o kulisach jednej z najsłynniejszych i najbardziej dramatycznych zbrodni stanu wojennego popełnionej w maju 1983 roku. Zatrzymanie i pobicie przez funkcjonariuszy ZOMO warszawskiego maturzysty – Grzegorza Przemyka zapocząt",
+      "poster": "https://image.tmdb.org/t/p/w500/8sWGrpOF43LrFgbdTuoIlxu46Ea.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/twHsTWlh6U38BZRRA4Aue2P2iEu.jpg",
+      "releaseInfo": "2021",
+      "imdbRating": "7.1",
+      "genres": [
+        "Dramat",
+        "Historyczny",
+        "Thriller"
+      ]
+    },
+    {
       "id": "tt11369540",
       "type": "movie",
       "name": "Mistrz",
       "posterShape": "poster",
-      "description": "✨ AI Pick: Odarta z patosu, przejmująca opowieść o walce o zachowanie ludzkiej godności w obozie.\n\nRok 1940. Do nowo utworzonego obozu koncentracyjnego KL Auschwitz trafia pierwszy transport polskich więźniów. Jednym z nich jest Tadeusz \"Teddy\" Pietrzykowski - przedwojenny mistrz Warszawy w boksie. Kiedy sprowokowany wygrywa walkę z bezw",
+      "description": "✨ AI Pick: Mrożący krew w żyłach, surowy dramat o walce o życie na ringu w obozie Auschwitz.\n\nRok 1940. Do nowo utworzonego obozu koncentracyjnego KL Auschwitz trafia pierwszy transport polskich więźniów. Jednym z nich jest Tadeusz \"Teddy\" Pietrzykowski - przedwojenny mistrz Warszawy w boksie. Kiedy sprowokowany wygrywa walkę z bezw",
       "poster": "https://image.tmdb.org/t/p/w500/fggrrfXcZ0bC7Y26JDvCRkUZkZw.jpg",
       "background": "https://image.tmdb.org/t/p/w1280/6vGRmwpzZY9qEKWV5u1vcRMtlv1.jpg",
       "releaseInfo": "2021",
       "imdbRating": "6.8",
+      "genres": [
+        "Dramat",
+        "Historyczny",
+        "Wojenny"
+      ]
+    },
+    {
+      "id": "tt5936692",
+      "type": "movie",
+      "name": "Ostatnia rodzina",
+      "posterShape": "poster",
+      "description": "Uznany malarz-surrealista i jego ofiarna żona próbują poskromić własne demony, a przy tym nie spuścić z oka niestabilnego emocjonalnie syna.",
+      "poster": "https://image.tmdb.org/t/p/w500/r4gu2Dr7SVNhtSThtRfV4RgCuZM.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/cLj1rpBxQU35G8lAn8WxQygBy3D.jpg",
+      "releaseInfo": "2016",
+      "imdbRating": "7.4",
+      "genres": [
+        "Dramat",
+        "Historyczny"
+      ]
+    },
+    {
+      "id": "tt0064785",
+      "type": "movie",
+      "name": "Pan Wołodyjowski",
+      "posterShape": "poster",
+      "description": "Po śmierci narzeczonej pułkownik Wołodyjowski z rozpaczy wstępuje do zakonu. Tymczasem kraj znów szykuje się do wojny z tureckim najeźdźcą. Zagłoba znajduje sposób, by \"mały żołnierz\" znów wrócił do służby. Przypadkowo na leśnej drodze ryce",
+      "poster": "https://image.tmdb.org/t/p/w500/2DKoblRQQIvvrtxXsTrXg7rJ4et.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/arvKnOUz6EvB5Do8EMD9MuwZYXp.jpg",
+      "releaseInfo": "1969",
+      "imdbRating": "7.2",
+      "genres": [
+        "Historyczny",
+        "Przygodowy",
+        "Wojenny"
+      ]
+    },
+    {
+      "id": "tt0099949",
+      "type": "movie",
+      "name": "Korczak",
+      "posterShape": "poster",
+      "description": "Janusz Korczak przed wojną znany był głównie dzięki swym audycjom radiowym. Gdy w 1936 roku jego program został zdjęty z anteny, doktor poświęcił się całkowicie opiece nad sierotami. Gdy wybuchła wojna Korczak znalazł się w warszawskim getc",
+      "poster": "https://image.tmdb.org/t/p/w500/oCrjLiap6UXaqqD18s7ZziwJlwV.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/4lV7RWF2XnoWlExYQM0ibfVS4or.jpg",
+      "releaseInfo": "1990",
+      "imdbRating": "7.4",
       "genres": [
         "Dramat",
         "Historyczny",
@@ -92,22 +124,6 @@
       "genres": [
         "Historyczny",
         "Dramat"
-      ]
-    },
-    {
-      "id": "tt0099949",
-      "type": "movie",
-      "name": "Korczak",
-      "posterShape": "poster",
-      "description": "Janusz Korczak przed wojną znany był głównie dzięki swym audycjom radiowym. Gdy w 1936 roku jego program został zdjęty z anteny, doktor poświęcił się całkowicie opiece nad sierotami. Gdy wybuchła wojna Korczak znalazł się w warszawskim getc",
-      "poster": "https://image.tmdb.org/t/p/w500/oCrjLiap6UXaqqD18s7ZziwJlwV.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/4lV7RWF2XnoWlExYQM0ibfVS4or.jpg",
-      "releaseInfo": "1990",
-      "imdbRating": "7.4",
-      "genres": [
-        "Dramat",
-        "Historyczny",
-        "Wojenny"
       ]
     },
     {
@@ -143,38 +159,6 @@
       ]
     },
     {
-      "id": "tt0095012",
-      "type": "movie",
-      "name": "Diabeł",
-      "posterShape": "poster",
-      "description": "Styczeń 1793 roku. Wojska pruskie na mocy układów rozbiorowych wkraczają do Wielkopolski. Z klasztoru, w którym żołnierze dokonują rzezi, nieznajomy wyprowadza Jakuba, niedoszłego królobójcę, i młodą zakonnicę. Jakub jest świadkiem ślubu za",
-      "poster": "https://image.tmdb.org/t/p/w500/dKoWmSs6btbp3qKJlhUrp5vU52S.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/f3lrCW306jyBkh16QwM5gEtH1kI.jpg",
-      "releaseInfo": "1972",
-      "imdbRating": "7.0",
-      "genres": [
-        "Horror",
-        "Historyczny",
-        "Dramat"
-      ]
-    },
-    {
-      "id": "tt0064785",
-      "type": "movie",
-      "name": "Pan Wołodyjowski",
-      "posterShape": "poster",
-      "description": "Po śmierci narzeczonej pułkownik Wołodyjowski z rozpaczy wstępuje do zakonu. Tymczasem kraj znów szykuje się do wojny z tureckim najeźdźcą. Zagłoba znajduje sposób, by \"mały żołnierz\" znów wrócił do służby. Przypadkowo na leśnej drodze ryce",
-      "poster": "https://image.tmdb.org/t/p/w500/2DKoblRQQIvvrtxXsTrXg7rJ4et.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/arvKnOUz6EvB5Do8EMD9MuwZYXp.jpg",
-      "releaseInfo": "1969",
-      "imdbRating": "7.2",
-      "genres": [
-        "Historyczny",
-        "Przygodowy",
-        "Wojenny"
-      ]
-    },
-    {
       "id": "tt5475734",
       "type": "movie",
       "name": "Dywizjon 303. Historia prawdziwa",
@@ -188,6 +172,22 @@
         "Wojenny",
         "Dramat",
         "Historyczny"
+      ]
+    },
+    {
+      "id": "tt0095012",
+      "type": "movie",
+      "name": "Diabeł",
+      "posterShape": "poster",
+      "description": "Styczeń 1793 roku. Wojska pruskie na mocy układów rozbiorowych wkraczają do Wielkopolski. Z klasztoru, w którym żołnierze dokonują rzezi, nieznajomy wyprowadza Jakuba, niedoszłego królobójcę, i młodą zakonnicę. Jakub jest świadkiem ślubu za",
+      "poster": "https://image.tmdb.org/t/p/w500/dKoWmSs6btbp3qKJlhUrp5vU52S.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/f3lrCW306jyBkh16QwM5gEtH1kI.jpg",
+      "releaseInfo": "1972",
+      "imdbRating": "7.0",
+      "genres": [
+        "Horror",
+        "Historyczny",
+        "Dramat"
       ]
     },
     {
@@ -315,21 +315,6 @@
       ]
     },
     {
-      "id": "tt11368998",
-      "type": "movie",
-      "name": "25 lat niewinności",
-      "posterShape": "poster",
-      "description": "Tomasz Komenda miał 23 lata, kiedy jego normalne życie zostało brutalnie przerwane. Z dnia na dzień został zatrzymany, wtrącony do więzienia i oskarżony o morderstwo. Kolejne ekspertyzy potwierdziły jego udział w zbrodni, a wszelkie dowody",
-      "poster": "https://image.tmdb.org/t/p/w500/6oXa0N66BiqaBtzGFpxbp7p8Fnh.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/sSVDsoRNMzp2bkxJPsqMw5B7c4a.jpg",
-      "releaseInfo": "2020",
-      "imdbRating": "7.5",
-      "genres": [
-        "Dramat",
-        "Historyczny"
-      ]
-    },
-    {
       "id": "tt0076750",
       "type": "movie",
       "name": "Sprawa Gorgonowej",
@@ -343,6 +328,21 @@
         "Dramat",
         "Kryminał",
         "Tajemnica",
+        "Historyczny"
+      ]
+    },
+    {
+      "id": "tt11368998",
+      "type": "movie",
+      "name": "25 lat niewinności",
+      "posterShape": "poster",
+      "description": "Tomasz Komenda miał 23 lata, kiedy jego normalne życie zostało brutalnie przerwane. Z dnia na dzień został zatrzymany, wtrącony do więzienia i oskarżony o morderstwo. Kolejne ekspertyzy potwierdziły jego udział w zbrodni, a wszelkie dowody",
+      "poster": "https://image.tmdb.org/t/p/w500/6oXa0N66BiqaBtzGFpxbp7p8Fnh.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/sSVDsoRNMzp2bkxJPsqMw5B7c4a.jpg",
+      "releaseInfo": "2020",
+      "imdbRating": "7.5",
+      "genres": [
+        "Dramat",
         "Historyczny"
       ]
     },
@@ -426,21 +426,6 @@
       ]
     },
     {
-      "id": "tt8983230",
-      "type": "movie",
-      "name": "Broad Peak",
-      "posterShape": "poster",
-      "description": "W 1988 roku, po miesiącach przygotowań oraz tysiącach wydanych dolarów, międzynarodowa zimowa wyprawa mająca na celu zdobycie najtrudniejszej góry świata, K2, kończy się niepowodzeniem. Pomimo poczucia klęski szerzącego się wśród himalaistó",
-      "poster": "https://image.tmdb.org/t/p/w500/trbZSMZHzRf7uAPieWwvQ81J0dr.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/mssCqICnOv70yv0JHsCgaFvMAMe.jpg",
-      "releaseInfo": "2022",
-      "imdbRating": "6.0",
-      "genres": [
-        "Dramat",
-        "Historyczny"
-      ]
-    },
-    {
       "id": "tt6712374",
       "type": "movie",
       "name": "Kamerdyner",
@@ -457,15 +442,15 @@
       ]
     },
     {
-      "id": "tt1324055",
+      "id": "tt8983230",
       "type": "movie",
-      "name": "Młyn i krzyż",
+      "name": "Broad Peak",
       "posterShape": "poster",
-      "description": "Jest rok 1564. W Niderlandach trwa okres ucisku politycznego i religijnego. Panujący hiszpańscy Habsburgowie, wyznawcy katolicyzmu, krwawo zwalczają reformację. W tych realiach historycznych Pieter Bruegel maluje swoje dzieło - niezwykły ob",
-      "poster": "https://image.tmdb.org/t/p/w500/5bmXhuDM13zEF8sp5bfDChJAb2S.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/osjuwnDnIGW0MpHJgcSRBUjPsZ6.jpg",
-      "releaseInfo": "2011",
-      "imdbRating": "6.9",
+      "description": "W 1988 roku, po miesiącach przygotowań oraz tysiącach wydanych dolarów, międzynarodowa zimowa wyprawa mająca na celu zdobycie najtrudniejszej góry świata, K2, kończy się niepowodzeniem. Pomimo poczucia klęski szerzącego się wśród himalaistó",
+      "poster": "https://image.tmdb.org/t/p/w500/trbZSMZHzRf7uAPieWwvQ81J0dr.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/mssCqICnOv70yv0JHsCgaFvMAMe.jpg",
+      "releaseInfo": "2022",
+      "imdbRating": "6.0",
       "genres": [
         "Dramat",
         "Historyczny"
@@ -487,19 +472,18 @@
       ]
     },
     {
-      "id": "tt39261166",
+      "id": "tt1324055",
       "type": "movie",
-      "name": "33 zdjęcia z getta",
+      "name": "Młyn i krzyż",
       "posterShape": "poster",
-      "description": "Historia odkrycia unikalnych zdjęć z powstania w getcie warszawskim w 1943 r., potajemnie wykonanych przez strażaka Leszka Grzywaczewskiego.",
-      "poster": "https://image.tmdb.org/t/p/w500/f4vxsgw0OGWY3GXQwzmirypX9mf.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/yTaTgOkANNCN5AVVBxNKg6KN4q7.jpg",
-      "releaseInfo": "2025",
-      "imdbRating": "6.6",
+      "description": "Jest rok 1564. W Niderlandach trwa okres ucisku politycznego i religijnego. Panujący hiszpańscy Habsburgowie, wyznawcy katolicyzmu, krwawo zwalczają reformację. W tych realiach historycznych Pieter Bruegel maluje swoje dzieło - niezwykły ob",
+      "poster": "https://image.tmdb.org/t/p/w500/5bmXhuDM13zEF8sp5bfDChJAb2S.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/osjuwnDnIGW0MpHJgcSRBUjPsZ6.jpg",
+      "releaseInfo": "2011",
+      "imdbRating": "6.9",
       "genres": [
-        "Dokumentalny",
-        "Historyczny",
-        "Wojenny"
+        "Dramat",
+        "Historyczny"
       ]
     }
   ]

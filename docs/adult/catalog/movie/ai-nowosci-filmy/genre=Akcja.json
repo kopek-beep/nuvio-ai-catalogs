@@ -1,27 +1,11 @@
 {
   "metas": [
     {
-      "id": "tt36983905",
-      "type": "movie",
-      "name": "Rebelia",
-      "posterShape": "poster",
-      "description": "✨ AI Pick: Mroczny dramat historyczny osadzony w realiach XIV-wiecznej Anglii ogarniętej zarazą i tyranią.\n\nW spustoszonej przez epidemię dżumy XIV-wiecznej Anglii młody mężczyzna występuje przeciwko tyranii Ryszarda II, rozpoczynając rebelię, która przechodzi do historii.",
-      "poster": "https://image.tmdb.org/t/p/w500/gS1iCN2jQ7Eb5apRHqA8yrhQFj0.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/kAlAFblqBI6aGXItR4DRpT5Tozg.jpg",
-      "releaseInfo": "2026",
-      "imdbRating": "6.2",
-      "genres": [
-        "Akcja",
-        "Dramat",
-        "Historyczny"
-      ]
-    },
-    {
       "id": "tt39390497",
       "type": "movie",
       "name": "Pojmanie El Chapo",
       "posterShape": "poster",
-      "description": "✨ AI Pick: Bezkompromisowe i brudne kino kryminalne ukazujące realia walki z meksykańskim kartelem.\n\nDwaj meksykańscy agenci muszą przetrwać ostatnie godziny swojej służby po tym, jak pokrzyżowali plany przywódcy kartelu w tym dramacie policyjnym zainspirowanym prawdziwymi wydarzeniami.",
+      "description": "✨ AI Pick: Twarde kino sensacyjne o walce z kartelem, skupione na brutalnym realizmie.\n\nDwaj meksykańscy agenci muszą przetrwać ostatnie godziny swojej służby po tym, jak pokrzyżowali plany przywódcy kartelu w tym dramacie policyjnym zainspirowanym prawdziwymi wydarzeniami.",
       "poster": "https://image.tmdb.org/t/p/w500/my8euQR37XeJ8lfLz3XgBR03R45.jpg",
       "background": "https://image.tmdb.org/t/p/w1280/c4U96GrPRfnNrS01mBtqnocvlLJ.jpg",
       "releaseInfo": "2026",
@@ -30,6 +14,22 @@
         "Kryminał",
         "Akcja",
         "Thriller"
+      ]
+    },
+    {
+      "id": "tt36983905",
+      "type": "movie",
+      "name": "Rebelia",
+      "posterShape": "poster",
+      "description": "✨ AI Pick: Mroczny fresk historyczny ukazujacy bezlitosne sredniowiecze w dobie epidemii.\n\nW spustoszonej przez epidemię dżumy XIV-wiecznej Anglii młody mężczyzna występuje przeciwko tyranii Ryszarda II, rozpoczynając rebelię, która przechodzi do historii.",
+      "poster": "https://image.tmdb.org/t/p/w500/gS1iCN2jQ7Eb5apRHqA8yrhQFj0.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/kAlAFblqBI6aGXItR4DRpT5Tozg.jpg",
+      "releaseInfo": "2026",
+      "imdbRating": "6.2",
+      "genres": [
+        "Akcja",
+        "Dramat",
+        "Historyczny"
       ]
     },
     {
@@ -64,6 +64,22 @@
       ]
     },
     {
+      "id": "tt33764258",
+      "type": "movie",
+      "name": "Odyseja",
+      "posterShape": "poster",
+      "description": "Odyseusz, legendarny grecki król Itaki, po wojnie trojańskiej wyrusza w długą i niebezpieczną podróż do domu, opisując swoje spotkania z mitycznymi istotami, takimi jak cyklop Polifem, syreny i czarownica-bogini Circe.",
+      "poster": "https://image.tmdb.org/t/p/w500/1g2v4Gg8kVe6P1p5Tz5IA69BPBN.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/c7btGYblBnfAaw713WvFM0Kimc7.jpg",
+      "releaseInfo": "2026",
+      "imdbRating": "8.3",
+      "genres": [
+        "Przygodowy",
+        "Akcja",
+        "Fantasy"
+      ]
+    },
+    {
       "id": "tt31349844",
       "type": "movie",
       "name": "Runner",
@@ -77,6 +93,22 @@
         "Akcja",
         "Komedia",
         "Thriller"
+      ]
+    },
+    {
+      "id": "tt32273171",
+      "type": "movie",
+      "name": "Robin Hood: Koniec legendy",
+      "posterShape": "poster",
+      "description": "Legenda była kłamstwem. Zapomnijcie o historii, którą znacie. Nadchodzi najmroczniejsza i najbardziej bezkompromisowa opowieść o legendarnym banicie. Robin Hood (Hugh Jackman), który do tej pory wiódł życie bandyty — naznaczone przemocą, kr",
+      "poster": "https://image.tmdb.org/t/p/w500/AspoQq2FQCNFv3w2FLMybzx50hp.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/lh3BDkmWJh998n4fQcHYcVi7dpm.jpg",
+      "releaseInfo": "2026",
+      "imdbRating": "6.0",
+      "genres": [
+        "Przygodowy",
+        "Dramat",
+        "Akcja"
       ]
     },
     {
@@ -95,22 +127,6 @@
         "Wojenny",
         "Fantasy",
         "Thriller"
-      ]
-    },
-    {
-      "id": "tt32273171",
-      "type": "movie",
-      "name": "Robin Hood: Koniec legendy",
-      "posterShape": "poster",
-      "description": "Legenda była kłamstwem. Zapomnijcie o historii, którą znacie. Nadchodzi najmroczniejsza i najbardziej bezkompromisowa opowieść o legendarnym banicie. Robin Hood (Hugh Jackman), który do tej pory wiódł życie bandyty — naznaczone przemocą, kr",
-      "poster": "https://image.tmdb.org/t/p/w500/AspoQq2FQCNFv3w2FLMybzx50hp.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/lh3BDkmWJh998n4fQcHYcVi7dpm.jpg",
-      "releaseInfo": "2026",
-      "imdbRating": "6.0",
-      "genres": [
-        "Przygodowy",
-        "Dramat",
-        "Akcja"
       ]
     }
   ]

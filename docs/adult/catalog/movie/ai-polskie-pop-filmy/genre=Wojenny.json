@@ -5,7 +5,7 @@
       "type": "movie",
       "name": "Popiół i diament",
       "posterShape": "poster",
-      "description": "✨ AI Pick: Arcydzieło polskiego kina o tragicznych dylematach moralnych powojennej Polski.\n\nMłody akowiec, Maciek Chełmicki, otrzymuje rozkaz zastrzelenia sekretarza KW PPR. Zbieg okoliczności powoduje, że zabija kogoś innego. Spotykając się twarzą w twarz ze swoją ofiarą doznaje szoku. Staje przed koniecznością powtórzenia zamach",
+      "description": "✨ AI Pick: Arcydzieło polskiego kina o bezwzględnym rozrachunku z tragiczną historią i rozterkach AK.\n\nMłody akowiec, Maciek Chełmicki, otrzymuje rozkaz zastrzelenia sekretarza KW PPR. Zbieg okoliczności powoduje, że zabija kogoś innego. Spotykając się twarzą w twarz ze swoją ofiarą doznaje szoku. Staje przed koniecznością powtórzenia zamach",
       "poster": "https://image.tmdb.org/t/p/w500/66yNLyK66WgySI7sZLXUfa7NRHp.jpg",
       "background": "https://image.tmdb.org/t/p/w1280/1QlZ3Kge4bCH01V3VibxckeVIiu.jpg",
       "releaseInfo": "1958",
@@ -21,7 +21,7 @@
       "type": "movie",
       "name": "Kanał",
       "posterShape": "poster",
-      "description": "✨ AI Pick: Pozbawiona fałszywego heroizmu, klaustrofobiczna i naturalistyczna kronika zagłady.\n\nPowstanie Warszawskie. Tragiczne losy żołnierzy oddziału AK, którzy z pozycji na Mokotowie usiłują przedostać się kanałami do walczącego jeszcze Śródmieścia. Wszystkich czeka śmierć. Dowódca \"Zadra\" wraca do kanału, bo oszukany przez tchórz",
+      "description": "✨ AI Pick: Przytłaczający, naturalistyczny obraz heroicznej i tragicznej walki w kanałach Warszawy.\n\nPowstanie Warszawskie. Tragiczne losy żołnierzy oddziału AK, którzy z pozycji na Mokotowie usiłują przedostać się kanałami do walczącego jeszcze Śródmieścia. Wszystkich czeka śmierć. Dowódca \"Zadra\" wraca do kanału, bo oszukany przez tchórz",
       "poster": "https://image.tmdb.org/t/p/w500/xQ8yk1V4Z2EwEtoAUdwOExCp02B.jpg",
       "background": "https://image.tmdb.org/t/p/w1280/kfuJtNiY3aevZHzSMA007pbVWqH.jpg",
       "releaseInfo": "1957",
@@ -36,7 +36,7 @@
       "type": "movie",
       "name": "Mistrz",
       "posterShape": "poster",
-      "description": "✨ AI Pick: Odarta z patosu, przejmująca opowieść o walce o zachowanie ludzkiej godności w obozie.\n\nRok 1940. Do nowo utworzonego obozu koncentracyjnego KL Auschwitz trafia pierwszy transport polskich więźniów. Jednym z nich jest Tadeusz \"Teddy\" Pietrzykowski - przedwojenny mistrz Warszawy w boksie. Kiedy sprowokowany wygrywa walkę z bezw",
+      "description": "✨ AI Pick: Mrożący krew w żyłach, surowy dramat o walce o życie na ringu w obozie Auschwitz.\n\nRok 1940. Do nowo utworzonego obozu koncentracyjnego KL Auschwitz trafia pierwszy transport polskich więźniów. Jednym z nich jest Tadeusz \"Teddy\" Pietrzykowski - przedwojenny mistrz Warszawy w boksie. Kiedy sprowokowany wygrywa walkę z bezw",
       "poster": "https://image.tmdb.org/t/p/w500/fggrrfXcZ0bC7Y26JDvCRkUZkZw.jpg",
       "background": "https://image.tmdb.org/t/p/w1280/6vGRmwpzZY9qEKWV5u1vcRMtlv1.jpg",
       "releaseInfo": "2021",
@@ -44,6 +44,22 @@
       "genres": [
         "Dramat",
         "Historyczny",
+        "Wojenny"
+      ]
+    },
+    {
+      "id": "tt0064785",
+      "type": "movie",
+      "name": "Pan Wołodyjowski",
+      "posterShape": "poster",
+      "description": "Po śmierci narzeczonej pułkownik Wołodyjowski z rozpaczy wstępuje do zakonu. Tymczasem kraj znów szykuje się do wojny z tureckim najeźdźcą. Zagłoba znajduje sposób, by \"mały żołnierz\" znów wrócił do służby. Przypadkowo na leśnej drodze ryce",
+      "poster": "https://image.tmdb.org/t/p/w500/2DKoblRQQIvvrtxXsTrXg7rJ4et.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/arvKnOUz6EvB5Do8EMD9MuwZYXp.jpg",
+      "releaseInfo": "1969",
+      "imdbRating": "7.2",
+      "genres": [
+        "Historyczny",
+        "Przygodowy",
         "Wojenny"
       ]
     },
@@ -80,22 +96,6 @@
       ]
     },
     {
-      "id": "tt0064785",
-      "type": "movie",
-      "name": "Pan Wołodyjowski",
-      "posterShape": "poster",
-      "description": "Po śmierci narzeczonej pułkownik Wołodyjowski z rozpaczy wstępuje do zakonu. Tymczasem kraj znów szykuje się do wojny z tureckim najeźdźcą. Zagłoba znajduje sposób, by \"mały żołnierz\" znów wrócił do służby. Przypadkowo na leśnej drodze ryce",
-      "poster": "https://image.tmdb.org/t/p/w500/2DKoblRQQIvvrtxXsTrXg7rJ4et.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/arvKnOUz6EvB5Do8EMD9MuwZYXp.jpg",
-      "releaseInfo": "1969",
-      "imdbRating": "7.2",
-      "genres": [
-        "Historyczny",
-        "Przygodowy",
-        "Wojenny"
-      ]
-    },
-    {
       "id": "tt5475734",
       "type": "movie",
       "name": "Dywizjon 303. Historia prawdziwa",
@@ -112,22 +112,6 @@
       ]
     },
     {
-      "id": "tt0357037",
-      "type": "movie",
-      "name": "Pornografia",
-      "posterShape": "poster",
-      "description": "Okupowana Polska, rok 1943. Fryderyk, reżyser, i Witold, pisarz, wyruszają do majątku Hipolita, znajomego Witolda. W spokojnej atmosferze prowincji, gdzie niemal udaje się zapomnieć o trwającej wojnie, mężczyźni zaczynają toczyć tajemniczą,",
-      "poster": "https://image.tmdb.org/t/p/w500/3m20ys4C39K17RNbJ5e8M5P47fI.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/5sV4j5o4hkOnUzvWrUJm9JnwbS8.jpg",
-      "releaseInfo": "2003",
-      "imdbRating": "6.1",
-      "genres": [
-        "Historyczny",
-        "Wojenny",
-        "Romans"
-      ]
-    },
-    {
       "id": "tt0067885",
       "type": "movie",
       "name": "Trzecia część nocy",
@@ -141,6 +125,22 @@
         "Wojenny",
         "Dramat",
         "Horror"
+      ]
+    },
+    {
+      "id": "tt0357037",
+      "type": "movie",
+      "name": "Pornografia",
+      "posterShape": "poster",
+      "description": "Okupowana Polska, rok 1943. Fryderyk, reżyser, i Witold, pisarz, wyruszają do majątku Hipolita, znajomego Witolda. W spokojnej atmosferze prowincji, gdzie niemal udaje się zapomnieć o trwającej wojnie, mężczyźni zaczynają toczyć tajemniczą,",
+      "poster": "https://image.tmdb.org/t/p/w500/3m20ys4C39K17RNbJ5e8M5P47fI.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/5sV4j5o4hkOnUzvWrUJm9JnwbS8.jpg",
+      "releaseInfo": "2003",
+      "imdbRating": "6.1",
+      "genres": [
+        "Historyczny",
+        "Wojenny",
+        "Romans"
       ]
     },
     {
@@ -236,22 +236,6 @@
       "genres": [
         "Historyczny",
         "Romans",
-        "Wojenny"
-      ]
-    },
-    {
-      "id": "tt39261166",
-      "type": "movie",
-      "name": "33 zdjęcia z getta",
-      "posterShape": "poster",
-      "description": "Historia odkrycia unikalnych zdjęć z powstania w getcie warszawskim w 1943 r., potajemnie wykonanych przez strażaka Leszka Grzywaczewskiego.",
-      "poster": "https://image.tmdb.org/t/p/w500/f4vxsgw0OGWY3GXQwzmirypX9mf.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/yTaTgOkANNCN5AVVBxNKg6KN4q7.jpg",
-      "releaseInfo": "2025",
-      "imdbRating": "6.6",
-      "genres": [
-        "Dokumentalny",
-        "Historyczny",
         "Wojenny"
       ]
     }

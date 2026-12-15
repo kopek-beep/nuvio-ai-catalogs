@@ -1,18 +1,65 @@
 {
   "metas": [
     {
-      "id": "tt4301160",
+      "id": "tt15435876",
       "type": "series",
-      "name": "Czarny ptak",
+      "name": "Pingwin",
       "posterShape": "poster",
-      "description": "✨ AI Pick: Mroczne, wybitnie zrealizowane studium psychologiczne seryjnego mordercy i więziennych realiów.\n\n[Miniserial · 6 odc.]\n\nJimmy Keene, który właśnie rozpoczyna dziesięcioletnią odsiadkę, otrzymuje niezwykłą ofertę: jeśli zdoła zdobyć informacje od podejrzanego o zabójstwo Larry’ego Halla, będzie wolny. Wypełnienie tej misji staje się dla Jimmy’ego życiowym cel",
-      "poster": "https://image.tmdb.org/t/p/w500/dlAHdLK3ZufBcxGqjUUsUfDLgvK.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/o2C222QdW4dmoyd2dgPlnCcI3cW.jpg",
-      "releaseInfo": "2022",
-      "imdbRating": "8.1",
+      "description": "✨ AI Pick: Mroczny, bezkompromisowy dramat kryminalny z gęstą atmosferą półświatka Gotham.\n\n[Miniserial · 8 odc.]\n\nOśmielony śmiercią szefa mafii, Carmine’a Falcone’a, i falą przestępczości, Oswald “Oz” Cobb podejmuje działania, aby wypełnić próżnię pozostawioną na szczytach przestępczego półświatka Gotham City… i znajduje potencjalnego pierwszego rekru",
+      "poster": "https://image.tmdb.org/t/p/w500/uXajLWpAdmwkRAnfOFac1VieqAf.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/4TdmuuwiIiKw3JOjIuhdgYxRXnN.jpg",
+      "releaseInfo": "2024",
+      "imdbRating": "8.5",
       "genres": [
         "Dramat",
         "Kryminał"
+      ]
+    },
+    {
+      "id": "tt5611024",
+      "type": "series",
+      "name": "Już mnie nie oszukasz",
+      "posterShape": "poster",
+      "description": "✨ AI Pick: Mroczny, trzymający w napięciu europejski thriller kryminalny z tajemnicą w tle.\n\n[Miniserial · 8 odc.]\n\nGdy była żołnierka Maya zauważa swojego zamordowanego męża na kamerze elektronicznej niani, odkrywa morderczy spisek powiązany ze swoją przeszłością.",
+      "poster": "https://image.tmdb.org/t/p/w500/nOpHQKeCFSaMw4XOczhmwWJxSO5.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/kq1iuWTxnkkUdfV0TwUwpkMofYl.jpg",
+      "releaseInfo": "2024",
+      "imdbRating": "6.8",
+      "genres": [
+        "Dramat",
+        "Kryminał",
+        "Tajemnica"
+      ]
+    },
+    {
+      "id": "tt33332385",
+      "type": "series",
+      "name": "Wdowia Zatoka",
+      "posterShape": "poster",
+      "description": "✨ AI Pick: Cyniczna satyra obyczajowa przemieszana z zagadką kryminalną w małomiasteczkowym klimacie.\n\n[W trakcie · 2 sez.]\n\nBurmistrz z Nowej Anglii postanawia przekształcić swoje miasteczko w atrakcję turystyczną – choć miejscowi ostrzegają go, że jest przeklęte.",
+      "poster": "https://image.tmdb.org/t/p/w500/2ar5GY4bzIAjmqGcpX9D74H1fSv.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/yx0sfeYOoXol2fjT22SXo9YyviI.jpg",
+      "releaseInfo": "2026",
+      "imdbRating": "8.1",
+      "genres": [
+        "Dramat",
+        "Komedia",
+        "Tajemnica"
+      ]
+    },
+    {
+      "id": "tt11761194",
+      "type": "series",
+      "name": "Power Book IV: Force",
+      "posterShape": "poster",
+      "description": "✨ AI Pick: Bezwzględne, brudne kino gangsterskie skupione na twardej walce o narkotykowe imperium.\n\n[Zakończony · 3 sez.]\n\nTommy Egan zrywa dotychczasowe więzi z nowojorskim półświatkiem, by od nowa budować pozycję handlarza narkotykami w Chicago.",
+      "poster": "https://image.tmdb.org/t/p/w500/cR0ursLXoT0zfX9XDGAzQRAnK0W.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/jzjmaQViwuzl82lTniqMQch9jk1.jpg",
+      "releaseInfo": "2022",
+      "imdbRating": "8.1",
+      "genres": [
+        "Kryminał",
+        "Dramat"
       ]
     },
     {
@@ -20,7 +67,7 @@
       "type": "series",
       "name": "Uznany za niewinnego",
       "posterShape": "poster",
-      "description": "✨ AI Pick: Gęsty thriller prawniczy badający psychologiczne pęknięcia i mroczne sekrety elity prawniczej.\n\n[W trakcie · 2 sez.]\n\nSzokujące zabójstwo stawia na nogi prokuraturę w Chicago, gdy podejrzana staje się jedna z pracujących tam osób, którą następnie czeka walka o rodzinę.",
+      "description": "✨ AI Pick: Klasyczny dramat sądowy i kryminalny z silnym napięciem moralnym i etycznym.\n\n[W trakcie · 2 sez.]\n\nSzokujące zabójstwo stawia na nogi prokuraturę w Chicago, gdy podejrzana staje się jedna z pracujących tam osób, którą następnie czeka walka o rodzinę.",
       "poster": "https://image.tmdb.org/t/p/w500/fBg6FxeSavdqXevIOo6kPPPl1Va.jpg",
       "background": "https://image.tmdb.org/t/p/w1280/qzi8rTS2KpkrYNWxC1tt7xkRlTY.jpg",
       "releaseInfo": "2024",
@@ -31,15 +78,15 @@
       ]
     },
     {
-      "id": "tt27444205",
+      "id": "tt14168162",
       "type": "series",
-      "name": "Paradise",
+      "name": "Bosch: Dziedzictwo",
       "posterShape": "poster",
-      "description": "✨ AI Pick: Zniuansowany dramat kryminalny obnażający mroczną stronę z pozoru idealnej społeczności.\n\n[W trakcie · 2 sez.]\n\n„Paradise” rozgrywa się w spokojnej społeczności zamieszkałej przez jedne z najbardziej wpływowych osób na świecie. Jednak ten spokój pryska, gdy dochodzi do szokującego morderstwa, po którym rozpoczyna się wysokiej rangi śledztwo.",
-      "poster": "https://image.tmdb.org/t/p/w500/l8RqfhqEk04W5sSOjQ9zeWU1DyM.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/5QsLvWh8J1mXl1W05wNJknMmhzR.jpg",
-      "releaseInfo": "2025",
-      "imdbRating": "7.9",
+      "description": "✨ AI Pick: Metodyczny, klasyczny police procedural w surowym klimacie twardego śledztwa.\n\n[Zakończony · 3 sez.]\n\nBosch zarabia teraz na życie jako prywatny detektyw dwa lata po odejściu z LAPD i pracuje z niegdyś wrogiem i pierwszorzędną prawniczką Honey „Money” Chandler. Tymczasem córka Boscha, Maddie, wyrusza w świat LAPD.",
+      "poster": "https://image.tmdb.org/t/p/w500/ge5gFKCO6m7MuGyjwjoGvqo2q2m.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/uBYyvlqcOi6CxmWdokVrb7JICLg.jpg",
+      "releaseInfo": "2022",
+      "imdbRating": "8.4",
       "genres": [
         "Kryminał",
         "Dramat"
@@ -50,7 +97,7 @@
       "type": "series",
       "name": "Cross",
       "posterShape": "poster",
-      "description": "✨ AI Pick: Mroczne śledztwo w sprawach brutalnych zbrodni, skupione na analizie psychiki sprawców.\n\n[W trakcie · 3 sez.]\n\nOsadzony w Waszyngtonie dramat kryminalny śledzący losy Alexa Crossa, genialnego detektywa, którego prywatne problemy zagrażają jego karierze i życiu.",
+      "description": "✨ AI Pick: Mroczny, napięty dramat kryminalny z pogłębionym psychologicznie profilem detektywa.\n\n[W trakcie · 3 sez.]\n\nOsadzony w Waszyngtonie dramat kryminalny śledzący losy Alexa Crossa, genialnego detektywa, którego prywatne problemy zagrażają jego karierze i życiu.",
       "poster": "https://image.tmdb.org/t/p/w500/pxfyQ88lVtxKRABHlzJv7o3AlGd.jpg",
       "background": "https://image.tmdb.org/t/p/w1280/w4HqCpNojW3kbgtj4qHCnf5G7bf.jpg",
       "releaseInfo": "2024",
@@ -62,42 +109,11 @@
       ]
     },
     {
-      "id": "tt14168162",
-      "type": "series",
-      "name": "Bosch: Dziedzictwo",
-      "posterShape": "poster",
-      "description": "✨ AI Pick: Rasowy kryminał proceduralny w starym stylu – bez pośpiechu, z szacunkiem dla prawdy ekranowej.\n\n[Zakończony · 3 sez.]\n\nBosch zarabia teraz na życie jako prywatny detektyw dwa lata po odejściu z LAPD i pracuje z niegdyś wrogiem i pierwszorzędną prawniczką Honey „Money” Chandler. Tymczasem córka Boscha, Maddie, wyrusza w świat LAPD.",
-      "poster": "https://image.tmdb.org/t/p/w500/ge5gFKCO6m7MuGyjwjoGvqo2q2m.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/uBYyvlqcOi6CxmWdokVrb7JICLg.jpg",
-      "releaseInfo": "2022",
-      "imdbRating": "8.4",
-      "genres": [
-        "Kryminał",
-        "Dramat"
-      ]
-    },
-    {
-      "id": "tt14379784",
-      "type": "series",
-      "name": "Diabelska godzina",
-      "posterShape": "poster",
-      "description": "✨ AI Pick: Brytyjski, mroczny kryminał psychologiczny z powolnie dawkowanym, paraliżującym napięciem.\n\n[W trakcie · 3 sez.]\n\nLucy każdego wieczoru budzi przerażające wizje dokładnie o 3.33 nad ranem: diabelska godzina. Kiedy nazwisko Lucy jest w niewytłumaczalny sposób związane z serią brutalnych morderstw w okolicy, odpowiedzi, które jej umykały przez te wszystk",
-      "poster": "https://image.tmdb.org/t/p/w500/eMVeQPQcHvy8DTKKCUXRa6ATZtg.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/s6lA7O0fD2SQzsBzY2GQRWPuHWb.jpg",
-      "releaseInfo": "2022",
-      "imdbRating": "7.6",
-      "genres": [
-        "Tajemnica",
-        "Kryminał",
-        "Dramat"
-      ]
-    },
-    {
       "id": "tt13210838",
       "type": "series",
       "name": "Dżentelmeni",
       "posterShape": "poster",
-      "description": "✨ AI Pick: Brytyjskie gangsterskie kino z wyrazistym humorem i surowym podziemnym półświatkiem.\n\n[W trakcie · 3 sez.]\n\nKiedy arystokrata Eddie dziedziczy rodzinną posiadłość, odkrywa, że jest ona siedzibą narkotykowego imperium, a jego właściciele nigdzie się nie wybierają.",
+      "description": "✨ AI Pick: Cyniczna, błyskotliwa brytyjska satyrom komediowa osadzona w brutalnym świecie gangsterów.\n\n[W trakcie · 3 sez.]\n\nKiedy arystokrata Eddie dziedziczy rodzinną posiadłość, odkrywa, że jest ona siedzibą narkotykowego imperium, a jego właściciele nigdzie się nie wybierają.",
       "poster": "https://image.tmdb.org/t/p/w500/uNr3wjTfyLBtK8g7IovVk5Lnaz7.jpg",
       "background": "https://image.tmdb.org/t/p/w1280/yG1wltFmkX5c5ocACKfpX0tp3SY.jpg",
       "releaseInfo": "2024",
@@ -109,85 +125,11 @@
       ]
     },
     {
-      "id": "tt14186672",
-      "type": "series",
-      "name": "Landman: Negocjator",
-      "posterShape": "poster",
-      "description": "✨ AI Pick: Surowy, realistyczny obraz bezwzględnego przemysłu naftowego i znoju ludzkiej codzienności.\n\n[W trakcie · 3 sez.]\n\nOsadzona w prosperujących miasteczkach zachodniego Teksasu, współczesna opowieść o poszukiwaniu szczęścia w świecie szybów naftowych. Historia przedstawiana jest z dwóch perspektyw - pracowników naftowych i nieokrzesanych miliarderów, wywie",
-      "poster": "https://image.tmdb.org/t/p/w500/kGG50nJHUQBeM1tv4I3cDzMg88Z.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/mh2UczqEXJJVgqohbyZbHTuxwhL.jpg",
-      "releaseInfo": "2024",
-      "imdbRating": "8.2",
-      "genres": [
-        "Dramat"
-      ]
-    },
-    {
-      "id": "tt13833978",
-      "type": "series",
-      "name": "Prawnik z Lincolna",
-      "posterShape": "poster",
-      "description": "✨ AI Pick: Sprawnie skonstruowany dramat sądowo-kryminalny z wyrazistą, wielowymiarową postacią adwokata.\n\n[W trakcie · 4 sez.]\n\nRozchwytywany adwokat z Los Angeles, Mickey Haller, zrobi wszystko, aby wygrać. Nawet najtrudniejsze sprawy prowadzi z tylnego siedzenia swojego kultowego lincolna.",
-      "poster": "https://image.tmdb.org/t/p/w500/wkhcqUXVi2J7kmZk0x6cnDn5GBK.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/jBFOVEE5sMIyT141YIqIwyU8Y1D.jpg",
-      "releaseInfo": "2022",
-      "imdbRating": "7.8",
-      "genres": [
-        "Dramat",
-        "Kryminał"
-      ]
-    },
-    {
-      "id": "tt14688458",
-      "type": "series",
-      "name": "Silos",
-      "posterShape": "poster",
-      "description": "✨ AI Pick: Duszna, powolna opowieść o kłamstwie systemowym i próbie dociekania prawdy w izolacji.\n\n[W trakcie · 4 sez.]\n\nW zniszczonym, toksycznym świecie przyszłości tysiące ludzi żyją w ogromnym podziemnym silosie. Kiedy jego szeryf łamie podstawową zasadę, a mieszkańcy giną w tajemniczych okolicznościach, mechaniczka Juliette zaczyna odkrywać szokujące sek",
-      "poster": "https://image.tmdb.org/t/p/w500/fzN2naS1KjKmTyyjXPNGkxG3mzY.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/lfxJ4XNXClsJTKhweJtV4644lya.jpg",
-      "releaseInfo": "2023",
-      "imdbRating": "8.1",
-      "genres": [
-        "Sci-Fi & Fantasy",
-        "Dramat"
-      ]
-    },
-    {
-      "id": "tt11761194",
-      "type": "series",
-      "name": "Power Book IV: Force",
-      "posterShape": "poster",
-      "description": "✨ AI Pick: Twardy dramat kryminalny o walce o przetrwanie i wpływy w bezlitosnym chicagowskim półświatku.\n\n[Zakończony · 3 sez.]\n\nTommy Egan zrywa dotychczasowe więzi z nowojorskim półświatkiem, by od nowa budować pozycję handlarza narkotykami w Chicago.",
-      "poster": "https://image.tmdb.org/t/p/w500/cR0ursLXoT0zfX9XDGAzQRAnK0W.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/jzjmaQViwuzl82lTniqMQch9jk1.jpg",
-      "releaseInfo": "2022",
-      "imdbRating": "8.1",
-      "genres": [
-        "Kryminał",
-        "Dramat"
-      ]
-    },
-    {
-      "id": "tt15435876",
-      "type": "series",
-      "name": "Pingwin",
-      "posterShape": "poster",
-      "description": "✨ AI Pick: Brudny, bezwzględny dramat gangsterski z dojrzałym scenariuszem i moralnie skażonymi postaciami.\n\n[Miniserial · 8 odc.]\n\nOśmielony śmiercią szefa mafii, Carmine’a Falcone’a, i falą przestępczości, Oswald “Oz” Cobb podejmuje działania, aby wypełnić próżnię pozostawioną na szczytach przestępczego półświatka Gotham City… i znajduje potencjalnego pierwszego rekru",
-      "poster": "https://image.tmdb.org/t/p/w500/uXajLWpAdmwkRAnfOFac1VieqAf.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/4TdmuuwiIiKw3JOjIuhdgYxRXnN.jpg",
-      "releaseInfo": "2024",
-      "imdbRating": "8.5",
-      "genres": [
-        "Dramat",
-        "Kryminał"
-      ]
-    },
-    {
       "id": "tt27846061",
       "type": "series",
       "name": "Ludwig",
       "posterShape": "poster",
-      "description": "✨ AI Pick: Zrównoważony brytyjski dramat detektywistyczny z dyskretnym humorem i ciekawą łamigłówką.\n\n[W trakcie · 2 sez.]\n\nJohn Taylor żyje w cichej samotności, projektując łamigłówki pod pseudonimem \"Ludwig\". Kiedy jego identyczny bliźniak, James, znika z powierzchni ziemi, John przejmuje tożsamość brata, aby odkryć jego miejsce pobytu.",
+      "description": "✨ AI Pick: Brytyjski serial kryminalny oparty na metodycznym, inteligentnym rozwiązywaniu zagadek.\n\n[W trakcie · 2 sez.]\n\nJohn Taylor żyje w cichej samotności, projektując łamigłówki pod pseudonimem \"Ludwig\". Kiedy jego identyczny bliźniak, James, znika z powierzchni ziemi, John przejmuje tożsamość brata, aby odkryć jego miejsce pobytu.",
       "poster": "https://image.tmdb.org/t/p/w500/6xpAG4tJKhRT6y2Uxw2nAJareoQ.jpg",
       "background": "https://image.tmdb.org/t/p/w1280/9HQnJdzu92M81huqyT9jQQyaU6P.jpg",
       "releaseInfo": "2024",
@@ -200,17 +142,92 @@
       ]
     },
     {
-      "id": "tt23112594",
+      "id": "tt13833978",
       "type": "series",
-      "name": "VisionQuest",
+      "name": "Prawnik z Lincolna",
       "posterShape": "poster",
-      "description": "[Miniserial · 8 odc.]\n\nZresetowany Vision ukrywa się przed tymi, którzy chcieli wykorzystać go jako broń. Szukając sensu, współpracuje z postaciami wygenerowanymi przez AI, w tym z otoczonym złą sławą Ultronem. Jego cicha egzystencja kończy się wraz z nałożeniem",
-      "poster": "https://image.tmdb.org/t/p/w500/WGyAyBPncfuu8MZhLY9RtfZPM0.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/uoXXbN2PrOxH6UKyP7kYwmGpAAP.jpg",
-      "releaseInfo": "2026",
-      "imdbRating": "7.6",
+      "description": "✨ AI Pick: Wciągający, sprawnie poprowadzony dramat prawniczo-kryminalny ze świetnym protagonistą.\n\n[W trakcie · 4 sez.]\n\nRozchwytywany adwokat z Los Angeles, Mickey Haller, zrobi wszystko, aby wygrać. Nawet najtrudniejsze sprawy prowadzi z tylnego siedzenia swojego kultowego lincolna.",
+      "poster": "https://image.tmdb.org/t/p/w500/wkhcqUXVi2J7kmZk0x6cnDn5GBK.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/jBFOVEE5sMIyT141YIqIwyU8Y1D.jpg",
+      "releaseInfo": "2022",
+      "imdbRating": "7.8",
       "genres": [
-        "Sci-Fi & Fantasy",
+        "Dramat",
+        "Kryminał"
+      ]
+    },
+    {
+      "id": "tt27444205",
+      "type": "series",
+      "name": "Paradise",
+      "posterShape": "poster",
+      "description": "✨ AI Pick: Gęsty, tajemniczy dramat kryminalny o elitarnej społeczności i mrocznych sekretach.\n\n[W trakcie · 2 sez.]\n\n„Paradise” rozgrywa się w spokojnej społeczności zamieszkałej przez jedne z najbardziej wpływowych osób na świecie. Jednak ten spokój pryska, gdy dochodzi do szokującego morderstwa, po którym rozpoczyna się wysokiej rangi śledztwo.",
+      "poster": "https://image.tmdb.org/t/p/w500/l8RqfhqEk04W5sSOjQ9zeWU1DyM.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/5QsLvWh8J1mXl1W05wNJknMmhzR.jpg",
+      "releaseInfo": "2025",
+      "imdbRating": "7.9",
+      "genres": [
+        "Kryminał",
+        "Dramat"
+      ]
+    },
+    {
+      "id": "tt22091076",
+      "type": "series",
+      "name": "Genialna Morgan",
+      "posterShape": "poster",
+      "description": "✨ AI Pick: Nietuzinkowy serial kryminalny skupiony na błyskotliwym umyśle i zagadkach.\n\n[W trakcie · 3 sez.]\n\nMorgan jest samotną matką o wyjątkowym umyśle, której niekonwencjonalny talent do rozwiązywania przestępstw prowadzi do niezwykłej i niepowstrzymanej współpracy z doświadczonym detektywem.",
+      "poster": "https://image.tmdb.org/t/p/w500/tINVHuyjneY58DjgKOpVrx3cQzS.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/yVP12H81dwaay5B7GVqgO893q2c.jpg",
+      "releaseInfo": "2024",
+      "imdbRating": "7.5",
+      "genres": [
+        "Dramat",
+        "Kryminał",
+        "Tajemnica"
+      ]
+    },
+    {
+      "id": "tt4301160",
+      "type": "series",
+      "name": "Czarny ptak",
+      "posterShape": "poster",
+      "description": "✨ AI Pick: Głęboko psychologiczny, surowy dramat kryminalny z genialnym, mrocznym pojedynkiem.\n\n[Miniserial · 6 odc.]\n\nJimmy Keene, który właśnie rozpoczyna dziesięcioletnią odsiadkę, otrzymuje niezwykłą ofertę: jeśli zdoła zdobyć informacje od podejrzanego o zabójstwo Larry’ego Halla, będzie wolny. Wypełnienie tej misji staje się dla Jimmy’ego życiowym cel",
+      "poster": "https://image.tmdb.org/t/p/w500/dlAHdLK3ZufBcxGqjUUsUfDLgvK.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/o2C222QdW4dmoyd2dgPlnCcI3cW.jpg",
+      "releaseInfo": "2022",
+      "imdbRating": "8.1",
+      "genres": [
+        "Dramat",
+        "Kryminał"
+      ]
+    },
+    {
+      "id": "tt14186672",
+      "type": "series",
+      "name": "Landman: Negocjator",
+      "posterShape": "poster",
+      "description": "✨ AI Pick: Surowy dramat o bezwzględnej walce o przetrwanie w twardym świecie teksańskiej ropy.\n\n[W trakcie · 3 sez.]\n\nOsadzona w prosperujących miasteczkach zachodniego Teksasu, współczesna opowieść o poszukiwaniu szczęścia w świecie szybów naftowych. Historia przedstawiana jest z dwóch perspektyw - pracowników naftowych i nieokrzesanych miliarderów, wywie",
+      "poster": "https://image.tmdb.org/t/p/w500/kGG50nJHUQBeM1tv4I3cDzMg88Z.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/mh2UczqEXJJVgqohbyZbHTuxwhL.jpg",
+      "releaseInfo": "2024",
+      "imdbRating": "8.2",
+      "genres": [
+        "Dramat"
+      ]
+    },
+    {
+      "id": "tt14403178",
+      "type": "series",
+      "name": "Awantura",
+      "posterShape": "poster",
+      "description": "[W trakcie · 2 sez.]\n\nIncydent przemocy drogowej między sfrustrowanym pracownikiem fizycznym i niespełnioną bizneswoman wywołuje konflikt, który stopniowo wyciąga z nich to, co najgorsze.",
+      "poster": "https://image.tmdb.org/t/p/w500/25ih0Xq2zWbxhhKxwhvswKYQyEr.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/2VHbof9yaNhovEnaancBkXEULCT.jpg",
+      "releaseInfo": "2023",
+      "imdbRating": "8.0",
+      "genres": [
+        "Komedia",
         "Dramat"
       ]
     },
@@ -229,15 +246,15 @@
       ]
     },
     {
-      "id": "tt35495073",
+      "id": "tt14016500",
       "type": "series",
-      "name": "Gorąca rywalizacja",
+      "name": "Tego lata stałam się piękna",
       "posterShape": "poster",
-      "description": "[W trakcie · 1 sez.]\n\nDwóch czołowych zawodników ligi hokejowej, Shane Hollander i Ilya Rozanov, od lat znajduje się w centrum najbardziej elektryzującej rywalizacji w sporcie. Każdy ich mecz staje się wydarzeniem, a napięcie między nimi napędza uwagę mediów i f",
-      "poster": "https://image.tmdb.org/t/p/w500/3YCKbtAkYWCMDLHvkUjGhG7eWoS.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/3vuBfAuAltIR6UdANUQ1lLXOeia.jpg",
-      "releaseInfo": "2025",
-      "imdbRating": "8.7",
+      "description": "[Zakończony · 3 sez.]\n\nTrójkąt miłosny między jedną dziewczyną a dwoma braćmi. Opowieść o pierwszej miłości, pierwszym złamanym sercu i magii tego jednego idealnego lata.",
+      "poster": "https://image.tmdb.org/t/p/w500/3FzY2Ey0LNhBIqo1N8Xt34Fw9vo.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/jCQV3rHNbgHKo3N4G6CARbVEjPV.jpg",
+      "releaseInfo": "2022",
+      "imdbRating": "7.2",
       "genres": [
         "Dramat"
       ]
@@ -272,31 +289,29 @@
       ]
     },
     {
-      "id": "tt33332385",
+      "id": "tt33546863",
       "type": "series",
-      "name": "Wdowia Zatoka",
+      "name": "Off Campus",
       "posterShape": "poster",
-      "description": "[W trakcie · 2 sez.]\n\nBurmistrz z Nowej Anglii postanawia przekształcić swoje miasteczko w atrakcję turystyczną – choć miejscowi ostrzegają go, że jest przeklęte.",
-      "poster": "https://image.tmdb.org/t/p/w500/2ar5GY4bzIAjmqGcpX9D74H1fSv.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/yx0sfeYOoXol2fjT22SXo9YyviI.jpg",
+      "description": "[W trakcie · 2 sez.]\n\nHannah Wells udziela korepetycji kapitanowi drużyny hokejowej, Garrettowi Grahamowi, w zamian za pomoc w zdobyciu uwagi chłopaka, w którym się podkochuje. Ich układ przeradza się jednak w prawdziwą więź, gdy oboje mierzą się z wydarzeniami",
+      "poster": "https://image.tmdb.org/t/p/w500/tcPc5ZMBO4y2BtCJMe3o2nwZb2B.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/cdD0InWMH4e6AxceQs93fQRYsfO.jpg",
       "releaseInfo": "2026",
-      "imdbRating": "8.1",
+      "imdbRating": "7.8",
       "genres": [
-        "Dramat",
-        "Komedia",
-        "Tajemnica"
+        "Dramat"
       ]
     },
     {
-      "id": "tt22091076",
+      "id": "tt33035373",
       "type": "series",
-      "name": "Genialna Morgan",
+      "name": "Zabójcza przyjaźń",
       "posterShape": "poster",
-      "description": "[W trakcie · 3 sez.]\n\nMorgan jest samotną matką o wyjątkowym umyśle, której niekonwencjonalny talent do rozwiązywania przestępstw prowadzi do niezwykłej i niepowstrzymanej współpracy z doświadczonym detektywem.",
-      "poster": "https://image.tmdb.org/t/p/w500/tINVHuyjneY58DjgKOpVrx3cQzS.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/yVP12H81dwaay5B7GVqgO893q2c.jpg",
-      "releaseInfo": "2024",
-      "imdbRating": "7.5",
+      "description": "[Miniserial · 6 odc.]\n\nŻyjący w separacji małżonkowie — detektyw i reporterka — próbują rozwiązać zagadkę morderstwa, o którego dokonanie podejrzewają siebie nawzajem.",
+      "poster": "https://image.tmdb.org/t/p/w500/modJJ1o33Q037qRQDufiSe1p6L4.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/n4hJLZmBG8kZccNn7bNgBDsVQ6a.jpg",
+      "releaseInfo": "2026",
+      "imdbRating": "7.1",
       "genres": [
         "Dramat",
         "Kryminał",
@@ -304,66 +319,33 @@
       ]
     },
     {
-      "id": "tt5611024",
+      "id": "tt35495073",
       "type": "series",
-      "name": "Już mnie nie oszukasz",
+      "name": "Gorąca rywalizacja",
       "posterShape": "poster",
-      "description": "[Miniserial · 8 odc.]\n\nGdy była żołnierka Maya zauważa swojego zamordowanego męża na kamerze elektronicznej niani, odkrywa morderczy spisek powiązany ze swoją przeszłością.",
-      "poster": "https://image.tmdb.org/t/p/w500/nOpHQKeCFSaMw4XOczhmwWJxSO5.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/kq1iuWTxnkkUdfV0TwUwpkMofYl.jpg",
+      "description": "[W trakcie · 1 sez.]\n\nDwóch czołowych zawodników ligi hokejowej, Shane Hollander i Ilya Rozanov, od lat znajduje się w centrum najbardziej elektryzującej rywalizacji w sporcie. Każdy ich mecz staje się wydarzeniem, a napięcie między nimi napędza uwagę mediów i f",
+      "poster": "https://image.tmdb.org/t/p/w500/3YCKbtAkYWCMDLHvkUjGhG7eWoS.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/3vuBfAuAltIR6UdANUQ1lLXOeia.jpg",
+      "releaseInfo": "2025",
+      "imdbRating": "8.7",
+      "genres": [
+        "Dramat"
+      ]
+    },
+    {
+      "id": "tt28118211",
+      "type": "series",
+      "name": "Przewodnik po zbrodni według grzecznej dziewczynki",
+      "posterShape": "poster",
+      "description": "[W trakcie · 3 sez.]\n\nPip Fitz-Amobi, błyskotliwa kobieta, nie jest pewna, czy pięć lat temu uczennica Andie Bell została zamordowana przez swojego kochanka Sal Singha. Jak daleko się posuną, aby chronić Pipa przed poznaniem prawdy, jeśli Sal Singh okaże się, że",
+      "poster": "https://image.tmdb.org/t/p/w500/iSLf4SRTbT5euMszQvWwjvQP8rf.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/8zLyVhEsH6SM9diX7CUUWcaRlk0.jpg",
       "releaseInfo": "2024",
       "imdbRating": "6.8",
       "genres": [
         "Dramat",
         "Kryminał",
         "Tajemnica"
-      ]
-    },
-    {
-      "id": "tt15677150",
-      "type": "series",
-      "name": "Terapia bez trzymanki",
-      "posterShape": "poster",
-      "description": "[W trakcie · 3 sez.]\n\nJimmy nie radzi sobie po stracie żony, a musi wypełniać swoje obowiązki jako ojciec, przyjaciel i terapeuta. Postanawia wypróbować nową technikę, którą stosuje wobec wszystkich: brutalną szczerość, bez owijania w bawełnę. Czy Jimmy pomoże s",
-      "poster": "https://image.tmdb.org/t/p/w500/xESwtf3oIyEy9MmeTXaCf9XGmW4.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/hI9z1UuNhBthvkm3iJ8m3zv43Pf.jpg",
-      "releaseInfo": "2023",
-      "imdbRating": "8.2",
-      "genres": [
-        "Dramat",
-        "Komedia"
-      ]
-    },
-    {
-      "id": "tt12637874",
-      "type": "series",
-      "name": "Fallout",
-      "posterShape": "poster",
-      "description": "[W trakcie · 2 sez.]\n\nOpowieść o bogactwie i nędzy w świecie, w którym nie ma już prawie nic do posiadania. 200 lat po jądrowej apokalipsie łagodni mieszkańcy luksusowych schronów przeciwatomowych zmuszeni są powrócić do napromieniowanego piekła, które pozostawi",
-      "poster": "https://image.tmdb.org/t/p/w500/c15BtJxCXMrISLVmysdsnZUPQft.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/coaPCIqQBPUZsOnJcWZxhaORcDT.jpg",
-      "releaseInfo": "2024",
-      "imdbRating": "8.3",
-      "genres": [
-        "Akcja i Przygoda",
-        "Sci-Fi & Fantasy",
-        "Dramat"
-      ]
-    },
-    {
-      "id": "tt11540908",
-      "type": "series",
-      "name": "Carrie",
-      "posterShape": "poster",
-      "description": "[W trakcie · 2 sez.]\n\nZ powodu nagłej, przedwczesnej śmierci ojca Carrie zderza się z brutalną rzeczywistością publicznego liceum, gdzie jest zmuszona zmierzyć się z nękaniem w social mediach - skandalem, który wstrząsa całą społecznością, ciągłą presją i okruci",
-      "poster": "https://image.tmdb.org/t/p/w500/6mUMquPQBFJGqTACS3Azkwwrx8d.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/9yCJtipMeDe8uAdSJKvw8BnYfRz.jpg",
-      "releaseInfo": "2026",
-      "imdbRating": "7.8",
-      "genres": [
-        "Tajemnica",
-        "Dramat",
-        "Sci-Fi & Fantasy"
       ]
     },
     {
@@ -399,38 +381,6 @@
       ]
     },
     {
-      "id": "tt28118211",
-      "type": "series",
-      "name": "Przewodnik po zbrodni według grzecznej dziewczynki",
-      "posterShape": "poster",
-      "description": "[W trakcie · 3 sez.]\n\nPip Fitz-Amobi, błyskotliwa kobieta, nie jest pewna, czy pięć lat temu uczennica Andie Bell została zamordowana przez swojego kochanka Sal Singha. Jak daleko się posuną, aby chronić Pipa przed poznaniem prawdy, jeśli Sal Singh okaże się, że",
-      "poster": "https://image.tmdb.org/t/p/w500/iSLf4SRTbT5euMszQvWwjvQP8rf.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/8zLyVhEsH6SM9diX7CUUWcaRlk0.jpg",
-      "releaseInfo": "2024",
-      "imdbRating": "6.8",
-      "genres": [
-        "Dramat",
-        "Kryminał",
-        "Tajemnica"
-      ]
-    },
-    {
-      "id": "tt33035373",
-      "type": "series",
-      "name": "Zabójcza przyjaźń",
-      "posterShape": "poster",
-      "description": "[Miniserial · 6 odc.]\n\nŻyjący w separacji małżonkowie — detektyw i reporterka — próbują rozwiązać zagadkę morderstwa, o którego dokonanie podejrzewają siebie nawzajem.",
-      "poster": "https://image.tmdb.org/t/p/w500/modJJ1o33Q037qRQDufiSe1p6L4.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/n4hJLZmBG8kZccNn7bNgBDsVQ6a.jpg",
-      "releaseInfo": "2026",
-      "imdbRating": "7.1",
-      "genres": [
-        "Dramat",
-        "Kryminał",
-        "Tajemnica"
-      ]
-    },
-    {
       "id": "tt30217222",
       "type": "series",
       "name": "Zabijaj uważnie",
@@ -447,18 +397,32 @@
       ]
     },
     {
-      "id": "tt14403178",
+      "id": "tt10638036",
       "type": "series",
-      "name": "Awantura",
+      "name": "Heartstopper",
       "posterShape": "poster",
-      "description": "[W trakcie · 2 sez.]\n\nIncydent przemocy drogowej między sfrustrowanym pracownikiem fizycznym i niespełnioną bizneswoman wywołuje konflikt, który stopniowo wyciąga z nich to, co najgorsze.",
-      "poster": "https://image.tmdb.org/t/p/w500/25ih0Xq2zWbxhhKxwhvswKYQyEr.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/2VHbof9yaNhovEnaancBkXEULCT.jpg",
-      "releaseInfo": "2023",
-      "imdbRating": "8.0",
+      "description": "[Anulowany · 3 sez.]\n\nW tym serialu o dorastaniu Charlie i Nick odkrywają, że być może łączy ich coś więcej niż tylko nietypowa przyjaźń.",
+      "poster": "https://image.tmdb.org/t/p/w500/dQc0QbDiHjGmWxTfKtBgYtS4bj5.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/8cpXau1LjYMBjiaHUS75JmlgGsU.jpg",
+      "releaseInfo": "2022",
+      "imdbRating": "8.5",
       "genres": [
-        "Komedia",
         "Dramat"
+      ]
+    },
+    {
+      "id": "tt15677150",
+      "type": "series",
+      "name": "Terapia bez trzymanki",
+      "posterShape": "poster",
+      "description": "[W trakcie · 3 sez.]\n\nJimmy nie radzi sobie po stracie żony, a musi wypełniać swoje obowiązki jako ojciec, przyjaciel i terapeuta. Postanawia wypróbować nową technikę, którą stosuje wobec wszystkich: brutalną szczerość, bez owijania w bawełnę. Czy Jimmy pomoże s",
+      "poster": "https://image.tmdb.org/t/p/w500/xESwtf3oIyEy9MmeTXaCf9XGmW4.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/hI9z1UuNhBthvkm3iJ8m3zv43Pf.jpg",
+      "releaseInfo": "2023",
+      "imdbRating": "8.2",
+      "genres": [
+        "Dramat",
+        "Komedia"
       ]
     },
     {
@@ -657,6 +621,20 @@
       ]
     },
     {
+      "id": "tt8749198",
+      "type": "series",
+      "name": "Daisy Jones & the Six",
+      "posterShape": "poster",
+      "description": "[Miniserial · 10 odc.]\n\nW 1977 roku Daisy Jones & The Six byli na szczycie. Mało znana grupa, na czele której stanęli temperamentni Daisy Jones i Billy Dunne, zdobyła światową sławę. A potem, po wyprzedanym koncercie w Soldier Field w Chicago, ogłosili koniec kari",
+      "poster": "https://image.tmdb.org/t/p/w500/ltfscPUljehY7IwGG85vij2TEbQ.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/37NYkXhZBGgRHCCXLbIQXoJZUYS.jpg",
+      "releaseInfo": "2023",
+      "imdbRating": "8.1",
+      "genres": [
+        "Dramat"
+      ]
+    },
+    {
       "id": "tt38821531",
       "type": "series",
       "name": "Moje 3 grosze",
@@ -671,20 +649,6 @@
         "Komedia",
         "Dramat",
         "Kryminał"
-      ]
-    },
-    {
-      "id": "tt8749198",
-      "type": "series",
-      "name": "Daisy Jones & the Six",
-      "posterShape": "poster",
-      "description": "[Miniserial · 10 odc.]\n\nW 1977 roku Daisy Jones & The Six byli na szczycie. Mało znana grupa, na czele której stanęli temperamentni Daisy Jones i Billy Dunne, zdobyła światową sławę. A potem, po wyprzedanym koncercie w Soldier Field w Chicago, ogłosili koniec kari",
-      "poster": "https://image.tmdb.org/t/p/w500/ltfscPUljehY7IwGG85vij2TEbQ.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/37NYkXhZBGgRHCCXLbIQXoJZUYS.jpg",
-      "releaseInfo": "2023",
-      "imdbRating": "8.1",
-      "genres": [
-        "Dramat"
       ]
     },
     {
@@ -941,6 +905,23 @@
       ]
     },
     {
+      "id": "tt29780951",
+      "type": "series",
+      "name": "Wild Cards",
+      "posterShape": "poster",
+      "description": "[W trakcie · 4 sez.]\n\nZuchwała oszustka i zdegradowany detektyw dostają szansę na odkupienie swoich win. Haczyk? Muszą znaleźć sposób na współpracę, wykorzystując swoje unikalne umiejętności do rozwiązywania przestępstw.",
+      "poster": "https://image.tmdb.org/t/p/w500/lIhkV9LNwViVD2bylPTFQvDD21e.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/iKQm68NeKhrQMV7sbP2Ivmtm1Uk.jpg",
+      "releaseInfo": "2024",
+      "imdbRating": "7.2",
+      "genres": [
+        "Dramat",
+        "Komedia",
+        "Tajemnica",
+        "Kryminał"
+      ]
+    },
+    {
       "id": "tt30955673",
       "type": "series",
       "name": "Dom Dawida",
@@ -986,23 +967,6 @@
       ]
     },
     {
-      "id": "tt29780951",
-      "type": "series",
-      "name": "Wild Cards",
-      "posterShape": "poster",
-      "description": "[W trakcie · 4 sez.]\n\nZuchwała oszustka i zdegradowany detektyw dostają szansę na odkupienie swoich win. Haczyk? Muszą znaleźć sposób na współpracę, wykorzystując swoje unikalne umiejętności do rozwiązywania przestępstw.",
-      "poster": "https://image.tmdb.org/t/p/w500/lIhkV9LNwViVD2bylPTFQvDD21e.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/iKQm68NeKhrQMV7sbP2Ivmtm1Uk.jpg",
-      "releaseInfo": "2024",
-      "imdbRating": "7.2",
-      "genres": [
-        "Dramat",
-        "Komedia",
-        "Tajemnica",
-        "Kryminał"
-      ]
-    },
-    {
       "id": "tt20285780",
       "type": "series",
       "name": "Spryciarz",
@@ -1035,6 +999,21 @@
       ]
     },
     {
+      "id": "tt26656917",
+      "type": "series",
+      "name": "Agencja",
+      "posterShape": "poster",
+      "description": "[W trakcie · 2 sez.]\n\nTajny agent CIA Martian otrzymuje rozkaz porzucenia życia pod przykrywką i powrotu na londyński posterunek. Kiedy miłość, którą porzucił, niespodziewanie pojawia się ponownie, ich romans rozpala się na nowo, stawiając jego karierę, prawdziw",
+      "poster": "https://image.tmdb.org/t/p/w500/uYbHqoWt2le4mQ1FVsEWRC8nFnX.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/o9gr7EoGPDU1IIv8Buzm2neklUM.jpg",
+      "releaseInfo": "2024",
+      "imdbRating": "7.6",
+      "genres": [
+        "Dramat",
+        "Tajemnica"
+      ]
+    },
+    {
       "id": "tt13062500",
       "type": "series",
       "name": "The Walking Dead: Daryl Dixon",
@@ -1048,21 +1027,6 @@
         "Sci-Fi & Fantasy",
         "Akcja i Przygoda",
         "Dramat"
-      ]
-    },
-    {
-      "id": "tt26656917",
-      "type": "series",
-      "name": "Agencja",
-      "posterShape": "poster",
-      "description": "[W trakcie · 2 sez.]\n\nTajny agent CIA Martian otrzymuje rozkaz porzucenia życia pod przykrywką i powrotu na londyński posterunek. Kiedy miłość, którą porzucił, niespodziewanie pojawia się ponownie, ich romans rozpala się na nowo, stawiając jego karierę, prawdziw",
-      "poster": "https://image.tmdb.org/t/p/w500/uYbHqoWt2le4mQ1FVsEWRC8nFnX.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/o9gr7EoGPDU1IIv8Buzm2neklUM.jpg",
-      "releaseInfo": "2024",
-      "imdbRating": "7.6",
-      "genres": [
-        "Dramat",
-        "Tajemnica"
       ]
     },
     {
@@ -1111,6 +1075,35 @@
       ]
     },
     {
+      "id": "tt13649112",
+      "type": "series",
+      "name": "Reniferek",
+      "posterShape": "poster",
+      "description": "[Miniserial · 7 odc.]\n\nUprzejmy gest komika wobec bezbronnej kobiety staje się początkiem obsesji, która może zrujnować życie ich obojga.",
+      "poster": "https://image.tmdb.org/t/p/w500/tN9OcbkAOPwHSr1sgMornZtQZBx.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/2qLYxCyxf4fim0X5OqM5FjZqWXu.jpg",
+      "releaseInfo": "2024",
+      "imdbRating": "7.7",
+      "genres": [
+        "Dramat"
+      ]
+    },
+    {
+      "id": "tt26933824",
+      "type": "series",
+      "name": "Nikt tego nie chce",
+      "posterShape": "poster",
+      "description": "[W trakcie · 3 sez.]\n\nAgnostyczna autorka podcastów o seksie i rabin świeżo po rozstaniu zakochują się w sobie, ale czy ich związek przetrwa w obliczu różnic w stylu życia i wścibskich rodzin?",
+      "poster": "https://image.tmdb.org/t/p/w500/mddftGrivK7hDrTK7t2cXfCH0Qn.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/77sozyYenyY1JraK6YzLfDlTMpp.jpg",
+      "releaseInfo": "2024",
+      "imdbRating": "7.7",
+      "genres": [
+        "Komedia",
+        "Dramat"
+      ]
+    },
+    {
       "id": "tt24069848",
       "type": "series",
       "name": "Świt Ameryki",
@@ -1127,18 +1120,19 @@
       ]
     },
     {
-      "id": "tt26933824",
+      "id": "tt17543592",
       "type": "series",
-      "name": "Nikt tego nie chce",
+      "name": "Will Trent",
       "posterShape": "poster",
-      "description": "[W trakcie · 3 sez.]\n\nAgnostyczna autorka podcastów o seksie i rabin świeżo po rozstaniu zakochują się w sobie, ale czy ich związek przetrwa w obliczu różnic w stylu życia i wścibskich rodzin?",
-      "poster": "https://image.tmdb.org/t/p/w500/mddftGrivK7hDrTK7t2cXfCH0Qn.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/77sozyYenyY1JraK6YzLfDlTMpp.jpg",
-      "releaseInfo": "2024",
+      "description": "[W trakcie · 5 sez.]\n\nAgent specjalny Will Trent z Biura Śledczego Georgii (GBI) po narodzinach został porzucony i musiał przejść przez trudny okres dojrzewania w przeciążonym systemie opieki zastępczej w Atlancie. Jednak teraz, wiedziony determinacją, by wykorz",
+      "poster": "https://image.tmdb.org/t/p/w500/qG5O46gUxxYGImld03tl2zLhvrg.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/9pGzG5CYx2XM8JFFQvMk9Z3z9ze.jpg",
+      "releaseInfo": "2023",
       "imdbRating": "7.7",
       "genres": [
-        "Komedia",
-        "Dramat"
+        "Kryminał",
+        "Dramat",
+        "Komedia"
       ]
     }
   ]

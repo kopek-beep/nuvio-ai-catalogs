@@ -1,6 +1,22 @@
 {
   "metas": [
     {
+      "id": "tt4574334",
+      "type": "series",
+      "name": "Stranger Things",
+      "posterShape": "poster",
+      "description": "[Zakończony · 5 sez.]\n\nW małym miasteczku znika chłopiec. Wkrótce mieszkańcy odkrywają tajemnicę sekretnych eksperymentów, przerażających sił nadprzyrodzonych i małej dziwnej dziewczynki.",
+      "poster": "https://image.tmdb.org/t/p/w500/uOOtwVbSr4QDjAGIifLDwpb2Pdl.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/9P4IIMYY3HifqeruZq0ZZ9g7YUi.jpg",
+      "releaseInfo": "2016",
+      "imdbRating": "8.6",
+      "genres": [
+        "Akcja i Przygoda",
+        "Tajemnica",
+        "Sci-Fi & Fantasy"
+      ]
+    },
+    {
       "id": "tt1844624",
       "type": "series",
       "name": "American Horror Story",
@@ -28,22 +44,6 @@
       "imdbRating": "8.4",
       "genres": [
         "Dramat",
-        "Tajemnica",
-        "Sci-Fi & Fantasy"
-      ]
-    },
-    {
-      "id": "tt4574334",
-      "type": "series",
-      "name": "Stranger Things",
-      "posterShape": "poster",
-      "description": "[Zakończony · 5 sez.]\n\nW małym miasteczku znika chłopiec. Wkrótce mieszkańcy odkrywają tajemnicę sekretnych eksperymentów, przerażających sił nadprzyrodzonych i małej dziwnej dziewczynki.",
-      "poster": "https://image.tmdb.org/t/p/w500/uOOtwVbSr4QDjAGIifLDwpb2Pdl.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/9P4IIMYY3HifqeruZq0ZZ9g7YUi.jpg",
-      "releaseInfo": "2016",
-      "imdbRating": "8.6",
-      "genres": [
-        "Akcja i Przygoda",
         "Tajemnica",
         "Sci-Fi & Fantasy"
       ]
@@ -131,18 +131,18 @@
       ]
     },
     {
-      "id": "tt3107288",
+      "id": "tt1190634",
       "type": "series",
-      "name": "Flash",
+      "name": "The Boys",
       "posterShape": "poster",
-      "description": "[Zakończony · 9 sez.]\n\nMłody naukowiec w wyniku eksplozji laboratorium i porażenia piorunem zostaje obdarzony niesamowitą szybkością, którą wykorzystuje do walki ze złem.",
-      "poster": "https://image.tmdb.org/t/p/w500/yZevl2vHQgmosfwUdVNzviIfaWS.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/gFkHcIh7iE5G0oVOgpmY8ONQjhl.jpg",
-      "releaseInfo": "2014",
-      "imdbRating": "7.4",
+      "description": "[Zakończony · 5 sez.]\n\nProdukcja jest oparta na popularnej serii komiksów autorstwa Gartha Ennisa oraz Daricka Robertsona. Serial opowiada historię tytułowej, tajnej grupy agentów, która została powołana, aby kontrolować zachowania superbohaterów, które stają się",
+      "poster": "https://image.tmdb.org/t/p/w500/in1R2dDc421JxsoRWaIIAqVI2KE.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/bq28ajZaoMyzEIm6REelqyqtEDZ.jpg",
+      "releaseInfo": "2019",
+      "imdbRating": "8.5",
       "genres": [
-        "Dramat",
-        "Sci-Fi & Fantasy"
+        "Sci-Fi & Fantasy",
+        "Akcja i Przygoda"
       ]
     },
     {
@@ -163,19 +163,17 @@
       ]
     },
     {
-      "id": "tt0158552",
+      "id": "tt3107288",
       "type": "series",
-      "name": "Czarodziejki",
+      "name": "Flash",
       "posterShape": "poster",
-      "description": "[Zakończony · 8 sez.]\n\nSerial opowiada o przygodach trzech sióstr czarownic mieszkających w San Francisco. Jak to czarownice posiadają nadprzyrodzone moce, które pomagają im w walce z siłami zła (każda dysponuje innymi zdolnościami). Oprócz problemów z czarownika",
-      "poster": "https://image.tmdb.org/t/p/w500/z4bPJ1BWU2EtV69NII2GVvsugQ2.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/ueZFcwAUvkjyAB9beaiqJyg0M8H.jpg",
-      "releaseInfo": "1998",
-      "imdbRating": "7.2",
+      "description": "[Zakończony · 9 sez.]\n\nMłody naukowiec w wyniku eksplozji laboratorium i porażenia piorunem zostaje obdarzony niesamowitą szybkością, którą wykorzystuje do walki ze złem.",
+      "poster": "https://image.tmdb.org/t/p/w500/yZevl2vHQgmosfwUdVNzviIfaWS.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/gFkHcIh7iE5G0oVOgpmY8ONQjhl.jpg",
+      "releaseInfo": "2014",
+      "imdbRating": "7.4",
       "genres": [
-        "Komedia",
         "Dramat",
-        "Tajemnica",
         "Sci-Fi & Fantasy"
       ]
     },
@@ -192,6 +190,23 @@
       "genres": [
         "Dramat",
         "Akcja i Przygoda",
+        "Sci-Fi & Fantasy"
+      ]
+    },
+    {
+      "id": "tt0158552",
+      "type": "series",
+      "name": "Czarodziejki",
+      "posterShape": "poster",
+      "description": "[Zakończony · 8 sez.]\n\nSerial opowiada o przygodach trzech sióstr czarownic mieszkających w San Francisco. Jak to czarownice posiadają nadprzyrodzone moce, które pomagają im w walce z siłami zła (każda dysponuje innymi zdolnościami). Oprócz problemów z czarownika",
+      "poster": "https://image.tmdb.org/t/p/w500/z4bPJ1BWU2EtV69NII2GVvsugQ2.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/ueZFcwAUvkjyAB9beaiqJyg0M8H.jpg",
+      "releaseInfo": "1998",
+      "imdbRating": "7.2",
+      "genres": [
+        "Komedia",
+        "Dramat",
+        "Tajemnica",
         "Sci-Fi & Fantasy"
       ]
     },
@@ -245,6 +260,22 @@
       ]
     },
     {
+      "id": "tt1520211",
+      "type": "series",
+      "name": "The Walking Dead",
+      "posterShape": "poster",
+      "description": "[Zakończony · 11 sez.]\n\nSerial opowiada o czasie następującym po pandemicznej apokalipsie, po której świat opanowały zombie. Szeryf Rick Grimes podróżuje wraz z rodziną i z garstką ocalałych, w bezustannym poszukiwaniu bezpiecznego schronienia. Ciągła presja oraz",
+      "poster": "https://image.tmdb.org/t/p/w500/hvc6eue1ZWh6RTY7nkCG6OzrQxU.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/rAOjnEFTuNysY7bot8zonhImGMh.jpg",
+      "releaseInfo": "2010",
+      "imdbRating": "8.1",
+      "genres": [
+        "Akcja i Przygoda",
+        "Dramat",
+        "Sci-Fi & Fantasy"
+      ]
+    },
+    {
       "id": "tt1119644",
       "type": "series",
       "name": "Fringe: Na granicy światów",
@@ -261,18 +292,18 @@
       ]
     },
     {
-      "id": "tt1190634",
+      "id": "tt14688458",
       "type": "series",
-      "name": "The Boys",
+      "name": "Silos",
       "posterShape": "poster",
-      "description": "[Zakończony · 5 sez.]\n\nProdukcja jest oparta na popularnej serii komiksów autorstwa Gartha Ennisa oraz Daricka Robertsona. Serial opowiada historię tytułowej, tajnej grupy agentów, która została powołana, aby kontrolować zachowania superbohaterów, które stają się",
-      "poster": "https://image.tmdb.org/t/p/w500/in1R2dDc421JxsoRWaIIAqVI2KE.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/bq28ajZaoMyzEIm6REelqyqtEDZ.jpg",
-      "releaseInfo": "2019",
-      "imdbRating": "8.5",
+      "description": "[W trakcie · 4 sez.]\n\nW zniszczonym, toksycznym świecie przyszłości tysiące ludzi żyją w ogromnym podziemnym silosie. Kiedy jego szeryf łamie podstawową zasadę, a mieszkańcy giną w tajemniczych okolicznościach, mechaniczka Juliette zaczyna odkrywać szokujące sek",
+      "poster": "https://image.tmdb.org/t/p/w500/fzN2naS1KjKmTyyjXPNGkxG3mzY.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/lfxJ4XNXClsJTKhweJtV4644lya.jpg",
+      "releaseInfo": "2023",
+      "imdbRating": "8.1",
       "genres": [
         "Sci-Fi & Fantasy",
-        "Akcja i Przygoda"
+        "Dramat"
       ]
     },
     {
@@ -289,22 +320,6 @@
         "Sci-Fi & Fantasy",
         "Akcja i Przygoda",
         "Dramat"
-      ]
-    },
-    {
-      "id": "tt1520211",
-      "type": "series",
-      "name": "The Walking Dead",
-      "posterShape": "poster",
-      "description": "[Zakończony · 11 sez.]\n\nSerial opowiada o czasie następującym po pandemicznej apokalipsie, po której świat opanowały zombie. Szeryf Rick Grimes podróżuje wraz z rodziną i z garstką ocalałych, w bezustannym poszukiwaniu bezpiecznego schronienia. Ciągła presja oraz",
-      "poster": "https://image.tmdb.org/t/p/w500/hvc6eue1ZWh6RTY7nkCG6OzrQxU.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/rAOjnEFTuNysY7bot8zonhImGMh.jpg",
-      "releaseInfo": "2010",
-      "imdbRating": "8.1",
-      "genres": [
-        "Akcja i Przygoda",
-        "Dramat",
-        "Sci-Fi & Fantasy"
       ]
     },
     {
@@ -338,6 +353,21 @@
         "Animacja",
         "Dramat",
         "War & Politics"
+      ]
+    },
+    {
+      "id": "tt3006802",
+      "type": "series",
+      "name": "Outlander",
+      "posterShape": "poster",
+      "description": "[Zakończony · 8 sez.]\n\nProdukcja łącząca kilka gatunków: romans, science fiction, historię i przygodę, która rozgrywa się w dwóch okresach historycznych. Główną bohaterką jest Claire – pielęgniarka opiekująca się rannymi żołnierzami podczas II wojny światowej, kt",
+      "poster": "https://image.tmdb.org/t/p/w500/oftZNfyTVNU7IfOqoGLoT8MGvNs.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/nf3Vlxm3C9U1aKUUQHmKFZmxPSc.jpg",
+      "releaseInfo": "2014",
+      "imdbRating": "8.3",
+      "genres": [
+        "Dramat",
+        "Sci-Fi & Fantasy"
       ]
     }
   ]

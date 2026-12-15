@@ -1,11 +1,27 @@
 {
   "metas": [
     {
+      "id": "tt0482571",
+      "type": "movie",
+      "name": "Prestiż",
+      "posterShape": "poster",
+      "description": "✨ AI Pick: Intrygujący, metodyczny dramat psychologiczny o niszczycielskiej obsesji i rywalizacji.\n\nTajemnicza opowieść o dwóch iluzjonistach między którymi rodzi się zażarta rywalizacja, która przeradza się w wojnę na sztuczki i nieposkromione pragnienie odkrycia tajemnic zawodowych rywala. Gdy nadchodzi chwila konfrontacji obu bohaterów",
+      "poster": "https://image.tmdb.org/t/p/w500/osBXpsFTRtpXpnxo81XRceymWNj.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/yaExZh6qE2cfyK3o4kAMEq0mkgy.jpg",
+      "releaseInfo": "2006",
+      "imdbRating": "8.5",
+      "genres": [
+        "Dramat",
+        "Tajemnica",
+        "Sci-Fi"
+      ]
+    },
+    {
       "id": "tt0083658",
       "type": "movie",
       "name": "Łowca androidów",
       "posterShape": "poster",
-      "description": "✨ AI Pick: Ponury, egzystencjalny neo-noir w brudnym świecie przyszłości, zmuszający do głębokiej refleksji.\n\n\"Blade Runner\" opowiada o historii jednego z Łowców Androidów, Ricka Deckarda. Replikanci, bo tak nazwano tych androidów, byli używani do niebezpiecznych badań i kolonizacji innych planet. Po krwawym buncie zespołu androidów na pozaziemskie",
+      "description": "✨ AI Pick: Klasyczny, melancholijny cyberpunkowy noir o głębokim podłożu egzystencjalnym.\n\n\"Blade Runner\" opowiada o historii jednego z Łowców Androidów, Ricka Deckarda. Replikanci, bo tak nazwano tych androidów, byli używani do niebezpiecznych badań i kolonizacji innych planet. Po krwawym buncie zespołu androidów na pozaziemskie",
       "poster": "https://image.tmdb.org/t/p/w500/ulibbSdDYniRyx110vhrJyNd3GL.jpg",
       "background": "https://image.tmdb.org/t/p/w1280/2spEHYDcyE9r9mS7AFEscfKVDzO.jpg",
       "releaseInfo": "1982",
@@ -21,7 +37,7 @@
       "type": "movie",
       "name": "Obcy: 8 pasażer Nostromo",
       "posterShape": "poster",
-      "description": "✨ AI Pick: Surowy, robotniczy realizm w kosmosie przeradzający się w klaustrofobiczny koszmar przetrwania.\n\nW pierwszym rozdziale przerażającej sagi \"Obcy\", załoga statku Nostromo odpowiada na sygnał wołania o pomoc pochodzący z opustoszałej planety i odkrywa śmiercionośną formę życia, która wykorzystuje ludzkie ciało do swego rozwoju. Teraz wszy",
+      "description": "✨ AI Pick: Klaustrofobiczny, gęsty thriller science-fiction o walce z bezwzględnym zagrożeniem.\n\nW pierwszym rozdziale przerażającej sagi \"Obcy\", załoga statku Nostromo odpowiada na sygnał wołania o pomoc pochodzący z opustoszałej planety i odkrywa śmiercionośną formę życia, która wykorzystuje ludzkie ciało do swego rozwoju. Teraz wszy",
       "poster": "https://image.tmdb.org/t/p/w500/nJmcM3Kw0vOeaErYu9pIzKs9ZRW.jpg",
       "background": "https://image.tmdb.org/t/p/w1280/gZbcm1ADEXuxs1TsBVOBdk4heGI.jpg",
       "releaseInfo": "1979",
@@ -32,35 +48,18 @@
       ]
     },
     {
-      "id": "tt0482571",
+      "id": "tt0133093",
       "type": "movie",
-      "name": "Prestiż",
+      "name": "Matrix",
       "posterShape": "poster",
-      "description": "✨ AI Pick: Ponura i precyzyjnie skonstruowana opowieść o destrukcyjnej obsesji i cenie poświęcenia.\n\nTajemnicza opowieść o dwóch iluzjonistach między którymi rodzi się zażarta rywalizacja, która przeradza się w wojnę na sztuczki i nieposkromione pragnienie odkrycia tajemnic zawodowych rywala. Gdy nadchodzi chwila konfrontacji obu bohaterów",
-      "poster": "https://image.tmdb.org/t/p/w500/osBXpsFTRtpXpnxo81XRceymWNj.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/yaExZh6qE2cfyK3o4kAMEq0mkgy.jpg",
-      "releaseInfo": "2006",
-      "imdbRating": "8.5",
+      "description": "Thomas Anderson wiedzie podwójne życie - na co dzień pracuje w koncernie Meta Cortechs jako programista, prywatnie jest genialnym hackerem, działającym pod nickiem Neo. Pewnego dnia nawiązuje z nim kontakt tajemniczy Morfeusz - człowiek, kt",
+      "poster": "https://image.tmdb.org/t/p/w500/xiCMLkZOVlxFbvWJMHuf4FJvnuX.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/tlm8UkiQsitc8rSuIAscQDCnP8d.jpg",
+      "releaseInfo": "1999",
+      "imdbRating": "8.7",
       "genres": [
-        "Dramat",
-        "Tajemnica",
+        "Akcja",
         "Sci-Fi"
-      ]
-    },
-    {
-      "id": "tt0062622",
-      "type": "movie",
-      "name": "2001: Odyseja kosmiczna",
-      "posterShape": "poster",
-      "description": "\"2001: Odyseja kosmiczna\" to wyprawa w krainę jutra, mapa ludzkiego przeznaczenia, droga do nieskończoności i fascynująca opowieść o starciu człowieka z maszyną - arcydzieło sztuki filmowej, które wyróżniono Oscarem za efekty specjalne. Ins",
-      "poster": "https://image.tmdb.org/t/p/w500/z5m9wsdN9qDP3zrxAiB76Zmui1q.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/w5IDXtifKntw0ajv2co7jFlTQDM.jpg",
-      "releaseInfo": "1968",
-      "imdbRating": "8.3",
-      "genres": [
-        "Sci-Fi",
-        "Tajemnica",
-        "Przygodowy"
       ]
     },
     {
@@ -79,48 +78,17 @@
       ]
     },
     {
-      "id": "tt1375666",
+      "id": "tt0076759",
       "type": "movie",
-      "name": "Incepcja",
+      "name": "Gwiezdne wojny",
       "posterShape": "poster",
-      "description": "Dom Cobb jest niezwykle sprawnym złodziejem, mistrzem w wydobywaniu wartościowych sekretów ukrytych głęboko w świadomości podczas fazy snu, kiedy umysł jest najbardziej wrażliwy. Wyjątkowe umiejętności Cobba uczyniły z niego ważnego gracza",
-      "poster": "https://image.tmdb.org/t/p/w500/efvcvRgOAZgFC2hrPUa6YqrE1KG.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/8ZTVqvKDQ8emSGUEMjsS4yHAwrp.jpg",
-      "releaseInfo": "2010",
-      "imdbRating": "8.8",
-      "genres": [
-        "Akcja",
-        "Sci-Fi",
-        "Kryminał"
-      ]
-    },
-    {
-      "id": "tt0088763",
-      "type": "movie",
-      "name": "Powrót do przyszłości",
-      "posterShape": "poster",
-      "description": "Połowa lat 80, miasteczko Hill Valley... Młody, sympatyczny Marty (Michael J. Fox) przyjaźni się z pewnym osobliwym, starszym człowiekiem, doktorem Emmetem Brownem (Christopher Lloyd). Kiedy Marty przenosi się w czasie za pomocą wehikułu cz",
-      "poster": "https://image.tmdb.org/t/p/w500/2fEoQxuMRzebtqwHICuyM6B0HTH.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/5bzPWQ2dFUl2aZKkp7ILJVVkRed.jpg",
-      "releaseInfo": "1985",
-      "imdbRating": "8.5",
+      "description": "Gwiezdne wojny: Część IV - Nowa nadzieja  Rycerze Jedi zostali wytępieni, a Imperium żelazną ręka sprawuje rządy nad całą galaktyką. Mała grupa Rebeliantów podejmuje walkę kradnąc tajne plany najpotężniejszej broni Imperium - tzw. Gwiazdy Ś",
+      "poster": "https://image.tmdb.org/t/p/w500/A9GSgK58GgzllTIi7eZ2BjqvOwF.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/zqkmTXzjkAgXmEWLRsY4UpTWCeo.jpg",
+      "releaseInfo": "1977",
+      "imdbRating": "8.6",
       "genres": [
         "Przygodowy",
-        "Komedia",
-        "Sci-Fi"
-      ]
-    },
-    {
-      "id": "tt0133093",
-      "type": "movie",
-      "name": "Matrix",
-      "posterShape": "poster",
-      "description": "Thomas Anderson wiedzie podwójne życie - na co dzień pracuje w koncernie Meta Cortechs jako programista, prywatnie jest genialnym hackerem, działającym pod nickiem Neo. Pewnego dnia nawiązuje z nim kontakt tajemniczy Morfeusz - człowiek, kt",
-      "poster": "https://image.tmdb.org/t/p/w500/xiCMLkZOVlxFbvWJMHuf4FJvnuX.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/tlm8UkiQsitc8rSuIAscQDCnP8d.jpg",
-      "releaseInfo": "1999",
-      "imdbRating": "8.7",
-      "genres": [
         "Akcja",
         "Sci-Fi"
       ]
@@ -141,34 +109,34 @@
       ]
     },
     {
-      "id": "tt0076759",
+      "id": "tt0088763",
       "type": "movie",
-      "name": "Gwiezdne wojny",
+      "name": "Powrót do przyszłości",
       "posterShape": "poster",
-      "description": "Gwiezdne wojny: Część IV - Nowa nadzieja  Rycerze Jedi zostali wytępieni, a Imperium żelazną ręka sprawuje rządy nad całą galaktyką. Mała grupa Rebeliantów podejmuje walkę kradnąc tajne plany najpotężniejszej broni Imperium - tzw. Gwiazdy Ś",
-      "poster": "https://image.tmdb.org/t/p/w500/A9GSgK58GgzllTIi7eZ2BjqvOwF.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/zqkmTXzjkAgXmEWLRsY4UpTWCeo.jpg",
-      "releaseInfo": "1977",
-      "imdbRating": "8.6",
+      "description": "Połowa lat 80, miasteczko Hill Valley... Młody, sympatyczny Marty (Michael J. Fox) przyjaźni się z pewnym osobliwym, starszym człowiekiem, doktorem Emmetem Brownem (Christopher Lloyd). Kiedy Marty przenosi się w czasie za pomocą wehikułu cz",
+      "poster": "https://image.tmdb.org/t/p/w500/2fEoQxuMRzebtqwHICuyM6B0HTH.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/5bzPWQ2dFUl2aZKkp7ILJVVkRed.jpg",
+      "releaseInfo": "1985",
+      "imdbRating": "8.5",
       "genres": [
         "Przygodowy",
-        "Akcja",
+        "Komedia",
         "Sci-Fi"
       ]
     },
     {
-      "id": "tt0499549",
+      "id": "tt0062622",
       "type": "movie",
-      "name": "Avatar",
+      "name": "2001: Odyseja kosmiczna",
       "posterShape": "poster",
-      "description": "Rok 2154. Jake Sully, sparaliżowany były żołnierz piechoty morskiej, otrzymuje szansę odzyskania zdrowego ciała. Musi jednak wziąć udział w specjalnym programie militarnym. Ma trafić na Pandorę, planetę zamieszkiwaną przez Na'vi - człekopod",
-      "poster": "https://image.tmdb.org/t/p/w500/6DfNtptjkIrevq4mDAB0XDXT0NO.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/vL5LR6WdxWPjLPFRLe133jXWsh5.jpg",
-      "releaseInfo": "2009",
-      "imdbRating": "7.9",
+      "description": "\"2001: Odyseja kosmiczna\" to wyprawa w krainę jutra, mapa ludzkiego przeznaczenia, droga do nieskończoności i fascynująca opowieść o starciu człowieka z maszyną - arcydzieło sztuki filmowej, które wyróżniono Oscarem za efekty specjalne. Ins",
+      "poster": "https://image.tmdb.org/t/p/w500/z5m9wsdN9qDP3zrxAiB76Zmui1q.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/w5IDXtifKntw0ajv2co7jFlTQDM.jpg",
+      "releaseInfo": "1968",
+      "imdbRating": "8.3",
       "genres": [
         "Sci-Fi",
-        "Akcja",
+        "Tajemnica",
         "Przygodowy"
       ]
     },
@@ -186,6 +154,38 @@
         "Horror",
         "Tajemnica",
         "Sci-Fi"
+      ]
+    },
+    {
+      "id": "tt35538033",
+      "type": "movie",
+      "name": "Resident Evil",
+      "posterShape": "poster",
+      "description": "Bryan pracuje jako kurier medyczny, przewożąc organy między szpitalami na potrzeby przeszczepów. Późną zimową nocą otrzymuje zlecenie dostarczenia pojemnika do szpitala Raccoon General Hospital w Raccoon City w Kolorado. Podczas jazdy przez",
+      "poster": "https://image.tmdb.org/t/p/w500/gAgWJhUSQWCgtKR8170nMkYlBda.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/vqNSvCFknXObgqn7nOFrJVEeGht.jpg",
+      "releaseInfo": "2026",
+      "imdbRating": "7.4",
+      "genres": [
+        "Horror",
+        "Sci-Fi",
+        "Przygodowy"
+      ]
+    },
+    {
+      "id": "tt0499549",
+      "type": "movie",
+      "name": "Avatar",
+      "posterShape": "poster",
+      "description": "Rok 2154. Jake Sully, sparaliżowany były żołnierz piechoty morskiej, otrzymuje szansę odzyskania zdrowego ciała. Musi jednak wziąć udział w specjalnym programie militarnym. Ma trafić na Pandorę, planetę zamieszkiwaną przez Na'vi - człekopod",
+      "poster": "https://image.tmdb.org/t/p/w500/6DfNtptjkIrevq4mDAB0XDXT0NO.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/vL5LR6WdxWPjLPFRLe133jXWsh5.jpg",
+      "releaseInfo": "2009",
+      "imdbRating": "7.9",
+      "genres": [
+        "Sci-Fi",
+        "Akcja",
+        "Przygodowy"
       ]
     },
     {

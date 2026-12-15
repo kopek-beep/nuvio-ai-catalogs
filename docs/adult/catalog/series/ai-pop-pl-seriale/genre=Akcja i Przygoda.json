@@ -1,22 +1,6 @@
 {
   "metas": [
     {
-      "id": "tt5622316",
-      "type": "series",
-      "name": "The Chosen. Wybrani",
-      "posterShape": "poster",
-      "description": "[W trakcie · 7 sez.]\n\nCharyzmatyczny rybak walczący z długiem, piękna kobieta zmagająca się z demonami i utalentowany księgowy wykluczony ze społeczeństwa. Oni jako pierwsi spotykają Jezusa, który dokonując cudów, rozpoczyna swoją misję, aby zmienić świat. Jeszc",
-      "poster": "https://image.tmdb.org/t/p/w500/nr0r7YTn1l84KLG1iCSO5ofHTvO.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/2YQFwn9aF7huTFHxn9lFTAn14F.jpg",
-      "releaseInfo": "2019",
-      "imdbRating": "9.1",
-      "genres": [
-        "Akcja i Przygoda",
-        "Familijny",
-        "Dramat"
-      ]
-    },
-    {
       "id": "tt4574334",
       "type": "series",
       "name": "Stranger Things",
@@ -46,6 +30,22 @@
         "Kryminał",
         "Dramat",
         "Akcja i Przygoda"
+      ]
+    },
+    {
+      "id": "tt5622316",
+      "type": "series",
+      "name": "The Chosen. Wybrani",
+      "posterShape": "poster",
+      "description": "[W trakcie · 7 sez.]\n\nCharyzmatyczny rybak walczący z długiem, piękna kobieta zmagająca się z demonami i utalentowany księgowy wykluczony ze społeczeństwa. Oni jako pierwsi spotykają Jezusa, który dokonując cudów, rozpoczyna swoją misję, aby zmienić świat. Jeszc",
+      "poster": "https://image.tmdb.org/t/p/w500/nr0r7YTn1l84KLG1iCSO5ofHTvO.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/2YQFwn9aF7huTFHxn9lFTAn14F.jpg",
+      "releaseInfo": "2019",
+      "imdbRating": "9.1",
+      "genres": [
+        "Akcja i Przygoda",
+        "Familijny",
+        "Dramat"
       ]
     },
     {
@@ -82,6 +82,21 @@
       ]
     },
     {
+      "id": "tt1190634",
+      "type": "series",
+      "name": "The Boys",
+      "posterShape": "poster",
+      "description": "[Zakończony · 5 sez.]\n\nProdukcja jest oparta na popularnej serii komiksów autorstwa Gartha Ennisa oraz Daricka Robertsona. Serial opowiada historię tytułowej, tajnej grupy agentów, która została powołana, aby kontrolować zachowania superbohaterów, które stają się",
+      "poster": "https://image.tmdb.org/t/p/w500/in1R2dDc421JxsoRWaIIAqVI2KE.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/bq28ajZaoMyzEIm6REelqyqtEDZ.jpg",
+      "releaseInfo": "2019",
+      "imdbRating": "8.5",
+      "genres": [
+        "Sci-Fi & Fantasy",
+        "Akcja i Przygoda"
+      ]
+    },
+    {
       "id": "tt4834232",
       "type": "series",
       "name": "Critical Role",
@@ -95,22 +110,6 @@
         "Sci-Fi & Fantasy",
         "Akcja i Przygoda",
         "Komedia",
-        "Dramat"
-      ]
-    },
-    {
-      "id": "tt7491982",
-      "type": "series",
-      "name": "FBI",
-      "posterShape": "poster",
-      "description": "[W trakcie · 9 sez.]\n\nSeria przedstawia pracę FBI, stacjonującego w Nowym Jorku. Głównymi bohaterami są agentka specjalna Maggie Bell oraz jej partner Omar Adom, którzy dzielnie walczą z nowojorską przestępczością.",
-      "poster": "https://image.tmdb.org/t/p/w500/br3xWBUu7W0dXsMev0XXVvoMxuE.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/j9nU0GHNakbQhoFCDE61OrvMjTC.jpg",
-      "releaseInfo": "2018",
-      "imdbRating": "7.1",
-      "genres": [
-        "Kryminał",
-        "Akcja i Przygoda",
         "Dramat"
       ]
     },
@@ -180,34 +179,19 @@
       ]
     },
     {
-      "id": "tt1190634",
+      "id": "tt1520211",
       "type": "series",
-      "name": "The Boys",
+      "name": "The Walking Dead",
       "posterShape": "poster",
-      "description": "[Zakończony · 5 sez.]\n\nProdukcja jest oparta na popularnej serii komiksów autorstwa Gartha Ennisa oraz Daricka Robertsona. Serial opowiada historię tytułowej, tajnej grupy agentów, która została powołana, aby kontrolować zachowania superbohaterów, które stają się",
-      "poster": "https://image.tmdb.org/t/p/w500/in1R2dDc421JxsoRWaIIAqVI2KE.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/bq28ajZaoMyzEIm6REelqyqtEDZ.jpg",
-      "releaseInfo": "2019",
-      "imdbRating": "8.5",
-      "genres": [
-        "Sci-Fi & Fantasy",
-        "Akcja i Przygoda"
-      ]
-    },
-    {
-      "id": "tt0455275",
-      "type": "series",
-      "name": "Skazany na śmierć",
-      "posterShape": "poster",
-      "description": "[Zakończony · 5 sez.]\n\nMłodszy brat skazanego na śmierć więźnia z Fox River postanawia go uratować. Pozoruje napad na bank, by trafić do tego samego zakładu karnego.",
-      "poster": "https://image.tmdb.org/t/p/w500/yEGWKfCNn2nbe7V94WJ3c4Om6p0.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/n3Brk7roueE9HOwVmYlJx5j462g.jpg",
-      "releaseInfo": "2005",
-      "imdbRating": "8.3",
+      "description": "[Zakończony · 11 sez.]\n\nSerial opowiada o czasie następującym po pandemicznej apokalipsie, po której świat opanowały zombie. Szeryf Rick Grimes podróżuje wraz z rodziną i z garstką ocalałych, w bezustannym poszukiwaniu bezpiecznego schronienia. Ciągła presja oraz",
+      "poster": "https://image.tmdb.org/t/p/w500/hvc6eue1ZWh6RTY7nkCG6OzrQxU.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/rAOjnEFTuNysY7bot8zonhImGMh.jpg",
+      "releaseInfo": "2010",
+      "imdbRating": "8.1",
       "genres": [
         "Akcja i Przygoda",
-        "Kryminał",
-        "Dramat"
+        "Dramat",
+        "Sci-Fi & Fantasy"
       ]
     },
     {
@@ -227,19 +211,35 @@
       ]
     },
     {
-      "id": "tt1520211",
+      "id": "tt7491982",
       "type": "series",
-      "name": "The Walking Dead",
+      "name": "FBI",
       "posterShape": "poster",
-      "description": "[Zakończony · 11 sez.]\n\nSerial opowiada o czasie następującym po pandemicznej apokalipsie, po której świat opanowały zombie. Szeryf Rick Grimes podróżuje wraz z rodziną i z garstką ocalałych, w bezustannym poszukiwaniu bezpiecznego schronienia. Ciągła presja oraz",
-      "poster": "https://image.tmdb.org/t/p/w500/hvc6eue1ZWh6RTY7nkCG6OzrQxU.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/rAOjnEFTuNysY7bot8zonhImGMh.jpg",
-      "releaseInfo": "2010",
-      "imdbRating": "8.1",
+      "description": "[W trakcie · 9 sez.]\n\nSeria przedstawia pracę FBI, stacjonującego w Nowym Jorku. Głównymi bohaterami są agentka specjalna Maggie Bell oraz jej partner Omar Adom, którzy dzielnie walczą z nowojorską przestępczością.",
+      "poster": "https://image.tmdb.org/t/p/w500/br3xWBUu7W0dXsMev0XXVvoMxuE.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/j9nU0GHNakbQhoFCDE61OrvMjTC.jpg",
+      "releaseInfo": "2018",
+      "imdbRating": "7.1",
+      "genres": [
+        "Kryminał",
+        "Akcja i Przygoda",
+        "Dramat"
+      ]
+    },
+    {
+      "id": "tt0455275",
+      "type": "series",
+      "name": "Skazany na śmierć",
+      "posterShape": "poster",
+      "description": "[Zakończony · 5 sez.]\n\nMłodszy brat skazanego na śmierć więźnia z Fox River postanawia go uratować. Pozoruje napad na bank, by trafić do tego samego zakładu karnego.",
+      "poster": "https://image.tmdb.org/t/p/w500/yEGWKfCNn2nbe7V94WJ3c4Om6p0.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/n3Brk7roueE9HOwVmYlJx5j462g.jpg",
+      "releaseInfo": "2005",
+      "imdbRating": "8.3",
       "genres": [
         "Akcja i Przygoda",
-        "Dramat",
-        "Sci-Fi & Fantasy"
+        "Kryminał",
+        "Dramat"
       ]
     },
     {
@@ -275,24 +275,6 @@
       ]
     },
     {
-      "id": "tt0458290",
-      "type": "series",
-      "name": "Gwiezdne wojny. Wojny klonów",
-      "posterShape": "poster",
-      "description": "[Zakończony · 7 sez.]\n\nYoda, Obi-Wan Kenobi, Anakin Skywalker, Mistrz Windu i inni Rycerze Jedi przewodzą Wielkiej Armii Republiki przeciwko armii droidów Separatystów.",
-      "poster": "https://image.tmdb.org/t/p/w500/xDP12TfIuiN12eZe1wjP9ualjK.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/m6eRgkR1KC6Mr6gKx6gKCzSn6vD.jpg",
-      "releaseInfo": "2008",
-      "imdbRating": "8.5",
-      "genres": [
-        "Akcja i Przygoda",
-        "Sci-Fi & Fantasy",
-        "Animacja",
-        "Dramat",
-        "War & Politics"
-      ]
-    },
-    {
       "id": "tt1865718",
       "type": "series",
       "name": "Wodogrzmoty małe",
@@ -308,6 +290,24 @@
         "Komedia",
         "Tajemnica",
         "Familijny"
+      ]
+    },
+    {
+      "id": "tt0458290",
+      "type": "series",
+      "name": "Gwiezdne wojny. Wojny klonów",
+      "posterShape": "poster",
+      "description": "[Zakończony · 7 sez.]\n\nYoda, Obi-Wan Kenobi, Anakin Skywalker, Mistrz Windu i inni Rycerze Jedi przewodzą Wielkiej Armii Republiki przeciwko armii droidów Separatystów.",
+      "poster": "https://image.tmdb.org/t/p/w500/xDP12TfIuiN12eZe1wjP9ualjK.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/m6eRgkR1KC6Mr6gKx6gKCzSn6vD.jpg",
+      "releaseInfo": "2008",
+      "imdbRating": "8.5",
+      "genres": [
+        "Akcja i Przygoda",
+        "Sci-Fi & Fantasy",
+        "Animacja",
+        "Dramat",
+        "War & Politics"
       ]
     }
   ]

@@ -5,7 +5,7 @@
       "type": "movie",
       "name": "Pulp Fiction",
       "posterShape": "poster",
-      "description": "✨ AI Pick: Błyskotliwa, cyniczna dekonstrukcja kina gangsterskiego z kapitalnie napisanymi dialogami.\n\nPłatni mordercy, Jules i Vincent, dostają zlecenie, by odzyskać z rąk przypadkowych rabusiów tajemniczą walizkę bossa mafii. Nie dość tego, Vincent dostaje kolejną robotę - na czas nieobecności gangstera w mieście ma zaopiekować się jego po",
+      "description": "✨ AI Pick: Surowy, cyniczny kultowy kryminał z wielowymiarowymi postaciami i ostrym dialogiem.\n\nPłatni mordercy, Jules i Vincent, dostają zlecenie, by odzyskać z rąk przypadkowych rabusiów tajemniczą walizkę bossa mafii. Nie dość tego, Vincent dostaje kolejną robotę - na czas nieobecności gangstera w mieście ma zaopiekować się jego po",
       "poster": "https://image.tmdb.org/t/p/w500/5Whi9po8MTPyUTxAioXfyXGHNQE.jpg",
       "background": "https://image.tmdb.org/t/p/w1280/suaEOtk1N1sgg2MTM7oZd2cfVp3.jpg",
       "releaseInfo": "1994",
@@ -33,6 +33,22 @@
       ]
     },
     {
+      "id": "tt29611136",
+      "type": "movie",
+      "name": "Wiklinowy mąż",
+      "posterShape": "poster",
+      "description": "Wykluczona przez społeczność rybaczka zleca miejscowemu koszykarzowi wyplecenie dla niej męża. Gdy jednak wiklinowy człowiek okazuje się kimś niezwykłym, jego pojawienie się wywołuje zazdrość i chaos, które zagrażają spokojowi całej wioski.",
+      "poster": "https://image.tmdb.org/t/p/w500/l8gbeIft14iCQKLrVZNmCgNe3sA.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/9vVJCgiUJXbUSFOz1P4QOxHYnUU.jpg",
+      "releaseInfo": "2026",
+      "imdbRating": "7.2",
+      "genres": [
+        "Romans",
+        "Fantasy",
+        "Komedia"
+      ]
+    },
+    {
       "id": "tt0088763",
       "type": "movie",
       "name": "Powrót do przyszłości",
@@ -46,6 +62,21 @@
         "Przygodowy",
         "Komedia",
         "Sci-Fi"
+      ]
+    },
+    {
+      "id": "tt0058580",
+      "type": "movie",
+      "name": "Samotna dziewczyna i seks",
+      "posterShape": "poster",
+      "description": "Bob Weston (Tony Curtis) zatwardziały kawaler i \"koneser\" kobiet jest reporterem pracującym dla jednego z poczytnych magazynów. Jako kolejne zlecenie dostaje napisanie artykułu na temat prywatnego życia autorki poradnika dla kobiet, pani ps",
+      "poster": "https://image.tmdb.org/t/p/w500/eGGj9foBY4jonHskGq7ysgf2ESR.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/rPHvIqO4KuVPxlfwbsnROFbCzQB.jpg",
+      "releaseInfo": "1964",
+      "imdbRating": "6.4",
+      "genres": [
+        "Komedia",
+        "Romans"
       ]
     },
     {
@@ -143,22 +174,6 @@
       ]
     },
     {
-      "id": "tt8946378",
-      "type": "movie",
-      "name": "Na noże",
-      "posterShape": "poster",
-      "description": "Słynny autor powieści kryminalnych Harlan Trombley zostaje znaleziony martwy w swej posiadłości dzień po 85-tych urodzinach. Śledztwo prowadzi równie elegancki, co dociekliwy detektyw Benoit Blanc. Dzień przed fatalnym zejściem Trombleya w",
-      "poster": "https://image.tmdb.org/t/p/w500/fIcDjkeKcLcKuADQHK0MKl5uag2.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/4HWAQu28e2yaWrtupFPGFkdNU7V.jpg",
-      "releaseInfo": "2019",
-      "imdbRating": "7.9",
-      "genres": [
-        "Komedia",
-        "Kryminał",
-        "Tajemnica"
-      ]
-    },
-    {
       "id": "tt14948432",
       "type": "movie",
       "name": "Czerwona jedynka",
@@ -173,6 +188,22 @@
         "Przygodowy",
         "Komedia",
         "Fantasy"
+      ]
+    },
+    {
+      "id": "tt8946378",
+      "type": "movie",
+      "name": "Na noże",
+      "posterShape": "poster",
+      "description": "Słynny autor powieści kryminalnych Harlan Trombley zostaje znaleziony martwy w swej posiadłości dzień po 85-tych urodzinach. Śledztwo prowadzi równie elegancki, co dociekliwy detektyw Benoit Blanc. Dzień przed fatalnym zejściem Trombleya w",
+      "poster": "https://image.tmdb.org/t/p/w500/fIcDjkeKcLcKuADQHK0MKl5uag2.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/4HWAQu28e2yaWrtupFPGFkdNU7V.jpg",
+      "releaseInfo": "2019",
+      "imdbRating": "7.9",
+      "genres": [
+        "Komedia",
+        "Kryminał",
+        "Tajemnica"
       ]
     },
     {
@@ -223,6 +254,21 @@
       ]
     },
     {
+      "id": "tt12003946",
+      "type": "movie",
+      "name": "Dzika noc",
+      "posterShape": "poster",
+      "description": "Kiedy pewna, bogata rodzina zostaje zakładnikami w Wigilię, przestępcy nie są przygotowani na niespodziewanego bojownika. Święty Mikołaj (David Harbour) jest na miejscu i ma zamiar pokazać, dlaczego Mikołaj nie będzie taki święty.",
+      "poster": "https://image.tmdb.org/t/p/w500/sNAIEU3fzUp44UKWNAf2vCHxgZu.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/4osLKux8s7ieEdP9XwmNk446uxm.jpg",
+      "releaseInfo": "2022",
+      "imdbRating": "6.7",
+      "genres": [
+        "Akcja",
+        "Komedia"
+      ]
+    },
+    {
       "id": "tt33071426",
       "type": "movie",
       "name": "Drama",
@@ -239,21 +285,6 @@
       ]
     },
     {
-      "id": "tt12003946",
-      "type": "movie",
-      "name": "Dzika noc",
-      "posterShape": "poster",
-      "description": "Kiedy pewna, bogata rodzina zostaje zakładnikami w Wigilię, przestępcy nie są przygotowani na niespodziewanego bojownika. Święty Mikołaj (David Harbour) jest na miejscu i ma zamiar pokazać, dlaczego Mikołaj nie będzie taki święty.",
-      "poster": "https://image.tmdb.org/t/p/w500/sNAIEU3fzUp44UKWNAf2vCHxgZu.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/4osLKux8s7ieEdP9XwmNk446uxm.jpg",
-      "releaseInfo": "2022",
-      "imdbRating": "6.7",
-      "genres": [
-        "Akcja",
-        "Komedia"
-      ]
-    },
-    {
       "id": "tt0457939",
       "type": "movie",
       "name": "Holiday",
@@ -266,6 +297,21 @@
       "genres": [
         "Komedia",
         "Romans"
+      ]
+    },
+    {
+      "id": "tt2278388",
+      "type": "movie",
+      "name": "Grand Budapest Hotel",
+      "posterShape": "poster",
+      "description": "W okresie międzywojennym Gustave H, konsjerż prestiżowego europejskiego hotelu, zawiera znajomość z młodym boyem imieniem Zero, który zostaje jego zaufanym protegowanym.",
+      "poster": "https://image.tmdb.org/t/p/w500/npptkW8LqZeIlZUDFoUuOykihlQ.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/xHDynIimfsgj0ZOs0j5ma8v1vmM.jpg",
+      "releaseInfo": "2014",
+      "imdbRating": "8.1",
+      "genres": [
+        "Komedia",
+        "Dramat"
       ]
     },
     {
@@ -286,18 +332,19 @@
       ]
     },
     {
-      "id": "tt2278388",
+      "id": "tt0319343",
       "type": "movie",
-      "name": "Grand Budapest Hotel",
+      "name": "Elf",
       "posterShape": "poster",
-      "description": "W okresie międzywojennym Gustave H, konsjerż prestiżowego europejskiego hotelu, zawiera znajomość z młodym boyem imieniem Zero, który zostaje jego zaufanym protegowanym.",
-      "poster": "https://image.tmdb.org/t/p/w500/npptkW8LqZeIlZUDFoUuOykihlQ.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/xHDynIimfsgj0ZOs0j5ma8v1vmM.jpg",
-      "releaseInfo": "2014",
-      "imdbRating": "8.1",
+      "description": "Podczas świąt Bożego Narodzenia Mikołaj tradycyjnie rozdaje prezenty w domach wszystkich dzieci. Nie zauważył jednak, że w jednym z mieszkań do jego worka wkrada się malutki chłopczyk, który odlatuje razem z nim. Chłopak szybko dorasta i pr",
+      "poster": "https://image.tmdb.org/t/p/w500/tVBP14d2hKS8SC9oLyTxMM4bqIc.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/5nhp41gx49vXjwXuDXJwQrRFsng.jpg",
+      "releaseInfo": "2003",
+      "imdbRating": "7.1",
       "genres": [
         "Komedia",
-        "Dramat"
+        "Familijny",
+        "Fantasy"
       ]
     },
     {
@@ -317,22 +364,6 @@
       ]
     },
     {
-      "id": "tt0319343",
-      "type": "movie",
-      "name": "Elf",
-      "posterShape": "poster",
-      "description": "Podczas świąt Bożego Narodzenia Mikołaj tradycyjnie rozdaje prezenty w domach wszystkich dzieci. Nie zauważył jednak, że w jednym z mieszkań do jego worka wkrada się malutki chłopczyk, który odlatuje razem z nim. Chłopak szybko dorasta i pr",
-      "poster": "https://image.tmdb.org/t/p/w500/tVBP14d2hKS8SC9oLyTxMM4bqIc.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/5nhp41gx49vXjwXuDXJwQrRFsng.jpg",
-      "releaseInfo": "2003",
-      "imdbRating": "7.1",
-      "genres": [
-        "Komedia",
-        "Familijny",
-        "Fantasy"
-      ]
-    },
-    {
       "id": "tt0458352",
       "type": "movie",
       "name": "Diabeł ubiera się u Prady",
@@ -345,6 +376,22 @@
       "genres": [
         "Dramat",
         "Komedia"
+      ]
+    },
+    {
+      "id": "tt35298123",
+      "type": "movie",
+      "name": "Miłość, śmierć i dojrzewanie w Camp Miasma",
+      "posterShape": "poster",
+      "description": "Po latach nieudanych kontynuacji franczyzy „Camp Miasma” młoda reżyserka obsadza dawną „final girl” serii w swoim projekcie. Wkrótce ich relacja wymyka się spod kontroli.",
+      "poster": "https://image.tmdb.org/t/p/w500/jwbVm2KTB5KOLauXkmJAegzZnhg.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/c3N1tHx6cKmhbv7Gt8M4cwHWPUZ.jpg",
+      "releaseInfo": "2026",
+      "imdbRating": "6.4",
+      "genres": [
+        "Komedia",
+        "Horror",
+        "Romans"
       ]
     }
   ]

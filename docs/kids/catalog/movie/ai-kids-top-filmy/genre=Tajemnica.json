@@ -1,23 +1,6 @@
 {
   "metas": [
     {
-      "id": "tt1731767",
-      "type": "movie",
-      "name": "Scooby-Doo! Wakacje z duchami",
-      "posterShape": "poster",
-      "description": "✨ AI Pick: Kultowy pies detektyw i jego paczka rozwiązują biwakową zagadkę potwora z jeziora.\n\n🎙️ PL dubbing prawdopodobny · 📺 Apple TV Store, YouTube, Amazon Video\n\nWitamy na obozie Mały Łoś - gdzie opiekunowie są przyjaźni, zabawy nigdy się nie kończą, a legend i opowieści jest co nie miara. Co więcej, za każdym razem, gdy ktoś opowiada historię o duchach, potworne stwory naprawdę ożywają! Brygadę Det",
-      "poster": "https://image.tmdb.org/t/p/w500/eElppb1ZFqcY4F5Sp0b22ugGDC2.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/oVROUaJkzEBAlNbUKnXQiiKbJRf.jpg",
-      "releaseInfo": "2010",
-      "imdbRating": "7.2",
-      "genres": [
-        "Animacja",
-        "Komedia",
-        "Familijny",
-        "Tajemnica"
-      ]
-    },
-    {
       "id": "tt4717798",
       "type": "movie",
       "name": "Scooby-Doo i Kiss: Straszenie na scenie",
@@ -32,25 +15,6 @@
         "Animacja",
         "Komedia",
         "Tajemnica",
-        "Fantasy"
-      ]
-    },
-    {
-      "id": "tt13676256",
-      "type": "movie",
-      "name": "Scooby Doo! i legenda miecza",
-      "posterShape": "poster",
-      "description": "🎙️ PL dubbing prawdopodobny · 📺 Apple TV Store, Amazon Video, CHILI\n\nZła czarodziejka przenosi gang z powrotem do epoki rycerskich rycerzy, czarodziejów rzucających zaklęcia i ziejących ogniem smoków.",
-      "poster": "https://image.tmdb.org/t/p/w500/sCoG0ibohbPrnyomtzegSuBL40L.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/wofwzHaXg61PpMEv52JMmqnfECA.jpg",
-      "releaseInfo": "2021",
-      "imdbRating": "6.1",
-      "genres": [
-        "Animacja",
-        "Komedia",
-        "Familijny",
-        "Tajemnica",
-        "Przygodowy",
         "Fantasy"
       ]
     },
@@ -74,6 +38,40 @@
       ]
     },
     {
+      "id": "tt1731767",
+      "type": "movie",
+      "name": "Scooby-Doo! Wakacje z duchami",
+      "posterShape": "poster",
+      "description": "🎙️ PL dubbing prawdopodobny · 📺 Apple TV Store, YouTube, Amazon Video\n\nWitamy na obozie Mały Łoś - gdzie opiekunowie są przyjaźni, zabawy nigdy się nie kończą, a legend i opowieści jest co nie miara. Co więcej, za każdym razem, gdy ktoś opowiada historię o duchach, potworne stwory naprawdę ożywają! Brygadę Det",
+      "poster": "https://image.tmdb.org/t/p/w500/eElppb1ZFqcY4F5Sp0b22ugGDC2.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/oVROUaJkzEBAlNbUKnXQiiKbJRf.jpg",
+      "releaseInfo": "2010",
+      "imdbRating": "7.2",
+      "genres": [
+        "Animacja",
+        "Komedia",
+        "Familijny",
+        "Tajemnica"
+      ]
+    },
+    {
+      "id": "tt1777608",
+      "type": "movie",
+      "name": "Scooby Doo: Epoka Pantozaura",
+      "posterShape": "poster",
+      "description": "🔊 PL dubbing lub lektor\n\nKudłaty przeżył ostatnio za dużo stresu, więc lekarz zaleca mu wypoczynek. Przyjaciele zabierają go do ośrodka SPA w małym, spokojnym miasteczku La Serena, gdzie prowadzone są też wykopaliska paleontologiczne. Niestety, wkrótce pojawia się",
+      "poster": "https://image.tmdb.org/t/p/w500/zER4fuEw6qlMkC3mBGcht0r2Iqw.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/bUaS3K2WrKmgcTvEwmGCdQOd7Er.jpg",
+      "releaseInfo": "2011",
+      "imdbRating": "6.7",
+      "genres": [
+        "Animacja",
+        "Tajemnica",
+        "Komedia",
+        "Familijny"
+      ]
+    },
+    {
       "id": "tt6425560",
       "type": "movie",
       "name": "Scooby-Doo! Na Dzikim Zachodzie",
@@ -89,6 +87,25 @@
         "Tajemnica",
         "Komedia",
         "Western"
+      ]
+    },
+    {
+      "id": "tt13676256",
+      "type": "movie",
+      "name": "Scooby Doo! i legenda miecza",
+      "posterShape": "poster",
+      "description": "🎙️ PL dubbing prawdopodobny · 📺 Apple TV Store, Amazon Video, CHILI\n\nZła czarodziejka przenosi gang z powrotem do epoki rycerskich rycerzy, czarodziejów rzucających zaklęcia i ziejących ogniem smoków.",
+      "poster": "https://image.tmdb.org/t/p/w500/sCoG0ibohbPrnyomtzegSuBL40L.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/wofwzHaXg61PpMEv52JMmqnfECA.jpg",
+      "releaseInfo": "2021",
+      "imdbRating": "6.1",
+      "genres": [
+        "Animacja",
+        "Komedia",
+        "Familijny",
+        "Tajemnica",
+        "Przygodowy",
+        "Fantasy"
       ]
     },
     {
@@ -119,49 +136,13 @@
       "poster": "https://image.tmdb.org/t/p/w500/1cKL7mZW5shP9r9TlTNQX4doMQN.jpg",
       "background": "https://image.tmdb.org/t/p/w1280/4m99oWQglMXNSLTrtXU6f9j9fGT.jpg",
       "releaseInfo": "2010",
-      "imdbRating": "6.8",
+      "imdbRating": "6.9",
       "genres": [
         "Animacja",
         "Komedia",
         "Familijny",
         "Tajemnica",
         "Fantasy"
-      ]
-    },
-    {
-      "id": "tt1421378",
-      "type": "movie",
-      "name": "Scooby-Doo! i miecz samuraja",
-      "posterShape": "poster",
-      "description": "🎙️ PL dubbing prawdopodobny · 📺 Apple TV Store, Amazon Video, Rakuten TV\n\nWieczne obiboki Scooby-Doo i Kudłaty muszą obudzić swoją energię życiową \"chi\", aby rozwiązać najnowszą tajemnicę! Brygada Detektywów podróżuje po świecie tropiąc transkontynentalny skarb, aby rozwiązać serię starożytnych zagadek. Muszą roz",
-      "poster": "https://image.tmdb.org/t/p/w500/qJ0UlWWrBn2fnAg4SifTJbDUuaf.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/v9rjmKUcvoUFUNx7XprWGiUmkau.jpg",
-      "releaseInfo": "2009",
-      "imdbRating": "6.4",
-      "genres": [
-        "Familijny",
-        "Tajemnica",
-        "Animacja",
-        "Komedia",
-        "Akcja",
-        "Fantasy"
-      ]
-    },
-    {
-      "id": "tt2235542",
-      "type": "movie",
-      "name": "Scooby-Doo: Wielka draka wilkołaka",
-      "posterShape": "poster",
-      "description": "🎙️ PL dubbing prawdopodobny · 📺 Apple TV Store, Amazon Video, Rakuten TV\n\nNajnowsza opowieść o losach czteronożnego bohatera rozgrywa się w… cyrku. Tutaj Tajemniczej Spółki jeszcze nie było! Scooby-Doo wraz ze swoją wierną, nieustraszoną drużyną stara się rozwikłać zagadkę tajemniczego wilkołaka, który nawiedza a",
-      "poster": "https://image.tmdb.org/t/p/w500/8B140s7kPBy4FgEVP4mo5llGaE2.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/e4FPEArBE5sChp2ZGBgxP7UdsXL.jpg",
-      "releaseInfo": "2012",
-      "imdbRating": "6.7",
-      "genres": [
-        "Familijny",
-        "Animacja",
-        "Komedia",
-        "Tajemnica"
       ]
     },
     {
@@ -184,6 +165,23 @@
       ]
     },
     {
+      "id": "tt2235542",
+      "type": "movie",
+      "name": "Scooby-Doo: Wielka draka wilkołaka",
+      "posterShape": "poster",
+      "description": "🎙️ PL dubbing prawdopodobny · 📺 Apple TV Store, Amazon Video, Rakuten TV\n\nNajnowsza opowieść o losach czteronożnego bohatera rozgrywa się w… cyrku. Tutaj Tajemniczej Spółki jeszcze nie było! Scooby-Doo wraz ze swoją wierną, nieustraszoną drużyną stara się rozwikłać zagadkę tajemniczego wilkołaka, który nawiedza a",
+      "poster": "https://image.tmdb.org/t/p/w500/8B140s7kPBy4FgEVP4mo5llGaE2.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/e4FPEArBE5sChp2ZGBgxP7UdsXL.jpg",
+      "releaseInfo": "2012",
+      "imdbRating": "6.7",
+      "genres": [
+        "Familijny",
+        "Animacja",
+        "Komedia",
+        "Tajemnica"
+      ]
+    },
+    {
       "id": "tt3025994",
       "type": "movie",
       "name": "Scooby-Doo! Upiór w operze",
@@ -199,6 +197,25 @@
         "Animacja",
         "Komedia",
         "Tajemnica"
+      ]
+    },
+    {
+      "id": "tt1421378",
+      "type": "movie",
+      "name": "Scooby-Doo! i miecz samuraja",
+      "posterShape": "poster",
+      "description": "🎙️ PL dubbing prawdopodobny · 📺 Apple TV Store, Amazon Video, Rakuten TV\n\nWieczne obiboki Scooby-Doo i Kudłaty muszą obudzić swoją energię życiową \"chi\", aby rozwiązać najnowszą tajemnicę! Brygada Detektywów podróżuje po świecie tropiąc transkontynentalny skarb, aby rozwiązać serię starożytnych zagadek. Muszą roz",
+      "poster": "https://image.tmdb.org/t/p/w500/qJ0UlWWrBn2fnAg4SifTJbDUuaf.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/v9rjmKUcvoUFUNx7XprWGiUmkau.jpg",
+      "releaseInfo": "2009",
+      "imdbRating": "6.4",
+      "genres": [
+        "Familijny",
+        "Tajemnica",
+        "Animacja",
+        "Komedia",
+        "Akcja",
+        "Fantasy"
       ]
     },
     {

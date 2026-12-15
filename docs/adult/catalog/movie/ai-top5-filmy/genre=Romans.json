@@ -31,22 +31,6 @@
       ]
     },
     {
-      "id": "tt14230458",
-      "type": "movie",
-      "name": "Biedne istoty",
-      "posterShape": "poster",
-      "description": "\"Biedne istoty\" w reżyserii Yorgosa Lanthimosa to niesamowita opowieść o ewolucji Belli Baxter (Emma Stone), młodej kobiety, która zostaje przywrócona do życia przez genialnego i niekonwencjonalnego naukowca, doktora Godwina Baxtera (Willem",
-      "poster": "https://image.tmdb.org/t/p/w500/avGy3y80hhM9D6wfXXOuzEKIME0.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/zh6IdheEYinU4TPtorWsjx6qPQE.jpg",
-      "releaseInfo": "2023",
-      "imdbRating": "7.7",
-      "genres": [
-        "Sci-Fi",
-        "Romans",
-        "Komedia"
-      ]
-    },
-    {
       "id": "tt15245268",
       "type": "movie",
       "name": "Młode serca",
@@ -58,6 +42,21 @@
       "imdbRating": "7.8",
       "genres": [
         "Dramat",
+        "Romans"
+      ]
+    },
+    {
+      "id": "tt10172266",
+      "type": "movie",
+      "name": "Red, White & Royal Blue",
+      "posterShape": "poster",
+      "description": "Oparty na bestsellerze New York Timesa film \"Red, White & Royal Blue\" opowiada historię Aleksa, syna prezydent Stanów Zjednoczonych, i Henry’ego, księcia Walii, których wzajemna niechęć zaczyna zagrażać stosunkom amerykańsko-brytyjskim. Kie",
+      "poster": "https://image.tmdb.org/t/p/w500/dD3vhyDRCCT90hf4rldHU6Wu3Va.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/qrnwOY3hpu3oVUUYKRgWJxTtMQ3.jpg",
+      "releaseInfo": "2023",
+      "imdbRating": "7.0",
+      "genres": [
+        "Komedia",
         "Romans"
       ]
     },

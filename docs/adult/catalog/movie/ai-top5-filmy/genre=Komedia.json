@@ -1,18 +1,18 @@
 {
   "metas": [
     {
-      "id": "tt14849194",
+      "id": "tt7405458",
       "type": "movie",
-      "name": "Przesilenie zimowe",
+      "name": "Mężczyzna imieniem Otto",
       "posterShape": "poster",
-      "description": "✨ AI Pick: Autentyczny, słodko-gorzki dramat obyczajowy lat 70. z doskonale zarysowanymi postaciami.\n\nZbliżają się święta Bożego Narodzenia w 1970 roku i Paul, nie mając rodziny, nigdzie nie wyjeżdża. Nauczyciel zostaje w szkole, aby pilnować uczniów, którzy nie mogą wrócić do domu. Po kilku dniach zostaje tylko jeden uczeń - sprawiający kł",
-      "poster": "https://image.tmdb.org/t/p/w500/Lz3x6odb4evJFFgY8qm95omgwy.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/57fhbxl9is7W7ur5v6UuvlNsoSg.jpg",
-      "releaseInfo": "2023",
-      "imdbRating": "7.9",
+      "description": "✨ AI Pick: Gorzkofajna historia zrzędliwego desperata z silnym tłem obyczajowym.\n\nOtto Anderson to starszy mężczyzna, który stracił cel w życiu po śmierci żony. Niedaleko jego domu wprowadzają się nowi sąsiedzi, którzy wnoszą trochę radości w jego monotonną codzienność. Dzięki nowej przyjaźni bohater zaczyna patrzeć inac",
+      "poster": "https://image.tmdb.org/t/p/w500/2ABQvDNBYg5FgaEvpKa7XLfM88F.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/v2LilmCylr3bL9TCZSj6syjowZh.jpg",
+      "releaseInfo": "2022",
+      "imdbRating": "7.5",
       "genres": [
-        "Dramat",
-        "Komedia"
+        "Komedia",
+        "Dramat"
       ]
     },
     {
@@ -20,7 +20,7 @@
       "type": "movie",
       "name": "Duchy Inisherin",
       "posterShape": "poster",
-      "description": "✨ AI Pick: Gorzka, osadzona w surowych realiach wyspy opowieść o powolnym rozpadzie przyjaźni i samotności.\n\n\"Duchy Inisherin\" to opowieść o losach dwójki przyjaciół, którzy znają się od kołyski: Pádraica (Colin Farrell) i Colma (Brendan Gleeson). Akcja filmu rozgrywa się na malowniczej wyspie położonej na zachód od wybrzeży Irlandii. Pewnego dnia",
+      "description": "✨ AI Pick: Niejednoznaczny moralnie, gorzki dramat o rozpadzie wieloletniej przyjaźni.\n\n\"Duchy Inisherin\" to opowieść o losach dwójki przyjaciół, którzy znają się od kołyski: Pádraica (Colin Farrell) i Colma (Brendan Gleeson). Akcja filmu rozgrywa się na malowniczej wyspie położonej na zachód od wybrzeży Irlandii. Pewnego dnia",
       "poster": "https://image.tmdb.org/t/p/w500/ui5Gh6X8N1PGuHiYOV8Z9Te7CYj.jpg",
       "background": "https://image.tmdb.org/t/p/w1280/1vXD5HXqkhvsXFHE7KmCPZGPR1e.jpg",
       "releaseInfo": "2022",
@@ -31,11 +31,58 @@
       ]
     },
     {
+      "id": "tt14849194",
+      "type": "movie",
+      "name": "Przesilenie zimowe",
+      "posterShape": "poster",
+      "description": "✨ AI Pick: Gorzkawa, melancholijna opowieść o samotności z pogłębionym rysem psychologicznym.\n\nZbliżają się święta Bożego Narodzenia w 1970 roku i Paul, nie mając rodziny, nigdzie nie wyjeżdża. Nauczyciel zostaje w szkole, aby pilnować uczniów, którzy nie mogą wrócić do domu. Po kilku dniach zostaje tylko jeden uczeń - sprawiający kł",
+      "poster": "https://image.tmdb.org/t/p/w500/Lz3x6odb4evJFFgY8qm95omgwy.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/57fhbxl9is7W7ur5v6UuvlNsoSg.jpg",
+      "releaseInfo": "2023",
+      "imdbRating": "7.9",
+      "genres": [
+        "Dramat",
+        "Komedia"
+      ]
+    },
+    {
+      "id": "tt32565993",
+      "type": "movie",
+      "name": "Sprawiedliwość owiec",
+      "posterShape": "poster",
+      "description": "George Hardy, pasterz, kocha swoje owce i hoduje je wyłącznie dla ich wełny. Każdego wieczoru czyta im na głos kryminał, udając, że owce nie potrafią go zrozumieć, nigdy nie podejrzewając, że nie tylko rozumieją, ale po lekturze przez długi",
+      "poster": "https://image.tmdb.org/t/p/w500/sy2BxTT8vUF0x0hrsPzNBiCNSB8.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/g6uEVedSBXsZ3QuXKP4WDCeSsOy.jpg",
+      "releaseInfo": "2026",
+      "imdbRating": "7.3",
+      "genres": [
+        "Komedia",
+        "Tajemnica",
+        "Familijny"
+      ]
+    },
+    {
+      "id": "tt12593682",
+      "type": "movie",
+      "name": "Bullet Train",
+      "posterShape": "poster",
+      "description": "Płatny zabójca, działający pod pseudonimem Ladybug, przyjmuje różne zlecenia i ma za sobą kilka nieudanych prób, jednak chce w końcu spokojnie wykonywać swoją pracę. W superszybkim pociągu jadącym z Tokio do Morioki musi zmierzyć się ze śmi",
+      "poster": "https://image.tmdb.org/t/p/w500/hh8KE9FZlnYmkILoZj2fraIN3yx.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/y2Ca1neKke2mGPMaHzlCNDVZqsK.jpg",
+      "releaseInfo": "2022",
+      "imdbRating": "7.3",
+      "genres": [
+        "Akcja",
+        "Komedia",
+        "Thriller"
+      ]
+    },
+    {
       "id": "tt21800162",
       "type": "movie",
       "name": "Jutro będzie nasze",
       "posterShape": "poster",
-      "description": "✨ AI Pick: Neorealistyczny w duchu, bezpretensjonalny portret powojennej biedy i kobiecej siły we Włoszech.\n\nW powojennych Włoszech rodzina typowej gospodyni domowej Delii jest w chaosie z powodu zbliżających się zaręczyn ukochanej pierworodnej Marcelli. Nadejście tajemniczego listu sprawi jednak, że Delia odważy się stawić czoła znęcającemu się n",
+      "description": "W powojennych Włoszech rodzina typowej gospodyni domowej Delii jest w chaosie z powodu zbliżających się zaręczyn ukochanej pierworodnej Marcelli. Nadejście tajemniczego listu sprawi jednak, że Delia odważy się stawić czoła znęcającemu się n",
       "poster": "https://image.tmdb.org/t/p/w500/nIYvUAsLI5YKNtKMb7KB87rE4sZ.jpg",
       "background": "https://image.tmdb.org/t/p/w1280/fNXUCk54vGcoKr34olN14ohUSFY.jpg",
       "releaseInfo": "2023",
@@ -63,34 +110,34 @@
       ]
     },
     {
-      "id": "tt14230458",
+      "id": "tt6166392",
       "type": "movie",
-      "name": "Biedne istoty",
+      "name": "Wonka",
       "posterShape": "poster",
-      "description": "\"Biedne istoty\" w reżyserii Yorgosa Lanthimosa to niesamowita opowieść o ewolucji Belli Baxter (Emma Stone), młodej kobiety, która zostaje przywrócona do życia przez genialnego i niekonwencjonalnego naukowca, doktora Godwina Baxtera (Willem",
-      "poster": "https://image.tmdb.org/t/p/w500/avGy3y80hhM9D6wfXXOuzEKIME0.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/zh6IdheEYinU4TPtorWsjx6qPQE.jpg",
+      "description": "Film opowiada o tym, jak największy na świecie wynalazca, magik i producent czekolady w nieprawdopodobny sposób stał się ukochanym Willy Wonką, którego znamy dzisiaj. To niezaprzeczalnie żywiołowe i pomysłowe wielkoekranowe widowisko z Timo",
+      "poster": "https://image.tmdb.org/t/p/w500/zSZaIThxwoums2KPE6V6s94BAWj.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/uIk2g2bRkNwNywKZIhC5oIU94Kh.jpg",
       "releaseInfo": "2023",
-      "imdbRating": "7.7",
+      "imdbRating": "6.9",
       "genres": [
-        "Sci-Fi",
-        "Romans",
-        "Komedia"
+        "Komedia",
+        "Familijny",
+        "Fantasy"
       ]
     },
     {
-      "id": "tt7405458",
+      "id": "tt10172266",
       "type": "movie",
-      "name": "Mężczyzna imieniem Otto",
+      "name": "Red, White & Royal Blue",
       "posterShape": "poster",
-      "description": "Otto Anderson to starszy mężczyzna, który stracił cel w życiu po śmierci żony. Niedaleko jego domu wprowadzają się nowi sąsiedzi, którzy wnoszą trochę radości w jego monotonną codzienność. Dzięki nowej przyjaźni bohater zaczyna patrzeć inac",
-      "poster": "https://image.tmdb.org/t/p/w500/2ABQvDNBYg5FgaEvpKa7XLfM88F.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/v2LilmCylr3bL9TCZSj6syjowZh.jpg",
-      "releaseInfo": "2022",
-      "imdbRating": "7.5",
+      "description": "Oparty na bestsellerze New York Timesa film \"Red, White & Royal Blue\" opowiada historię Aleksa, syna prezydent Stanów Zjednoczonych, i Henry’ego, księcia Walii, których wzajemna niechęć zaczyna zagrażać stosunkom amerykańsko-brytyjskim. Kie",
+      "poster": "https://image.tmdb.org/t/p/w500/dD3vhyDRCCT90hf4rldHU6Wu3Va.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/qrnwOY3hpu3oVUUYKRgWJxTtMQ3.jpg",
+      "releaseInfo": "2023",
+      "imdbRating": "7.0",
       "genres": [
         "Komedia",
-        "Dramat"
+        "Romans"
       ]
     },
     {

@@ -129,6 +129,24 @@
       ]
     },
     {
+      "id": "tt1865718",
+      "type": "series",
+      "name": "Wodogrzmoty małe",
+      "posterShape": "poster",
+      "description": "[Zakończony · 2 sez.]\n\nKiedy rodzice Dippera i Mejbel wygrywają bilety na wakacyjny rejs luksusowym statkiem, rodzeństwo trafia do jedynego dyspozycyjnego krewnego – wujka Stana. Nie byłoby w tym nic dziwnego, gdyby nie fakt, że podstarzały wujaszek jest czarną o",
+      "poster": "https://image.tmdb.org/t/p/w500/4J7Wr6zaemzcxEjzmaPwxwP31Jp.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/l0XvAI856XdyDYEfr1njztjH7u0.jpg",
+      "releaseInfo": "2012",
+      "imdbRating": "8.9",
+      "genres": [
+        "Animacja",
+        "Akcja i Przygoda",
+        "Komedia",
+        "Tajemnica",
+        "Familijny"
+      ]
+    },
+    {
       "id": "tt0458290",
       "type": "series",
       "name": "Gwiezdne wojny. Wojny klonów",
@@ -147,21 +165,35 @@
       ]
     },
     {
-      "id": "tt1865718",
+      "id": "tt0206512",
       "type": "series",
-      "name": "Wodogrzmoty małe",
+      "name": "SpongeBob Kanciastoporty",
       "posterShape": "poster",
-      "description": "[Zakończony · 2 sez.]\n\nKiedy rodzice Dippera i Mejbel wygrywają bilety na wakacyjny rejs luksusowym statkiem, rodzeństwo trafia do jedynego dyspozycyjnego krewnego – wujka Stana. Nie byłoby w tym nic dziwnego, gdyby nie fakt, że podstarzały wujaszek jest czarną o",
-      "poster": "https://image.tmdb.org/t/p/w500/4J7Wr6zaemzcxEjzmaPwxwP31Jp.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/l0XvAI856XdyDYEfr1njztjH7u0.jpg",
-      "releaseInfo": "2012",
-      "imdbRating": "8.9",
+      "description": "[W trakcie · 18 sez.]\n\nSpongeBob Kanciastoporty, czyli zabawna gąbka, która nosi kanciaste portki i mieszka w domku z ananasa na dnie Oceanu, w miejscowości Bikini Dolne. Jego największą życiową ambicją jest bycie najlepszym w Oceanie kucharzem, specjalistą w sma",
+      "poster": "https://image.tmdb.org/t/p/w500/nqclsLs0QXNJHbrAghwgBDOMhSu.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/f3f5OzzYd8m3zN47DAjKs0sbx00.jpg",
+      "releaseInfo": "1999",
+      "imdbRating": "8.2",
       "genres": [
         "Animacja",
-        "Akcja i Przygoda",
         "Komedia",
-        "Tajemnica",
         "Familijny"
+      ]
+    },
+    {
+      "id": "tt3398228",
+      "type": "series",
+      "name": "BoJack Horseman",
+      "posterShape": "poster",
+      "description": "[Zakończony · 6 sez.]\n\nOto najbardziej uwielbiany koń sitcomów lat 90. - 20 lat później. BoJack Horseman był niegdyś gwiazdą serialu telewizyjnego \"Horsin' Around\", ale dziś to wymięty, noszący stare swetry, malkontent.",
+      "poster": "https://image.tmdb.org/t/p/w500/6JFWzlChcGgLiIUo2COgNlWGFKy.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/81BCTObfPk0EvarJpUgnGXHvM9x.jpg",
+      "releaseInfo": "2014",
+      "imdbRating": "8.8",
+      "genres": [
+        "Animacja",
+        "Komedia",
+        "Dramat"
       ]
     }
   ]
