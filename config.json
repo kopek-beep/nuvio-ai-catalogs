@@ -26,6 +26,11 @@
     "gemini_call_delay_sec": 1.2,
     "gemini_max_rounds": 3,
     "gemini_model_cooldown_sec": 45,
+    "gemini_default_timeout_sec": 180,
+    "gemini_model_timeouts_sec": {
+      "gemini-3.8-flash": 120
+    },
+    "gemini_timeout_cooldown_sec": 900,
     "hero_picks_per_catalog": 15,
     "llm_rerank_window": 40,
     "cache_ttl_days": 21,
