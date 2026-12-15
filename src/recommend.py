@@ -2039,7 +2039,7 @@ def reconcile_feedback(memory: dict[str, Any], library: dict[str, Any], stale_af
 # ---------------------------------------------------------------------------
 
 class GeminiCurator:
-    def __init__(self, api_key: str, models: list[str], reason_language: str = "Polish", hero_count: int = 15, rerank_window: int = 40, call_delay_sec: float = 1.2, max_rounds: int = 3, model_cooldown_sec: float = 45.0):
+    def __init__(self, api_key: str, models: list[str], reason_language: str = "Polish", hero_count: int = 15, rerank_window: int = 40, call_delay_sec: float = 1.2, max_rounds: int = 3, model_cooldown_sec: float = 45.0, default_timeout_sec: float = 180.0, model_timeouts_sec: dict[str, float] | None = None, timeout_cooldown_sec: float = 900.0):
         self.client = genai.Client(api_key=api_key)
         self.reason_language = reason_language
         self.hero_count = hero_count
@@ -2047,6 +2047,12 @@ class GeminiCurator:
         self.call_delay_sec = max(0.0, call_delay_sec)
         self.max_rounds = max(1, max_rounds)
         self.model_cooldown_sec = max(5.0, model_cooldown_sec)
+        self.default_timeout_sec = max(10.0, default_timeout_sec)
+        self.model_timeouts_sec = {
+            str(model): max(10.0, float(timeout))
+            for model, timeout in (model_timeouts_sec or {}).items()
+        }
+        self.timeout_cooldown_sec = max(self.model_cooldown_sec, timeout_cooldown_sec)
         env_model = os.getenv("GEMINI_MODEL", "").strip()
         self.models = ([env_model] if env_model else []) + [m for m in models if m != env_model]
         self._cooldown_until: dict[str, float] = {}
@@ -2081,19 +2087,49 @@ class GeminiCurator:
                 time.sleep(w)
             for model_name in self._ordered_available_models():
                 self._pace()
+                timeout_sec = self.model_timeouts_sec.get(model_name, self.default_timeout_sec)
+                started = time.monotonic()
                 try:
-                    log.info("Calling Gemini model: %s (round %d/%d)", model_name, round_idx + 1, self.max_rounds)
+                    log.info(
+                        "Calling Gemini model: %s (round %d/%d, timeout %.0fs)",
+                        model_name, round_idx + 1, self.max_rounds, timeout_sec,
+                    )
                     resp = self.client.models.generate_content(
                         model=model_name, contents=prompt,
-                        config=types.GenerateContentConfig(response_mime_type="application/json", response_schema=schema, temperature=temperature),
+                        config=types.GenerateContentConfig(
+                            response_mime_type="application/json",
+                            response_schema=schema,
+                            temperature=temperature,
+                            http_options=types.HttpOptions(
+                                timeout=int(timeout_sec * 1000),
+                                # The curator owns fallback/cooldown; do not let the SDK
+                                # silently retry the same slow model inside one call.
+                                retry_options=types.HttpRetryOptions(attempts=1),
+                            ),
+                        ),
                     )
                     parsed = schema.model_validate_json(resp.text)
+                    log.info("Gemini model %s responded in %.1fs", model_name, time.monotonic() - started)
                     with self._lock:
                         self._cooldown_until.pop(model_name, None)
                     return parsed
                 except Exception as exc:
                     err_str, last_err = str(exc), exc
-                    if "429" in err_str or "RESOURCE_EXHAUSTED" in err_str:
+                    elapsed = time.monotonic() - started
+                    err_upper = err_str.upper()
+                    if (
+                        "DEADLINE_EXCEEDED" in err_upper
+                        or "504" in err_str
+                        or "TIMEOUT" in err_upper
+                        or "TIMED OUT" in err_upper
+                    ):
+                        with self._lock:
+                            self._cooldown_until[model_name] = time.monotonic() + self.timeout_cooldown_sec
+                        log.warning(
+                            "Model %s timed out after %.1fs (limit %.0fs); cooling down %.0fs and trying fallback...",
+                            model_name, elapsed, timeout_sec, self.timeout_cooldown_sec,
+                        )
+                    elif "429" in err_str or "RESOURCE_EXHAUSTED" in err_str:
                         with self._lock:
                             self._cooldown_until[model_name] = time.monotonic() + self.model_cooldown_sec + 20.0
                         log.warning("Model %s hit 429; cooling down...", model_name)
@@ -2571,6 +2607,9 @@ def main() -> None:
         reason_language=config.get("reason_language", "Polish"), hero_count=int(perf.get("hero_picks_per_catalog", 15)),
         rerank_window=int(perf.get("llm_rerank_window", 40)), call_delay_sec=float(perf.get("gemini_call_delay_sec", 1.2)),
         max_rounds=int(perf.get("gemini_max_rounds", 3)), model_cooldown_sec=float(perf.get("gemini_model_cooldown_sec", 45.0)),
+        default_timeout_sec=float(perf.get("gemini_default_timeout_sec", 180.0)),
+        model_timeouts_sec=perf.get("gemini_model_timeouts_sec") or {},
+        timeout_cooldown_sec=float(perf.get("gemini_timeout_cooldown_sec", 900.0)),
     )
 
     tmdb.parallel_resolve_exclusions(library["unresolved_exclusions"], library["exclusion_imdb"], library["exclusion_tmdb"])
