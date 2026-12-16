@@ -5,7 +5,7 @@
       "type": "movie",
       "name": "Nędznicy",
       "posterShape": "poster",
-      "description": "✨ AI Pick: Realistyczny, spolecznie poglebiony obraz XIX-wiecznej Francji bez taniego patosu.\n\nFrancja u progu rewolucji. Jeana Valjeana, dawniej skazaniec, dziś szanowany członek społeczności nie może uciec przed swoją przeszłością. Złowrogi oficer policji i były strażnik więzienny Javert jest zdeterminowany by doprowadzić Valjeana",
+      "description": "✨ AI Pick: Klasyczna opowieść o sprawiedliwości w surowym, rewolucyjnym wydaniu historycznym.\n\nFrancja u progu rewolucji. Jeana Valjeana, dawniej skazaniec, dziś szanowany członek społeczności nie może uciec przed swoją przeszłością. Złowrogi oficer policji i były strażnik więzienny Javert jest zdeterminowany by doprowadzić Valjeana",
       "poster": "https://image.tmdb.org/t/p/w500/tY3CoBNTCpvJayVRLqIIGDa4Ep8.jpg",
       "background": "https://image.tmdb.org/t/p/w1280/2IAY24dGrbGnafJ3ENXmCDTDvxg.jpg",
       "releaseInfo": "2026",
@@ -14,6 +14,21 @@
         "Historyczny",
         "Romans",
         "Dramat"
+      ]
+    },
+    {
+      "id": "tt13609648",
+      "type": "movie",
+      "name": "Rozważna i romantyczna",
+      "posterShape": "poster",
+      "description": "✨ AI Pick: Klasyczny dramat epokowy dbający o wierne i autentyczne odwzorowanie realiów.\n\nUrocza, dowcipna i głęboko poruszająca opowieść o miłości i siostrzeństwie.",
+      "poster": "https://image.tmdb.org/t/p/w500/gmt2pP075Gz7mIEmU89vvGoTRTW.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/tIcONOFK9D3F89ETK8DBS1hIwVF.jpg",
+      "releaseInfo": "2026",
+      "imdbRating": "7.1",
+      "genres": [
+        "Dramat",
+        "Romans"
       ]
     },
     {
@@ -30,6 +45,22 @@
         "Komedia",
         "Dramat",
         "Romans"
+      ]
+    },
+    {
+      "id": "tt10098420",
+      "type": "movie",
+      "name": "Drummer Boy",
+      "posterShape": "poster",
+      "description": "W obliczu amerykańskiej walki o niepodległość młody dobosz, zniewolona kobieta oraz rozdarta wewnętrznymi podziałami rodzina poszukują wolności. Pośród bitew muzyka niesie nadzieję – to głęboko ludzka opowieść o wierze i przebaczeniu.",
+      "poster": "https://image.tmdb.org/t/p/w500/bhjdgMm2fFrysSzVqv5RwRwIbVf.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/5KF459N6jOfRV7kV9XV7ZQdCLKK.jpg",
+      "releaseInfo": "2026",
+      "imdbRating": "7.1",
+      "genres": [
+        "Wojenny",
+        "Romans",
+        "Muzyczny"
       ]
     },
     {
@@ -64,33 +95,18 @@
       ]
     },
     {
-      "id": "tt34384900",
+      "id": "tt32432654",
       "type": "movie",
-      "name": "Miłość twojego życia",
+      "name": "Girls Like Girls",
       "posterShape": "poster",
-      "description": "Film opowiada o Mai, której przypadkowe spotkanie z Charliem przeradza się w porywający romans i obietnicę wspólnej przyszłości. Gdy jej plany legną w gruzach, Maya musi odnaleźć się w nowym życiu i zmierzyć z tym, kim jest, czego pragnie i",
-      "poster": "https://image.tmdb.org/t/p/w500/76OKe2D0E93yt2bGm50zVmS39vd.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/4hneB0UFKOZAGJHqJ3VhDcG72uH.jpg",
+      "description": "Nastoletnia Coley jest zagubiona po śmierci matki. Spotkanie z Sonyą wzbudza w niej nowe uczucia.",
+      "poster": "https://image.tmdb.org/t/p/w500/gbP30EOIwUW0HZY9BwQMTRrk8uX.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/hSdK33Mjsdfb8TpoUTI3A3OE3RO.jpg",
       "releaseInfo": "2026",
-      "imdbRating": "6.5",
+      "imdbRating": "6.3",
       "genres": [
         "Romans",
         "Dramat"
-      ]
-    },
-    {
-      "id": "tt39143902",
-      "type": "movie",
-      "name": "Leviticus",
-      "posterShape": "poster",
-      "description": "Gdy Naim i Ryan odkrywają wzajemne uczucie, muszą stawić czoła religijnemu fanatyzmowi oraz wrogiej, agresywnej istocie przyjmującej postać najbardziej pożądanego obiektu pragnień swojej ofiary.",
-      "poster": "https://image.tmdb.org/t/p/w500/gnAsZvBygplNpp8PtjoTEYv3VPB.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/ekFr4AyEpwyIHK1R3VOYDXN2PqL.jpg",
-      "releaseInfo": "2026",
-      "imdbRating": "6.4",
-      "genres": [
-        "Horror",
-        "Romans"
       ]
     },
     {
@@ -109,18 +125,18 @@
       ]
     },
     {
-      "id": "tt32432654",
+      "id": "tt39143902",
       "type": "movie",
-      "name": "Girls Like Girls",
+      "name": "Leviticus",
       "posterShape": "poster",
-      "description": "Nastoletnia Coley jest zagubiona po śmierci matki. Spotkanie z Sonyą wzbudza w niej nowe uczucia.",
-      "poster": "https://image.tmdb.org/t/p/w500/gbP30EOIwUW0HZY9BwQMTRrk8uX.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/hSdK33Mjsdfb8TpoUTI3A3OE3RO.jpg",
+      "description": "Gdy Naim i Ryan odkrywają wzajemne uczucie, muszą stawić czoła religijnemu fanatyzmowi oraz wrogiej, agresywnej istocie przyjmującej postać najbardziej pożądanego obiektu pragnień swojej ofiary.",
+      "poster": "https://image.tmdb.org/t/p/w500/gnAsZvBygplNpp8PtjoTEYv3VPB.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/ekFr4AyEpwyIHK1R3VOYDXN2PqL.jpg",
       "releaseInfo": "2026",
-      "imdbRating": "6.3",
+      "imdbRating": "6.4",
       "genres": [
-        "Romans",
-        "Dramat"
+        "Horror",
+        "Romans"
       ]
     },
     {

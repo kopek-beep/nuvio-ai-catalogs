@@ -1,27 +1,11 @@
 {
   "metas": [
     {
-      "id": "tt33332385",
-      "type": "series",
-      "name": "Wdowia Zatoka",
-      "posterShape": "poster",
-      "description": "✨ AI Pick: Cyniczna satyra obyczajowa przemieszana z zagadką kryminalną w małomiasteczkowym klimacie.\n\n[W trakcie · 2 sez.]\n\nBurmistrz z Nowej Anglii postanawia przekształcić swoje miasteczko w atrakcję turystyczną – choć miejscowi ostrzegają go, że jest przeklęte.",
-      "poster": "https://image.tmdb.org/t/p/w500/2ar5GY4bzIAjmqGcpX9D74H1fSv.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/yx0sfeYOoXol2fjT22SXo9YyviI.jpg",
-      "releaseInfo": "2026",
-      "imdbRating": "8.1",
-      "genres": [
-        "Dramat",
-        "Komedia",
-        "Tajemnica"
-      ]
-    },
-    {
       "id": "tt13210838",
       "type": "series",
       "name": "Dżentelmeni",
       "posterShape": "poster",
-      "description": "✨ AI Pick: Cyniczna, błyskotliwa brytyjska satyrom komediowa osadzona w brutalnym świecie gangsterów.\n\n[W trakcie · 3 sez.]\n\nKiedy arystokrata Eddie dziedziczy rodzinną posiadłość, odkrywa, że jest ona siedzibą narkotykowego imperium, a jego właściciele nigdzie się nie wybierają.",
+      "description": "✨ AI Pick: Stylowy brytyjski kryminał z czarnym humorem i mroczną intrygą.\n\n[W trakcie · 3 sez.]\n\nKiedy arystokrata Eddie dziedziczy rodzinną posiadłość, odkrywa, że jest ona siedzibą narkotykowego imperium, a jego właściciele nigdzie się nie wybierają.",
       "poster": "https://image.tmdb.org/t/p/w500/uNr3wjTfyLBtK8g7IovVk5Lnaz7.jpg",
       "background": "https://image.tmdb.org/t/p/w1280/yG1wltFmkX5c5ocACKfpX0tp3SY.jpg",
       "releaseInfo": "2024",
@@ -37,7 +21,7 @@
       "type": "series",
       "name": "Ludwig",
       "posterShape": "poster",
-      "description": "✨ AI Pick: Brytyjski serial kryminalny oparty na metodycznym, inteligentnym rozwiązywaniu zagadek.\n\n[W trakcie · 2 sez.]\n\nJohn Taylor żyje w cichej samotności, projektując łamigłówki pod pseudonimem \"Ludwig\". Kiedy jego identyczny bliźniak, James, znika z powierzchni ziemi, John przejmuje tożsamość brata, aby odkryć jego miejsce pobytu.",
+      "description": "✨ AI Pick: Inteligenty brytyjski dramat detektywistyczny z metodologicznym podejściem do zagadek.\n\n[W trakcie · 2 sez.]\n\nJohn Taylor żyje w cichej samotności, projektując łamigłówki pod pseudonimem \"Ludwig\". Kiedy jego identyczny bliźniak, James, znika z powierzchni ziemi, John przejmuje tożsamość brata, aby odkryć jego miejsce pobytu.",
       "poster": "https://image.tmdb.org/t/p/w500/6xpAG4tJKhRT6y2Uxw2nAJareoQ.jpg",
       "background": "https://image.tmdb.org/t/p/w1280/9HQnJdzu92M81huqyT9jQQyaU6P.jpg",
       "releaseInfo": "2024",
@@ -46,6 +30,53 @@
         "Tajemnica",
         "Kryminał",
         "Dramat",
+        "Komedia"
+      ]
+    },
+    {
+      "id": "tt15677150",
+      "type": "series",
+      "name": "Terapia bez trzymanki",
+      "posterShape": "poster",
+      "description": "[W trakcie · 3 sez.]\n\nJimmy nie radzi sobie po stracie żony, a musi wypełniać swoje obowiązki jako ojciec, przyjaciel i terapeuta. Postanawia wypróbować nową technikę, którą stosuje wobec wszystkich: brutalną szczerość, bez owijania w bawełnę. Czy Jimmy pomoże s",
+      "poster": "https://image.tmdb.org/t/p/w500/xESwtf3oIyEy9MmeTXaCf9XGmW4.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/hI9z1UuNhBthvkm3iJ8m3zv43Pf.jpg",
+      "releaseInfo": "2023",
+      "imdbRating": "8.2",
+      "genres": [
+        "Dramat",
+        "Komedia"
+      ]
+    },
+    {
+      "id": "tt33332385",
+      "type": "series",
+      "name": "Wdowia Zatoka",
+      "posterShape": "poster",
+      "description": "[W trakcie · 2 sez.]\n\nBurmistrz z Nowej Anglii postanawia przekształcić swoje miasteczko w atrakcję turystyczną – choć miejscowi ostrzegają go, że jest przeklęte.",
+      "poster": "https://image.tmdb.org/t/p/w500/2ar5GY4bzIAjmqGcpX9D74H1fSv.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/yx0sfeYOoXol2fjT22SXo9YyviI.jpg",
+      "releaseInfo": "2026",
+      "imdbRating": "8.1",
+      "genres": [
+        "Dramat",
+        "Komedia",
+        "Tajemnica"
+      ]
+    },
+    {
+      "id": "tt13146488",
+      "type": "series",
+      "name": "Peacemaker",
+      "posterShape": "poster",
+      "description": "[Zakończony · 2 sez.]\n\nHistoria superbohatera, który oddany jest idei niesienia pokoju na świecie do tego stopnia, że gotów jest w tym celu zabić każdego.",
+      "poster": "https://image.tmdb.org/t/p/w500/gQOmcGn8iVzZokm8syauK8NBISd.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/aJcUU3LMlqMKBi8L3eaxGfAbd4G.jpg",
+      "releaseInfo": "2022",
+      "imdbRating": "8.2",
+      "genres": [
+        "Akcja i Przygoda",
+        "Sci-Fi & Fantasy",
         "Komedia"
       ]
     },
@@ -66,18 +97,19 @@
       ]
     },
     {
-      "id": "tt14403178",
+      "id": "tt27610198",
       "type": "series",
-      "name": "Awantura",
+      "name": "Obłędny Cyfrowy Cyrk",
       "posterShape": "poster",
-      "description": "[W trakcie · 2 sez.]\n\nIncydent przemocy drogowej między sfrustrowanym pracownikiem fizycznym i niespełnioną bizneswoman wywołuje konflikt, który stopniowo wyciąga z nich to, co najgorsze.",
-      "poster": "https://image.tmdb.org/t/p/w500/25ih0Xq2zWbxhhKxwhvswKYQyEr.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/2VHbof9yaNhovEnaancBkXEULCT.jpg",
+      "description": "[Miniserial · 9 odc.]\n\nKobieta zostaje uwięziona w dziwacznym wirtualnym świecie wraz z pięcioma innymi osobami. Wszyscy są zdani na łaskę i niełaskę szalonej sztucznej inteligencji.",
+      "poster": "https://image.tmdb.org/t/p/w500/seZBGduFbzhXORFufwf2Woo2ug2.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/3fQPswQc7mT3Q3tSNqnZtyUpEgN.jpg",
       "releaseInfo": "2023",
-      "imdbRating": "8.0",
+      "imdbRating": "8.1",
       "genres": [
+        "Animacja",
         "Komedia",
-        "Dramat"
+        "Sci-Fi & Fantasy"
       ]
     },
     {
@@ -95,19 +127,17 @@
       ]
     },
     {
-      "id": "tt27610198",
+      "id": "tt40197357",
       "type": "series",
-      "name": "Obłędny Cyfrowy Cyrk",
+      "name": "Hoży doktorzy - powrót",
       "posterShape": "poster",
-      "description": "[Miniserial · 9 odc.]\n\nKobieta zostaje uwięziona w dziwacznym wirtualnym świecie wraz z pięcioma innymi osobami. Wszyscy są zdani na łaskę i niełaskę szalonej sztucznej inteligencji.",
-      "poster": "https://image.tmdb.org/t/p/w500/seZBGduFbzhXORFufwf2Woo2ug2.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/3fQPswQc7mT3Q3tSNqnZtyUpEgN.jpg",
-      "releaseInfo": "2023",
-      "imdbRating": "8.1",
+      "description": "[W trakcie · 2 sez.]\n\nJohn \"J.D.\" Dorian wraca do szpitala Świętego Serca, a wraz z nim jego najlepszy przyjaciel, dr Christopher Turk oraz dr Elliot Reid.",
+      "poster": "https://image.tmdb.org/t/p/w500/y2velw40ysIsJA0FATkhwpP4YQW.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/qkxgja3V0eSjQYX8oLKidRVJ2Md.jpg",
+      "releaseInfo": "2026",
+      "imdbRating": "8.2",
       "genres": [
-        "Animacja",
-        "Komedia",
-        "Sci-Fi & Fantasy"
+        "Komedia"
       ]
     },
     {
@@ -127,18 +157,18 @@
       ]
     },
     {
-      "id": "tt15677150",
+      "id": "tt14403178",
       "type": "series",
-      "name": "Terapia bez trzymanki",
+      "name": "Awantura",
       "posterShape": "poster",
-      "description": "[W trakcie · 3 sez.]\n\nJimmy nie radzi sobie po stracie żony, a musi wypełniać swoje obowiązki jako ojciec, przyjaciel i terapeuta. Postanawia wypróbować nową technikę, którą stosuje wobec wszystkich: brutalną szczerość, bez owijania w bawełnę. Czy Jimmy pomoże s",
-      "poster": "https://image.tmdb.org/t/p/w500/xESwtf3oIyEy9MmeTXaCf9XGmW4.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/hI9z1UuNhBthvkm3iJ8m3zv43Pf.jpg",
+      "description": "[W trakcie · 2 sez.]\n\nIncydent przemocy drogowej między sfrustrowanym pracownikiem fizycznym i niespełnioną bizneswoman wywołuje konflikt, który stopniowo wyciąga z nich to, co najgorsze.",
+      "poster": "https://image.tmdb.org/t/p/w500/25ih0Xq2zWbxhhKxwhvswKYQyEr.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/2VHbof9yaNhovEnaancBkXEULCT.jpg",
       "releaseInfo": "2023",
-      "imdbRating": "8.2",
+      "imdbRating": "8.0",
       "genres": [
-        "Dramat",
-        "Komedia"
+        "Komedia",
+        "Dramat"
       ]
     },
     {
@@ -405,37 +435,6 @@
         "Komedia",
         "Dramat",
         "Dokumentalny"
-      ]
-    },
-    {
-      "id": "tt26933824",
-      "type": "series",
-      "name": "Nikt tego nie chce",
-      "posterShape": "poster",
-      "description": "[W trakcie · 3 sez.]\n\nAgnostyczna autorka podcastów o seksie i rabin świeżo po rozstaniu zakochują się w sobie, ale czy ich związek przetrwa w obliczu różnic w stylu życia i wścibskich rodzin?",
-      "poster": "https://image.tmdb.org/t/p/w500/mddftGrivK7hDrTK7t2cXfCH0Qn.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/77sozyYenyY1JraK6YzLfDlTMpp.jpg",
-      "releaseInfo": "2024",
-      "imdbRating": "7.7",
-      "genres": [
-        "Komedia",
-        "Dramat"
-      ]
-    },
-    {
-      "id": "tt17543592",
-      "type": "series",
-      "name": "Will Trent",
-      "posterShape": "poster",
-      "description": "[W trakcie · 5 sez.]\n\nAgent specjalny Will Trent z Biura Śledczego Georgii (GBI) po narodzinach został porzucony i musiał przejść przez trudny okres dojrzewania w przeciążonym systemie opieki zastępczej w Atlancie. Jednak teraz, wiedziony determinacją, by wykorz",
-      "poster": "https://image.tmdb.org/t/p/w500/qG5O46gUxxYGImld03tl2zLhvrg.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/9pGzG5CYx2XM8JFFQvMk9Z3z9ze.jpg",
-      "releaseInfo": "2023",
-      "imdbRating": "7.7",
-      "genres": [
-        "Kryminał",
-        "Dramat",
-        "Komedia"
       ]
     }
   ]

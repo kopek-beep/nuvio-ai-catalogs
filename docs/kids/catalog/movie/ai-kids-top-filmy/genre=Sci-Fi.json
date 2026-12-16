@@ -5,7 +5,7 @@
       "type": "movie",
       "name": "Łowca. Ostatnie starcie",
       "posterShape": "poster",
-      "description": "🎙️ Polski oryginał\n\nJanik jest zapalonym graczem gier komputerowych. Jego ojciec jest biznesmenem i nie ma czasu zbyt wiele czasu dla syna. Pewnego dnia w ich życiu pojawiają się Thorn i Gaeth, dwa czarne charaktery, które określają siebie jako przedstawicieli",
+      "description": "✨ AI Pick: Polski klasyk sci-fi o przygodach młodego pasjonata gier komputerowych.\n\n🎙️ Polski oryginał\n\nJanik jest zapalonym graczem gier komputerowych. Jego ojciec jest biznesmenem i nie ma czasu zbyt wiele czasu dla syna. Pewnego dnia w ich życiu pojawiają się Thorn i Gaeth, dwa czarne charaktery, które określają siebie jako przedstawicieli",
       "poster": "https://image.tmdb.org/t/p/w500/3FfQwXlNsxNMOXM89EiSQOosZLP.jpg",
       "background": "https://image.tmdb.org/t/p/w1280/c6R3YYE2enO5rhxJAV65DRNMlcQ.jpg",
       "releaseInfo": "1994",
@@ -66,6 +66,23 @@
       ]
     },
     {
+      "id": "tt2054778",
+      "type": "movie",
+      "name": "Hot Wheels AcceleRacers 1: Restart",
+      "posterShape": "poster",
+      "description": "🔊 PL dubbing lub lektor\n\nHot Wheels to najpopularniejsza marka samochodów dla chłopców. Tym razem w filmowej odsłonie: Doktor Peter Tezla odkrywa tajemniczą, starożytna technologię. Wielki wyścig trwa - jeszcze szybszy i bardziej skomplikowany! Film pełnometrażowy.",
+      "poster": "https://image.tmdb.org/t/p/w500/i0k5Biew92QcBgrAW3ho8nXzsbI.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/hUvyLAk7IVqrbXxgxYcqvsrRjso.jpg",
+      "releaseInfo": "2005",
+      "imdbRating": "7.9",
+      "genres": [
+        "Sci-Fi",
+        "Familijny",
+        "Animacja",
+        "Akcja"
+      ]
+    },
+    {
       "id": "tt4215766",
       "type": "movie",
       "name": "Scooby-Doo! Pora księżycowego potwora",
@@ -85,20 +102,21 @@
       ]
     },
     {
-      "id": "tt2054778",
+      "id": "tt4900148",
       "type": "movie",
-      "name": "Hot Wheels AcceleRacers 1: Restart",
+      "name": "Elio",
       "posterShape": "poster",
-      "description": "🔊 PL dubbing lub lektor\n\nHot Wheels to najpopularniejsza marka samochodów dla chłopców. Tym razem w filmowej odsłonie: Doktor Peter Tezla odkrywa tajemniczą, starożytna technologię. Wielki wyścig trwa - jeszcze szybszy i bardziej skomplikowany! Film pełnometrażowy.",
-      "poster": "https://image.tmdb.org/t/p/w500/i0k5Biew92QcBgrAW3ho8nXzsbI.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/hUvyLAk7IVqrbXxgxYcqvsrRjso.jpg",
-      "releaseInfo": "2005",
-      "imdbRating": "7.9",
+      "description": "🔊 PL dubbing lub lektor\n\nElio, słabszy zawodnik z bujną wyobraźnią, zostaje nieumyślnie przesłany do Komuny, międzyplanetarnej organizacji zrzeszającej przedstawicieli z odległych galaktyk. Elio, błędnie zidentyfikowany jako ambasador Ziemi w reszcie wszechświata i",
+      "poster": "https://image.tmdb.org/t/p/w500/wV8V92x1Tp1FDSMAHjRC6RGFiSn.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/ukPu5xYOBAnh5H46uK4aQOirW2b.jpg",
+      "releaseInfo": "2025",
+      "imdbRating": "6.6",
       "genres": [
+        "Animacja",
+        "Przygodowy",
         "Sci-Fi",
         "Familijny",
-        "Animacja",
-        "Akcja"
+        "Komedia"
       ]
     },
     {
@@ -121,39 +139,6 @@
       ]
     },
     {
-      "id": "tt14883538",
-      "type": "movie",
-      "name": "Arco",
-      "posterShape": "poster",
-      "description": "🎙️ PL dubbing prawdopodobny · 📺 CANAL+, Polsat Box Go, Player\n\nA co jeśli tęcze byłyby mężczyznami i kobietami z przyszłości, którzy przybyli, aby obserwować przeszłość? Dziesięcioletni Arco żyje w odległej przyszłości, w roku 2932. Podczas swojego pierwszego lotu w tęczowym kombinezonie zbacza z kursu",
-      "poster": "https://image.tmdb.org/t/p/w500/chOWYb1m95QKVWg4R1cydCDkYVv.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/7qSUxLjtgU97nSGNzvw8rdNJ0FT.jpg",
-      "releaseInfo": "2025",
-      "imdbRating": "7.2",
-      "genres": [
-        "Przygodowy",
-        "Animacja",
-        "Familijny",
-        "Sci-Fi"
-      ]
-    },
-    {
-      "id": "tt11655566",
-      "type": "movie",
-      "name": "Lilo i Stich",
-      "posterShape": "poster",
-      "description": "📝 PL lektor lub napisy\n\nSzalenie zabawna i wzruszająca historia samotnej dziewczyny z Hawajów i zbiegłego kosmity, który pomaga jej pojednać się z rozbitą rodziną.",
-      "poster": "https://image.tmdb.org/t/p/w500/bsvtqtXdlO5i7sdt0igQyu40OqF.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/7Zx3wDG5bBtcfk8lcnCWDOLM4Y4.jpg",
-      "releaseInfo": "2025",
-      "imdbRating": "6.7",
-      "genres": [
-        "Familijny",
-        "Sci-Fi",
-        "Komedia"
-      ]
-    },
-    {
       "id": "tt0230011",
       "type": "movie",
       "name": "Atlantyda. Zaginiony ląd",
@@ -171,21 +156,20 @@
       ]
     },
     {
-      "id": "tt4900148",
+      "id": "tt14883538",
       "type": "movie",
-      "name": "Elio",
+      "name": "Arco",
       "posterShape": "poster",
-      "description": "🔊 PL dubbing lub lektor\n\nElio, słabszy zawodnik z bujną wyobraźnią, zostaje nieumyślnie przesłany do Komuny, międzyplanetarnej organizacji zrzeszającej przedstawicieli z odległych galaktyk. Elio, błędnie zidentyfikowany jako ambasador Ziemi w reszcie wszechświata i",
-      "poster": "https://image.tmdb.org/t/p/w500/wV8V92x1Tp1FDSMAHjRC6RGFiSn.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/ukPu5xYOBAnh5H46uK4aQOirW2b.jpg",
+      "description": "🎙️ PL dubbing prawdopodobny · 📺 CANAL+, Polsat Box Go, Player\n\nA co jeśli tęcze byłyby mężczyznami i kobietami z przyszłości, którzy przybyli, aby obserwować przeszłość? Dziesięcioletni Arco żyje w odległej przyszłości, w roku 2932. Podczas swojego pierwszego lotu w tęczowym kombinezonie zbacza z kursu",
+      "poster": "https://image.tmdb.org/t/p/w500/chOWYb1m95QKVWg4R1cydCDkYVv.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/7qSUxLjtgU97nSGNzvw8rdNJ0FT.jpg",
       "releaseInfo": "2025",
-      "imdbRating": "6.6",
+      "imdbRating": "7.2",
       "genres": [
-        "Animacja",
         "Przygodowy",
-        "Sci-Fi",
+        "Animacja",
         "Familijny",
-        "Komedia"
+        "Sci-Fi"
       ]
     },
     {
@@ -225,20 +209,19 @@
       ]
     },
     {
-      "id": "tt3794354",
+      "id": "tt11655566",
       "type": "movie",
-      "name": "Sonic. Szybki jak błyskawica",
+      "name": "Lilo i Stich",
       "posterShape": "poster",
-      "description": "🔊 PL dubbing lub lektor · 📺 Netflix, SkyShowtime, CDA Premium\n\nNajszybsze na świecie, pewne siebie i nieco bezczelne humanoidalne stworzenie przeżywa kolejne przygody na Ziemi. Sonic, będąc jeszcze dzieckiem, przyciąga niechcianą uwagę na swoje nadprzyrodzone zdolności. Wkrótce staje się ofiarą zamasko",
-      "poster": "https://image.tmdb.org/t/p/w500/f3sbTJHAGjtKV3P96VYCUZv56N8.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/stmYfCUGd8Iy6kAMBr6AmWqx8Bq.jpg",
-      "releaseInfo": "2020",
-      "imdbRating": "6.5",
+      "description": "📝 PL lektor lub napisy\n\nSzalenie zabawna i wzruszająca historia samotnej dziewczyny z Hawajów i zbiegłego kosmity, który pomaga jej pojednać się z rozbitą rodziną.",
+      "poster": "https://image.tmdb.org/t/p/w500/bsvtqtXdlO5i7sdt0igQyu40OqF.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/7Zx3wDG5bBtcfk8lcnCWDOLM4Y4.jpg",
+      "releaseInfo": "2025",
+      "imdbRating": "6.7",
       "genres": [
-        "Akcja",
+        "Familijny",
         "Sci-Fi",
-        "Komedia",
-        "Familijny"
+        "Komedia"
       ]
     }
   ]

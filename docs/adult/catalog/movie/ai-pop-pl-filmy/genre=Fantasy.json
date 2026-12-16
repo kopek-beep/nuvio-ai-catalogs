@@ -1,18 +1,35 @@
 {
   "metas": [
     {
-      "id": "tt0241527",
+      "id": "tt0120737",
       "type": "movie",
-      "name": "Harry Potter i Kamień Filozoficzny",
+      "name": "Władca Pierścieni: Drużyna Pierścienia",
       "posterShape": "poster",
-      "description": "Harry Potter dowiaduje się, w dniu swoich 11-tych urodzin, że jest osieroconym dzieckiem dwojga potężnych czarodziejów i sam posiada magiczne zdolności. W Szkole Magii i Czarodziejstwa w Hogwarcie przeżywa największą przygodę swojego życia.",
-      "poster": "https://image.tmdb.org/t/p/w500/wNRk1vec98vfAQa2YdZOt7h0DGe.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/lvOLivVeX3DVVcwfVkxKf0R22D8.jpg",
+      "description": "Ekranizacja pierwszej części trylogii Tolkiena, \"Drużyna Pierścienia\" zapoznaje widzów z czarodziejskim światem Śródziemia i jego mieszkańcami - ludźmi, hobbitami, elfami, krasnoludami, czarodziejami, trollami i orkami. W tej części trylogi",
+      "poster": "https://image.tmdb.org/t/p/w500/bjWRzhXUXTNPnwptBkXQzCflVBE.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/oiwc338EoBgS4sEI2ixAny4KQKg.jpg",
       "releaseInfo": "2001",
-      "imdbRating": "7.7",
+      "imdbRating": "8.9",
       "genres": [
         "Przygodowy",
-        "Fantasy"
+        "Fantasy",
+        "Akcja"
+      ]
+    },
+    {
+      "id": "tt0903624",
+      "type": "movie",
+      "name": "Hobbit: Niezwykła podróż",
+      "posterShape": "poster",
+      "description": "Akcja rozgrywa się na 77 lat przed wydarzeniami z \"Władcy Pierścieni\", opowiada historię niziołka Bilba Bagginsa, który za namową czarodzieja Gandalfa i krasnoluda Thorina Dębowej Tarczy wyrusza, aby pomóc w znalezieniu Arcykamienia Thraina",
+      "poster": "https://image.tmdb.org/t/p/w500/z8QVNWqPxJQtOUIz5zEZBIJ28cF.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/xyXmtuvsoM5J3yNad0nvcetpBdY.jpg",
+      "releaseInfo": "2012",
+      "imdbRating": "7.8",
+      "genres": [
+        "Przygodowy",
+        "Fantasy",
+        "Akcja"
       ]
     },
     {
@@ -32,19 +49,18 @@
       ]
     },
     {
-      "id": "tt0903624",
+      "id": "tt0241527",
       "type": "movie",
-      "name": "Hobbit: Niezwykła podróż",
+      "name": "Harry Potter i Kamień Filozoficzny",
       "posterShape": "poster",
-      "description": "Akcja rozgrywa się na 77 lat przed wydarzeniami z \"Władcy Pierścieni\", opowiada historię niziołka Bilba Bagginsa, który za namową czarodzieja Gandalfa i krasnoluda Thorina Dębowej Tarczy wyrusza, aby pomóc w znalezieniu Arcykamienia Thraina",
-      "poster": "https://image.tmdb.org/t/p/w500/z8QVNWqPxJQtOUIz5zEZBIJ28cF.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/xyXmtuvsoM5J3yNad0nvcetpBdY.jpg",
-      "releaseInfo": "2012",
-      "imdbRating": "7.8",
+      "description": "Harry Potter dowiaduje się, w dniu swoich 11-tych urodzin, że jest osieroconym dzieckiem dwojga potężnych czarodziejów i sam posiada magiczne zdolności. W Szkole Magii i Czarodziejstwa w Hogwarcie przeżywa największą przygodę swojego życia.",
+      "poster": "https://image.tmdb.org/t/p/w500/wNRk1vec98vfAQa2YdZOt7h0DGe.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/lvOLivVeX3DVVcwfVkxKf0R22D8.jpg",
+      "releaseInfo": "2001",
+      "imdbRating": "7.7",
       "genres": [
         "Przygodowy",
-        "Fantasy",
-        "Akcja"
+        "Fantasy"
       ]
     },
     {
@@ -65,22 +81,6 @@
       ]
     },
     {
-      "id": "tt0038650",
-      "type": "movie",
-      "name": "To wspaniałe życie",
-      "posterShape": "poster",
-      "description": "George Bailey (James Stewart) wraz ze swoim wujem (Thomas Mitchell) kieruje budowlaną kasą oszczędności w małym miasteczku. Niemal całkowicie poświęca się pracy, pomagając potrzebującym w uzyskaniu własnego mieszkania. Niestety, tuż przed B",
-      "poster": "https://image.tmdb.org/t/p/w500/5CkXMVRyqlyL1DsUz1CPH4hmFGK.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/ch3lDc4xQ9MpsNEpnRhvR8PIxxK.jpg",
-      "releaseInfo": "1946",
-      "imdbRating": "8.6",
-      "genres": [
-        "Dramat",
-        "Familijny",
-        "Fantasy"
-      ]
-    },
-    {
       "id": "tt9376612",
       "type": "movie",
       "name": "Shang-Chi i legenda dziesięciu pierścieni",
@@ -93,6 +93,22 @@
       "genres": [
         "Akcja",
         "Przygodowy",
+        "Fantasy"
+      ]
+    },
+    {
+      "id": "tt0038650",
+      "type": "movie",
+      "name": "To wspaniałe życie",
+      "posterShape": "poster",
+      "description": "George Bailey (James Stewart) wraz ze swoim wujem (Thomas Mitchell) kieruje budowlaną kasą oszczędności w małym miasteczku. Niemal całkowicie poświęca się pracy, pomagając potrzebującym w uzyskaniu własnego mieszkania. Niestety, tuż przed B",
+      "poster": "https://image.tmdb.org/t/p/w500/5CkXMVRyqlyL1DsUz1CPH4hmFGK.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/ch3lDc4xQ9MpsNEpnRhvR8PIxxK.jpg",
+      "releaseInfo": "1946",
+      "imdbRating": "8.6",
+      "genres": [
+        "Dramat",
+        "Familijny",
         "Fantasy"
       ]
     },
@@ -158,6 +174,23 @@
       "genres": [
         "Komedia",
         "Przygodowy",
+        "Fantasy"
+      ]
+    },
+    {
+      "id": "tt0367594",
+      "type": "movie",
+      "name": "Charlie i fabryka czekolady",
+      "posterShape": "poster",
+      "description": "Większość kolacji w domu Bucketów to cienki kapuśniak, którym mały Charlie z radością dzieli się ze swoją matką, ojcem i wszystkimi dziadkami. Ich dom jest mały, pochylony i niezbyt ładny, lecz z całą pewnością nie brakuje w nim miłości. Ka",
+      "poster": "https://image.tmdb.org/t/p/w500/2z3qWqn05VjzJM6vUVCtB9rEoLu.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/atoIgfAk2Ig2HFJLD0VUnjiPWEz.jpg",
+      "releaseInfo": "2005",
+      "imdbRating": "6.7",
+      "genres": [
+        "Przygodowy",
+        "Komedia",
+        "Familijny",
         "Fantasy"
       ]
     },
@@ -228,19 +261,19 @@
       ]
     },
     {
-      "id": "tt0800369",
+      "id": "tt0087363",
       "type": "movie",
-      "name": "Thor",
+      "name": "Gremliny rozrabiają",
       "posterShape": "poster",
-      "description": "Thor (Chris Hemsworth) to potężny, lecz niezwykle arogancki wojownik. Jego działania doprowadzają do zaostrzenia zażegnanego niegdyś konfliktu. Jego ojciec, Odyn (Anthony Hopkins), najwyższy spośród bogów, poirytowany zachowaniem syna wyrzu",
-      "poster": "https://image.tmdb.org/t/p/w500/prSfAi1xGrhLQNxVSUFh61xQ4Qy.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/1wOu8rdvPxU1ObHi20VcRhfNpbo.jpg",
-      "releaseInfo": "2011",
-      "imdbRating": "7.0",
+      "description": "Trzymaj go z dala od wody. Chroń przed jasnym światłem. I najważniejsze! Żeby nie wiem jak płakał, żeby nie wiem jak błagał, nigdy, przenigdy nie karm go po północy. Tych oto instrukcji musi przestrzegać Billy Peltzer, gdy dostaje w prezenc",
+      "poster": "https://image.tmdb.org/t/p/w500/nYRCYOXIRQYQt9SZakLuI6d21SJ.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/5UX6M0aEphiW6Xmy5rpYX75glbo.jpg",
+      "releaseInfo": "1984",
+      "imdbRating": "7.3",
       "genres": [
-        "Przygodowy",
         "Fantasy",
-        "Akcja"
+        "Horror",
+        "Komedia"
       ]
     }
   ]

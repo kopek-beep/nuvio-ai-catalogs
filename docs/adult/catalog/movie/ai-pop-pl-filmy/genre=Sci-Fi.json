@@ -5,7 +5,7 @@
       "type": "movie",
       "name": "Prestiż",
       "posterShape": "poster",
-      "description": "✨ AI Pick: Intrygujący, metodyczny dramat psychologiczny o niszczycielskiej obsesji i rywalizacji.\n\nTajemnicza opowieść o dwóch iluzjonistach między którymi rodzi się zażarta rywalizacja, która przeradza się w wojnę na sztuczki i nieposkromione pragnienie odkrycia tajemnic zawodowych rywala. Gdy nadchodzi chwila konfrontacji obu bohaterów",
+      "description": "✨ AI Pick: Gęsta, metodycznie zaplanowana opowieść o niszczycielskiej obsesji i rywalizacji dwóch iluzjonistów.\n\nTajemnicza opowieść o dwóch iluzjonistach między którymi rodzi się zażarta rywalizacja, która przeradza się w wojnę na sztuczki i nieposkromione pragnienie odkrycia tajemnic zawodowych rywala. Gdy nadchodzi chwila konfrontacji obu bohaterów",
       "poster": "https://image.tmdb.org/t/p/w500/osBXpsFTRtpXpnxo81XRceymWNj.jpg",
       "background": "https://image.tmdb.org/t/p/w1280/yaExZh6qE2cfyK3o4kAMEq0mkgy.jpg",
       "releaseInfo": "2006",
@@ -21,7 +21,7 @@
       "type": "movie",
       "name": "Łowca androidów",
       "posterShape": "poster",
-      "description": "✨ AI Pick: Klasyczny, melancholijny cyberpunkowy noir o głębokim podłożu egzystencjalnym.\n\n\"Blade Runner\" opowiada o historii jednego z Łowców Androidów, Ricka Deckarda. Replikanci, bo tak nazwano tych androidów, byli używani do niebezpiecznych badań i kolonizacji innych planet. Po krwawym buncie zespołu androidów na pozaziemskie",
+      "description": "✨ AI Pick: Gęsty, klimatyczny neo-noir z niejednoznacznymi moralnie bohaterami i powolnym tempem narracji.\n\n\"Blade Runner\" opowiada o historii jednego z Łowców Androidów, Ricka Deckarda. Replikanci, bo tak nazwano tych androidów, byli używani do niebezpiecznych badań i kolonizacji innych planet. Po krwawym buncie zespołu androidów na pozaziemskie",
       "poster": "https://image.tmdb.org/t/p/w500/ulibbSdDYniRyx110vhrJyNd3GL.jpg",
       "background": "https://image.tmdb.org/t/p/w1280/2spEHYDcyE9r9mS7AFEscfKVDzO.jpg",
       "releaseInfo": "1982",
@@ -37,13 +37,76 @@
       "type": "movie",
       "name": "Obcy: 8 pasażer Nostromo",
       "posterShape": "poster",
-      "description": "✨ AI Pick: Klaustrofobiczny, gęsty thriller science-fiction o walce z bezwzględnym zagrożeniem.\n\nW pierwszym rozdziale przerażającej sagi \"Obcy\", załoga statku Nostromo odpowiada na sygnał wołania o pomoc pochodzący z opustoszałej planety i odkrywa śmiercionośną formę życia, która wykorzystuje ludzkie ciało do swego rozwoju. Teraz wszy",
+      "description": "✨ AI Pick: Duszny, surowy thriller sci-fi skupiony na realistycznej walce o przetrwanie w przestrzeni kosmicznej.\n\nW pierwszym rozdziale przerażającej sagi \"Obcy\", załoga statku Nostromo odpowiada na sygnał wołania o pomoc pochodzący z opustoszałej planety i odkrywa śmiercionośną formę życia, która wykorzystuje ludzkie ciało do swego rozwoju. Teraz wszy",
       "poster": "https://image.tmdb.org/t/p/w500/nJmcM3Kw0vOeaErYu9pIzKs9ZRW.jpg",
       "background": "https://image.tmdb.org/t/p/w1280/gZbcm1ADEXuxs1TsBVOBdk4heGI.jpg",
       "releaseInfo": "1979",
       "imdbRating": "8.4",
       "genres": [
         "Horror",
+        "Sci-Fi"
+      ]
+    },
+    {
+      "id": "tt1375666",
+      "type": "movie",
+      "name": "Incepcja",
+      "posterShape": "poster",
+      "description": "Dom Cobb jest niezwykle sprawnym złodziejem, mistrzem w wydobywaniu wartościowych sekretów ukrytych głęboko w świadomości podczas fazy snu, kiedy umysł jest najbardziej wrażliwy. Wyjątkowe umiejętności Cobba uczyniły z niego ważnego gracza",
+      "poster": "https://image.tmdb.org/t/p/w500/efvcvRgOAZgFC2hrPUa6YqrE1KG.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/8ZTVqvKDQ8emSGUEMjsS4yHAwrp.jpg",
+      "releaseInfo": "2010",
+      "imdbRating": "8.8",
+      "genres": [
+        "Akcja",
+        "Sci-Fi",
+        "Kryminał"
+      ]
+    },
+    {
+      "id": "tt1160419",
+      "type": "movie",
+      "name": "Diuna",
+      "posterShape": "poster",
+      "description": "Diuna opowiada historię niezwykłej, pełnej przygód i emocji podróży Paula Atreidesa (Timothée Chalamet). Temu genialnemu i utalentowanemu młodemu człowiekowi pisane jest wspaniałe przeznaczenie, którego on sam nie jest w stanie pojąć. Najpi",
+      "poster": "https://image.tmdb.org/t/p/w500/4L3Dkdujbrq5EKcrVdWEdTEvhtb.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/xS0g3s4blsiPmtpjjb7chFjI1ip.jpg",
+      "releaseInfo": "2021",
+      "imdbRating": "8.0",
+      "genres": [
+        "Sci-Fi",
+        "Przygodowy"
+      ]
+    },
+    {
+      "id": "tt0062622",
+      "type": "movie",
+      "name": "2001: Odyseja kosmiczna",
+      "posterShape": "poster",
+      "description": "\"2001: Odyseja kosmiczna\" to wyprawa w krainę jutra, mapa ludzkiego przeznaczenia, droga do nieskończoności i fascynująca opowieść o starciu człowieka z maszyną - arcydzieło sztuki filmowej, które wyróżniono Oscarem za efekty specjalne. Ins",
+      "poster": "https://image.tmdb.org/t/p/w500/z5m9wsdN9qDP3zrxAiB76Zmui1q.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/w5IDXtifKntw0ajv2co7jFlTQDM.jpg",
+      "releaseInfo": "1968",
+      "imdbRating": "8.3",
+      "genres": [
+        "Sci-Fi",
+        "Tajemnica",
+        "Przygodowy"
+      ]
+    },
+    {
+      "id": "tt0088763",
+      "type": "movie",
+      "name": "Powrót do przyszłości",
+      "posterShape": "poster",
+      "description": "Połowa lat 80, miasteczko Hill Valley... Młody, sympatyczny Marty (Michael J. Fox) przyjaźni się z pewnym osobliwym, starszym człowiekiem, doktorem Emmetem Brownem (Christopher Lloyd). Kiedy Marty przenosi się w czasie za pomocą wehikułu cz",
+      "poster": "https://image.tmdb.org/t/p/w500/2fEoQxuMRzebtqwHICuyM6B0HTH.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/5bzPWQ2dFUl2aZKkp7ILJVVkRed.jpg",
+      "releaseInfo": "1985",
+      "imdbRating": "8.5",
+      "genres": [
+        "Przygodowy",
+        "Komedia",
         "Sci-Fi"
       ]
     },
@@ -60,21 +123,6 @@
       "genres": [
         "Akcja",
         "Sci-Fi"
-      ]
-    },
-    {
-      "id": "tt1160419",
-      "type": "movie",
-      "name": "Diuna",
-      "posterShape": "poster",
-      "description": "Diuna opowiada historię niezwykłej, pełnej przygód i emocji podróży Paula Atreidesa (Timothée Chalamet). Temu genialnemu i utalentowanemu młodemu człowiekowi pisane jest wspaniałe przeznaczenie, którego on sam nie jest w stanie pojąć. Najpi",
-      "poster": "https://image.tmdb.org/t/p/w500/4L3Dkdujbrq5EKcrVdWEdTEvhtb.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/xS0g3s4blsiPmtpjjb7chFjI1ip.jpg",
-      "releaseInfo": "2021",
-      "imdbRating": "8.0",
-      "genres": [
-        "Sci-Fi",
-        "Przygodowy"
       ]
     },
     {
@@ -109,34 +157,51 @@
       ]
     },
     {
-      "id": "tt0088763",
+      "id": "tt10545296",
       "type": "movie",
-      "name": "Powrót do przyszłości",
+      "name": "Igrzyska śmierci: Ballada ptaków i węży",
       "posterShape": "poster",
-      "description": "Połowa lat 80, miasteczko Hill Valley... Młody, sympatyczny Marty (Michael J. Fox) przyjaźni się z pewnym osobliwym, starszym człowiekiem, doktorem Emmetem Brownem (Christopher Lloyd). Kiedy Marty przenosi się w czasie za pomocą wehikułu cz",
-      "poster": "https://image.tmdb.org/t/p/w500/2fEoQxuMRzebtqwHICuyM6B0HTH.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/5bzPWQ2dFUl2aZKkp7ILJVVkRed.jpg",
-      "releaseInfo": "1985",
-      "imdbRating": "8.5",
+      "description": "Dziesiąte Głodowe Igrzyska. Osiemnastoletni Coriolanus Snow chce skorzystać z szansy, jaką daje rola mentora. Jego potężny niegdyś ród podupadł i przyszłość chłopaka zależy od tego, czy zdoła pokonać konkurentów. Tyle że fortuna mu nie sprz",
+      "poster": "https://image.tmdb.org/t/p/w500/hTm3t6aSH4EC5Woisnwp8wjcEKQ.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/bk1TitfD4YIGrM6AvljonMCtfnl.jpg",
+      "releaseInfo": "2023",
+      "imdbRating": "6.6",
       "genres": [
-        "Przygodowy",
-        "Komedia",
-        "Sci-Fi"
+        "Sci-Fi",
+        "Akcja",
+        "Przygodowy"
       ]
     },
     {
-      "id": "tt0062622",
+      "id": "tt1392170",
       "type": "movie",
-      "name": "2001: Odyseja kosmiczna",
+      "name": "Igrzyska śmierci",
       "posterShape": "poster",
-      "description": "\"2001: Odyseja kosmiczna\" to wyprawa w krainę jutra, mapa ludzkiego przeznaczenia, droga do nieskończoności i fascynująca opowieść o starciu człowieka z maszyną - arcydzieło sztuki filmowej, które wyróżniono Oscarem za efekty specjalne. Ins",
-      "poster": "https://image.tmdb.org/t/p/w500/z5m9wsdN9qDP3zrxAiB76Zmui1q.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/w5IDXtifKntw0ajv2co7jFlTQDM.jpg",
-      "releaseInfo": "1968",
-      "imdbRating": "8.3",
+      "description": "Katniss pochodzi z Dwunastego Dystryktu, jednego z najbiedniejszych regionów w państwie Panem. Kiedy jej młodsza siostra zostaje wylosowana do udziału w Głodowych Igrzyskach, corocznym turnieju organizowanym przez bezwzględne władze, Katnis",
+      "poster": "https://image.tmdb.org/t/p/w500/kstugEPWNFAYucCpia16nA9vwKv.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/eVYChqJavS1DCXFeJE2lzVUMLKp.jpg",
+      "releaseInfo": "2012",
+      "imdbRating": "7.2",
       "genres": [
         "Sci-Fi",
-        "Tajemnica",
+        "Przygodowy",
+        "Akcja",
+        "Thriller"
+      ]
+    },
+    {
+      "id": "tt0499549",
+      "type": "movie",
+      "name": "Avatar",
+      "posterShape": "poster",
+      "description": "Rok 2154. Jake Sully, sparaliżowany były żołnierz piechoty morskiej, otrzymuje szansę odzyskania zdrowego ciała. Musi jednak wziąć udział w specjalnym programie militarnym. Ma trafić na Pandorę, planetę zamieszkiwaną przez Na'vi - człekopod",
+      "poster": "https://image.tmdb.org/t/p/w500/6DfNtptjkIrevq4mDAB0XDXT0NO.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/vL5LR6WdxWPjLPFRLe133jXWsh5.jpg",
+      "releaseInfo": "2009",
+      "imdbRating": "7.9",
+      "genres": [
+        "Sci-Fi",
+        "Akcja",
         "Przygodowy"
       ]
     },
@@ -154,38 +219,6 @@
         "Horror",
         "Tajemnica",
         "Sci-Fi"
-      ]
-    },
-    {
-      "id": "tt35538033",
-      "type": "movie",
-      "name": "Resident Evil",
-      "posterShape": "poster",
-      "description": "Bryan pracuje jako kurier medyczny, przewożąc organy między szpitalami na potrzeby przeszczepów. Późną zimową nocą otrzymuje zlecenie dostarczenia pojemnika do szpitala Raccoon General Hospital w Raccoon City w Kolorado. Podczas jazdy przez",
-      "poster": "https://image.tmdb.org/t/p/w500/gAgWJhUSQWCgtKR8170nMkYlBda.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/vqNSvCFknXObgqn7nOFrJVEeGht.jpg",
-      "releaseInfo": "2026",
-      "imdbRating": "7.4",
-      "genres": [
-        "Horror",
-        "Sci-Fi",
-        "Przygodowy"
-      ]
-    },
-    {
-      "id": "tt0499549",
-      "type": "movie",
-      "name": "Avatar",
-      "posterShape": "poster",
-      "description": "Rok 2154. Jake Sully, sparaliżowany były żołnierz piechoty morskiej, otrzymuje szansę odzyskania zdrowego ciała. Musi jednak wziąć udział w specjalnym programie militarnym. Ma trafić na Pandorę, planetę zamieszkiwaną przez Na'vi - człekopod",
-      "poster": "https://image.tmdb.org/t/p/w500/6DfNtptjkIrevq4mDAB0XDXT0NO.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/vL5LR6WdxWPjLPFRLe133jXWsh5.jpg",
-      "releaseInfo": "2009",
-      "imdbRating": "7.9",
-      "genres": [
-        "Sci-Fi",
-        "Akcja",
-        "Przygodowy"
       ]
     },
     {
@@ -349,6 +382,22 @@
       ]
     },
     {
+      "id": "tt0816711",
+      "type": "movie",
+      "name": "World War Z",
+      "posterShape": "poster",
+      "description": "Podczas spokojnej jazdy samochodem, Gerry Lane i jego rodzina wpadają w olbrzymi korek. Lane, były śledczy ONZ szybko wyczuwa, że to z czym mają do czynienia nie jest zwykłą uliczną blokadą. Zabójczy wirus, który rozprzestrzenia się przez u",
+      "poster": "https://image.tmdb.org/t/p/w500/aCnVdvExw6UWSeQfr0tUH3jr4qG.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/kg2FOT2Oe5PSCgs3L4vLel6B7ck.jpg",
+      "releaseInfo": "2013",
+      "imdbRating": "7.0",
+      "genres": [
+        "Akcja",
+        "Horror",
+        "Sci-Fi"
+      ]
+    },
+    {
       "id": "tt30825738",
       "type": "movie",
       "name": "Gwiezdne wojny: Mandalorian i Grogu",
@@ -428,48 +477,17 @@
       ]
     },
     {
-      "id": "tt0800080",
+      "id": "tt6264654",
       "type": "movie",
-      "name": "Niesamowity Hulk",
+      "name": "Free Guy",
       "posterShape": "poster",
-      "description": "Od czasu przypadkowego napromieniowania naukowiec Bruce Banner (Edward Norton) szuka lekarstwa, które pozwoli mu uwolnić się od niezwykłego stanu, w jaki wpada pod wpływem silnego stresu. W takich chwilach Banner zmienia się bowiem w olbrzy",
-      "poster": "https://image.tmdb.org/t/p/w500/uXJaD6kz8cGak0ZkFZpTn7kMLdb.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/xfBnQ4mgf1jYZsscJGJjr6ce0Ar.jpg",
-      "releaseInfo": "2008",
-      "imdbRating": "6.6",
-      "genres": [
-        "Sci-Fi",
-        "Akcja",
-        "Przygodowy"
-      ]
-    },
-    {
-      "id": "tt18412256",
-      "type": "movie",
-      "name": "Obcy. Romulus",
-      "posterShape": "poster",
-      "description": "Podczas przeszukiwania głębin opuszczonej stacji kosmicznej grupa młodych kolonizatorów kosmosu staje twarzą w twarz z najbardziej przerażającą formą życia we wszechświecie.",
-      "poster": "https://image.tmdb.org/t/p/w500/6FsZvai0QZDdtOf2ideSRUZZyg.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/iYqSQaWDttQIQzsxg9xHyg0bttG.jpg",
-      "releaseInfo": "2024",
+      "description": "Guy to przeciętny urzędnik banku. Posłuszny, rzetelny i miły dla każdego. Kiedy pewnego dnia odkrywa, że tak naprawdę jest drugoplanową postacią w grze, nagle wszystko nabiera dla niego nowego sensu. Jako gracz NCP (postać sterowana przez S",
+      "poster": "https://image.tmdb.org/t/p/w500/dxraF0qPr1OEgJk17ltQTO84kQF.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/rOJb0yQOCny0bPjg8bCLw8DyAD7.jpg",
+      "releaseInfo": "2021",
       "imdbRating": "7.1",
       "genres": [
-        "Horror",
-        "Sci-Fi"
-      ]
-    },
-    {
-      "id": "tt14539740",
-      "type": "movie",
-      "name": "Godzilla i Kong: Nowe imperium",
-      "posterShape": "poster",
-      "description": "Nowa odsłona stawia potężnego Konga i przerażającą Godzillę w obliczu kolosalnego, śmiertelnego zagrożenia ukrytego w naszym świecie, które zagraża istnieniu ich i naszego gatunku.",
-      "poster": "https://image.tmdb.org/t/p/w500/25duPqZXJk262QHc0qKZv20FtZY.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/gvLG3Fnznkxl4SmYfcK8gUuqxM8.jpg",
-      "releaseInfo": "2024",
-      "imdbRating": "6.0",
-      "genres": [
-        "Akcja",
+        "Komedia",
         "Przygodowy",
         "Sci-Fi"
       ]

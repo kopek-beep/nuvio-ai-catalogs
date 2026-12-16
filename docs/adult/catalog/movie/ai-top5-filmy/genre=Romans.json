@@ -1,6 +1,21 @@
 {
   "metas": [
     {
+      "id": "tt14905854",
+      "type": "movie",
+      "name": "Hamnet",
+      "posterShape": "poster",
+      "description": "Poruszająca historia miłości Williama, ambitnego dramaturga i jego żony Agnes. Ich idylliczne życie zostaje zburzone, gdy wybucha epidemia dżumy, która dotyka ich dzieci, Hamneta i Judith. Po latach William pisze nową sztukę zatytułowaną Ha",
+      "poster": "https://image.tmdb.org/t/p/w500/vbeyOZm2bvBXcbgPD3v6o94epPX.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/yt9m5CiU2MZkQoNl1kqLPODNR4t.jpg",
+      "releaseInfo": "2025",
+      "imdbRating": "7.8",
+      "genres": [
+        "Dramat",
+        "Romans"
+      ]
+    },
+    {
       "id": "tt13238346",
       "type": "movie",
       "name": "Poprzednie życie",
@@ -16,18 +31,19 @@
       ]
     },
     {
-      "id": "tt14905854",
+      "id": "tt14230458",
       "type": "movie",
-      "name": "Hamnet",
+      "name": "Biedne istoty",
       "posterShape": "poster",
-      "description": "Poruszająca historia miłości Williama, ambitnego dramaturga i jego żony Agnes. Ich idylliczne życie zostaje zburzone, gdy wybucha epidemia dżumy, która dotyka ich dzieci, Hamneta i Judith. Po latach William pisze nową sztukę zatytułowaną Ha",
-      "poster": "https://image.tmdb.org/t/p/w500/vbeyOZm2bvBXcbgPD3v6o94epPX.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/yt9m5CiU2MZkQoNl1kqLPODNR4t.jpg",
-      "releaseInfo": "2025",
-      "imdbRating": "7.8",
+      "description": "\"Biedne istoty\" w reżyserii Yorgosa Lanthimosa to niesamowita opowieść o ewolucji Belli Baxter (Emma Stone), młodej kobiety, która zostaje przywrócona do życia przez genialnego i niekonwencjonalnego naukowca, doktora Godwina Baxtera (Willem",
+      "poster": "https://image.tmdb.org/t/p/w500/avGy3y80hhM9D6wfXXOuzEKIME0.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/zh6IdheEYinU4TPtorWsjx6qPQE.jpg",
+      "releaseInfo": "2023",
+      "imdbRating": "7.7",
       "genres": [
-        "Dramat",
-        "Romans"
+        "Sci-Fi",
+        "Romans",
+        "Komedia"
       ]
     },
     {

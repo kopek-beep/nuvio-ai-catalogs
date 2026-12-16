@@ -35,8 +35,8 @@
             "Dramat",
             "Thriller",
             "Komedia",
-            "Kryminał",
             "Romans",
+            "Kryminał",
             "Akcja",
             "Historyczny",
             "Horror"
@@ -97,8 +97,8 @@
             "Dramat",
             "Kryminał",
             "Komedia",
-            "Tajemnica",
             "Sci-Fi & Fantasy",
+            "Tajemnica",
             "Akcja i Przygoda",
             "Animacja",
             "Dokumentalny"
@@ -119,10 +119,10 @@
             "Dramat",
             "Przygodowy",
             "Sci-Fi",
-            "Thriller",
             "Komedia",
+            "Thriller",
             "Fantasy",
-            "Romans"
+            "Kryminał"
           ],
           "isRequired": false
         }
@@ -138,12 +138,11 @@
           "options": [
             "Dramat",
             "Kryminał",
-            "Tajemnica",
             "Komedia",
+            "Tajemnica",
             "Sci-Fi & Fantasy",
             "Akcja i Przygoda",
-            "Animacja",
-            "Familijny"
+            "Animacja"
           ],
           "isRequired": false
         }
@@ -178,21 +177,7 @@
     {
       "type": "movie",
       "id": "ai-pl-top5-filmy",
-      "name": "Polskie Najlepiej Oceniane Filmy (do 5 lat)",
-      "extra": [
-        {
-          "name": "genre",
-          "options": [
-            "Dramat",
-            "Historyczny",
-            "Komedia",
-            "Kryminał",
-            "Thriller",
-            "Akcja"
-          ],
-          "isRequired": false
-        }
-      ]
+      "name": "Polskie Najlepiej Oceniane Filmy (do 5 lat)"
     },
     {
       "type": "series",
@@ -224,10 +209,10 @@
             "Historyczny",
             "Komedia",
             "Thriller",
-            "Kryminał",
             "Wojenny",
+            "Kryminał",
             "Romans",
-            "Akcja"
+            "Tajemnica"
           ],
           "isRequired": false
         }

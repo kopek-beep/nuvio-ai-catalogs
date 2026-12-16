@@ -1,11 +1,72 @@
 {
   "metas": [
     {
+      "id": "tt1016150",
+      "type": "movie",
+      "name": "Na Zachodzie bez zmian",
+      "posterShape": "poster",
+      "description": "✨ AI Pick: Bezwzględny i naturalistyczny dramat wojenny o piekłoszczyźnie frontu zachodniego.\n\n\"Na Zachodzie bez zmian\" to porywająca opowieść o młodym niemieckim żołnierzu na froncie zachodnim podczas I wojny światowej. Paul (Felix Kammerer) i jego towarzysze na własnej skórze doświadczają, jak początkowa euforia wojny przemienia si",
+      "poster": "https://image.tmdb.org/t/p/w500/lS36LUt57aORTBAeGdQICHtu9he.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/xBwtP27cx8WfjHJVFkpuV6F1RES.jpg",
+      "releaseInfo": "2022",
+      "imdbRating": "7.8",
+      "genres": [
+        "Wojenny",
+        "Dramat"
+      ]
+    },
+    {
+      "id": "tt24082438",
+      "type": "movie",
+      "name": "20 dni w Mariupolu",
+      "posterShape": "poster",
+      "description": "✨ AI Pick: Bezkompromisowy, wstrząsający dokument wojenny ukazujący surową prawdę bez hollywoodzkiego wygładzania.\n\nBezkompromisowy dokument, którego nie da się zapomnieć: wstrząsająca relacja dokumentująca zagładę tytułowego miasta, autorstwa jedynego dziennikarza, który pozostał w nim do końca. Film Czernowa, który z narażeniem życia rejestrował rosyjs",
+      "poster": "https://image.tmdb.org/t/p/w500/zIRp1IeuPh4GgqFCH3y0DQuY9xP.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/986n9SAXsuxpPJzFAWK3azPknX0.jpg",
+      "releaseInfo": "2023",
+      "imdbRating": "8.5",
+      "genres": [
+        "Dokumentalny",
+        "Wojenny"
+      ]
+    },
+    {
+      "id": "tt12262116",
+      "type": "movie",
+      "name": "Trzynaście Żyć",
+      "posterShape": "poster",
+      "description": "✨ AI Pick: Metodyczna, trzymająca w napięciu relacja z autentycznej akcji ratunkowej w tajlandzkiej jaskini.\n\nPrawdziwa historia o dwunastu chłopcach z tajlandzkiej drużyny piłkarskiej i ich trenerze, którzy podczas wycieczki po jaskini Tham Luang zostają uwięzieni przez nieoczekiwane opady deszczu w komorze we wnętrzu góry. W labiryncie zalanych t",
+      "poster": "https://image.tmdb.org/t/p/w500/1BIovbHIebpmI6ccKzp2Yn6FP5u.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/tHR34A5n0my4maACNdLpWGd6QYq.jpg",
+      "releaseInfo": "2022",
+      "imdbRating": "7.8",
+      "genres": [
+        "Dramat",
+        "Thriller"
+      ]
+    },
+    {
+      "id": "tt26446278",
+      "type": "movie",
+      "name": "Hrabia Monte Christo",
+      "posterShape": "poster",
+      "description": "✨ AI Pick: Wielki, starannie zrealizowany dramat historyczny o zemście i moralnych konsekwencjach wyborów.\n\nMarsylia, rok 1815. Awansowany do rangi kapitana statku Edmond Dantès może w końcu poślubić miłość swojego życia, piękną Mercedes. Niestety sukces młodego marynarza budzi zazdrość wielu osób. Zdradzony przez rywali i potępiony jako członek",
+      "poster": "https://image.tmdb.org/t/p/w500/9BmcMAlaRiKt8coKexh7pxCZFSt.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/bxT8jFcWNuWK5LmVo1oGhAm4dnZ.jpg",
+      "releaseInfo": "2024",
+      "imdbRating": "7.6",
+      "genres": [
+        "Przygodowy",
+        "Akcja",
+        "Dramat"
+      ]
+    },
+    {
       "id": "tt7160372",
       "type": "movie",
       "name": "Strefa interesów",
       "posterShape": "poster",
-      "description": "✨ AI Pick: Bezwzględny, surowy realizm moralnego upadku tuż obok obozu Auschwitz-Birkenau.\n\nKomendant obozu koncentracyjnego Auschwitz-Birkenau Rudolf Höss i jego żona Hedwiga próbują ułożyć sobie rodzinne życie w domu z ogrodem, który znajduje się tuż obok obozu.",
+      "description": "✨ AI Pick: Chłodny, przerażająco realistyczny obraz codzienności obok Auschwitz, pozbawiony taniego patosu.\n\nKomendant obozu koncentracyjnego Auschwitz-Birkenau Rudolf Höss i jego żona Hedwiga próbują ułożyć sobie rodzinne życie w domu z ogrodem, który znajduje się tuż obok obozu.",
       "poster": "https://image.tmdb.org/t/p/w500/mjPOHmLivqBN9Aj1VDDrv5SOoIo.jpg",
       "background": "https://image.tmdb.org/t/p/w1280/pnTSOKcYnvdpQNQElAtJM1rWOxH.jpg",
       "releaseInfo": "2023",
@@ -17,26 +78,11 @@
       ]
     },
     {
-      "id": "tt16277242",
-      "type": "movie",
-      "name": "Śnieżne bractwo",
-      "posterShape": "poster",
-      "description": "✨ AI Pick: Gęsty, naturalistyczny dramat przetrwania osadzony w ekstremalnych warunkach.\n\n13 października 1972 r. lot 571 urugwajskich sił powietrznych, wyczarterowany w celu zabrania drużyny rugby do Chile, rozbija się o lodowiec w sercu Andów.",
-      "poster": "https://image.tmdb.org/t/p/w500/u6AkoRWDyQGWEwE2Sj6qizLRkK2.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/md848EEPm3dHZOqwGxxTVwH2vu5.jpg",
-      "releaseInfo": "2023",
-      "imdbRating": "7.8",
-      "genres": [
-        "Dramat",
-        "Historyczny"
-      ]
-    },
-    {
       "id": "tt5537002",
       "type": "movie",
       "name": "Czas krwawego księżyca",
       "posterShape": "poster",
-      "description": "✨ AI Pick: Mroczny, metodyczny kryminał historyczny oparty na faktach i ludzkiej chciwości.\n\nGdy w latach 20. XX wieku w Oklahomie zostają odkryte złoża ropy na terenie zamieszkałym przez Osedżiów, ktoś zaczyna mordować członków plemienia, aż do akcji wkracza FBI, by rozwiązać zagadkę.",
+      "description": "✨ AI Pick: Monumentalny, mroczny dramat historyczno-kryminalny o chciwości i zbrodni, oparty na faktach.\n\nGdy w latach 20. XX wieku w Oklahomie zostają odkryte złoża ropy na terenie zamieszkałym przez Osedżiów, ktoś zaczyna mordować członków plemienia, aż do akcji wkracza FBI, by rozwiązać zagadkę.",
       "poster": "https://image.tmdb.org/t/p/w500/oA1EDzdHhAMkslPxtiVIRW4T3I4.jpg",
       "background": "https://image.tmdb.org/t/p/w1280/jwjCWMPWSQ7h3sqG4mqI7pMEZu0.jpg",
       "releaseInfo": "2023",
@@ -48,33 +94,49 @@
       ]
     },
     {
-      "id": "tt7405458",
+      "id": "tt16277242",
       "type": "movie",
-      "name": "Mężczyzna imieniem Otto",
+      "name": "Śnieżne bractwo",
       "posterShape": "poster",
-      "description": "✨ AI Pick: Gorzkofajna historia zrzędliwego desperata z silnym tłem obyczajowym.\n\nOtto Anderson to starszy mężczyzna, który stracił cel w życiu po śmierci żony. Niedaleko jego domu wprowadzają się nowi sąsiedzi, którzy wnoszą trochę radości w jego monotonną codzienność. Dzięki nowej przyjaźni bohater zaczyna patrzeć inac",
-      "poster": "https://image.tmdb.org/t/p/w500/2ABQvDNBYg5FgaEvpKa7XLfM88F.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/v2LilmCylr3bL9TCZSj6syjowZh.jpg",
-      "releaseInfo": "2022",
-      "imdbRating": "7.5",
+      "description": "✨ AI Pick: Poruszający, realistyczny dramat przetrwania w Andach, pozbawiony ugrzecznienia i taniego heroizmu.\n\n13 października 1972 r. lot 571 urugwajskich sił powietrznych, wyczarterowany w celu zabrania drużyny rugby do Chile, rozbija się o lodowiec w sercu Andów.",
+      "poster": "https://image.tmdb.org/t/p/w500/u6AkoRWDyQGWEwE2Sj6qizLRkK2.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/md848EEPm3dHZOqwGxxTVwH2vu5.jpg",
+      "releaseInfo": "2023",
+      "imdbRating": "7.8",
       "genres": [
-        "Komedia",
-        "Dramat"
+        "Dramat",
+        "Historyczny"
       ]
     },
     {
-      "id": "tt1016150",
+      "id": "tt11813216",
       "type": "movie",
-      "name": "Na Zachodzie bez zmian",
+      "name": "Duchy Inisherin",
       "posterShape": "poster",
-      "description": "✨ AI Pick: Bezwzględne, pozbawione fałszywego heroizmu spojrzenie na piekło frontu.\n\n\"Na Zachodzie bez zmian\" to porywająca opowieść o młodym niemieckim żołnierzu na froncie zachodnim podczas I wojny światowej. Paul (Felix Kammerer) i jego towarzysze na własnej skórze doświadczają, jak początkowa euforia wojny przemienia si",
-      "poster": "https://image.tmdb.org/t/p/w500/lS36LUt57aORTBAeGdQICHtu9he.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/xBwtP27cx8WfjHJVFkpuV6F1RES.jpg",
+      "description": "✨ AI Pick: Mroczny, metodycznie prowadzony dramat psychologiczny z genialnym klimatem prowincjonalnej Irlandii.\n\n\"Duchy Inisherin\" to opowieść o losach dwójki przyjaciół, którzy znają się od kołyski: Pádraica (Colin Farrell) i Colma (Brendan Gleeson). Akcja filmu rozgrywa się na malowniczej wyspie położonej na zachód od wybrzeży Irlandii. Pewnego dnia",
+      "poster": "https://image.tmdb.org/t/p/w500/ui5Gh6X8N1PGuHiYOV8Z9Te7CYj.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/1vXD5HXqkhvsXFHE7KmCPZGPR1e.jpg",
       "releaseInfo": "2022",
-      "imdbRating": "7.8",
+      "imdbRating": "7.6",
       "genres": [
-        "Wojenny",
-        "Dramat"
+        "Dramat",
+        "Komedia"
+      ]
+    },
+    {
+      "id": "tt28553375",
+      "type": "movie",
+      "name": "De Gaulle: Ruch Oporu",
+      "posterShape": "poster",
+      "description": "✨ AI Pick: Rzetelny dramat historyczno-wojenny o kulisach francuskiego oporu w trakcie II wojny światowej.\n\nCzerwiec 1940 roku. Francja podpisuje zawieszenie broni, a generał Charles de Gaulle ucieka do Londynu, by kontynuować walkę. Bez armii, pieniędzy i poparcia próbuje przekonać świat, że wojna jeszcze się nie skończyła. Wkrótce do jego spraw",
+      "poster": "https://image.tmdb.org/t/p/w500/nwgEAaNjsnzTa1QFDE8kDS5VsDr.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/eZA5G4Ahe02jpVnF3bzy02F5wqD.jpg",
+      "releaseInfo": "2026",
+      "imdbRating": "7.5",
+      "genres": [
+        "Historyczny",
+        "Dramat",
+        "Wojenny"
       ]
     },
     {
@@ -82,7 +144,7 @@
       "type": "movie",
       "name": "Anatomia upadku",
       "posterShape": "poster",
-      "description": "✨ AI Pick: Gęsty thriller psychologiczny z wnikliwą analizą skomplikowanej relacji małżeńskiej.\n\nGdy spokojne życie rodziny we francuskich Alpach przerywa tragedia, a żonę podejrzewa się o zabójstwo męża, ich pozornie szczęśliwy związek zostaje poddany wnikliwej - i brutalnej - wiwisekcji.",
+      "description": "✨ AI Pick: Głęboki, wielowymiarowy dramat psychologiczno-sądowy z niejednoznacznymi moralnie postaciami.\n\nGdy spokojne życie rodziny we francuskich Alpach przerywa tragedia, a żonę podejrzewa się o zabójstwo męża, ich pozornie szczęśliwy związek zostaje poddany wnikliwej - i brutalnej - wiwisekcji.",
       "poster": "https://image.tmdb.org/t/p/w500/w0lVbJFCYA5Nz8rdpBIHHnZi7Xq.jpg",
       "background": "https://image.tmdb.org/t/p/w1280/lDVl2jf6VB8ODl1olZ6FLvOV1gX.jpg",
       "releaseInfo": "2023",
@@ -94,18 +156,33 @@
       ]
     },
     {
-      "id": "tt11813216",
+      "id": "tt14961016",
       "type": "movie",
-      "name": "Duchy Inisherin",
+      "name": "I'm Still Here",
       "posterShape": "poster",
-      "description": "✨ AI Pick: Niejednoznaczny moralnie, gorzki dramat o rozpadzie wieloletniej przyjaźni.\n\n\"Duchy Inisherin\" to opowieść o losach dwójki przyjaciół, którzy znają się od kołyski: Pádraica (Colin Farrell) i Colma (Brendan Gleeson). Akcja filmu rozgrywa się na malowniczej wyspie położonej na zachód od wybrzeży Irlandii. Pewnego dnia",
-      "poster": "https://image.tmdb.org/t/p/w500/ui5Gh6X8N1PGuHiYOV8Z9Te7CYj.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/1vXD5HXqkhvsXFHE7KmCPZGPR1e.jpg",
-      "releaseInfo": "2022",
-      "imdbRating": "7.6",
+      "description": "✨ AI Pick: Poruszający dramat historyczny oparty na faktach, osadzony w realiach brazylijskiej dyktatury.\n\nW Rio de Janeiro w latach 70., podczas dyktatury, były zastępca Marcelo Rubens Paiva został zabrany z domu przez żołnierzy na przesłuchanie. Nigdy go nie odnaleziono. Poszukiwanie prawdy trwa 30 długich lat. A gdy zaczynają pojawiać się odp",
+      "poster": "https://image.tmdb.org/t/p/w500/zNAw7jK8bwCK56rIW676pdgkwhd.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/x0pkoGlwWdkzRxgQioD3cUG0awu.jpg",
+      "releaseInfo": "2024",
+      "imdbRating": "8.1",
       "genres": [
         "Dramat",
-        "Komedia"
+        "Historyczny"
+      ]
+    },
+    {
+      "id": "tt29567915",
+      "type": "movie",
+      "name": "Norymberga",
+      "posterShape": "poster",
+      "description": "✨ AI Pick: Gęsty dramat historyczny skupiony na rozliczeniu zbrodni nazistowskich w powojennej Norymberdze.\n\nJest rok 1945. Cały świat żyje rozpoczynającym się w niemieckiej Norymberdze procesem nazistowskich zbrodniarzy wojennych. Prokurator Robert H. Jackson, który jest głównym oskarżycielem z ramienia Stanów Zjednoczonych ma świadomość jak trud",
+      "poster": "https://image.tmdb.org/t/p/w500/gvDlUs4YlU9vrATXbMVbPePVjmk.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/mxKVTRDApGP2vtsruji4cNGXioD.jpg",
+      "releaseInfo": "2025",
+      "imdbRating": "7.3",
+      "genres": [
+        "Historyczny",
+        "Dramat"
       ]
     },
     {
@@ -113,7 +190,7 @@
       "type": "movie",
       "name": "Bracia ze stali",
       "posterShape": "poster",
-      "description": "✨ AI Pick: Bezlitosny, ciężki dramat psychologiczny o toksycznych ambicjach rodu Von Erich.\n\nSurowy teksański ojciec – głowa rodu Von Erich – zrobi wszystko, by jego synowie osiągnęli w sporcie to, czego on sam nie zdołał. Za kulisami wrestlerskich widowisk, na punkcie których w latach 80. oszalała Ameryka, kryją się jednak brutaln",
+      "description": "✨ AI Pick: Surowy, poruszający dramat biograficzny o brutalnym dążeniu do sukcesu i toksycznej relacji ojca z synami.\n\nSurowy teksański ojciec – głowa rodu Von Erich – zrobi wszystko, by jego synowie osiągnęli w sporcie to, czego on sam nie zdołał. Za kulisami wrestlerskich widowisk, na punkcie których w latach 80. oszalała Ameryka, kryją się jednak brutaln",
       "poster": "https://image.tmdb.org/t/p/w500/9Ob9SxZuOUdQS51v8EOtGbt0eq2.jpg",
       "background": "https://image.tmdb.org/t/p/w1280/mTJgBqtRNOMox06T40q6AyXfhGP.jpg",
       "releaseInfo": "2023",
@@ -124,26 +201,11 @@
       ]
     },
     {
-      "id": "tt14849194",
-      "type": "movie",
-      "name": "Przesilenie zimowe",
-      "posterShape": "poster",
-      "description": "✨ AI Pick: Gorzkawa, melancholijna opowieść o samotności z pogłębionym rysem psychologicznym.\n\nZbliżają się święta Bożego Narodzenia w 1970 roku i Paul, nie mając rodziny, nigdzie nie wyjeżdża. Nauczyciel zostaje w szkole, aby pilnować uczniów, którzy nie mogą wrócić do domu. Po kilku dniach zostaje tylko jeden uczeń - sprawiający kł",
-      "poster": "https://image.tmdb.org/t/p/w500/Lz3x6odb4evJFFgY8qm95omgwy.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/57fhbxl9is7W7ur5v6UuvlNsoSg.jpg",
-      "releaseInfo": "2023",
-      "imdbRating": "7.9",
-      "genres": [
-        "Dramat",
-        "Komedia"
-      ]
-    },
-    {
       "id": "tt20561198",
       "type": "movie",
       "name": "Bękart",
       "posterShape": "poster",
-      "description": "✨ AI Pick: Surowy dramat o bezwzględnej walce człowieka z bezlitosną naturą.\n\nAdaptacja Arcela to porywający dramat o niepoddającej się człowiekowi naturze, wielkich marzeniach i jeszcze większym poświęceniu. O zemście, miłości i potępieniu. To historia o dumnym i nieulegającym przeciwnościom mężczyźnie oraz o kobiec",
+      "description": "✨ AI Pick: Surowy, skandynawski dramat historyczny z genialnym Madsem Mikkelsenem w bezkompromisowej walce z naturą.\n\nAdaptacja Arcela to porywający dramat o niepoddającej się człowiekowi naturze, wielkich marzeniach i jeszcze większym poświęceniu. O zemście, miłości i potępieniu. To historia o dumnym i nieulegającym przeciwnościom mężczyźnie oraz o kobiec",
       "poster": "https://image.tmdb.org/t/p/w500/VFl6STJnUXdTxUlVv6693ccSDM.jpg",
       "background": "https://image.tmdb.org/t/p/w1280/pERcOAR1Teg4sLDDqRXj1TBjVsn.jpg",
       "releaseInfo": "2023",
@@ -155,25 +217,11 @@
       ]
     },
     {
-      "id": "tt14641542",
-      "type": "movie",
-      "name": "Osiem gór",
-      "posterShape": "poster",
-      "description": "✨ AI Pick: Powolna, metodyczna opowieść o męskiej przyjaźni i poszukiwaniu drogi w górach.\n\nTrzydziestoletni Pietro decyduje się zostawić za sobą życie dużego miasta i wyjechać w góry. Nie odnajduje się w swoim dotychczasowym, pełnym zgiełku życiu, chociaż sam nie potrafi określić czego mu brakuje. Prawdziwie wolny i szczęśliwy cz",
-      "poster": "https://image.tmdb.org/t/p/w500/yzgP42SQVV9fy6habr2A7WyGkVr.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/hag9edxgL2RgG9FMfqAV0KgjPK0.jpg",
-      "releaseInfo": "2022",
-      "imdbRating": "7.7",
-      "genres": [
-        "Dramat"
-      ]
-    },
-    {
       "id": "tt4873118",
       "type": "movie",
       "name": "Przymierze",
       "posterShape": "poster",
-      "description": "✨ AI Pick: Twardy, pozbawiony patosu dramat wojenny o braterstwie broni w Afganistanie.\n\nPodczas swojej ostatniej tury w Afganistanie sierżant John Kinley wraz ze swoim oddziałem wpadają w zasadzkę. Afgański tłumacz Ahmed ratuje życie Johna i razem udaje im się dotrzeć na amerykańską ziemię. Po jakimś czasie Kinley dowiaduje si",
+      "description": "✨ AI Pick: Surowe, męskie kino wojenne o lojalności i walce o przetrwanie w realiach afgańskiego konfliktu.\n\nPodczas swojej ostatniej tury w Afganistanie sierżant John Kinley wraz ze swoim oddziałem wpadają w zasadzkę. Afgański tłumacz Ahmed ratuje życie Johna i razem udaje im się dotrzeć na amerykańską ziemię. Po jakimś czasie Kinley dowiaduje si",
       "poster": "https://image.tmdb.org/t/p/w500/kVG8zFFYrpyYLoHChuEeOGAd6Ru.jpg",
       "background": "https://image.tmdb.org/t/p/w1280/eTvN54pd83TrSEOz6wbsXEJktCV.jpg",
       "releaseInfo": "2023",
@@ -185,62 +233,34 @@
       ]
     },
     {
-      "id": "tt12262116",
+      "id": "tt1312221",
       "type": "movie",
-      "name": "Trzynaście Żyć",
+      "name": "Frankenstein",
       "posterShape": "poster",
-      "description": "✨ AI Pick: Oparta na faktach, klaustrofobiczna i niezwykle napięta akcja ratunkowa.\n\nPrawdziwa historia o dwunastu chłopcach z tajlandzkiej drużyny piłkarskiej i ich trenerze, którzy podczas wycieczki po jaskini Tham Luang zostają uwięzieni przez nieoczekiwane opady deszczu w komorze we wnętrzu góry. W labiryncie zalanych t",
-      "poster": "https://image.tmdb.org/t/p/w500/1BIovbHIebpmI6ccKzp2Yn6FP5u.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/tHR34A5n0my4maACNdLpWGd6QYq.jpg",
-      "releaseInfo": "2022",
-      "imdbRating": "7.8",
+      "description": "Genialny, ale egoistyczny naukowiec Wiktor Frankenstein usiłuje rozwikłać zagadkę śmierci. Odkrywa możliwość stworzenia życia w martwym ciele, lecz zamiast ideału powstaje inteligentne, wykazujące ludzkie odruchy monstrum. Efekt tego potwor",
+      "poster": "https://image.tmdb.org/t/p/w500/oiw5wMwYH3GzHXhvim5kPRWBDw6.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/hpXBJxLD2SEf8l2CspmSeiHrBKX.jpg",
+      "releaseInfo": "2025",
+      "imdbRating": "7.4",
       "genres": [
         "Dramat",
-        "Thriller"
+        "Fantasy",
+        "Horror"
       ]
     },
     {
-      "id": "tt24082438",
+      "id": "tt26581740",
       "type": "movie",
-      "name": "20 dni w Mariupolu",
+      "name": "Zniknięcia",
       "posterShape": "poster",
-      "description": "✨ AI Pick: Wstrząsający, bezkompromisowy dokument o brutalnej rzeczywistości wojny w Mariupolu.\n\nBezkompromisowy dokument, którego nie da się zapomnieć: wstrząsająca relacja dokumentująca zagładę tytułowego miasta, autorstwa jedynego dziennikarza, który pozostał w nim do końca. Film Czernowa, który z narażeniem życia rejestrował rosyjs",
-      "poster": "https://image.tmdb.org/t/p/w500/zIRp1IeuPh4GgqFCH3y0DQuY9xP.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/986n9SAXsuxpPJzFAWK3azPknX0.jpg",
-      "releaseInfo": "2023",
-      "imdbRating": "8.5",
+      "description": "Dzieci z jednej klasy, poza jednym chłopcem, tajemniczo przepadają bez wieści tej samej nocy. Rozpoczyna się śledztwo, które szybko odmienia życie ich nauczycielki, Justine Gandy w koszmar. Społeczność miasteczka odwraca się od niej, a dyre",
+      "poster": "https://image.tmdb.org/t/p/w500/fr5qImekooiYvI3VYijy6cRvcPF.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/8VyTWJrNEyV2MTWvniDVp0MpOAe.jpg",
+      "releaseInfo": "2025",
+      "imdbRating": "7.4",
       "genres": [
-        "Dokumentalny",
-        "Wojenny"
-      ]
-    },
-    {
-      "id": "tt14961016",
-      "type": "movie",
-      "name": "I'm Still Here",
-      "posterShape": "poster",
-      "description": "✨ AI Pick: Faktograficzny dramat o bolesnych rozliczeniach z mrocznym czasem dyktatury.\n\nW Rio de Janeiro w latach 70., podczas dyktatury, były zastępca Marcelo Rubens Paiva został zabrany z domu przez żołnierzy na przesłuchanie. Nigdy go nie odnaleziono. Poszukiwanie prawdy trwa 30 długich lat. A gdy zaczynają pojawiać się odp",
-      "poster": "https://image.tmdb.org/t/p/w500/zNAw7jK8bwCK56rIW676pdgkwhd.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/x0pkoGlwWdkzRxgQioD3cUG0awu.jpg",
-      "releaseInfo": "2024",
-      "imdbRating": "8.1",
-      "genres": [
-        "Dramat",
-        "Historyczny"
-      ]
-    },
-    {
-      "id": "tt19853258",
-      "type": "movie",
-      "name": "NIEUSTANNIE: historia Michaela J. Foksa",
-      "posterShape": "poster",
-      "description": "Niewysoki chłopak z kanadyjskiej bazy wojskowej staje się międzynarodowym ulubieńcem w latach 80., po czym jego życie zmienia zaskakująca diagnoza. Co się stanie, gdy niepoprawny optymista będzie musiał się skonfrontować z nieuleczalną chor",
-      "poster": "https://image.tmdb.org/t/p/w500/jI9WfVDDq2xmxu77nTHeM6PZuHV.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/wQiXDEzfU8pydakr5yZ01bhlN30.jpg",
-      "releaseInfo": "2023",
-      "imdbRating": "8.1",
-      "genres": [
-        "Dokumentalny"
+        "Horror",
+        "Tajemnica"
       ]
     },
     {
@@ -260,114 +280,31 @@
       ]
     },
     {
-      "id": "tt12593682",
+      "id": "tt14641542",
       "type": "movie",
-      "name": "Bullet Train",
+      "name": "Osiem gór",
       "posterShape": "poster",
-      "description": "Płatny zabójca, działający pod pseudonimem Ladybug, przyjmuje różne zlecenia i ma za sobą kilka nieudanych prób, jednak chce w końcu spokojnie wykonywać swoją pracę. W superszybkim pociągu jadącym z Tokio do Morioki musi zmierzyć się ze śmi",
-      "poster": "https://image.tmdb.org/t/p/w500/hh8KE9FZlnYmkILoZj2fraIN3yx.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/y2Ca1neKke2mGPMaHzlCNDVZqsK.jpg",
+      "description": "Trzydziestoletni Pietro decyduje się zostawić za sobą życie dużego miasta i wyjechać w góry. Nie odnajduje się w swoim dotychczasowym, pełnym zgiełku życiu, chociaż sam nie potrafi określić czego mu brakuje. Prawdziwie wolny i szczęśliwy cz",
+      "poster": "https://image.tmdb.org/t/p/w500/yzgP42SQVV9fy6habr2A7WyGkVr.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/hag9edxgL2RgG9FMfqAV0KgjPK0.jpg",
       "releaseInfo": "2022",
-      "imdbRating": "7.3",
-      "genres": [
-        "Akcja",
-        "Komedia",
-        "Thriller"
-      ]
-    },
-    {
-      "id": "tt21800162",
-      "type": "movie",
-      "name": "Jutro będzie nasze",
-      "posterShape": "poster",
-      "description": "W powojennych Włoszech rodzina typowej gospodyni domowej Delii jest w chaosie z powodu zbliżających się zaręczyn ukochanej pierworodnej Marcelli. Nadejście tajemniczego listu sprawi jednak, że Delia odważy się stawić czoła znęcającemu się n",
-      "poster": "https://image.tmdb.org/t/p/w500/nIYvUAsLI5YKNtKMb7KB87rE4sZ.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/fNXUCk54vGcoKr34olN14ohUSFY.jpg",
-      "releaseInfo": "2023",
       "imdbRating": "7.7",
       "genres": [
-        "Historyczny",
-        "Komedia",
         "Dramat"
       ]
     },
     {
-      "id": "tt32916440",
+      "id": "tt19853258",
       "type": "movie",
-      "name": "Wielki Marty",
+      "name": "NIEUSTANNIE: historia Michaela J. Foksa",
       "posterShape": "poster",
-      "description": "Marty chce być gwiazdą. Nagnie więc wszystkie reguły, wejdzie w sojusze z ludźmi, od których powinien trzymać się z daleka, gotów będzie uwieść każdą kobietę, byleby tylko zrealizować swoje marzenie o wielkości.",
-      "poster": "https://image.tmdb.org/t/p/w500/owy4NDDpDL0akInVTYjS8RFBDrY.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/qKWDHofjMHPSEOTLaixkC9ZmjTT.jpg",
-      "releaseInfo": "2025",
-      "imdbRating": "7.5",
+      "description": "Niewysoki chłopak z kanadyjskiej bazy wojskowej staje się międzynarodowym ulubieńcem w latach 80., po czym jego życie zmienia zaskakująca diagnoza. Co się stanie, gdy niepoprawny optymista będzie musiał się skonfrontować z nieuleczalną chor",
+      "poster": "https://image.tmdb.org/t/p/w500/jI9WfVDDq2xmxu77nTHeM6PZuHV.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/wQiXDEzfU8pydakr5yZ01bhlN30.jpg",
+      "releaseInfo": "2023",
+      "imdbRating": "8.1",
       "genres": [
-        "Dramat",
-        "Thriller"
-      ]
-    },
-    {
-      "id": "tt32547691",
-      "type": "movie",
-      "name": "Niebo nad Normandią",
-      "posterShape": "poster",
-      "description": "72 godziny przed lądowaniem w Normandii, losy świata mają zależeć od… pogody. Wojna to nie tylko bitwy, to w szczególności strategie i decyzje, których skutki odczuć mogą miliony. Pracujący dla brytyjskiej armii meteorolog James Stagg musi",
-      "poster": "https://image.tmdb.org/t/p/w500/xNe7pYodPHrK3MxwYpFSoxlvrOY.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/apfyLCPVFttB8oXcsLJ7q0NSFLx.jpg",
-      "releaseInfo": "2026",
-      "imdbRating": "7.3",
-      "genres": [
-        "Thriller",
-        "Historyczny",
-        "Wojenny"
-      ]
-    },
-    {
-      "id": "tt29567915",
-      "type": "movie",
-      "name": "Norymberga",
-      "posterShape": "poster",
-      "description": "Jest rok 1945. Cały świat żyje rozpoczynającym się w niemieckiej Norymberdze procesem nazistowskich zbrodniarzy wojennych. Prokurator Robert H. Jackson, który jest głównym oskarżycielem z ramienia Stanów Zjednoczonych ma świadomość jak trud",
-      "poster": "https://image.tmdb.org/t/p/w500/gvDlUs4YlU9vrATXbMVbPePVjmk.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/mxKVTRDApGP2vtsruji4cNGXioD.jpg",
-      "releaseInfo": "2025",
-      "imdbRating": "7.3",
-      "genres": [
-        "Historyczny",
-        "Dramat"
-      ]
-    },
-    {
-      "id": "tt28553375",
-      "type": "movie",
-      "name": "De Gaulle: Ruch Oporu",
-      "posterShape": "poster",
-      "description": "Czerwiec 1940 roku. Francja podpisuje zawieszenie broni, a generał Charles de Gaulle ucieka do Londynu, by kontynuować walkę. Bez armii, pieniędzy i poparcia próbuje przekonać świat, że wojna jeszcze się nie skończyła. Wkrótce do jego spraw",
-      "poster": "https://image.tmdb.org/t/p/w500/nwgEAaNjsnzTa1QFDE8kDS5VsDr.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/eZA5G4Ahe02jpVnF3bzy02F5wqD.jpg",
-      "releaseInfo": "2026",
-      "imdbRating": "7.5",
-      "genres": [
-        "Historyczny",
-        "Dramat",
-        "Wojenny"
-      ]
-    },
-    {
-      "id": "tt8093700",
-      "type": "movie",
-      "name": "Królowa wojownik",
-      "posterShape": "poster",
-      "description": "Opowieść o Agojie, żeńskiej jednostce wojowników, która w XIX wieku chroniła afrykańskie królestwo Dahomeju za pomocą umiejętności i zaciekłości niepodobnych do niczego, co kiedykolwiek widział świat, oraz generała Nanisca, który szkoli i p",
-      "poster": "https://image.tmdb.org/t/p/w500/lMexb1H3acvM1GXZLuzFATFI10i.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/dOtH7s8gIP6lt3WfeK4ws8udI3E.jpg",
-      "releaseInfo": "2022",
-      "imdbRating": "6.9",
-      "genres": [
-        "Akcja",
-        "Dramat",
-        "Historyczny",
-        "Wojenny"
+        "Dokumentalny"
       ]
     },
     {
@@ -384,113 +321,6 @@
         "Dokumentalny",
         "Muzyczny",
         "Historyczny"
-      ]
-    },
-    {
-      "id": "tt13389730",
-      "type": "movie",
-      "name": "Simone, le voyage du siècle",
-      "posterShape": "poster",
-      "description": "Simone Veil's life story through the pivotal events of Twentieth Century. Her childhood, her political battles, her tragedies. An intimate and epic portrait of an extraordinary woman who eminently challenged and transformed her era defendin",
-      "poster": "https://image.tmdb.org/t/p/w500/lhPz5QuVvA220M7ZqTbShmb5Pxl.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/p30hhjHTRFA08f3Bo3GENQCu6ST.jpg",
-      "releaseInfo": "2022",
-      "imdbRating": "6.8",
-      "genres": [
-        "Dramat",
-        "Historyczny"
-      ]
-    },
-    {
-      "id": "tt26446278",
-      "type": "movie",
-      "name": "Hrabia Monte Christo",
-      "posterShape": "poster",
-      "description": "Marsylia, rok 1815. Awansowany do rangi kapitana statku Edmond Dantès może w końcu poślubić miłość swojego życia, piękną Mercedes. Niestety sukces młodego marynarza budzi zazdrość wielu osób. Zdradzony przez rywali i potępiony jako członek",
-      "poster": "https://image.tmdb.org/t/p/w500/9BmcMAlaRiKt8coKexh7pxCZFSt.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/bxT8jFcWNuWK5LmVo1oGhAm4dnZ.jpg",
-      "releaseInfo": "2024",
-      "imdbRating": "7.6",
-      "genres": [
-        "Przygodowy",
-        "Akcja",
-        "Dramat"
-      ]
-    },
-    {
-      "id": "tt13238346",
-      "type": "movie",
-      "name": "Poprzednie życie",
-      "posterShape": "poster",
-      "description": "Przyjaciele z dzieciństwa po 20 latach spędzają wspólnie jeden tydzień.",
-      "poster": "https://image.tmdb.org/t/p/w500/gmTocN1iLLDyjEJir2CBnt2EhGE.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/7HR38hMBl23lf38MAN63y4pKsHz.jpg",
-      "releaseInfo": "2023",
-      "imdbRating": "7.8",
-      "genres": [
-        "Dramat",
-        "Romans"
-      ]
-    },
-    {
-      "id": "tt26581740",
-      "type": "movie",
-      "name": "Zniknięcia",
-      "posterShape": "poster",
-      "description": "Dzieci z jednej klasy, poza jednym chłopcem, tajemniczo przepadają bez wieści tej samej nocy. Rozpoczyna się śledztwo, które szybko odmienia życie ich nauczycielki, Justine Gandy w koszmar. Społeczność miasteczka odwraca się od niej, a dyre",
-      "poster": "https://image.tmdb.org/t/p/w500/fr5qImekooiYvI3VYijy6cRvcPF.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/8VyTWJrNEyV2MTWvniDVp0MpOAe.jpg",
-      "releaseInfo": "2025",
-      "imdbRating": "7.4",
-      "genres": [
-        "Horror",
-        "Tajemnica"
-      ]
-    },
-    {
-      "id": "tt14905854",
-      "type": "movie",
-      "name": "Hamnet",
-      "posterShape": "poster",
-      "description": "Poruszająca historia miłości Williama, ambitnego dramaturga i jego żony Agnes. Ich idylliczne życie zostaje zburzone, gdy wybucha epidemia dżumy, która dotyka ich dzieci, Hamneta i Judith. Po latach William pisze nową sztukę zatytułowaną Ha",
-      "poster": "https://image.tmdb.org/t/p/w500/vbeyOZm2bvBXcbgPD3v6o94epPX.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/yt9m5CiU2MZkQoNl1kqLPODNR4t.jpg",
-      "releaseInfo": "2025",
-      "imdbRating": "7.8",
-      "genres": [
-        "Dramat",
-        "Romans"
-      ]
-    },
-    {
-      "id": "tt15245268",
-      "type": "movie",
-      "name": "Młode serca",
-      "posterShape": "poster",
-      "description": "Czternastoletni chłopak odkrywa, że czuje się zauroczony swoim nowym sąsiadem, Aleksandrem, który wkracza do jego życia i budzi uczucia, o których istnieniu nie miał pojęcia. To pierwsze miłosne uniesienie szybko staje się dla niego czymś g",
-      "poster": "https://image.tmdb.org/t/p/w500/xsApLXxqTG5uorAZRF0kJi0oXfR.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/3HaqAPZ0C8n6Hd5T86U53yJlBAN.jpg",
-      "releaseInfo": "2024",
-      "imdbRating": "7.8",
-      "genres": [
-        "Dramat",
-        "Romans"
-      ]
-    },
-    {
-      "id": "tt12300742",
-      "type": "movie",
-      "name": "Bugonia",
-      "posterShape": "poster",
-      "description": "Wpływowa dyrektor generalna wielkiej korporacji zostaje porwana przez dwóch mężczyzn, którzy mają bzika na punkcie teorii spiskowych. Uważają, że kobieta jest kosmitką, a ich plan zakłada ratunek Ziemi przed domniemaną inwazją obcych.",
-      "poster": "https://image.tmdb.org/t/p/w500/inKvg8MT59w7wsxq1MggjTZqROn.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/tN3pTxkQoP96wtaEahYuRVdUWb2.jpg",
-      "releaseInfo": "2025",
-      "imdbRating": "7.4",
-      "genres": [
-        "Sci-Fi",
-        "Thriller",
-        "Komedia"
       ]
     },
     {
@@ -524,35 +354,173 @@
       ]
     },
     {
-      "id": "tt6166392",
+      "id": "tt21800162",
       "type": "movie",
-      "name": "Wonka",
+      "name": "Jutro będzie nasze",
       "posterShape": "poster",
-      "description": "Film opowiada o tym, jak największy na świecie wynalazca, magik i producent czekolady w nieprawdopodobny sposób stał się ukochanym Willy Wonką, którego znamy dzisiaj. To niezaprzeczalnie żywiołowe i pomysłowe wielkoekranowe widowisko z Timo",
-      "poster": "https://image.tmdb.org/t/p/w500/zSZaIThxwoums2KPE6V6s94BAWj.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/uIk2g2bRkNwNywKZIhC5oIU94Kh.jpg",
+      "description": "W powojennych Włoszech rodzina typowej gospodyni domowej Delii jest w chaosie z powodu zbliżających się zaręczyn ukochanej pierworodnej Marcelli. Nadejście tajemniczego listu sprawi jednak, że Delia odważy się stawić czoła znęcającemu się n",
+      "poster": "https://image.tmdb.org/t/p/w500/nIYvUAsLI5YKNtKMb7KB87rE4sZ.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/fNXUCk54vGcoKr34olN14ohUSFY.jpg",
       "releaseInfo": "2023",
-      "imdbRating": "6.9",
+      "imdbRating": "7.7",
       "genres": [
+        "Historyczny",
         "Komedia",
-        "Familijny",
-        "Fantasy"
+        "Dramat"
       ]
     },
     {
-      "id": "tt1312221",
+      "id": "tt14905854",
       "type": "movie",
-      "name": "Frankenstein",
+      "name": "Hamnet",
       "posterShape": "poster",
-      "description": "Genialny, ale egoistyczny naukowiec Wiktor Frankenstein usiłuje rozwikłać zagadkę śmierci. Odkrywa możliwość stworzenia życia w martwym ciele, lecz zamiast ideału powstaje inteligentne, wykazujące ludzkie odruchy monstrum. Efekt tego potwor",
-      "poster": "https://image.tmdb.org/t/p/w500/oiw5wMwYH3GzHXhvim5kPRWBDw6.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/hpXBJxLD2SEf8l2CspmSeiHrBKX.jpg",
+      "description": "Poruszająca historia miłości Williama, ambitnego dramaturga i jego żony Agnes. Ich idylliczne życie zostaje zburzone, gdy wybucha epidemia dżumy, która dotyka ich dzieci, Hamneta i Judith. Po latach William pisze nową sztukę zatytułowaną Ha",
+      "poster": "https://image.tmdb.org/t/p/w500/vbeyOZm2bvBXcbgPD3v6o94epPX.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/yt9m5CiU2MZkQoNl1kqLPODNR4t.jpg",
+      "releaseInfo": "2025",
+      "imdbRating": "7.8",
+      "genres": [
+        "Dramat",
+        "Romans"
+      ]
+    },
+    {
+      "id": "tt32916440",
+      "type": "movie",
+      "name": "Wielki Marty",
+      "posterShape": "poster",
+      "description": "Marty chce być gwiazdą. Nagnie więc wszystkie reguły, wejdzie w sojusze z ludźmi, od których powinien trzymać się z daleka, gotów będzie uwieść każdą kobietę, byleby tylko zrealizować swoje marzenie o wielkości.",
+      "poster": "https://image.tmdb.org/t/p/w500/owy4NDDpDL0akInVTYjS8RFBDrY.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/qKWDHofjMHPSEOTLaixkC9ZmjTT.jpg",
+      "releaseInfo": "2025",
+      "imdbRating": "7.5",
+      "genres": [
+        "Dramat",
+        "Thriller"
+      ]
+    },
+    {
+      "id": "tt13389730",
+      "type": "movie",
+      "name": "Simone, le voyage du siècle",
+      "posterShape": "poster",
+      "description": "Simone Veil's life story through the pivotal events of Twentieth Century. Her childhood, her political battles, her tragedies. An intimate and epic portrait of an extraordinary woman who eminently challenged and transformed her era defendin",
+      "poster": "https://image.tmdb.org/t/p/w500/lhPz5QuVvA220M7ZqTbShmb5Pxl.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/p30hhjHTRFA08f3Bo3GENQCu6ST.jpg",
+      "releaseInfo": "2022",
+      "imdbRating": "6.8",
+      "genres": [
+        "Dramat",
+        "Historyczny"
+      ]
+    },
+    {
+      "id": "tt13238346",
+      "type": "movie",
+      "name": "Poprzednie życie",
+      "posterShape": "poster",
+      "description": "Przyjaciele z dzieciństwa po 20 latach spędzają wspólnie jeden tydzień.",
+      "poster": "https://image.tmdb.org/t/p/w500/gmTocN1iLLDyjEJir2CBnt2EhGE.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/7HR38hMBl23lf38MAN63y4pKsHz.jpg",
+      "releaseInfo": "2023",
+      "imdbRating": "7.8",
+      "genres": [
+        "Dramat",
+        "Romans"
+      ]
+    },
+    {
+      "id": "tt7405458",
+      "type": "movie",
+      "name": "Mężczyzna imieniem Otto",
+      "posterShape": "poster",
+      "description": "Otto Anderson to starszy mężczyzna, który stracił cel w życiu po śmierci żony. Niedaleko jego domu wprowadzają się nowi sąsiedzi, którzy wnoszą trochę radości w jego monotonną codzienność. Dzięki nowej przyjaźni bohater zaczyna patrzeć inac",
+      "poster": "https://image.tmdb.org/t/p/w500/2ABQvDNBYg5FgaEvpKa7XLfM88F.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/v2LilmCylr3bL9TCZSj6syjowZh.jpg",
+      "releaseInfo": "2022",
+      "imdbRating": "7.5",
+      "genres": [
+        "Komedia",
+        "Dramat"
+      ]
+    },
+    {
+      "id": "tt14230458",
+      "type": "movie",
+      "name": "Biedne istoty",
+      "posterShape": "poster",
+      "description": "\"Biedne istoty\" w reżyserii Yorgosa Lanthimosa to niesamowita opowieść o ewolucji Belli Baxter (Emma Stone), młodej kobiety, która zostaje przywrócona do życia przez genialnego i niekonwencjonalnego naukowca, doktora Godwina Baxtera (Willem",
+      "poster": "https://image.tmdb.org/t/p/w500/avGy3y80hhM9D6wfXXOuzEKIME0.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/zh6IdheEYinU4TPtorWsjx6qPQE.jpg",
+      "releaseInfo": "2023",
+      "imdbRating": "7.7",
+      "genres": [
+        "Sci-Fi",
+        "Romans",
+        "Komedia"
+      ]
+    },
+    {
+      "id": "tt12300742",
+      "type": "movie",
+      "name": "Bugonia",
+      "posterShape": "poster",
+      "description": "Wpływowa dyrektor generalna wielkiej korporacji zostaje porwana przez dwóch mężczyzn, którzy mają bzika na punkcie teorii spiskowych. Uważają, że kobieta jest kosmitką, a ich plan zakłada ratunek Ziemi przed domniemaną inwazją obcych.",
+      "poster": "https://image.tmdb.org/t/p/w500/inKvg8MT59w7wsxq1MggjTZqROn.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/tN3pTxkQoP96wtaEahYuRVdUWb2.jpg",
       "releaseInfo": "2025",
       "imdbRating": "7.4",
       "genres": [
+        "Sci-Fi",
+        "Thriller",
+        "Komedia"
+      ]
+    },
+    {
+      "id": "tt8093700",
+      "type": "movie",
+      "name": "Królowa wojownik",
+      "posterShape": "poster",
+      "description": "Opowieść o Agojie, żeńskiej jednostce wojowników, która w XIX wieku chroniła afrykańskie królestwo Dahomeju za pomocą umiejętności i zaciekłości niepodobnych do niczego, co kiedykolwiek widział świat, oraz generała Nanisca, który szkoli i p",
+      "poster": "https://image.tmdb.org/t/p/w500/lMexb1H3acvM1GXZLuzFATFI10i.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/dOtH7s8gIP6lt3WfeK4ws8udI3E.jpg",
+      "releaseInfo": "2022",
+      "imdbRating": "6.9",
+      "genres": [
+        "Akcja",
         "Dramat",
-        "Fantasy",
-        "Horror"
+        "Historyczny",
+        "Wojenny"
+      ]
+    },
+    {
+      "id": "tt15245268",
+      "type": "movie",
+      "name": "Młode serca",
+      "posterShape": "poster",
+      "description": "Czternastoletni chłopak odkrywa, że czuje się zauroczony swoim nowym sąsiadem, Aleksandrem, który wkracza do jego życia i budzi uczucia, o których istnieniu nie miał pojęcia. To pierwsze miłosne uniesienie szybko staje się dla niego czymś g",
+      "poster": "https://image.tmdb.org/t/p/w500/xsApLXxqTG5uorAZRF0kJi0oXfR.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/3HaqAPZ0C8n6Hd5T86U53yJlBAN.jpg",
+      "releaseInfo": "2024",
+      "imdbRating": "7.8",
+      "genres": [
+        "Dramat",
+        "Romans"
+      ]
+    },
+    {
+      "id": "tt14849194",
+      "type": "movie",
+      "name": "Przesilenie zimowe",
+      "posterShape": "poster",
+      "description": "Zbliżają się święta Bożego Narodzenia w 1970 roku i Paul, nie mając rodziny, nigdzie nie wyjeżdża. Nauczyciel zostaje w szkole, aby pilnować uczniów, którzy nie mogą wrócić do domu. Po kilku dniach zostaje tylko jeden uczeń - sprawiający kł",
+      "poster": "https://image.tmdb.org/t/p/w500/Lz3x6odb4evJFFgY8qm95omgwy.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/57fhbxl9is7W7ur5v6UuvlNsoSg.jpg",
+      "releaseInfo": "2023",
+      "imdbRating": "7.9",
+      "genres": [
+        "Dramat",
+        "Komedia"
       ]
     },
     {
@@ -568,6 +536,38 @@
       "genres": [
         "Komedia",
         "Romans"
+      ]
+    },
+    {
+      "id": "tt12593682",
+      "type": "movie",
+      "name": "Bullet Train",
+      "posterShape": "poster",
+      "description": "Płatny zabójca, działający pod pseudonimem Ladybug, przyjmuje różne zlecenia i ma za sobą kilka nieudanych prób, jednak chce w końcu spokojnie wykonywać swoją pracę. W superszybkim pociągu jadącym z Tokio do Morioki musi zmierzyć się ze śmi",
+      "poster": "https://image.tmdb.org/t/p/w500/hh8KE9FZlnYmkILoZj2fraIN3yx.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/y2Ca1neKke2mGPMaHzlCNDVZqsK.jpg",
+      "releaseInfo": "2022",
+      "imdbRating": "7.3",
+      "genres": [
+        "Akcja",
+        "Komedia",
+        "Thriller"
+      ]
+    },
+    {
+      "id": "tt6166392",
+      "type": "movie",
+      "name": "Wonka",
+      "posterShape": "poster",
+      "description": "Film opowiada o tym, jak największy na świecie wynalazca, magik i producent czekolady w nieprawdopodobny sposób stał się ukochanym Willy Wonką, którego znamy dzisiaj. To niezaprzeczalnie żywiołowe i pomysłowe wielkoekranowe widowisko z Timo",
+      "poster": "https://image.tmdb.org/t/p/w500/zSZaIThxwoums2KPE6V6s94BAWj.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/uIk2g2bRkNwNywKZIhC5oIU94Kh.jpg",
+      "releaseInfo": "2023",
+      "imdbRating": "6.9",
+      "genres": [
+        "Komedia",
+        "Familijny",
+        "Fantasy"
       ]
     },
     {
@@ -647,6 +647,21 @@
       ]
     },
     {
+      "id": "tt7599146",
+      "type": "movie",
+      "name": "Sound of Freedom. Dźwięk wolności",
+      "posterShape": "poster",
+      "description": "\"Sound of Freedom. Dźwięk wolności\" to prawdziwa historia Tima Ballarda (w tej roli znany z \"Pasji\" Jim Caviezel), byłego agenta rządowego USA, który rezygnuje z pracy, aby poświęcić życie ratowaniu dzieci przed losem gorszym niż śmierć. Mi",
+      "poster": "https://image.tmdb.org/t/p/w500/tUs5ghukuhdGVgpjGKeYrzti8BX.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/7JqWWLCajnt6XWCrRlgvtsYP0u6.jpg",
+      "releaseInfo": "2023",
+      "imdbRating": "7.6",
+      "genres": [
+        "Akcja",
+        "Dramat"
+      ]
+    },
+    {
       "id": "tt15301048",
       "type": "movie",
       "name": "Argentyna, 1985",
@@ -663,21 +678,6 @@
       ]
     },
     {
-      "id": "tt7599146",
-      "type": "movie",
-      "name": "Sound of Freedom. Dźwięk wolności",
-      "posterShape": "poster",
-      "description": "\"Sound of Freedom. Dźwięk wolności\" to prawdziwa historia Tima Ballarda (w tej roli znany z \"Pasji\" Jim Caviezel), byłego agenta rządowego USA, który rezygnuje z pracy, aby poświęcić życie ratowaniu dzieci przed losem gorszym niż śmierć. Mi",
-      "poster": "https://image.tmdb.org/t/p/w500/tUs5ghukuhdGVgpjGKeYrzti8BX.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/7JqWWLCajnt6XWCrRlgvtsYP0u6.jpg",
-      "releaseInfo": "2023",
-      "imdbRating": "7.6",
-      "genres": [
-        "Akcja",
-        "Dramat"
-      ]
-    },
-    {
       "id": "tt16116174",
       "type": "movie",
       "name": "Harry Potter - 20. rocznica: Powrót do Hogwartu",
@@ -686,20 +686,6 @@
       "poster": "https://image.tmdb.org/t/p/w500/eNlowVKlETwEM7goBYAJ4nEjYm5.jpg",
       "background": "https://image.tmdb.org/t/p/w1280/8rft8A9nH43IReybFtYt21ezfMK.jpg",
       "releaseInfo": "2022",
-      "imdbRating": "8.0",
-      "genres": [
-        "Dokumentalny"
-      ]
-    },
-    {
-      "id": "tt27902121",
-      "type": "movie",
-      "name": "Super/Man: Historia Christophera Reeve'a",
-      "posterShape": "poster",
-      "description": "Dokument przedstawia historię życia Christophera Reeve'a, aktora wsławionego rolą Supermana, który po feralnym upadku z konia został sparaliżowany. Zdarzenie to przyczyniło się do jego aktywności na rzecz leczenia urazów kręgosłupa i wsparc",
-      "poster": "https://image.tmdb.org/t/p/w500/73WchlI0Hj4HQd0T2KOztKquOek.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/xD3ePiiueSrWp4aXtZNrWhzLrlh.jpg",
-      "releaseInfo": "2024",
       "imdbRating": "8.0",
       "genres": [
         "Dokumentalny"
@@ -721,19 +707,32 @@
       ]
     },
     {
-      "id": "tt20969586",
+      "id": "tt12076762",
       "type": "movie",
-      "name": "Thunderbolts*",
+      "name": "Cuando sea joven",
       "posterShape": "poster",
-      "description": "Grupa złoczyńców zostaje zrekrutowana przez rząd, aby wykonać tajną misję. Współpraca pod presją pokaże, czy złoczyńcy potrafią stać się bohaterami, zanim dosięgnie ich przeszłość.",
-      "poster": "https://image.tmdb.org/t/p/w500/5lUC0WJjwJtB5AO9v8NV6ZzfrIh.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/rthMuZfFv4fqEU4JVbgSW9wQ8rs.jpg",
-      "releaseInfo": "2025",
-      "imdbRating": "7.1",
+      "description": "70-year-old Malena gets a second chance at life when she magically turns into her 22-year-old self. Now, posing as \"Maria\" to hide her true identity, she becomes the lead singer of her grandson's band and tries to recover her dream of singi",
+      "poster": "https://image.tmdb.org/t/p/w500/9hPa1NDUZCjGBDt0nvg4hnWis7W.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/ejnlCzBd5pOGAYCpxC93NXSrdrz.jpg",
+      "releaseInfo": "2022",
+      "imdbRating": "7.0",
       "genres": [
-        "Akcja",
-        "Sci-Fi",
-        "Przygodowy"
+        "Komedia",
+        "Fantasy"
+      ]
+    },
+    {
+      "id": "tt27902121",
+      "type": "movie",
+      "name": "Super/Man: Historia Christophera Reeve'a",
+      "posterShape": "poster",
+      "description": "Dokument przedstawia historię życia Christophera Reeve'a, aktora wsławionego rolą Supermana, który po feralnym upadku z konia został sparaliżowany. Zdarzenie to przyczyniło się do jego aktywności na rzecz leczenia urazów kręgosłupa i wsparc",
+      "poster": "https://image.tmdb.org/t/p/w500/73WchlI0Hj4HQd0T2KOztKquOek.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/xD3ePiiueSrWp4aXtZNrWhzLrlh.jpg",
+      "releaseInfo": "2024",
+      "imdbRating": "8.0",
+      "genres": [
+        "Dokumentalny"
       ]
     },
     {
@@ -753,19 +752,19 @@
       ]
     },
     {
-      "id": "tt2906216",
+      "id": "tt20969586",
       "type": "movie",
-      "name": "Dungeons & Dragons: Złodziejski honor",
+      "name": "Thunderbolts*",
       "posterShape": "poster",
-      "description": "\"Dungeons & Dragons: Złodziejski Honor\" przenosi bogaty świat i zabawnego ducha legendarnej gry na duży ekran w pełnej akcji przygodzie. Uroczy złodziejaszek i banda niepoprawnych poszukiwaczy przygód podejmują się epickiej kradzieży, aby o",
-      "poster": "https://image.tmdb.org/t/p/w500/dBSRqcEPUd7xlbnaX3846JvU37f.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/AdBXP8e6K3FYdDrMx3Wr6WZqCYF.jpg",
-      "releaseInfo": "2023",
-      "imdbRating": "7.2",
+      "description": "Grupa złoczyńców zostaje zrekrutowana przez rząd, aby wykonać tajną misję. Współpraca pod presją pokaże, czy złoczyńcy potrafią stać się bohaterami, zanim dosięgnie ich przeszłość.",
+      "poster": "https://image.tmdb.org/t/p/w500/5lUC0WJjwJtB5AO9v8NV6ZzfrIh.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/rthMuZfFv4fqEU4JVbgSW9wQ8rs.jpg",
+      "releaseInfo": "2025",
+      "imdbRating": "7.1",
       "genres": [
-        "Przygodowy",
-        "Fantasy",
-        "Komedia"
+        "Akcja",
+        "Sci-Fi",
+        "Przygodowy"
       ]
     },
     {
@@ -783,34 +782,19 @@
       ]
     },
     {
-      "id": "tt12076762",
+      "id": "tt2906216",
       "type": "movie",
-      "name": "Cuando sea joven",
+      "name": "Dungeons & Dragons: Złodziejski honor",
       "posterShape": "poster",
-      "description": "70-year-old Malena gets a second chance at life when she magically turns into her 22-year-old self. Now, posing as \"Maria\" to hide her true identity, she becomes the lead singer of her grandson's band and tries to recover her dream of singi",
-      "poster": "https://image.tmdb.org/t/p/w500/9hPa1NDUZCjGBDt0nvg4hnWis7W.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/ejnlCzBd5pOGAYCpxC93NXSrdrz.jpg",
-      "releaseInfo": "2022",
-      "imdbRating": "7.0",
+      "description": "\"Dungeons & Dragons: Złodziejski Honor\" przenosi bogaty świat i zabawnego ducha legendarnej gry na duży ekran w pełnej akcji przygodzie. Uroczy złodziejaszek i banda niepoprawnych poszukiwaczy przygód podejmują się epickiej kradzieży, aby o",
+      "poster": "https://image.tmdb.org/t/p/w500/dBSRqcEPUd7xlbnaX3846JvU37f.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/AdBXP8e6K3FYdDrMx3Wr6WZqCYF.jpg",
+      "releaseInfo": "2023",
+      "imdbRating": "7.2",
       "genres": [
-        "Komedia",
-        "Fantasy"
-      ]
-    },
-    {
-      "id": "tt23770030",
-      "type": "movie",
-      "name": "Pamiętnik ślimaka",
-      "posterShape": "poster",
-      "description": "Grace Pudel to samotna outsiderka z pasją do zbierania ozdobnych ślimaków i ogromną miłością do książek. W młodym wieku, gdy zostaje rozdzielona ze swoim bratem bliźniakiem Gilbertem, Grace pogrąża się w spirali lęków i niepokoju. Nadzieja",
-      "poster": "https://image.tmdb.org/t/p/w500/woaN8CbloH0akyX0E72ayxlJAB4.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/jl2YIADk391yc6Qjy9JhgCRkHJk.jpg",
-      "releaseInfo": "2024",
-      "imdbRating": "7.8",
-      "genres": [
-        "Animacja",
-        "Komedia",
-        "Dramat"
+        "Przygodowy",
+        "Fantasy",
+        "Komedia"
       ]
     },
     {
@@ -827,6 +811,22 @@
         "Akcja",
         "Wojenny",
         "Thriller"
+      ]
+    },
+    {
+      "id": "tt23770030",
+      "type": "movie",
+      "name": "Pamiętnik ślimaka",
+      "posterShape": "poster",
+      "description": "Grace Pudel to samotna outsiderka z pasją do zbierania ozdobnych ślimaków i ogromną miłością do książek. W młodym wieku, gdy zostaje rozdzielona ze swoim bratem bliźniakiem Gilbertem, Grace pogrąża się w spirali lęków i niepokoju. Nadzieja",
+      "poster": "https://image.tmdb.org/t/p/w500/woaN8CbloH0akyX0E72ayxlJAB4.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/jl2YIADk391yc6Qjy9JhgCRkHJk.jpg",
+      "releaseInfo": "2024",
+      "imdbRating": "7.8",
+      "genres": [
+        "Animacja",
+        "Komedia",
+        "Dramat"
       ]
     },
     {
@@ -855,6 +855,23 @@
       "imdbRating": "7.8",
       "genres": [
         "Dramat"
+      ]
+    },
+    {
+      "id": "tt1341338",
+      "type": "movie",
+      "name": "Baw się dobrze i przeżyj",
+      "posterShape": "poster",
+      "description": "Człowiek z przyszłości przybywa do baru w Los Angeles, gdzie musi zwerbować odpowiednią kombinację niezadowolonych klientów, którzy dołączą do niego w jednonocnej wyprawie mającej na celu uratowanie świata przed śmiertelnym zagrożeniem ze s",
+      "poster": "https://image.tmdb.org/t/p/w500/dHYVlDU6wUpe1Mgx4TThVm9UnZq.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/drRxbu2OHG0DEENptZ8wI5f0uEU.jpg",
+      "releaseInfo": "2026",
+      "imdbRating": "7.0",
+      "genres": [
+        "Sci-Fi",
+        "Akcja",
+        "Przygodowy",
+        "Komedia"
       ]
     },
     {
@@ -949,20 +966,6 @@
       ]
     },
     {
-      "id": "tt14570440",
-      "type": "movie",
-      "name": "Radykalna metoda",
-      "posterShape": "poster",
-      "description": "Uczniowie szkoły podstawowej w przygranicznym meksykańskim miasteczku nie radzą sobie dobrze z nauką. Znany jest im świat pełen przemocy, korupcji i pogardy. Nie mają praktycznie żadnych perspektyw. Nowy nauczyciel Sergio Juarez (Eugenio De",
-      "poster": "https://image.tmdb.org/t/p/w500/eSatbygYZp8ooprBHZdb6GFZxGB.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/gutU32BiBxJvJdzLv5RWC9hQhNh.jpg",
-      "releaseInfo": "2023",
-      "imdbRating": "7.8",
-      "genres": [
-        "Dramat"
-      ]
-    },
-    {
       "id": "tt22526100",
       "type": "movie",
       "name": "The Love Hypothesis",
@@ -978,17 +981,16 @@
       ]
     },
     {
-      "id": "tt5177114",
+      "id": "tt14570440",
       "type": "movie",
-      "name": "Dziewczyna i morze",
+      "name": "Radykalna metoda",
       "posterShape": "poster",
-      "description": "Dziewczyna i morze to niezwykła, prawdziwa historia Trudy Ederle, pierwszej kobiety, która z powodzeniem przepłynęła wpław kanał La Manche. Dzięki niezłomnemu wsparciu starszej siostry i oddanych trenerów, przezwyciężyła przeciwności losu i",
-      "poster": "https://image.tmdb.org/t/p/w500/g64paRa4wirkbZrQSk4VUGZCcP0.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/wrifTYmJPTxBf26xJrwyPfGbg3T.jpg",
-      "releaseInfo": "2024",
-      "imdbRating": "7.5",
+      "description": "Uczniowie szkoły podstawowej w przygranicznym meksykańskim miasteczku nie radzą sobie dobrze z nauką. Znany jest im świat pełen przemocy, korupcji i pogardy. Nie mają praktycznie żadnych perspektyw. Nowy nauczyciel Sergio Juarez (Eugenio De",
+      "poster": "https://image.tmdb.org/t/p/w500/eSatbygYZp8ooprBHZdb6GFZxGB.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/gutU32BiBxJvJdzLv5RWC9hQhNh.jpg",
+      "releaseInfo": "2023",
+      "imdbRating": "7.8",
       "genres": [
-        "Historyczny",
         "Dramat"
       ]
     },
@@ -1003,6 +1005,21 @@
       "releaseInfo": "2022",
       "imdbRating": "7.6",
       "genres": [
+        "Dramat"
+      ]
+    },
+    {
+      "id": "tt5177114",
+      "type": "movie",
+      "name": "Dziewczyna i morze",
+      "posterShape": "poster",
+      "description": "Dziewczyna i morze to niezwykła, prawdziwa historia Trudy Ederle, pierwszej kobiety, która z powodzeniem przepłynęła wpław kanał La Manche. Dzięki niezłomnemu wsparciu starszej siostry i oddanych trenerów, przezwyciężyła przeciwności losu i",
+      "poster": "https://image.tmdb.org/t/p/w500/g64paRa4wirkbZrQSk4VUGZCcP0.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/wrifTYmJPTxBf26xJrwyPfGbg3T.jpg",
+      "releaseInfo": "2024",
+      "imdbRating": "7.5",
+      "genres": [
+        "Historyczny",
         "Dramat"
       ]
     },
@@ -1038,19 +1055,19 @@
       ]
     },
     {
-      "id": "tt12758060",
+      "id": "tt7181546",
       "type": "movie",
-      "name": "Tetris",
+      "name": "Ballerina. Z uniwersum Johna Wicka",
       "posterShape": "poster",
-      "description": "Film na podstawie prawdziwej historii amerykańskiego sprzedawcy gier wideo Henka Rogersa, który w 1988 r. odkrył Tetris. Gdy Henk próbuje zaprezentować swoją grę na świecie, zderza się z niebezpiecznymi kłamstwami i korupcją po drugiej stro",
-      "poster": "https://image.tmdb.org/t/p/w500/4F2QwCOYHJJjecSvdOjStuVLkpu.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/4avmIRBBOs9b4DKoenf8SWWJJP7.jpg",
-      "releaseInfo": "2023",
-      "imdbRating": "7.4",
+      "description": "Osierocona przez porywacza, który zabił jej ojca i uprowadził młodszą siostrę, 7-letnia Eve trafia do rodziny zastępczej. Przepełniona gniewem i żądzą zemsty zwraca na siebie uwagę tajemniczej organizacji Ruska Roma, która przygarnia ją i d",
+      "poster": "https://image.tmdb.org/t/p/w500/6FtePYJr2E6mlqCNLpa8TN4i8AG.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/1yktYsxkmUtUFTUnCAUaqG6FEiz.jpg",
+      "releaseInfo": "2025",
+      "imdbRating": "6.8",
       "genres": [
+        "Akcja",
         "Thriller",
-        "Historyczny",
-        "Dramat"
+        "Kryminał"
       ]
     },
     {
@@ -1069,33 +1086,18 @@
       ]
     },
     {
-      "id": "tt7181546",
+      "id": "tt12758060",
       "type": "movie",
-      "name": "Ballerina. Z uniwersum Johna Wicka",
+      "name": "Tetris",
       "posterShape": "poster",
-      "description": "Osierocona przez porywacza, który zabił jej ojca i uprowadził młodszą siostrę, 7-letnia Eve trafia do rodziny zastępczej. Przepełniona gniewem i żądzą zemsty zwraca na siebie uwagę tajemniczej organizacji Ruska Roma, która przygarnia ją i d",
-      "poster": "https://image.tmdb.org/t/p/w500/6FtePYJr2E6mlqCNLpa8TN4i8AG.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/1yktYsxkmUtUFTUnCAUaqG6FEiz.jpg",
-      "releaseInfo": "2025",
-      "imdbRating": "6.8",
-      "genres": [
-        "Akcja",
-        "Thriller",
-        "Kryminał"
-      ]
-    },
-    {
-      "id": "tt14225838",
-      "type": "movie",
-      "name": "Ja, kapitan",
-      "posterShape": "poster",
-      "description": "Seydou i Moussa to dwaj młodzi mężczyźni z Dakaru, pełni nadziei i marzeń o lepszym życiu. Wiedzą, że ich rodzinna ziemia nie oferuje im przyszłości, dlatego postanawiają wyruszyć w niebezpieczną podróż do Europy, gdzie widzą szansę na speł",
-      "poster": "https://image.tmdb.org/t/p/w500/hx25AEmc0vLEZKJQK9WGvuSZYKc.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/rniS6AOKTOr5PV7Xok6m7QSzlXg.jpg",
+      "description": "Film na podstawie prawdziwej historii amerykańskiego sprzedawcy gier wideo Henka Rogersa, który w 1988 r. odkrył Tetris. Gdy Henk próbuje zaprezentować swoją grę na świecie, zderza się z niebezpiecznymi kłamstwami i korupcją po drugiej stro",
+      "poster": "https://image.tmdb.org/t/p/w500/4F2QwCOYHJJjecSvdOjStuVLkpu.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/4avmIRBBOs9b4DKoenf8SWWJJP7.jpg",
       "releaseInfo": "2023",
-      "imdbRating": "7.6",
+      "imdbRating": "7.4",
       "genres": [
-        "Przygodowy",
+        "Thriller",
+        "Historyczny",
         "Dramat"
       ]
     },
@@ -1114,32 +1116,18 @@
       ]
     },
     {
-      "id": "tt7144666",
+      "id": "tt14225838",
       "type": "movie",
-      "name": "Czarny telefon",
+      "name": "Ja, kapitan",
       "posterShape": "poster",
-      "description": "Nieśmiały, ale sprytny 13–letni Finney Shaw zostaje uprowadzony przez sadystycznego zabójcę i uwięziony w dźwiękoszczelnej piwnicy, gdzie krzyki na nic się nie zdadzą. Kiedy odłączony od kabla telefon powieszony na ścianie piwnicy zaczyna d",
-      "poster": "https://image.tmdb.org/t/p/w500/bXhs4x9FNbOOWqDZwiODbAdkcTd.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/AfvIjhDu9p64jKcmohS4hsPG95Q.jpg",
-      "releaseInfo": "2022",
-      "imdbRating": "6.9",
-      "genres": [
-        "Horror",
-        "Thriller"
-      ]
-    },
-    {
-      "id": "tt24132732",
-      "type": "movie",
-      "name": "Najgłębszy wdech",
-      "posterShape": "poster",
-      "description": "Złączeni miłością do nurkowania swobodnego znakomita sportsmenka i odważny nurek chcą zapisać się na kartach historii wielkim wyczynem. Są gotowi zaryzykować wszystko.",
-      "poster": "https://image.tmdb.org/t/p/w500/4gKAn4npGEBi0HZAbwFZ77reLBR.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/8J0gmuwmq8z7TI4YuWDTclHoB75.jpg",
+      "description": "Seydou i Moussa to dwaj młodzi mężczyźni z Dakaru, pełni nadziei i marzeń o lepszym życiu. Wiedzą, że ich rodzinna ziemia nie oferuje im przyszłości, dlatego postanawiają wyruszyć w niebezpieczną podróż do Europy, gdzie widzą szansę na speł",
+      "poster": "https://image.tmdb.org/t/p/w500/hx25AEmc0vLEZKJQK9WGvuSZYKc.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/rniS6AOKTOr5PV7Xok6m7QSzlXg.jpg",
       "releaseInfo": "2023",
-      "imdbRating": "7.7",
+      "imdbRating": "7.6",
       "genres": [
-        "Dokumentalny"
+        "Przygodowy",
+        "Dramat"
       ]
     },
     {
@@ -1158,19 +1146,32 @@
       ]
     },
     {
-      "id": "tt10375624",
+      "id": "tt24132732",
       "type": "movie",
-      "name": "Wiadomości dla Isabelle",
+      "name": "Najgłębszy wdech",
       "posterShape": "poster",
-      "description": "Zabawne wyznania młodej kobiety nagrywane na pocztę głosową jej zmarłej siostry przez przypadek trafiają do nieznajomego, który zaczyna się w niej zakochiwać.",
-      "poster": "https://image.tmdb.org/t/p/w500/canZTWSxACSnAluir3dCtMxKpA1.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/2WU6Y6aonzD6uAaCmNnEFlesxxJ.jpg",
-      "releaseInfo": "2026",
-      "imdbRating": "7.2",
+      "description": "Złączeni miłością do nurkowania swobodnego znakomita sportsmenka i odważny nurek chcą zapisać się na kartach historii wielkim wyczynem. Są gotowi zaryzykować wszystko.",
+      "poster": "https://image.tmdb.org/t/p/w500/4gKAn4npGEBi0HZAbwFZ77reLBR.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/8J0gmuwmq8z7TI4YuWDTclHoB75.jpg",
+      "releaseInfo": "2023",
+      "imdbRating": "7.7",
       "genres": [
-        "Romans",
-        "Komedia",
-        "Dramat"
+        "Dokumentalny"
+      ]
+    },
+    {
+      "id": "tt7144666",
+      "type": "movie",
+      "name": "Czarny telefon",
+      "posterShape": "poster",
+      "description": "Nieśmiały, ale sprytny 13–letni Finney Shaw zostaje uprowadzony przez sadystycznego zabójcę i uwięziony w dźwiękoszczelnej piwnicy, gdzie krzyki na nic się nie zdadzą. Kiedy odłączony od kabla telefon powieszony na ścianie piwnicy zaczyna d",
+      "poster": "https://image.tmdb.org/t/p/w500/bXhs4x9FNbOOWqDZwiODbAdkcTd.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/AfvIjhDu9p64jKcmohS4hsPG95Q.jpg",
+      "releaseInfo": "2022",
+      "imdbRating": "6.9",
+      "genres": [
+        "Horror",
+        "Thriller"
       ]
     },
     {
@@ -1186,6 +1187,22 @@
       "genres": [
         "Dramat",
         "Historyczny"
+      ]
+    },
+    {
+      "id": "tt10375624",
+      "type": "movie",
+      "name": "Wiadomości dla Isabelle",
+      "posterShape": "poster",
+      "description": "Zabawne wyznania młodej kobiety nagrywane na pocztę głosową jej zmarłej siostry przez przypadek trafiają do nieznajomego, który zaczyna się w niej zakochiwać.",
+      "poster": "https://image.tmdb.org/t/p/w500/canZTWSxACSnAluir3dCtMxKpA1.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/2WU6Y6aonzD6uAaCmNnEFlesxxJ.jpg",
+      "releaseInfo": "2026",
+      "imdbRating": "7.2",
+      "genres": [
+        "Romans",
+        "Komedia",
+        "Dramat"
       ]
     },
     {
@@ -1355,6 +1372,21 @@
       ]
     },
     {
+      "id": "tt18412256",
+      "type": "movie",
+      "name": "Obcy. Romulus",
+      "posterShape": "poster",
+      "description": "Podczas przeszukiwania głębin opuszczonej stacji kosmicznej grupa młodych kolonizatorów kosmosu staje twarzą w twarz z najbardziej przerażającą formą życia we wszechświecie.",
+      "poster": "https://image.tmdb.org/t/p/w500/6FsZvai0QZDdtOf2ideSRUZZyg.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/iYqSQaWDttQIQzsxg9xHyg0bttG.jpg",
+      "releaseInfo": "2024",
+      "imdbRating": "7.1",
+      "genres": [
+        "Horror",
+        "Sci-Fi"
+      ]
+    },
+    {
       "id": "tt26915336",
       "type": "movie",
       "name": "Mars Express. Świat, który nadejdzie",
@@ -1417,20 +1449,6 @@
       ]
     },
     {
-      "id": "tt32246771",
-      "type": "movie",
-      "name": "Oddaj ją",
-      "posterShape": "poster",
-      "description": "Historia rodzeństwa, które odkrywa przerażające rytuały w odosobnionym domu ich nowej matki zastępczej.",
-      "poster": "https://image.tmdb.org/t/p/w500/86MUZOp7wEtADjXdiyLpfBp35G5.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/2IIKts2A9vnUdM9tTC76B8tDmuZ.jpg",
-      "releaseInfo": "2025",
-      "imdbRating": "7.1",
-      "genres": [
-        "Horror"
-      ]
-    },
-    {
       "id": "tt17009348",
       "type": "movie",
       "name": "Dogman",
@@ -1488,21 +1506,6 @@
       "imdbRating": "7.1",
       "genres": [
         "Komedia",
-        "Dramat"
-      ]
-    },
-    {
-      "id": "tt10720352",
-      "type": "movie",
-      "name": "Mój pies Artur",
-      "posterShape": "poster",
-      "description": "Miłośnik sportu i adrenaliny Michael Light staje przed największym wyzwaniem w dotychczasowej karierze. Wraz z trzyosobową ekipą zaufanych zawodników przystępuje do Mistrzostw Świata w Rajdach Przygodowych na Dominikanie. Stając na starcie",
-      "poster": "https://image.tmdb.org/t/p/w500/g5WZpN3LeTqADmDAlkpdMsvMKLg.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/jw4SNkaSgbrO7VJPsZUZqbBg1Ph.jpg",
-      "releaseInfo": "2024",
-      "imdbRating": "7.0",
-      "genres": [
-        "Przygodowy",
         "Dramat"
       ]
     },
