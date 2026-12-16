@@ -36,8 +36,11 @@ jobs:
         id: guard
         run: |
           TODAY=$(date -u +'%Y-%m-%d')
+          # A queued run checks out the SHA from when it was triggered, which
+          # may predate a parallel run's bot commit — always check remote main
+          git fetch --depth=10 origin main
           # Manual runs always regenerate; the guard only dedupes scheduled runs
-          if [ "${{ github.event_name }}" = "schedule" ] && git log --since="${TODAY}T00:00:00Z" --author="github-actions\[bot\]" --oneline | grep -q .; then
+          if [ "${{ github.event_name }}" = "schedule" ] && git log origin/main --since="${TODAY}T00:00:00Z" --author="github-actions\[bot\]" --oneline | grep -q .; then
             echo "already_done=true" >> "$GITHUB_OUTPUT"
             echo "Bot commit for ${TODAY} already exists — skipping generation, deploy only."
           else
