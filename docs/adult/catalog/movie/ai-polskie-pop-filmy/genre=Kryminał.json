@@ -5,7 +5,7 @@
       "type": "movie",
       "name": "Krótki film o zabijaniu",
       "posterShape": "poster",
-      "description": "✨ AI Pick: Wybitne, niezwykle naturalistyczne studium zbrodni i kary w surowym klimacie PRL-u.\n\nJacek Łazar przyjeżdża do Warszawy. Na peryferiach miasta morduje taksówkarza. Chłopaka broni początkujący adwokat, Piotr Balicki.",
+      "description": "✨ AI Pick: Wstrząsający, naturalistyczny portret zbrodni i surowego mechanizmu kary.\n\nJacek Łazar przyjeżdża do Warszawy. Na peryferiach miasta morduje taksówkarza. Chłopaka broni początkujący adwokat, Piotr Balicki.",
       "poster": "https://image.tmdb.org/t/p/w500/a37TeDJ3QQ5nRCndwseRhvj0LsZ.jpg",
       "background": "https://image.tmdb.org/t/p/w1280/wsZm5xX4r2ARPsjz5sRxHh3hA6D.jpg",
       "releaseInfo": "1988",
@@ -20,7 +20,7 @@
       "type": "movie",
       "name": "Przesłuchanie",
       "posterShape": "poster",
-      "description": "✨ AI Pick: Poruszający, duszny i bezwzględnie surowy dramat o stalinowskich przesłuchaniach i ludzkiej godności.\n\nArtystka kabaretowa zostaje upita w restauracji przez dwóch mężczyzn, a następnie przewieziona do więzienia. SB żąda od niej zeznań obciążających kolegę z zespołu. W ciągu długich miesięcy okrutnego śledztwa trwa zmaganie oprawców z ofiarą,",
+      "description": "✨ AI Pick: Bezwzględny i brutalny realizm stalinowskich przesłuchań oparty na prawdzie.\n\nArtystka kabaretowa zostaje upita w restauracji przez dwóch mężczyzn, a następnie przewieziona do więzienia. SB żąda od niej zeznań obciążających kolegę z zespołu. W ciągu długich miesięcy okrutnego śledztwa trwa zmaganie oprawców z ofiarą,",
       "poster": "https://image.tmdb.org/t/p/w500/diRFffvdByzXJySKniYeFPKuwbs.jpg",
       "background": "https://image.tmdb.org/t/p/w1280/hTkBjpiUjzhrJEBE6b25hMfA9CW.jpg",
       "releaseInfo": "1989",
@@ -36,7 +36,7 @@
       "type": "movie",
       "name": "Hiacynt",
       "posterShape": "poster",
-      "description": "✨ AI Pick: Mroczny, duszny kryminał milicyjny w realiach lat 80. z głębokim tłem społeczno-politycznym.\n\nThriller osadzony w latach 80., który opowie kryminalną historię śledztwa prowadzonego w sprawie seryjnego mordercy gejów. Jego głównym bohaterem będzie Robert, młody milicjant \"z zasadami\", który wpada na trop groźnego przestępcy. W toku ś",
+      "description": "✨ AI Pick: Mroczny polski kryminał policyjny z lat 80. o gęstej i trudnej atmosferze.\n\nThriller osadzony w latach 80., który opowie kryminalną historię śledztwa prowadzonego w sprawie seryjnego mordercy gejów. Jego głównym bohaterem będzie Robert, młody milicjant \"z zasadami\", który wpada na trop groźnego przestępcy. W toku ś",
       "poster": "https://image.tmdb.org/t/p/w500/pXwRtzeYMi7cw6ed13FfCVAWZKI.jpg",
       "background": "https://image.tmdb.org/t/p/w1280/r2HDWSKdG2gVFg4shNJpjLIYgEW.jpg",
       "releaseInfo": "2021",
@@ -79,22 +79,6 @@
       ]
     },
     {
-      "id": "tt0083271",
-      "type": "movie",
-      "name": "Vabank",
-      "posterShape": "poster",
-      "description": "Doświadczony kasiarz Henryk Kwinto zbiera grupę włamywaczy, aby obrobić bank Gustawa Kramera. Skok na kasę jest zarazem elementem osobistej zemsty na prezesie banku.",
-      "poster": "https://image.tmdb.org/t/p/w500/9dJWToqtIghRBkC62CldV4JMdeH.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/y4tFR7iZTPJ2pREvDTlTkauvWZ5.jpg",
-      "releaseInfo": "1981",
-      "imdbRating": "7.8",
-      "genres": [
-        "Kryminał",
-        "Komedia",
-        "Historyczny"
-      ]
-    },
-    {
       "id": "tt10516196",
       "type": "movie",
       "name": "Najmro",
@@ -108,6 +92,38 @@
         "Komedia",
         "Kryminał",
         "Akcja"
+      ]
+    },
+    {
+      "id": "tt10886166",
+      "type": "movie",
+      "name": "365 dni",
+      "posterShape": "poster",
+      "description": "Kobieta zostaje porwana przez nieznoszącego sprzeciwu szefa mafii, który daje jej 365 dni na to, by go pokochała.",
+      "poster": "https://image.tmdb.org/t/p/w500/ibaDBJBAvWd4J5lzfbpq1PJ6ZU1.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/29mZ5bR5m2w3xuvwJH7BHMFQQwH.jpg",
+      "releaseInfo": "2020",
+      "imdbRating": "3.3",
+      "genres": [
+        "Romans",
+        "Dramat",
+        "Kryminał"
+      ]
+    },
+    {
+      "id": "tt0083271",
+      "type": "movie",
+      "name": "Vabank",
+      "posterShape": "poster",
+      "description": "Doświadczony kasiarz Henryk Kwinto zbiera grupę włamywaczy, aby obrobić bank Gustawa Kramera. Skok na kasę jest zarazem elementem osobistej zemsty na prezesie banku.",
+      "poster": "https://image.tmdb.org/t/p/w500/9dJWToqtIghRBkC62CldV4JMdeH.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/y4tFR7iZTPJ2pREvDTlTkauvWZ5.jpg",
+      "releaseInfo": "1981",
+      "imdbRating": "7.8",
+      "genres": [
+        "Kryminał",
+        "Komedia",
+        "Historyczny"
       ]
     },
     {
@@ -175,6 +191,21 @@
       ]
     },
     {
+      "id": "tt23343786",
+      "type": "movie",
+      "name": "Plan lekcji",
+      "posterShape": "poster",
+      "description": "Po śmierci nauczyciela jego przyjaciel i były policjant podejmuje pracę w szkole, aby zmierzyć się z gangiem podejrzewanym o jego zabójstwo.",
+      "poster": "https://image.tmdb.org/t/p/w500/e4nR9m6nY7HpaaeiEL1ixaYqReq.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/dsWxCsAdsocMNQFbhe39ynAOhBa.jpg",
+      "releaseInfo": "2022",
+      "imdbRating": "5.1",
+      "genres": [
+        "Akcja",
+        "Kryminał"
+      ]
+    },
+    {
       "id": "tt13377488",
       "type": "movie",
       "name": "W jak morderstwo",
@@ -188,21 +219,6 @@
         "Kryminał",
         "Komedia",
         "Tajemnica"
-      ]
-    },
-    {
-      "id": "tt23343786",
-      "type": "movie",
-      "name": "Plan lekcji",
-      "posterShape": "poster",
-      "description": "Po śmierci nauczyciela jego przyjaciel i były policjant podejmuje pracę w szkole, aby zmierzyć się z gangiem podejrzewanym o jego zabójstwo.",
-      "poster": "https://image.tmdb.org/t/p/w500/e4nR9m6nY7HpaaeiEL1ixaYqReq.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/dsWxCsAdsocMNQFbhe39ynAOhBa.jpg",
-      "releaseInfo": "2022",
-      "imdbRating": "5.1",
-      "genres": [
-        "Akcja",
-        "Kryminał"
       ]
     },
     {

@@ -5,7 +5,7 @@
       "type": "movie",
       "name": "David Attenborough: Życie na naszej planecie",
       "posterShape": "poster",
-      "description": "✨ AI Pick: Fascynująca podróż przez najpiękniejsze zakątki Ziemi w towarzystwie legendarnego przyrodnika.\n\n📝 PL lektor lub napisy\n\nLegendarny narrator wspomina swoje życie i opowiada o ewolucji życia na Ziemi, ubolewając nad zanikiem dzikiej przyrody i dzieląc się swoją wizją przyszłości.",
+      "description": "📝 PL lektor lub napisy\n\nLegendarny narrator wspomina swoje życie i opowiada o ewolucji życia na Ziemi, ubolewając nad zanikiem dzikiej przyrody i dzieląc się swoją wizją przyszłości.",
       "poster": "https://image.tmdb.org/t/p/w500/zSKwyUDKDHiFU5syTTvQRDcGBPS.jpg",
       "background": "https://image.tmdb.org/t/p/w1280/hHL4pwGzYS4njLpXhIjfc9skAQJ.jpg",
       "releaseInfo": "2020",
@@ -20,7 +20,7 @@
       "type": "movie",
       "name": "Stalowy gigant",
       "posterShape": "poster",
-      "description": "✨ AI Pick: Poruszająca historia przyjaźni chłopca z potężnym, acz niezwykle dobrodusznym robotem z kosmosu.\n\n🔊 PL dubbing lub lektor\n\nJest 1957 rok. Trwa zimna wojna. W małym miasteczku rybak opowiada o potężnym człowieku całym ze stali, który mieszka w morzu. Nikt poza pewnym chłopcem nie wierzy w bajania staruszka. I to jemu właśnie udaje się odnaleźć szesnastometrowego",
+      "description": "🔊 PL dubbing lub lektor\n\nJest 1957 rok. Trwa zimna wojna. W małym miasteczku rybak opowiada o potężnym człowieku całym ze stali, który mieszka w morzu. Nikt poza pewnym chłopcem nie wierzy w bajania staruszka. I to jemu właśnie udaje się odnaleźć szesnastometrowego",
       "poster": "https://image.tmdb.org/t/p/w500/95QUGuG8XOiSRsG2gw4nTZj4jZC.jpg",
       "background": "https://image.tmdb.org/t/p/w1280/gZ78dyRH9hXeH94ASjuvD9Vw4b5.jpg",
       "releaseInfo": "1999",
@@ -38,7 +38,7 @@
       "type": "movie",
       "name": "Auta 3",
       "posterShape": "poster",
-      "description": "✨ AI Pick: Zygzak McQueen powraca na tor, by pokazać nowej generacji wyścigówek prawdziwy hart ducha.\n\n🔊 PL dubbing lub lektor\n\nLegenda sportu motorowego, Zygzak McQueen, zostaje zepchnięty na boczny tor przez nową generację ultraszybkich aut. Wrócić do gry pomoże mu młoda, pełna zapału mechaniczka, która obmyśla autorski plan zwycięstwa. I choć na swojej drodze Zyg",
+      "description": "🔊 PL dubbing lub lektor\n\nLegenda sportu motorowego, Zygzak McQueen, zostaje zepchnięty na boczny tor przez nową generację ultraszybkich aut. Wrócić do gry pomoże mu młoda, pełna zapału mechaniczka, która obmyśla autorski plan zwycięstwa. I choć na swojej drodze Zyg",
       "poster": "https://image.tmdb.org/t/p/w500/eDhmKpPw8qo0GgVoJY8oNiwckrE.jpg",
       "background": "https://image.tmdb.org/t/p/w1280/wvBO5vBrFQtQpJPWx83JYuysr4f.jpg",
       "releaseInfo": "2017",
@@ -49,26 +49,6 @@
         "Familijny",
         "Przygodowy",
         "Komedia"
-      ]
-    },
-    {
-      "id": "tt0293092",
-      "type": "movie",
-      "name": "Laboratorium Dextera: Wyprawa w przyszłość",
-      "posterShape": "poster",
-      "description": "🔊 PL dubbing lub lektor\n\nGenialny Dexter wychodzi z siebie... dosłownie i wkracza w historię. Chłopiec ratuje przyszłość świata w dex-tremalnym, trzymającym w napięciu filmie animowanym. Dexter rozpoczyna podróż w daleką przyszłość, ponieważ chce odzyskać swój wsze",
-      "poster": "https://image.tmdb.org/t/p/w500/C1I8Ms5XQLdGkF40M1Jr3F5jnV.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/m5annmG2kgJdIt0VmjNcLArSfAC.jpg",
-      "releaseInfo": "1999",
-      "imdbRating": "7.4",
-      "genres": [
-        "Animacja",
-        "Komedia",
-        "Familijny",
-        "Sci-Fi",
-        "film TV",
-        "Akcja",
-        "Dramat"
       ]
     },
     {
@@ -122,6 +102,26 @@
       ]
     },
     {
+      "id": "tt0293092",
+      "type": "movie",
+      "name": "Laboratorium Dextera: Wyprawa w przyszłość",
+      "posterShape": "poster",
+      "description": "🔊 PL dubbing lub lektor\n\nGenialny Dexter wychodzi z siebie... dosłownie i wkracza w historię. Chłopiec ratuje przyszłość świata w dex-tremalnym, trzymającym w napięciu filmie animowanym. Dexter rozpoczyna podróż w daleką przyszłość, ponieważ chce odzyskać swój wsze",
+      "poster": "https://image.tmdb.org/t/p/w500/C1I8Ms5XQLdGkF40M1Jr3F5jnV.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/m5annmG2kgJdIt0VmjNcLArSfAC.jpg",
+      "releaseInfo": "1999",
+      "imdbRating": "7.4",
+      "genres": [
+        "Animacja",
+        "Komedia",
+        "Familijny",
+        "Sci-Fi",
+        "film TV",
+        "Akcja",
+        "Dramat"
+      ]
+    },
+    {
       "id": "tt0130623",
       "type": "movie",
       "name": "Dinozaur",
@@ -134,21 +134,6 @@
       "genres": [
         "Przygodowy",
         "Animacja",
-        "Dramat",
-        "Familijny"
-      ]
-    },
-    {
-      "id": "tt0418647",
-      "type": "movie",
-      "name": "Wyścig marzeń",
-      "posterShape": "poster",
-      "description": "🔊 PL dubbing lub lektor · 📺 Player, TVP\n\nBen Crane (Kurt Russell) to wspaniały trener, który marnuje swój talent pracując dla innych i pomnażając ich fortuny. Sonya to świetnie zapowiadający się koń wyścigowy, który niestety łamie nogę. Przez to staje się bezwartościowa dla swojeg",
-      "poster": "https://image.tmdb.org/t/p/w500/7Z5FuLTrP5myJ2Dl9VzDRa6q0CG.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/5ldZJsJ4xMj4PqiYH817tW5Ccpa.jpg",
-      "releaseInfo": "2005",
-      "imdbRating": "6.9",
-      "genres": [
         "Dramat",
         "Familijny"
       ]
@@ -170,14 +155,14 @@
       ]
     },
     {
-      "id": "tt0265662",
+      "id": "tt0418647",
       "type": "movie",
-      "name": "Debiutant",
+      "name": "Wyścig marzeń",
       "posterShape": "poster",
-      "description": "🔊 PL dubbing lub lektor · 📺 Disney Plus, Amazon Video\n\nOparta na faktach, niezwykła historia Jimmy'ego Morrisa - człowieka, który stał się legendą. Jimmy od dzieciństwa marzył, by zostać gwiazdą baseballu, lecz kontuzja pozbawiła go szans na karierę sportową. Od tego czasu minęło 12 lat, mężczy",
-      "poster": "https://image.tmdb.org/t/p/w500/3Ssoc69vfJ0mtS7nb3cm7pGfPkI.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/gf5ahmfnGuM02RJyoETKQXTLft0.jpg",
-      "releaseInfo": "2002",
+      "description": "🔊 PL dubbing lub lektor · 📺 Player, TVP\n\nBen Crane (Kurt Russell) to wspaniały trener, który marnuje swój talent pracując dla innych i pomnażając ich fortuny. Sonya to świetnie zapowiadający się koń wyścigowy, który niestety łamie nogę. Przez to staje się bezwartościowa dla swojeg",
+      "poster": "https://image.tmdb.org/t/p/w500/7Z5FuLTrP5myJ2Dl9VzDRa6q0CG.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/5ldZJsJ4xMj4PqiYH817tW5Ccpa.jpg",
+      "releaseInfo": "2005",
       "imdbRating": "6.9",
       "genres": [
         "Dramat",

@@ -1,26 +1,11 @@
 {
   "metas": [
     {
-      "id": "tt1096980",
-      "type": "series",
-      "name": "Pitbull",
-      "posterShape": "poster",
-      "description": "✨ AI Pick: Bezkompromisowy, surowy obraz pracy warszawskiej policji, wyznacznik polskiego realizmu.\n\n[Zakończony · 3 sez.]\n\nStadion Dziesięciolecia w Warszawie zasłynął jako największy jarmark w Europie, gdzie można upłynnić niemal wszystko, pozbyć się trefnego towaru. Tu ściągają uczciwi handlarze, ale też cwaniacy, drobni kanciarze i zorganizowane grupy przest",
-      "poster": "https://image.tmdb.org/t/p/w500/vU0kLyAfdqynoYicwGuqXNkFewR.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/cAHmOikzna6FISOYimVmzpa0hN4.jpg",
-      "releaseInfo": "2005",
-      "imdbRating": "8.3",
-      "genres": [
-        "Dramat",
-        "Akcja i Przygoda"
-      ]
-    },
-    {
       "id": "tt0988049",
       "type": "series",
       "name": "Glina",
       "posterShape": "poster",
-      "description": "✨ AI Pick: Mroczny, gęsty serial policyjny Władysława Pasikowskiego z wybitnym realizmem psychologicznym.\n\n[Zakończony · 2 sez.]\n\nAndrzej Gajewski, oficer z wydziału zabójstw, jest człowiekiem uczciwym, nie znosi kompromisów i układów. Dla pracy poświecił życie prywatne. Rozstał się z żoną, która mieszka z ich córką Julią, studentką prawa. Najbliższymi współpracownika",
+      "description": "✨ AI Pick: Najbardziej bezwzględny, posępny i autentyczny polski serial kryminalny w reżyserii Pasikowskiego.\n\n[Zakończony · 2 sez.]\n\nAndrzej Gajewski, oficer z wydziału zabójstw, jest człowiekiem uczciwym, nie znosi kompromisów i układów. Dla pracy poświecił życie prywatne. Rozstał się z żoną, która mieszka z ich córką Julią, studentką prawa. Najbliższymi współpracownika",
       "poster": "https://image.tmdb.org/t/p/w500/8sjBWg5y43zZxeyY8XKBkHswy2q.jpg",
       "background": "https://image.tmdb.org/t/p/w1280/5TT1WHwcFwIUMkDfQ3VF0Ci3ipR.jpg",
       "releaseInfo": "2004",
@@ -32,11 +17,26 @@
       ]
     },
     {
+      "id": "tt1096980",
+      "type": "series",
+      "name": "Pitbull",
+      "posterShape": "poster",
+      "description": "✨ AI Pick: Wstrząsający naturalizmem obraz polskiej policji i przestępczości z początku lat 2000.\n\n[Zakończony · 3 sez.]\n\nStadion Dziesięciolecia w Warszawie zasłynął jako największy jarmark w Europie, gdzie można upłynnić niemal wszystko, pozbyć się trefnego towaru. Tu ściągają uczciwi handlarze, ale też cwaniacy, drobni kanciarze i zorganizowane grupy przest",
+      "poster": "https://image.tmdb.org/t/p/w500/vU0kLyAfdqynoYicwGuqXNkFewR.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/cAHmOikzna6FISOYimVmzpa0hN4.jpg",
+      "releaseInfo": "2005",
+      "imdbRating": "8.3",
+      "genres": [
+        "Dramat",
+        "Akcja i Przygoda"
+      ]
+    },
+    {
       "id": "tt2190324",
       "type": "series",
       "name": "Krew z krwi",
       "posterShape": "poster",
-      "description": "✨ AI Pick: Mroczny dramat przestępczy o kobiecie zmuszonej do przejęcia mafijnego interesu.\n\n[Miniserial · 28 odc.]\n\nPo śmierci męża-gangstera Carmen zostaje zmuszona do przejęcia jego interesów i walki o bezpieczeństwo swojej rodziny.",
+      "description": "✨ AI Pick: Chłodny i zniuansowany dramat o kobiecie przejmującej przestępcze imperium rodziny.\n\n[Miniserial · 28 odc.]\n\nPo śmierci męża-gangstera Carmen zostaje zmuszona do przejęcia jego interesów i walki o bezpieczeństwo swojej rodziny.",
       "poster": "https://image.tmdb.org/t/p/w500/ibfVSv3gMVoD6xvQdHwua1yuFxy.jpg",
       "background": "https://image.tmdb.org/t/p/w1280/2ya8NPssTKGEUHcnvXoq9dsRNRp.jpg",
       "releaseInfo": "2012",
@@ -67,7 +67,7 @@
       "type": "series",
       "name": "Stawka większa niż życie",
       "posterShape": "poster",
-      "description": "✨ AI Pick: Kultowy serial wywiadowczo-wojenny dbający o budowanie napięcia.\n\n[Zakończony · 1 sez.]\n\nAkcja zaczyna się w roku 1941. Młody Polak Stanisław Kolicki rozpoczyna współpracę z wywiadem radzieckim. Przedostaje się na stronę sojusznika i przekazuje informacje o koncentracji niemieckich wojsk wzdłuż granicy. W tym samym czasie wywia",
+      "description": "[Zakończony · 1 sez.]\n\nAkcja zaczyna się w roku 1941. Młody Polak Stanisław Kolicki rozpoczyna współpracę z wywiadem radzieckim. Przedostaje się na stronę sojusznika i przekazuje informacje o koncentracji niemieckich wojsk wzdłuż granicy. W tym samym czasie wywia",
       "poster": "https://image.tmdb.org/t/p/w500/8u4pMkQZHg8N17cngL0ah8qVZOG.jpg",
       "background": "https://image.tmdb.org/t/p/w1280/58LHPb9efTQOCIlsUyTeYfRmHo0.jpg",
       "releaseInfo": "1968",
@@ -207,6 +207,22 @@
       ]
     },
     {
+      "id": "tt2382930",
+      "type": "series",
+      "name": "Paradoks",
+      "posterShape": "poster",
+      "description": "[Zakończony · 1 sez.]\n\nSerial to historia zbudowana wokół postaci inspektora Komendy Głównej Policji, Marka Kaszowskiego oraz podkomisarz Joanny Majewskiej - funkcjonariuszki Biura Służby Wewnętrznej. Majewska zostaje skierowana do zespołu Kaszowskiego, aby przy",
+      "poster": "https://image.tmdb.org/t/p/w500/7R3q2u8ArtY7RQGlnXlhSLBcrd1.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/uOMZpzvArutee5z5H6nGSIIZ0QM.jpg",
+      "releaseInfo": "2012",
+      "imdbRating": "6.6",
+      "genres": [
+        "Kryminał",
+        "Akcja i Przygoda",
+        "Dramat"
+      ]
+    },
+    {
       "id": "tt6466540",
       "type": "series",
       "name": "Wojenne dziewczyny",
@@ -223,19 +239,18 @@
       ]
     },
     {
-      "id": "tt2382930",
+      "id": "tt0069104",
       "type": "series",
-      "name": "Paradoks",
+      "name": "Podróż za jeden uśmiech",
       "posterShape": "poster",
-      "description": "[Zakończony · 1 sez.]\n\nSerial to historia zbudowana wokół postaci inspektora Komendy Głównej Policji, Marka Kaszowskiego oraz podkomisarz Joanny Majewskiej - funkcjonariuszki Biura Służby Wewnętrznej. Majewska zostaje skierowana do zespołu Kaszowskiego, aby przy",
-      "poster": "https://image.tmdb.org/t/p/w500/7R3q2u8ArtY7RQGlnXlhSLBcrd1.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/uOMZpzvArutee5z5H6nGSIIZ0QM.jpg",
-      "releaseInfo": "2012",
-      "imdbRating": "6.6",
+      "description": "[Miniserial · 7 odc.]\n\nBohaterami są dwaj kuzyni, Duduś i Poldek. Po zakończeniu roku szkolnego wyjeżdżają na wakacje nad morze. Ojciec Poldka musi pilnie wyjechać służbowo, a ciotka Ania wybiera w ostatniej chwili wyjazd z ukochanym – chłopcy ruszą w podróż sami",
+      "poster": "https://image.tmdb.org/t/p/w500/rUPb2qjhACCOr27k33hqkZptgpr.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/a5WMZIPN1KljiPbJJgsZ0fQFa3i.jpg",
+      "releaseInfo": "1972",
+      "imdbRating": "7.4",
       "genres": [
-        "Kryminał",
         "Akcja i Przygoda",
-        "Dramat"
+        "Familijny"
       ]
     }
   ]

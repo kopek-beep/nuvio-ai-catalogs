@@ -5,7 +5,7 @@
       "type": "movie",
       "name": "20 dni w Mariupolu",
       "posterShape": "poster",
-      "description": "✨ AI Pick: Bezkompromisowy, wstrząsający dokument wojenny ukazujący surową prawdę bez hollywoodzkiego wygładzania.\n\nBezkompromisowy dokument, którego nie da się zapomnieć: wstrząsająca relacja dokumentująca zagładę tytułowego miasta, autorstwa jedynego dziennikarza, który pozostał w nim do końca. Film Czernowa, który z narażeniem życia rejestrował rosyjs",
+      "description": "✨ AI Pick: Wstrząsający, faktograficzny dokument o brutalnej rzeczywistości wojny.\n\nBezkompromisowy dokument, którego nie da się zapomnieć: wstrząsająca relacja dokumentująca zagładę tytułowego miasta, autorstwa jedynego dziennikarza, który pozostał w nim do końca. Film Czernowa, który z narażeniem życia rejestrował rosyjs",
       "poster": "https://image.tmdb.org/t/p/w500/zIRp1IeuPh4GgqFCH3y0DQuY9xP.jpg",
       "background": "https://image.tmdb.org/t/p/w1280/986n9SAXsuxpPJzFAWK3azPknX0.jpg",
       "releaseInfo": "2023",
@@ -30,6 +30,21 @@
       ]
     },
     {
+      "id": "tt28240284",
+      "type": "movie",
+      "name": "To End All War: Oppenheimer & the Atomic Bomb",
+      "posterShape": "poster",
+      "description": "Dowiedz się, jak nieustępliwa determinacja jednego człowieka i wynalezienie bomby atomowej na zawsze zmieniły charakter wojny, doprowadziły do ​​śmierci setek tysięcy ludzi i wywołały masową histerię.",
+      "poster": "https://image.tmdb.org/t/p/w500/xwkYWcs8aypUtk3xDRUh0ndo4GA.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/wBuMF4MmmF3XDaTpvx3gNWbq0tR.jpg",
+      "releaseInfo": "2023",
+      "imdbRating": "7.4",
+      "genres": [
+        "Dokumentalny",
+        "Historyczny"
+      ]
+    },
+    {
       "id": "tt3031654",
       "type": "movie",
       "name": "Ennio",
@@ -42,21 +57,6 @@
       "genres": [
         "Dokumentalny",
         "Muzyczny",
-        "Historyczny"
-      ]
-    },
-    {
-      "id": "tt28240284",
-      "type": "movie",
-      "name": "To End All War: Oppenheimer & the Atomic Bomb",
-      "posterShape": "poster",
-      "description": "Dowiedz się, jak nieustępliwa determinacja jednego człowieka i wynalezienie bomby atomowej na zawsze zmieniły charakter wojny, doprowadziły do ​​śmierci setek tysięcy ludzi i wywołały masową histerię.",
-      "poster": "https://image.tmdb.org/t/p/w500/xwkYWcs8aypUtk3xDRUh0ndo4GA.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/wBuMF4MmmF3XDaTpvx3gNWbq0tR.jpg",
-      "releaseInfo": "2023",
-      "imdbRating": "7.4",
-      "genres": [
-        "Dokumentalny",
         "Historyczny"
       ]
     },
