@@ -1,26 +1,11 @@
 {
   "metas": [
     {
-      "id": "tt11989890",
-      "type": "movie",
-      "name": "David Attenborough: Życie na naszej planecie",
-      "posterShape": "poster",
-      "description": "📝 PL lektor lub napisy\n\nLegendarny narrator wspomina swoje życie i opowiada o ewolucji życia na Ziemi, ubolewając nad zanikiem dzikiej przyrody i dzieląc się swoją wizją przyszłości.",
-      "poster": "https://image.tmdb.org/t/p/w500/zSKwyUDKDHiFU5syTTvQRDcGBPS.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/hHL4pwGzYS4njLpXhIjfc9skAQJ.jpg",
-      "releaseInfo": "2020",
-      "imdbRating": "8.9",
-      "genres": [
-        "Dokumentalny",
-        "Dramat"
-      ]
-    },
-    {
       "id": "tt0129167",
       "type": "movie",
       "name": "Stalowy gigant",
       "posterShape": "poster",
-      "description": "🔊 PL dubbing lub lektor\n\nJest 1957 rok. Trwa zimna wojna. W małym miasteczku rybak opowiada o potężnym człowieku całym ze stali, który mieszka w morzu. Nikt poza pewnym chłopcem nie wierzy w bajania staruszka. I to jemu właśnie udaje się odnaleźć szesnastometrowego",
+      "description": "✨ AI Pick: Niezapomniana opowieść o przyjaźni chłopca z gigantycznym robotem z kosmosu o wielkim sercu.\n\n🔊 PL dubbing lub lektor\n\nJest 1957 rok. Trwa zimna wojna. W małym miasteczku rybak opowiada o potężnym człowieku całym ze stali, który mieszka w morzu. Nikt poza pewnym chłopcem nie wierzy w bajania staruszka. I to jemu właśnie udaje się odnaleźć szesnastometrowego",
       "poster": "https://image.tmdb.org/t/p/w500/95QUGuG8XOiSRsG2gw4nTZj4jZC.jpg",
       "background": "https://image.tmdb.org/t/p/w1280/gZ78dyRH9hXeH94ASjuvD9Vw4b5.jpg",
       "releaseInfo": "1999",
@@ -31,6 +16,21 @@
         "Familijny",
         "Sci-Fi",
         "Przygodowy"
+      ]
+    },
+    {
+      "id": "tt11989890",
+      "type": "movie",
+      "name": "David Attenborough: Życie na naszej planecie",
+      "posterShape": "poster",
+      "description": "✨ AI Pick: Legendarny przyrodnik David Attenborough pokazuje historię życia na Ziemi i uczy, jak chronić naszą planetę.\n\n📝 PL lektor lub napisy\n\nLegendarny narrator wspomina swoje życie i opowiada o ewolucji życia na Ziemi, ubolewając nad zanikiem dzikiej przyrody i dzieląc się swoją wizją przyszłości.",
+      "poster": "https://image.tmdb.org/t/p/w500/zSKwyUDKDHiFU5syTTvQRDcGBPS.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/hHL4pwGzYS4njLpXhIjfc9skAQJ.jpg",
+      "releaseInfo": "2020",
+      "imdbRating": "8.9",
+      "genres": [
+        "Dokumentalny",
+        "Dramat"
       ]
     },
     {
@@ -139,6 +139,21 @@
       ]
     },
     {
+      "id": "tt0418647",
+      "type": "movie",
+      "name": "Wyścig marzeń",
+      "posterShape": "poster",
+      "description": "🔊 PL dubbing lub lektor · 📺 Player, TVP\n\nBen Crane (Kurt Russell) to wspaniały trener, który marnuje swój talent pracując dla innych i pomnażając ich fortuny. Sonya to świetnie zapowiadający się koń wyścigowy, który niestety łamie nogę. Przez to staje się bezwartościowa dla swojeg",
+      "poster": "https://image.tmdb.org/t/p/w500/7Z5FuLTrP5myJ2Dl9VzDRa6q0CG.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/5ldZJsJ4xMj4PqiYH817tW5Ccpa.jpg",
+      "releaseInfo": "2005",
+      "imdbRating": "6.9",
+      "genres": [
+        "Dramat",
+        "Familijny"
+      ]
+    },
+    {
       "id": "tt10649016",
       "type": "movie",
       "name": "Linia obrony",
@@ -155,14 +170,29 @@
       ]
     },
     {
-      "id": "tt0418647",
+      "id": "tt1777551",
       "type": "movie",
-      "name": "Wyścig marzeń",
+      "name": "Bobby Fischer Against the World",
       "posterShape": "poster",
-      "description": "🔊 PL dubbing lub lektor · 📺 Player, TVP\n\nBen Crane (Kurt Russell) to wspaniały trener, który marnuje swój talent pracując dla innych i pomnażając ich fortuny. Sonya to świetnie zapowiadający się koń wyścigowy, który niestety łamie nogę. Przez to staje się bezwartościowa dla swojeg",
-      "poster": "https://image.tmdb.org/t/p/w500/7Z5FuLTrP5myJ2Dl9VzDRa6q0CG.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/5ldZJsJ4xMj4PqiYH817tW5Ccpa.jpg",
-      "releaseInfo": "2005",
+      "description": "The first documentary feature to explore the tragic and bizarre life of the late chess master Bobby Fischer.",
+      "poster": "https://image.tmdb.org/t/p/w500/nWuo6jWdvqLX0zZ9zmOdQObDCHD.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/isSO9bWaaPQFGNuDQThcM6aDHTm.jpg",
+      "releaseInfo": "2011",
+      "imdbRating": "7.4",
+      "genres": [
+        "Dokumentalny",
+        "Dramat"
+      ]
+    },
+    {
+      "id": "tt0265662",
+      "type": "movie",
+      "name": "Debiutant",
+      "posterShape": "poster",
+      "description": "🔊 PL dubbing lub lektor · 📺 Disney Plus, Amazon Video\n\nOparta na faktach, niezwykła historia Jimmy'ego Morrisa - człowieka, który stał się legendą. Jimmy od dzieciństwa marzył, by zostać gwiazdą baseballu, lecz kontuzja pozbawiła go szans na karierę sportową. Od tego czasu minęło 12 lat, mężczy",
+      "poster": "https://image.tmdb.org/t/p/w500/3Ssoc69vfJ0mtS7nb3cm7pGfPkI.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/gf5ahmfnGuM02RJyoETKQXTLft0.jpg",
+      "releaseInfo": "2002",
       "imdbRating": "6.9",
       "genres": [
         "Dramat",

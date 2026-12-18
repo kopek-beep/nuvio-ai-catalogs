@@ -77,8 +77,8 @@
             "Przygodowy",
             "Komedia",
             "Fantasy",
-            "Dramat",
             "Akcja",
+            "Dramat",
             "Sci-Fi"
           ],
           "isRequired": false
@@ -94,8 +94,8 @@
           "name": "genre",
           "options": [
             "Animacja",
-            "Familijny",
             "Komedia",
+            "Familijny",
             "Kids",
             "Sci-Fi & Fantasy",
             "Akcja i Przygoda"
@@ -112,8 +112,8 @@
         {
           "name": "genre",
           "options": [
-            "Dokumentalny",
             "Familijny",
+            "Dokumentalny",
             "Animacja",
             "Przygodowy",
             "Komedia",
@@ -138,8 +138,8 @@
             "Familijny",
             "Kids",
             "Sci-Fi & Fantasy",
-            "Komedia",
-            "Akcja i Przygoda"
+            "Akcja i Przygoda",
+            "Komedia"
           ],
           "isRequired": false
         }

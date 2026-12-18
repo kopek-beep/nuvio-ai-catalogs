@@ -1,42 +1,11 @@
 {
   "metas": [
     {
-      "id": "tt24082438",
-      "type": "movie",
-      "name": "20 dni w Mariupolu",
-      "posterShape": "poster",
-      "description": "✨ AI Pick: Wstrząsający, faktograficzny dokument o brutalnej rzeczywistości wojny.\n\nBezkompromisowy dokument, którego nie da się zapomnieć: wstrząsająca relacja dokumentująca zagładę tytułowego miasta, autorstwa jedynego dziennikarza, który pozostał w nim do końca. Film Czernowa, który z narażeniem życia rejestrował rosyjs",
-      "poster": "https://image.tmdb.org/t/p/w500/zIRp1IeuPh4GgqFCH3y0DQuY9xP.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/986n9SAXsuxpPJzFAWK3azPknX0.jpg",
-      "releaseInfo": "2023",
-      "imdbRating": "8.5",
-      "genres": [
-        "Dokumentalny",
-        "Wojenny"
-      ]
-    },
-    {
-      "id": "tt4873118",
-      "type": "movie",
-      "name": "Przymierze",
-      "posterShape": "poster",
-      "description": "✨ AI Pick: Surowe kino wojenne skupione na moralnym długu i lojalności.\n\nPodczas swojej ostatniej tury w Afganistanie sierżant John Kinley wraz ze swoim oddziałem wpadają w zasadzkę. Afgański tłumacz Ahmed ratuje życie Johna i razem udaje im się dotrzeć na amerykańską ziemię. Po jakimś czasie Kinley dowiaduje si",
-      "poster": "https://image.tmdb.org/t/p/w500/kVG8zFFYrpyYLoHChuEeOGAd6Ru.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/eTvN54pd83TrSEOz6wbsXEJktCV.jpg",
-      "releaseInfo": "2023",
-      "imdbRating": "7.5",
-      "genres": [
-        "Wojenny",
-        "Akcja",
-        "Thriller"
-      ]
-    },
-    {
       "id": "tt7160372",
       "type": "movie",
       "name": "Strefa interesów",
       "posterShape": "poster",
-      "description": "✨ AI Pick: Przerażająco metodyczne studium banalności zła tuż obok obozowej zagłady.\n\nKomendant obozu koncentracyjnego Auschwitz-Birkenau Rudolf Höss i jego żona Hedwiga próbują ułożyć sobie rodzinne życie w domu z ogrodem, który znajduje się tuż obok obozu.",
+      "description": "✨ AI Pick: Porażająco chłodne, realistyczne spojrzenie na codzienność w cieniu Auschwitz.\n\nKomendant obozu koncentracyjnego Auschwitz-Birkenau Rudolf Höss i jego żona Hedwiga próbują ułożyć sobie rodzinne życie w domu z ogrodem, który znajduje się tuż obok obozu.",
       "poster": "https://image.tmdb.org/t/p/w500/mjPOHmLivqBN9Aj1VDDrv5SOoIo.jpg",
       "background": "https://image.tmdb.org/t/p/w1280/pnTSOKcYnvdpQNQElAtJM1rWOxH.jpg",
       "releaseInfo": "2023",
@@ -48,11 +17,26 @@
       ]
     },
     {
+      "id": "tt24082438",
+      "type": "movie",
+      "name": "20 dni w Mariupolu",
+      "posterShape": "poster",
+      "description": "✨ AI Pick: Wstrząsający, bezkompromisowy dokument wojenny bez upiększeń i patosu.\n\nBezkompromisowy dokument, którego nie da się zapomnieć: wstrząsająca relacja dokumentująca zagładę tytułowego miasta, autorstwa jedynego dziennikarza, który pozostał w nim do końca. Film Czernowa, który z narażeniem życia rejestrował rosyjs",
+      "poster": "https://image.tmdb.org/t/p/w500/zIRp1IeuPh4GgqFCH3y0DQuY9xP.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/986n9SAXsuxpPJzFAWK3azPknX0.jpg",
+      "releaseInfo": "2023",
+      "imdbRating": "8.5",
+      "genres": [
+        "Dokumentalny",
+        "Wojenny"
+      ]
+    },
+    {
       "id": "tt1016150",
       "type": "movie",
       "name": "Na Zachodzie bez zmian",
       "posterShape": "poster",
-      "description": "✨ AI Pick: Bezlitosne, surowe spojrzenie na dramat frontowy bez fałszywego patosu.\n\n\"Na Zachodzie bez zmian\" to porywająca opowieść o młodym niemieckim żołnierzu na froncie zachodnim podczas I wojny światowej. Paul (Felix Kammerer) i jego towarzysze na własnej skórze doświadczają, jak początkowa euforia wojny przemienia si",
+      "description": "✨ AI Pick: Surowy, brutalny obraz okopów I wojny światowej wyzbyty taniego heroizmu.\n\n\"Na Zachodzie bez zmian\" to porywająca opowieść o młodym niemieckim żołnierzu na froncie zachodnim podczas I wojny światowej. Paul (Felix Kammerer) i jego towarzysze na własnej skórze doświadczają, jak początkowa euforia wojny przemienia si",
       "poster": "https://image.tmdb.org/t/p/w500/lS36LUt57aORTBAeGdQICHtu9he.jpg",
       "background": "https://image.tmdb.org/t/p/w1280/xBwtP27cx8WfjHJVFkpuV6F1RES.jpg",
       "releaseInfo": "2022",
@@ -60,6 +44,22 @@
       "genres": [
         "Wojenny",
         "Dramat"
+      ]
+    },
+    {
+      "id": "tt4873118",
+      "type": "movie",
+      "name": "Przymierze",
+      "posterShape": "poster",
+      "description": "✨ AI Pick: Męskie, realistyczne kino wojenne o długu wdzięczności i przetrwaniu na froncie.\n\nPodczas swojej ostatniej tury w Afganistanie sierżant John Kinley wraz ze swoim oddziałem wpadają w zasadzkę. Afgański tłumacz Ahmed ratuje życie Johna i razem udaje im się dotrzeć na amerykańską ziemię. Po jakimś czasie Kinley dowiaduje si",
+      "poster": "https://image.tmdb.org/t/p/w500/kVG8zFFYrpyYLoHChuEeOGAd6Ru.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/eTvN54pd83TrSEOz6wbsXEJktCV.jpg",
+      "releaseInfo": "2023",
+      "imdbRating": "7.5",
+      "genres": [
+        "Wojenny",
+        "Akcja",
+        "Thriller"
       ]
     },
     {

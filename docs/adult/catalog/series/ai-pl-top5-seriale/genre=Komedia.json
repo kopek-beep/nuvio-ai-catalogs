@@ -5,7 +5,7 @@
       "type": "series",
       "name": "Minuta ciszy",
       "posterShape": "poster",
-      "description": "✨ AI Pick: Znakomity komediodramat demaskujący małomiasteczkowe układy i polską mentalność branży funeralnej.\n\n[W trakcie · 2 sez.]\n\nBoża Wola i Złotowo – dwa małe miasteczka, na pierwszy rzut oka przeciętne i niepozorne. Z czasem jednak okazuje się, że tą mikrospołecznością rządzą skrywane latami tajemnice, \"układy zamknięte\" i konflikty, które sprawiają, że bycie uczci",
+      "description": "✨ AI Pick: Słodko-gorzki dramat obyczajowy z prowincjonalnej Polski o tragikomicznej codzienności.\n\n[W trakcie · 2 sez.]\n\nBoża Wola i Złotowo – dwa małe miasteczka, na pierwszy rzut oka przeciętne i niepozorne. Z czasem jednak okazuje się, że tą mikrospołecznością rządzą skrywane latami tajemnice, \"układy zamknięte\" i konflikty, które sprawiają, że bycie uczci",
       "poster": "https://image.tmdb.org/t/p/w500/eA6Taus2sKIrktXXbY2pMX6lcMK.jpg",
       "background": "https://image.tmdb.org/t/p/w1280/oNradGFk5AItn20jvlwgEUhR7Jd.jpg",
       "releaseInfo": "2022",
@@ -59,6 +59,21 @@
       ]
     },
     {
+      "id": "tt36381243",
+      "type": "series",
+      "name": "An!ela",
+      "posterShape": "poster",
+      "description": "[W trakcie · 1 sez.]\n\nGdy bogaty mąż zostawia ją bez grosza przy duszy, warszawska snobka z wyższych sfer musi spróbować przetrwać, posiłkując się jedynym, co jej pozostało — bystrym umysłem.",
+      "poster": "https://image.tmdb.org/t/p/w500/dcQsD6mUUchYQ0OCFUE6pnTp5xR.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/d6nMDQNCasWz82w50XNRIQoLBeA.jpg",
+      "releaseInfo": "2025",
+      "imdbRating": "5.8",
+      "genres": [
+        "Komedia",
+        "Dramat"
+      ]
+    },
+    {
       "id": "tt19723774",
       "type": "series",
       "name": "Gang Zielonej Rękawiczki",
@@ -74,18 +89,19 @@
       ]
     },
     {
-      "id": "tt36381243",
+      "id": "tt32245125",
       "type": "series",
-      "name": "An!ela",
+      "name": "Projekt UFO",
       "posterShape": "poster",
-      "description": "[W trakcie · 1 sez.]\n\nGdy bogaty mąż zostawia ją bez grosza przy duszy, warszawska snobka z wyższych sfer musi spróbować przetrwać, posiłkując się jedynym, co jej pozostało — bystrym umysłem.",
-      "poster": "https://image.tmdb.org/t/p/w500/dcQsD6mUUchYQ0OCFUE6pnTp5xR.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/d6nMDQNCasWz82w50XNRIQoLBeA.jpg",
+      "description": "[Miniserial · 4 odc.]\n\nPróżny prezenter telewizyjny i ufolog z małego miasteczka próbują odkryć pochodzenie rzekomych kosmitów, wywołując w kraju burzę wątpliwości i masową zmianę przekonań.",
+      "poster": "https://image.tmdb.org/t/p/w500/3IUFFGHhQMSpblTogCSGYMAi3uE.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/1kDcpOzVcyqqP0UXj0kX8WIOIY7.jpg",
       "releaseInfo": "2025",
       "imdbRating": "5.8",
       "genres": [
         "Komedia",
-        "Dramat"
+        "Dramat",
+        "Sci-Fi & Fantasy"
       ]
     }
   ]

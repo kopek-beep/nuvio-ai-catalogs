@@ -1,27 +1,11 @@
 {
   "metas": [
     {
-      "id": "tt0988049",
-      "type": "series",
-      "name": "Glina",
-      "posterShape": "poster",
-      "description": "✨ AI Pick: Najbardziej bezwzględny, posępny i autentyczny polski serial kryminalny w reżyserii Pasikowskiego.\n\n[Zakończony · 2 sez.]\n\nAndrzej Gajewski, oficer z wydziału zabójstw, jest człowiekiem uczciwym, nie znosi kompromisów i układów. Dla pracy poświecił życie prywatne. Rozstał się z żoną, która mieszka z ich córką Julią, studentką prawa. Najbliższymi współpracownika",
-      "poster": "https://image.tmdb.org/t/p/w500/8sjBWg5y43zZxeyY8XKBkHswy2q.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/5TT1WHwcFwIUMkDfQ3VF0Ci3ipR.jpg",
-      "releaseInfo": "2004",
-      "imdbRating": "8.1",
-      "genres": [
-        "Kryminał",
-        "Dramat",
-        "Akcja i Przygoda"
-      ]
-    },
-    {
       "id": "tt1096980",
       "type": "series",
       "name": "Pitbull",
       "posterShape": "poster",
-      "description": "✨ AI Pick: Wstrząsający naturalizmem obraz polskiej policji i przestępczości z początku lat 2000.\n\n[Zakończony · 3 sez.]\n\nStadion Dziesięciolecia w Warszawie zasłynął jako największy jarmark w Europie, gdzie można upłynnić niemal wszystko, pozbyć się trefnego towaru. Tu ściągają uczciwi handlarze, ale też cwaniacy, drobni kanciarze i zorganizowane grupy przest",
+      "description": "✨ AI Pick: Bezwzględny, surowy realizm polskiej policji kryminalnej pozbawiony jakiegokolwiek patosu.\n\n[Zakończony · 3 sez.]\n\nStadion Dziesięciolecia w Warszawie zasłynął jako największy jarmark w Europie, gdzie można upłynnić niemal wszystko, pozbyć się trefnego towaru. Tu ściągają uczciwi handlarze, ale też cwaniacy, drobni kanciarze i zorganizowane grupy przest",
       "poster": "https://image.tmdb.org/t/p/w500/vU0kLyAfdqynoYicwGuqXNkFewR.jpg",
       "background": "https://image.tmdb.org/t/p/w1280/cAHmOikzna6FISOYimVmzpa0hN4.jpg",
       "releaseInfo": "2005",
@@ -32,19 +16,19 @@
       ]
     },
     {
-      "id": "tt2190324",
+      "id": "tt0988049",
       "type": "series",
-      "name": "Krew z krwi",
+      "name": "Glina",
       "posterShape": "poster",
-      "description": "✨ AI Pick: Chłodny i zniuansowany dramat o kobiecie przejmującej przestępcze imperium rodziny.\n\n[Miniserial · 28 odc.]\n\nPo śmierci męża-gangstera Carmen zostaje zmuszona do przejęcia jego interesów i walki o bezpieczeństwo swojej rodziny.",
-      "poster": "https://image.tmdb.org/t/p/w500/ibfVSv3gMVoD6xvQdHwua1yuFxy.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/2ya8NPssTKGEUHcnvXoq9dsRNRp.jpg",
-      "releaseInfo": "2012",
-      "imdbRating": "7.3",
+      "description": "✨ AI Pick: Bezkompromisowy dramat sensacyjny o policjancie, który brzydzi się układami i kompromisami.\n\n[Zakończony · 2 sez.]\n\nAndrzej Gajewski, oficer z wydziału zabójstw, jest człowiekiem uczciwym, nie znosi kompromisów i układów. Dla pracy poświecił życie prywatne. Rozstał się z żoną, która mieszka z ich córką Julią, studentką prawa. Najbliższymi współpracownika",
+      "poster": "https://image.tmdb.org/t/p/w500/8sjBWg5y43zZxeyY8XKBkHswy2q.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/5TT1WHwcFwIUMkDfQ3VF0Ci3ipR.jpg",
+      "releaseInfo": "2004",
+      "imdbRating": "8.1",
       "genres": [
-        "Akcja i Przygoda",
         "Kryminał",
-        "Dramat"
+        "Dramat",
+        "Akcja i Przygoda"
       ]
     },
     {
@@ -76,6 +60,22 @@
         "Dramat",
         "Akcja i Przygoda",
         "War & Politics"
+      ]
+    },
+    {
+      "id": "tt2190324",
+      "type": "series",
+      "name": "Krew z krwi",
+      "posterShape": "poster",
+      "description": "✨ AI Pick: Ciężki dramat o kobiecie zmuszonej wejść w brutalny świat mafijnych interesów.\n\n[Miniserial · 28 odc.]\n\nPo śmierci męża-gangstera Carmen zostaje zmuszona do przejęcia jego interesów i walki o bezpieczeństwo swojej rodziny.",
+      "poster": "https://image.tmdb.org/t/p/w500/ibfVSv3gMVoD6xvQdHwua1yuFxy.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/2ya8NPssTKGEUHcnvXoq9dsRNRp.jpg",
+      "releaseInfo": "2012",
+      "imdbRating": "7.3",
+      "genres": [
+        "Akcja i Przygoda",
+        "Kryminał",
+        "Dramat"
       ]
     },
     {
@@ -236,21 +236,6 @@
         "Dramat",
         "Akcja i Przygoda",
         "War & Politics"
-      ]
-    },
-    {
-      "id": "tt0069104",
-      "type": "series",
-      "name": "Podróż za jeden uśmiech",
-      "posterShape": "poster",
-      "description": "[Miniserial · 7 odc.]\n\nBohaterami są dwaj kuzyni, Duduś i Poldek. Po zakończeniu roku szkolnego wyjeżdżają na wakacje nad morze. Ojciec Poldka musi pilnie wyjechać służbowo, a ciotka Ania wybiera w ostatniej chwili wyjazd z ukochanym – chłopcy ruszą w podróż sami",
-      "poster": "https://image.tmdb.org/t/p/w500/rUPb2qjhACCOr27k33hqkZptgpr.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/a5WMZIPN1KljiPbJJgsZ0fQFa3i.jpg",
-      "releaseInfo": "1972",
-      "imdbRating": "7.4",
-      "genres": [
-        "Akcja i Przygoda",
-        "Familijny"
       ]
     }
   ]

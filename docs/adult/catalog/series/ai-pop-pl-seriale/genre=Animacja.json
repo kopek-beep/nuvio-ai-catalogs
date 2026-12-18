@@ -1,23 +1,6 @@
 {
   "metas": [
     {
-      "id": "tt0852863",
-      "type": "series",
-      "name": "Fineasz i Ferb",
-      "posterShape": "poster",
-      "description": "[W trakcie · 6 sez.]\n\nDwaj przyrodni bracia o niebywałej wyobraźni - Fineasz Flynn i małomówny, zielonowłosy Ferbie Fletcher nie cierpią nudy, więc co dzień wymyślają coraz to nowe i szalone plany na spędzenie wakacyjnych chwil. Ich starsza siostra Fretka, nieus",
-      "poster": "https://image.tmdb.org/t/p/w500/hnAWa44lYwD19z06hCQuZs1YjKl.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/5MWFjQ3NuNtNeOE9FdrVLeNMNPs.jpg",
-      "releaseInfo": "2007",
-      "imdbRating": "8.1",
-      "genres": [
-        "Animacja",
-        "Komedia",
-        "Familijny",
-        "Sci-Fi & Fantasy"
-      ]
-    },
-    {
       "id": "tt0397306",
       "type": "series",
       "name": "Amerykański tata",
@@ -30,6 +13,22 @@
       "genres": [
         "Animacja",
         "Komedia"
+      ]
+    },
+    {
+      "id": "tt0149460",
+      "type": "series",
+      "name": "Futurama",
+      "posterShape": "poster",
+      "description": "[Zakończony · 11 sez.]\n\nPhilip J. Fry przez przypadek hibernuje się i budzi w odległej przyszłości, gdzie poznaje krewnego, profesora Hubert J. Farnswortha, który postanawia zatrudnić chłopaka jako kuriera.",
+      "poster": "https://image.tmdb.org/t/p/w500/eM8bbTn8C8vUwwS6upzzm7gX31u.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/4xKG4S1IyLIglHbCYGJDsptgQNh.jpg",
+      "releaseInfo": "1999",
+      "imdbRating": "8.5",
+      "genres": [
+        "Animacja",
+        "Komedia",
+        "Sci-Fi & Fantasy"
       ]
     },
     {
@@ -96,6 +95,24 @@
       ]
     },
     {
+      "id": "tt1865718",
+      "type": "series",
+      "name": "Wodogrzmoty małe",
+      "posterShape": "poster",
+      "description": "[Zakończony · 2 sez.]\n\nKiedy rodzice Dippera i Mejbel wygrywają bilety na wakacyjny rejs luksusowym statkiem, rodzeństwo trafia do jedynego dyspozycyjnego krewnego – wujka Stana. Nie byłoby w tym nic dziwnego, gdyby nie fakt, że podstarzały wujaszek jest czarną o",
+      "poster": "https://image.tmdb.org/t/p/w500/4J7Wr6zaemzcxEjzmaPwxwP31Jp.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/l0XvAI856XdyDYEfr1njztjH7u0.jpg",
+      "releaseInfo": "2012",
+      "imdbRating": "8.9",
+      "genres": [
+        "Animacja",
+        "Akcja i Przygoda",
+        "Komedia",
+        "Tajemnica",
+        "Familijny"
+      ]
+    },
+    {
       "id": "tt0206512",
       "type": "series",
       "name": "SpongeBob Kanciastoporty",
@@ -144,24 +161,6 @@
         "Animacja",
         "Dramat",
         "War & Politics"
-      ]
-    },
-    {
-      "id": "tt1865718",
-      "type": "series",
-      "name": "Wodogrzmoty małe",
-      "posterShape": "poster",
-      "description": "[Zakończony · 2 sez.]\n\nKiedy rodzice Dippera i Mejbel wygrywają bilety na wakacyjny rejs luksusowym statkiem, rodzeństwo trafia do jedynego dyspozycyjnego krewnego – wujka Stana. Nie byłoby w tym nic dziwnego, gdyby nie fakt, że podstarzały wujaszek jest czarną o",
-      "poster": "https://image.tmdb.org/t/p/w500/4J7Wr6zaemzcxEjzmaPwxwP31Jp.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/l0XvAI856XdyDYEfr1njztjH7u0.jpg",
-      "releaseInfo": "2012",
-      "imdbRating": "8.9",
-      "genres": [
-        "Animacja",
-        "Akcja i Przygoda",
-        "Komedia",
-        "Tajemnica",
-        "Familijny"
       ]
     }
   ]

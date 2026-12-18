@@ -35,11 +35,11 @@
             "Dramat",
             "Thriller",
             "Komedia",
+            "Kryminał",
             "Romans",
+            "Historyczny",
             "Akcja",
-            "Horror",
-            "Przygodowy",
-            "Kryminał"
+            "Horror"
           ],
           "isRequired": false
         }
@@ -57,8 +57,8 @@
             "Kryminał",
             "Tajemnica",
             "Komedia",
-            "Sci-Fi & Fantasy",
             "Dokumentalny",
+            "Sci-Fi & Fantasy",
             "Familijny"
           ],
           "isRequired": false
@@ -78,9 +78,9 @@
             "Komedia",
             "Thriller",
             "Akcja",
-            "Dokumentalny",
-            "Wojenny",
-            "Horror"
+            "Romans",
+            "Horror",
+            "Wojenny"
           ],
           "isRequired": false
         }
@@ -97,8 +97,8 @@
             "Dramat",
             "Kryminał",
             "Komedia",
-            "Tajemnica",
             "Sci-Fi & Fantasy",
+            "Tajemnica",
             "Akcja i Przygoda",
             "Animacja",
             "Dokumentalny"
@@ -115,14 +115,14 @@
         {
           "name": "genre",
           "options": [
+            "Dramat",
             "Akcja",
             "Przygodowy",
             "Sci-Fi",
-            "Dramat",
             "Thriller",
             "Komedia",
-            "Fantasy",
-            "Kryminał"
+            "Kryminał",
+            "Tajemnica"
           ],
           "isRequired": false
         }
@@ -178,21 +178,7 @@
     {
       "type": "movie",
       "id": "ai-pl-top5-filmy",
-      "name": "Polskie Najlepiej Oceniane Filmy (do 5 lat)",
-      "extra": [
-        {
-          "name": "genre",
-          "options": [
-            "Dramat",
-            "Historyczny",
-            "Komedia",
-            "Kryminał",
-            "Thriller",
-            "Akcja"
-          ],
-          "isRequired": false
-        }
-      ]
+      "name": "Polskie Najlepiej Oceniane Filmy (do 5 lat)"
     },
     {
       "type": "series",
@@ -222,12 +208,12 @@
           "options": [
             "Dramat",
             "Historyczny",
-            "Thriller",
             "Komedia",
+            "Thriller",
             "Kryminał",
             "Wojenny",
             "Romans",
-            "Tajemnica"
+            "Akcja"
           ],
           "isRequired": false
         }
@@ -248,7 +234,7 @@
             "War & Politics",
             "Sci-Fi & Fantasy",
             "Tajemnica",
-            "Familijny"
+            "Animacja"
           ],
           "isRequired": false
         }

@@ -1,64 +1,11 @@
 {
   "metas": [
     {
-      "id": "tt29899148",
-      "type": "series",
-      "name": "Park Jurajski: Teoria chaosu",
-      "posterShape": "poster",
-      "description": "[Zakończony · 4 sez.] · 🔊 PL dubbing lub lektor\n\nEkipa z Obozu Kredowego próbuje rozwiązać trudną zagadkę po odkryciu globalnego spisku, który zagraża dinozaurom — oraz im samym.",
-      "poster": "https://image.tmdb.org/t/p/w500/cAMrd9FUHOTuUPwgNu1naIAMLht.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/qjPC0KYEhdWAIPmCtAkg0j1iJXC.jpg",
-      "releaseInfo": "2024",
-      "imdbRating": "7.6",
-      "genres": [
-        "Animacja",
-        "Akcja i Przygoda",
-        "Sci-Fi & Fantasy",
-        "Kids",
-        "Familijny"
-      ]
-    },
-    {
-      "id": "tt0112123",
-      "type": "series",
-      "name": "Pinky i Mózg",
-      "posterShape": "poster",
-      "description": "[Zakończony · 4 sez.] · 🔊 PL dubbing lub lektor\n\nGłówni bohaterowie to dwie laboratoryjne białe myszki, które każdego wieczoru próbują opanować świat. Mózg – jego marzeniem jest zawładnąć światem, więc ciągle wymyśla nowe plany. Pinky – jest całkiem inny niż Mózg. Lubi się bawić. Jest wys",
-      "poster": "https://image.tmdb.org/t/p/w500/69Hrbgi2qcy8xjcwad94VNHpXLI.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/ifwnVxLzrvMSuTKUxvinpjDNov1.jpg",
-      "releaseInfo": "1995",
-      "imdbRating": "7.8",
-      "genres": [
-        "Animacja",
-        "Komedia",
-        "Familijny",
-        "Sci-Fi & Fantasy",
-        "Kids"
-      ]
-    },
-    {
-      "id": "tt0376390",
-      "type": "series",
-      "name": "Kaczor Dodgers",
-      "posterShape": "poster",
-      "description": "[Zakończony · 3 sez.] · 🔊 PL dubbing lub lektor\n\nSerial jest swoistą parodią filmów science fiction. Opowiada o dzielnym Kaczorze Dodgersie, który walczy w przestworzach kosmicznych w obronie Ziemi przeciwko Marsjanom i innym zagrożeniom z kosmosu jako kapitan gwiezdnego statku Ziemskiego",
-      "poster": "https://image.tmdb.org/t/p/w500/d2PpdUKSTHSLsnlkScMyHkAxC2i.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/q8Eiw6XBQ9urbaKmP9ChxkjOZmw.jpg",
-      "releaseInfo": "2003",
-      "imdbRating": "7.7",
-      "genres": [
-        "Animacja",
-        "Komedia",
-        "Sci-Fi & Fantasy",
-        "Kids"
-      ]
-    },
-    {
       "id": "tt9203042",
       "type": "series",
       "name": "Dzieciaki móżdżaki",
       "posterShape": "poster",
-      "description": "[W trakcie · 1 sez.] · 🔊 PL dubbing lub lektor\n\nZarazki, emocje, media społecznościowe — a wszystko to wyjaśnione w przyjazny sposób, dzięki któremu lepiej zrozumiesz swoje codzienne życie.",
+      "description": "✨ AI Pick: Zwariowane eksperymenty i naukowe ciekawostki wyjaśnione dzieciom w przystępny i pełen humoru sposób.\n\n[W trakcie · 1 sez.] · 🔊 PL dubbing lub lektor\n\nZarazki, emocje, media społecznościowe — a wszystko to wyjaśnione w przyjazny sposób, dzięki któremu lepiej zrozumiesz swoje codzienne życie.",
       "poster": "https://image.tmdb.org/t/p/w500/dUohAmBL8vT4M7jVKHvoG0lgpBN.jpg",
       "background": "https://image.tmdb.org/t/p/w1280/mHpgWzQEp8jTdDJLRffr0GqyOaK.jpg",
       "releaseInfo": "2018",
@@ -73,7 +20,7 @@
       "type": "series",
       "name": "Futbol uliczny",
       "posterShape": "poster",
-      "description": "[W trakcie · 5 sez.] · 🔊 PL dubbing lub lektor\n\nTag and his friends live for one thing: Street Football! They meet every day to play in the street. Thanks to this passion that goes beyond the sports fields, they find the strength to face their everyday problems.",
+      "description": "✨ AI Pick: Ekscytujące mecze piłki ulicznej, drużynowa rywalizacja i sportowe emocje, które pokocha każdy młody kibic.\n\n[W trakcie · 5 sez.] · 🔊 PL dubbing lub lektor\n\nTag and his friends live for one thing: Street Football! They meet every day to play in the street. Thanks to this passion that goes beyond the sports fields, they find the strength to face their everyday problems.",
       "poster": "https://image.tmdb.org/t/p/w500/mQMulfPHPpi7GCvw0z8Q1tAGWyP.jpg",
       "background": "https://image.tmdb.org/t/p/w1280/mWXv9NIH7PTIflKpqCciT89frkQ.jpg",
       "releaseInfo": "2005",
@@ -82,6 +29,39 @@
         "Animacja",
         "Kids",
         "Komedia"
+      ]
+    },
+    {
+      "id": "tt29899148",
+      "type": "series",
+      "name": "Park Jurajski: Teoria chaosu",
+      "posterShape": "poster",
+      "description": "✨ AI Pick: Trzymająca w napięciu animowana przygoda o przetrwaniu, tajemnicach i spotkaniach z dinozaurami.\n\n[Zakończony · 4 sez.] · 🔊 PL dubbing lub lektor\n\nEkipa z Obozu Kredowego próbuje rozwiązać trudną zagadkę po odkryciu globalnego spisku, który zagraża dinozaurom — oraz im samym.",
+      "poster": "https://image.tmdb.org/t/p/w500/cAMrd9FUHOTuUPwgNu1naIAMLht.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/qjPC0KYEhdWAIPmCtAkg0j1iJXC.jpg",
+      "releaseInfo": "2024",
+      "imdbRating": "7.6",
+      "genres": [
+        "Animacja",
+        "Akcja i Przygoda",
+        "Sci-Fi & Fantasy",
+        "Kids",
+        "Familijny"
+      ]
+    },
+    {
+      "id": "tt10659366",
+      "type": "series",
+      "name": "Snoopy w kosmosie: W poszukiwaniu życia",
+      "posterShape": "poster",
+      "description": "✨ AI Pick: Sympatyczny piesek Snoopy wyrusza w kosmos, by w zabawny sposób przybliżyć dzieciom naukę i astronomię.\n\n[Zakończony · 2 sez.] · 🔊 PL dubbing lub lektor\n\nDołącz do Snoopy'ego w podboju nowych terenów – tym razem będzie to kosmos! Snoopy wybiera się w pełną przygód, międzygwiezdną podróż pełną eksploracji i odkryć, a towarzyszyć mu będą Charlie Brown, Woodstock i reszta fistaszkowej ekipy.",
+      "poster": "https://image.tmdb.org/t/p/w500/pBg7Tqp4KAwTuefoHyXc0UzU0yO.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/rKAMgHfUpT7Xc5jFMOuG9G6jumG.jpg",
+      "releaseInfo": "2019",
+      "imdbRating": "7.5",
+      "genres": [
+        "Animacja",
+        "Kids"
       ]
     },
     {
@@ -102,66 +82,20 @@
       ]
     },
     {
-      "id": "tt10659366",
+      "id": "tt0112123",
       "type": "series",
-      "name": "Snoopy w kosmosie: W poszukiwaniu życia",
+      "name": "Pinky i Mózg",
       "posterShape": "poster",
-      "description": "[Zakończony · 2 sez.] · 🔊 PL dubbing lub lektor\n\nDołącz do Snoopy'ego w podboju nowych terenów – tym razem będzie to kosmos! Snoopy wybiera się w pełną przygód, międzygwiezdną podróż pełną eksploracji i odkryć, a towarzyszyć mu będą Charlie Brown, Woodstock i reszta fistaszkowej ekipy.",
-      "poster": "https://image.tmdb.org/t/p/w500/pBg7Tqp4KAwTuefoHyXc0UzU0yO.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/rKAMgHfUpT7Xc5jFMOuG9G6jumG.jpg",
-      "releaseInfo": "2019",
-      "imdbRating": "7.5",
-      "genres": [
-        "Animacja",
-        "Kids"
-      ]
-    },
-    {
-      "id": "tt32490790",
-      "type": "series",
-      "name": "Snoopy na obozie",
-      "posterShape": "poster",
-      "description": "[W trakcie · 2 sez.] · 🔊 PL dubbing lub lektor\n\nGdy Snoopy i skauci odkrywają, że ich drużynie grozi rozwiązanie, wyruszają na wyprawę, by zdobyć odznaki. Tymczasem Charlie Brown wraz z przyjaciółmi rozkoszują się latem na obozie.",
-      "poster": "https://image.tmdb.org/t/p/w500/b5IZM7zM115RNuqpDHMPUuD3hM9.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/i9FbVGQLjZC9hF3RI2o94UUADHG.jpg",
-      "releaseInfo": "2024",
-      "imdbRating": "7.6",
-      "genres": [
-        "Animacja",
-        "Kids",
-        "Familijny"
-      ]
-    },
-    {
-      "id": "tt0244926",
-      "type": "series",
-      "name": "Rocket Power",
-      "posterShape": "poster",
-      "description": "[Zakończony · 3 sez.]\n\nThe daily lives of four friends who enjoy extreme sports, surfing, and getting into some crazy situations.",
-      "poster": "https://image.tmdb.org/t/p/w500/2As5aMc84mtTurD2DfDLytNLhkh.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/oBGchglw5lgrW7jc5UYK7IHsi4X.jpg",
-      "releaseInfo": "1999",
-      "imdbRating": "6.9",
+      "description": "[Zakończony · 4 sez.] · 🔊 PL dubbing lub lektor\n\nGłówni bohaterowie to dwie laboratoryjne białe myszki, które każdego wieczoru próbują opanować świat. Mózg – jego marzeniem jest zawładnąć światem, więc ciągle wymyśla nowe plany. Pinky – jest całkiem inny niż Mózg. Lubi się bawić. Jest wys",
+      "poster": "https://image.tmdb.org/t/p/w500/69Hrbgi2qcy8xjcwad94VNHpXLI.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/ifwnVxLzrvMSuTKUxvinpjDNov1.jpg",
+      "releaseInfo": "1995",
+      "imdbRating": "7.8",
       "genres": [
         "Animacja",
         "Komedia",
         "Familijny",
-        "Kids"
-      ]
-    },
-    {
-      "id": "tt0115108",
-      "type": "series",
-      "name": "Beast Wars: Transformers",
-      "posterShape": "poster",
-      "description": "[Zakończony · 3 sez.]\n\nTwo spaceships, one manned by benevolent Maximals, the other by evil Predacons, crash-land on a pre-humanoid planet while en route to Earth. Their crews assume indigenous animal forms to protect themselves from an overabundance of natural e",
-      "poster": "https://image.tmdb.org/t/p/w500/v0tGICAWwtXawt3YQpp8SOdtspb.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/bhe9fryG3wwYvWQ2ZNfZ0surHDc.jpg",
-      "releaseInfo": "1996",
-      "imdbRating": "8.1",
-      "genres": [
-        "Animacja",
-        "Akcja i Przygoda",
+        "Sci-Fi & Fantasy",
         "Kids"
       ]
     },
@@ -199,6 +133,55 @@
       ]
     },
     {
+      "id": "tt32490790",
+      "type": "series",
+      "name": "Snoopy na obozie",
+      "posterShape": "poster",
+      "description": "[W trakcie · 2 sez.] · 🔊 PL dubbing lub lektor\n\nGdy Snoopy i skauci odkrywają, że ich drużynie grozi rozwiązanie, wyruszają na wyprawę, by zdobyć odznaki. Tymczasem Charlie Brown wraz z przyjaciółmi rozkoszują się latem na obozie.",
+      "poster": "https://image.tmdb.org/t/p/w500/b5IZM7zM115RNuqpDHMPUuD3hM9.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/i9FbVGQLjZC9hF3RI2o94UUADHG.jpg",
+      "releaseInfo": "2024",
+      "imdbRating": "7.6",
+      "genres": [
+        "Animacja",
+        "Kids",
+        "Familijny"
+      ]
+    },
+    {
+      "id": "tt0376390",
+      "type": "series",
+      "name": "Kaczor Dodgers",
+      "posterShape": "poster",
+      "description": "[Zakończony · 3 sez.] · 🔊 PL dubbing lub lektor\n\nSerial jest swoistą parodią filmów science fiction. Opowiada o dzielnym Kaczorze Dodgersie, który walczy w przestworzach kosmicznych w obronie Ziemi przeciwko Marsjanom i innym zagrożeniom z kosmosu jako kapitan gwiezdnego statku Ziemskiego",
+      "poster": "https://image.tmdb.org/t/p/w500/d2PpdUKSTHSLsnlkScMyHkAxC2i.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/q8Eiw6XBQ9urbaKmP9ChxkjOZmw.jpg",
+      "releaseInfo": "2003",
+      "imdbRating": "7.7",
+      "genres": [
+        "Animacja",
+        "Komedia",
+        "Sci-Fi & Fantasy",
+        "Kids"
+      ]
+    },
+    {
+      "id": "tt0115108",
+      "type": "series",
+      "name": "Beast Wars: Transformers",
+      "posterShape": "poster",
+      "description": "[Zakończony · 3 sez.]\n\nTwo spaceships, one manned by benevolent Maximals, the other by evil Predacons, crash-land on a pre-humanoid planet while en route to Earth. Their crews assume indigenous animal forms to protect themselves from an overabundance of natural e",
+      "poster": "https://image.tmdb.org/t/p/w500/v0tGICAWwtXawt3YQpp8SOdtspb.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/bhe9fryG3wwYvWQ2ZNfZ0surHDc.jpg",
+      "releaseInfo": "1996",
+      "imdbRating": "8.1",
+      "genres": [
+        "Animacja",
+        "Akcja i Przygoda",
+        "Kids"
+      ]
+    },
+    {
       "id": "tt0318233",
       "type": "series",
       "name": "Z życia nastoletniego robota",
@@ -213,6 +196,23 @@
         "Komedia",
         "Akcja i Przygoda",
         "Sci-Fi & Fantasy",
+        "Kids"
+      ]
+    },
+    {
+      "id": "tt0244926",
+      "type": "series",
+      "name": "Rocket Power",
+      "posterShape": "poster",
+      "description": "[Zakończony · 3 sez.]\n\nThe daily lives of four friends who enjoy extreme sports, surfing, and getting into some crazy situations.",
+      "poster": "https://image.tmdb.org/t/p/w500/2As5aMc84mtTurD2DfDLytNLhkh.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/oBGchglw5lgrW7jc5UYK7IHsi4X.jpg",
+      "releaseInfo": "1999",
+      "imdbRating": "6.9",
+      "genres": [
+        "Animacja",
+        "Komedia",
+        "Familijny",
         "Kids"
       ]
     },
