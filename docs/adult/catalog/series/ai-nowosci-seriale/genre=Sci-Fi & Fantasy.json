@@ -5,7 +5,7 @@
       "type": "series",
       "name": "Jaga",
       "posterShape": "poster",
-      "description": "✨ AI Pick: Gęsty polski kryminał detektywistyczny zanurzony w mrocznych tajemnicach rybackiego świata.\n\n[W trakcie · 1 sez.]\n\nPrywatny detektyw bada zaginięcie młodego dziedzica rybackiego imperium i odkrywa sieć tajemnic oraz intryg związanych z mroczną legendą Baby Jagi.",
+      "description": "[W trakcie · 1 sez.]\n\nPrywatny detektyw bada zaginięcie młodego dziedzica rybackiego imperium i odkrywa sieć tajemnic oraz intryg związanych z mroczną legendą Baby Jagi.",
       "poster": "https://image.tmdb.org/t/p/w500/4JiGXFs7rQiHJO1m39ExECppTh0.jpg",
       "background": "https://image.tmdb.org/t/p/w1280/owhTL4n2r9ryfxyYlhHKt97ogVk.jpg",
       "releaseInfo": "2026",
@@ -17,17 +17,18 @@
       ]
     },
     {
-      "id": "tt33078239",
+      "id": "tt11540908",
       "type": "series",
-      "name": "Eternally Yours",
+      "name": "Carrie",
       "posterShape": "poster",
-      "description": "[W trakcie · 1 sez.]\n\nKomedia rodzinna skupiająca się na Charlesie i Liz — małżeństwie wampirów, których niegdyś namiętny romans po 500 latach wspólnego życia przerodził się w pozbawione emocji małżeństwo. Mieszkają we współczesnym Seattle wraz ze swoim ekscentr",
-      "poster": "https://image.tmdb.org/t/p/w500/gMKJJtwOnTkhkbdQabyo7OKTosb.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/gwCBpVEwXl21rTPr61MSG5L6nlX.jpg",
+      "description": "[W trakcie · 2 sez.]\n\nZ powodu nagłej, przedwczesnej śmierci ojca Carrie zderza się z brutalną rzeczywistością publicznego liceum, gdzie jest zmuszona zmierzyć się z nękaniem w social mediach - skandalem, który wstrząsa całą społecznością, ciągłą presją i okruci",
+      "poster": "https://image.tmdb.org/t/p/w500/6mUMquPQBFJGqTACS3Azkwwrx8d.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/9yCJtipMeDe8uAdSJKvw8BnYfRz.jpg",
       "releaseInfo": "2026",
-      "imdbRating": "6.9",
+      "imdbRating": "7.8",
       "genres": [
-        "Komedia",
+        "Tajemnica",
+        "Dramat",
         "Sci-Fi & Fantasy"
       ]
     },
@@ -63,18 +64,96 @@
       ]
     },
     {
-      "id": "tt11540908",
+      "id": "tt23112594",
       "type": "series",
-      "name": "Carrie",
+      "name": "VisionQuest",
       "posterShape": "poster",
-      "description": "[W trakcie · 2 sez.]\n\nZ powodu nagłej, przedwczesnej śmierci ojca Carrie zderza się z brutalną rzeczywistością publicznego liceum, gdzie jest zmuszona zmierzyć się z nękaniem w social mediach - skandalem, który wstrząsa całą społecznością, ciągłą presją i okruci",
-      "poster": "https://image.tmdb.org/t/p/w500/6mUMquPQBFJGqTACS3Azkwwrx8d.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/9yCJtipMeDe8uAdSJKvw8BnYfRz.jpg",
+      "description": "[Miniserial · 8 odc.]\n\nZresetowany Vision ukrywa się przed tymi, którzy chcieli wykorzystać go jako broń. Szukając sensu, współpracuje z postaciami wygenerowanymi przez AI, w tym z otoczonym złą sławą Ultronem. Jego cicha egzystencja kończy się wraz z nałożeniem",
+      "poster": "https://image.tmdb.org/t/p/w500/WGyAyBPncfuu8MZhLY9RtfZPM0.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/uoXXbN2PrOxH6UKyP7kYwmGpAAP.jpg",
       "releaseInfo": "2026",
-      "imdbRating": "7.8",
+      "imdbRating": "7.6",
       "genres": [
-        "Tajemnica",
-        "Dramat",
+        "Sci-Fi & Fantasy",
+        "Dramat"
+      ]
+    },
+    {
+      "id": "tt27497393",
+      "type": "series",
+      "name": "Stuart nie ratuje wszechświata",
+      "posterShape": "poster",
+      "description": "[W trakcie · 2 sez.]\n\nWłaściciel sklepu z komiksami Stuart Bloom psuje urządzenie zbudowane przez Sheldona i Leonarda, przypadkowo powodując apokalipsę w multiwersum. Musi naprawić swoje błędy i przywrócić rzeczywistość. Stuartowi w tym zadaniu pomaga jego dziew",
+      "poster": "https://image.tmdb.org/t/p/w500/wr9lQEn2qR9R4JGD02I1DvaoBS7.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/nW7oUFiJrIWwll4mZ8tYays7XRm.jpg",
+      "releaseInfo": "2026",
+      "imdbRating": "6.9",
+      "genres": [
+        "Komedia",
+        "Sci-Fi & Fantasy"
+      ]
+    },
+    {
+      "id": "tt33078239",
+      "type": "series",
+      "name": "Eternally Yours",
+      "posterShape": "poster",
+      "description": "[W trakcie · 1 sez.]\n\nKomedia rodzinna skupiająca się na Charlesie i Liz — małżeństwie wampirów, których niegdyś namiętny romans po 500 latach wspólnego życia przerodził się w pozbawione emocji małżeństwo. Mieszkają we współczesnym Seattle wraz ze swoim ekscentr",
+      "poster": "https://image.tmdb.org/t/p/w500/gMKJJtwOnTkhkbdQabyo7OKTosb.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/gwCBpVEwXl21rTPr61MSG5L6nlX.jpg",
+      "releaseInfo": "2026",
+      "imdbRating": "6.9",
+      "genres": [
+        "Komedia",
+        "Sci-Fi & Fantasy"
+      ]
+    },
+    {
+      "id": "tt35854736",
+      "type": "series",
+      "name": "Awatar: Siedem Przystani",
+      "posterShape": "poster",
+      "description": "[W trakcie · 2 sez.]\n\nMłoda władczyni ziemi Pavi ucieka przed ludźmi i duchami, którzy uważają ją za zagrożenie dla ludzkości. Wraz ze swoimi sojusznikami wyrusza w niebezpieczną podróż, podczas której odkrywa tajemnice swojego pochodzenia i próbuje ocalić Siede",
+      "poster": "https://image.tmdb.org/t/p/w500/9HaZWkkbVEqH7F9cPWPT3FoN579.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/t2KFGH07Al4XuIZLHRlF1Hj9IJB.jpg",
+      "releaseInfo": "2026",
+      "imdbRating": "8.1",
+      "genres": [
+        "Animacja",
+        "Akcja i Przygoda",
+        "Sci-Fi & Fantasy",
+        "Familijny"
+      ]
+    },
+    {
+      "id": "tt33406999",
+      "type": "series",
+      "name": "Dorwać Jiro",
+      "posterShape": "poster",
+      "description": "[W trakcie · 1 sez.]\n\nLos Angeles jest rządzone przez elitarnych szefów kuchni. Mistrz sushi o imieniu Jiro zostaje wciągnięty w zaciekły konflikt lokalnych restauracji i aby przetrwać wykorzystuje swoje umiejętności kulinarne.",
+      "poster": "https://image.tmdb.org/t/p/w500/li3TH09EF6JyHPVoTvub4nPOfwU.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/xe6wbOPKuSMOze4rl48NFWy8PNe.jpg",
+      "releaseInfo": "2026",
+      "imdbRating": "7.2",
+      "genres": [
+        "Animacja",
+        "Akcja i Przygoda",
+        "Sci-Fi & Fantasy"
+      ]
+    },
+    {
+      "id": "tt37692332",
+      "type": "series",
+      "name": "Prezydent Curtis",
+      "posterShape": "poster",
+      "description": "[W trakcie · 1 sez.]\n\nSerial śledzi prezydenta i jego ekscentryczny zespół, mierzących się z niezwykłymi kryzysami – od dyplomacji po zjawiska paranormalne.",
+      "poster": "https://image.tmdb.org/t/p/w500/l8w8xqeCYH0RFeWqfnHvXj8Xii2.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/yoTP91XZZjSvE2gZgGvwNxVW96w.jpg",
+      "releaseInfo": "2026",
+      "imdbRating": "7.1",
+      "genres": [
+        "Animacja",
+        "Komedia",
         "Sci-Fi & Fantasy"
       ]
     },

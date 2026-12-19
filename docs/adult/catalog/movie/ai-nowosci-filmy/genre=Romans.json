@@ -1,6 +1,22 @@
 {
   "metas": [
     {
+      "id": "tt17055444",
+      "type": "movie",
+      "name": "Hershey",
+      "posterShape": "poster",
+      "description": "Historia oparta na życiu Miltona Hersheya, założyciela kultowej firmy produkującej czekoladę. Niezłomność i determinacja Miltona w dążeniu do podboju świata słodyczy pozwalają mu przejść drogę od bankructwa do spektakularnego sukcesu, a mił",
+      "poster": "https://image.tmdb.org/t/p/w500/ojd8Gu2bPsOzdMz6Ip5AYDu4Vki.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/mFAalGTR6PBJPPNbjVklMJ6OhSB.jpg",
+      "releaseInfo": "2026",
+      "imdbRating": "6.7",
+      "genres": [
+        "Dramat",
+        "Historyczny",
+        "Romans"
+      ]
+    },
+    {
       "id": "tt14173636",
       "type": "movie",
       "name": "Zaproszenie",
@@ -17,19 +33,19 @@
       ]
     },
     {
-      "id": "tt35518109",
+      "id": "tt10098420",
       "type": "movie",
-      "name": "Nędznicy",
+      "name": "Drummer Boy",
       "posterShape": "poster",
-      "description": "Francja u progu rewolucji. Jeana Valjeana, dawniej skazaniec, dziś szanowany członek społeczności nie może uciec przed swoją przeszłością. Złowrogi oficer policji i były strażnik więzienny Javert jest zdeterminowany by doprowadzić Valjeana",
-      "poster": "https://image.tmdb.org/t/p/w500/tY3CoBNTCpvJayVRLqIIGDa4Ep8.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/2IAY24dGrbGnafJ3ENXmCDTDvxg.jpg",
+      "description": "W obliczu amerykańskiej walki o niepodległość młody dobosz, zniewolona kobieta oraz rozdarta wewnętrznymi podziałami rodzina poszukują wolności. Pośród bitew muzyka niesie nadzieję – to głęboko ludzka opowieść o wierze i przebaczeniu.",
+      "poster": "https://image.tmdb.org/t/p/w500/bhjdgMm2fFrysSzVqv5RwRwIbVf.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/5KF459N6jOfRV7kV9XV7ZQdCLKK.jpg",
       "releaseInfo": "2026",
-      "imdbRating": "7.2",
+      "imdbRating": "7.1",
       "genres": [
-        "Historyczny",
+        "Wojenny",
         "Romans",
-        "Dramat"
+        "Muzyczny"
       ]
     },
     {
@@ -49,18 +65,19 @@
       ]
     },
     {
-      "id": "tt40001699",
+      "id": "tt35518109",
       "type": "movie",
-      "name": "15 dni jest na zawsze",
+      "name": "Nędznicy",
       "posterShape": "poster",
-      "description": "Wakacje niepewnego siebie nastolatka wywracają się do góry nogami, gdy jego sąsiad i szkolna sympatia niespodziewanie pojawiają się, by spędzić dwa tygodnie w jego domu, zamieniając spokojne dni w emocjonalny wir.",
-      "poster": "https://image.tmdb.org/t/p/w500/7SkSZOAHPJbks40PQYwIH2bV1f2.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/bwsGEeiEnKqsZ9vm3G82as8xUu7.jpg",
+      "description": "Francja u progu rewolucji. Jeana Valjeana, dawniej skazaniec, dziś szanowany członek społeczności nie może uciec przed swoją przeszłością. Złowrogi oficer policji i były strażnik więzienny Javert jest zdeterminowany by doprowadzić Valjeana",
+      "poster": "https://image.tmdb.org/t/p/w500/tY3CoBNTCpvJayVRLqIIGDa4Ep8.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/2IAY24dGrbGnafJ3ENXmCDTDvxg.jpg",
       "releaseInfo": "2026",
-      "imdbRating": "6.9",
+      "imdbRating": "7.2",
       "genres": [
-        "Komedia",
-        "Romans"
+        "Historyczny",
+        "Romans",
+        "Dramat"
       ]
     },
     {
@@ -92,21 +109,6 @@
       "genres": [
         "Romans",
         "Komedia"
-      ]
-    },
-    {
-      "id": "tt32432654",
-      "type": "movie",
-      "name": "Girls Like Girls",
-      "posterShape": "poster",
-      "description": "Nastoletnia Coley jest zagubiona po śmierci matki. Spotkanie z Sonyą wzbudza w niej nowe uczucia.",
-      "poster": "https://image.tmdb.org/t/p/w500/gbP30EOIwUW0HZY9BwQMTRrk8uX.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/hSdK33Mjsdfb8TpoUTI3A3OE3RO.jpg",
-      "releaseInfo": "2026",
-      "imdbRating": "6.3",
-      "genres": [
-        "Romans",
-        "Dramat"
       ]
     },
     {

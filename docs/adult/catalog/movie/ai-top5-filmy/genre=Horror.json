@@ -1,21 +1,6 @@
 {
   "metas": [
     {
-      "id": "tt26581740",
-      "type": "movie",
-      "name": "Zniknięcia",
-      "posterShape": "poster",
-      "description": "Dzieci z jednej klasy, poza jednym chłopcem, tajemniczo przepadają bez wieści tej samej nocy. Rozpoczyna się śledztwo, które szybko odmienia życie ich nauczycielki, Justine Gandy w koszmar. Społeczność miasteczka odwraca się od niej, a dyre",
-      "poster": "https://image.tmdb.org/t/p/w500/fr5qImekooiYvI3VYijy6cRvcPF.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/8VyTWJrNEyV2MTWvniDVp0MpOAe.jpg",
-      "releaseInfo": "2025",
-      "imdbRating": "7.4",
-      "genres": [
-        "Horror",
-        "Tajemnica"
-      ]
-    },
-    {
       "id": "tt1312221",
       "type": "movie",
       "name": "Frankenstein",
@@ -44,6 +29,21 @@
       "genres": [
         "Komedia",
         "Horror"
+      ]
+    },
+    {
+      "id": "tt17526714",
+      "type": "movie",
+      "name": "Substancja",
+      "posterShape": "poster",
+      "description": "Zanikająca gwiazda decyduje się na zażycie narkotyku dostępnego na czarnym rynku – substancji replikującej komórki, która tymczasowo pozwala jej stać się młodszą, lepszą wersją siebie.",
+      "poster": "https://image.tmdb.org/t/p/w500/eDghsNBgWC5AtJ3BQ5ghQXKqXUC.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/9Whl7RAzes0oMaFAeSqD8ttN3fl.jpg",
+      "releaseInfo": "2024",
+      "imdbRating": "7.2",
+      "genres": [
+        "Horror",
+        "Sci-Fi"
       ]
     },
     {
@@ -80,20 +80,6 @@
       ]
     },
     {
-      "id": "tt10638522",
-      "type": "movie",
-      "name": "Mów do mnie!",
-      "posterShape": "poster",
-      "description": "Grupa przyjaciół organizuje imprezy, podczas których łączą się z zaświatami za pomocą zabalsamowanej dłoni. Każdy, kto weźmie ją do ręki i wypowie słowa: \"Mów do mnie\", oddaje swoje ciało we władanie demona. Panuje tylko jedna żelazna zasad",
-      "poster": "https://image.tmdb.org/t/p/w500/m84qrULV142MMieKlpLXTRf0nTF.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/46Os8U0DEPmI0OnvKDxucl6SLVZ.jpg",
-      "releaseInfo": "2023",
-      "imdbRating": "7.0",
-      "genres": [
-        "Horror"
-      ]
-    },
-    {
       "id": "tt18412256",
       "type": "movie",
       "name": "Obcy. Romulus",
@@ -106,6 +92,20 @@
       "genres": [
         "Horror",
         "Sci-Fi"
+      ]
+    },
+    {
+      "id": "tt10638522",
+      "type": "movie",
+      "name": "Mów do mnie!",
+      "posterShape": "poster",
+      "description": "Grupa przyjaciół organizuje imprezy, podczas których łączą się z zaświatami za pomocą zabalsamowanej dłoni. Każdy, kto weźmie ją do ręki i wypowie słowa: \"Mów do mnie\", oddaje swoje ciało we władanie demona. Panuje tylko jedna żelazna zasad",
+      "poster": "https://image.tmdb.org/t/p/w500/m84qrULV142MMieKlpLXTRf0nTF.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/46Os8U0DEPmI0OnvKDxucl6SLVZ.jpg",
+      "releaseInfo": "2023",
+      "imdbRating": "7.0",
+      "genres": [
+        "Horror"
       ]
     },
     {

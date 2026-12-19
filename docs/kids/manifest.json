@@ -38,8 +38,8 @@
             "Komedia",
             "Fantasy",
             "Dramat",
-            "Tajemnica",
-            "Sci-Fi"
+            "Sci-Fi",
+            "Akcja"
           ],
           "isRequired": false
         }
@@ -57,8 +57,8 @@
             "Komedia",
             "Animacja",
             "Kids",
-            "Akcja i Przygoda",
-            "Sci-Fi & Fantasy"
+            "Sci-Fi & Fantasy",
+            "Akcja i Przygoda"
           ],
           "isRequired": false
         }
@@ -77,8 +77,8 @@
             "Przygodowy",
             "Komedia",
             "Fantasy",
-            "Akcja",
             "Dramat",
+            "Akcja",
             "Sci-Fi"
           ],
           "isRequired": false
@@ -95,8 +95,8 @@
           "options": [
             "Animacja",
             "Komedia",
-            "Familijny",
             "Kids",
+            "Familijny",
             "Sci-Fi & Fantasy",
             "Akcja i Przygoda"
           ],
@@ -118,8 +118,8 @@
             "Przygodowy",
             "Komedia",
             "Sci-Fi",
-            "Dramat",
-            "Fantasy"
+            "Fantasy",
+            "Dramat"
           ],
           "isRequired": false
         }
@@ -137,8 +137,8 @@
             "Animacja",
             "Familijny",
             "Kids",
-            "Sci-Fi & Fantasy",
             "Akcja i Przygoda",
+            "Sci-Fi & Fantasy",
             "Komedia"
           ],
           "isRequired": false

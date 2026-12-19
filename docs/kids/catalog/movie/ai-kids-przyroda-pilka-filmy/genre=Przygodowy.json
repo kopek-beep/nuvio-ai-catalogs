@@ -5,7 +5,7 @@
       "type": "movie",
       "name": "Dziki robot",
       "posterShape": "poster",
-      "description": "✨ AI Pick: Wzruszająca przygoda robota Roz, który uczy się przetrwania wśród dzikiej przyrody i zaprzyjaźnia ze zwierzętami.\n\n🔊 PL dubbing lub lektor\n\nROZZUM jest robotem, jednostką 7134. Rozbija się na niezamieszkanej wyspie i musi nauczyć dostosowywać do surowego otoczenia. Stopniowo zaczyna budować relacje z tamtejszymi zwierzętami i staje się również przybranym rodzicem osieroconej gę",
+      "description": "✨ AI Pick: Rozz i zwierzęta w dziczy – wzruszająca opowieść o przetrwaniu, technologii i przyjaźni.\n\n🔊 PL dubbing lub lektor\n\nROZZUM jest robotem, jednostką 7134. Rozbija się na niezamieszkanej wyspie i musi nauczyć dostosowywać do surowego otoczenia. Stopniowo zaczyna budować relacje z tamtejszymi zwierzętami i staje się również przybranym rodzicem osieroconej gę",
       "poster": "https://image.tmdb.org/t/p/w500/FTd11HGc8FfkBChRCrFAxtjJJm.jpg",
       "background": "https://image.tmdb.org/t/p/w1280/1pmXyN3sKeYoUhu5VBZiDU4BX21.jpg",
       "releaseInfo": "2024",
@@ -18,11 +18,28 @@
       ]
     },
     {
+      "id": "tt0317219",
+      "type": "movie",
+      "name": "Auta",
+      "posterShape": "poster",
+      "description": "✨ AI Pick: Zygzak McQueen i wielkie wyścigi – absolutny hit dla każdego młodego fana motoryzacji.\n\n🔊 PL dubbing lub lektor\n\nZygzak McQueen jest młodym i ambitnym samochodem wyścigowym, który marzy o olśniewających sukcesach i przygotowuje się do startu w wielkim wyścigu o Mistrzostwo Złotego Tłoka w Kalifornii. Zamiast na trasę wyścigu, trafia jednak do pustynne",
+      "poster": "https://image.tmdb.org/t/p/w500/xTLUx4xnZSgn0AINCJC6vo3vqld.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/sd4xN5xi8tKRPrJOWwNiZEile7f.jpg",
+      "releaseInfo": "2006",
+      "imdbRating": "7.3",
+      "genres": [
+        "Animacja",
+        "Przygodowy",
+        "Komedia",
+        "Familijny"
+      ]
+    },
+    {
       "id": "tt2245084",
       "type": "movie",
       "name": "Wielka Szóstka",
       "posterShape": "poster",
-      "description": "✨ AI Pick: Młody geniusz robotyki i jego nadmuchiwany robot Baymax łączą naukę z akcją, by ocalić miasto.\n\n🔊 PL dubbing lub lektor\n\nWypadek podczas pokazów robotyki staje się początkiem serii wydarzeń zagrażających bezpieczeństwu całego miasta San Fransokyo. Pragnąc odkryć źródło zagrożenia i aby zapobiec zbliżającej się katastrofie, Hiro  wraz z przyjaciółmi - nieustar",
+      "description": "✨ AI Pick: Nastoletni geniusz robotyki, sympatyczny Baymax i widowiskowe naukowe wynalazki!\n\n🔊 PL dubbing lub lektor\n\nWypadek podczas pokazów robotyki staje się początkiem serii wydarzeń zagrażających bezpieczeństwu całego miasta San Fransokyo. Pragnąc odkryć źródło zagrożenia i aby zapobiec zbliżającej się katastrofie, Hiro  wraz z przyjaciółmi - nieustar",
       "poster": "https://image.tmdb.org/t/p/w500/erRGYVt8N4rlg79IBywqp8HLmmk.jpg",
       "background": "https://image.tmdb.org/t/p/w1280/4s2d3xdyqotiVNHTlTlJjrr3q0H.jpg",
       "releaseInfo": "2014",
@@ -36,38 +53,20 @@
       ]
     },
     {
-      "id": "tt1490017",
+      "id": "tt1080016",
       "type": "movie",
-      "name": "LEGO® Przygoda",
+      "name": "Epoka Lodowcowa 3: Era Dinozaurów",
       "posterShape": "poster",
-      "description": "✨ AI Pick: Kreatywna i pełna humoru wyprawa do świata klocków LEGO, gdzie wyobraźnia buduje niezwykłe wynalazki.\n\n🔊 PL dubbing lub lektor\n\nPierwszy pełnometrażowy film kinowy, przedstawiający przygody postaci ze świata klocków LEGO. Opowiada historię Emmeta, zwyczajnej, niewychylającej się i zupełnie przeciętnej minifigurki LEGO, którą przypadkowo wzięto za bardzo niezwykłą po",
-      "poster": "https://image.tmdb.org/t/p/w500/uJjhjdgHYHBqfOhcw8r2CCQCtV2.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/6gI1dAkOaUQ6659OdRPsTLlsem5.jpg",
-      "releaseInfo": "2014",
-      "imdbRating": "7.7",
+      "description": "✨ AI Pick: Niezwykła wyprawa pod ziemię i spotkanie z potężnymi prehistorycznymi gadami.\n\n🔊 PL dubbing lub lektor\n\nKontynuacja jednego z największych przebojów kina animowanego ostatnich lat, w której poznamy dalsze przygody leniwca Sida, mamuta Manny’ego, tygrysa szablozębego o imieniu Diego i Scrata – wiewiórki, która przyczyniła się do nadejścia epok",
+      "poster": "https://image.tmdb.org/t/p/w500/unbKvc5P1Xpq3LxkrB2IQzy2Qr2.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/6Ybbh8TrO8bkEfQXDedekLwVDfA.jpg",
+      "releaseInfo": "2009",
+      "imdbRating": "6.9",
       "genres": [
         "Animacja",
+        "Komedia",
         "Familijny",
-        "Przygodowy",
-        "Komedia",
-        "Fantasy"
-      ]
-    },
-    {
-      "id": "tt0317219",
-      "type": "movie",
-      "name": "Auta",
-      "posterShape": "poster",
-      "description": "✨ AI Pick: Szybkie wyścigi i lekcja przyjaźni w klasyku o samochodach, który zachwyca każdego fana motoryzacji.\n\n🔊 PL dubbing lub lektor\n\nZygzak McQueen jest młodym i ambitnym samochodem wyścigowym, który marzy o olśniewających sukcesach i przygotowuje się do startu w wielkim wyścigu o Mistrzostwo Złotego Tłoka w Kalifornii. Zamiast na trasę wyścigu, trafia jednak do pustynne",
-      "poster": "https://image.tmdb.org/t/p/w500/xTLUx4xnZSgn0AINCJC6vo3vqld.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/sd4xN5xi8tKRPrJOWwNiZEile7f.jpg",
-      "releaseInfo": "2006",
-      "imdbRating": "7.3",
-      "genres": [
-        "Animacja",
-        "Przygodowy",
-        "Komedia",
-        "Familijny"
+        "Przygodowy"
       ]
     },
     {
@@ -75,7 +74,7 @@
       "type": "movie",
       "name": "Stalowy gigant",
       "posterShape": "poster",
-      "description": "✨ AI Pick: Niezapomniana opowieść o przyjaźni chłopca z gigantycznym robotem z kosmosu o wielkim sercu.\n\n🔊 PL dubbing lub lektor\n\nJest 1957 rok. Trwa zimna wojna. W małym miasteczku rybak opowiada o potężnym człowieku całym ze stali, który mieszka w morzu. Nikt poza pewnym chłopcem nie wierzy w bajania staruszka. I to jemu właśnie udaje się odnaleźć szesnastometrowego",
+      "description": "✨ AI Pick: Poruszająca opowieść o przyjaźni chłopca z potężnym robotem z kosmosu.\n\n🔊 PL dubbing lub lektor\n\nJest 1957 rok. Trwa zimna wojna. W małym miasteczku rybak opowiada o potężnym człowieku całym ze stali, który mieszka w morzu. Nikt poza pewnym chłopcem nie wierzy w bajania staruszka. I to jemu właśnie udaje się odnaleźć szesnastometrowego",
       "poster": "https://image.tmdb.org/t/p/w500/95QUGuG8XOiSRsG2gw4nTZj4jZC.jpg",
       "background": "https://image.tmdb.org/t/p/w1280/gZ78dyRH9hXeH94ASjuvD9Vw4b5.jpg",
       "releaseInfo": "1999",
@@ -89,69 +88,21 @@
       ]
     },
     {
-      "id": "tt4772188",
+      "id": "tt1490017",
       "type": "movie",
-      "name": "Flow",
+      "name": "LEGO® Przygoda",
       "posterShape": "poster",
-      "description": "✨ AI Pick: Piękna i pełna emocji animacja o kocie oraz innych zwierzętach wspólnie szukających ratunku w świecie przyrody.\n\n🔊 PL dubbing lub lektor\n\nNadchodzi wielka powódź. Dom kota zostaje zniszczony, więc wspólnie z kapibarą, lemurem, ptakiem i psem muszą teraz nawigować łodzią w poszukiwaniu suchego lądu, a także polegać na zaufaniu, odwadze i sprycie, aby przetrwać niebezpieczeństw",
-      "poster": "https://image.tmdb.org/t/p/w500/jAiMt4gKZIb9VaX7kx9cYUBanMq.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/pZfpUMEJzw9BZHtXuZzzOrRxtMa.jpg",
-      "releaseInfo": "2024",
-      "imdbRating": "7.8",
+      "description": "✨ AI Pick: Niezwykły świat klocków LEGO, kreatywne budowanie i masa fantastycznego humoru!\n\n🔊 PL dubbing lub lektor\n\nPierwszy pełnometrażowy film kinowy, przedstawiający przygody postaci ze świata klocków LEGO. Opowiada historię Emmeta, zwyczajnej, niewychylającej się i zupełnie przeciętnej minifigurki LEGO, którą przypadkowo wzięto za bardzo niezwykłą po",
+      "poster": "https://image.tmdb.org/t/p/w500/uJjhjdgHYHBqfOhcw8r2CCQCtV2.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/6gI1dAkOaUQ6659OdRPsTLlsem5.jpg",
+      "releaseInfo": "2014",
+      "imdbRating": "7.7",
       "genres": [
-        "Przygodowy",
         "Animacja",
         "Familijny",
+        "Przygodowy",
+        "Komedia",
         "Fantasy"
-      ]
-    },
-    {
-      "id": "tt1080016",
-      "type": "movie",
-      "name": "Epoka Lodowcowa 3: Era Dinozaurów",
-      "posterShape": "poster",
-      "description": "✨ AI Pick: Bohaterowie Epoki Lodowcowej trafiają do zaginionego świata pełnego ogromnych dinozaurów i przygód.\n\n🔊 PL dubbing lub lektor\n\nKontynuacja jednego z największych przebojów kina animowanego ostatnich lat, w której poznamy dalsze przygody leniwca Sida, mamuta Manny’ego, tygrysa szablozębego o imieniu Diego i Scrata – wiewiórki, która przyczyniła się do nadejścia epok",
-      "poster": "https://image.tmdb.org/t/p/w500/unbKvc5P1Xpq3LxkrB2IQzy2Qr2.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/6Ybbh8TrO8bkEfQXDedekLwVDfA.jpg",
-      "releaseInfo": "2009",
-      "imdbRating": "6.9",
-      "genres": [
-        "Animacja",
-        "Komedia",
-        "Familijny",
-        "Przygodowy"
-      ]
-    },
-    {
-      "id": "tt0120623",
-      "type": "movie",
-      "name": "Dawno temu w trawie",
-      "posterShape": "poster",
-      "description": "🔊 PL dubbing lub lektor\n\n\"Dawno temu w trawie\" to nowy film wytwórni Walta Disneya. Bohaterami tej opowieści są mrówki, koniki polne i wiele różnych owadów żyjących w gęstwinie traw. Mróweczki, które mieszkają na Mrówczej Wyspie, mają wiele problemów z gangiem koni",
-      "poster": "https://image.tmdb.org/t/p/w500/okpV31KV57FfXJglyiHMmOGmOOW.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/hwwFyowfcbLRVmRBOkvnABBNIOs.jpg",
-      "releaseInfo": "1998",
-      "imdbRating": "7.2",
-      "genres": [
-        "Przygodowy",
-        "Animacja",
-        "Komedia",
-        "Familijny"
-      ]
-    },
-    {
-      "id": "tt1223236",
-      "type": "movie",
-      "name": "Afrykańskie koty",
-      "posterShape": "poster",
-      "description": "📝 PL lektor lub napisy\n\nOdwiedź jedno z najdzikszych miejsc na Ziemi i odkryj najgłębsze sekrety majestatycznych królów sawanny. \"Afrykańskie koty\" to pasjonujący dokument, dzięki któremu zanurzysz się w pełnym humoru i determinacji świecie tych niezwykłych zwierz",
-      "poster": "https://image.tmdb.org/t/p/w500/nERPMF2kHjc1slLHZYZGwcWX9kg.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/mFTlNXsPzny0geJLxdo3ddzFR1Q.jpg",
-      "releaseInfo": "2011",
-      "imdbRating": "7.5",
-      "genres": [
-        "Dokumentalny",
-        "Przygodowy"
       ]
     },
     {
@@ -159,7 +110,7 @@
       "type": "movie",
       "name": "Dobry dinozaur",
       "posterShape": "poster",
-      "description": "🔊 PL dubbing lub lektor\n\nCo by było, gdyby asteroida, której potężne uderzenie miliony lat temu doprowadziło do zagłady dinozaurów, jednak nie uderzyła w Ziemię? W alternatywnej historii, w której dinozaury nie wymarły, młody apatozaur Arlo wpada do rzeki i zostaje",
+      "description": "✨ AI Pick: Wspaniała przygoda młodego apatozaura w zapierającym dech w piersiach świecie.\n\n🔊 PL dubbing lub lektor\n\nCo by było, gdyby asteroida, której potężne uderzenie miliony lat temu doprowadziło do zagłady dinozaurów, jednak nie uderzyła w Ziemię? W alternatywnej historii, w której dinozaury nie wymarły, młody apatozaur Arlo wpada do rzeki i zostaje",
       "poster": "https://image.tmdb.org/t/p/w500/dErLxN7F3km3Ju8znUMtkGsgUW9.jpg",
       "background": "https://image.tmdb.org/t/p/w1280/cF3H9pyUF6dsvqlYUcH0TyBAMTG.jpg",
       "releaseInfo": "2015",
@@ -171,18 +122,17 @@
       ]
     },
     {
-      "id": "tt12036052",
+      "id": "tt1223236",
       "type": "movie",
-      "name": "Śladami słoni",
+      "name": "Afrykańskie koty",
       "posterShape": "poster",
-      "description": "📝 PL lektor lub napisy\n\nFilmowcy wyruszają w podróż za stadem słoni, ukazując ich niebezpieczną przeprawę przez pustynię Kalahari.",
-      "poster": "https://image.tmdb.org/t/p/w500/wvRbUiOuqedyDmwToErkp7wuFCv.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/jqEaYZQTwvvq6CThrtXDTfVfk7m.jpg",
-      "releaseInfo": "2020",
-      "imdbRating": "7.3",
+      "description": "✨ AI Pick: Prawdziwe życie wielkich drapieżników na afrykańskiej sawannie w obiektywie.\n\n📝 PL lektor lub napisy\n\nOdwiedź jedno z najdzikszych miejsc na Ziemi i odkryj najgłębsze sekrety majestatycznych królów sawanny. \"Afrykańskie koty\" to pasjonujący dokument, dzięki któremu zanurzysz się w pełnym humoru i determinacji świecie tych niezwykłych zwierz",
+      "poster": "https://image.tmdb.org/t/p/w500/nERPMF2kHjc1slLHZYZGwcWX9kg.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/mFTlNXsPzny0geJLxdo3ddzFR1Q.jpg",
+      "releaseInfo": "2011",
+      "imdbRating": "7.5",
       "genres": [
         "Dokumentalny",
-        "Familijny",
         "Przygodowy"
       ]
     },
@@ -205,21 +155,20 @@
       ]
     },
     {
-      "id": "tt28650488",
+      "id": "tt4772188",
       "type": "movie",
-      "name": "Super Mario  Galaxy Film",
+      "name": "Flow",
       "posterShape": "poster",
-      "description": "🔊 PL dubbing lub lektor\n\nMario i Luigi spotykają i szybko zaprzyjaźniają się z Yoshim, po czym wyruszają wraz z Księżniczką Peach i Toadem na przygodę w kosmosie i całej galaktyce. Stają naprzeciwko syna Bowsera, Bowsera Juniora, i poznają Rosalinę.",
-      "poster": "https://image.tmdb.org/t/p/w500/e3D2CQcSbpYq2zswNKbiTxwqD92.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/kxQiIJ4gVcD3K6o14MJ72p5yRcE.jpg",
-      "releaseInfo": "2026",
-      "imdbRating": "6.2",
+      "description": "🔊 PL dubbing lub lektor\n\nNadchodzi wielka powódź. Dom kota zostaje zniszczony, więc wspólnie z kapibarą, lemurem, ptakiem i psem muszą teraz nawigować łodzią w poszukiwaniu suchego lądu, a także polegać na zaufaniu, odwadze i sprycie, aby przetrwać niebezpieczeństw",
+      "poster": "https://image.tmdb.org/t/p/w500/jAiMt4gKZIb9VaX7kx9cYUBanMq.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/pZfpUMEJzw9BZHtXuZzzOrRxtMa.jpg",
+      "releaseInfo": "2024",
+      "imdbRating": "7.8",
       "genres": [
-        "Familijny",
-        "Komedia",
         "Przygodowy",
-        "Fantasy",
-        "Animacja"
+        "Animacja",
+        "Familijny",
+        "Fantasy"
       ]
     },
     {
@@ -234,6 +183,23 @@
       "imdbRating": "6.5",
       "genres": [
         "Akcja",
+        "Przygodowy",
+        "Animacja",
+        "Komedia",
+        "Familijny"
+      ]
+    },
+    {
+      "id": "tt0120623",
+      "type": "movie",
+      "name": "Dawno temu w trawie",
+      "posterShape": "poster",
+      "description": "🔊 PL dubbing lub lektor\n\n\"Dawno temu w trawie\" to nowy film wytwórni Walta Disneya. Bohaterami tej opowieści są mrówki, koniki polne i wiele różnych owadów żyjących w gęstwinie traw. Mróweczki, które mieszkają na Mrówczej Wyspie, mają wiele problemów z gangiem koni",
+      "poster": "https://image.tmdb.org/t/p/w500/okpV31KV57FfXJglyiHMmOGmOOW.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/hwwFyowfcbLRVmRBOkvnABBNIOs.jpg",
+      "releaseInfo": "1998",
+      "imdbRating": "7.2",
+      "genres": [
         "Przygodowy",
         "Animacja",
         "Komedia",
@@ -258,38 +224,19 @@
       ]
     },
     {
-      "id": "tt0166813",
+      "id": "tt12036052",
       "type": "movie",
-      "name": "Mustang z Dzikiej Doliny",
+      "name": "Śladami słoni",
       "posterShape": "poster",
-      "description": "🔊 PL dubbing lub lektor\n\nSpirit to nieujarzmiony mustang przemierzający prerie Dzikiego Zachodu. Napotykając na swojej drodze po raz pierwszy człowieka, Spirit buntuje się przeciwko zniewoleniu, co nie staje jednak na drodze jego przyjaźni z młodym Indianinem o męż",
-      "poster": "https://image.tmdb.org/t/p/w500/4OXL3CZyFf1b4eKtYtoHa3bPUjp.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/b8hPBW0NJmiIVzvQjT3CwIpAdzl.jpg",
-      "releaseInfo": "2002",
-      "imdbRating": "7.2",
+      "description": "📝 PL lektor lub napisy\n\nFilmowcy wyruszają w podróż za stadem słoni, ukazując ich niebezpieczną przeprawę przez pustynię Kalahari.",
+      "poster": "https://image.tmdb.org/t/p/w500/wvRbUiOuqedyDmwToErkp7wuFCv.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/jqEaYZQTwvvq6CThrtXDTfVfk7m.jpg",
+      "releaseInfo": "2020",
+      "imdbRating": "7.3",
       "genres": [
-        "Przygodowy",
-        "Animacja",
-        "Dramat",
+        "Dokumentalny",
         "Familijny",
-        "Western"
-      ]
-    },
-    {
-      "id": "tt3521164",
-      "type": "movie",
-      "name": "Vaiana: Skarb oceanu",
-      "posterShape": "poster",
-      "description": "🔊 PL dubbing lub lektor\n\nTrzy tysiące lat temu najdzielniejsi żeglarze na świecie przemierzali wody południowego Pacyfiku i odkrywali wyspy Oceanii. Jednak w pewnym momencie ich wyprawy ustały na całe tysiąc lat – i nikt nie wie dlaczego… Walt Disney Animation Stud",
-      "poster": "https://image.tmdb.org/t/p/w500/hOhxt3MZyOOmWF8tHboG9XBQUyV.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/qLVNZFHYUR6Li64He67SWl6BHQe.jpg",
-      "releaseInfo": "2016",
-      "imdbRating": "7.6",
-      "genres": [
-        "Przygodowy",
-        "Komedia",
-        "Familijny",
-        "Animacja"
+        "Przygodowy"
       ]
     },
     {
@@ -310,6 +257,23 @@
       ]
     },
     {
+      "id": "tt3521164",
+      "type": "movie",
+      "name": "Vaiana: Skarb oceanu",
+      "posterShape": "poster",
+      "description": "🔊 PL dubbing lub lektor\n\nTrzy tysiące lat temu najdzielniejsi żeglarze na świecie przemierzali wody południowego Pacyfiku i odkrywali wyspy Oceanii. Jednak w pewnym momencie ich wyprawy ustały na całe tysiąc lat – i nikt nie wie dlaczego… Walt Disney Animation Stud",
+      "poster": "https://image.tmdb.org/t/p/w500/hOhxt3MZyOOmWF8tHboG9XBQUyV.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/qLVNZFHYUR6Li64He67SWl6BHQe.jpg",
+      "releaseInfo": "2016",
+      "imdbRating": "7.6",
+      "genres": [
+        "Przygodowy",
+        "Komedia",
+        "Familijny",
+        "Animacja"
+      ]
+    },
+    {
       "id": "tt0345950",
       "type": "movie",
       "name": "SpongeBob Kanciastoporty",
@@ -325,6 +289,24 @@
         "Komedia",
         "Familijny",
         "Fantasy"
+      ]
+    },
+    {
+      "id": "tt28650488",
+      "type": "movie",
+      "name": "Super Mario  Galaxy Film",
+      "posterShape": "poster",
+      "description": "🔊 PL dubbing lub lektor\n\nMario i Luigi spotykają i szybko zaprzyjaźniają się z Yoshim, po czym wyruszają wraz z Księżniczką Peach i Toadem na przygodę w kosmosie i całej galaktyce. Stają naprzeciwko syna Bowsera, Bowsera Juniora, i poznają Rosalinę.",
+      "poster": "https://image.tmdb.org/t/p/w500/e3D2CQcSbpYq2zswNKbiTxwqD92.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/kxQiIJ4gVcD3K6o14MJ72p5yRcE.jpg",
+      "releaseInfo": "2026",
+      "imdbRating": "6.2",
+      "genres": [
+        "Familijny",
+        "Komedia",
+        "Przygodowy",
+        "Fantasy",
+        "Animacja"
       ]
     },
     {
@@ -364,6 +346,77 @@
       ]
     },
     {
+      "id": "tt0166813",
+      "type": "movie",
+      "name": "Mustang z Dzikiej Doliny",
+      "posterShape": "poster",
+      "description": "🔊 PL dubbing lub lektor\n\nSpirit to nieujarzmiony mustang przemierzający prerie Dzikiego Zachodu. Napotykając na swojej drodze po raz pierwszy człowieka, Spirit buntuje się przeciwko zniewoleniu, co nie staje jednak na drodze jego przyjaźni z młodym Indianinem o męż",
+      "poster": "https://image.tmdb.org/t/p/w500/4OXL3CZyFf1b4eKtYtoHa3bPUjp.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/b8hPBW0NJmiIVzvQjT3CwIpAdzl.jpg",
+      "releaseInfo": "2002",
+      "imdbRating": "7.2",
+      "genres": [
+        "Przygodowy",
+        "Animacja",
+        "Dramat",
+        "Familijny",
+        "Western"
+      ]
+    },
+    {
+      "id": "tt0181196",
+      "type": "movie",
+      "name": "Buzz Astral Strażnik Kosmosu: Początek Przygody",
+      "posterShape": "poster",
+      "description": "🔊 PL dubbing lub lektor\n\nBuzz Lightyear must battle Emperor Zurg with the help of three hopefuls who insist on being his partners.",
+      "poster": "https://image.tmdb.org/t/p/w500/sbZ2ETj55ZpumplROESuWCLV3q7.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/2r6tLi4p21dqVmOP5Lwge4hcDAU.jpg",
+      "releaseInfo": "2000",
+      "imdbRating": "6.2",
+      "genres": [
+        "Akcja",
+        "Przygodowy",
+        "Animacja",
+        "Komedia",
+        "Familijny",
+        "Sci-Fi",
+        "film TV"
+      ]
+    },
+    {
+      "id": "tt36424914",
+      "type": "movie",
+      "name": "Szybcy i sprytni",
+      "posterShape": "poster",
+      "description": "🔊 PL dubbing lub lektor\n\nGdy sprytny szop o ksywce „Sokół” ładuje się na gapę do superszybkiego pociągu, którym zamierza dotrzeć na drugi koniec Ameryki, nie podejrzewa, że właśnie trafił w pułapkę. Tuż przed odjazdem, z pociągu ewakuowani zostają wszyscy pasażerow",
+      "poster": "https://image.tmdb.org/t/p/w500/uAjTtiKS1JsMi70YAN4ncCMwT86.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/3Gjo73aMqNWxNdBa7PeEj7AXJ3E.jpg",
+      "releaseInfo": "2025",
+      "imdbRating": "6.0",
+      "genres": [
+        "Animacja",
+        "Komedia",
+        "Przygodowy",
+        "Familijny"
+      ]
+    },
+    {
+      "id": "tt5852632",
+      "type": "movie",
+      "name": "L'empereur",
+      "posterShape": "poster",
+      "description": "A young penguin, driven by his instinct, embarks on his first major trip to an unknown destination.",
+      "poster": "https://image.tmdb.org/t/p/w500/s6wAqqtukk7dPgN12c918Buvggb.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/eLUl2ohoTV3tQ92x9EYieto7h19.jpg",
+      "releaseInfo": "2017",
+      "imdbRating": "6.6",
+      "genres": [
+        "Dokumentalny",
+        "Familijny",
+        "Przygodowy"
+      ]
+    },
+    {
       "id": "tt3882074",
       "type": "movie",
       "name": "The Eagle Huntress",
@@ -399,40 +452,6 @@
       ]
     },
     {
-      "id": "tt36424914",
-      "type": "movie",
-      "name": "Szybcy i sprytni",
-      "posterShape": "poster",
-      "description": "🔊 PL dubbing lub lektor\n\nGdy sprytny szop o ksywce „Sokół” ładuje się na gapę do superszybkiego pociągu, którym zamierza dotrzeć na drugi koniec Ameryki, nie podejrzewa, że właśnie trafił w pułapkę. Tuż przed odjazdem, z pociągu ewakuowani zostają wszyscy pasażerow",
-      "poster": "https://image.tmdb.org/t/p/w500/uAjTtiKS1JsMi70YAN4ncCMwT86.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/3Gjo73aMqNWxNdBa7PeEj7AXJ3E.jpg",
-      "releaseInfo": "2025",
-      "imdbRating": "6.0",
-      "genres": [
-        "Animacja",
-        "Komedia",
-        "Przygodowy",
-        "Familijny"
-      ]
-    },
-    {
-      "id": "tt0130623",
-      "type": "movie",
-      "name": "Dinozaur",
-      "posterShape": "poster",
-      "description": "🎙️ PL dubbing prawdopodobny · 📺 Disney Plus, Apple TV Store, YouTube\n\nZrealizowana w wytwórni Disneya opowieść, rozgrywająca się na Ziemi 65 milionów lat temu, gdy na naszej planecie królowały prehistoryczne olbrzymy-dinozaury. Pełna niezwykłości historia prezentuje losy młodego dinozaura, o imieniu Aladar, k",
-      "poster": "https://image.tmdb.org/t/p/w500/6XSnHossBJGuOroxOuOE4aDs6NA.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/laeEtakR2pLKu3CeRwB2lU5Y53X.jpg",
-      "releaseInfo": "2000",
-      "imdbRating": "6.4",
-      "genres": [
-        "Przygodowy",
-        "Animacja",
-        "Dramat",
-        "Familijny"
-      ]
-    },
-    {
       "id": "tt1680059",
       "type": "movie",
       "name": "Dzikie z natury",
@@ -465,39 +484,36 @@
       ]
     },
     {
-      "id": "tt5852632",
+      "id": "tt0130623",
       "type": "movie",
-      "name": "L'empereur",
+      "name": "Dinozaur",
       "posterShape": "poster",
-      "description": "A young penguin, driven by his instinct, embarks on his first major trip to an unknown destination.",
-      "poster": "https://image.tmdb.org/t/p/w500/s6wAqqtukk7dPgN12c918Buvggb.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/eLUl2ohoTV3tQ92x9EYieto7h19.jpg",
-      "releaseInfo": "2017",
-      "imdbRating": "6.6",
+      "description": "🎙️ PL dubbing prawdopodobny · 📺 Disney Plus, Apple TV Store, YouTube\n\nZrealizowana w wytwórni Disneya opowieść, rozgrywająca się na Ziemi 65 milionów lat temu, gdy na naszej planecie królowały prehistoryczne olbrzymy-dinozaury. Pełna niezwykłości historia prezentuje losy młodego dinozaura, o imieniu Aladar, k",
+      "poster": "https://image.tmdb.org/t/p/w500/6XSnHossBJGuOroxOuOE4aDs6NA.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/laeEtakR2pLKu3CeRwB2lU5Y53X.jpg",
+      "releaseInfo": "2000",
+      "imdbRating": "6.4",
       "genres": [
-        "Dokumentalny",
-        "Familijny",
-        "Przygodowy"
+        "Przygodowy",
+        "Animacja",
+        "Dramat",
+        "Familijny"
       ]
     },
     {
-      "id": "tt0181196",
+      "id": "tt2368672",
       "type": "movie",
-      "name": "Buzz Astral Strażnik Kosmosu: Początek Przygody",
+      "name": "Robaczki z Zaginionej Doliny",
       "posterShape": "poster",
-      "description": "🔊 PL dubbing lub lektor\n\nBuzz Lightyear must battle Emperor Zurg with the help of three hopefuls who insist on being his partners.",
-      "poster": "https://image.tmdb.org/t/p/w500/sbZ2ETj55ZpumplROESuWCLV3q7.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/2r6tLi4p21dqVmOP5Lwge4hcDAU.jpg",
-      "releaseInfo": "2000",
-      "imdbRating": "6.2",
+      "description": "🔊 PL dubbing lub lektor\n\nW malowniczych okolicznościach przyrody, wśród pozostałości po niedzielnym pikniku, wybucha wojna mrówek. Pracowite Czarne rywalizują z plemieniem Czerwonych o wielki skarb ? pudełko pełne kostek cukru. Nieoczekiwanie, w ich zmagania o pysz",
+      "poster": "https://image.tmdb.org/t/p/w500/oR9QL6MIUuHYjyN7RZbehnLMqTB.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/8MLUpbQFbApiH47LZGkVIYeCmVD.jpg",
+      "releaseInfo": "2013",
+      "imdbRating": "7.1",
       "genres": [
-        "Akcja",
-        "Przygodowy",
         "Animacja",
-        "Komedia",
-        "Familijny",
-        "Sci-Fi",
-        "film TV"
+        "Przygodowy",
+        "Familijny"
       ]
     },
     {
@@ -519,22 +535,6 @@
       ]
     },
     {
-      "id": "tt2368672",
-      "type": "movie",
-      "name": "Robaczki z Zaginionej Doliny",
-      "posterShape": "poster",
-      "description": "🔊 PL dubbing lub lektor\n\nW malowniczych okolicznościach przyrody, wśród pozostałości po niedzielnym pikniku, wybucha wojna mrówek. Pracowite Czarne rywalizują z plemieniem Czerwonych o wielki skarb ? pudełko pełne kostek cukru. Nieoczekiwanie, w ich zmagania o pysz",
-      "poster": "https://image.tmdb.org/t/p/w500/oR9QL6MIUuHYjyN7RZbehnLMqTB.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/8MLUpbQFbApiH47LZGkVIYeCmVD.jpg",
-      "releaseInfo": "2013",
-      "imdbRating": "7.1",
-      "genres": [
-        "Animacja",
-        "Przygodowy",
-        "Familijny"
-      ]
-    },
-    {
       "id": "tt6685538",
       "type": "movie",
       "name": "Mavka i strażnicy lasu",
@@ -549,6 +549,22 @@
         "Przygodowy",
         "Familijny",
         "Fantasy"
+      ]
+    },
+    {
+      "id": "tt0406375",
+      "type": "movie",
+      "name": "Zathura - kosmiczna przygoda",
+      "posterShape": "poster",
+      "description": "🔊 PL dubbing lub lektor · 📺 Apple TV Store, YouTube, Amazon Video\n\nPodczas grania w tajemniczą grę, którą odkryli w piwnicy swojego starego domu, dwaj wiecznie kłócący się bracia zostają wciągnięci do najgłębszej, najciemniejszej przestrzeni kosmicznej. W czasie tej fantastycznej podróży, dołącza do nich o",
+      "poster": "https://image.tmdb.org/t/p/w500/wscv4NPt3JjXqffSycEDO0dm08P.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/s9Bn7Mx4U9cWOR1WdFZjU1DTAkh.jpg",
+      "releaseInfo": "2005",
+      "imdbRating": "6.3",
+      "genres": [
+        "Sci-Fi",
+        "Przygodowy",
+        "Familijny"
       ]
     }
   ]

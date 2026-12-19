@@ -5,7 +5,7 @@
       "type": "series",
       "name": "Kino oczami Cunk",
       "posterShape": "poster",
-      "description": "✨ AI Pick: Bystry i niezwykle wyrazisty dokument komediowy stanowiący celną satyrę na kino.\n\n[Miniserial · 3 odc.]\n\nW tym przewrotnym serialu dokumentalnym Philomena Cunk wyrusza w pełną rozmachu podróż przez historię kina, wprawiając po drodze w konsternację ekspertów filmowych.",
+      "description": "[Miniserial · 3 odc.]\n\nW tym przewrotnym serialu dokumentalnym Philomena Cunk wyrusza w pełną rozmachu podróż przez historię kina, wprawiając po drodze w konsternację ekspertów filmowych.",
       "poster": "https://image.tmdb.org/t/p/w500/zrrRRvavkLQupkC6aEkdA8sX4E8.jpg",
       "background": "https://image.tmdb.org/t/p/w1280/3NA7FxkqAaG1buZC1WtdPDpMlZg.jpg",
       "releaseInfo": "2026",
@@ -13,35 +13,6 @@
       "genres": [
         "Komedia",
         "Dokumentalny"
-      ]
-    },
-    {
-      "id": "tt42026819",
-      "type": "series",
-      "name": "Nord Sud Ovest Est: La leggendaria storia degli 883",
-      "posterShape": "poster",
-      "description": "[Miniserial · 8 odc.]\n\nThe story of the 883 continues in this second season.",
-      "poster": "https://image.tmdb.org/t/p/w500/pkkbp6idHq6CQ2DWl99OkN61fR0.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/fNu0AVhD2OZYinlAG7XoYIB294Y.jpg",
-      "releaseInfo": "2026",
-      "imdbRating": "8.2",
-      "genres": [
-        "Komedia"
-      ]
-    },
-    {
-      "id": "tt33078239",
-      "type": "series",
-      "name": "Eternally Yours",
-      "posterShape": "poster",
-      "description": "[W trakcie · 1 sez.]\n\nKomedia rodzinna skupiająca się na Charlesie i Liz — małżeństwie wampirów, których niegdyś namiętny romans po 500 latach wspólnego życia przerodził się w pozbawione emocji małżeństwo. Mieszkają we współczesnym Seattle wraz ze swoim ekscentr",
-      "poster": "https://image.tmdb.org/t/p/w500/gMKJJtwOnTkhkbdQabyo7OKTosb.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/gwCBpVEwXl21rTPr61MSG5L6nlX.jpg",
-      "releaseInfo": "2026",
-      "imdbRating": "6.9",
-      "genres": [
-        "Komedia",
-        "Sci-Fi & Fantasy"
       ]
     },
     {
@@ -73,6 +44,95 @@
         "Komedia",
         "Dramat",
         "Tajemnica"
+      ]
+    },
+    {
+      "id": "tt27497393",
+      "type": "series",
+      "name": "Stuart nie ratuje wszechświata",
+      "posterShape": "poster",
+      "description": "[W trakcie · 2 sez.]\n\nWłaściciel sklepu z komiksami Stuart Bloom psuje urządzenie zbudowane przez Sheldona i Leonarda, przypadkowo powodując apokalipsę w multiwersum. Musi naprawić swoje błędy i przywrócić rzeczywistość. Stuartowi w tym zadaniu pomaga jego dziew",
+      "poster": "https://image.tmdb.org/t/p/w500/wr9lQEn2qR9R4JGD02I1DvaoBS7.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/nW7oUFiJrIWwll4mZ8tYays7XRm.jpg",
+      "releaseInfo": "2026",
+      "imdbRating": "6.9",
+      "genres": [
+        "Komedia",
+        "Sci-Fi & Fantasy"
+      ]
+    },
+    {
+      "id": "tt33078239",
+      "type": "series",
+      "name": "Eternally Yours",
+      "posterShape": "poster",
+      "description": "[W trakcie · 1 sez.]\n\nKomedia rodzinna skupiająca się na Charlesie i Liz — małżeństwie wampirów, których niegdyś namiętny romans po 500 latach wspólnego życia przerodził się w pozbawione emocji małżeństwo. Mieszkają we współczesnym Seattle wraz ze swoim ekscentr",
+      "poster": "https://image.tmdb.org/t/p/w500/gMKJJtwOnTkhkbdQabyo7OKTosb.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/gwCBpVEwXl21rTPr61MSG5L6nlX.jpg",
+      "releaseInfo": "2026",
+      "imdbRating": "6.9",
+      "genres": [
+        "Komedia",
+        "Sci-Fi & Fantasy"
+      ]
+    },
+    {
+      "id": "tt6773088",
+      "type": "series",
+      "name": "Bracia",
+      "posterShape": "poster",
+      "description": "[W trakcie · 1 sez.]\n\nHollywoodzcy aktorzy Matthew McConaughey i Woody Harrelson od lat są najlepszymi przyjaciółmi – ale rodzinna tajemnica wskazuje, że ich więź może być znacznie głębsza.",
+      "poster": "https://image.tmdb.org/t/p/w500/pWRunpSjk8A8xHdF0kcENtchmpB.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/aLE7R8QZPpTiWZS48PS22i2OWbl.jpg",
+      "releaseInfo": "2026",
+      "imdbRating": "6.2",
+      "genres": [
+        "Komedia"
+      ]
+    },
+    {
+      "id": "tt42026819",
+      "type": "series",
+      "name": "Nord Sud Ovest Est: La leggendaria storia degli 883",
+      "posterShape": "poster",
+      "description": "[Miniserial · 8 odc.]\n\nThe story of the 883 continues in this second season.",
+      "poster": "https://image.tmdb.org/t/p/w500/pkkbp6idHq6CQ2DWl99OkN61fR0.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/fNu0AVhD2OZYinlAG7XoYIB294Y.jpg",
+      "releaseInfo": "2026",
+      "imdbRating": "8.2",
+      "genres": [
+        "Komedia"
+      ]
+    },
+    {
+      "id": "tt32020831",
+      "type": "series",
+      "name": "Ze świata Legalnej Blondynki: Elle",
+      "posterShape": "poster",
+      "description": "[W trakcie · 2 sez.]\n\nZanim Elle Woods trafiła na Harvard, w 1995 roku musiała zmierzyć się z burzliwymi wodami liceum, gdzie czekały ją trudne przyjaźnie, zakazane romanse i kontrowersyjne wybory modowe. W tym nieoczekiwanym rozdziale jej dorastania obserwujemy",
+      "poster": "https://image.tmdb.org/t/p/w500/ydw9mRB2nV7uh2FFjJn0Nq3Y1dU.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/truh4rtTUdRVYGeT0n17dxvdv41.jpg",
+      "releaseInfo": "2026",
+      "imdbRating": "6.9",
+      "genres": [
+        "Komedia",
+        "Dramat"
+      ]
+    },
+    {
+      "id": "tt37692332",
+      "type": "series",
+      "name": "Prezydent Curtis",
+      "posterShape": "poster",
+      "description": "[W trakcie · 1 sez.]\n\nSerial śledzi prezydenta i jego ekscentryczny zespół, mierzących się z niezwykłymi kryzysami – od dyplomacji po zjawiska paranormalne.",
+      "poster": "https://image.tmdb.org/t/p/w500/l8w8xqeCYH0RFeWqfnHvXj8Xii2.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/yoTP91XZZjSvE2gZgGvwNxVW96w.jpg",
+      "releaseInfo": "2026",
+      "imdbRating": "7.1",
+      "genres": [
+        "Animacja",
+        "Komedia",
+        "Sci-Fi & Fantasy"
       ]
     },
     {

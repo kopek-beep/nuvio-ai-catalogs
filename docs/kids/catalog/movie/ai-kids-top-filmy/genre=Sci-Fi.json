@@ -1,6 +1,22 @@
 {
   "metas": [
     {
+      "id": "tt0107454",
+      "type": "movie",
+      "name": "Łowca. Ostatnie starcie",
+      "posterShape": "poster",
+      "description": "✨ AI Pick: Klasyczne polskie kino młodzieżowe o chłopcu pasjonującym się grami komputerowymi.\n\n🎙️ Polski oryginał\n\nJanik jest zapalonym graczem gier komputerowych. Jego ojciec jest biznesmenem i nie ma czasu zbyt wiele czasu dla syna. Pewnego dnia w ich życiu pojawiają się Thorn i Gaeth, dwa czarne charaktery, które określają siebie jako przedstawicieli",
+      "poster": "https://image.tmdb.org/t/p/w500/3FfQwXlNsxNMOXM89EiSQOosZLP.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/c6R3YYE2enO5rhxJAV65DRNMlcQ.jpg",
+      "releaseInfo": "1994",
+      "imdbRating": "4.0",
+      "genres": [
+        "Familijny",
+        "Sci-Fi",
+        "film TV"
+      ]
+    },
+    {
       "id": "tt0105430",
       "type": "movie",
       "name": "Smacznego, telewizorku",
@@ -13,6 +29,21 @@
         "Komedia",
         "Familijny",
         "Sci-Fi"
+      ]
+    },
+    {
+      "id": "tt0098058",
+      "type": "movie",
+      "name": "Pan Samochodzik i praskie tajemnice",
+      "posterShape": "poster",
+      "description": "🎙️ Polski oryginał\n\nW młodzieżowej konwencji przygody pana Samochodzika w Pradze - osnute na intrydze związanej z postacią Davida Katza.",
+      "poster": "https://image.tmdb.org/t/p/w500/ckc87DS3IINVcRoEsYcAA4mgsIj.jpg",
+      "releaseInfo": "1989",
+      "imdbRating": "4.6",
+      "genres": [
+        "Familijny",
+        "Sci-Fi",
+        "Przygodowy"
       ]
     },
     {
@@ -35,36 +66,39 @@
       ]
     },
     {
-      "id": "tt0098058",
+      "id": "tt14883538",
       "type": "movie",
-      "name": "Pan Samochodzik i praskie tajemnice",
+      "name": "Arco",
       "posterShape": "poster",
-      "description": "🎙️ Polski oryginał\n\nW młodzieżowej konwencji przygody pana Samochodzika w Pradze - osnute na intrydze związanej z postacią Davida Katza.",
-      "poster": "https://image.tmdb.org/t/p/w500/ckc87DS3IINVcRoEsYcAA4mgsIj.jpg",
-      "releaseInfo": "1989",
-      "imdbRating": "4.6",
+      "description": "🎙️ PL dubbing prawdopodobny · 📺 CANAL+, Polsat Box Go, Player\n\nA co jeśli tęcze byłyby mężczyznami i kobietami z przyszłości, którzy przybyli, aby obserwować przeszłość? Dziesięcioletni Arco żyje w odległej przyszłości, w roku 2932. Podczas swojego pierwszego lotu w tęczowym kombinezonie zbacza z kursu",
+      "poster": "https://image.tmdb.org/t/p/w500/chOWYb1m95QKVWg4R1cydCDkYVv.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/7qSUxLjtgU97nSGNzvw8rdNJ0FT.jpg",
+      "releaseInfo": "2025",
+      "imdbRating": "7.2",
       "genres": [
+        "Przygodowy",
+        "Animacja",
         "Familijny",
-        "Sci-Fi",
-        "Przygodowy"
+        "Sci-Fi"
       ]
     },
     {
-      "id": "tt4900148",
+      "id": "tt10548944",
       "type": "movie",
-      "name": "Elio",
+      "name": "Młodzi Tytani: Akcja! kontra Młodzi Tytani",
       "posterShape": "poster",
-      "description": "🔊 PL dubbing lub lektor\n\nElio, słabszy zawodnik z bujną wyobraźnią, zostaje nieumyślnie przesłany do Komuny, międzyplanetarnej organizacji zrzeszającej przedstawicieli z odległych galaktyk. Elio, błędnie zidentyfikowany jako ambasador Ziemi w reszcie wszechświata i",
-      "poster": "https://image.tmdb.org/t/p/w500/wV8V92x1Tp1FDSMAHjRC6RGFiSn.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/ukPu5xYOBAnh5H46uK4aQOirW2b.jpg",
-      "releaseInfo": "2025",
-      "imdbRating": "6.6",
+      "description": "🎙️ PL dubbing prawdopodobny · 📺 Premiery Canal+\n\nThe comedic modern-day quintet takes on their 2003 counterparts when villains from each of their worlds join forces to pit the two Titan teams against each other. They'll need to set aside their differences and work together to combat Trigo",
+      "poster": "https://image.tmdb.org/t/p/w500/GWJEdzVC9aOBSOMF9NHodYxSsE.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/iHGukqqDLWSPE6HeJF4fob6r1D7.jpg",
+      "releaseInfo": "2019",
+      "imdbRating": "6.8",
       "genres": [
+        "Akcja",
         "Animacja",
-        "Przygodowy",
-        "Sci-Fi",
+        "Komedia",
         "Familijny",
-        "Komedia"
+        "Fantasy",
+        "Sci-Fi"
       ]
     },
     {
@@ -104,19 +138,19 @@
       ]
     },
     {
-      "id": "tt0107454",
+      "id": "tt11655566",
       "type": "movie",
-      "name": "Łowca. Ostatnie starcie",
+      "name": "Lilo i Stich",
       "posterShape": "poster",
-      "description": "🎙️ Polski oryginał\n\nJanik jest zapalonym graczem gier komputerowych. Jego ojciec jest biznesmenem i nie ma czasu zbyt wiele czasu dla syna. Pewnego dnia w ich życiu pojawiają się Thorn i Gaeth, dwa czarne charaktery, które określają siebie jako przedstawicieli",
-      "poster": "https://image.tmdb.org/t/p/w500/3FfQwXlNsxNMOXM89EiSQOosZLP.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/c6R3YYE2enO5rhxJAV65DRNMlcQ.jpg",
-      "releaseInfo": "1994",
-      "imdbRating": "4.0",
+      "description": "📝 PL lektor lub napisy\n\nSzalenie zabawna i wzruszająca historia samotnej dziewczyny z Hawajów i zbiegłego kosmity, który pomaga jej pojednać się z rozbitą rodziną.",
+      "poster": "https://image.tmdb.org/t/p/w500/bsvtqtXdlO5i7sdt0igQyu40OqF.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/7Zx3wDG5bBtcfk8lcnCWDOLM4Y4.jpg",
+      "releaseInfo": "2025",
+      "imdbRating": "6.7",
       "genres": [
         "Familijny",
         "Sci-Fi",
-        "film TV"
+        "Komedia"
       ]
     },
     {
@@ -137,35 +171,20 @@
       ]
     },
     {
-      "id": "tt14883538",
+      "id": "tt4900148",
       "type": "movie",
-      "name": "Arco",
+      "name": "Elio",
       "posterShape": "poster",
-      "description": "🎙️ PL dubbing prawdopodobny · 📺 CANAL+, Polsat Box Go, Player\n\nA co jeśli tęcze byłyby mężczyznami i kobietami z przyszłości, którzy przybyli, aby obserwować przeszłość? Dziesięcioletni Arco żyje w odległej przyszłości, w roku 2932. Podczas swojego pierwszego lotu w tęczowym kombinezonie zbacza z kursu",
-      "poster": "https://image.tmdb.org/t/p/w500/chOWYb1m95QKVWg4R1cydCDkYVv.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/7qSUxLjtgU97nSGNzvw8rdNJ0FT.jpg",
+      "description": "🔊 PL dubbing lub lektor\n\nElio, słabszy zawodnik z bujną wyobraźnią, zostaje nieumyślnie przesłany do Komuny, międzyplanetarnej organizacji zrzeszającej przedstawicieli z odległych galaktyk. Elio, błędnie zidentyfikowany jako ambasador Ziemi w reszcie wszechświata i",
+      "poster": "https://image.tmdb.org/t/p/w500/wV8V92x1Tp1FDSMAHjRC6RGFiSn.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/ukPu5xYOBAnh5H46uK4aQOirW2b.jpg",
       "releaseInfo": "2025",
-      "imdbRating": "7.2",
+      "imdbRating": "6.6",
       "genres": [
-        "Przygodowy",
         "Animacja",
-        "Familijny",
-        "Sci-Fi"
-      ]
-    },
-    {
-      "id": "tt11655566",
-      "type": "movie",
-      "name": "Lilo i Stich",
-      "posterShape": "poster",
-      "description": "📝 PL lektor lub napisy\n\nSzalenie zabawna i wzruszająca historia samotnej dziewczyny z Hawajów i zbiegłego kosmity, który pomaga jej pojednać się z rozbitą rodziną.",
-      "poster": "https://image.tmdb.org/t/p/w500/bsvtqtXdlO5i7sdt0igQyu40OqF.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/7Zx3wDG5bBtcfk8lcnCWDOLM4Y4.jpg",
-      "releaseInfo": "2025",
-      "imdbRating": "6.7",
-      "genres": [
-        "Familijny",
+        "Przygodowy",
         "Sci-Fi",
+        "Familijny",
         "Komedia"
       ]
     },
@@ -188,25 +207,6 @@
       ]
     },
     {
-      "id": "tt10548944",
-      "type": "movie",
-      "name": "Młodzi Tytani: Akcja! kontra Młodzi Tytani",
-      "posterShape": "poster",
-      "description": "🎙️ PL dubbing prawdopodobny · 📺 Premiery Canal+\n\nThe comedic modern-day quintet takes on their 2003 counterparts when villains from each of their worlds join forces to pit the two Titan teams against each other. They'll need to set aside their differences and work together to combat Trigo",
-      "poster": "https://image.tmdb.org/t/p/w500/GWJEdzVC9aOBSOMF9NHodYxSsE.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/iHGukqqDLWSPE6HeJF4fob6r1D7.jpg",
-      "releaseInfo": "2019",
-      "imdbRating": "6.8",
-      "genres": [
-        "Akcja",
-        "Animacja",
-        "Komedia",
-        "Familijny",
-        "Fantasy",
-        "Sci-Fi"
-      ]
-    },
-    {
       "id": "tt3919322",
       "type": "movie",
       "name": "Scooby Doo i Frankenstrachy",
@@ -222,6 +222,23 @@
         "Tajemnica",
         "Komedia",
         "Sci-Fi"
+      ]
+    },
+    {
+      "id": "tt3794354",
+      "type": "movie",
+      "name": "Sonic. Szybki jak błyskawica",
+      "posterShape": "poster",
+      "description": "🔊 PL dubbing lub lektor · 📺 Netflix, SkyShowtime, CDA Premium\n\nNajszybsze na świecie, pewne siebie i nieco bezczelne humanoidalne stworzenie przeżywa kolejne przygody na Ziemi. Sonic, będąc jeszcze dzieckiem, przyciąga niechcianą uwagę na swoje nadprzyrodzone zdolności. Wkrótce staje się ofiarą zamasko",
+      "poster": "https://image.tmdb.org/t/p/w500/f3sbTJHAGjtKV3P96VYCUZv56N8.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/stmYfCUGd8Iy6kAMBr6AmWqx8Bq.jpg",
+      "releaseInfo": "2020",
+      "imdbRating": "6.5",
+      "genres": [
+        "Akcja",
+        "Sci-Fi",
+        "Komedia",
+        "Familijny"
       ]
     }
   ]

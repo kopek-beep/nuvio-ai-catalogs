@@ -1,18 +1,17 @@
 {
   "metas": [
     {
-      "id": "tt39384300",
+      "id": "tt33399671",
       "type": "movie",
-      "name": "Mniej obcy",
+      "name": "Kaszpirowski",
       "posterShape": "poster",
-      "description": "✨ AI Pick: Poruszający dramat osadzony w realiach stanu wojennego 1983 roku, bez upiększeń komunistycznej szarości.\n\nPolska, 1983 rok. Lider zespołu Lady Pank, Jan Borysewicz, wchodzi na scenę wbrew zakazowi komunistycznej milicji, która chce ocenzurować jego utwór. Koncert zostaje przerwany, a muzycy aresztowani. Akcja cofa się w czasie, by pokazać, jak",
-      "poster": "https://image.tmdb.org/t/p/w500/hQaLRcJhByvqQhGw4DaTZuJCzej.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/kKoviQTDH6p9a37CfNoKscxMg4Z.jpg",
+      "description": "U szczytu swojej popularności dr Anatolij Kaszpirowski stał się jedną z najbardziej rozpoznawalnych twarzy telewizji w całym bloku sowieckim. Jego telewizyjne seanse uzdrawiania biły rekordy oglądalności, przyciągając setki milionów widzów.",
+      "poster": "https://image.tmdb.org/t/p/w500/qBr9Tc4DdVJoX1i0sva4i1xDAxA.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/wCflOMmkSd8MKJbga8ZpfoEOAWw.jpg",
       "releaseInfo": "2026",
-      "imdbRating": "6.2",
+      "imdbRating": "8.5",
       "genres": [
-        "Dramat",
-        "Muzyczny"
+        "Dokumentalny"
       ]
     },
     {
@@ -20,7 +19,7 @@
       "type": "movie",
       "name": "Lalka",
       "posterShape": "poster",
-      "description": "✨ AI Pick: Nowa adaptacja klasycznej powieści obyczajowej, ukazująca surowe podziały społeczne i cynizm XIX-wiecznej Warszawy.\n\nWarszawa końca XIX wieku. Serce Stanisława Wokulskiego owładnięte jest szaloną miłością do Izabeli Łęckiej. Dzięki fortunie zdobytej na wojnie, powraca do kraju i postanawia wejść do świata wyższych sfer, aby zdobyć rękę ukochanej. Wkracza",
+      "description": "Warszawa końca XIX wieku. Serce Stanisława Wokulskiego owładnięte jest szaloną miłością do Izabeli Łęckiej. Dzięki fortunie zdobytej na wojnie, powraca do kraju i postanawia wejść do świata wyższych sfer, aby zdobyć rękę ukochanej. Wkracza",
       "poster": "https://image.tmdb.org/t/p/w500/6vN4ppExgYQXuCeyXkrEfnvTqIT.jpg",
       "background": "https://image.tmdb.org/t/p/w1280/cT0Beeme1WVc4udpfg9t0stX05s.jpg",
       "releaseInfo": "2026",
@@ -28,6 +27,21 @@
       "genres": [
         "Romans",
         "Dramat"
+      ]
+    },
+    {
+      "id": "tt39384300",
+      "type": "movie",
+      "name": "Mniej obcy",
+      "posterShape": "poster",
+      "description": "Polska, 1983 rok. Lider zespołu Lady Pank, Jan Borysewicz, wchodzi na scenę wbrew zakazowi komunistycznej milicji, która chce ocenzurować jego utwór. Koncert zostaje przerwany, a muzycy aresztowani. Akcja cofa się w czasie, by pokazać, jak",
+      "poster": "https://image.tmdb.org/t/p/w500/hQaLRcJhByvqQhGw4DaTZuJCzej.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/kKoviQTDH6p9a37CfNoKscxMg4Z.jpg",
+      "releaseInfo": "2026",
+      "imdbRating": "6.2",
+      "genres": [
+        "Dramat",
+        "Muzyczny"
       ]
     }
   ]

@@ -1,28 +1,11 @@
 {
   "metas": [
     {
-      "id": "tt1626038",
-      "type": "series",
-      "name": "Avengers: Potęga i Moc",
-      "posterShape": "poster",
-      "description": "✨ AI Pick: Najwięksi superbohaterowie Marvela łączą siły w obronie świata.\n\n[Anulowany · 2 sez.] · 🔊 PL dubbing lub lektor\n\nGrupa superbohaterów łączy siły, aby bronić świat przed niebezpieczeństwami nadchodzącymi z różnych stron.",
-      "poster": "https://image.tmdb.org/t/p/w500/muj6ersYF2bnbdDQUOAHkeGmCZK.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/vgPDKfOerEyF260CvozVEWj9T8n.jpg",
-      "releaseInfo": "2010",
-      "imdbRating": "8.3",
-      "genres": [
-        "Akcja i Przygoda",
-        "Animacja",
-        "Sci-Fi & Fantasy",
-        "Familijny"
-      ]
-    },
-    {
       "id": "tt0086817",
       "type": "series",
       "name": "Transformerzy",
       "posterShape": "poster",
-      "description": "✨ AI Pick: Klasyczny konflikt robotów: Autoboty kontra Decepticony!\n\n[Zakończony · 4 sez.] · 🔊 PL dubbing lub lektor\n\nDecepticony i Autoboty to dwa zwaśnione rody robotów. Walczą ze sobą od pokoleń. Każdy Decepticon to uosobienie zła. Autoboty z kolei stoją po stronie dobra. Decepticonom przewodzi okrutny i zły Megatron, z kolei dowódcą Autobotów jest Opti",
+      "description": "✨ AI Pick: Autoboty kontra Decepticony – legendarne starcia potężnych robotów pełne emocjonującej akcji.\n\n[Zakończony · 4 sez.] · 🔊 PL dubbing lub lektor\n\nDecepticony i Autoboty to dwa zwaśnione rody robotów. Walczą ze sobą od pokoleń. Każdy Decepticon to uosobienie zła. Autoboty z kolei stoją po stronie dobra. Decepticonom przewodzi okrutny i zły Megatron, z kolei dowódcą Autobotów jest Opti",
       "poster": "https://image.tmdb.org/t/p/w500/h0BLnOet7BtgrDpkU5KSSmiqQTg.jpg",
       "background": "https://image.tmdb.org/t/p/w1280/1XpTPpBDqMrP1USdJIiH2oBd7UU.jpg",
       "releaseInfo": "1984",
@@ -35,11 +18,81 @@
       ]
     },
     {
+      "id": "tt1626038",
+      "type": "series",
+      "name": "Avengers: Potęga i Moc",
+      "posterShape": "poster",
+      "description": "✨ AI Pick: Najpotężniejsi bohaterowie Marvela łączą siły w epickich starciach ze złoczyńcami.\n\n[Anulowany · 2 sez.] · 🔊 PL dubbing lub lektor\n\nGrupa superbohaterów łączy siły, aby bronić świat przed niebezpieczeństwami nadchodzącymi z różnych stron.",
+      "poster": "https://image.tmdb.org/t/p/w500/muj6ersYF2bnbdDQUOAHkeGmCZK.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/vgPDKfOerEyF260CvozVEWj9T8n.jpg",
+      "releaseInfo": "2010",
+      "imdbRating": "8.3",
+      "genres": [
+        "Akcja i Przygoda",
+        "Animacja",
+        "Sci-Fi & Fantasy",
+        "Familijny"
+      ]
+    },
+    {
+      "id": "tt36985473",
+      "type": "series",
+      "name": "Cudownie dziwny świat Gumballa",
+      "posterShape": "poster",
+      "description": "✨ AI Pick: Szalony świat Elmore, gdzie prawa fizyki nie istnieją – absolutny hit komediowy.\n\n[W trakcie · 2 sez.] · 🔊 PL dubbing lub lektor\n\nNadszedł czas na powrót do Elmore – miasta, w którym prawa rzeczywistości to tylko żart, a życie rodzinne wymyka się wszelkim schematom. Gumball Watterson wciąga w wir przygód swojego brata Darwina, siostrę Anais i resztę ekscentrycznych mi",
+      "poster": "https://image.tmdb.org/t/p/w500/trI8cgk65G63ecmjnL5Nxrrllmj.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/xkhniKa1PGj78h3T9xDuV9jG8ZB.jpg",
+      "releaseInfo": "2025",
+      "imdbRating": "8.5",
+      "genres": [
+        "Animacja",
+        "Familijny",
+        "Komedia",
+        "Sci-Fi & Fantasy"
+      ]
+    },
+    {
+      "id": "tt0101076",
+      "type": "series",
+      "name": "Dzielny Agent Kaczor",
+      "posterShape": "poster",
+      "description": "✨ AI Pick: Tajemniczy obrońca miasta rusza do walki z przestępczością w pełnym akcji serialu Disneya.\n\n[Zakończony · 3 sez.] · 🔊 PL dubbing lub lektor\n\nW mieście ST. Canard panuję ogromna przestępczość. Policja słabo radzi sobie w walce z nią, ale na szczęście mieszkańców chroni dzielny Darkwing Duck (Agent Kaczor). Pomagają mu: pilot Śmigacz i córka Gosalyn.",
+      "poster": "https://image.tmdb.org/t/p/w500/3XXBSXeIBpZK8wkvtCIdyWUK7Mj.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/kijrwXzg2LayIFUJIreIgT1iyeh.jpg",
+      "releaseInfo": "1991",
+      "imdbRating": "7.6",
+      "genres": [
+        "Akcja i Przygoda",
+        "Animacja",
+        "Komedia",
+        "Familijny",
+        "Sci-Fi & Fantasy"
+      ]
+    },
+    {
+      "id": "tt3061046",
+      "type": "series",
+      "name": "Steven Universe",
+      "posterShape": "poster",
+      "description": "[Zakończony · 5 sez.] · 🔊 PL dubbing lub lektor\n\nSerial przygodowy przedstawiający perypetie Stevena – chłopca, którym opiekują się trzy magiczne wojowniczki zwane Kryształowymi Klejnotami. Dziewczyny odpowiadają za bezpieczeństwo ludzkości. Dzięki magicznym kamieniom osadzonym w ich ciał",
+      "poster": "https://image.tmdb.org/t/p/w500/8zRstOgaipruJPlsHK2diMx4lPy.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/e5YSF0Inv9eL77jv2WQtNOOB3Bg.jpg",
+      "releaseInfo": "2013",
+      "imdbRating": "8.1",
+      "genres": [
+        "Animacja",
+        "Akcja i Przygoda",
+        "Komedia",
+        "Sci-Fi & Fantasy",
+        "Familijny"
+      ]
+    },
+    {
       "id": "tt1660055",
       "type": "series",
       "name": "Scooby-Doo i Brygada Detektywów",
       "posterShape": "poster",
-      "description": "✨ AI Pick: Zagadki detektywistyczne z Scooby-Doo i Tajemniczą Spółką.\n\n[Zakończony · 2 sez.] · 🔊 PL dubbing lub lektor\n\nKu rozpaczy rodziców, mających własne plany na przyszłość dzieci, 'Tajemnicza Spółka', czyli Fred, Daphne, Velma, Kudłaty i Scooby, wplątują się w kolejną niezwykłą przygodę. Przyjaciele odnajdują liczne wskazówki, mające pomóc im w rozwiąz",
+      "description": "[Zakończony · 2 sez.] · 🔊 PL dubbing lub lektor\n\nKu rozpaczy rodziców, mających własne plany na przyszłość dzieci, 'Tajemnicza Spółka', czyli Fred, Daphne, Velma, Kudłaty i Scooby, wplątują się w kolejną niezwykłą przygodę. Przyjaciele odnajdują liczne wskazówki, mające pomóc im w rozwiąz",
       "poster": "https://image.tmdb.org/t/p/w500/AgmF1IsPobhlbfCtDmIEZE89BpX.jpg",
       "background": "https://image.tmdb.org/t/p/w1280/2VvLk11UlmdHFPQkDgm4KPSjLrs.jpg",
       "releaseInfo": "2010",
@@ -53,37 +106,21 @@
       ]
     },
     {
-      "id": "tt36985473",
+      "id": "tt0088528",
       "type": "series",
-      "name": "Cudownie dziwny świat Gumballa",
+      "name": "Gumisie",
       "posterShape": "poster",
-      "description": "✨ AI Pick: Nowe, zwariowane perypetie w szalonym mieście Elmore.\n\n[W trakcie · 2 sez.] · 🔊 PL dubbing lub lektor\n\nNadszedł czas na powrót do Elmore – miasta, w którym prawa rzeczywistości to tylko żart, a życie rodzinne wymyka się wszelkim schematom. Gumball Watterson wciąga w wir przygód swojego brata Darwina, siostrę Anais i resztę ekscentrycznych mi",
-      "poster": "https://image.tmdb.org/t/p/w500/trI8cgk65G63ecmjnL5Nxrrllmj.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/xkhniKa1PGj78h3T9xDuV9jG8ZB.jpg",
-      "releaseInfo": "2025",
-      "imdbRating": "8.5",
+      "description": "✨ AI Pick: Kultowa bajka o przygodach skaczących Gumisiów broniących królestwa przed księciem Igthornem.\n\n[Zakończony · 6 sez.] · 🔊 PL dubbing lub lektor\n\nKreskówka opowiada o przygodach siedmiu Gumisiów, zamieszkujących swój rodzinny dom – Gumisiową Dolinę. Akcja toczy się w bliżej nieokreślonym europejskim średniowieczu. Gumisie znajdują się w centrum dziwnych i niezwykłych wydarzeń, jakie",
+      "poster": "https://image.tmdb.org/t/p/w500/wBghLlfLO4FZtX2MfPiihsXKhmg.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/Ab6nBFxS8TCiYhFCoqe2ue7qEb6.jpg",
+      "releaseInfo": "1985",
+      "imdbRating": "7.5",
       "genres": [
         "Animacja",
         "Familijny",
-        "Komedia",
-        "Sci-Fi & Fantasy"
-      ]
-    },
-    {
-      "id": "tt0235918",
-      "type": "series",
-      "name": "Wróżkowie chrzestni",
-      "posterShape": "poster",
-      "description": "[Zakończony · 10 sez.] · 🔊 PL dubbing lub lektor\n\nAkcja toczy się w miasteczku zwanym Mrokowo. Tytułowy bohater Timmy Turner musi usługiwać swoim rodzicom oraz wrednej opiekunce Vicky. Na szczęście Timmym opiekuje się wróżka Wanda i jej mąż Cosmo. Spełniają oni zachcianki Timmy’ego, jednak",
-      "poster": "https://image.tmdb.org/t/p/w500/3ryMj7tIvVtiXyI2tLvHYTjOjq4.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/pDT10nmEBz9RYCV0chJLniLfT5D.jpg",
-      "releaseInfo": "2001",
-      "imdbRating": "7.2",
-      "genres": [
-        "Animacja",
-        "Komedia",
+        "Kids",
         "Sci-Fi & Fantasy",
-        "Kids"
+        "Akcja i Przygoda"
       ]
     },
     {
@@ -105,6 +142,23 @@
       ]
     },
     {
+      "id": "tt0235918",
+      "type": "series",
+      "name": "Wróżkowie chrzestni",
+      "posterShape": "poster",
+      "description": "[Zakończony · 10 sez.] · 🔊 PL dubbing lub lektor\n\nAkcja toczy się w miasteczku zwanym Mrokowo. Tytułowy bohater Timmy Turner musi usługiwać swoim rodzicom oraz wrednej opiekunce Vicky. Na szczęście Timmym opiekuje się wróżka Wanda i jej mąż Cosmo. Spełniają oni zachcianki Timmy’ego, jednak",
+      "poster": "https://image.tmdb.org/t/p/w500/3ryMj7tIvVtiXyI2tLvHYTjOjq4.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/pDT10nmEBz9RYCV0chJLniLfT5D.jpg",
+      "releaseInfo": "2001",
+      "imdbRating": "7.2",
+      "genres": [
+        "Animacja",
+        "Komedia",
+        "Sci-Fi & Fantasy",
+        "Kids"
+      ]
+    },
+    {
       "id": "tt0081933",
       "type": "series",
       "name": "Smerfy",
@@ -123,39 +177,21 @@
       ]
     },
     {
-      "id": "tt0101076",
+      "id": "tt0213363",
       "type": "series",
-      "name": "Dzielny Agent Kaczor",
+      "name": "Oggy i karaluchy",
       "posterShape": "poster",
-      "description": "[Zakończony · 3 sez.] · 🔊 PL dubbing lub lektor\n\nW mieście ST. Canard panuję ogromna przestępczość. Policja słabo radzi sobie w walce z nią, ale na szczęście mieszkańców chroni dzielny Darkwing Duck (Agent Kaczor). Pomagają mu: pilot Śmigacz i córka Gosalyn.",
-      "poster": "https://image.tmdb.org/t/p/w500/3XXBSXeIBpZK8wkvtCIdyWUK7Mj.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/kijrwXzg2LayIFUJIreIgT1iyeh.jpg",
-      "releaseInfo": "1991",
-      "imdbRating": "7.6",
-      "genres": [
-        "Akcja i Przygoda",
-        "Animacja",
-        "Komedia",
-        "Familijny",
-        "Sci-Fi & Fantasy"
-      ]
-    },
-    {
-      "id": "tt0088528",
-      "type": "series",
-      "name": "Gumisie",
-      "posterShape": "poster",
-      "description": "[Zakończony · 6 sez.] · 🔊 PL dubbing lub lektor\n\nKreskówka opowiada o przygodach siedmiu Gumisiów, zamieszkujących swój rodzinny dom – Gumisiową Dolinę. Akcja toczy się w bliżej nieokreślonym europejskim średniowieczu. Gumisie znajdują się w centrum dziwnych i niezwykłych wydarzeń, jakie",
-      "poster": "https://image.tmdb.org/t/p/w500/wBghLlfLO4FZtX2MfPiihsXKhmg.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/Ab6nBFxS8TCiYhFCoqe2ue7qEb6.jpg",
-      "releaseInfo": "1985",
+      "description": "[W trakcie · 8 sez.] · 🔊 PL dubbing lub lektor\n\nNiezwykle zabawna opowieść o Oggy'm, który jest spokojnym, grubym kotem. Marzy on o leżeniu na swojej różowej poduszce i oglądaniu zabawnych programów w telewizji. Niestesty w idylli przeszkadza mu trzech rozrabiajacych w jego domku karaluc",
+      "poster": "https://image.tmdb.org/t/p/w500/lTMXcC62uabRzDDWQyWcz1AbsLm.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/fVO7r9tAnauny8DAqbetlQ1tVtu.jpg",
+      "releaseInfo": "1999",
       "imdbRating": "7.5",
       "genres": [
         "Animacja",
+        "Komedia",
         "Familijny",
-        "Kids",
-        "Sci-Fi & Fantasy",
-        "Akcja i Przygoda"
+        "Akcja i Przygoda",
+        "Sci-Fi & Fantasy"
       ]
     },
     {
@@ -194,24 +230,6 @@
       ]
     },
     {
-      "id": "tt3061046",
-      "type": "series",
-      "name": "Steven Universe",
-      "posterShape": "poster",
-      "description": "[Zakończony · 5 sez.] · 🔊 PL dubbing lub lektor\n\nSerial przygodowy przedstawiający perypetie Stevena – chłopca, którym opiekują się trzy magiczne wojowniczki zwane Kryształowymi Klejnotami. Dziewczyny odpowiadają za bezpieczeństwo ludzkości. Dzięki magicznym kamieniom osadzonym w ich ciał",
-      "poster": "https://image.tmdb.org/t/p/w500/8zRstOgaipruJPlsHK2diMx4lPy.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/e5YSF0Inv9eL77jv2WQtNOOB3Bg.jpg",
-      "releaseInfo": "2013",
-      "imdbRating": "8.1",
-      "genres": [
-        "Animacja",
-        "Akcja i Przygoda",
-        "Komedia",
-        "Sci-Fi & Fantasy",
-        "Familijny"
-      ]
-    },
-    {
       "id": "tt0220880",
       "type": "series",
       "name": "Chojrak - tchórzliwy pies",
@@ -230,6 +248,22 @@
       ]
     },
     {
+      "id": "tt0799922",
+      "type": "series",
+      "name": "Czarodzieje z Waverly Place",
+      "posterShape": "poster",
+      "description": "[Zakończony · 4 sez.] · 🔊 PL dubbing lub lektor\n\nAlex, Justin i Max Russo nie są zwykłymi nastolatkami – w tajemnicy szkolą się na czarodziejów!",
+      "poster": "https://image.tmdb.org/t/p/w500/4g6y92Y0Zq2eY1r982Aj152LceE.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/7CVy5uTj3JNF8wqb2VnfQdjL07V.jpg",
+      "releaseInfo": "2007",
+      "imdbRating": "7.0",
+      "genres": [
+        "Komedia",
+        "Sci-Fi & Fantasy",
+        "Kids"
+      ]
+    },
+    {
       "id": "tt7736544",
       "type": "series",
       "name": "3 nie z tej ziemi: Opowieści z Arkadii",
@@ -243,24 +277,6 @@
         "Animacja",
         "Familijny",
         "Komedia",
-        "Sci-Fi & Fantasy"
-      ]
-    },
-    {
-      "id": "tt0213363",
-      "type": "series",
-      "name": "Oggy i karaluchy",
-      "posterShape": "poster",
-      "description": "[W trakcie · 8 sez.] · 🔊 PL dubbing lub lektor\n\nNiezwykle zabawna opowieść o Oggy'm, który jest spokojnym, grubym kotem. Marzy on o leżeniu na swojej różowej poduszce i oglądaniu zabawnych programów w telewizji. Niestesty w idylli przeszkadza mu trzech rozrabiajacych w jego domku karaluc",
-      "poster": "https://image.tmdb.org/t/p/w500/lTMXcC62uabRzDDWQyWcz1AbsLm.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/fVO7r9tAnauny8DAqbetlQ1tVtu.jpg",
-      "releaseInfo": "1999",
-      "imdbRating": "7.5",
-      "genres": [
-        "Animacja",
-        "Komedia",
-        "Familijny",
-        "Akcja i Przygoda",
         "Sci-Fi & Fantasy"
       ]
     },
@@ -283,34 +299,21 @@
       ]
     },
     {
-      "id": "tt1875596",
+      "id": "tt4196822",
       "type": "series",
-      "name": "Miś Uszatek",
+      "name": "Dzielna Mysz",
       "posterShape": "poster",
-      "description": "[Zakończony · 9 sez.] · 🎙️ Polski oryginał\n\nSerial animowany opowiada o przygodach Misia Uszatka i jego przyjaciół, którym przytrafiają się różne często niespodziewane przygody. Każdy odcinek kończy się morałem skierowanym do dzieci, który jest podsumowaniem danej historii.",
-      "poster": "https://image.tmdb.org/t/p/w500/bJfiUDIAA7495HA5z1FbUM1EX8R.jpg",
-      "releaseInfo": "1975",
-      "imdbRating": "7.2",
-      "genres": [
-        "Familijny",
-        "Animacja",
-        "Sci-Fi & Fantasy"
-      ]
-    },
-    {
-      "id": "tt0799922",
-      "type": "series",
-      "name": "Czarodzieje z Waverly Place",
-      "posterShape": "poster",
-      "description": "[Zakończony · 4 sez.] · 🔊 PL dubbing lub lektor\n\nAlex, Justin i Max Russo nie są zwykłymi nastolatkami – w tajemnicy szkolą się na czarodziejów!",
-      "poster": "https://image.tmdb.org/t/p/w500/4g6y92Y0Zq2eY1r982Aj152LceE.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/7CVy5uTj3JNF8wqb2VnfQdjL07V.jpg",
-      "releaseInfo": "2007",
-      "imdbRating": "7.0",
+      "description": "[Zakończony · 2 sez.] · 🎙️ PL dubbing prawdopodobny · 📺 Netflix\n\nNajlepszy superszpieg na świecie powraca, aby uratować świat z pomocą niezdarnego chomika Pimpka i najnowocześniejszych gadżetów.",
+      "poster": "https://image.tmdb.org/t/p/w500/cnWr5XFOPaiIwJfx2MCj3MEQtsL.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/liZQKrvwpufe1F9HREK7awIjyMN.jpg",
+      "releaseInfo": "2015",
+      "imdbRating": "7.1",
       "genres": [
         "Komedia",
-        "Sci-Fi & Fantasy",
-        "Kids"
+        "Animacja",
+        "Familijny",
+        "Akcja i Przygoda",
+        "Sci-Fi & Fantasy"
       ]
     },
     {
@@ -349,6 +352,21 @@
       ]
     },
     {
+      "id": "tt1875596",
+      "type": "series",
+      "name": "Miś Uszatek",
+      "posterShape": "poster",
+      "description": "[Zakończony · 9 sez.] · 🎙️ Polski oryginał\n\nSerial animowany opowiada o przygodach Misia Uszatka i jego przyjaciół, którym przytrafiają się różne często niespodziewane przygody. Każdy odcinek kończy się morałem skierowanym do dzieci, który jest podsumowaniem danej historii.",
+      "poster": "https://image.tmdb.org/t/p/w500/bJfiUDIAA7495HA5z1FbUM1EX8R.jpg",
+      "releaseInfo": "1975",
+      "imdbRating": "7.2",
+      "genres": [
+        "Familijny",
+        "Animacja",
+        "Sci-Fi & Fantasy"
+      ]
+    },
+    {
       "id": "tt13979288",
       "type": "series",
       "name": "Kajko i Kokosz",
@@ -364,58 +382,6 @@
         "Sci-Fi & Fantasy",
         "Komedia",
         "Akcja i Przygoda"
-      ]
-    },
-    {
-      "id": "tt4196822",
-      "type": "series",
-      "name": "Dzielna Mysz",
-      "posterShape": "poster",
-      "description": "[Zakończony · 2 sez.] · 🎙️ PL dubbing prawdopodobny · 📺 Netflix\n\nNajlepszy superszpieg na świecie powraca, aby uratować świat z pomocą niezdarnego chomika Pimpka i najnowocześniejszych gadżetów.",
-      "poster": "https://image.tmdb.org/t/p/w500/cnWr5XFOPaiIwJfx2MCj3MEQtsL.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/liZQKrvwpufe1F9HREK7awIjyMN.jpg",
-      "releaseInfo": "2015",
-      "imdbRating": "7.1",
-      "genres": [
-        "Komedia",
-        "Animacja",
-        "Familijny",
-        "Akcja i Przygoda",
-        "Sci-Fi & Fantasy"
-      ]
-    },
-    {
-      "id": "tt7741824",
-      "type": "series",
-      "name": "Dzieciak rządzi: Znowu w grze",
-      "posterShape": "poster",
-      "description": "[Zakończony · 4 sez.] · 🎙️ PL dubbing prawdopodobny · 📺 Netflix\n\nSzef Bobas zaprasza do firmy swojego starszego brata, Tima, aby nauczyć go, jak się robi biznes.",
-      "poster": "https://image.tmdb.org/t/p/w500/lxMImE2gBiE4KUA87CGu18yguBd.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/ry3j5NEF72tMezdEomGrVXb6pFB.jpg",
-      "releaseInfo": "2018",
-      "imdbRating": "6.4",
-      "genres": [
-        "Animacja",
-        "Akcja i Przygoda",
-        "Komedia",
-        "Kids",
-        "Sci-Fi & Fantasy"
-      ]
-    },
-    {
-      "id": "tt10684374",
-      "type": "series",
-      "name": "Molly i Duch",
-      "posterShape": "poster",
-      "description": "[Zakończony · 2 sez.] · 🔊 PL dubbing lub lektor\n\nMolly McGee jest nastoletnią optymistką, która czyni świat lepszym miejscem i szerzy radość. Tymczasem kłótliwy duch Strach sieje zamęt, by uczynić świat gorszym. Klątwa Stracha przynosi odwrotny skutek i duch zostaje na zawsze związany z M",
-      "poster": "https://image.tmdb.org/t/p/w500/1o3dPBxV0bGcnNv9j0nliNPpBfi.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/p2NeKlgduO58dORS0Fim1BXVaZu.jpg",
-      "releaseInfo": "2021",
-      "imdbRating": "7.4",
-      "genres": [
-        "Animacja",
-        "Sci-Fi & Fantasy",
-        "Kids"
       ]
     },
     {
@@ -435,19 +401,32 @@
       ]
     },
     {
-      "id": "tt13623148",
+      "id": "tt0251510",
       "type": "series",
-      "name": "Ja jestem Groot",
+      "name": "Tajemnica Sagali",
       "posterShape": "poster",
-      "description": "[Anulowany · 2 sez.] · 🔊 PL dubbing lub lektor\n\nPrzygody małego Groota po wydarzeniach z pierwszej części \"Strażników Galaktyki\".",
-      "poster": "https://image.tmdb.org/t/p/w500/5fpY6t6VGiaf3ZouTzvpSJVHzR0.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/AcqVeohiVgGEFTKwjvL57YHsnGU.jpg",
-      "releaseInfo": "2022",
-      "imdbRating": "6.7",
+      "description": "[Zakończony · 1 sez.] · 🎙️ Polski oryginał\n\nBohaterami filmu są dwaj bracia mieszkający w Warszawie: Kuba i Jacek. Muszą odnaleźć siedem części tajemniczego kamienia nazywanego Sagalą. Sagala to obdarzony potężną mocą kamień, który spadł z kosmosu. Przed wiekami, gdy ziemia była raje",
+      "poster": "https://image.tmdb.org/t/p/w500/8812tDBRzSc54OP0jbXECfdSyQg.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/bx6ZdtDSzH9BMq0H2bpzeuZGYlT.jpg",
+      "releaseInfo": "1997",
+      "imdbRating": "6.8",
+      "genres": [
+        "Sci-Fi & Fantasy",
+        "Familijny"
+      ]
+    },
+    {
+      "id": "tt10684374",
+      "type": "series",
+      "name": "Molly i Duch",
+      "posterShape": "poster",
+      "description": "[Zakończony · 2 sez.] · 🔊 PL dubbing lub lektor\n\nMolly McGee jest nastoletnią optymistką, która czyni świat lepszym miejscem i szerzy radość. Tymczasem kłótliwy duch Strach sieje zamęt, by uczynić świat gorszym. Klątwa Stracha przynosi odwrotny skutek i duch zostaje na zawsze związany z M",
+      "poster": "https://image.tmdb.org/t/p/w500/1o3dPBxV0bGcnNv9j0nliNPpBfi.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/p2NeKlgduO58dORS0Fim1BXVaZu.jpg",
+      "releaseInfo": "2021",
+      "imdbRating": "7.4",
       "genres": [
         "Animacja",
-        "Komedia",
-        "Familijny",
         "Sci-Fi & Fantasy",
         "Kids"
       ]
@@ -469,20 +448,20 @@
       ]
     },
     {
-      "id": "tt7741830",
+      "id": "tt13623148",
       "type": "series",
-      "name": "Wielkie przygody Kapitana Majtasa",
+      "name": "Ja jestem Groot",
       "posterShape": "poster",
-      "description": "[Zakończony · 3 sez.] · 🎙️ PL dubbing prawdopodobny · 📺 SkyShowtime, Sky Showtime Amazon Channel\n\nCzwartoklasiści George i Harold uwielbiają robić kawały, tworzyć komiksy i zmieniać dyrektora szkoły w superbohatera w majtasach.",
-      "poster": "https://image.tmdb.org/t/p/w500/hLaK7YPB4VofyDyBcztee8CbnHH.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/oqNRZusNZkpwZ2RabA9DTyJn0zg.jpg",
-      "releaseInfo": "2018",
-      "imdbRating": "6.8",
+      "description": "[Anulowany · 2 sez.] · 🔊 PL dubbing lub lektor\n\nPrzygody małego Groota po wydarzeniach z pierwszej części \"Strażników Galaktyki\".",
+      "poster": "https://image.tmdb.org/t/p/w500/5fpY6t6VGiaf3ZouTzvpSJVHzR0.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/AcqVeohiVgGEFTKwjvL57YHsnGU.jpg",
+      "releaseInfo": "2022",
+      "imdbRating": "6.7",
       "genres": [
-        "Komedia",
         "Animacja",
+        "Komedia",
+        "Familijny",
         "Sci-Fi & Fantasy",
-        "Akcja i Przygoda",
         "Kids"
       ]
     },
@@ -503,18 +482,36 @@
       ]
     },
     {
-      "id": "tt0251510",
+      "id": "tt2712516",
       "type": "series",
-      "name": "Tajemnica Sagali",
+      "name": "Grzmotomocni",
       "posterShape": "poster",
-      "description": "[Zakończony · 1 sez.] · 🎙️ Polski oryginał\n\nBohaterami filmu są dwaj bracia mieszkający w Warszawie: Kuba i Jacek. Muszą odnaleźć siedem części tajemniczego kamienia nazywanego Sagalą. Sagala to obdarzony potężną mocą kamień, który spadł z kosmosu. Przed wiekami, gdy ziemia była raje",
-      "poster": "https://image.tmdb.org/t/p/w500/8812tDBRzSc54OP0jbXECfdSyQg.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/bx6ZdtDSzH9BMq0H2bpzeuZGYlT.jpg",
-      "releaseInfo": "1997",
-      "imdbRating": "6.8",
+      "description": "[Anulowany · 4 sez.] · 🔊 PL dubbing lub lektor · 📺 Netflix, SkyShowtime, Polsat Box Go\n\nMeet The Thundermans, a typical suburban family that happens to have astounding superpowers. At the center of the action are the 14-year-old Thunderman twins, who share the same bathroom, the same school, and the same annoying little siblin",
+      "poster": "https://image.tmdb.org/t/p/w500/1tIYEyjK1LLcX0jYK3ZouT7601o.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/7Z4mwfQGoARtNxxQEPp5hKNclJi.jpg",
+      "releaseInfo": "2013",
+      "imdbRating": "6.1",
       "genres": [
-        "Sci-Fi & Fantasy",
-        "Familijny"
+        "Akcja i Przygoda",
+        "Komedia",
+        "Familijny",
+        "Sci-Fi & Fantasy"
+      ]
+    },
+    {
+      "id": "tt36895254",
+      "type": "series",
+      "name": "Akademia Pana Kleksa: wersja rozszerzona",
+      "posterShape": "poster",
+      "description": "[Miniserial · 5 odc.] · 🎙️ Polski oryginał\n\nDwunastolatka przeżywa przygodę życia, gdy odkrywa czarodziejskie korzenie swojej rodziny i otrzymuje niezwykłe zaproszenie do akademii magii!",
+      "poster": "https://image.tmdb.org/t/p/w500/pR63pMcvJyiT7k7f8N0HA8NjP7X.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/l4KlqcpdloNOvGge0ZKeGDu8ZQO.jpg",
+      "releaseInfo": "2024",
+      "imdbRating": "7.5",
+      "genres": [
+        "Familijny",
+        "Akcja i Przygoda",
+        "Sci-Fi & Fantasy"
       ]
     },
     {
@@ -537,18 +534,38 @@
       ]
     },
     {
-      "id": "tt36895254",
+      "id": "tt7741830",
       "type": "series",
-      "name": "Akademia Pana Kleksa: wersja rozszerzona",
+      "name": "Wielkie przygody Kapitana Majtasa",
       "posterShape": "poster",
-      "description": "[Miniserial · 5 odc.] · 🎙️ Polski oryginał\n\nDwunastolatka przeżywa przygodę życia, gdy odkrywa czarodziejskie korzenie swojej rodziny i otrzymuje niezwykłe zaproszenie do akademii magii!",
-      "poster": "https://image.tmdb.org/t/p/w500/pR63pMcvJyiT7k7f8N0HA8NjP7X.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/l4KlqcpdloNOvGge0ZKeGDu8ZQO.jpg",
-      "releaseInfo": "2024",
-      "imdbRating": "7.5",
+      "description": "[Zakończony · 3 sez.] · 🎙️ PL dubbing prawdopodobny · 📺 SkyShowtime, Sky Showtime Amazon Channel\n\nCzwartoklasiści George i Harold uwielbiają robić kawały, tworzyć komiksy i zmieniać dyrektora szkoły w superbohatera w majtasach.",
+      "poster": "https://image.tmdb.org/t/p/w500/hLaK7YPB4VofyDyBcztee8CbnHH.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/oqNRZusNZkpwZ2RabA9DTyJn0zg.jpg",
+      "releaseInfo": "2018",
+      "imdbRating": "6.8",
       "genres": [
-        "Familijny",
+        "Komedia",
+        "Animacja",
+        "Sci-Fi & Fantasy",
         "Akcja i Przygoda",
+        "Kids"
+      ]
+    },
+    {
+      "id": "tt7741824",
+      "type": "series",
+      "name": "Dzieciak rządzi: Znowu w grze",
+      "posterShape": "poster",
+      "description": "[Zakończony · 4 sez.] · 🎙️ PL dubbing prawdopodobny · 📺 Netflix\n\nSzef Bobas zaprasza do firmy swojego starszego brata, Tima, aby nauczyć go, jak się robi biznes.",
+      "poster": "https://image.tmdb.org/t/p/w500/lxMImE2gBiE4KUA87CGu18yguBd.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/ry3j5NEF72tMezdEomGrVXb6pFB.jpg",
+      "releaseInfo": "2018",
+      "imdbRating": "6.4",
+      "genres": [
+        "Animacja",
+        "Akcja i Przygoda",
+        "Komedia",
+        "Kids",
         "Sci-Fi & Fantasy"
       ]
     },
@@ -567,39 +584,6 @@
         "Animacja",
         "Kids",
         "Sci-Fi & Fantasy"
-      ]
-    },
-    {
-      "id": "tt2712516",
-      "type": "series",
-      "name": "Grzmotomocni",
-      "posterShape": "poster",
-      "description": "[Anulowany · 4 sez.] · 🔊 PL dubbing lub lektor · 📺 Netflix, SkyShowtime, Polsat Box Go\n\nMeet The Thundermans, a typical suburban family that happens to have astounding superpowers. At the center of the action are the 14-year-old Thunderman twins, who share the same bathroom, the same school, and the same annoying little siblin",
-      "poster": "https://image.tmdb.org/t/p/w500/1tIYEyjK1LLcX0jYK3ZouT7601o.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/7Z4mwfQGoARtNxxQEPp5hKNclJi.jpg",
-      "releaseInfo": "2013",
-      "imdbRating": "6.1",
-      "genres": [
-        "Akcja i Przygoda",
-        "Komedia",
-        "Familijny",
-        "Sci-Fi & Fantasy"
-      ]
-    },
-    {
-      "id": "tt31456372",
-      "type": "series",
-      "name": "Wróżkowie chrzestni: Nowe życzenie",
-      "posterShape": "poster",
-      "description": "[Anulowany · 1 sez.] · 🔊 PL dubbing lub lektor\n\nGdy Hazel wraz z rodzicami przeprowadza się do Mrokowic, odkrywa, że jej najbliżsi sąsiedzi to tak naprawdę magiczni wróżkowie chrzestni.",
-      "poster": "https://image.tmdb.org/t/p/w500/ePgVXUAo1z8Bs2iLewcZ5ZH2wBR.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/voeuYrKelMCQBqR2xWxyHgB0fS5.jpg",
-      "releaseInfo": "2024",
-      "imdbRating": "6.6",
-      "genres": [
-        "Animacja",
-        "Sci-Fi & Fantasy",
-        "Kids"
       ]
     },
     {
@@ -653,6 +637,22 @@
         "Akcja i Przygoda",
         "Animacja",
         "Familijny",
+        "Sci-Fi & Fantasy",
+        "Kids"
+      ]
+    },
+    {
+      "id": "tt31456372",
+      "type": "series",
+      "name": "Wróżkowie chrzestni: Nowe życzenie",
+      "posterShape": "poster",
+      "description": "[Anulowany · 1 sez.] · 🔊 PL dubbing lub lektor\n\nGdy Hazel wraz z rodzicami przeprowadza się do Mrokowic, odkrywa, że jej najbliżsi sąsiedzi to tak naprawdę magiczni wróżkowie chrzestni.",
+      "poster": "https://image.tmdb.org/t/p/w500/ePgVXUAo1z8Bs2iLewcZ5ZH2wBR.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/voeuYrKelMCQBqR2xWxyHgB0fS5.jpg",
+      "releaseInfo": "2024",
+      "imdbRating": "6.6",
+      "genres": [
+        "Animacja",
         "Sci-Fi & Fantasy",
         "Kids"
       ]

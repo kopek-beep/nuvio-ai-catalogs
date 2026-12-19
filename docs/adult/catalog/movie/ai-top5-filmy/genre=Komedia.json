@@ -5,7 +5,7 @@
       "type": "movie",
       "name": "Duchy Inisherin",
       "posterShape": "poster",
-      "description": "✨ AI Pick: Gorzka, psychologicznie głęboka opowieść o męskiej relacji z brutalną szczerością.\n\n\"Duchy Inisherin\" to opowieść o losach dwójki przyjaciół, którzy znają się od kołyski: Pádraica (Colin Farrell) i Colma (Brendan Gleeson). Akcja filmu rozgrywa się na malowniczej wyspie położonej na zachód od wybrzeży Irlandii. Pewnego dnia",
+      "description": "✨ AI Pick: Gorzka, przenikliwa opowieść o rozpadzie relacji i mrocznej ludzkiej naturze.\n\n\"Duchy Inisherin\" to opowieść o losach dwójki przyjaciół, którzy znają się od kołyski: Pádraica (Colin Farrell) i Colma (Brendan Gleeson). Akcja filmu rozgrywa się na malowniczej wyspie położonej na zachód od wybrzeży Irlandii. Pewnego dnia",
       "poster": "https://image.tmdb.org/t/p/w500/ui5Gh6X8N1PGuHiYOV8Z9Te7CYj.jpg",
       "background": "https://image.tmdb.org/t/p/w1280/1vXD5HXqkhvsXFHE7KmCPZGPR1e.jpg",
       "releaseInfo": "2022",
@@ -16,17 +16,63 @@
       ]
     },
     {
+      "id": "tt14849194",
+      "type": "movie",
+      "name": "Przesilenie zimowe",
+      "posterShape": "poster",
+      "description": "✨ AI Pick: Cierpki, inteligentny i emocjonalnie dojrzały portret zderzenia samotności.\n\nZbliżają się święta Bożego Narodzenia w 1970 roku i Paul, nie mając rodziny, nigdzie nie wyjeżdża. Nauczyciel zostaje w szkole, aby pilnować uczniów, którzy nie mogą wrócić do domu. Po kilku dniach zostaje tylko jeden uczeń - sprawiający kł",
+      "poster": "https://image.tmdb.org/t/p/w500/Lz3x6odb4evJFFgY8qm95omgwy.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/57fhbxl9is7W7ur5v6UuvlNsoSg.jpg",
+      "releaseInfo": "2023",
+      "imdbRating": "7.9",
+      "genres": [
+        "Dramat",
+        "Komedia"
+      ]
+    },
+    {
+      "id": "tt14230458",
+      "type": "movie",
+      "name": "Biedne istoty",
+      "posterShape": "poster",
+      "description": "\"Biedne istoty\" w reżyserii Yorgosa Lanthimosa to niesamowita opowieść o ewolucji Belli Baxter (Emma Stone), młodej kobiety, która zostaje przywrócona do życia przez genialnego i niekonwencjonalnego naukowca, doktora Godwina Baxtera (Willem",
+      "poster": "https://image.tmdb.org/t/p/w500/avGy3y80hhM9D6wfXXOuzEKIME0.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/zh6IdheEYinU4TPtorWsjx6qPQE.jpg",
+      "releaseInfo": "2023",
+      "imdbRating": "7.7",
+      "genres": [
+        "Sci-Fi",
+        "Romans",
+        "Komedia"
+      ]
+    },
+    {
       "id": "tt21800162",
       "type": "movie",
       "name": "Jutro będzie nasze",
       "posterShape": "poster",
-      "description": "✨ AI Pick: Słodko-gorzki dramat społeczny obnażający realia życia powojennej kobiety.\n\nW powojennych Włoszech rodzina typowej gospodyni domowej Delii jest w chaosie z powodu zbliżających się zaręczyn ukochanej pierworodnej Marcelli. Nadejście tajemniczego listu sprawi jednak, że Delia odważy się stawić czoła znęcającemu się n",
+      "description": "W powojennych Włoszech rodzina typowej gospodyni domowej Delii jest w chaosie z powodu zbliżających się zaręczyn ukochanej pierworodnej Marcelli. Nadejście tajemniczego listu sprawi jednak, że Delia odważy się stawić czoła znęcającemu się n",
       "poster": "https://image.tmdb.org/t/p/w500/nIYvUAsLI5YKNtKMb7KB87rE4sZ.jpg",
       "background": "https://image.tmdb.org/t/p/w1280/fNXUCk54vGcoKr34olN14ohUSFY.jpg",
       "releaseInfo": "2023",
       "imdbRating": "7.7",
       "genres": [
         "Historyczny",
+        "Komedia",
+        "Dramat"
+      ]
+    },
+    {
+      "id": "tt7405458",
+      "type": "movie",
+      "name": "Mężczyzna imieniem Otto",
+      "posterShape": "poster",
+      "description": "Otto Anderson to starszy mężczyzna, który stracił cel w życiu po śmierci żony. Niedaleko jego domu wprowadzają się nowi sąsiedzi, którzy wnoszą trochę radości w jego monotonną codzienność. Dzięki nowej przyjaźni bohater zaczyna patrzeć inac",
+      "poster": "https://image.tmdb.org/t/p/w500/2ABQvDNBYg5FgaEvpKa7XLfM88F.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/v2LilmCylr3bL9TCZSj6syjowZh.jpg",
+      "releaseInfo": "2022",
+      "imdbRating": "7.5",
+      "genres": [
         "Komedia",
         "Dramat"
       ]
@@ -48,49 +94,36 @@
       ]
     },
     {
-      "id": "tt7405458",
+      "id": "tt13429870",
       "type": "movie",
-      "name": "Mężczyzna imieniem Otto",
+      "name": "Pies i Robot",
       "posterShape": "poster",
-      "description": "Otto Anderson to starszy mężczyzna, który stracił cel w życiu po śmierci żony. Niedaleko jego domu wprowadzają się nowi sąsiedzi, którzy wnoszą trochę radości w jego monotonną codzienność. Dzięki nowej przyjaźni bohater zaczyna patrzeć inac",
-      "poster": "https://image.tmdb.org/t/p/w500/2ABQvDNBYg5FgaEvpKa7XLfM88F.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/v2LilmCylr3bL9TCZSj6syjowZh.jpg",
-      "releaseInfo": "2022",
-      "imdbRating": "7.5",
-      "genres": [
-        "Komedia",
-        "Dramat"
-      ]
-    },
-    {
-      "id": "tt14230458",
-      "type": "movie",
-      "name": "Biedne istoty",
-      "posterShape": "poster",
-      "description": "\"Biedne istoty\" w reżyserii Yorgosa Lanthimosa to niesamowita opowieść o ewolucji Belli Baxter (Emma Stone), młodej kobiety, która zostaje przywrócona do życia przez genialnego i niekonwencjonalnego naukowca, doktora Godwina Baxtera (Willem",
-      "poster": "https://image.tmdb.org/t/p/w500/avGy3y80hhM9D6wfXXOuzEKIME0.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/zh6IdheEYinU4TPtorWsjx6qPQE.jpg",
+      "description": "Za oknem kolorowy, pełen życia i śmiechu Nowy Jork. Zwierzęta, tak jak ludzie, żyją swoimi sprawami, zakochują się, kłócą, znajdują przyjaciół – wszyscy z wyjątkiem Psa, który ze swojego mieszkania patrzy na zwariowane miasto ze smutkiem i",
+      "poster": "https://image.tmdb.org/t/p/w500/2UL8aZu39AzY9tde2mzGAYk9XBO.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/hIeEpk2w1dnC9ly9ZJwwbunH2Cx.jpg",
       "releaseInfo": "2023",
-      "imdbRating": "7.7",
+      "imdbRating": "7.6",
       "genres": [
-        "Sci-Fi",
-        "Romans",
-        "Komedia"
-      ]
-    },
-    {
-      "id": "tt14849194",
-      "type": "movie",
-      "name": "Przesilenie zimowe",
-      "posterShape": "poster",
-      "description": "Zbliżają się święta Bożego Narodzenia w 1970 roku i Paul, nie mając rodziny, nigdzie nie wyjeżdża. Nauczyciel zostaje w szkole, aby pilnować uczniów, którzy nie mogą wrócić do domu. Po kilku dniach zostaje tylko jeden uczeń - sprawiający kł",
-      "poster": "https://image.tmdb.org/t/p/w500/Lz3x6odb4evJFFgY8qm95omgwy.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/57fhbxl9is7W7ur5v6UuvlNsoSg.jpg",
-      "releaseInfo": "2023",
-      "imdbRating": "7.9",
-      "genres": [
+        "Animacja",
         "Dramat",
-        "Komedia"
+        "Komedia",
+        "Sci-Fi"
+      ]
+    },
+    {
+      "id": "tt12593682",
+      "type": "movie",
+      "name": "Bullet Train",
+      "posterShape": "poster",
+      "description": "Płatny zabójca, działający pod pseudonimem Ladybug, przyjmuje różne zlecenia i ma za sobą kilka nieudanych prób, jednak chce w końcu spokojnie wykonywać swoją pracę. W superszybkim pociągu jadącym z Tokio do Morioki musi zmierzyć się ze śmi",
+      "poster": "https://image.tmdb.org/t/p/w500/hh8KE9FZlnYmkILoZj2fraIN3yx.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/y2Ca1neKke2mGPMaHzlCNDVZqsK.jpg",
+      "releaseInfo": "2022",
+      "imdbRating": "7.3",
+      "genres": [
+        "Akcja",
+        "Komedia",
+        "Thriller"
       ]
     },
     {
@@ -171,23 +204,6 @@
       ]
     },
     {
-      "id": "tt1341338",
-      "type": "movie",
-      "name": "Baw się dobrze i przeżyj",
-      "posterShape": "poster",
-      "description": "Człowiek z przyszłości przybywa do baru w Los Angeles, gdzie musi zwerbować odpowiednią kombinację niezadowolonych klientów, którzy dołączą do niego w jednonocnej wyprawie mającej na celu uratowanie świata przed śmiertelnym zagrożeniem ze s",
-      "poster": "https://image.tmdb.org/t/p/w500/dHYVlDU6wUpe1Mgx4TThVm9UnZq.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/drRxbu2OHG0DEENptZ8wI5f0uEU.jpg",
-      "releaseInfo": "2026",
-      "imdbRating": "7.0",
-      "genres": [
-        "Sci-Fi",
-        "Akcja",
-        "Przygodowy",
-        "Komedia"
-      ]
-    },
-    {
       "id": "tt8009428",
       "type": "movie",
       "name": "Rzut Życia",
@@ -199,21 +215,6 @@
       "imdbRating": "7.3",
       "genres": [
         "Dramat",
-        "Komedia"
-      ]
-    },
-    {
-      "id": "tt28014327",
-      "type": "movie",
-      "name": "Katastrofa w duecie",
-      "posterShape": "poster",
-      "description": "Jest zimna wojna. Pilot marynarki wojennej USA w wyniku tajnej misji zostaje uwięziony za liniami wroga. Jego jedyną szansą na przeżycie jest zawarcie sojuszu z ekscentrycznym byłym agentem KGB.",
-      "poster": "https://image.tmdb.org/t/p/w500/fZy8RBq5sbQqE4yABltRJ0fILpd.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/g7Ccid5kuD7A8hXWlsQiNfwOxaD.jpg",
-      "releaseInfo": "2026",
-      "imdbRating": "6.8",
-      "genres": [
-        "Akcja",
         "Komedia"
       ]
     },

@@ -1,56 +1,11 @@
 {
   "metas": [
     {
-      "id": "tt1096980",
-      "type": "series",
-      "name": "Pitbull",
-      "posterShape": "poster",
-      "description": "✨ AI Pick: Bezwzględny, surowy realizm polskiej policji kryminalnej pozbawiony jakiegokolwiek patosu.\n\n[Zakończony · 3 sez.]\n\nStadion Dziesięciolecia w Warszawie zasłynął jako największy jarmark w Europie, gdzie można upłynnić niemal wszystko, pozbyć się trefnego towaru. Tu ściągają uczciwi handlarze, ale też cwaniacy, drobni kanciarze i zorganizowane grupy przest",
-      "poster": "https://image.tmdb.org/t/p/w500/vU0kLyAfdqynoYicwGuqXNkFewR.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/cAHmOikzna6FISOYimVmzpa0hN4.jpg",
-      "releaseInfo": "2005",
-      "imdbRating": "8.3",
-      "genres": [
-        "Dramat",
-        "Akcja i Przygoda"
-      ]
-    },
-    {
-      "id": "tt0092337",
-      "type": "series",
-      "name": "Dekalog",
-      "posterShape": "poster",
-      "description": "✨ AI Pick: Arcydzieło kina moralnego niepokoju mierzące się z fundamentalnymi dylematami etycznymi.\n\n[Miniserial · 10 odc.]\n\nSkładający się z dziesięciu części \"Dekalog\" trudno nazwać serialem. Nie ma tu ciągłości zdarzeń, akcji, różni są bohaterowie - jedynym człowiekiem pojawiającym się we wszystkich częściach jest tajemniczy nieznajomy grany przez Artura Barci",
-      "poster": "https://image.tmdb.org/t/p/w500/pcv7ccuSLgek10hryJRfmlAtQy7.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/4xVpMmnJL7acsg67HGjkPidqXTT.jpg",
-      "releaseInfo": "1989",
-      "imdbRating": "8.9",
-      "genres": [
-        "Dramat"
-      ]
-    },
-    {
-      "id": "tt10132320",
-      "type": "series",
-      "name": "Król",
-      "posterShape": "poster",
-      "description": "✨ AI Pick: Mroczny, epicki kryminał historyczny z przedwojennej Warszawy o silnym tle społecznym.\n\n[Miniserial · 8 odc.]\n\nAkcja serialu dzieje się w Warszawie w 1937 roku. Nad Europą wisi widmo faszyzmu. Miastem trzęsie żydowski gang pod wodzą polskiego socjalisty, Kuma Kaplicy. Prym wiedzie w nim żydowski bokser, Jakub Szapiro – obiekt uwielbienia warszawskic",
-      "poster": "https://image.tmdb.org/t/p/w500/11WBeLUdF07L3CSeZccdAFJerI6.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/hMdryyEYTrNrKsZeOQlXyR1kaY1.jpg",
-      "releaseInfo": "2020",
-      "imdbRating": "7.4",
-      "genres": [
-        "Kryminał",
-        "Dramat",
-        "War & Politics"
-      ]
-    },
-    {
       "id": "tt0988049",
       "type": "series",
       "name": "Glina",
       "posterShape": "poster",
-      "description": "✨ AI Pick: Bezkompromisowy dramat sensacyjny o policjancie, który brzydzi się układami i kompromisami.\n\n[Zakończony · 2 sez.]\n\nAndrzej Gajewski, oficer z wydziału zabójstw, jest człowiekiem uczciwym, nie znosi kompromisów i układów. Dla pracy poświecił życie prywatne. Rozstał się z żoną, która mieszka z ich córką Julią, studentką prawa. Najbliższymi współpracownika",
+      "description": "✨ AI Pick: Wybitny, bezlitośnie realistyczny polski kryminał o mroku ludzkiej natury.\n\n[Zakończony · 2 sez.]\n\nAndrzej Gajewski, oficer z wydziału zabójstw, jest człowiekiem uczciwym, nie znosi kompromisów i układów. Dla pracy poświecił życie prywatne. Rozstał się z żoną, która mieszka z ich córką Julią, studentką prawa. Najbliższymi współpracownika",
       "poster": "https://image.tmdb.org/t/p/w500/8sjBWg5y43zZxeyY8XKBkHswy2q.jpg",
       "background": "https://image.tmdb.org/t/p/w1280/5TT1WHwcFwIUMkDfQ3VF0Ci3ipR.jpg",
       "releaseInfo": "2004",
@@ -62,11 +17,25 @@
       ]
     },
     {
+      "id": "tt0092337",
+      "type": "series",
+      "name": "Dekalog",
+      "posterShape": "poster",
+      "description": "✨ AI Pick: Arcydzieło kina moralnego niepokoju badające fundamentalne etyczne dylematy.\n\n[Miniserial · 10 odc.]\n\nSkładający się z dziesięciu części \"Dekalog\" trudno nazwać serialem. Nie ma tu ciągłości zdarzeń, akcji, różni są bohaterowie - jedynym człowiekiem pojawiającym się we wszystkich częściach jest tajemniczy nieznajomy grany przez Artura Barci",
+      "poster": "https://image.tmdb.org/t/p/w500/pcv7ccuSLgek10hryJRfmlAtQy7.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/4xVpMmnJL7acsg67HGjkPidqXTT.jpg",
+      "releaseInfo": "1989",
+      "imdbRating": "8.9",
+      "genres": [
+        "Dramat"
+      ]
+    },
+    {
       "id": "tt8855592",
       "type": "series",
       "name": "Rojst",
       "posterShape": "poster",
-      "description": "✨ AI Pick: Gęsty, klimatyczny dramat retro z prowincji pełen moralnej zgnilizny i tajemnic.\n\n[Zakończony · 3 sez.]\n\nMiasteczkiem wstrząsa podwójne morderstwo. Gazeta „Kurier wieczorny\" przekazuje sprawę dwóm dziennikarzom, Witoldowi Wanyczowi oraz Piotrowi Zarzyckiemu. Dziennikarze rozpoczynają śledztwo na własną rękę.",
+      "description": "✨ AI Pick: Duszny, perfekcyjnie zrealizowany kryminał w bagnie polskiej prowincji lat 80.\n\n[Zakończony · 3 sez.]\n\nMiasteczkiem wstrząsa podwójne morderstwo. Gazeta „Kurier wieczorny\" przekazuje sprawę dwóm dziennikarzom, Witoldowi Wanyczowi oraz Piotrowi Zarzyckiemu. Dziennikarze rozpoczynają śledztwo na własną rękę.",
       "poster": "https://image.tmdb.org/t/p/w500/1AdqTJuBldsmHo7wHdW7gj8hA29.jpg",
       "background": "https://image.tmdb.org/t/p/w1280/4s2fWx42djw8qtYPbk9whNukpg0.jpg",
       "releaseInfo": "2018",
@@ -78,11 +47,42 @@
       ]
     },
     {
+      "id": "tt10132320",
+      "type": "series",
+      "name": "Król",
+      "posterShape": "poster",
+      "description": "✨ AI Pick: Brutalny, mięsisty portret przedwojennego warszawskiego półświatka gangsterskiego.\n\n[Miniserial · 8 odc.]\n\nAkcja serialu dzieje się w Warszawie w 1937 roku. Nad Europą wisi widmo faszyzmu. Miastem trzęsie żydowski gang pod wodzą polskiego socjalisty, Kuma Kaplicy. Prym wiedzie w nim żydowski bokser, Jakub Szapiro – obiekt uwielbienia warszawskic",
+      "poster": "https://image.tmdb.org/t/p/w500/11WBeLUdF07L3CSeZccdAFJerI6.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/hMdryyEYTrNrKsZeOQlXyR1kaY1.jpg",
+      "releaseInfo": "2020",
+      "imdbRating": "7.4",
+      "genres": [
+        "Kryminał",
+        "Dramat",
+        "War & Politics"
+      ]
+    },
+    {
+      "id": "tt1096980",
+      "type": "series",
+      "name": "Pitbull",
+      "posterShape": "poster",
+      "description": "✨ AI Pick: Kultowy, surowy do bólu obraz pracy stołecznej policji bez grama upiększeń.\n\n[Zakończony · 3 sez.]\n\nStadion Dziesięciolecia w Warszawie zasłynął jako największy jarmark w Europie, gdzie można upłynnić niemal wszystko, pozbyć się trefnego towaru. Tu ściągają uczciwi handlarze, ale też cwaniacy, drobni kanciarze i zorganizowane grupy przest",
+      "poster": "https://image.tmdb.org/t/p/w500/vU0kLyAfdqynoYicwGuqXNkFewR.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/cAHmOikzna6FISOYimVmzpa0hN4.jpg",
+      "releaseInfo": "2005",
+      "imdbRating": "8.3",
+      "genres": [
+        "Dramat",
+        "Akcja i Przygoda"
+      ]
+    },
+    {
       "id": "tt0171992",
       "type": "series",
       "name": "Dom",
       "posterShape": "poster",
-      "description": "✨ AI Pick: Epicka saga o powojennej Warszawie, przesiąknięta autentycznym klimatem tamtych lat.\n\n[Zakończony · 4 sez.]\n\nMieszkańcy kamienicy przy ul. Złotej 25, wracają z wojennej tułaczki do zniszczonej Warszawy i rozpoczynają życie w drastycznie zmienionej sytuacji politycznej Polski. Serial pokazuje życie mieszkańców w czasach komunistycznych, odbudowę st",
+      "description": "✨ AI Pick: Monumentalna kronika powojennej Warszawy skupiona na prawdzie historyczno-społecznej.\n\n[Zakończony · 4 sez.]\n\nMieszkańcy kamienicy przy ul. Złotej 25, wracają z wojennej tułaczki do zniszczonej Warszawy i rozpoczynają życie w drastycznie zmienionej sytuacji politycznej Polski. Serial pokazuje życie mieszkańców w czasach komunistycznych, odbudowę st",
       "poster": "https://image.tmdb.org/t/p/w500/xGhqldvAL7xxWMSRjoGxNCernDn.jpg",
       "background": "https://image.tmdb.org/t/p/w1280/mR5S3CtgoDHnqL65Z8q7CGb37vl.jpg",
       "releaseInfo": "1980",
@@ -96,7 +96,7 @@
       "type": "series",
       "name": "Bez tajemnic",
       "posterShape": "poster",
-      "description": "✨ AI Pick: Intymny, psychologiczny dramat skupiony na terapii i głębokiej analizie ludzkich motywów.\n\n[Zakończony · 3 sez.]\n\nBez tajemnic to pierwszy polski serial produkcji HBO o psychoterapeucie, który pomaga swoim pacjentom rozwiązywać problemy, z którymi nie potrafią sobie poradzić samodzielnie. Dzięki psychoterapii poznajemy rozterki i wybory współczesnych P",
+      "description": "✨ AI Pick: Głębokie, kameralne studium psychologiczne oparte na bezbłędnych kreacjach aktorskich.\n\n[Zakończony · 3 sez.]\n\nBez tajemnic to pierwszy polski serial produkcji HBO o psychoterapeucie, który pomaga swoim pacjentom rozwiązywać problemy, z którymi nie potrafią sobie poradzić samodzielnie. Dzięki psychoterapii poznajemy rozterki i wybory współczesnych P",
       "poster": "https://image.tmdb.org/t/p/w500/xZSyIj6V4zz0pMjL26ZxcVAPkIy.jpg",
       "background": "https://image.tmdb.org/t/p/w1280/w1ORkIWPIflmndaRkC9sVVahrCo.jpg",
       "releaseInfo": "2011",
@@ -106,56 +106,11 @@
       ]
     },
     {
-      "id": "tt0831833",
-      "type": "series",
-      "name": "Ranczo",
-      "posterShape": "poster",
-      "description": "✨ AI Pick: Bystra i ciepła komedia społeczna z elementami satyry na polską prowincję.\n\n[W trakcie · 11 sez.]\n\nLosy Amerykanki Lucy Wilskiej, która po przyjeździe do małej wioski na Podlasiu dostaje w spadku dworek. Z biegiem czasu jej życie zaczyna się coraz bardziej komplikować.",
-      "poster": "https://image.tmdb.org/t/p/w500/uxnjx2QM3BzSSeffcFZHHRHMVaq.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/njOnS6rOVtOECsoCtZjYBEcd28p.jpg",
-      "releaseInfo": "2006",
-      "imdbRating": "7.4",
-      "genres": [
-        "Komedia",
-        "Dramat"
-      ]
-    },
-    {
-      "id": "tt0399943",
-      "type": "series",
-      "name": "07 zgłoś się",
-      "posterShape": "poster",
-      "description": "✨ AI Pick: Solidny, realistyczny klasyk kryminalny z czasów PRL o pracy organów ścigania.\n\n[Zakończony · 5 sez.]\n\nFabuła serialu dotyczy działalności funkcjonariuszy MO Komendy Stołecznej Milicji Obywatelskiej – późniejszego Stołecznego Urzędu Spraw Wewnętrznych. Głównym bohaterem jest porucznik Sławomir Borewicz, zaś każdy odcinek stanowi osobną spraw",
-      "poster": "https://image.tmdb.org/t/p/w500/92iMsDZoBPCjApsMa4bnM1fokRF.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/pJ5jhOZmUycjnQxXIWFmCc6lx70.jpg",
-      "releaseInfo": "1976",
-      "imdbRating": "7.3",
-      "genres": [
-        "Dramat",
-        "Kryminał"
-      ]
-    },
-    {
-      "id": "tt9399222",
-      "type": "series",
-      "name": "Chyłka",
-      "posterShape": "poster",
-      "description": "✨ AI Pick: Dramat prawniczy z niepokorną i bezkompromisową bohaterką.\n\n[Zakończony · 5 sez.]\n\nGłówna bohaterka – Joanna Chyłka – jest zdolna, bezkompromisowa, odważna i niepokorna. W prawniczym świecie pełnym mężczyzn w niczym im nie ustępuje. Gdy trzyletnia Nikola Szlezyngier znika bez śladu, a policja nie znajduje dowodów wskazują",
-      "poster": "https://image.tmdb.org/t/p/w500/3sohkhCEkIboAuJf8SH4H3HRmsU.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/89KG5dlNSexy2O4Wj8p5tj5SZ6Q.jpg",
-      "releaseInfo": "2018",
-      "imdbRating": "7.1",
-      "genres": [
-        "Kryminał",
-        "Dramat"
-      ]
-    },
-    {
       "id": "tt5104362",
       "type": "series",
       "name": "Pakt",
       "posterShape": "poster",
-      "description": "✨ AI Pick: Mroczny thriller polityczno-dziennikarski o układach na najwyższych szczeblach władzy.\n\n[Zakończony · 2 sez.]\n\nNieustępliwy dziennikarz śledczy wpada na trop powiązań na najwyższych szczeblach władzy.",
+      "description": "✨ AI Pick: Gęsty thriller polityczno-dziennikarski odsłaniający korupcję na szczytach władzy.\n\n[Zakończony · 2 sez.]\n\nNieustępliwy dziennikarz śledczy wpada na trop powiązań na najwyższych szczeblach władzy.",
       "poster": "https://image.tmdb.org/t/p/w500/b3v62ueEmrr9026OhyiKmJ11s0r.jpg",
       "background": "https://image.tmdb.org/t/p/w1280/fMwxffFMr2CW2qrSTLOPEJLCPkB.jpg",
       "releaseInfo": "2015",
@@ -167,27 +122,11 @@
       ]
     },
     {
-      "id": "tt0065035",
-      "type": "series",
-      "name": "Stawka większa niż życie",
-      "posterShape": "poster",
-      "description": "[Zakończony · 1 sez.]\n\nAkcja zaczyna się w roku 1941. Młody Polak Stanisław Kolicki rozpoczyna współpracę z wywiadem radzieckim. Przedostaje się na stronę sojusznika i przekazuje informacje o koncentracji niemieckich wojsk wzdłuż granicy. W tym samym czasie wywia",
-      "poster": "https://image.tmdb.org/t/p/w500/8u4pMkQZHg8N17cngL0ah8qVZOG.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/58LHPb9efTQOCIlsUyTeYfRmHo0.jpg",
-      "releaseInfo": "1968",
-      "imdbRating": "7.7",
-      "genres": [
-        "Dramat",
-        "Akcja i Przygoda",
-        "War & Politics"
-      ]
-    },
-    {
       "id": "tt2190324",
       "type": "series",
       "name": "Krew z krwi",
       "posterShape": "poster",
-      "description": "✨ AI Pick: Ciężki dramat o kobiecie zmuszonej wejść w brutalny świat mafijnych interesów.\n\n[Miniserial · 28 odc.]\n\nPo śmierci męża-gangstera Carmen zostaje zmuszona do przejęcia jego interesów i walki o bezpieczeństwo swojej rodziny.",
+      "description": "✨ AI Pick: Mocny, bezkompromisowy dramat gangsterski o kobiecie w bezlitosnym świecie mafii.\n\n[Miniserial · 28 odc.]\n\nPo śmierci męża-gangstera Carmen zostaje zmuszona do przejęcia jego interesów i walki o bezpieczeństwo swojej rodziny.",
       "poster": "https://image.tmdb.org/t/p/w500/ibfVSv3gMVoD6xvQdHwua1yuFxy.jpg",
       "background": "https://image.tmdb.org/t/p/w1280/2ya8NPssTKGEUHcnvXoq9dsRNRp.jpg",
       "releaseInfo": "2012",
@@ -199,30 +138,15 @@
       ]
     },
     {
-      "id": "tt9040760",
+      "id": "tt2300049",
       "type": "series",
-      "name": "Stulecie Winnych",
+      "name": "Głęboka woda",
       "posterShape": "poster",
-      "description": "[Zakończony · 5 sez.]\n\nOpowieść o losach trzypokoleniowej rodziny Winnych, która zamieszkuje podwarszawski Brwinów. Dbająca o domowe ognisko Bronia jest żoną Antoniego, szanowanego we wsi zduna. Owocem udanego małżeństwa są czterej synowie, którzy mają już własne",
-      "poster": "https://image.tmdb.org/t/p/w500/7Hgb97Rnt5TOtNtW5geDWzKai70.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/uWUyccUA17bnA2BC6pPwA4fzG5z.jpg",
-      "releaseInfo": "2019",
-      "imdbRating": "7.7",
-      "genres": [
-        "Dramat",
-        "War & Politics"
-      ]
-    },
-    {
-      "id": "tt6425794",
-      "type": "series",
-      "name": "Na sygnale",
-      "posterShape": "poster",
-      "description": "[W trakcie · 13 sez.]\n\nMedyczni ratownicy codziennie otrzymują wezwania do osób, którym grozi śmierć.",
-      "poster": "https://image.tmdb.org/t/p/w500/ryLRtF6npJKQYiuJDXfnTZLHChD.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/7zC0INUuZVpsv57rM7xPUzBsqLI.jpg",
-      "releaseInfo": "2014",
-      "imdbRating": "6.7",
+      "description": "✨ AI Pick: Przejmujący, naturalistyczny obraz polskiej biedy i zmagań pomocy społecznej.\n\n[Zakończony · 2 sez.]\n\nPracownicy ośrodka opieki społecznej pod wodzą nowego dyrektora robią wszystko, co w ich mocy, aby nieść niezbędną pomoc osobom w trudnej sytuacji życiowej. W opowieść o pełnej zaangażowania działalności pracowników ośrodka pomocy społeczne",
+      "poster": "https://image.tmdb.org/t/p/w500/c5QeX1Z2YXXXBgsvLvAtKcGfIO0.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/3m48wt6IRGbN2TE4F4elVGeAkxZ.jpg",
+      "releaseInfo": "2011",
+      "imdbRating": "7.4",
       "genres": [
         "Dramat"
       ]
@@ -244,119 +168,93 @@
       ]
     },
     {
-      "id": "tt2300049",
+      "id": "tt9399222",
       "type": "series",
-      "name": "Głęboka woda",
+      "name": "Chyłka",
       "posterShape": "poster",
-      "description": "[Zakończony · 2 sez.]\n\nPracownicy ośrodka opieki społecznej pod wodzą nowego dyrektora robią wszystko, co w ich mocy, aby nieść niezbędną pomoc osobom w trudnej sytuacji życiowej. W opowieść o pełnej zaangażowania działalności pracowników ośrodka pomocy społeczne",
-      "poster": "https://image.tmdb.org/t/p/w500/c5QeX1Z2YXXXBgsvLvAtKcGfIO0.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/3m48wt6IRGbN2TE4F4elVGeAkxZ.jpg",
-      "releaseInfo": "2011",
-      "imdbRating": "7.4",
+      "description": "[Zakończony · 5 sez.]\n\nGłówna bohaterka – Joanna Chyłka – jest zdolna, bezkompromisowa, odważna i niepokorna. W prawniczym świecie pełnym mężczyzn w niczym im nie ustępuje. Gdy trzyletnia Nikola Szlezyngier znika bez śladu, a policja nie znajduje dowodów wskazują",
+      "poster": "https://image.tmdb.org/t/p/w500/3sohkhCEkIboAuJf8SH4H3HRmsU.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/89KG5dlNSexy2O4Wj8p5tj5SZ6Q.jpg",
+      "releaseInfo": "2018",
+      "imdbRating": "7.1",
       "genres": [
+        "Kryminał",
         "Dramat"
       ]
     },
     {
-      "id": "tt6833416",
+      "id": "tt0399943",
       "type": "series",
-      "name": "Singielka",
+      "name": "07 zgłoś się",
       "posterShape": "poster",
-      "description": "[Zakończony · 2 sez.]\n\nByć singielką – to nie grzech. Znaleźć prawdziwą miłość to dopiero wyzwanie! Elka, bohaterka nowego serialu TVN, rozpoczyna wielkie poszukiwania idealnego faceta. Stanie w obliczu wielu romantycznych perypetii, które widzowie będą śledzić o",
-      "poster": "https://image.tmdb.org/t/p/w500/hkCG8436ANm3sXPAcHZhhY266mf.jpg",
-      "releaseInfo": "2015",
-      "imdbRating": "6.5",
-      "genres": [
-        "Komedia",
-        "Dramat"
-      ]
-    },
-    {
-      "id": "tt2264054",
-      "type": "series",
-      "name": "Komisarz Alex",
-      "posterShape": "poster",
-      "description": "[W trakcie · 26 sez.]\n\nTroje policjantów z łódzkiej komendy rozwiązuje zagadki kryminale, a pomaga im w tym pies Alex.",
-      "poster": "https://image.tmdb.org/t/p/w500/gVWf3fQx3bCNqKz7Rn4jkKWkW9r.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/gN4Q0U54NrTN0LwDdSoh88zWsdH.jpg",
-      "releaseInfo": "2012",
-      "imdbRating": "4.3",
+      "description": "✨ AI Pick: Klasyczny milicyjny procedural będący fascynującym zapisem realiów epoki.\n\n[Zakończony · 5 sez.]\n\nFabuła serialu dotyczy działalności funkcjonariuszy MO Komendy Stołecznej Milicji Obywatelskiej – późniejszego Stołecznego Urzędu Spraw Wewnętrznych. Głównym bohaterem jest porucznik Sławomir Borewicz, zaś każdy odcinek stanowi osobną spraw",
+      "poster": "https://image.tmdb.org/t/p/w500/92iMsDZoBPCjApsMa4bnM1fokRF.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/pJ5jhOZmUycjnQxXIWFmCc6lx70.jpg",
+      "releaseInfo": "1976",
+      "imdbRating": "7.3",
       "genres": [
         "Dramat",
         "Kryminał"
       ]
     },
     {
-      "id": "tt7817856",
+      "id": "tt0831833",
       "type": "series",
-      "name": "Korona Królów",
+      "name": "Ranczo",
       "posterShape": "poster",
-      "description": "[Zakończony · 3 sez.]\n\nBarwna kostiumowa opowieść o panowaniu ostatnich Piastów, Andegawenów i pierwszych Jagiellonów",
-      "poster": "https://image.tmdb.org/t/p/w500/tPx4pZVi2SwWbq0apgpJwfAZqW6.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/mxlmdZos8fNDinN1e1vHrp6gCiX.jpg",
-      "releaseInfo": "2018",
-      "imdbRating": "3.1",
-      "genres": [
-        "Dramat"
-      ]
-    },
-    {
-      "id": "tt1991674",
-      "type": "series",
-      "name": "Przepis na życie",
-      "posterShape": "poster",
-      "description": "[Zakończony · 5 sez.]\n\nAnka nagle traci pracę, a mąż odchodzi do kochanki. Sytuacja skłania ją, by przewartościować swoje życie i spróbować sił w gastronomii.",
-      "poster": "https://image.tmdb.org/t/p/w500/sH35af4l49UUgvMllkc3RqyzJ94.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/2k0975sEfGxnqOU5KpHzG4hdDbw.jpg",
-      "releaseInfo": "2011",
-      "imdbRating": "6.4",
+      "description": "[W trakcie · 11 sez.]\n\nLosy Amerykanki Lucy Wilskiej, która po przyjeździe do małej wioski na Podlasiu dostaje w spadku dworek. Z biegiem czasu jej życie zaczyna się coraz bardziej komplikować.",
+      "poster": "https://image.tmdb.org/t/p/w500/uxnjx2QM3BzSSeffcFZHHRHMVaq.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/njOnS6rOVtOECsoCtZjYBEcd28p.jpg",
+      "releaseInfo": "2006",
+      "imdbRating": "7.4",
       "genres": [
         "Komedia",
         "Dramat"
       ]
     },
     {
-      "id": "tt4194194",
+      "id": "tt0065035",
       "type": "series",
-      "name": "O mnie się nie martw",
+      "name": "Stawka większa niż życie",
       "posterShape": "poster",
-      "description": "[Zakończony · 13 sez.]\n\nGłówna bohaterka, Iga Małecka, to dwukrotna rozwódka z dwójką dzieci, bez wykształcenia i bez pracy, która mówi prawdę prosto w oczy. Los styka ją z młodym, zdolnym adwokatem Marcinem Kaszubą, który traktuje życie jak wieczną imprezę.\n\nPrze",
-      "poster": "https://image.tmdb.org/t/p/w500/uffOXfTwcUvlqptlLYLqUm81sI8.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/c5OYsFPXtVKQ7ESvuFxjXwF3tly.jpg",
-      "releaseInfo": "2014",
-      "imdbRating": "6.3",
-      "genres": [
-        "Komedia",
-        "Dramat"
-      ]
-    },
-    {
-      "id": "tt14315542",
-      "type": "series",
-      "name": "Sexify",
-      "posterShape": "poster",
-      "description": "[Zakończony · 2 sez.]\n\nAby stworzyć aplikację, która zrewolucjonizuje życie erotyczne i da im wygraną w konkursie, trzy przyjaciółki muszą najpierw nabrać nieco doświadczenia w tej dziedzinie.",
-      "poster": "https://image.tmdb.org/t/p/w500/3mIrH23ar0lr8rj4SAW4kM6nJg6.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/4TKG18wyYHXIZxEY4JgPWHAUAtU.jpg",
-      "releaseInfo": "2021",
-      "imdbRating": "6.5",
+      "description": "[Zakończony · 1 sez.]\n\nAkcja zaczyna się w roku 1941. Młody Polak Stanisław Kolicki rozpoczyna współpracę z wywiadem radzieckim. Przedostaje się na stronę sojusznika i przekazuje informacje o koncentracji niemieckich wojsk wzdłuż granicy. W tym samym czasie wywia",
+      "poster": "https://image.tmdb.org/t/p/w500/8u4pMkQZHg8N17cngL0ah8qVZOG.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/58LHPb9efTQOCIlsUyTeYfRmHo0.jpg",
+      "releaseInfo": "1968",
+      "imdbRating": "7.7",
       "genres": [
         "Dramat",
-        "Komedia"
+        "Akcja i Przygoda",
+        "War & Politics"
       ]
     },
     {
-      "id": "tt1319358",
+      "id": "tt6425794",
       "type": "series",
-      "name": "Londyńczycy",
+      "name": "Na sygnale",
       "posterShape": "poster",
-      "description": "[Zakończony · 2 sez.]\n\nOpowieść o Polakach, którzy postanowili zmienić swój los i zaczynają nowe życie za granicą. W Londynie zastają inny świat i typowe kłopoty emigracyjne. Poszukują pracy i mieszkania, muszą pokonać trudności językowe. Wszędzie można ich spotk",
-      "poster": "https://image.tmdb.org/t/p/w500/zjtqIciwYB0Ph15uUGLTR2Su6Px.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/5lkB5AizcN5QWV8XjAdB6YqgcWt.jpg",
-      "releaseInfo": "2008",
-      "imdbRating": "6.3",
+      "description": "[W trakcie · 13 sez.]\n\nMedyczni ratownicy codziennie otrzymują wezwania do osób, którym grozi śmierć.",
+      "poster": "https://image.tmdb.org/t/p/w500/ryLRtF6npJKQYiuJDXfnTZLHChD.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/7zC0INUuZVpsv57rM7xPUzBsqLI.jpg",
+      "releaseInfo": "2014",
+      "imdbRating": "6.7",
       "genres": [
         "Dramat"
+      ]
+    },
+    {
+      "id": "tt9040760",
+      "type": "series",
+      "name": "Stulecie Winnych",
+      "posterShape": "poster",
+      "description": "[Zakończony · 5 sez.]\n\nOpowieść o losach trzypokoleniowej rodziny Winnych, która zamieszkuje podwarszawski Brwinów. Dbająca o domowe ognisko Bronia jest żoną Antoniego, szanowanego we wsi zduna. Owocem udanego małżeństwa są czterej synowie, którzy mają już własne",
+      "poster": "https://image.tmdb.org/t/p/w500/7Hgb97Rnt5TOtNtW5geDWzKai70.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/uWUyccUA17bnA2BC6pPwA4fzG5z.jpg",
+      "releaseInfo": "2019",
+      "imdbRating": "7.7",
+      "genres": [
+        "Dramat",
+        "War & Politics"
       ]
     },
     {
@@ -371,21 +269,6 @@
       "imdbRating": "6.0",
       "genres": [
         "Dramat"
-      ]
-    },
-    {
-      "id": "tt0832328",
-      "type": "series",
-      "name": "Oficer",
-      "posterShape": "poster",
-      "description": "[Zakończony · 1 sez.]\n\nAkcja serialu toczy się w Warszawie, gdzie młodzi bandyci, m.in. Grand, Juby i Zidane próbują przejąć władzę w „mieście” z rąk od lat rządzącego przestępczym światkiem Topora. Wyszkoleni w Legii Cudzoziemskiej, są brutalni i bezwzględni.\n\nT",
-      "poster": "https://image.tmdb.org/t/p/w500/2uZ8RDEQVBn65Xkf9sUIEzPgfqZ.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/e3ZtQBcxuDZVJp3gABD4VVLe1tr.jpg",
-      "releaseInfo": "2005",
-      "imdbRating": "7.3",
-      "genres": [
-        "Dramat",
-        "Kryminał"
       ]
     },
     {
@@ -414,6 +297,50 @@
       "imdbRating": "7.7",
       "genres": [
         "Kryminał",
+        "Dramat"
+      ]
+    },
+    {
+      "id": "tt0832328",
+      "type": "series",
+      "name": "Oficer",
+      "posterShape": "poster",
+      "description": "[Zakończony · 1 sez.]\n\nAkcja serialu toczy się w Warszawie, gdzie młodzi bandyci, m.in. Grand, Juby i Zidane próbują przejąć władzę w „mieście” z rąk od lat rządzącego przestępczym światkiem Topora. Wyszkoleni w Legii Cudzoziemskiej, są brutalni i bezwzględni.\n\nT",
+      "poster": "https://image.tmdb.org/t/p/w500/2uZ8RDEQVBn65Xkf9sUIEzPgfqZ.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/e3ZtQBcxuDZVJp3gABD4VVLe1tr.jpg",
+      "releaseInfo": "2005",
+      "imdbRating": "7.3",
+      "genres": [
+        "Dramat",
+        "Kryminał"
+      ]
+    },
+    {
+      "id": "tt14315542",
+      "type": "series",
+      "name": "Sexify",
+      "posterShape": "poster",
+      "description": "[Zakończony · 2 sez.]\n\nAby stworzyć aplikację, która zrewolucjonizuje życie erotyczne i da im wygraną w konkursie, trzy przyjaciółki muszą najpierw nabrać nieco doświadczenia w tej dziedzinie.",
+      "poster": "https://image.tmdb.org/t/p/w500/3mIrH23ar0lr8rj4SAW4kM6nJg6.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/4TKG18wyYHXIZxEY4JgPWHAUAtU.jpg",
+      "releaseInfo": "2021",
+      "imdbRating": "6.5",
+      "genres": [
+        "Dramat",
+        "Komedia"
+      ]
+    },
+    {
+      "id": "tt1319358",
+      "type": "series",
+      "name": "Londyńczycy",
+      "posterShape": "poster",
+      "description": "[Zakończony · 2 sez.]\n\nOpowieść o Polakach, którzy postanowili zmienić swój los i zaczynają nowe życie za granicą. W Londynie zastają inny świat i typowe kłopoty emigracyjne. Poszukują pracy i mieszkania, muszą pokonać trudności językowe. Wszędzie można ich spotk",
+      "poster": "https://image.tmdb.org/t/p/w500/zjtqIciwYB0Ph15uUGLTR2Su6Px.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/5lkB5AizcN5QWV8XjAdB6YqgcWt.jpg",
+      "releaseInfo": "2008",
+      "imdbRating": "6.3",
+      "genres": [
         "Dramat"
       ]
     },
@@ -490,21 +417,6 @@
       ]
     },
     {
-      "id": "tt9648896",
-      "type": "series",
-      "name": "Odwróceni. Ojcowie i córki",
-      "posterShape": "poster",
-      "description": "[W trakcie · 1 sez.]\n\nA retired policeman and a former criminal must face their past when their daughters' lives are suddenly put at risk in this gangster thriller shining a light on the dark and dangerous activities of the Warsaw Mafia.",
-      "poster": "https://image.tmdb.org/t/p/w500/AnMgDFxXMDZ3zWwahvSmGnGqQng.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/xZccAMKgOLCdWy9I6BRsjvIkIY5.jpg",
-      "releaseInfo": "2019",
-      "imdbRating": "6.6",
-      "genres": [
-        "Dramat",
-        "Kryminał"
-      ]
-    },
-    {
       "id": "tt2364040",
       "type": "series",
       "name": "Lekarze",
@@ -530,6 +442,21 @@
       "imdbRating": "5.6",
       "genres": [
         "Dramat"
+      ]
+    },
+    {
+      "id": "tt9648896",
+      "type": "series",
+      "name": "Odwróceni. Ojcowie i córki",
+      "posterShape": "poster",
+      "description": "[W trakcie · 1 sez.]\n\nA retired policeman and a former criminal must face their past when their daughters' lives are suddenly put at risk in this gangster thriller shining a light on the dark and dangerous activities of the Warsaw Mafia.",
+      "poster": "https://image.tmdb.org/t/p/w500/AnMgDFxXMDZ3zWwahvSmGnGqQng.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/xZccAMKgOLCdWy9I6BRsjvIkIY5.jpg",
+      "releaseInfo": "2019",
+      "imdbRating": "6.6",
+      "genres": [
+        "Dramat",
+        "Kryminał"
       ]
     },
     {
@@ -590,6 +517,20 @@
       ]
     },
     {
+      "id": "tt0388654",
+      "type": "series",
+      "name": "W labiryncie",
+      "posterShape": "poster",
+      "description": "[Zakończony · 2 sez.]\n\nUmiera narzeczony Ewy. Kobieta zaczyna pracować w Pracowni Farmakodynamiki Instytutu Farmakologii Klinicznej i zostaje świadkiem wielu intryg.",
+      "poster": "https://image.tmdb.org/t/p/w500/5klyH2Z6H1wzllHrmCmNYY64Poj.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/kJCnCR8mtb5FJa4kRIRSzDv0EDk.jpg",
+      "releaseInfo": "1988",
+      "imdbRating": "6.5",
+      "genres": [
+        "Dramat"
+      ]
+    },
+    {
       "id": "tt19723700",
       "type": "series",
       "name": "Gry rodzinne",
@@ -601,20 +542,6 @@
       "imdbRating": "6.0",
       "genres": [
         "Komedia",
-        "Dramat"
-      ]
-    },
-    {
-      "id": "tt0388654",
-      "type": "series",
-      "name": "W labiryncie",
-      "posterShape": "poster",
-      "description": "[Zakończony · 2 sez.]\n\nUmiera narzeczony Ewy. Kobieta zaczyna pracować w Pracowni Farmakodynamiki Instytutu Farmakologii Klinicznej i zostaje świadkiem wielu intryg.",
-      "poster": "https://image.tmdb.org/t/p/w500/5klyH2Z6H1wzllHrmCmNYY64Poj.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/kJCnCR8mtb5FJa4kRIRSzDv0EDk.jpg",
-      "releaseInfo": "1988",
-      "imdbRating": "6.5",
-      "genres": [
         "Dramat"
       ]
     },
@@ -649,16 +576,17 @@
       ]
     },
     {
-      "id": "tt16163004",
+      "id": "tt36381243",
       "type": "series",
-      "name": "Bunt!",
+      "name": "An!ela",
       "posterShape": "poster",
-      "description": "[Zakończony · 1 sez.]\n\nZamknięci w ośrodku wychowawczym nastolatkowie buntują się przeciwko apodyktycznej dyrektor. Wymyka się to jednak spod kontroli...",
-      "poster": "https://image.tmdb.org/t/p/w500/qIkB5Rixyt4tqbZJY1DjM9KAz0H.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/3dA5J6extpnHSXxRpf2FeBnC8u9.jpg",
-      "releaseInfo": "2022",
-      "imdbRating": "5.6",
+      "description": "[W trakcie · 1 sez.]\n\nGdy bogaty mąż zostawia ją bez grosza przy duszy, warszawska snobka z wyższych sfer musi spróbować przetrwać, posiłkując się jedynym, co jej pozostało — bystrym umysłem.",
+      "poster": "https://image.tmdb.org/t/p/w500/dcQsD6mUUchYQ0OCFUE6pnTp5xR.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/d6nMDQNCasWz82w50XNRIQoLBeA.jpg",
+      "releaseInfo": "2025",
+      "imdbRating": "5.8",
       "genres": [
+        "Komedia",
         "Dramat"
       ]
     },
@@ -679,6 +607,20 @@
       ]
     },
     {
+      "id": "tt16163004",
+      "type": "series",
+      "name": "Bunt!",
+      "posterShape": "poster",
+      "description": "[Zakończony · 1 sez.]\n\nZamknięci w ośrodku wychowawczym nastolatkowie buntują się przeciwko apodyktycznej dyrektor. Wymyka się to jednak spod kontroli...",
+      "poster": "https://image.tmdb.org/t/p/w500/qIkB5Rixyt4tqbZJY1DjM9KAz0H.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/3dA5J6extpnHSXxRpf2FeBnC8u9.jpg",
+      "releaseInfo": "2022",
+      "imdbRating": "5.6",
+      "genres": [
+        "Dramat"
+      ]
+    },
+    {
       "id": "tt0471052",
       "type": "series",
       "name": "Magda M.",
@@ -690,6 +632,22 @@
       "imdbRating": "4.9",
       "genres": [
         "Dramat"
+      ]
+    },
+    {
+      "id": "tt26732848",
+      "type": "series",
+      "name": "#BringBackAlice",
+      "posterShape": "poster",
+      "description": "[Miniserial · 6 odc.]\n\nZaginiona w tajemniczych okolicznościach influencerka Alicja niespodziewania wraca po roku. Powrót 18-latki zmienia życie jej paczki przyjaciół. Na drodze Alicji pojawia się chłopak, który twierdzi, że tego samego dnia zaginęła też jego sio",
+      "poster": "https://image.tmdb.org/t/p/w500/nu6IXJDBhsLnatm5gRRdJXr85LR.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/sqnGbOY5zzvQl75bK80yWmAsOaQ.jpg",
+      "releaseInfo": "2023",
+      "imdbRating": "5.8",
+      "genres": [
+        "Tajemnica",
+        "Dramat",
+        "Kryminał"
       ]
     },
     {
@@ -709,21 +667,6 @@
       ]
     },
     {
-      "id": "tt29631467",
-      "type": "series",
-      "name": "Udar",
-      "posterShape": "poster",
-      "description": "[Miniserial · 8 odc.]\n\nJacek, gej 50+, krytyk kulinarny - celebryta, doznaje rozległego udaru – zaczyna walkę o powrót do zdrowia. Między dawną sławą a lękiem przed deklasacją i brakiem bezpieczeństwa finansowego musi wreszcie dojrzeć. Wykrzywiona udarem rzeczywi",
-      "poster": "https://image.tmdb.org/t/p/w500/odnmsnBdTk645SxV7IjkbDk8RSW.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/jA4D6CQGr6lcxJe0tfkWd7ngWbZ.jpg",
-      "releaseInfo": "2024",
-      "imdbRating": "6.2",
-      "genres": [
-        "Komedia",
-        "Dramat"
-      ]
-    },
-    {
       "id": "tt0399956",
       "type": "series",
       "name": "Daleko od szosy",
@@ -733,6 +676,21 @@
       "background": "https://image.tmdb.org/t/p/w1280/hOBbNF5EXrWYDVEN9w9L8ryLGYs.jpg",
       "releaseInfo": "1976",
       "imdbRating": "7.7",
+      "genres": [
+        "Komedia",
+        "Dramat"
+      ]
+    },
+    {
+      "id": "tt29631467",
+      "type": "series",
+      "name": "Udar",
+      "posterShape": "poster",
+      "description": "[Miniserial · 8 odc.]\n\nJacek, gej 50+, krytyk kulinarny - celebryta, doznaje rozległego udaru – zaczyna walkę o powrót do zdrowia. Między dawną sławą a lękiem przed deklasacją i brakiem bezpieczeństwa finansowego musi wreszcie dojrzeć. Wykrzywiona udarem rzeczywi",
+      "poster": "https://image.tmdb.org/t/p/w500/odnmsnBdTk645SxV7IjkbDk8RSW.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/jA4D6CQGr6lcxJe0tfkWd7ngWbZ.jpg",
+      "releaseInfo": "2024",
+      "imdbRating": "6.2",
       "genres": [
         "Komedia",
         "Dramat"
@@ -752,21 +710,6 @@
       ]
     },
     {
-      "id": "tt15844710",
-      "type": "series",
-      "name": "Planeta Singli. Osiem historii",
-      "posterShape": "poster",
-      "description": "[Miniserial · 8 odc.]\n\nTo osiem osobnych, uniwersalnych historii o miłości, która nie zna granic wieku. Ich wspólnym mianownikiem jest to, że bohaterowie każdej z nich poznają się przez aplikacje randkowe. Wszystkie odcinki realizowane są z inną obsadą, przez inn",
-      "poster": "https://image.tmdb.org/t/p/w500/89ZUe4Zhw3UyOniJqldyvXdRexY.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/60quMpxETunCJZY9JpOehl081vt.jpg",
-      "releaseInfo": "2021",
-      "imdbRating": "6.4",
-      "genres": [
-        "Komedia",
-        "Dramat"
-      ]
-    },
-    {
       "id": "tt11368962",
       "type": "series",
       "name": "Archiwista",
@@ -782,15 +725,30 @@
       ]
     },
     {
-      "id": "tt28309246",
+      "id": "tt15844710",
       "type": "series",
-      "name": "Dewajtis",
+      "name": "Planeta Singli. Osiem historii",
       "posterShape": "poster",
-      "description": "[Miniserial · 7 odc.]\n\n\"Dewajtis\" to jedna z najbardziej znanych powieści obyczajowych Marii Rodziewiczówny, napisana w 1889 r. W siedmiu odcinkach serialu o miłości, honorze i rodzinie splatają się losy zaściankowo-dworskiej społeczności, której życie odmieniło",
-      "poster": "https://image.tmdb.org/t/p/w500/hnPHkIeeTkQ3ynYeHdao48PA6g9.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/rbsLFJxthIoNLxgKtb1EUEkolLm.jpg",
+      "description": "[Miniserial · 8 odc.]\n\nTo osiem osobnych, uniwersalnych historii o miłości, która nie zna granic wieku. Ich wspólnym mianownikiem jest to, że bohaterowie każdej z nich poznają się przez aplikacje randkowe. Wszystkie odcinki realizowane są z inną obsadą, przez inn",
+      "poster": "https://image.tmdb.org/t/p/w500/89ZUe4Zhw3UyOniJqldyvXdRexY.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/60quMpxETunCJZY9JpOehl081vt.jpg",
+      "releaseInfo": "2021",
+      "imdbRating": "6.4",
+      "genres": [
+        "Komedia",
+        "Dramat"
+      ]
+    },
+    {
+      "id": "tt11181434",
+      "type": "series",
+      "name": "Dom pod Dwoma Orłami",
+      "posterShape": "poster",
+      "description": "[Miniserial · 10 odc.]\n\nLato roku 1997. Marianna studentka architektury, wraca ze stypendium w USA do rodzinnego domu we Wrocławiu. Jej matka Helena Lach, z zawodu stomatolog, to wiecznie zapracowana, oddalona od rodziny perfekcjonistka. Babcia Zofia Szablewska je",
+      "poster": "https://image.tmdb.org/t/p/w500/oLax1c1AWZTD171HlY6xNyixPDe.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/uCmIXbn8wRBYe9Yh9fNpxGm0K6y.jpg",
       "releaseInfo": "2023",
-      "imdbRating": "7.0",
+      "imdbRating": "7.1",
       "genres": [
         "Dramat"
       ]
@@ -810,15 +768,29 @@
       ]
     },
     {
-      "id": "tt11181434",
+      "id": "tt28309246",
       "type": "series",
-      "name": "Dom pod Dwoma Orłami",
+      "name": "Dewajtis",
       "posterShape": "poster",
-      "description": "[Miniserial · 10 odc.]\n\nLato roku 1997. Marianna studentka architektury, wraca ze stypendium w USA do rodzinnego domu we Wrocławiu. Jej matka Helena Lach, z zawodu stomatolog, to wiecznie zapracowana, oddalona od rodziny perfekcjonistka. Babcia Zofia Szablewska je",
-      "poster": "https://image.tmdb.org/t/p/w500/oLax1c1AWZTD171HlY6xNyixPDe.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/uCmIXbn8wRBYe9Yh9fNpxGm0K6y.jpg",
+      "description": "[Miniserial · 7 odc.]\n\n\"Dewajtis\" to jedna z najbardziej znanych powieści obyczajowych Marii Rodziewiczówny, napisana w 1889 r. W siedmiu odcinkach serialu o miłości, honorze i rodzinie splatają się losy zaściankowo-dworskiej społeczności, której życie odmieniło",
+      "poster": "https://image.tmdb.org/t/p/w500/hnPHkIeeTkQ3ynYeHdao48PA6g9.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/rbsLFJxthIoNLxgKtb1EUEkolLm.jpg",
       "releaseInfo": "2023",
-      "imdbRating": "7.1",
+      "imdbRating": "7.0",
+      "genres": [
+        "Dramat"
+      ]
+    },
+    {
+      "id": "tt0490715",
+      "type": "series",
+      "name": "Boża podszewka. Część druga",
+      "posterShape": "poster",
+      "description": "[Miniserial · 16 odc.]\n\nDalsze losy bohaterów powieści Teresy Lubkiewicz-Urbanowicz \"Boża podszewka\" oraz nakręconego na tej podstawie serialu. W swojej debiutanckiej powieści autorka odmalowała zapamiętane z dzieciństwa obrazy Wileńszczyzny z początków wieku, mag",
+      "poster": "https://image.tmdb.org/t/p/w500/hMLO5Z3jNCFM0GJib9ySVQT9gkU.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/lVCRw6qxJEPrL6LdWWm1rf21K1K.jpg",
+      "releaseInfo": "2005",
+      "imdbRating": "6.9",
       "genres": [
         "Dramat"
       ]
@@ -837,20 +809,6 @@
         "Dramat",
         "Akcja i Przygoda",
         "Sci-Fi & Fantasy"
-      ]
-    },
-    {
-      "id": "tt0490715",
-      "type": "series",
-      "name": "Boża podszewka. Część druga",
-      "posterShape": "poster",
-      "description": "[Miniserial · 16 odc.]\n\nDalsze losy bohaterów powieści Teresy Lubkiewicz-Urbanowicz \"Boża podszewka\" oraz nakręconego na tej podstawie serialu. W swojej debiutanckiej powieści autorka odmalowała zapamiętane z dzieciństwa obrazy Wileńszczyzny z początków wieku, mag",
-      "poster": "https://image.tmdb.org/t/p/w500/hMLO5Z3jNCFM0GJib9ySVQT9gkU.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/lVCRw6qxJEPrL6LdWWm1rf21K1K.jpg",
-      "releaseInfo": "2005",
-      "imdbRating": "6.9",
-      "genres": [
-        "Dramat"
       ]
     },
     {
@@ -896,6 +854,22 @@
       ]
     },
     {
+      "id": "tt6466540",
+      "type": "series",
+      "name": "Wojenne dziewczyny",
+      "posterShape": "poster",
+      "description": "[Zakończony · 5 sez.]\n\nTrwa II wojna światowa. Trzy młode dziewczyny podejmują walkę z niemieckim okupantem na terenie Warszawy.",
+      "poster": "https://image.tmdb.org/t/p/w500/dWYpYUs0EgRNExQomCZM6IBxvdA.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/lOxQBXfQgh63krLe9wmdTBnSfX1.jpg",
+      "releaseInfo": "2017",
+      "imdbRating": "6.4",
+      "genres": [
+        "Dramat",
+        "Akcja i Przygoda",
+        "War & Politics"
+      ]
+    },
+    {
       "id": "tt2382930",
       "type": "series",
       "name": "Paradoks",
@@ -912,18 +886,50 @@
       ]
     },
     {
-      "id": "tt6466540",
+      "id": "tt32245125",
       "type": "series",
-      "name": "Wojenne dziewczyny",
+      "name": "Projekt UFO",
       "posterShape": "poster",
-      "description": "[Zakończony · 5 sez.]\n\nTrwa II wojna światowa. Trzy młode dziewczyny podejmują walkę z niemieckim okupantem na terenie Warszawy.",
-      "poster": "https://image.tmdb.org/t/p/w500/dWYpYUs0EgRNExQomCZM6IBxvdA.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/lOxQBXfQgh63krLe9wmdTBnSfX1.jpg",
-      "releaseInfo": "2017",
-      "imdbRating": "6.4",
+      "description": "[Miniserial · 4 odc.]\n\nPróżny prezenter telewizyjny i ufolog z małego miasteczka próbują odkryć pochodzenie rzekomych kosmitów, wywołując w kraju burzę wątpliwości i masową zmianę przekonań.",
+      "poster": "https://image.tmdb.org/t/p/w500/3IUFFGHhQMSpblTogCSGYMAi3uE.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/1kDcpOzVcyqqP0UXj0kX8WIOIY7.jpg",
+      "releaseInfo": "2025",
+      "imdbRating": "5.8",
+      "genres": [
+        "Komedia",
+        "Dramat",
+        "Sci-Fi & Fantasy"
+      ]
+    },
+    {
+      "id": "tt14831240",
+      "type": "series",
+      "name": "Pajęczyna",
+      "posterShape": "poster",
+      "description": "[Miniserial · 7 odc.]\n\nPełen napięcia thriller, którego akcja toczy się równolegle w dwóch czasach: w 1978 oraz w 2010 roku.",
+      "poster": "https://image.tmdb.org/t/p/w500/A8xArv1Pw72Wkoi1O8cECKEAYiR.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/9yGtENGLzUfQqsvw4RNNsaiZwz1.jpg",
+      "releaseInfo": "2021",
+      "imdbRating": "6.9",
       "genres": [
         "Dramat",
-        "Akcja i Przygoda",
+        "Kryminał",
+        "Tajemnica"
+      ]
+    },
+    {
+      "id": "tt0498138",
+      "type": "series",
+      "name": "Marszałek Piłsudski",
+      "posterShape": "poster",
+      "description": "[Miniserial · 8 odc.]\n\nSerial ma formę paradokumentu. Sceny zrealizowane współcześnie sąsiadują więc z autentycznymi materiałami archiwalnymi. Niektóre ujęcia z udziałem aktorów rozmyślnie nakręcono w ten sposób, że \"naśladują\" przedwojenne kroniki. Troska o zgod",
+      "poster": "https://image.tmdb.org/t/p/w500/wKoq9JUAqxBAYGgMYLWPxQ8m09O.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/1UWRQh8utfTpFaP1dRrabjW080m.jpg",
+      "releaseInfo": "2001",
+      "imdbRating": "7.1",
+      "genres": [
+        "Dramat",
+        "Dokumentalny",
         "War & Politics"
       ]
     }

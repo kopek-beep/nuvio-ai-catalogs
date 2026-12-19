@@ -1,26 +1,11 @@
 {
   "metas": [
     {
-      "id": "tt0118799",
-      "type": "movie",
-      "name": "Życie jest piękne",
-      "posterShape": "poster",
-      "description": "✨ AI Pick: Poruszający dramat wojenny ukazujący człowieczeństwo w realiach Holokaustu.\n\nKomedia, której głównym tematem jest... holocaust. Błaznowaty wieśniak przybywa do dużego miasta w Toskanii, zakłada rodzinę. Wybucha wojna, wkraczają Niemcy, wieśniak, jako pół-Żyd trafia do obozu koncentracyjnego wraz z najbliższą rodziną",
-      "poster": "https://image.tmdb.org/t/p/w500/fuzbu9hFSDskrwjVKvcEUzp4DDH.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/6aNKD81RHR1DqUUa8kOZ1TBY1Lp.jpg",
-      "releaseInfo": "1997",
-      "imdbRating": "8.6",
-      "genres": [
-        "Komedia",
-        "Dramat"
-      ]
-    },
-    {
       "id": "tt0110912",
       "type": "movie",
       "name": "Pulp Fiction",
       "posterShape": "poster",
-      "description": "✨ AI Pick: Klasyk kina przestępczego z wybitnymi dialogami i czarnym humorem.\n\nPłatni mordercy, Jules i Vincent, dostają zlecenie, by odzyskać z rąk przypadkowych rabusiów tajemniczą walizkę bossa mafii. Nie dość tego, Vincent dostaje kolejną robotę - na czas nieobecności gangstera w mieście ma zaopiekować się jego po",
+      "description": "✨ AI Pick: Mistrzowski kryminał z krwistym realizmem, czarnym humorem i świetnym aktorstwem.\n\nPłatni mordercy, Jules i Vincent, dostają zlecenie, by odzyskać z rąk przypadkowych rabusiów tajemniczą walizkę bossa mafii. Nie dość tego, Vincent dostaje kolejną robotę - na czas nieobecności gangstera w mieście ma zaopiekować się jego po",
       "poster": "https://image.tmdb.org/t/p/w500/5Whi9po8MTPyUTxAioXfyXGHNQE.jpg",
       "background": "https://image.tmdb.org/t/p/w1280/suaEOtk1N1sgg2MTM7oZd2cfVp3.jpg",
       "releaseInfo": "1994",
@@ -110,22 +95,6 @@
       ]
     },
     {
-      "id": "tt3783958",
-      "type": "movie",
-      "name": "La La Land",
-      "posterShape": "poster",
-      "description": "Mia jest początkującą aktorką, która w oczekiwaniu na szansę pracuje jako kelnerka. Sebastian to muzyk jazzowy, który zamiast nagrywać płyty, gra do kotleta w podrzędnej knajpce. Gdy drogi tych dwojga przetną się, połączy ich wspólne pragni",
-      "poster": "https://image.tmdb.org/t/p/w500/uDO8zWDhfWwoFdKS4fzkUJt0Rf0.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/nlPCdZlHtRNcF6C9hzUH4ebmV1w.jpg",
-      "releaseInfo": "2016",
-      "imdbRating": "8.0",
-      "genres": [
-        "Komedia",
-        "Dramat",
-        "Romans"
-      ]
-    },
-    {
       "id": "tt0314331",
       "type": "movie",
       "name": "To właśnie miłość",
@@ -142,35 +111,19 @@
       ]
     },
     {
-      "id": "tt33071426",
+      "id": "tt3783958",
       "type": "movie",
-      "name": "Drama",
+      "name": "La La Land",
       "posterShape": "poster",
-      "description": "Pozornie idealna para przechodzi kryzys, gdy na kilka dni przed ślubem na jaw wychodzą skrywane tajemnice.",
-      "poster": "https://image.tmdb.org/t/p/w500/hLh6Ivz2Iyl0dr1QGN11GMiFYIh.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/1oKLEA9JOhvaBwLpqjROisvWMy7.jpg",
-      "releaseInfo": "2026",
-      "imdbRating": "7.1",
-      "genres": [
-        "Romans",
-        "Komedia",
-        "Dramat"
-      ]
-    },
-    {
-      "id": "tt7131622",
-      "type": "movie",
-      "name": "Pewnego razu… w Hollywood",
-      "posterShape": "poster",
-      "description": "Pełna anegdot i elektryzujących dygresji historia aktora grającego w westernach, który próbuje wrócić na szczyt, oraz jego wiernego dublera. W tle czasy kontestacji, ruch hipisów, zmierzch epoki klasycznego Hollywoodu i złotej ery telewizji",
-      "poster": "https://image.tmdb.org/t/p/w500/uqYoGbriYgNOKKAYSqnF3JndrMT.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/kKTPv9LKKs5L3oO1y5FNObxAPWI.jpg",
-      "releaseInfo": "2019",
-      "imdbRating": "7.6",
+      "description": "Mia jest początkującą aktorką, która w oczekiwaniu na szansę pracuje jako kelnerka. Sebastian to muzyk jazzowy, który zamiast nagrywać płyty, gra do kotleta w podrzędnej knajpce. Gdy drogi tych dwojga przetną się, połączy ich wspólne pragni",
+      "poster": "https://image.tmdb.org/t/p/w500/uDO8zWDhfWwoFdKS4fzkUJt0Rf0.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/nlPCdZlHtRNcF6C9hzUH4ebmV1w.jpg",
+      "releaseInfo": "2016",
+      "imdbRating": "8.0",
       "genres": [
         "Komedia",
         "Dramat",
-        "Thriller"
+        "Romans"
       ]
     },
     {
@@ -207,6 +160,22 @@
       ]
     },
     {
+      "id": "tt7131622",
+      "type": "movie",
+      "name": "Pewnego razu… w Hollywood",
+      "posterShape": "poster",
+      "description": "Pełna anegdot i elektryzujących dygresji historia aktora grającego w westernach, który próbuje wrócić na szczyt, oraz jego wiernego dublera. W tle czasy kontestacji, ruch hipisów, zmierzch epoki klasycznego Hollywoodu i złotej ery telewizji",
+      "poster": "https://image.tmdb.org/t/p/w500/uqYoGbriYgNOKKAYSqnF3JndrMT.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/kKTPv9LKKs5L3oO1y5FNObxAPWI.jpg",
+      "releaseInfo": "2019",
+      "imdbRating": "7.6",
+      "genres": [
+        "Komedia",
+        "Dramat",
+        "Thriller"
+      ]
+    },
+    {
       "id": "tt0120382",
       "type": "movie",
       "name": "Truman Show",
@@ -235,21 +204,6 @@
         "Komedia",
         "Przygodowy",
         "Fantasy"
-      ]
-    },
-    {
-      "id": "tt0211915",
-      "type": "movie",
-      "name": "Amelia",
-      "posterShape": "poster",
-      "description": "Amelia jest nieśmiała. Pracuje w kawiarni i wynajmuje mieszkanie w dzielnicy Montmartre. Chcąc sprawić, by inni poczuli się bardziej szczęśliwi, wymyśla wiele misternych intryg, np. próbuje odnaleźć dorosłego właściciela pudełka z dziecięcy",
-      "poster": "https://image.tmdb.org/t/p/w500/hBAdcYzYgpqsS7qkPeebx7i7ONu.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/6n53UI4mX9QMfe2S0Pgt8mGebY1.jpg",
-      "releaseInfo": "2001",
-      "imdbRating": "8.2",
-      "genres": [
-        "Komedia",
-        "Romans"
       ]
     },
     {
@@ -315,20 +269,19 @@
       ]
     },
     {
-      "id": "tt14205554",
+      "id": "tt0053604",
       "type": "movie",
-      "name": "K-popowe łowczynie demonów",
+      "name": "Garsoniera",
       "posterShape": "poster",
-      "description": "Gwiazdy K-popu Rumi, Mira i Zoey w przerwach między koncertami na pełnych stadionach bronią fanów przed nadnaturalnymi zagrożeniami, korzystając ze swoich tajemnych mocy.",
-      "poster": "https://image.tmdb.org/t/p/w500/guBpuzpNWk3U0omEeFk9qqL3hzH.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/w3Bi0wygeFQctn6AqFTwhGNXRwL.jpg",
-      "releaseInfo": "2025",
-      "imdbRating": "7.4",
+      "description": "Główny bohater Calvin Clifford Baxter jest solidnym pracownikiem firmy zatrudniającej ogromne rzesze ludzi, gdzie trudno o awans lub podwyżkę. Calvin na pozór prowadzi normalne życie. Jednak podejrzenia co do jego osoby zaczynają tworzyć si",
+      "poster": "https://image.tmdb.org/t/p/w500/hhSRt1KKfRT0yEhEtRW3qp31JFU.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/vRTKNKNWLZ22fAgPa5kY8wT2b1F.jpg",
+      "releaseInfo": "1960",
+      "imdbRating": "8.3",
       "genres": [
-        "Fantasy",
-        "Muzyczny",
         "Komedia",
-        "Animacja"
+        "Dramat",
+        "Romans"
       ]
     },
     {
@@ -344,6 +297,23 @@
       "genres": [
         "Komedia",
         "Dramat"
+      ]
+    },
+    {
+      "id": "tt14205554",
+      "type": "movie",
+      "name": "K-popowe łowczynie demonów",
+      "posterShape": "poster",
+      "description": "Gwiazdy K-popu Rumi, Mira i Zoey w przerwach między koncertami na pełnych stadionach bronią fanów przed nadnaturalnymi zagrożeniami, korzystając ze swoich tajemnych mocy.",
+      "poster": "https://image.tmdb.org/t/p/w500/guBpuzpNWk3U0omEeFk9qqL3hzH.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/w3Bi0wygeFQctn6AqFTwhGNXRwL.jpg",
+      "releaseInfo": "2025",
+      "imdbRating": "7.4",
+      "genres": [
+        "Fantasy",
+        "Muzyczny",
+        "Komedia",
+        "Animacja"
       ]
     },
     {
