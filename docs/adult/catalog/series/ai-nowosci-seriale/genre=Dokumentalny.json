@@ -5,7 +5,7 @@
       "type": "series",
       "name": "Tyson",
       "posterShape": "poster",
-      "description": "✨ AI Pick: Surowa, bezkompromisowa opowieść o burzliwym życiu Mike’a Tysona. Prawdziwe, nieupiększone spojrzenie na awans i upadek.\n\n[Miniserial · 4 odc.]\n\nCzteroodcinkowy serial dokumentalny o burzliwym życiu Mike’a Tysona — jednej z najbardziej fascynujących i budzących największą grozę postaci w historii sportu.",
+      "description": "✨ AI Pick: Surowy, bezkompromisowy portret dokumentalny kontrowersyjnej ikony sportu.\n\n[Miniserial · 4 odc.]\n\nCzteroodcinkowy serial dokumentalny o burzliwym życiu Mike’a Tysona — jednej z najbardziej fascynujących i budzących największą grozę postaci w historii sportu.",
       "poster": "https://image.tmdb.org/t/p/w500/mdtpJEWW1j5Ns7bIcbw1UeIdvhp.jpg",
       "background": "https://image.tmdb.org/t/p/w1280/qFNAWAHCXWtS4EMlLxTAetTpZAR.jpg",
       "releaseInfo": "2026",
@@ -15,18 +15,17 @@
       ]
     },
     {
-      "id": "tt50816261",
+      "id": "tt44941753",
       "type": "series",
-      "name": "Valentín: La muerte del Gallo de Oro",
+      "name": "Ten o Matthew Perrym",
       "posterShape": "poster",
-      "description": "✨ AI Pick: Autentyczny dokument śledczy rekonstruujący głośną zbrodnię w Meksyku. Surowe ujęcie faktów bez zbędnych ubarwień.\n\n[Miniserial · 3 odc.]\n\nTwenty years after the murder of the Mexican regional music icon, the production reconstructs the hours that shaped his story and revisits the questions that, two decades later, remain unanswered.",
-      "poster": "https://image.tmdb.org/t/p/w500/3g4YJsWrUZ5tB3F3g99pcPHCCIX.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/9bZk0CshPxaYufswVE21ZOpJ3g7.jpg",
+      "description": "✨ AI Pick: Intymny i gorzki dokument o bolesnych zmaganiach z rzeczywistością znanej postaci.\n\n[Miniserial · 3 odc.]\n\nTen dokument, oparty na osobistych wspomnieniach rodziny i przyjaciół, pokazuje prawdziwego Matthew Perry’ego – hojnego, zabawnego, wrażliwego i pełnego życia – oraz walkę, jaką musiał stoczyć, by stać się człowiekiem kryjącym się za ikoną.",
+      "poster": "https://image.tmdb.org/t/p/w500/kPE4g5mBBQ7luAPlFcYwyfH7eOQ.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/3nJL65FgsUpmBEIMXc0kt0h5uay.jpg",
       "releaseInfo": "2026",
-      "imdbRating": "7.2",
+      "imdbRating": "7.6",
       "genres": [
-        "Dokumentalny",
-        "Kryminał"
+        "Dokumentalny"
       ]
     },
     {
@@ -45,6 +44,21 @@
       ]
     },
     {
+      "id": "tt50816261",
+      "type": "series",
+      "name": "Valentín: La muerte del Gallo de Oro",
+      "posterShape": "poster",
+      "description": "[Miniserial · 3 odc.]\n\nTwenty years after the murder of the Mexican regional music icon, the production reconstructs the hours that shaped his story and revisits the questions that, two decades later, remain unanswered.",
+      "poster": "https://image.tmdb.org/t/p/w500/3g4YJsWrUZ5tB3F3g99pcPHCCIX.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/9bZk0CshPxaYufswVE21ZOpJ3g7.jpg",
+      "releaseInfo": "2026",
+      "imdbRating": "7.2",
+      "genres": [
+        "Dokumentalny",
+        "Kryminał"
+      ]
+    },
+    {
       "id": "tt43661815",
       "type": "series",
       "name": "W królestwie lwa",
@@ -54,20 +68,6 @@
       "background": "https://image.tmdb.org/t/p/w1280/xc5PQ22igs1F3OyJ1vXVTZW6793.jpg",
       "releaseInfo": "2026",
       "imdbRating": "8.2",
-      "genres": [
-        "Dokumentalny"
-      ]
-    },
-    {
-      "id": "tt44941753",
-      "type": "series",
-      "name": "Ten o Matthew Perrym",
-      "posterShape": "poster",
-      "description": "[Miniserial · 3 odc.]\n\nTen dokument, oparty na osobistych wspomnieniach rodziny i przyjaciół, pokazuje prawdziwego Matthew Perry’ego – hojnego, zabawnego, wrażliwego i pełnego życia – oraz walkę, jaką musiał stoczyć, by stać się człowiekiem kryjącym się za ikoną.",
-      "poster": "https://image.tmdb.org/t/p/w500/kPE4g5mBBQ7luAPlFcYwyfH7eOQ.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/3nJL65FgsUpmBEIMXc0kt0h5uay.jpg",
-      "releaseInfo": "2026",
-      "imdbRating": "7.6",
       "genres": [
         "Dokumentalny"
       ]

@@ -5,7 +5,7 @@
       "type": "movie",
       "name": "Popiół i diament",
       "posterShape": "poster",
-      "description": "Młody akowiec, Maciek Chełmicki, otrzymuje rozkaz zastrzelenia sekretarza KW PPR. Zbieg okoliczności powoduje, że zabija kogoś innego. Spotykając się twarzą w twarz ze swoją ofiarą doznaje szoku. Staje przed koniecznością powtórzenia zamach",
+      "description": "✨ AI Pick: Arcydzieło polskiej szkoły filmowej – surowy, tragiczny rozrachunek z powojenną rzeczywistością i moralnymi dylematami.\n\nMłody akowiec, Maciek Chełmicki, otrzymuje rozkaz zastrzelenia sekretarza KW PPR. Zbieg okoliczności powoduje, że zabija kogoś innego. Spotykając się twarzą w twarz ze swoją ofiarą doznaje szoku. Staje przed koniecznością powtórzenia zamach",
       "poster": "https://image.tmdb.org/t/p/w500/66yNLyK66WgySI7sZLXUfa7NRHp.jpg",
       "background": "https://image.tmdb.org/t/p/w1280/1QlZ3Kge4bCH01V3VibxckeVIiu.jpg",
       "releaseInfo": "1958",
@@ -17,11 +17,26 @@
       ]
     },
     {
+      "id": "tt0050585",
+      "type": "movie",
+      "name": "Kanał",
+      "posterShape": "poster",
+      "description": "✨ AI Pick: Bezkompromisowy, pozbawiony patosu obraz tragedii Powstania Warszawskiego w dusznych kanałach.\n\nPowstanie Warszawskie. Tragiczne losy żołnierzy oddziału AK, którzy z pozycji na Mokotowie usiłują przedostać się kanałami do walczącego jeszcze Śródmieścia. Wszystkich czeka śmierć. Dowódca \"Zadra\" wraca do kanału, bo oszukany przez tchórz",
+      "poster": "https://image.tmdb.org/t/p/w500/xQ8yk1V4Z2EwEtoAUdwOExCp02B.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/kfuJtNiY3aevZHzSMA007pbVWqH.jpg",
+      "releaseInfo": "1957",
+      "imdbRating": "7.9",
+      "genres": [
+        "Wojenny",
+        "Dramat"
+      ]
+    },
+    {
       "id": "tt11369540",
       "type": "movie",
       "name": "Mistrz",
       "posterShape": "poster",
-      "description": "Rok 1940. Do nowo utworzonego obozu koncentracyjnego KL Auschwitz trafia pierwszy transport polskich więźniów. Jednym z nich jest Tadeusz \"Teddy\" Pietrzykowski - przedwojenny mistrz Warszawy w boksie. Kiedy sprowokowany wygrywa walkę z bezw",
+      "description": "✨ AI Pick: Surowy, pozbawiony taniego sentymentalizmu dramat wojenny o walce o godność w obozie Auschwitz.\n\nRok 1940. Do nowo utworzonego obozu koncentracyjnego KL Auschwitz trafia pierwszy transport polskich więźniów. Jednym z nich jest Tadeusz \"Teddy\" Pietrzykowski - przedwojenny mistrz Warszawy w boksie. Kiedy sprowokowany wygrywa walkę z bezw",
       "poster": "https://image.tmdb.org/t/p/w500/fggrrfXcZ0bC7Y26JDvCRkUZkZw.jpg",
       "background": "https://image.tmdb.org/t/p/w1280/6vGRmwpzZY9qEKWV5u1vcRMtlv1.jpg",
       "releaseInfo": "2021",
@@ -33,18 +48,34 @@
       ]
     },
     {
-      "id": "tt0050585",
+      "id": "tt32890130",
       "type": "movie",
-      "name": "Kanał",
+      "name": "Pod wulkanem",
       "posterShape": "poster",
-      "description": "Powstanie Warszawskie. Tragiczne losy żołnierzy oddziału AK, którzy z pozycji na Mokotowie usiłują przedostać się kanałami do walczącego jeszcze Śródmieścia. Wszystkich czeka śmierć. Dowódca \"Zadra\" wraca do kanału, bo oszukany przez tchórz",
-      "poster": "https://image.tmdb.org/t/p/w500/xQ8yk1V4Z2EwEtoAUdwOExCp02B.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/kfuJtNiY3aevZHzSMA007pbVWqH.jpg",
-      "releaseInfo": "1957",
-      "imdbRating": "7.9",
+      "description": "Ukraińska czteroosobowa rodzina spędza ostatni dzień wakacji na  wyspę Teneryfę. Nie wiedzą jeszcze, że następnego dnia ich lot do  Kijów zostanie odwołany, a na jego kraj zaczną spadać rosyjskie bomby.",
+      "poster": "https://image.tmdb.org/t/p/w500/dMoFCXRf8PyZ7HMLGSrv4PZX4Sk.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/mSor3C78wpTKumUp957arHLrdAm.jpg",
+      "releaseInfo": "2024",
+      "imdbRating": "6.1",
       "genres": [
-        "Wojenny",
-        "Dramat"
+        "Dramat",
+        "Wojenny"
+      ]
+    },
+    {
+      "id": "tt0064785",
+      "type": "movie",
+      "name": "Pan Wołodyjowski",
+      "posterShape": "poster",
+      "description": "Po śmierci narzeczonej pułkownik Wołodyjowski z rozpaczy wstępuje do zakonu. Tymczasem kraj znów szykuje się do wojny z tureckim najeźdźcą. Zagłoba znajduje sposób, by \"mały żołnierz\" znów wrócił do służby. Przypadkowo na leśnej drodze ryce",
+      "poster": "https://image.tmdb.org/t/p/w500/2DKoblRQQIvvrtxXsTrXg7rJ4et.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/arvKnOUz6EvB5Do8EMD9MuwZYXp.jpg",
+      "releaseInfo": "1969",
+      "imdbRating": "7.2",
+      "genres": [
+        "Historyczny",
+        "Przygodowy",
+        "Wojenny"
       ]
     },
     {
@@ -80,37 +111,6 @@
       ]
     },
     {
-      "id": "tt0064785",
-      "type": "movie",
-      "name": "Pan Wołodyjowski",
-      "posterShape": "poster",
-      "description": "Po śmierci narzeczonej pułkownik Wołodyjowski z rozpaczy wstępuje do zakonu. Tymczasem kraj znów szykuje się do wojny z tureckim najeźdźcą. Zagłoba znajduje sposób, by \"mały żołnierz\" znów wrócił do służby. Przypadkowo na leśnej drodze ryce",
-      "poster": "https://image.tmdb.org/t/p/w500/2DKoblRQQIvvrtxXsTrXg7rJ4et.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/arvKnOUz6EvB5Do8EMD9MuwZYXp.jpg",
-      "releaseInfo": "1969",
-      "imdbRating": "7.2",
-      "genres": [
-        "Historyczny",
-        "Przygodowy",
-        "Wojenny"
-      ]
-    },
-    {
-      "id": "tt32890130",
-      "type": "movie",
-      "name": "Pod wulkanem",
-      "posterShape": "poster",
-      "description": "Ukraińska czteroosobowa rodzina spędza ostatni dzień wakacji na  wyspę Teneryfę. Nie wiedzą jeszcze, że następnego dnia ich lot do  Kijów zostanie odwołany, a na jego kraj zaczną spadać rosyjskie bomby.",
-      "poster": "https://image.tmdb.org/t/p/w500/dMoFCXRf8PyZ7HMLGSrv4PZX4Sk.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/mSor3C78wpTKumUp957arHLrdAm.jpg",
-      "releaseInfo": "2024",
-      "imdbRating": "6.1",
-      "genres": [
-        "Dramat",
-        "Wojenny"
-      ]
-    },
-    {
       "id": "tt0067885",
       "type": "movie",
       "name": "Trzecia część nocy",
@@ -124,6 +124,21 @@
         "Wojenny",
         "Dramat",
         "Horror"
+      ]
+    },
+    {
+      "id": "tt0053465",
+      "type": "movie",
+      "name": "Zamach",
+      "posterShape": "poster",
+      "description": "II wojna światowa. W Warszawie trwają masowe łapanki i egzekucje, organizowane z rozkazu anonimowego dowódcy SS i policji. Polskie państwo podziemne odkrywa tożsamość zbrodniarza i wydaje na niego wyrok śmierci. Grupa konspiratorów pod dowó",
+      "poster": "https://image.tmdb.org/t/p/w500/irLCEsw6SCHCXcBjhKmkqliOu8V.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/370ShDy6v6qr6MMvoAbcTQ2pMa6.jpg",
+      "releaseInfo": "1959",
+      "imdbRating": "6.9",
+      "genres": [
+        "Wojenny",
+        "Dramat"
       ]
     },
     {
@@ -143,18 +158,19 @@
       ]
     },
     {
-      "id": "tt0053465",
+      "id": "tt0060847",
       "type": "movie",
-      "name": "Zamach",
+      "name": "Popioły",
       "posterShape": "poster",
-      "description": "II wojna światowa. W Warszawie trwają masowe łapanki i egzekucje, organizowane z rozkazu anonimowego dowódcy SS i policji. Polskie państwo podziemne odkrywa tożsamość zbrodniarza i wydaje na niego wyrok śmierci. Grupa konspiratorów pod dowó",
-      "poster": "https://image.tmdb.org/t/p/w500/irLCEsw6SCHCXcBjhKmkqliOu8V.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/370ShDy6v6qr6MMvoAbcTQ2pMa6.jpg",
-      "releaseInfo": "1959",
-      "imdbRating": "6.9",
+      "description": "Ekranizacja powieści Stefana Żeromskiego. Akcja filmu rozpoczyna się latem 1798 roku, w chwili, gdy podróżujący po Włoszech książę Gintułt wraca do Polski. Los styka go tu z młodym szlachcicem Rafałem Olbromskim, który zostaje jego sekretar",
+      "poster": "https://image.tmdb.org/t/p/w500/t0ytkejwNei7UbArOj8nPs4wC8r.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/uP3nXeSH6ZD9L76ycGHH9JmUhIf.jpg",
+      "releaseInfo": "1965",
+      "imdbRating": "7.1",
       "genres": [
         "Wojenny",
-        "Dramat"
+        "Dramat",
+        "Historyczny"
       ]
     },
     {
@@ -171,22 +187,6 @@
         "Historyczny",
         "Thriller",
         "Wojenny"
-      ]
-    },
-    {
-      "id": "tt0060847",
-      "type": "movie",
-      "name": "Popioły",
-      "posterShape": "poster",
-      "description": "Ekranizacja powieści Stefana Żeromskiego. Akcja filmu rozpoczyna się latem 1798 roku, w chwili, gdy podróżujący po Włoszech książę Gintułt wraca do Polski. Los styka go tu z młodym szlachcicem Rafałem Olbromskim, który zostaje jego sekretar",
-      "poster": "https://image.tmdb.org/t/p/w500/t0ytkejwNei7UbArOj8nPs4wC8r.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/uP3nXeSH6ZD9L76ycGHH9JmUhIf.jpg",
-      "releaseInfo": "1965",
-      "imdbRating": "7.1",
-      "genres": [
-        "Wojenny",
-        "Dramat",
-        "Historyczny"
       ]
     },
     {
@@ -224,21 +224,6 @@
       ]
     },
     {
-      "id": "tt0064912",
-      "type": "movie",
-      "name": "Rzeczpospolita babska",
-      "posterShape": "poster",
-      "description": "Wiosna 1945 roku. Na Ziemie Odzyskane przyjeżdża grupa zdemobilizowanych młodych kobiet z dywizji im. Tadeusza Kościuszki. Choć są już w cywilu, porucznik Krystyna utrzymuje nadal wojskowy rygor. Dziewczyny postanawiają wspólnie zagospodaro",
-      "poster": "https://image.tmdb.org/t/p/w500/hXrBxnFrX4rh0sbUGmi9AwPRmHt.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/eln7OT4eWsiQkKOIhBKLIQ9f2Id.jpg",
-      "releaseInfo": "1969",
-      "imdbRating": "6.3",
-      "genres": [
-        "Komedia",
-        "Wojenny"
-      ]
-    },
-    {
       "id": "tt0048500",
       "type": "movie",
       "name": "Pokolenie",
@@ -254,19 +239,18 @@
       ]
     },
     {
-      "id": "tt7203520",
+      "id": "tt0064912",
       "type": "movie",
-      "name": "Wilkołak",
+      "name": "Rzeczpospolita babska",
       "posterShape": "poster",
-      "description": "Lato 1945 roku. Dla ośmiorga dzieci wyzwolonych z obozu Gross-Rosen zostaje utworzony prowizoryczny sierociniec w opuszczonym pałacu wśród lasów. Ich opiekunką staje się dwudziestoletnia Hanka, również była więźniarka. Po okropieństwach obo",
-      "poster": "https://image.tmdb.org/t/p/w500/bYEV5w6mDeWSi0KQ57D1VfUhdlm.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/264l5unkfbaHeUEv0J4HbaUUyxJ.jpg",
-      "releaseInfo": "2019",
-      "imdbRating": "6.0",
+      "description": "Wiosna 1945 roku. Na Ziemie Odzyskane przyjeżdża grupa zdemobilizowanych młodych kobiet z dywizji im. Tadeusza Kościuszki. Choć są już w cywilu, porucznik Krystyna utrzymuje nadal wojskowy rygor. Dziewczyny postanawiają wspólnie zagospodaro",
+      "poster": "https://image.tmdb.org/t/p/w500/hXrBxnFrX4rh0sbUGmi9AwPRmHt.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/eln7OT4eWsiQkKOIhBKLIQ9f2Id.jpg",
+      "releaseInfo": "1969",
+      "imdbRating": "6.3",
       "genres": [
-        "Horror",
-        "Wojenny",
-        "Historyczny"
+        "Komedia",
+        "Wojenny"
       ]
     }
   ]

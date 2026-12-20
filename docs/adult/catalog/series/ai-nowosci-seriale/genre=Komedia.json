@@ -1,21 +1,6 @@
 {
   "metas": [
     {
-      "id": "tt47021035",
-      "type": "series",
-      "name": "Kino oczami Cunk",
-      "posterShape": "poster",
-      "description": "[Miniserial · 3 odc.]\n\nW tym przewrotnym serialu dokumentalnym Philomena Cunk wyrusza w pełną rozmachu podróż przez historię kina, wprawiając po drodze w konsternację ekspertów filmowych.",
-      "poster": "https://image.tmdb.org/t/p/w500/zrrRRvavkLQupkC6aEkdA8sX4E8.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/3NA7FxkqAaG1buZC1WtdPDpMlZg.jpg",
-      "releaseInfo": "2026",
-      "imdbRating": "7.4",
-      "genres": [
-        "Komedia",
-        "Dokumentalny"
-      ]
-    },
-    {
       "id": "tt37214564",
       "type": "series",
       "name": "Światłocień",
@@ -31,19 +16,18 @@
       ]
     },
     {
-      "id": "tt21952924",
+      "id": "tt47021035",
       "type": "series",
-      "name": "Ściema",
+      "name": "Kino oczami Cunk",
       "posterShape": "poster",
-      "description": "[W trakcie · 1 sez.]\n\nPo przebudzeniu z dziwnego wypadku samochodowego nastoletni Sonny odkrywa, że jego matka (Ellen) została zastąpiona przez oszustkę. Nikt jednak mu nie wierzy, ponieważ otoczenie nie dostrzega żadnej zmiany",
-      "poster": "https://image.tmdb.org/t/p/w500/aCYq7bBuJoKH3Qi4ZjRBEeKygMk.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/roUD5m2nj6k88azMFsiqBae29cr.jpg",
+      "description": "[Miniserial · 3 odc.]\n\nW tym przewrotnym serialu dokumentalnym Philomena Cunk wyrusza w pełną rozmachu podróż przez historię kina, wprawiając po drodze w konsternację ekspertów filmowych.",
+      "poster": "https://image.tmdb.org/t/p/w500/zrrRRvavkLQupkC6aEkdA8sX4E8.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/3NA7FxkqAaG1buZC1WtdPDpMlZg.jpg",
       "releaseInfo": "2026",
-      "imdbRating": "6.7",
+      "imdbRating": "7.4",
       "genres": [
         "Komedia",
-        "Dramat",
-        "Tajemnica"
+        "Dokumentalny"
       ]
     },
     {
@@ -91,20 +75,6 @@
       ]
     },
     {
-      "id": "tt42026819",
-      "type": "series",
-      "name": "Nord Sud Ovest Est: La leggendaria storia degli 883",
-      "posterShape": "poster",
-      "description": "[Miniserial · 8 odc.]\n\nThe story of the 883 continues in this second season.",
-      "poster": "https://image.tmdb.org/t/p/w500/pkkbp6idHq6CQ2DWl99OkN61fR0.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/fNu0AVhD2OZYinlAG7XoYIB294Y.jpg",
-      "releaseInfo": "2026",
-      "imdbRating": "8.2",
-      "genres": [
-        "Komedia"
-      ]
-    },
-    {
       "id": "tt32020831",
       "type": "series",
       "name": "Ze świata Legalnej Blondynki: Elle",
@@ -120,19 +90,48 @@
       ]
     },
     {
-      "id": "tt37692332",
+      "id": "tt36329495",
       "type": "series",
-      "name": "Prezydent Curtis",
+      "name": "Honey",
       "posterShape": "poster",
-      "description": "[W trakcie · 1 sez.]\n\nSerial śledzi prezydenta i jego ekscentryczny zespół, mierzących się z niezwykłymi kryzysami – od dyplomacji po zjawiska paranormalne.",
-      "poster": "https://image.tmdb.org/t/p/w500/l8w8xqeCYH0RFeWqfnHvXj8Xii2.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/yoTP91XZZjSvE2gZgGvwNxVW96w.jpg",
+      "description": "[Miniserial · 6 odc.]\n\nBerlin Wschodni, 1982 rok. 24-letnia Marta jest tajną agentką MI6, działającą w głębokim zakonspirowaniu. Otoczona przez wrogów i nieustannie narażona na dekonspirację, robi wszystko, by uniknąć wykrycia przez Friedricha Baumana – nowego sz",
+      "poster": "https://image.tmdb.org/t/p/w500/wKrubUacVFYxSjYBkiZYrgiCjXh.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/aNCRT8I1LTnw8vQSqPoSPWUtLEL.jpg",
       "releaseInfo": "2026",
-      "imdbRating": "7.1",
+      "imdbRating": "6.8",
       "genres": [
-        "Animacja",
         "Komedia",
-        "Sci-Fi & Fantasy"
+        "Kryminał"
+      ]
+    },
+    {
+      "id": "tt42026819",
+      "type": "series",
+      "name": "Nord Sud Ovest Est: La leggendaria storia degli 883",
+      "posterShape": "poster",
+      "description": "[Miniserial · 8 odc.]\n\nThe story of the 883 continues in this second season.",
+      "poster": "https://image.tmdb.org/t/p/w500/pkkbp6idHq6CQ2DWl99OkN61fR0.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/fNu0AVhD2OZYinlAG7XoYIB294Y.jpg",
+      "releaseInfo": "2026",
+      "imdbRating": "8.2",
+      "genres": [
+        "Komedia"
+      ]
+    },
+    {
+      "id": "tt21952924",
+      "type": "series",
+      "name": "Ściema",
+      "posterShape": "poster",
+      "description": "[W trakcie · 1 sez.]\n\nPo przebudzeniu z dziwnego wypadku samochodowego nastoletni Sonny odkrywa, że jego matka (Ellen) została zastąpiona przez oszustkę. Nikt jednak mu nie wierzy, ponieważ otoczenie nie dostrzega żadnej zmiany",
+      "poster": "https://image.tmdb.org/t/p/w500/aCYq7bBuJoKH3Qi4ZjRBEeKygMk.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/roUD5m2nj6k88azMFsiqBae29cr.jpg",
+      "releaseInfo": "2026",
+      "imdbRating": "6.7",
+      "genres": [
+        "Komedia",
+        "Dramat",
+        "Tajemnica"
       ]
     },
     {
@@ -148,21 +147,6 @@
       "genres": [
         "Komedia",
         "Dramat"
-      ]
-    },
-    {
-      "id": "tt36329495",
-      "type": "series",
-      "name": "Honey",
-      "posterShape": "poster",
-      "description": "[Miniserial · 6 odc.]\n\nBerlin Wschodni, 1982 rok. 24-letnia Marta jest tajną agentką MI6, działającą w głębokim zakonspirowaniu. Otoczona przez wrogów i nieustannie narażona na dekonspirację, robi wszystko, by uniknąć wykrycia przez Friedricha Baumana – nowego sz",
-      "poster": "https://image.tmdb.org/t/p/w500/wKrubUacVFYxSjYBkiZYrgiCjXh.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/aNCRT8I1LTnw8vQSqPoSPWUtLEL.jpg",
-      "releaseInfo": "2026",
-      "imdbRating": "6.7",
-      "genres": [
-        "Komedia",
-        "Kryminał"
       ]
     },
     {
@@ -197,20 +181,6 @@
       ]
     },
     {
-      "id": "tt44924447",
-      "type": "series",
-      "name": "Minimum bezpieczeństwa",
-      "posterShape": "poster",
-      "description": "[W trakcie · 1 sez.]\n\nCorinne Maillard z niesłabnącym idealizmem kieruje więzieniem Chénoise. Wspierają ją Jeff, zastępca zawsze trzymający się procedur, JP, strażnik lepiej dogadujący się z więźniami niż z kolegami z pracy, oraz Stéphanie, młoda strażniczka, kt",
-      "poster": "https://image.tmdb.org/t/p/w500/1jNrf4UwW6pkGnHPbtLsQk59kxY.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/aAWDj71XRCHhSrE0dnU6YrquMMY.jpg",
-      "releaseInfo": "2026",
-      "imdbRating": "6.2",
-      "genres": [
-        "Komedia"
-      ]
-    },
-    {
       "id": "tt38629193",
       "type": "series",
       "name": "Olivia",
@@ -227,18 +197,17 @@
       ]
     },
     {
-      "id": "tt33081352",
+      "id": "tt44924447",
       "type": "series",
-      "name": "Inny świat",
+      "name": "Minimum bezpieczeństwa",
       "posterShape": "poster",
-      "description": "[W trakcie · 1 sez.]\n\n\"Inny świat\" powraca na kampus Hillman College z nowym pokoleniem studentów i dobrze znanymi bohaterami. W centrum wydarzeń znajduje się Deborah Wayne (Maleah Joi Moon) - najmłodsza córka Whitley i Dwayne'a, wychowana pod troskliwym okiem r",
-      "poster": "https://image.tmdb.org/t/p/w500/mmE4RNbsPOwwRo5rnVRd1IXzgcZ.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/1lVbKPOVjTV02FtLqiPk9F9z1Fh.jpg",
+      "description": "[W trakcie · 1 sez.]\n\nCorinne Maillard z niesłabnącym idealizmem kieruje więzieniem Chénoise. Wspierają ją Jeff, zastępca zawsze trzymający się procedur, JP, strażnik lepiej dogadujący się z więźniami niż z kolegami z pracy, oraz Stéphanie, młoda strażniczka, kt",
+      "poster": "https://image.tmdb.org/t/p/w500/1jNrf4UwW6pkGnHPbtLsQk59kxY.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/aAWDj71XRCHhSrE0dnU6YrquMMY.jpg",
       "releaseInfo": "2026",
-      "imdbRating": "6.7",
+      "imdbRating": "6.2",
       "genres": [
-        "Komedia",
-        "Dramat"
+        "Komedia"
       ]
     },
     {

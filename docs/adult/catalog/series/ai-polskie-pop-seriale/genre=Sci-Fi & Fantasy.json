@@ -1,6 +1,22 @@
 {
   "metas": [
     {
+      "id": "tt8875960",
+      "type": "series",
+      "name": "Egzorcysta",
+      "posterShape": "poster",
+      "description": "[Zakończony · 3 sez.]\n\nEgzorcysta to człowiek do którego dzwoni się w ostateczności. Na co dzień zajmuje się pracami budowlano-remontowymi. Ale w ramach powołania – walczy z demonami, wampirami, duchami i tym podobnym cholerstwem.",
+      "poster": "https://image.tmdb.org/t/p/w500/2ChombTRxbrJbSXPE6ZS9yr0uFW.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/kcjUlIEKCv1e1ilwcLfR2O7SyqO.jpg",
+      "releaseInfo": "2017",
+      "imdbRating": "7.6",
+      "genres": [
+        "Komedia",
+        "Animacja",
+        "Sci-Fi & Fantasy"
+      ]
+    },
+    {
       "id": "tt0486172",
       "type": "series",
       "name": "Opowiadania Muminków",
@@ -125,22 +141,6 @@
       "genres": [
         "Dramat",
         "Akcja i Przygoda",
-        "Sci-Fi & Fantasy"
-      ]
-    },
-    {
-      "id": "tt32245125",
-      "type": "series",
-      "name": "Projekt UFO",
-      "posterShape": "poster",
-      "description": "[Miniserial · 4 odc.]\n\nPróżny prezenter telewizyjny i ufolog z małego miasteczka próbują odkryć pochodzenie rzekomych kosmitów, wywołując w kraju burzę wątpliwości i masową zmianę przekonań.",
-      "poster": "https://image.tmdb.org/t/p/w500/3IUFFGHhQMSpblTogCSGYMAi3uE.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/1kDcpOzVcyqqP0UXj0kX8WIOIY7.jpg",
-      "releaseInfo": "2025",
-      "imdbRating": "5.8",
-      "genres": [
-        "Komedia",
-        "Dramat",
         "Sci-Fi & Fantasy"
       ]
     }

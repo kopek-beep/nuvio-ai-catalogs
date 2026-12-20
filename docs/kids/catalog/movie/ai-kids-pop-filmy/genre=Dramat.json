@@ -1,23 +1,6 @@
 {
   "metas": [
     {
-      "id": "tt1067106",
-      "type": "movie",
-      "name": "Opowieść wigilijna",
-      "posterShape": "poster",
-      "description": "✨ AI Pick: Magiczna adaptacja świątecznej opowieści o przemianie serca i duchu Bożego Narodzenia.\n\n🔊 PL dubbing lub lektor\n\nAnimowana adaptacja klasycznej powieści Charlesa Dickensa o człowieku wziętym przez tajemnicze świąteczne istoty w specyficzną, wewnętrzną podróż. Duchy pokazują Scroogeowi jakim był kiedyś człowiekiem, jakim jest teraz i co się z nim stani",
-      "poster": "https://image.tmdb.org/t/p/w500/zSzjFCvbCtImjk8llyI7rTpQtGJ.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/uocpNfrP0Vvnf2UxykXuIR1HNUd.jpg",
-      "releaseInfo": "2009",
-      "imdbRating": "6.8",
-      "genres": [
-        "Animacja",
-        "Familijny",
-        "Fantasy",
-        "Dramat"
-      ]
-    },
-    {
       "id": "tt2096673",
       "type": "movie",
       "name": "W głowie się nie mieści",
@@ -70,18 +53,17 @@
       ]
     },
     {
-      "id": "tt0104940",
+      "id": "tt1067106",
       "type": "movie",
-      "name": "Opowieść wigilijna Muppetów",
+      "name": "Opowieść wigilijna",
       "posterShape": "poster",
-      "description": "📝 PL lektor lub napisy\n\nSkąpiec Ebenezer Scrooge nienawidzi Świąt Bożego Narodzenia. W noc wigilijną odwiedzają go trzy duchy: przeszłości, teraźniejszości i przyszłości.",
-      "poster": "https://image.tmdb.org/t/p/w500/ssrV29QSVVJuemBHho0Qx7pFYak.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/vB72692xGSputU8Dv4pvZNrdUf5.jpg",
-      "releaseInfo": "1992",
-      "imdbRating": "7.8",
+      "description": "🔊 PL dubbing lub lektor\n\nAnimowana adaptacja klasycznej powieści Charlesa Dickensa o człowieku wziętym przez tajemnicze świąteczne istoty w specyficzną, wewnętrzną podróż. Duchy pokazują Scroogeowi jakim był kiedyś człowiekiem, jakim jest teraz i co się z nim stani",
+      "poster": "https://image.tmdb.org/t/p/w500/zSzjFCvbCtImjk8llyI7rTpQtGJ.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/uocpNfrP0Vvnf2UxykXuIR1HNUd.jpg",
+      "releaseInfo": "2009",
+      "imdbRating": "6.8",
       "genres": [
-        "Muzyczny",
-        "Komedia",
+        "Animacja",
         "Familijny",
         "Fantasy",
         "Dramat"
@@ -137,6 +119,24 @@
       ]
     },
     {
+      "id": "tt0104940",
+      "type": "movie",
+      "name": "Opowieść wigilijna Muppetów",
+      "posterShape": "poster",
+      "description": "📝 PL lektor lub napisy\n\nSkąpiec Ebenezer Scrooge nienawidzi Świąt Bożego Narodzenia. W noc wigilijną odwiedzają go trzy duchy: przeszłości, teraźniejszości i przyszłości.",
+      "poster": "https://image.tmdb.org/t/p/w500/ssrV29QSVVJuemBHho0Qx7pFYak.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/vB72692xGSputU8Dv4pvZNrdUf5.jpg",
+      "releaseInfo": "1992",
+      "imdbRating": "7.8",
+      "genres": [
+        "Muzyczny",
+        "Komedia",
+        "Familijny",
+        "Fantasy",
+        "Dramat"
+      ]
+    },
+    {
       "id": "tt6105098",
       "type": "movie",
       "name": "Król Lew",
@@ -154,53 +154,21 @@
       ]
     },
     {
-      "id": "tt0029992",
+      "id": "tt12801262",
       "type": "movie",
-      "name": "Opowieść Wigilijna. Decydująca noc",
+      "name": "Luca",
       "posterShape": "poster",
-      "description": "📝 PL lektor lub napisy\n\nBohaterem filmu jest Ebeneezer Scrooge stary kutwa, który zajmując się wyłącznie gromadzeniem pieniędzy, nienawidzi świąt Bożego Narodzenia i ich przesłania. Znienacka pojawia się Duch i ukazuje mu jego przeszłość, teraźniejszość i przeraża",
-      "poster": "https://image.tmdb.org/t/p/w500/cvr7x3CjBMsHv2GptR0tcFddMSa.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/1e3nb2OYeLIXQ9yYdLb9NZVQmyv.jpg",
-      "releaseInfo": "1938",
-      "imdbRating": "7.5",
+      "description": "🔊 PL dubbing lub lektor\n\n\"Luca\" to najnowsza animacja studia Disney/Pixar, której akcja rozgrywa się w pięknym nadmorskim miasteczku na Riwierze Włoskiej. Pełen niezwykłych przygód film opowiada o dorastaniu dwójki przyjaciół. Chłopcy wspólnie przeżywają niezapomni",
+      "poster": "https://image.tmdb.org/t/p/w500/lDYIrLtHei2x5qW5jPNyNL4sS43.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/620hnMVLu6RSZW6a5rwO8gqpt0t.jpg",
+      "releaseInfo": "2021",
+      "imdbRating": "7.4",
       "genres": [
-        "Dramat",
-        "Fantasy",
-        "Familijny"
-      ]
-    },
-    {
-      "id": "tt0087056",
-      "type": "movie",
-      "name": "Opowieść wigilijna",
-      "posterShape": "poster",
-      "description": "🔊 PL dubbing lub lektor · 📺 Plex, Amazon Video, MovieMe\n\nTelewizyjna adaptacja książki angielskiego pisarza Charlesa Dickensa z 1843 roku. Baśniowa opowieść o chciwym człowieku, który odkrywa prawdziwe znaczenie Świąt Bożego Narodzenia dzięki interwencji z zaświatów. W jaki sposób trzej tajemnicz",
-      "poster": "https://image.tmdb.org/t/p/w500/m3T3iLdE6J5PrqvvP0XNHBvM2bm.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/1WQ4bHXzS7DpGppkS2PcpFvpY7T.jpg",
-      "releaseInfo": "1984",
-      "imdbRating": "7.8",
-      "genres": [
-        "Dramat",
-        "Fantasy",
-        "film TV",
-        "Familijny"
-      ]
-    },
-    {
-      "id": "tt0111070",
-      "type": "movie",
-      "name": "Śnięty Mikołaj",
-      "posterShape": "poster",
-      "description": "📝 PL lektor lub napisy\n\n35-letni, rozwiedziony businessman Scott Calvin (Tim Allen) spędza Wigilię wraz z synem Charliem. W nocy budzi ich niezwykły łoskot - to Święty Mikołaj spadł z dachu. Scott zmuszony jest go zastąpić. Nakłada jego magiczny, czerwony płaszcz",
-      "poster": "https://image.tmdb.org/t/p/w500/mdCU7UI5gxtCWLAl1oomMJp9jJw.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/p89QeYRc2u0rX0eKKU4TLJStwHO.jpg",
-      "releaseInfo": "1994",
-      "imdbRating": "6.6",
-      "genres": [
+        "Animacja",
+        "Familijny",
         "Fantasy",
         "Dramat",
-        "Komedia",
-        "Familijny"
+        "Komedia"
       ]
     }
   ]
