@@ -5,7 +5,7 @@
       "type": "movie",
       "name": "Pulp Fiction",
       "posterShape": "poster",
-      "description": "✨ AI Pick: Kultowy, bezkompromisowy kryminał o pokręconych losach przestępców.\n\nPłatni mordercy, Jules i Vincent, dostają zlecenie, by odzyskać z rąk przypadkowych rabusiów tajemniczą walizkę bossa mafii. Nie dość tego, Vincent dostaje kolejną robotę - na czas nieobecności gangstera w mieście ma zaopiekować się jego po",
+      "description": "✨ AI Pick: Klasyczny, brutalny i fabularnie zwarty kryminał o mocnym rysie cynizmu.\n\nPłatni mordercy, Jules i Vincent, dostają zlecenie, by odzyskać z rąk przypadkowych rabusiów tajemniczą walizkę bossa mafii. Nie dość tego, Vincent dostaje kolejną robotę - na czas nieobecności gangstera w mieście ma zaopiekować się jego po",
       "poster": "https://image.tmdb.org/t/p/w500/5Whi9po8MTPyUTxAioXfyXGHNQE.jpg",
       "background": "https://image.tmdb.org/t/p/w1280/suaEOtk1N1sgg2MTM7oZd2cfVp3.jpg",
       "releaseInfo": "1994",
@@ -64,19 +64,34 @@
       ]
     },
     {
-      "id": "tt0170016",
+      "id": "tt6611324",
       "type": "movie",
-      "name": "Grinch: Świąt nie będzie",
+      "name": "W te święta mam cię na oku",
       "posterShape": "poster",
-      "description": "Na górskim szczycie, w ciemnej jaskini mieszka złośliwy Grinch, który nie cierpi świąt Bożego Narodzenia. Postanawia zepsuć je mieszkańcom leżącego w pobliżu miasteczka. Mała Cindy Lou chcę na własną rękę rozprawić się z Grinchem i jest got",
-      "poster": "https://image.tmdb.org/t/p/w500/zBQWTcFqiLimmLLUVR9SrRXQNF3.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/sy0vo1cmpKqwPRiMUiJ45jyLsX7.jpg",
-      "releaseInfo": "2000",
-      "imdbRating": "6.4",
+      "description": "Kiedy bezkompromisowy ochroniarz zostaje przydzielony do ochrony uroczej gwiazdy filmów akcji, szybko zaczyna między nimi iskrzyć, na jaw wychodzą sekrety, a święta stają się o wiele bardziej skomplikowane.",
+      "poster": "https://image.tmdb.org/t/p/w500/fNp5a5ipYDZrveetzywa9k5Sv2P.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/qHvap0vpfTBIbv7cnR0OyBRqQHG.jpg",
+      "releaseInfo": "2026",
+      "imdbRating": "6.1",
       "genres": [
-        "Familijny",
-        "Komedia",
-        "Fantasy"
+        "Romans",
+        "Komedia"
+      ]
+    },
+    {
+      "id": "tt30144839",
+      "type": "movie",
+      "name": "Jedna bitwa po drugiej",
+      "posterShape": "poster",
+      "description": "Po 16 latach od udanego ataku na więzienie, przeprowadzonego na zlecenie grupy rewolucjonistów, ich były lider Bob Ferguson ukrywa się na pustyni, starając się uciec przed swoim śmiertelnym wrogiem - pułkownikiem Stevenem Lockjawem. Gdy jeg",
+      "poster": "https://image.tmdb.org/t/p/w500/iOyZtndmwT80IRt1esLpisXPDy.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/hiazLNa1UXuX35OTnMQRKOx3eTk.jpg",
+      "releaseInfo": "2025",
+      "imdbRating": "7.6",
+      "genres": [
+        "Thriller",
+        "Kryminał",
+        "Komedia"
       ]
     },
     {
@@ -112,6 +127,39 @@
       ]
     },
     {
+      "id": "tt33071426",
+      "type": "movie",
+      "name": "Drama",
+      "posterShape": "poster",
+      "description": "Pozornie idealna para przechodzi kryzys, gdy na kilka dni przed ślubem na jaw wychodzą skrywane tajemnice.",
+      "poster": "https://image.tmdb.org/t/p/w500/hLh6Ivz2Iyl0dr1QGN11GMiFYIh.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/1oKLEA9JOhvaBwLpqjROisvWMy7.jpg",
+      "releaseInfo": "2026",
+      "imdbRating": "7.1",
+      "genres": [
+        "Romans",
+        "Komedia",
+        "Dramat"
+      ]
+    },
+    {
+      "id": "tt14948432",
+      "type": "movie",
+      "name": "Czerwona jedynka",
+      "posterShape": "poster",
+      "description": "Kiedy Święty Mikołaj – kryptonim: CZERWONA JEDYNKA – zostaje porwany, szef ochrony bieguna północnego musi podjąć współpracę z owianym najgorszą na świecie sławą łowcą nagród. Ich pełne akcji zadanie zabierze ich w podróż po świecie, a wszy",
+      "poster": "https://image.tmdb.org/t/p/w500/8xfBpl0zisD9wgEvJ1o1egHx5Ep.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/rOmUuQEZfPXglwFs5ELLLUDKodL.jpg",
+      "releaseInfo": "2024",
+      "imdbRating": "6.2",
+      "genres": [
+        "Akcja",
+        "Przygodowy",
+        "Komedia",
+        "Fantasy"
+      ]
+    },
+    {
       "id": "tt7131622",
       "type": "movie",
       "name": "Pewnego razu… w Hollywood",
@@ -141,23 +189,6 @@
         "Komedia",
         "Kryminał",
         "Tajemnica"
-      ]
-    },
-    {
-      "id": "tt14948432",
-      "type": "movie",
-      "name": "Czerwona jedynka",
-      "posterShape": "poster",
-      "description": "Kiedy Święty Mikołaj – kryptonim: CZERWONA JEDYNKA – zostaje porwany, szef ochrony bieguna północnego musi podjąć współpracę z owianym najgorszą na świecie sławą łowcą nagród. Ich pełne akcji zadanie zabierze ich w podróż po świecie, a wszy",
-      "poster": "https://image.tmdb.org/t/p/w500/8xfBpl0zisD9wgEvJ1o1egHx5Ep.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/rOmUuQEZfPXglwFs5ELLLUDKodL.jpg",
-      "releaseInfo": "2024",
-      "imdbRating": "6.2",
-      "genres": [
-        "Akcja",
-        "Przygodowy",
-        "Komedia",
-        "Fantasy"
       ]
     },
     {
@@ -224,21 +255,6 @@
       ]
     },
     {
-      "id": "tt12003946",
-      "type": "movie",
-      "name": "Dzika noc",
-      "posterShape": "poster",
-      "description": "Kiedy pewna, bogata rodzina zostaje zakładnikami w Wigilię, przestępcy nie są przygotowani na niespodziewanego bojownika. Święty Mikołaj (David Harbour) jest na miejscu i ma zamiar pokazać, dlaczego Mikołaj nie będzie taki święty.",
-      "poster": "https://image.tmdb.org/t/p/w500/sNAIEU3fzUp44UKWNAf2vCHxgZu.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/4osLKux8s7ieEdP9XwmNk446uxm.jpg",
-      "releaseInfo": "2022",
-      "imdbRating": "6.7",
-      "genres": [
-        "Akcja",
-        "Komedia"
-      ]
-    },
-    {
       "id": "tt0457939",
       "type": "movie",
       "name": "Holiday",
@@ -251,6 +267,21 @@
       "genres": [
         "Komedia",
         "Romans"
+      ]
+    },
+    {
+      "id": "tt2278388",
+      "type": "movie",
+      "name": "Grand Budapest Hotel",
+      "posterShape": "poster",
+      "description": "W okresie międzywojennym Gustave H, konsjerż prestiżowego europejskiego hotelu, zawiera znajomość z młodym boyem imieniem Zero, który zostaje jego zaufanym protegowanym.",
+      "poster": "https://image.tmdb.org/t/p/w500/npptkW8LqZeIlZUDFoUuOykihlQ.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/xHDynIimfsgj0ZOs0j5ma8v1vmM.jpg",
+      "releaseInfo": "2014",
+      "imdbRating": "8.1",
+      "genres": [
+        "Komedia",
+        "Dramat"
       ]
     },
     {
@@ -268,21 +299,6 @@
         "Muzyczny",
         "Komedia",
         "Animacja"
-      ]
-    },
-    {
-      "id": "tt2278388",
-      "type": "movie",
-      "name": "Grand Budapest Hotel",
-      "posterShape": "poster",
-      "description": "W okresie międzywojennym Gustave H, konsjerż prestiżowego europejskiego hotelu, zawiera znajomość z młodym boyem imieniem Zero, który zostaje jego zaufanym protegowanym.",
-      "poster": "https://image.tmdb.org/t/p/w500/npptkW8LqZeIlZUDFoUuOykihlQ.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/xHDynIimfsgj0ZOs0j5ma8v1vmM.jpg",
-      "releaseInfo": "2014",
-      "imdbRating": "8.1",
-      "genres": [
-        "Komedia",
-        "Dramat"
       ]
     },
     {
@@ -318,22 +334,6 @@
       ]
     },
     {
-      "id": "tt33071426",
-      "type": "movie",
-      "name": "Drama",
-      "posterShape": "poster",
-      "description": "Pozornie idealna para przechodzi kryzys, gdy na kilka dni przed ślubem na jaw wychodzą skrywane tajemnice.",
-      "poster": "https://image.tmdb.org/t/p/w500/hLh6Ivz2Iyl0dr1QGN11GMiFYIh.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/1oKLEA9JOhvaBwLpqjROisvWMy7.jpg",
-      "releaseInfo": "2026",
-      "imdbRating": "7.1",
-      "genres": [
-        "Romans",
-        "Komedia",
-        "Dramat"
-      ]
-    },
-    {
       "id": "tt0458352",
       "type": "movie",
       "name": "Diabeł ubiera się u Prady",
@@ -345,22 +345,6 @@
       "imdbRating": "7.0",
       "genres": [
         "Dramat",
-        "Komedia"
-      ]
-    },
-    {
-      "id": "tt0087363",
-      "type": "movie",
-      "name": "Gremliny rozrabiają",
-      "posterShape": "poster",
-      "description": "Trzymaj go z dala od wody. Chroń przed jasnym światłem. I najważniejsze! Żeby nie wiem jak płakał, żeby nie wiem jak błagał, nigdy, przenigdy nie karm go po północy. Tych oto instrukcji musi przestrzegać Billy Peltzer, gdy dostaje w prezenc",
-      "poster": "https://image.tmdb.org/t/p/w500/nYRCYOXIRQYQt9SZakLuI6d21SJ.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/5UX6M0aEphiW6Xmy5rpYX75glbo.jpg",
-      "releaseInfo": "1984",
-      "imdbRating": "7.3",
-      "genres": [
-        "Fantasy",
-        "Horror",
         "Komedia"
       ]
     }

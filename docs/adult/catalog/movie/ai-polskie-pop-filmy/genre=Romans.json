@@ -5,7 +5,7 @@
       "type": "movie",
       "name": "Popiół i diament",
       "posterShape": "poster",
-      "description": "✨ AI Pick: Arcydzieło polskiej szkoły filmowej – surowy, tragiczny rozrachunek z powojenną rzeczywistością i moralnymi dylematami.\n\nMłody akowiec, Maciek Chełmicki, otrzymuje rozkaz zastrzelenia sekretarza KW PPR. Zbieg okoliczności powoduje, że zabija kogoś innego. Spotykając się twarzą w twarz ze swoją ofiarą doznaje szoku. Staje przed koniecznością powtórzenia zamach",
+      "description": "✨ AI Pick: Fundament polskiej szkoły filmowej: gorzkie rozliczenie z wojennym mitem i tragizm wyborów.\n\nMłody akowiec, Maciek Chełmicki, otrzymuje rozkaz zastrzelenia sekretarza KW PPR. Zbieg okoliczności powoduje, że zabija kogoś innego. Spotykając się twarzą w twarz ze swoją ofiarą doznaje szoku. Staje przed koniecznością powtórzenia zamach",
       "poster": "https://image.tmdb.org/t/p/w500/66yNLyK66WgySI7sZLXUfa7NRHp.jpg",
       "background": "https://image.tmdb.org/t/p/w1280/1QlZ3Kge4bCH01V3VibxckeVIiu.jpg",
       "releaseInfo": "1958",
@@ -21,7 +21,7 @@
       "type": "movie",
       "name": "Zimna wojna",
       "posterShape": "poster",
-      "description": "✨ AI Pick: Słodko-gorzki, naturalistyczny dramat o trudnej miłości w cieniu żelaznej kurtyny.\n\nKiedy dyrektor muzyczny nawiązuje z piosenkarką niemożliwy romans, próbuje ją nakłonić do ucieczki z komunistycznej Polski w czasie zimnej wojny lat 50. ubiegłego wieku.",
+      "description": "Kiedy dyrektor muzyczny nawiązuje z piosenkarką niemożliwy romans, próbuje ją nakłonić do ucieczki z komunistycznej Polski w czasie zimnej wojny lat 50. ubiegłego wieku.",
       "poster": "https://image.tmdb.org/t/p/w500/sGOfmWtt51jREOH6qh25hLJrS7h.jpg",
       "background": "https://image.tmdb.org/t/p/w1280/5z8LDc5XIxP57cUCHIsIkYFmVZf.jpg",
       "releaseInfo": "2018",
@@ -139,21 +139,6 @@
       ]
     },
     {
-      "id": "tt0060150",
-      "type": "movie",
-      "name": "Bariera",
-      "posterShape": "poster",
-      "description": "Dramat psychologiczny, którego bohater - młody, współczesny człowiek - usiłuje pokonać dzielące go od świata bariery: wieku, pieniądza, starych kultów, konwencji i hierarchii. Bohater rzuca studia, dom akademicki. \"Kiedy brałem stypendium,",
-      "poster": "https://image.tmdb.org/t/p/w500/v8h0iTUJKxnYN9j5Ze6gfkWsj6N.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/pBw0tfdVot0vTlETRSKCcOzwxpW.jpg",
-      "releaseInfo": "1966",
-      "imdbRating": "6.8",
-      "genres": [
-        "Dramat",
-        "Romans"
-      ]
-    },
-    {
       "id": "tt6712374",
       "type": "movie",
       "name": "Kamerdyner",
@@ -200,17 +185,17 @@
       ]
     },
     {
-      "id": "tt5268648",
+      "id": "tt0060150",
       "type": "movie",
-      "name": "Listy do M. 2",
+      "name": "Bariera",
       "posterShape": "poster",
-      "description": "Od wydarzeń znanych z „Listów do M” minęły równo cztery lata i wszyscy bohaterowie przygotowują się do kolejnej Wigilii. Mikołaj, który znalazł szczęście u boku Doris, wciąż nie może zdecydować się na oświadczyny, co prowokuje jego syna Kos",
-      "poster": "https://image.tmdb.org/t/p/w500/sBhIcqMRMNfXlyGa9KXQjC0GhTq.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/hoJC8IUBg26pjR58MoYtTW8XSwG.jpg",
-      "releaseInfo": "2015",
-      "imdbRating": "5.6",
+      "description": "Dramat psychologiczny, którego bohater - młody, współczesny człowiek - usiłuje pokonać dzielące go od świata bariery: wieku, pieniądza, starych kultów, konwencji i hierarchii. Bohater rzuca studia, dom akademicki. \"Kiedy brałem stypendium,",
+      "poster": "https://image.tmdb.org/t/p/w500/v8h0iTUJKxnYN9j5Ze6gfkWsj6N.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/pBw0tfdVot0vTlETRSKCcOzwxpW.jpg",
+      "releaseInfo": "1966",
+      "imdbRating": "6.8",
       "genres": [
-        "Komedia",
+        "Dramat",
         "Romans"
       ]
     }

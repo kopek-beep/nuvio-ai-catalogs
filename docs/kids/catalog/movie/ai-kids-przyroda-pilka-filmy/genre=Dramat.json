@@ -1,26 +1,11 @@
 {
   "metas": [
     {
-      "id": "tt11989890",
-      "type": "movie",
-      "name": "David Attenborough: Życie na naszej planecie",
-      "posterShape": "poster",
-      "description": "✨ AI Pick: Sir David Attenborough pokazuje niezwykłe piękno przyrody naszej planety.\n\n📝 PL lektor lub napisy\n\nLegendarny narrator wspomina swoje życie i opowiada o ewolucji życia na Ziemi, ubolewając nad zanikiem dzikiej przyrody i dzieląc się swoją wizją przyszłości.",
-      "poster": "https://image.tmdb.org/t/p/w500/zSKwyUDKDHiFU5syTTvQRDcGBPS.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/hHL4pwGzYS4njLpXhIjfc9skAQJ.jpg",
-      "releaseInfo": "2020",
-      "imdbRating": "8.9",
-      "genres": [
-        "Dokumentalny",
-        "Dramat"
-      ]
-    },
-    {
       "id": "tt0129167",
       "type": "movie",
       "name": "Stalowy gigant",
       "posterShape": "poster",
-      "description": "✨ AI Pick: Poruszająca historia wielkiej przyjaźni chłopca z potężnym robotem z kosmosu.\n\n🔊 PL dubbing lub lektor\n\nJest 1957 rok. Trwa zimna wojna. W małym miasteczku rybak opowiada o potężnym człowieku całym ze stali, który mieszka w morzu. Nikt poza pewnym chłopcem nie wierzy w bajania staruszka. I to jemu właśnie udaje się odnaleźć szesnastometrowego",
+      "description": "✨ AI Pick: Wzruszająca i ekscytująca historia przyjaźni chłopca z gigantycznym kosmicznym robotem.\n\n🔊 PL dubbing lub lektor\n\nJest 1957 rok. Trwa zimna wojna. W małym miasteczku rybak opowiada o potężnym człowieku całym ze stali, który mieszka w morzu. Nikt poza pewnym chłopcem nie wierzy w bajania staruszka. I to jemu właśnie udaje się odnaleźć szesnastometrowego",
       "poster": "https://image.tmdb.org/t/p/w500/95QUGuG8XOiSRsG2gw4nTZj4jZC.jpg",
       "background": "https://image.tmdb.org/t/p/w1280/gZ78dyRH9hXeH94ASjuvD9Vw4b5.jpg",
       "releaseInfo": "1999",
@@ -34,11 +19,26 @@
       ]
     },
     {
+      "id": "tt11989890",
+      "type": "movie",
+      "name": "David Attenborough: Życie na naszej planecie",
+      "posterShape": "poster",
+      "description": "✨ AI Pick: Fascynująca i pouczająca lekcja przyrody z udziałem najsłynniejszego przyrodnika świata.\n\n📝 PL lektor lub napisy\n\nLegendarny narrator wspomina swoje życie i opowiada o ewolucji życia na Ziemi, ubolewając nad zanikiem dzikiej przyrody i dzieląc się swoją wizją przyszłości.",
+      "poster": "https://image.tmdb.org/t/p/w500/zSKwyUDKDHiFU5syTTvQRDcGBPS.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/hHL4pwGzYS4njLpXhIjfc9skAQJ.jpg",
+      "releaseInfo": "2020",
+      "imdbRating": "8.9",
+      "genres": [
+        "Dokumentalny",
+        "Dramat"
+      ]
+    },
+    {
       "id": "tt3606752",
       "type": "movie",
       "name": "Auta 3",
       "posterShape": "poster",
-      "description": "✨ AI Pick: Zygzak McQueen powraca na tor, by udowodnić, że pasja i determinacja pokonają wszystko.\n\n🔊 PL dubbing lub lektor\n\nLegenda sportu motorowego, Zygzak McQueen, zostaje zepchnięty na boczny tor przez nową generację ultraszybkich aut. Wrócić do gry pomoże mu młoda, pełna zapału mechaniczka, która obmyśla autorski plan zwycięstwa. I choć na swojej drodze Zyg",
+      "description": "✨ AI Pick: Zygzak McQueen powraca, by udowodnić swoją klasę w starciu z nową generacją bolidów.\n\n🔊 PL dubbing lub lektor\n\nLegenda sportu motorowego, Zygzak McQueen, zostaje zepchnięty na boczny tor przez nową generację ultraszybkich aut. Wrócić do gry pomoże mu młoda, pełna zapału mechaniczka, która obmyśla autorski plan zwycięstwa. I choć na swojej drodze Zyg",
       "poster": "https://image.tmdb.org/t/p/w500/eDhmKpPw8qo0GgVoJY8oNiwckrE.jpg",
       "background": "https://image.tmdb.org/t/p/w1280/wvBO5vBrFQtQpJPWx83JYuysr4f.jpg",
       "releaseInfo": "2017",
@@ -86,6 +86,22 @@
       ]
     },
     {
+      "id": "tt29313285",
+      "type": "movie",
+      "name": "Mała Amelia",
+      "posterShape": "poster",
+      "description": "🔊 PL dubbing lub lektor\n\nAmelia to mała belgijska dziewczynka urodzona w Japonii. Dzięki jej przyjacielowi Nishio-san świat jest pełen przygód i odkryć. Jednak w dniu jej trzecich urodzin pewne wydarzenie zmienia bieg jej życia. Ponieważ dla Amelii w tym wieku staw",
+      "poster": "https://image.tmdb.org/t/p/w500/xx9cOvV8EuVkU65QNlNQwF6b8OF.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/2WCpiFmRqXyu5y7WoZjEa3CJbiI.jpg",
+      "releaseInfo": "2025",
+      "imdbRating": "7.5",
+      "genres": [
+        "Animacja",
+        "Dramat",
+        "Familijny"
+      ]
+    },
+    {
       "id": "tt0293092",
       "type": "movie",
       "name": "Laboratorium Dextera: Wyprawa w przyszłość",
@@ -106,16 +122,17 @@
       ]
     },
     {
-      "id": "tt29313285",
+      "id": "tt0130623",
       "type": "movie",
-      "name": "Mała Amelia",
+      "name": "Dinozaur",
       "posterShape": "poster",
-      "description": "🔊 PL dubbing lub lektor\n\nAmelia to mała belgijska dziewczynka urodzona w Japonii. Dzięki jej przyjacielowi Nishio-san świat jest pełen przygód i odkryć. Jednak w dniu jej trzecich urodzin pewne wydarzenie zmienia bieg jej życia. Ponieważ dla Amelii w tym wieku staw",
-      "poster": "https://image.tmdb.org/t/p/w500/xx9cOvV8EuVkU65QNlNQwF6b8OF.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/2WCpiFmRqXyu5y7WoZjEa3CJbiI.jpg",
-      "releaseInfo": "2025",
-      "imdbRating": "7.6",
+      "description": "🎙️ PL dubbing prawdopodobny · 📺 Disney Plus, Apple TV Store, YouTube\n\nZrealizowana w wytwórni Disneya opowieść, rozgrywająca się na Ziemi 65 milionów lat temu, gdy na naszej planecie królowały prehistoryczne olbrzymy-dinozaury. Pełna niezwykłości historia prezentuje losy młodego dinozaura, o imieniu Aladar, k",
+      "poster": "https://image.tmdb.org/t/p/w500/6XSnHossBJGuOroxOuOE4aDs6NA.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/laeEtakR2pLKu3CeRwB2lU5Y53X.jpg",
+      "releaseInfo": "2000",
+      "imdbRating": "6.4",
       "genres": [
+        "Przygodowy",
         "Animacja",
         "Dramat",
         "Familijny"
@@ -137,23 +154,6 @@
       ]
     },
     {
-      "id": "tt0130623",
-      "type": "movie",
-      "name": "Dinozaur",
-      "posterShape": "poster",
-      "description": "🎙️ PL dubbing prawdopodobny · 📺 Disney Plus, Apple TV Store, YouTube\n\nZrealizowana w wytwórni Disneya opowieść, rozgrywająca się na Ziemi 65 milionów lat temu, gdy na naszej planecie królowały prehistoryczne olbrzymy-dinozaury. Pełna niezwykłości historia prezentuje losy młodego dinozaura, o imieniu Aladar, k",
-      "poster": "https://image.tmdb.org/t/p/w500/6XSnHossBJGuOroxOuOE4aDs6NA.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/laeEtakR2pLKu3CeRwB2lU5Y53X.jpg",
-      "releaseInfo": "2000",
-      "imdbRating": "6.4",
-      "genres": [
-        "Przygodowy",
-        "Animacja",
-        "Dramat",
-        "Familijny"
-      ]
-    },
-    {
       "id": "tt10649016",
       "type": "movie",
       "name": "Linia obrony",
@@ -170,18 +170,18 @@
       ]
     },
     {
-      "id": "tt0473102",
+      "id": "tt1777551",
       "type": "movie",
-      "name": "The Perfect Game",
+      "name": "Bobby Fischer Against the World",
       "posterShape": "poster",
-      "description": "Based on a true story, a group of boys from Monterrey, Mexico who become the first non-U.S. team to win the Little League World Series.",
-      "poster": "https://image.tmdb.org/t/p/w500/kwn02B0AyQYXzftAo9StX8JD2JY.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/7bfV7f4G6s1oVj06m6ztXPK4YzP.jpg",
-      "releaseInfo": "2009",
-      "imdbRating": "6.9",
+      "description": "The first documentary feature to explore the tragic and bizarre life of the late chess master Bobby Fischer.",
+      "poster": "https://image.tmdb.org/t/p/w500/nWuo6jWdvqLX0zZ9zmOdQObDCHD.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/isSO9bWaaPQFGNuDQThcM6aDHTm.jpg",
+      "releaseInfo": "2011",
+      "imdbRating": "7.4",
       "genres": [
-        "Dramat",
-        "Familijny"
+        "Dokumentalny",
+        "Dramat"
       ]
     },
     {

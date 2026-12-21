@@ -1,26 +1,11 @@
 {
   "metas": [
     {
-      "id": "tt14849194",
-      "type": "movie",
-      "name": "Przesilenie zimowe",
-      "posterShape": "poster",
-      "description": "✨ AI Pick: Inteligentny komediodramat o samotności i relacjach z głębokim podłożem psychologicznym.\n\nZbliżają się święta Bożego Narodzenia w 1970 roku i Paul, nie mając rodziny, nigdzie nie wyjeżdża. Nauczyciel zostaje w szkole, aby pilnować uczniów, którzy nie mogą wrócić do domu. Po kilku dniach zostaje tylko jeden uczeń - sprawiający kł",
-      "poster": "https://image.tmdb.org/t/p/w500/Lz3x6odb4evJFFgY8qm95omgwy.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/57fhbxl9is7W7ur5v6UuvlNsoSg.jpg",
-      "releaseInfo": "2023",
-      "imdbRating": "7.9",
-      "genres": [
-        "Dramat",
-        "Komedia"
-      ]
-    },
-    {
       "id": "tt11813216",
       "type": "movie",
       "name": "Duchy Inisherin",
       "posterShape": "poster",
-      "description": "✨ AI Pick: Cierpki komediodramat o końcu wieloletniej przyjaźni na odległej wyspie.\n\n\"Duchy Inisherin\" to opowieść o losach dwójki przyjaciół, którzy znają się od kołyski: Pádraica (Colin Farrell) i Colma (Brendan Gleeson). Akcja filmu rozgrywa się na malowniczej wyspie położonej na zachód od wybrzeży Irlandii. Pewnego dnia",
+      "description": "✨ AI Pick: Gorzka, minimalistyczna wiwisekcja rozpadu przyjaźni na surowej irlandzkiej prowincji.\n\n\"Duchy Inisherin\" to opowieść o losach dwójki przyjaciół, którzy znają się od kołyski: Pádraica (Colin Farrell) i Colma (Brendan Gleeson). Akcja filmu rozgrywa się na malowniczej wyspie położonej na zachód od wybrzeży Irlandii. Pewnego dnia",
       "poster": "https://image.tmdb.org/t/p/w500/ui5Gh6X8N1PGuHiYOV8Z9Te7CYj.jpg",
       "background": "https://image.tmdb.org/t/p/w1280/1vXD5HXqkhvsXFHE7KmCPZGPR1e.jpg",
       "releaseInfo": "2022",
@@ -47,19 +32,19 @@
       ]
     },
     {
-      "id": "tt6166392",
+      "id": "tt12300742",
       "type": "movie",
-      "name": "Wonka",
+      "name": "Bugonia",
       "posterShape": "poster",
-      "description": "Film opowiada o tym, jak największy na świecie wynalazca, magik i producent czekolady w nieprawdopodobny sposób stał się ukochanym Willy Wonką, którego znamy dzisiaj. To niezaprzeczalnie żywiołowe i pomysłowe wielkoekranowe widowisko z Timo",
-      "poster": "https://image.tmdb.org/t/p/w500/zSZaIThxwoums2KPE6V6s94BAWj.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/uIk2g2bRkNwNywKZIhC5oIU94Kh.jpg",
-      "releaseInfo": "2023",
-      "imdbRating": "6.9",
+      "description": "Wpływowa dyrektor generalna wielkiej korporacji zostaje porwana przez dwóch mężczyzn, którzy mają bzika na punkcie teorii spiskowych. Uważają, że kobieta jest kosmitką, a ich plan zakłada ratunek Ziemi przed domniemaną inwazją obcych.",
+      "poster": "https://image.tmdb.org/t/p/w500/inKvg8MT59w7wsxq1MggjTZqROn.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/tN3pTxkQoP96wtaEahYuRVdUWb2.jpg",
+      "releaseInfo": "2025",
+      "imdbRating": "7.4",
       "genres": [
-        "Komedia",
-        "Familijny",
-        "Fantasy"
+        "Sci-Fi",
+        "Thriller",
+        "Komedia"
       ]
     },
     {
@@ -95,6 +80,37 @@
       ]
     },
     {
+      "id": "tt14849194",
+      "type": "movie",
+      "name": "Przesilenie zimowe",
+      "posterShape": "poster",
+      "description": "Zbliżają się święta Bożego Narodzenia w 1970 roku i Paul, nie mając rodziny, nigdzie nie wyjeżdża. Nauczyciel zostaje w szkole, aby pilnować uczniów, którzy nie mogą wrócić do domu. Po kilku dniach zostaje tylko jeden uczeń - sprawiający kł",
+      "poster": "https://image.tmdb.org/t/p/w500/Lz3x6odb4evJFFgY8qm95omgwy.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/57fhbxl9is7W7ur5v6UuvlNsoSg.jpg",
+      "releaseInfo": "2023",
+      "imdbRating": "7.9",
+      "genres": [
+        "Dramat",
+        "Komedia"
+      ]
+    },
+    {
+      "id": "tt6166392",
+      "type": "movie",
+      "name": "Wonka",
+      "posterShape": "poster",
+      "description": "Film opowiada o tym, jak największy na świecie wynalazca, magik i producent czekolady w nieprawdopodobny sposób stał się ukochanym Willy Wonką, którego znamy dzisiaj. To niezaprzeczalnie żywiołowe i pomysłowe wielkoekranowe widowisko z Timo",
+      "poster": "https://image.tmdb.org/t/p/w500/zSZaIThxwoums2KPE6V6s94BAWj.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/uIk2g2bRkNwNywKZIhC5oIU94Kh.jpg",
+      "releaseInfo": "2023",
+      "imdbRating": "6.9",
+      "genres": [
+        "Komedia",
+        "Familijny",
+        "Fantasy"
+      ]
+    },
+    {
       "id": "tt7405458",
       "type": "movie",
       "name": "Mężczyzna imieniem Otto",
@@ -110,19 +126,19 @@
       ]
     },
     {
-      "id": "tt12300742",
+      "id": "tt32565993",
       "type": "movie",
-      "name": "Bugonia",
+      "name": "Sprawiedliwość owiec",
       "posterShape": "poster",
-      "description": "Wpływowa dyrektor generalna wielkiej korporacji zostaje porwana przez dwóch mężczyzn, którzy mają bzika na punkcie teorii spiskowych. Uważają, że kobieta jest kosmitką, a ich plan zakłada ratunek Ziemi przed domniemaną inwazją obcych.",
-      "poster": "https://image.tmdb.org/t/p/w500/inKvg8MT59w7wsxq1MggjTZqROn.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/tN3pTxkQoP96wtaEahYuRVdUWb2.jpg",
-      "releaseInfo": "2025",
-      "imdbRating": "7.4",
+      "description": "George Hardy, pasterz, kocha swoje owce i hoduje je wyłącznie dla ich wełny. Każdego wieczoru czyta im na głos kryminał, udając, że owce nie potrafią go zrozumieć, nigdy nie podejrzewając, że nie tylko rozumieją, ale po lekturze przez długi",
+      "poster": "https://image.tmdb.org/t/p/w500/sy2BxTT8vUF0x0hrsPzNBiCNSB8.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/g6uEVedSBXsZ3QuXKP4WDCeSsOy.jpg",
+      "releaseInfo": "2026",
+      "imdbRating": "7.3",
       "genres": [
-        "Sci-Fi",
-        "Thriller",
-        "Komedia"
+        "Komedia",
+        "Tajemnica",
+        "Familijny"
       ]
     },
     {
@@ -187,22 +203,6 @@
       ]
     },
     {
-      "id": "tt23770030",
-      "type": "movie",
-      "name": "Pamiętnik ślimaka",
-      "posterShape": "poster",
-      "description": "Grace Pudel to samotna outsiderka z pasją do zbierania ozdobnych ślimaków i ogromną miłością do książek. W młodym wieku, gdy zostaje rozdzielona ze swoim bratem bliźniakiem Gilbertem, Grace pogrąża się w spirali lęków i niepokoju. Nadzieja",
-      "poster": "https://image.tmdb.org/t/p/w500/woaN8CbloH0akyX0E72ayxlJAB4.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/jl2YIADk391yc6Qjy9JhgCRkHJk.jpg",
-      "releaseInfo": "2024",
-      "imdbRating": "7.8",
-      "genres": [
-        "Animacja",
-        "Komedia",
-        "Dramat"
-      ]
-    },
-    {
       "id": "tt1341338",
       "type": "movie",
       "name": "Baw się dobrze i przeżyj",
@@ -220,6 +220,37 @@
       ]
     },
     {
+      "id": "tt23770030",
+      "type": "movie",
+      "name": "Pamiętnik ślimaka",
+      "posterShape": "poster",
+      "description": "Grace Pudel to samotna outsiderka z pasją do zbierania ozdobnych ślimaków i ogromną miłością do książek. W młodym wieku, gdy zostaje rozdzielona ze swoim bratem bliźniakiem Gilbertem, Grace pogrąża się w spirali lęków i niepokoju. Nadzieja",
+      "poster": "https://image.tmdb.org/t/p/w500/woaN8CbloH0akyX0E72ayxlJAB4.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/jl2YIADk391yc6Qjy9JhgCRkHJk.jpg",
+      "releaseInfo": "2024",
+      "imdbRating": "7.8",
+      "genres": [
+        "Animacja",
+        "Komedia",
+        "Dramat"
+      ]
+    },
+    {
+      "id": "tt22526100",
+      "type": "movie",
+      "name": "The Love Hypothesis",
+      "posterShape": "poster",
+      "description": "Oparty na bestsellerze „New York Timesa\" film „The Love Hypothesis\" opowiada o Olive, doktorantce, która pod wpływem impulsu całuje najbardziej onieśmielającego profesora na wydziale, Adama Carlsena. Ich obopólna potrzeba nawiązania fikcyjn",
+      "poster": "https://image.tmdb.org/t/p/w500/vfZxVHextAGC70zrNhS8lsROqP1.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/o7Oy9Gbx1CCyaweL8xUhtMW4Puq.jpg",
+      "releaseInfo": "2026",
+      "imdbRating": "6.8",
+      "genres": [
+        "Romans",
+        "Komedia"
+      ]
+    },
+    {
       "id": "tt8009428",
       "type": "movie",
       "name": "Rzut Życia",
@@ -232,6 +263,22 @@
       "genres": [
         "Dramat",
         "Komedia"
+      ]
+    },
+    {
+      "id": "tt10375624",
+      "type": "movie",
+      "name": "Wiadomości dla Isabelle",
+      "posterShape": "poster",
+      "description": "Zabawne wyznania młodej kobiety nagrywane na pocztę głosową jej zmarłej siostry przez przypadek trafiają do nieznajomego, który zaczyna się w niej zakochiwać.",
+      "poster": "https://image.tmdb.org/t/p/w500/canZTWSxACSnAluir3dCtMxKpA1.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/2WU6Y6aonzD6uAaCmNnEFlesxxJ.jpg",
+      "releaseInfo": "2026",
+      "imdbRating": "7.2",
+      "genres": [
+        "Romans",
+        "Komedia",
+        "Dramat"
       ]
     },
     {

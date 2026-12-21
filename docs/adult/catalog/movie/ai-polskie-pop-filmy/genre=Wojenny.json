@@ -1,11 +1,26 @@
 {
   "metas": [
     {
+      "id": "tt0050585",
+      "type": "movie",
+      "name": "Kanał",
+      "posterShape": "poster",
+      "description": "✨ AI Pick: Arcydzieło kina wojennego – surowy, pozbawiony taniego patosu obraz upadku Powstania.\n\nPowstanie Warszawskie. Tragiczne losy żołnierzy oddziału AK, którzy z pozycji na Mokotowie usiłują przedostać się kanałami do walczącego jeszcze Śródmieścia. Wszystkich czeka śmierć. Dowódca \"Zadra\" wraca do kanału, bo oszukany przez tchórz",
+      "poster": "https://image.tmdb.org/t/p/w500/xQ8yk1V4Z2EwEtoAUdwOExCp02B.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/kfuJtNiY3aevZHzSMA007pbVWqH.jpg",
+      "releaseInfo": "1957",
+      "imdbRating": "7.9",
+      "genres": [
+        "Wojenny",
+        "Dramat"
+      ]
+    },
+    {
       "id": "tt0052080",
       "type": "movie",
       "name": "Popiół i diament",
       "posterShape": "poster",
-      "description": "✨ AI Pick: Arcydzieło polskiej szkoły filmowej – surowy, tragiczny rozrachunek z powojenną rzeczywistością i moralnymi dylematami.\n\nMłody akowiec, Maciek Chełmicki, otrzymuje rozkaz zastrzelenia sekretarza KW PPR. Zbieg okoliczności powoduje, że zabija kogoś innego. Spotykając się twarzą w twarz ze swoją ofiarą doznaje szoku. Staje przed koniecznością powtórzenia zamach",
+      "description": "✨ AI Pick: Fundament polskiej szkoły filmowej: gorzkie rozliczenie z wojennym mitem i tragizm wyborów.\n\nMłody akowiec, Maciek Chełmicki, otrzymuje rozkaz zastrzelenia sekretarza KW PPR. Zbieg okoliczności powoduje, że zabija kogoś innego. Spotykając się twarzą w twarz ze swoją ofiarą doznaje szoku. Staje przed koniecznością powtórzenia zamach",
       "poster": "https://image.tmdb.org/t/p/w500/66yNLyK66WgySI7sZLXUfa7NRHp.jpg",
       "background": "https://image.tmdb.org/t/p/w1280/1QlZ3Kge4bCH01V3VibxckeVIiu.jpg",
       "releaseInfo": "1958",
@@ -17,26 +32,11 @@
       ]
     },
     {
-      "id": "tt0050585",
-      "type": "movie",
-      "name": "Kanał",
-      "posterShape": "poster",
-      "description": "✨ AI Pick: Bezkompromisowy, pozbawiony patosu obraz tragedii Powstania Warszawskiego w dusznych kanałach.\n\nPowstanie Warszawskie. Tragiczne losy żołnierzy oddziału AK, którzy z pozycji na Mokotowie usiłują przedostać się kanałami do walczącego jeszcze Śródmieścia. Wszystkich czeka śmierć. Dowódca \"Zadra\" wraca do kanału, bo oszukany przez tchórz",
-      "poster": "https://image.tmdb.org/t/p/w500/xQ8yk1V4Z2EwEtoAUdwOExCp02B.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/kfuJtNiY3aevZHzSMA007pbVWqH.jpg",
-      "releaseInfo": "1957",
-      "imdbRating": "7.9",
-      "genres": [
-        "Wojenny",
-        "Dramat"
-      ]
-    },
-    {
       "id": "tt11369540",
       "type": "movie",
       "name": "Mistrz",
       "posterShape": "poster",
-      "description": "✨ AI Pick: Surowy, pozbawiony taniego sentymentalizmu dramat wojenny o walce o godność w obozie Auschwitz.\n\nRok 1940. Do nowo utworzonego obozu koncentracyjnego KL Auschwitz trafia pierwszy transport polskich więźniów. Jednym z nich jest Tadeusz \"Teddy\" Pietrzykowski - przedwojenny mistrz Warszawy w boksie. Kiedy sprowokowany wygrywa walkę z bezw",
+      "description": "✨ AI Pick: Oparta na faktach, surowa opowieść o walce o biologiczne przetrwanie w piekle Auschwitz.\n\nRok 1940. Do nowo utworzonego obozu koncentracyjnego KL Auschwitz trafia pierwszy transport polskich więźniów. Jednym z nich jest Tadeusz \"Teddy\" Pietrzykowski - przedwojenny mistrz Warszawy w boksie. Kiedy sprowokowany wygrywa walkę z bezw",
       "poster": "https://image.tmdb.org/t/p/w500/fggrrfXcZ0bC7Y26JDvCRkUZkZw.jpg",
       "background": "https://image.tmdb.org/t/p/w1280/6vGRmwpzZY9qEKWV5u1vcRMtlv1.jpg",
       "releaseInfo": "2021",
@@ -44,6 +44,22 @@
       "genres": [
         "Dramat",
         "Historyczny",
+        "Wojenny"
+      ]
+    },
+    {
+      "id": "tt8706988",
+      "type": "movie",
+      "name": "Kurier",
+      "posterShape": "poster",
+      "description": "Fabuła filmu opowiada o kilkunastu dniach przed wybuchem Powstania, kiedy dowództwo Armii Krajowej rozważa wszystkie za i przeciw rozpoczęciu otwartej bitwy z Niemcami. Trudna misja, jakiej podjął się Nowak-Jeziorański, polegała na przedost",
+      "poster": "https://image.tmdb.org/t/p/w500/bKnEtWCBnMKAw80WMnd6NPkHgdP.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/w5fJZQASD37RuXDiFL9bYMQXhFk.jpg",
+      "releaseInfo": "2019",
+      "imdbRating": "5.9",
+      "genres": [
+        "Historyczny",
+        "Akcja",
         "Wojenny"
       ]
     },
@@ -75,22 +91,6 @@
       "genres": [
         "Historyczny",
         "Przygodowy",
-        "Wojenny"
-      ]
-    },
-    {
-      "id": "tt8706988",
-      "type": "movie",
-      "name": "Kurier",
-      "posterShape": "poster",
-      "description": "Fabuła filmu opowiada o kilkunastu dniach przed wybuchem Powstania, kiedy dowództwo Armii Krajowej rozważa wszystkie za i przeciw rozpoczęciu otwartej bitwy z Niemcami. Trudna misja, jakiej podjął się Nowak-Jeziorański, polegała na przedost",
-      "poster": "https://image.tmdb.org/t/p/w500/bKnEtWCBnMKAw80WMnd6NPkHgdP.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/w5fJZQASD37RuXDiFL9bYMQXhFk.jpg",
-      "releaseInfo": "2019",
-      "imdbRating": "5.9",
-      "genres": [
-        "Historyczny",
-        "Akcja",
         "Wojenny"
       ]
     },
@@ -142,22 +142,6 @@
       ]
     },
     {
-      "id": "tt0357037",
-      "type": "movie",
-      "name": "Pornografia",
-      "posterShape": "poster",
-      "description": "Okupowana Polska, rok 1943. Fryderyk, reżyser, i Witold, pisarz, wyruszają do majątku Hipolita, znajomego Witolda. W spokojnej atmosferze prowincji, gdzie niemal udaje się zapomnieć o trwającej wojnie, mężczyźni zaczynają toczyć tajemniczą,",
-      "poster": "https://image.tmdb.org/t/p/w500/3m20ys4C39K17RNbJ5e8M5P47fI.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/5sV4j5o4hkOnUzvWrUJm9JnwbS8.jpg",
-      "releaseInfo": "2003",
-      "imdbRating": "6.1",
-      "genres": [
-        "Historyczny",
-        "Wojenny",
-        "Romans"
-      ]
-    },
-    {
       "id": "tt0060847",
       "type": "movie",
       "name": "Popioły",
@@ -174,19 +158,19 @@
       ]
     },
     {
-      "id": "tt32869207",
+      "id": "tt0357037",
       "type": "movie",
-      "name": "Pojedynek",
+      "name": "Pornografia",
       "posterShape": "poster",
-      "description": "Jest rok 1939. Świat pogrąża się w chaosie. Tysiące Polaków, przetrzymywanych przez Rosjan w dawnym klasztorze, poddawane są brutalnej indoktrynacji. Ambitny agent wroga stawia sobie za punkt honoru złamanie oporu jednego z nich. To młody p",
-      "poster": "https://image.tmdb.org/t/p/w500/oj1tjoaPugZ15gOu2B1xZGNCblv.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/vdEBPtIH2NtD1ddVNuxm7DbG3Ab.jpg",
-      "releaseInfo": "2026",
-      "imdbRating": "6.3",
+      "description": "Okupowana Polska, rok 1943. Fryderyk, reżyser, i Witold, pisarz, wyruszają do majątku Hipolita, znajomego Witolda. W spokojnej atmosferze prowincji, gdzie niemal udaje się zapomnieć o trwającej wojnie, mężczyźni zaczynają toczyć tajemniczą,",
+      "poster": "https://image.tmdb.org/t/p/w500/3m20ys4C39K17RNbJ5e8M5P47fI.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/5sV4j5o4hkOnUzvWrUJm9JnwbS8.jpg",
+      "releaseInfo": "2003",
+      "imdbRating": "6.1",
       "genres": [
         "Historyczny",
-        "Thriller",
-        "Wojenny"
+        "Wojenny",
+        "Romans"
       ]
     },
     {
@@ -224,18 +208,19 @@
       ]
     },
     {
-      "id": "tt0048500",
+      "id": "tt32869207",
       "type": "movie",
-      "name": "Pokolenie",
+      "name": "Pojedynek",
       "posterShape": "poster",
-      "description": "Film opowiada o zwycięstwach, poświęceniach, goryczy i ofiarach grupy młodych idealistów, którzy na progu dorosłości muszą sprostać najtrudniejszym wyzwaniom. Akcja toczy się w czasie okupacji, a tematem są dramatyczne wybory oraz rozterki",
-      "poster": "https://image.tmdb.org/t/p/w500/scQZlYRRxyU8CjExJ3MI5ISA1wx.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/oYWj1Ppws88DMcjizbQQx0ggAV3.jpg",
-      "releaseInfo": "1955",
-      "imdbRating": "7.1",
+      "description": "Jest rok 1939. Świat pogrąża się w chaosie. Tysiące Polaków, przetrzymywanych przez Rosjan w dawnym klasztorze, poddawane są brutalnej indoktrynacji. Ambitny agent wroga stawia sobie za punkt honoru złamanie oporu jednego z nich. To młody p",
+      "poster": "https://image.tmdb.org/t/p/w500/oj1tjoaPugZ15gOu2B1xZGNCblv.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/vdEBPtIH2NtD1ddVNuxm7DbG3Ab.jpg",
+      "releaseInfo": "2026",
+      "imdbRating": "6.3",
       "genres": [
-        "Wojenny",
-        "Dramat"
+        "Historyczny",
+        "Thriller",
+        "Wojenny"
       ]
     },
     {

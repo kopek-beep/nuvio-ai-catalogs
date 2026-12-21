@@ -17,22 +17,6 @@
       ]
     },
     {
-      "id": "tt36594331",
-      "type": "series",
-      "name": "Gwiezdne wojny: Maul - Mistrz cienia",
-      "posterShape": "poster",
-      "description": "[W trakcie · 1 sez.]\n\nPo Wojnach Klonów Maul planuje odbudować swój przestępczy syndykat na planecie nietkniętej przez Imperium.",
-      "poster": "https://image.tmdb.org/t/p/w500/c9pUBRvwcR4dr1PDRqdCdjYBgz2.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/cvvj1RXGmmAZ1FZr6CrUu8LgQm5.jpg",
-      "releaseInfo": "2026",
-      "imdbRating": "8.5",
-      "genres": [
-        "Akcja i Przygoda",
-        "Animacja",
-        "Sci-Fi & Fantasy"
-      ]
-    },
-    {
       "id": "tt13624052",
       "type": "series",
       "name": "Niepokonani",
@@ -50,19 +34,19 @@
       ]
     },
     {
-      "id": "tt10611608",
+      "id": "tt36594331",
       "type": "series",
-      "name": "Filuś i Kubuś",
+      "name": "Gwiezdne wojny: Maul - Mistrz cienia",
       "posterShape": "poster",
-      "description": "[Zakończony · 3 sez.]\n\nOparty na popularnej grze komputerowej serial animowany, w którym impulsywny Filuś i jego uległy brat Kubuś co rusz pakują się w nowe kłopoty.",
-      "poster": "https://image.tmdb.org/t/p/w500/l6nGUyxKCi7ODvyfc8qQShliVEd.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/hdA9Tz16tfwfW1k7x66APoLrkdk.jpg",
-      "releaseInfo": "2022",
-      "imdbRating": "7.4",
+      "description": "[W trakcie · 1 sez.]\n\nPo Wojnach Klonów Maul planuje odbudować swój przestępczy syndykat na planecie nietkniętej przez Imperium.",
+      "poster": "https://image.tmdb.org/t/p/w500/c9pUBRvwcR4dr1PDRqdCdjYBgz2.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/cvvj1RXGmmAZ1FZr6CrUu8LgQm5.jpg",
+      "releaseInfo": "2026",
+      "imdbRating": "8.5",
       "genres": [
+        "Akcja i Przygoda",
         "Animacja",
-        "Komedia",
-        "Familijny"
+        "Sci-Fi & Fantasy"
       ]
     },
     {
@@ -145,6 +129,22 @@
         "Komedia",
         "Akcja i Przygoda",
         "Sci-Fi & Fantasy"
+      ]
+    },
+    {
+      "id": "tt10611608",
+      "type": "series",
+      "name": "Filuś i Kubuś",
+      "posterShape": "poster",
+      "description": "[Zakończony · 3 sez.]\n\nOparty na popularnej grze komputerowej serial animowany, w którym impulsywny Filuś i jego uległy brat Kubuś co rusz pakują się w nowe kłopoty.",
+      "poster": "https://image.tmdb.org/t/p/w500/l6nGUyxKCi7ODvyfc8qQShliVEd.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/hdA9Tz16tfwfW1k7x66APoLrkdk.jpg",
+      "releaseInfo": "2022",
+      "imdbRating": "7.4",
+      "genres": [
+        "Animacja",
+        "Komedia",
+        "Familijny"
       ]
     },
     {
