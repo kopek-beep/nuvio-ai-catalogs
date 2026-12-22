@@ -1,18 +1,34 @@
 {
   "metas": [
     {
-      "id": "tt0420318",
+      "id": "tt5370828",
       "type": "movie",
-      "name": "Wesele",
+      "name": "Sztuka kochania: Historia Michaliny Wisłockiej",
       "posterShape": "poster",
-      "description": "✨ AI Pick: Brutalna wiwisekcja polskich przywar – bezkompromisowy, duszny realizm Wojtka Smarzowskiego.\n\nWiesław Wojnar, ogrodnik z podkarpackiej wsi, wydaje za mąż córkę, Kasię. Studentka wychodzi za chłopaka z tej samej wsi. Dla gospodarza najważniejsze jest to, by wesele wypadło okazale, ale jak najtaniej. Wojnarowie martwią się, że nie zja",
-      "poster": "https://image.tmdb.org/t/p/w500/88F6tYYsuFO4vEsdqRUahDO2A90.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/9QunkmhwvnKTw9e9Oh4TOJ9ebcn.jpg",
-      "releaseInfo": "2004",
-      "imdbRating": "7.7",
+      "description": "Michalina Wisłocka napisała książkę, która zmieniła wszystko. Ale zanim \"Sztuka kochania\" podbiła rodzimy rynek księgarski i zrewolucjonizowała seksualność PRL-u, jej autorka musiała przejść długą drogę. Słynna ginekolog poświęciła lata na",
+      "poster": "https://image.tmdb.org/t/p/w500/9JBXEiP2aFNTFT8altvIR4G9v3R.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/1KMDZ1bc5piX15VsW7mYu9TN52a.jpg",
+      "releaseInfo": "2017",
+      "imdbRating": "7.0",
       "genres": [
+        "Dramat",
         "Komedia",
-        "Dramat"
+        "Historyczny"
+      ]
+    },
+    {
+      "id": "tt9526784",
+      "type": "movie",
+      "name": "Śniegu już nigdy nie będzie",
+      "posterShape": "poster",
+      "description": "Białe ściany domów i sztucznie wybielone zęby, a za fasadą bogactwa – dramaty, problemy, dolegliwości. Do złudnie szczęśliwego świata polskiej klasy wyższej przybywa Żenia: masażysta, uzdrowiciel, być może anioł. Czy jednak cuda naprawdę si",
+      "poster": "https://image.tmdb.org/t/p/w500/8rcxMxxAcvfPISdxNE47yCOdPr9.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/kXgtY2BKrRJ1pysWDUw2tERd6Wf.jpg",
+      "releaseInfo": "2021",
+      "imdbRating": "6.4",
+      "genres": [
+        "Dramat",
+        "Komedia"
       ]
     },
     {
@@ -32,69 +48,6 @@
       ]
     },
     {
-      "id": "tt5370828",
-      "type": "movie",
-      "name": "Sztuka kochania: Historia Michaliny Wisłockiej",
-      "posterShape": "poster",
-      "description": "Michalina Wisłocka napisała książkę, która zmieniła wszystko. Ale zanim \"Sztuka kochania\" podbiła rodzimy rynek księgarski i zrewolucjonizowała seksualność PRL-u, jej autorka musiała przejść długą drogę. Słynna ginekolog poświęciła lata na",
-      "poster": "https://image.tmdb.org/t/p/w500/9JBXEiP2aFNTFT8altvIR4G9v3R.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/1KMDZ1bc5piX15VsW7mYu9TN52a.jpg",
-      "releaseInfo": "2017",
-      "imdbRating": "7.0",
-      "genres": [
-        "Dramat",
-        "Komedia",
-        "Historyczny"
-      ]
-    },
-    {
-      "id": "tt0097253",
-      "type": "movie",
-      "name": "Deja vu",
-      "posterShape": "poster",
-      "description": "Odessa. Rok 1925. Do portu wpływa statek z Ameryki. Na pokładzie jest wynajęty przez chicagowską mafię Johnny Pollack. Ma zabić Micka Nitscha, gangstera-zdrajcę, który uciekł do ZSRR.",
-      "poster": "https://image.tmdb.org/t/p/w500/wZ8UYRvIeVjC9GjxBMERWvzpt4a.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/rSK9U2acisLsqMpiabzZspcH93D.jpg",
-      "releaseInfo": "1990",
-      "imdbRating": "7.5",
-      "genres": [
-        "Komedia",
-        "Kryminał",
-        "Akcja"
-      ]
-    },
-    {
-      "id": "tt9526784",
-      "type": "movie",
-      "name": "Śniegu już nigdy nie będzie",
-      "posterShape": "poster",
-      "description": "Białe ściany domów i sztucznie wybielone zęby, a za fasadą bogactwa – dramaty, problemy, dolegliwości. Do złudnie szczęśliwego świata polskiej klasy wyższej przybywa Żenia: masażysta, uzdrowiciel, być może anioł. Czy jednak cuda naprawdę si",
-      "poster": "https://image.tmdb.org/t/p/w500/8rcxMxxAcvfPISdxNE47yCOdPr9.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/kXgtY2BKrRJ1pysWDUw2tERd6Wf.jpg",
-      "releaseInfo": "2021",
-      "imdbRating": "6.4",
-      "genres": [
-        "Dramat",
-        "Komedia"
-      ]
-    },
-    {
-      "id": "tt13723064",
-      "type": "movie",
-      "name": "Wszyscy moi przyjaciele nie żyją",
-      "posterShape": "poster",
-      "description": "Impreza sylwestrowa grupy młodych ludzi szybko przeradza się w wielki dramat, podczas którego kończą się nadzieje na miłość, a tajemnice wychodzą na jaw.",
-      "poster": "https://image.tmdb.org/t/p/w500/fYsgNphEYGdAAuDM2TUMCpC0Q1v.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/cGJUnIquDE7SZpCS7YDG29roLwL.jpg",
-      "releaseInfo": "2020",
-      "imdbRating": "5.9",
-      "genres": [
-        "Komedia",
-        "Dramat",
-        "Thriller"
-      ]
-    },
-    {
       "id": "tt15575356",
       "type": "movie",
       "name": "Za duży na bajki",
@@ -110,48 +63,18 @@
       ]
     },
     {
-      "id": "tt13846542",
+      "id": "tt0420318",
       "type": "movie",
-      "name": "Miłość do kwadratu",
+      "name": "Wesele",
       "posterShape": "poster",
-      "description": "Komedia romantyczna o prowadzącej podwójne życie nauczycielce Monice. Pewnego dnia (podczas sesji zdjęciowej jako modelka Klaudia) poznaje ona popularnego flirciarza o imieniu Enzo. Spotkanie to rozpoczyna skomplikowany wzór na miłość, do k",
-      "poster": "https://image.tmdb.org/t/p/w500/8Qe5QJnbJogZiu0VtM4iDf4fEeG.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/82cTBG4ly5fltYI7aA0YMzLMbjy.jpg",
-      "releaseInfo": "2021",
-      "imdbRating": "5.2",
+      "description": "Wiesław Wojnar, ogrodnik z podkarpackiej wsi, wydaje za mąż córkę, Kasię. Studentka wychodzi za chłopaka z tej samej wsi. Dla gospodarza najważniejsze jest to, by wesele wypadło okazale, ale jak najtaniej. Wojnarowie martwią się, że nie zja",
+      "poster": "https://image.tmdb.org/t/p/w500/88F6tYYsuFO4vEsdqRUahDO2A90.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/9QunkmhwvnKTw9e9Oh4TOJ9ebcn.jpg",
+      "releaseInfo": "2004",
+      "imdbRating": "7.7",
       "genres": [
-        "Romans",
-        "Komedia"
-      ]
-    },
-    {
-      "id": "tt0095452",
-      "type": "movie",
-      "name": "Kingsajz",
-      "posterShape": "poster",
-      "description": "Krasnoludki mieszkają w Szuflandi - piwnicznych pomieszczeniach biblioteki naukowej zawalonych starymi szafkami katalogowymi. Szuflandią rządzi szyszkownik Kilkujadek ze swoją policyjną świtą. Tylko oni mają dostęp do Kingsajzu, a przede ws",
-      "poster": "https://image.tmdb.org/t/p/w500/yxohn09CnLEeDE2rINNxGFkQmQD.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/7tZUw8sD9VcYlO0GrNqhxWGFA6t.jpg",
-      "releaseInfo": "1988",
-      "imdbRating": "7.3",
-      "genres": [
-        "Komedia"
-      ]
-    },
-    {
-      "id": "tt15565714",
-      "type": "movie",
-      "name": "Dawid i elfy",
-      "posterShape": "poster",
-      "description": "📌 Z Twojej listy Do Obejrzenia\n\nŚwięta Bożego Narodzenia coraz bliżej. Niestety, nie jest to szczęśliwy czas w życiu jedenastoletniego Dawida. Poznanie pewnej bajecznej postaci pozwala mu jednak dostrzec, o co tak naprawdę chodzi w Świętach i uratować ich magię.",
-      "poster": "https://image.tmdb.org/t/p/w500/AtpnwDfKBlcPokEGcaxWO2fmiNl.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/13MNZaAKNoSZpOs5HULVNQwZYjB.jpg",
-      "releaseInfo": "2021",
-      "imdbRating": "5.3",
-      "genres": [
-        "Familijny",
-        "Fantasy",
-        "Komedia"
+        "Komedia",
+        "Dramat"
       ]
     },
     {
@@ -171,19 +94,48 @@
       ]
     },
     {
-      "id": "tt0295168",
+      "id": "tt0095452",
       "type": "movie",
-      "name": "Angelus",
+      "name": "Kingsajz",
       "posterShape": "poster",
-      "description": "Przeddzień II wojny światowej. Mistrz tajemniczej grupy różokrzyżowców ostrzega swoich uczniów przed trzema nadchodzącymi znakami zniszczenia. W obliczu tych przepowiedni, członkowie komuny podejmują próbę ocalenia ludzkości, wierząc, że ko",
-      "poster": "https://image.tmdb.org/t/p/w500/8Ny27wDklGZ3Xxw09vKVc5njyYG.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/4vVhnPxA8fXoZ4bV27fN6jkPE3d.jpg",
-      "releaseInfo": "2001",
-      "imdbRating": "6.9",
+      "description": "Krasnoludki mieszkają w Szuflandi - piwnicznych pomieszczeniach biblioteki naukowej zawalonych starymi szafkami katalogowymi. Szuflandią rządzi szyszkownik Kilkujadek ze swoją policyjną świtą. Tylko oni mają dostęp do Kingsajzu, a przede ws",
+      "poster": "https://image.tmdb.org/t/p/w500/yxohn09CnLEeDE2rINNxGFkQmQD.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/7tZUw8sD9VcYlO0GrNqhxWGFA6t.jpg",
+      "releaseInfo": "1988",
+      "imdbRating": "7.3",
+      "genres": [
+        "Komedia"
+      ]
+    },
+    {
+      "id": "tt14741860",
+      "type": "movie",
+      "name": "Niebezpieczni dżentelmeni",
+      "posterShape": "poster",
+      "description": "Tadeusz Boy-Żeleński, Witkacy, Joseph Conrad i Bronisław Malinowski, cztery znakomitości zakopiańskiej bohemy, budzą się po mocno zakrapianej, całonocnej imprezie. Głowy pękają im od kaca, nikt nic nie pamięta, a sytuacji nie poprawia znale",
+      "poster": "https://image.tmdb.org/t/p/w500/eOkOcQbDwbKe5ZW9EgWJJZQxBC9.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/2yCy3hUEviStsaTWEKGtIRozf0m.jpg",
+      "releaseInfo": "2023",
+      "imdbRating": "6.0",
       "genres": [
         "Komedia",
-        "Fantasy",
+        "Kryminał",
         "Historyczny"
+      ]
+    },
+    {
+      "id": "tt13846542",
+      "type": "movie",
+      "name": "Miłość do kwadratu",
+      "posterShape": "poster",
+      "description": "Komedia romantyczna o prowadzącej podwójne życie nauczycielce Monice. Pewnego dnia (podczas sesji zdjęciowej jako modelka Klaudia) poznaje ona popularnego flirciarza o imieniu Enzo. Spotkanie to rozpoczyna skomplikowany wzór na miłość, do k",
+      "poster": "https://image.tmdb.org/t/p/w500/8Qe5QJnbJogZiu0VtM4iDf4fEeG.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/82cTBG4ly5fltYI7aA0YMzLMbjy.jpg",
+      "releaseInfo": "2021",
+      "imdbRating": "5.2",
+      "genres": [
+        "Romans",
+        "Komedia"
       ]
     },
     {
@@ -218,21 +170,6 @@
       ]
     },
     {
-      "id": "tt11692986",
-      "type": "movie",
-      "name": "Jak zostać gwiazdą",
-      "posterShape": "poster",
-      "description": "Utalentowana młoda piosenkarka staje się sensacją popularnego talent show. Jednak jej prawdziwym celem jest zdobycie miłości ojca, który... zasiada w jury programu.",
-      "poster": "https://image.tmdb.org/t/p/w500/qzzT1DFrgQHZD2FTZEGxBnk9nCo.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/d9lrBo21k0rut8Jws13qXHBvXrn.jpg",
-      "releaseInfo": "2020",
-      "imdbRating": "5.5",
-      "genres": [
-        "Komedia",
-        "Muzyczny"
-      ]
-    },
-    {
       "id": "tt20597408",
       "type": "movie",
       "name": "Parada serc",
@@ -248,6 +185,21 @@
       ]
     },
     {
+      "id": "tt11692986",
+      "type": "movie",
+      "name": "Jak zostać gwiazdą",
+      "posterShape": "poster",
+      "description": "Utalentowana młoda piosenkarka staje się sensacją popularnego talent show. Jednak jej prawdziwym celem jest zdobycie miłości ojca, który... zasiada w jury programu.",
+      "poster": "https://image.tmdb.org/t/p/w500/qzzT1DFrgQHZD2FTZEGxBnk9nCo.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/d9lrBo21k0rut8Jws13qXHBvXrn.jpg",
+      "releaseInfo": "2020",
+      "imdbRating": "5.5",
+      "genres": [
+        "Komedia",
+        "Muzyczny"
+      ]
+    },
+    {
       "id": "tt0054119",
       "type": "movie",
       "name": "Niewinni czarodzieje",
@@ -259,6 +211,19 @@
       "imdbRating": "7.3",
       "genres": [
         "Romans",
+        "Komedia"
+      ]
+    },
+    {
+      "id": "tt1283473",
+      "type": "movie",
+      "name": "Boisko bezdomnych",
+      "posterShape": "poster",
+      "description": "Ksiądz, Kosmonauta, Minister, Wariat, Górnik, Rolnik i facet z wyrokiem... Co może ich łączyć? Na razie miejsce zamieszkania - Dworzec Centralny. Wkrótce dołączy do nich były piłkarz reprezentacji Polski, którego wielką karierę przerwała ko",
+      "poster": "https://image.tmdb.org/t/p/w500/4oqhhWEIReqZkQcsSgAxo1E0vn9.jpg",
+      "releaseInfo": "2008",
+      "imdbRating": "6.9",
+      "genres": [
         "Komedia"
       ]
     },
@@ -278,16 +243,18 @@
       ]
     },
     {
-      "id": "tt1283473",
+      "id": "tt0114204",
       "type": "movie",
-      "name": "Boisko bezdomnych",
+      "name": "Pułkownik Kwiatkowski",
       "posterShape": "poster",
-      "description": "Ksiądz, Kosmonauta, Minister, Wariat, Górnik, Rolnik i facet z wyrokiem... Co może ich łączyć? Na razie miejsce zamieszkania - Dworzec Centralny. Wkrótce dołączy do nich były piłkarz reprezentacji Polski, którego wielką karierę przerwała ko",
-      "poster": "https://image.tmdb.org/t/p/w500/4oqhhWEIReqZkQcsSgAxo1E0vn9.jpg",
-      "releaseInfo": "2008",
-      "imdbRating": "6.9",
+      "description": "Tytułowy bohater, lekarz wojskowy, operuje w koszarowym szpitalu na Ziemiach Zachodnich Kiziora, pułkownika UB. W nagrodę za udany zabieg Kwiatkowski otrzymuje tygodniowy urlop. Wraz z przyjacielem jedzie wyszabrowaną ciężarówką do Warszawy",
+      "poster": "https://image.tmdb.org/t/p/w500/q6Jb1IdOJ8k7QO9vk3tJkaMGyIF.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/afVowAl99Vqjo3Ji6RyFI17Tk5r.jpg",
+      "releaseInfo": "1996",
+      "imdbRating": "7.0",
       "genres": [
-        "Komedia"
+        "Komedia",
+        "Historyczny"
       ]
     },
     {
@@ -305,17 +272,33 @@
       ]
     },
     {
-      "id": "tt0314942",
+      "id": "tt2209426",
       "type": "movie",
-      "name": "Zemsta",
+      "name": "Mój rower",
       "posterShape": "poster",
-      "description": "Farsa o dwóch podupadłych rodzinach szlacheckich, które zostały zmuszone do roztrząsania wzajemnych urazów w jednym zrujnowanym dworze.",
-      "poster": "https://image.tmdb.org/t/p/w500/n8Xrdyf1kSt3WfxMGycHhINNuuY.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/gxit7oTVFNMe0KS61Xqyz14XSAX.jpg",
-      "releaseInfo": "2002",
-      "imdbRating": "5.8",
+      "description": "Mówi się, że mężczyźni nie rozumieją kobiet. A co, jeśli jest jeszcze gorzej i nie rozumieją też siebie nawzajem? Najnowszy komediodramat Piotra Trzaskalskiego, to nietypowy przewodnik po męskim świecie. Dlaczego niezależnie od wieku, gdy f",
+      "poster": "https://image.tmdb.org/t/p/w500/hXbeHx58Ij0ReUYiF7wKkEyxSnA.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/ovWJsSuvzz3fNDJrZgLt4RyvSdE.jpg",
+      "releaseInfo": "2012",
+      "imdbRating": "6.5",
       "genres": [
+        "Dramat",
         "Komedia"
+      ]
+    },
+    {
+      "id": "tt5127398",
+      "type": "movie",
+      "name": "Planeta Singli",
+      "posterShape": "poster",
+      "description": "Ania jest uroczą, romantyczną, ale niezbyt pewną siebie nauczycielką, poszukującą idealnego mężczyzny na internetowych portalach randkowych. Przypadkiem, w walentynkowy wieczór, spotyka showmana Tomka, który prowadzi najpopularniejszy i naj",
+      "poster": "https://image.tmdb.org/t/p/w500/7bePLXgvcpj2xlQfT9CUwVE7QLy.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/yyWMsx7mqnHtuOk7afwXuKONucH.jpg",
+      "releaseInfo": "2016",
+      "imdbRating": "6.8",
+      "genres": [
+        "Komedia",
+        "Romans"
       ]
     }
   ]

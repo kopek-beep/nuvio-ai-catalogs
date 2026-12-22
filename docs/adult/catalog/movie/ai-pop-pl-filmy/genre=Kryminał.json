@@ -1,59 +1,11 @@
 {
   "metas": [
     {
-      "id": "tt0114369",
-      "type": "movie",
-      "name": "Siedem",
-      "posterShape": "poster",
-      "description": "✨ AI Pick: Mroczny, deszczowy i bezkompromisowy kryminał proceduralny o gęstej atmosferze.\n\nOdchodzący na emeryturę stary policyjny wyga William Somerset ma przekazać swoje obowiązki młodemu detektywowi Davidovi Millsowi. Różni ich wszystko: spokój, rozsądek, zmęczenie życiem i zawodem Somerseta kontrastuje z energią, porywczością",
-      "poster": "https://image.tmdb.org/t/p/w500/jKstsinBR4nXRzmOItLjmpt9CQ4.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/jwBs4djVIe9Kz3Vu9rsI9aEEKWU.jpg",
-      "releaseInfo": "1995",
-      "imdbRating": "8.6",
-      "genres": [
-        "Kryminał",
-        "Tajemnica",
-        "Thriller"
-      ]
-    },
-    {
-      "id": "tt7286456",
-      "type": "movie",
-      "name": "Joker",
-      "posterShape": "poster",
-      "description": "✨ AI Pick: Bezwzględna, mroczna wiwisekcja alienacji społecznej i narodzin przemocy.\n\nHistoria jednego z cieszących się najgorszą sławą super-przestępców uniwersum DC — Jokera po raz pierwszy na wielkim ekranie. Przedstawiony przez Phillipsa obraz kultowego czarnego charakteru, Arthura Flecka, człowieka zepchniętego na margi",
-      "poster": "https://image.tmdb.org/t/p/w500/opwCl56Zi8mextLETtM3d0ryVFU.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/rlay2M5QYvi6igbGcFjq8jxeusY.jpg",
-      "releaseInfo": "2019",
-      "imdbRating": "8.3",
-      "genres": [
-        "Kryminał",
-        "Thriller",
-        "Dramat"
-      ]
-    },
-    {
-      "id": "tt1877830",
-      "type": "movie",
-      "name": "Batman",
-      "posterShape": "poster",
-      "description": "✨ AI Pick: Surowe, realistyczne i mroczne śledztwo w skorumpowanym do szpiku kości mieście.\n\nDwa lata pod postacią Batmana i strach w sercach kryminalistów sprawiły, że Bruce Wayne ujrzał najmroczniejsze oblicze Gotham City. Mając u boku jedynie garstkę zaufanych sojuszników - w tym Alfreda Pennywortha i porucznika Jamesa Gordona -",
-      "poster": "https://image.tmdb.org/t/p/w500/qpqCvFzHH8GfAteK4pkuT4Hwlhi.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/rvtdN5XkWAfGX6xDuPL6yYS2seK.jpg",
-      "releaseInfo": "2022",
-      "imdbRating": "7.8",
-      "genres": [
-        "Kryminał",
-        "Tajemnica",
-        "Thriller"
-      ]
-    },
-    {
       "id": "tt0110912",
       "type": "movie",
       "name": "Pulp Fiction",
       "posterShape": "poster",
-      "description": "✨ AI Pick: Klasyczny, brutalny i fabularnie zwarty kryminał o mocnym rysie cynizmu.\n\nPłatni mordercy, Jules i Vincent, dostają zlecenie, by odzyskać z rąk przypadkowych rabusiów tajemniczą walizkę bossa mafii. Nie dość tego, Vincent dostaje kolejną robotę - na czas nieobecności gangstera w mieście ma zaopiekować się jego po",
+      "description": "✨ AI Pick: Bezwzględny, surowy kryminał o skomplikowanych relacjach przestępców.\n\nPłatni mordercy, Jules i Vincent, dostają zlecenie, by odzyskać z rąk przypadkowych rabusiów tajemniczą walizkę bossa mafii. Nie dość tego, Vincent dostaje kolejną robotę - na czas nieobecności gangstera w mieście ma zaopiekować się jego po",
       "poster": "https://image.tmdb.org/t/p/w500/5Whi9po8MTPyUTxAioXfyXGHNQE.jpg",
       "background": "https://image.tmdb.org/t/p/w1280/suaEOtk1N1sgg2MTM7oZd2cfVp3.jpg",
       "releaseInfo": "1994",
@@ -65,11 +17,27 @@
       ]
     },
     {
+      "id": "tt0114369",
+      "type": "movie",
+      "name": "Siedem",
+      "posterShape": "poster",
+      "description": "✨ AI Pick: Mroczny, deszczowy thriller proceduralny o poszukiwaniu seryjnego mordercy.\n\nOdchodzący na emeryturę stary policyjny wyga William Somerset ma przekazać swoje obowiązki młodemu detektywowi Davidovi Millsowi. Różni ich wszystko: spokój, rozsądek, zmęczenie życiem i zawodem Somerseta kontrastuje z energią, porywczością",
+      "poster": "https://image.tmdb.org/t/p/w500/jKstsinBR4nXRzmOItLjmpt9CQ4.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/jwBs4djVIe9Kz3Vu9rsI9aEEKWU.jpg",
+      "releaseInfo": "1995",
+      "imdbRating": "8.6",
+      "genres": [
+        "Kryminał",
+        "Tajemnica",
+        "Thriller"
+      ]
+    },
+    {
       "id": "tt0099685",
       "type": "movie",
       "name": "Chłopcy z ferajny",
       "posterShape": "poster",
-      "description": "✨ AI Pick: Autentyczny, surowy obraz mafijnej codzienności bez taniego sentymentalizmu.\n\nW filmie \"Chłopcy z ferajny\" w formie epizodów opowiedziana zostaje autentyczna historia kariery nowojorskiego mafiozo, Henry'ego Hilla (Ray Liotta), który w ciągu 30 lat, od popełniającego małe przestępstwa gangstera, dochodzi do kierownic",
+      "description": "✨ AI Pick: Autentyczny, bezkompromisowy portret mechanizmów rządzących mafią.\n\nW filmie \"Chłopcy z ferajny\" w formie epizodów opowiedziana zostaje autentyczna historia kariery nowojorskiego mafiozo, Henry'ego Hilla (Ray Liotta), który w ciągu 30 lat, od popełniającego małe przestępstwa gangstera, dochodzi do kierownic",
       "poster": "https://image.tmdb.org/t/p/w500/m9taboMOrt6h7sTLkGfOBSqp3qr.jpg",
       "background": "https://image.tmdb.org/t/p/w1280/6qgSKYgkHLL0vAVbsqRfo8KmZgL.jpg",
       "releaseInfo": "1990",
@@ -77,6 +45,38 @@
       "genres": [
         "Dramat",
         "Kryminał"
+      ]
+    },
+    {
+      "id": "tt7286456",
+      "type": "movie",
+      "name": "Joker",
+      "posterShape": "poster",
+      "description": "✨ AI Pick: Dojrzałe, psychologiczne studium popadania w obłęd i społecznej alienacji.\n\nHistoria jednego z cieszących się najgorszą sławą super-przestępców uniwersum DC — Jokera po raz pierwszy na wielkim ekranie. Przedstawiony przez Phillipsa obraz kultowego czarnego charakteru, Arthura Flecka, człowieka zepchniętego na margi",
+      "poster": "https://image.tmdb.org/t/p/w500/opwCl56Zi8mextLETtM3d0ryVFU.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/rlay2M5QYvi6igbGcFjq8jxeusY.jpg",
+      "releaseInfo": "2019",
+      "imdbRating": "8.3",
+      "genres": [
+        "Kryminał",
+        "Thriller",
+        "Dramat"
+      ]
+    },
+    {
+      "id": "tt0113277",
+      "type": "movie",
+      "name": "Gorączka",
+      "posterShape": "poster",
+      "description": "✨ AI Pick: Trzymający w napięciu kryminał proceduralny o starciu detektywa z gangsterem.\n\nKiedy Al Pacino i Robert De Niro wyrównują rachunki, \"Gorączka\" gwałtownie wzrasta. Film w reżyserii i na podstawie scenariusza Michaela Manna składa się z niesamowitych ujęć, w których scenę napadu na bank Mike Clark z \"USA Today\" nazwał \"",
+      "poster": "https://image.tmdb.org/t/p/w500/ksc8jAUScgrtXomBPnoXLlktEV.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/uI22JkEMediWyiRqhllNqeeGtW0.jpg",
+      "releaseInfo": "1995",
+      "imdbRating": "8.3",
+      "genres": [
+        "Kryminał",
+        "Dramat",
+        "Akcja"
       ]
     },
     {
@@ -96,11 +96,27 @@
       ]
     },
     {
+      "id": "tt1877830",
+      "type": "movie",
+      "name": "Batman",
+      "posterShape": "poster",
+      "description": "✨ AI Pick: Mroczna, realistyczna i brudna wersja śledztwa w skorumpowanym mieście.\n\nDwa lata pod postacią Batmana i strach w sercach kryminalistów sprawiły, że Bruce Wayne ujrzał najmroczniejsze oblicze Gotham City. Mając u boku jedynie garstkę zaufanych sojuszników - w tym Alfreda Pennywortha i porucznika Jamesa Gordona -",
+      "poster": "https://image.tmdb.org/t/p/w500/qpqCvFzHH8GfAteK4pkuT4Hwlhi.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/rvtdN5XkWAfGX6xDuPL6yYS2seK.jpg",
+      "releaseInfo": "2022",
+      "imdbRating": "7.8",
+      "genres": [
+        "Kryminał",
+        "Tajemnica",
+        "Thriller"
+      ]
+    },
+    {
       "id": "tt0372784",
       "type": "movie",
       "name": "Batman - Początek",
       "posterShape": "poster",
-      "description": "✨ AI Pick: Nolana realistyczne i ponure narodziny ikony oparte na psychologicznym prawdopodobieństwie.\n\n\"Batman Początek\", dzieło cenionego reżysera Christophera Nolana, odkrywa tajemnicę narodzin legendarnego Mrocznego Rycerza. Po tragicznej śmierci rodziców, rozczarowany życiem spadkobierca fortuny Wayne'ów, Bruce (Christian Bale), podróżuj",
+      "description": "\"Batman Początek\", dzieło cenionego reżysera Christophera Nolana, odkrywa tajemnicę narodzin legendarnego Mrocznego Rycerza. Po tragicznej śmierci rodziców, rozczarowany życiem spadkobierca fortuny Wayne'ów, Bruce (Christian Bale), podróżuj",
       "poster": "https://image.tmdb.org/t/p/w500/cub46jQ4bLQYYbpbSL9Q24wofS2.jpg",
       "background": "https://image.tmdb.org/t/p/w1280/9IIBboV7MCT0bTxzXHmWK1Hq558.jpg",
       "releaseInfo": "2005",
@@ -126,22 +142,6 @@
         "Sci-Fi",
         "Kryminał",
         "Tajemnica"
-      ]
-    },
-    {
-      "id": "tt0113277",
-      "type": "movie",
-      "name": "Gorączka",
-      "posterShape": "poster",
-      "description": "Kiedy Al Pacino i Robert De Niro wyrównują rachunki, \"Gorączka\" gwałtownie wzrasta. Film w reżyserii i na podstawie scenariusza Michaela Manna składa się z niesamowitych ujęć, w których scenę napadu na bank Mike Clark z \"USA Today\" nazwał \"",
-      "poster": "https://image.tmdb.org/t/p/w500/ksc8jAUScgrtXomBPnoXLlktEV.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/uI22JkEMediWyiRqhllNqeeGtW0.jpg",
-      "releaseInfo": "1995",
-      "imdbRating": "8.3",
-      "genres": [
-        "Kryminał",
-        "Dramat",
-        "Akcja"
       ]
     },
     {
@@ -205,22 +205,6 @@
         "Akcja",
         "Kryminał",
         "Dramat"
-      ]
-    },
-    {
-      "id": "tt0477348",
-      "type": "movie",
-      "name": "To nie jest kraj dla starych ludzi",
-      "posterShape": "poster",
-      "description": "Mroczny thriller braci Coen (Ethana i Joela), rozwijający się w prawdziwy dramat egzystencjalny - na 8 nominacji do Oskara. Pewien myśliwy natrafia niedaleko granicy z Meksykiem na przedziwne znalezisko: paczki heroiny, 2 000 000 dolarów i",
-      "poster": "https://image.tmdb.org/t/p/w500/3ep7Ot5m3qgcBubF7cxcpcc2CIY.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/fCCvn3xsG29TGKJPvZgTRppsDgk.jpg",
-      "releaseInfo": "2007",
-      "imdbRating": "8.2",
-      "genres": [
-        "Kryminał",
-        "Thriller",
-        "Western"
       ]
     }
   ]

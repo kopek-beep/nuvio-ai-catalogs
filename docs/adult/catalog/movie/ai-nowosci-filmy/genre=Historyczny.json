@@ -1,27 +1,11 @@
 {
   "metas": [
     {
-      "id": "tt6262770",
-      "type": "movie",
-      "name": "Tenzing",
-      "posterShape": "poster",
-      "description": "✨ AI Pick: Historyczna wyprawa pełna wyzwań i psychologicznej determinacji w surowych warunkach.\n\nZdeterminowany człowiek wyrusza na pełną wyzwań wyprawę i stawia czoła przeciwnościom, by spełnić swoje marzenie i jako pierwszy zdobyć szczyt Mount Everest.",
-      "poster": "https://image.tmdb.org/t/p/w500/eI0QW02PYqhnmIvLRdn9vrfVVP7.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/tKvVgMfM6GS4AGZn2KhP8bX1mJm.jpg",
-      "releaseInfo": "2026",
-      "imdbRating": "7.4",
-      "genres": [
-        "Dramat",
-        "Historyczny",
-        "Przygodowy"
-      ]
-    },
-    {
       "id": "tt36983905",
       "type": "movie",
       "name": "Rebelia",
       "posterShape": "poster",
-      "description": "✨ AI Pick: Mroczna historyczna rebelia w XIV-wiecznej Anglii pełna społecznego buntu.\n\nW spustoszonej przez epidemię dżumy XIV-wiecznej Anglii młody mężczyzna występuje przeciwko tyranii Ryszarda II, rozpoczynając rebelię, która przechodzi do historii.",
+      "description": "✨ AI Pick: Surowa historyczna opowieść o buncie przeciwko tyranii w mrocznych realiach średniowiecznej Anglii.\n\nW spustoszonej przez epidemię dżumy XIV-wiecznej Anglii młody mężczyzna występuje przeciwko tyranii Ryszarda II, rozpoczynając rebelię, która przechodzi do historii.",
       "poster": "https://image.tmdb.org/t/p/w500/gS1iCN2jQ7Eb5apRHqA8yrhQFj0.jpg",
       "background": "https://image.tmdb.org/t/p/w1280/kAlAFblqBI6aGXItR4DRpT5Tozg.jpg",
       "releaseInfo": "2026",
@@ -33,15 +17,31 @@
       ]
     },
     {
+      "id": "tt6262770",
+      "type": "movie",
+      "name": "Tenzing",
+      "posterShape": "poster",
+      "description": "✨ AI Pick: Wyczerpująca historyczna wyprawa pełna nieustępliwości i walki z nieubłaganą przyrodą.\n\nZdeterminowany człowiek wyrusza na pełną wyzwań wyprawę i stawia czoła przeciwnościom, by spełnić swoje marzenie i jako pierwszy zdobyć szczyt Mount Everest.",
+      "poster": "https://image.tmdb.org/t/p/w500/eI0QW02PYqhnmIvLRdn9vrfVVP7.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/tKvVgMfM6GS4AGZn2KhP8bX1mJm.jpg",
+      "releaseInfo": "2026",
+      "imdbRating": "7.4",
+      "genres": [
+        "Dramat",
+        "Historyczny",
+        "Przygodowy"
+      ]
+    },
+    {
       "id": "tt15095848",
       "type": "movie",
       "name": "Być człowiekiem: historia Judy Heumann",
       "posterShape": "poster",
-      "description": "✨ AI Pick: Faktograficzna i poruszająca opowieść o walce o prawa obywatelskie i godność.\n\nNieustępliwa, buntownicza i mająca już dość bycia traktowaną jak ciężar, Judy Heumann przekształca swoje oburzenie w rewolucję. W 1977 roku wraz z ponad setką innych aktywistów walczących o prawa osób z niepełnosprawnościami z hukiem uderza",
+      "description": "✨ AI Pick: Biograficzny dramat historyczny o walce o prawa obywatelskie i niezłomnej postawie.\n\nNieustępliwa, buntownicza i mająca już dość bycia traktowaną jak ciężar, Judy Heumann przekształca swoje oburzenie w rewolucję. W 1977 roku wraz z ponad setką innych aktywistów walczących o prawa osób z niepełnosprawnościami z hukiem uderza",
       "poster": "https://image.tmdb.org/t/p/w500/u77wLiH63UJiwfQsrUmHF4nXq0z.jpg",
       "background": "https://image.tmdb.org/t/p/w1280/25aB8RXP4mfQLFRSuEEhk0d0sTC.jpg",
       "releaseInfo": "2026",
-      "imdbRating": "6.8",
+      "imdbRating": "6.9",
       "genres": [
         "Dramat",
         "Historyczny"
@@ -52,7 +52,7 @@
       "type": "movie",
       "name": "Hershey",
       "posterShape": "poster",
-      "description": "✨ AI Pick: Solidny dramat historyczny oparty na biografii twórcy kultowej marki czekolady.\n\nHistoria oparta na życiu Miltona Hersheya, założyciela kultowej firmy produkującej czekoladę. Niezłomność i determinacja Miltona w dążeniu do podboju świata słodyczy pozwalają mu przejść drogę od bankructwa do spektakularnego sukcesu, a mił",
+      "description": "Historia oparta na życiu Miltona Hersheya, założyciela kultowej firmy produkującej czekoladę. Niezłomność i determinacja Miltona w dążeniu do podboju świata słodyczy pozwalają mu przejść drogę od bankructwa do spektakularnego sukcesu, a mił",
       "poster": "https://image.tmdb.org/t/p/w500/ojd8Gu2bPsOzdMz6Ip5AYDu4Vki.jpg",
       "background": "https://image.tmdb.org/t/p/w1280/mFAalGTR6PBJPPNbjVklMJ6OhSB.jpg",
       "releaseInfo": "2026",

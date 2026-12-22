@@ -1,26 +1,11 @@
 {
   "metas": [
     {
-      "id": "tt0050585",
-      "type": "movie",
-      "name": "Kanał",
-      "posterShape": "poster",
-      "description": "✨ AI Pick: Arcydzieło kina wojennego – surowy, pozbawiony taniego patosu obraz upadku Powstania.\n\nPowstanie Warszawskie. Tragiczne losy żołnierzy oddziału AK, którzy z pozycji na Mokotowie usiłują przedostać się kanałami do walczącego jeszcze Śródmieścia. Wszystkich czeka śmierć. Dowódca \"Zadra\" wraca do kanału, bo oszukany przez tchórz",
-      "poster": "https://image.tmdb.org/t/p/w500/xQ8yk1V4Z2EwEtoAUdwOExCp02B.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/kfuJtNiY3aevZHzSMA007pbVWqH.jpg",
-      "releaseInfo": "1957",
-      "imdbRating": "7.9",
-      "genres": [
-        "Wojenny",
-        "Dramat"
-      ]
-    },
-    {
       "id": "tt0052080",
       "type": "movie",
       "name": "Popiół i diament",
       "posterShape": "poster",
-      "description": "✨ AI Pick: Fundament polskiej szkoły filmowej: gorzkie rozliczenie z wojennym mitem i tragizm wyborów.\n\nMłody akowiec, Maciek Chełmicki, otrzymuje rozkaz zastrzelenia sekretarza KW PPR. Zbieg okoliczności powoduje, że zabija kogoś innego. Spotykając się twarzą w twarz ze swoją ofiarą doznaje szoku. Staje przed koniecznością powtórzenia zamach",
+      "description": "✨ AI Pick: Arcydzieło polskiego kina o dramatycznych wyborach moralnych tuż po zakończeniu wojny.\n\nMłody akowiec, Maciek Chełmicki, otrzymuje rozkaz zastrzelenia sekretarza KW PPR. Zbieg okoliczności powoduje, że zabija kogoś innego. Spotykając się twarzą w twarz ze swoją ofiarą doznaje szoku. Staje przed koniecznością powtórzenia zamach",
       "poster": "https://image.tmdb.org/t/p/w500/66yNLyK66WgySI7sZLXUfa7NRHp.jpg",
       "background": "https://image.tmdb.org/t/p/w1280/1QlZ3Kge4bCH01V3VibxckeVIiu.jpg",
       "releaseInfo": "1958",
@@ -32,15 +17,46 @@
       ]
     },
     {
+      "id": "tt0050585",
+      "type": "movie",
+      "name": "Kanał",
+      "posterShape": "poster",
+      "description": "✨ AI Pick: Surowa i pozbawiona patosu opowieść o tragicznych losach powstańców w warszawskich kanałach.\n\nPowstanie Warszawskie. Tragiczne losy żołnierzy oddziału AK, którzy z pozycji na Mokotowie usiłują przedostać się kanałami do walczącego jeszcze Śródmieścia. Wszystkich czeka śmierć. Dowódca \"Zadra\" wraca do kanału, bo oszukany przez tchórz",
+      "poster": "https://image.tmdb.org/t/p/w500/xQ8yk1V4Z2EwEtoAUdwOExCp02B.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/kfuJtNiY3aevZHzSMA007pbVWqH.jpg",
+      "releaseInfo": "1957",
+      "imdbRating": "7.9",
+      "genres": [
+        "Wojenny",
+        "Dramat"
+      ]
+    },
+    {
       "id": "tt11369540",
       "type": "movie",
       "name": "Mistrz",
       "posterShape": "poster",
-      "description": "✨ AI Pick: Oparta na faktach, surowa opowieść o walce o biologiczne przetrwanie w piekle Auschwitz.\n\nRok 1940. Do nowo utworzonego obozu koncentracyjnego KL Auschwitz trafia pierwszy transport polskich więźniów. Jednym z nich jest Tadeusz \"Teddy\" Pietrzykowski - przedwojenny mistrz Warszawy w boksie. Kiedy sprowokowany wygrywa walkę z bezw",
+      "description": "✨ AI Pick: Surowa, oparta na faktach historia walki o godność i przetrwanie w obozie Auschwitz.\n\nRok 1940. Do nowo utworzonego obozu koncentracyjnego KL Auschwitz trafia pierwszy transport polskich więźniów. Jednym z nich jest Tadeusz \"Teddy\" Pietrzykowski - przedwojenny mistrz Warszawy w boksie. Kiedy sprowokowany wygrywa walkę z bezw",
       "poster": "https://image.tmdb.org/t/p/w500/fggrrfXcZ0bC7Y26JDvCRkUZkZw.jpg",
       "background": "https://image.tmdb.org/t/p/w1280/6vGRmwpzZY9qEKWV5u1vcRMtlv1.jpg",
       "releaseInfo": "2021",
       "imdbRating": "6.8",
+      "genres": [
+        "Dramat",
+        "Historyczny",
+        "Wojenny"
+      ]
+    },
+    {
+      "id": "tt0099949",
+      "type": "movie",
+      "name": "Korczak",
+      "posterShape": "poster",
+      "description": "✨ AI Pick: Poruszający, wyzbyty taniego sentymentalizmu obraz tragicznej misji w getcie warszawskim.\n\nJanusz Korczak przed wojną znany był głównie dzięki swym audycjom radiowym. Gdy w 1936 roku jego program został zdjęty z anteny, doktor poświęcił się całkowicie opiece nad sierotami. Gdy wybuchła wojna Korczak znalazł się w warszawskim getc",
+      "poster": "https://image.tmdb.org/t/p/w500/oCrjLiap6UXaqqD18s7ZziwJlwV.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/4lV7RWF2XnoWlExYQM0ibfVS4or.jpg",
+      "releaseInfo": "1990",
+      "imdbRating": "7.4",
       "genres": [
         "Dramat",
         "Historyczny",
@@ -64,21 +80,6 @@
       ]
     },
     {
-      "id": "tt32890130",
-      "type": "movie",
-      "name": "Pod wulkanem",
-      "posterShape": "poster",
-      "description": "Ukraińska czteroosobowa rodzina spędza ostatni dzień wakacji na  wyspę Teneryfę. Nie wiedzą jeszcze, że następnego dnia ich lot do  Kijów zostanie odwołany, a na jego kraj zaczną spadać rosyjskie bomby.",
-      "poster": "https://image.tmdb.org/t/p/w500/dMoFCXRf8PyZ7HMLGSrv4PZX4Sk.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/mSor3C78wpTKumUp957arHLrdAm.jpg",
-      "releaseInfo": "2024",
-      "imdbRating": "6.1",
-      "genres": [
-        "Dramat",
-        "Wojenny"
-      ]
-    },
-    {
       "id": "tt0064785",
       "type": "movie",
       "name": "Pan Wołodyjowski",
@@ -95,19 +96,18 @@
       ]
     },
     {
-      "id": "tt5475734",
+      "id": "tt32890130",
       "type": "movie",
-      "name": "Dywizjon 303. Historia prawdziwa",
+      "name": "Pod wulkanem",
       "posterShape": "poster",
-      "description": "Film to prawdziwa historia polskich asów przestworzy, inspirowana bestsellerem Arkadego Fiedlera o tym samym tytule. Polscy lotnicy, początkowo niedoceniani i wyśmiewani, stają się legendą. W ramach Królewskich Sił Powietrznych Wielkiej Bry",
-      "poster": "https://image.tmdb.org/t/p/w500/6hOWgc4TiZMzw68UGne9RbrVOdW.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/sbkSGGHFtTfKMVIkYLBVWXWTX57.jpg",
-      "releaseInfo": "2018",
-      "imdbRating": "5.5",
+      "description": "Ukraińska czteroosobowa rodzina spędza ostatni dzień wakacji na  wyspę Teneryfę. Nie wiedzą jeszcze, że następnego dnia ich lot do  Kijów zostanie odwołany, a na jego kraj zaczną spadać rosyjskie bomby.",
+      "poster": "https://image.tmdb.org/t/p/w500/dMoFCXRf8PyZ7HMLGSrv4PZX4Sk.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/mSor3C78wpTKumUp957arHLrdAm.jpg",
+      "releaseInfo": "2024",
+      "imdbRating": "6.1",
       "genres": [
-        "Wojenny",
         "Dramat",
-        "Historyczny"
+        "Wojenny"
       ]
     },
     {
@@ -142,22 +142,6 @@
       ]
     },
     {
-      "id": "tt0060847",
-      "type": "movie",
-      "name": "Popioły",
-      "posterShape": "poster",
-      "description": "Ekranizacja powieści Stefana Żeromskiego. Akcja filmu rozpoczyna się latem 1798 roku, w chwili, gdy podróżujący po Włoszech książę Gintułt wraca do Polski. Los styka go tu z młodym szlachcicem Rafałem Olbromskim, który zostaje jego sekretar",
-      "poster": "https://image.tmdb.org/t/p/w500/t0ytkejwNei7UbArOj8nPs4wC8r.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/uP3nXeSH6ZD9L76ycGHH9JmUhIf.jpg",
-      "releaseInfo": "1965",
-      "imdbRating": "7.1",
-      "genres": [
-        "Wojenny",
-        "Dramat",
-        "Historyczny"
-      ]
-    },
-    {
       "id": "tt0357037",
       "type": "movie",
       "name": "Pornografia",
@@ -174,20 +158,18 @@
       ]
     },
     {
-      "id": "tt3470928",
+      "id": "tt0060847",
       "type": "movie",
-      "name": "Kamienie na szaniec",
+      "name": "Popioły",
       "posterShape": "poster",
-      "description": "Latem 1939 r. \"Rudy\", \"Zośka\" i \"Alek\" kończą liceum. We wrześniu wybucha wojna. Przyjaciele podejmują walkę z okupantem. Organizują akcje \"małego sabotażu\", z czasem przechodzą do Grup Szturmowych, gdzie obejmują dowództwo. Stają się żołni",
-      "poster": "https://image.tmdb.org/t/p/w500/inLLUI9YqHBZEpz6MIU35Ygyp12.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/aFLlJ16Iq439taolf0VR88Dbe39.jpg",
-      "releaseInfo": "2014",
-      "imdbRating": "6.2",
+      "description": "Ekranizacja powieści Stefana Żeromskiego. Akcja filmu rozpoczyna się latem 1798 roku, w chwili, gdy podróżujący po Włoszech książę Gintułt wraca do Polski. Los styka go tu z młodym szlachcicem Rafałem Olbromskim, który zostaje jego sekretar",
+      "poster": "https://image.tmdb.org/t/p/w500/t0ytkejwNei7UbArOj8nPs4wC8r.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/uP3nXeSH6ZD9L76ycGHH9JmUhIf.jpg",
+      "releaseInfo": "1965",
+      "imdbRating": "7.1",
       "genres": [
-        "Dramat",
-        "Akcja",
         "Wojenny",
-        "Thriller",
+        "Dramat",
         "Historyczny"
       ]
     },
@@ -221,6 +203,24 @@
         "Historyczny",
         "Thriller",
         "Wojenny"
+      ]
+    },
+    {
+      "id": "tt3470928",
+      "type": "movie",
+      "name": "Kamienie na szaniec",
+      "posterShape": "poster",
+      "description": "Latem 1939 r. \"Rudy\", \"Zośka\" i \"Alek\" kończą liceum. We wrześniu wybucha wojna. Przyjaciele podejmują walkę z okupantem. Organizują akcje \"małego sabotażu\", z czasem przechodzą do Grup Szturmowych, gdzie obejmują dowództwo. Stają się żołni",
+      "poster": "https://image.tmdb.org/t/p/w500/inLLUI9YqHBZEpz6MIU35Ygyp12.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/aFLlJ16Iq439taolf0VR88Dbe39.jpg",
+      "releaseInfo": "2014",
+      "imdbRating": "6.2",
+      "genres": [
+        "Dramat",
+        "Akcja",
+        "Wojenny",
+        "Thriller",
+        "Historyczny"
       ]
     },
     {

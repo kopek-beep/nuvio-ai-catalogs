@@ -1,6 +1,25 @@
 {
   "metas": [
     {
+      "id": "tt19500164",
+      "type": "movie",
+      "name": "Nimona",
+      "posterShape": "poster",
+      "description": "✨ AI Pick: Pomysłowa i wciągająca opowieść o rycerzu i zmiennokształtnej bohaterce.\n\n🔊 PL dubbing lub lektor\n\nRycerz wplątany w tragiczną zbrodnię łączy siły z waleczną zmiennokształtną nastolatką, aby oczyścić swoje imię. Ale co jeśli to ona jest potworem, którego ma zgładzić?",
+      "poster": "https://image.tmdb.org/t/p/w500/2NQljeavtfl22207D1kxLpa4LS3.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/sidvlo7V8VMyskNKGwua0Tarbol.jpg",
+      "releaseInfo": "2023",
+      "imdbRating": "7.5",
+      "genres": [
+        "Animacja",
+        "Familijny",
+        "Fantasy",
+        "Przygodowy",
+        "Sci-Fi",
+        "Akcja"
+      ]
+    },
+    {
       "id": "tt0098058",
       "type": "movie",
       "name": "Pan Samochodzik i praskie tajemnice",
@@ -31,22 +50,38 @@
       ]
     },
     {
-      "id": "tt19500164",
+      "id": "tt0107454",
       "type": "movie",
-      "name": "Nimona",
+      "name": "Łowca. Ostatnie starcie",
       "posterShape": "poster",
-      "description": "🔊 PL dubbing lub lektor\n\nRycerz wplątany w tragiczną zbrodnię łączy siły z waleczną zmiennokształtną nastolatką, aby oczyścić swoje imię. Ale co jeśli to ona jest potworem, którego ma zgładzić?",
-      "poster": "https://image.tmdb.org/t/p/w500/2NQljeavtfl22207D1kxLpa4LS3.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/sidvlo7V8VMyskNKGwua0Tarbol.jpg",
-      "releaseInfo": "2023",
-      "imdbRating": "7.5",
+      "description": "🎙️ Polski oryginał\n\nJanik jest zapalonym graczem gier komputerowych. Jego ojciec jest biznesmenem i nie ma czasu zbyt wiele czasu dla syna. Pewnego dnia w ich życiu pojawiają się Thorn i Gaeth, dwa czarne charaktery, które określają siebie jako przedstawicieli",
+      "poster": "https://image.tmdb.org/t/p/w500/3FfQwXlNsxNMOXM89EiSQOosZLP.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/c6R3YYE2enO5rhxJAV65DRNMlcQ.jpg",
+      "releaseInfo": "1994",
+      "imdbRating": "4.0",
       "genres": [
+        "Familijny",
+        "Sci-Fi",
+        "film TV"
+      ]
+    },
+    {
+      "id": "tt4215766",
+      "type": "movie",
+      "name": "Scooby-Doo! Pora księżycowego potwora",
+      "posterShape": "poster",
+      "description": "🎙️ PL dubbing prawdopodobny · 📺 Apple TV Store, Amazon Video, CHILI\n\nPo wygraniu pięciu ostatnich miejsc w loterii, Scooby-Doo, Kudłaty, Fred, Daphne i Velma wyruszają w przestrzeń w zupełnie nowym statku miliardera Sly Barona, o nazwie Sly Star One. Wszystko jest bardzo zabawne, do momentu w którym obce sił",
+      "poster": "https://image.tmdb.org/t/p/w500/gwyT0ljh8mVViwO6N5p4ACcIsW5.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/m4nLaQmnppjbxozI55OHtda5rOl.jpg",
+      "releaseInfo": "2015",
+      "imdbRating": "6.4",
+      "genres": [
+        "Przygodowy",
         "Animacja",
         "Familijny",
-        "Fantasy",
-        "Przygodowy",
-        "Sci-Fi",
-        "Akcja"
+        "Komedia",
+        "Tajemnica",
+        "Sci-Fi"
       ]
     },
     {
@@ -82,41 +117,6 @@
         "Familijny",
         "Animacja",
         "Akcja"
-      ]
-    },
-    {
-      "id": "tt4215766",
-      "type": "movie",
-      "name": "Scooby-Doo! Pora księżycowego potwora",
-      "posterShape": "poster",
-      "description": "🎙️ PL dubbing prawdopodobny · 📺 Apple TV Store, Amazon Video, CHILI\n\nPo wygraniu pięciu ostatnich miejsc w loterii, Scooby-Doo, Kudłaty, Fred, Daphne i Velma wyruszają w przestrzeń w zupełnie nowym statku miliardera Sly Barona, o nazwie Sly Star One. Wszystko jest bardzo zabawne, do momentu w którym obce sił",
-      "poster": "https://image.tmdb.org/t/p/w500/gwyT0ljh8mVViwO6N5p4ACcIsW5.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/m4nLaQmnppjbxozI55OHtda5rOl.jpg",
-      "releaseInfo": "2015",
-      "imdbRating": "6.4",
-      "genres": [
-        "Przygodowy",
-        "Animacja",
-        "Familijny",
-        "Komedia",
-        "Tajemnica",
-        "Sci-Fi"
-      ]
-    },
-    {
-      "id": "tt0107454",
-      "type": "movie",
-      "name": "Łowca. Ostatnie starcie",
-      "posterShape": "poster",
-      "description": "🎙️ Polski oryginał\n\nJanik jest zapalonym graczem gier komputerowych. Jego ojciec jest biznesmenem i nie ma czasu zbyt wiele czasu dla syna. Pewnego dnia w ich życiu pojawiają się Thorn i Gaeth, dwa czarne charaktery, które określają siebie jako przedstawicieli",
-      "poster": "https://image.tmdb.org/t/p/w500/3FfQwXlNsxNMOXM89EiSQOosZLP.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/c6R3YYE2enO5rhxJAV65DRNMlcQ.jpg",
-      "releaseInfo": "1994",
-      "imdbRating": "4.0",
-      "genres": [
-        "Familijny",
-        "Sci-Fi",
-        "film TV"
       ]
     },
     {
@@ -222,6 +222,23 @@
         "Tajemnica",
         "Komedia",
         "Sci-Fi"
+      ]
+    },
+    {
+      "id": "tt3794354",
+      "type": "movie",
+      "name": "Sonic. Szybki jak błyskawica",
+      "posterShape": "poster",
+      "description": "🔊 PL dubbing lub lektor · 📺 Netflix, SkyShowtime, CDA Premium\n\nNajszybsze na świecie, pewne siebie i nieco bezczelne humanoidalne stworzenie przeżywa kolejne przygody na Ziemi. Sonic, będąc jeszcze dzieckiem, przyciąga niechcianą uwagę na swoje nadprzyrodzone zdolności. Wkrótce staje się ofiarą zamasko",
+      "poster": "https://image.tmdb.org/t/p/w500/f3sbTJHAGjtKV3P96VYCUZv56N8.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/stmYfCUGd8Iy6kAMBr6AmWqx8Bq.jpg",
+      "releaseInfo": "2020",
+      "imdbRating": "6.5",
+      "genres": [
+        "Akcja",
+        "Sci-Fi",
+        "Komedia",
+        "Familijny"
       ]
     }
   ]

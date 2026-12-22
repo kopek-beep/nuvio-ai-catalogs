@@ -5,7 +5,7 @@
       "type": "movie",
       "name": "W głowie się nie mieści",
       "posterShape": "poster",
-      "description": "✨ AI Pick: Genialny seans o emocjach rządzących ludzkim umysłem i przygodzie.\n\n🔊 PL dubbing lub lektor\n\nNajnowsza produkcja studia Disney/Pixar zabierze was w szaloną podróż w głąb umysłu. W Centrum dowodzenia, znajdującym się w głowie 11-letniej Riley, praca wre w najlepsze. Dziewczynką kieruje 5 pracujących w pocie czoła emocji pod dowództw",
+      "description": "✨ AI Pick: Inteligentna i niezwykle zabawna podróż do wnętrza ludzkiego umysłu.\n\n🔊 PL dubbing lub lektor\n\nNajnowsza produkcja studia Disney/Pixar zabierze was w szaloną podróż w głąb umysłu. W Centrum dowodzenia, znajdującym się w głowie 11-letniej Riley, praca wre w najlepsze. Dziewczynką kieruje 5 pracujących w pocie czoła emocji pod dowództw",
       "poster": "https://image.tmdb.org/t/p/w500/hf0z2LV69XedGf2RAGfOtgLaIo.jpg",
       "background": "https://image.tmdb.org/t/p/w1280/jJKZaTBNenlFclQyjrnvzkRmvWE.jpg",
       "releaseInfo": "2015",
@@ -86,19 +86,21 @@
       ]
     },
     {
-      "id": "tt39375132",
+      "id": "tt0104940",
       "type": "movie",
-      "name": "Za duży na bajki 3",
+      "name": "Opowieść wigilijna Muppetów",
       "posterShape": "poster",
-      "description": "🎙️ Polski oryginał\n\nWaldek ma dość – w domu chaos, w sieci drama, a jego gamingowy team się sypie. W emocjach robi coś głupiego – pisze złośliwy komentarz… i nieświadomie uruchamia lawinę hejtu, która uderza w jedną z najbliższych mu osób – Delfinę. Przygnieci",
-      "poster": "https://image.tmdb.org/t/p/w500/2x9Fkoea4brpGEJHE4xJWddMx8C.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/qolSryE7Ppqn2SRqAqm5wyYgpEx.jpg",
-      "releaseInfo": "2026",
-      "imdbRating": "4.6",
+      "description": "📝 PL lektor lub napisy\n\nSkąpiec Ebenezer Scrooge nienawidzi Świąt Bożego Narodzenia. W noc wigilijną odwiedzają go trzy duchy: przeszłości, teraźniejszości i przyszłości.",
+      "poster": "https://image.tmdb.org/t/p/w500/ssrV29QSVVJuemBHho0Qx7pFYak.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/vB72692xGSputU8Dv4pvZNrdUf5.jpg",
+      "releaseInfo": "1992",
+      "imdbRating": "7.8",
       "genres": [
+        "Muzyczny",
+        "Komedia",
         "Familijny",
-        "Dramat",
-        "Komedia"
+        "Fantasy",
+        "Dramat"
       ]
     },
     {
@@ -119,24 +121,6 @@
       ]
     },
     {
-      "id": "tt0104940",
-      "type": "movie",
-      "name": "Opowieść wigilijna Muppetów",
-      "posterShape": "poster",
-      "description": "📝 PL lektor lub napisy\n\nSkąpiec Ebenezer Scrooge nienawidzi Świąt Bożego Narodzenia. W noc wigilijną odwiedzają go trzy duchy: przeszłości, teraźniejszości i przyszłości.",
-      "poster": "https://image.tmdb.org/t/p/w500/ssrV29QSVVJuemBHho0Qx7pFYak.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/vB72692xGSputU8Dv4pvZNrdUf5.jpg",
-      "releaseInfo": "1992",
-      "imdbRating": "7.8",
-      "genres": [
-        "Muzyczny",
-        "Komedia",
-        "Familijny",
-        "Fantasy",
-        "Dramat"
-      ]
-    },
-    {
       "id": "tt6105098",
       "type": "movie",
       "name": "Król Lew",
@@ -151,6 +135,22 @@
         "Dramat",
         "Familijny",
         "Animacja"
+      ]
+    },
+    {
+      "id": "tt39375132",
+      "type": "movie",
+      "name": "Za duży na bajki 3",
+      "posterShape": "poster",
+      "description": "🎙️ Polski oryginał\n\nWaldek ma dość – w domu chaos, w sieci drama, a jego gamingowy team się sypie. W emocjach robi coś głupiego – pisze złośliwy komentarz… i nieświadomie uruchamia lawinę hejtu, która uderza w jedną z najbliższych mu osób – Delfinę. Przygnieci",
+      "poster": "https://image.tmdb.org/t/p/w500/2x9Fkoea4brpGEJHE4xJWddMx8C.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/qolSryE7Ppqn2SRqAqm5wyYgpEx.jpg",
+      "releaseInfo": "2026",
+      "imdbRating": "4.6",
+      "genres": [
+        "Familijny",
+        "Dramat",
+        "Komedia"
       ]
     },
     {
@@ -172,18 +172,17 @@
       ]
     },
     {
-      "id": "tt0120794",
+      "id": "tt0398808",
       "type": "movie",
-      "name": "Książę Egiptu",
+      "name": "Most do Terabithii",
       "posterShape": "poster",
-      "description": "🎙️ PL dubbing prawdopodobny · 📺 Apple TV Store, Amazon Video, CHILI\n\nFilm animowany podejmujący tematykę biblijną. Historia dwu młodych ludzi, którzy wychowywali  się razem, przekonani o tym, że są braćmi. Stopniowo ich drogi się rozchodzą: jeden zostaje faraonem, drugi - przywódcą Żydów w Egipcie.",
-      "poster": "https://image.tmdb.org/t/p/w500/xwrii4JHvurF41StfcIswKZNv2J.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/565DYYXgdRYMiETLi2EDx4p7s92.jpg",
-      "releaseInfo": "1998",
-      "imdbRating": "7.3",
+      "description": "🔊 PL dubbing lub lektor · 📺 CANAL+, CDA Premium, Lionsgate+ Amazon Channel\n\nSzkolny outsider, jedenastoletni Jassie, ma jedno marzenie - chce zostać najszybszym człowiekiem świata. Jednak doskonała okazja, aby pokazać swój talent biegacza, niespodziewanie kończy się katastrofą. Szkolny wyścig wygrywa nowa, niezbyt",
+      "poster": "https://image.tmdb.org/t/p/w500/2YUPJqaih7rRtW5LEIUNgw9JM4e.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/o4mQHoP8LExn2Q9dn16OGqHvaiK.jpg",
+      "releaseInfo": "2007",
+      "imdbRating": "7.2",
       "genres": [
         "Przygodowy",
-        "Animacja",
         "Dramat",
         "Familijny"
       ]

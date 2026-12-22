@@ -5,7 +5,7 @@
       "type": "movie",
       "name": "Przymierze",
       "posterShape": "poster",
-      "description": "✨ AI Pick: Mroczne, napięte kino frontowe skupione na lojalności w piekle wojennej rzeczywistości.\n\nPodczas swojej ostatniej tury w Afganistanie sierżant John Kinley wraz ze swoim oddziałem wpadają w zasadzkę. Afgański tłumacz Ahmed ratuje życie Johna i razem udaje im się dotrzeć na amerykańską ziemię. Po jakimś czasie Kinley dowiaduje si",
+      "description": "✨ AI Pick: Mroczne i napięte kino w wojennym, afgańskim pejzażu.\n\nPodczas swojej ostatniej tury w Afganistanie sierżant John Kinley wraz ze swoim oddziałem wpadają w zasadzkę. Afgański tłumacz Ahmed ratuje życie Johna i razem udaje im się dotrzeć na amerykańską ziemię. Po jakimś czasie Kinley dowiaduje si",
       "poster": "https://image.tmdb.org/t/p/w500/kVG8zFFYrpyYLoHChuEeOGAd6Ru.jpg",
       "background": "https://image.tmdb.org/t/p/w1280/eTvN54pd83TrSEOz6wbsXEJktCV.jpg",
       "releaseInfo": "2023",
@@ -17,11 +17,26 @@
       ]
     },
     {
+      "id": "tt32916440",
+      "type": "movie",
+      "name": "Wielki Marty",
+      "posterShape": "poster",
+      "description": "✨ AI Pick: Bezwzględna gra ambicji i manipulacji w gęstym, psychologicznym klimacie.\n\nMarty chce być gwiazdą. Nagnie więc wszystkie reguły, wejdzie w sojusze z ludźmi, od których powinien trzymać się z daleka, gotów będzie uwieść każdą kobietę, byleby tylko zrealizować swoje marzenie o wielkości.",
+      "poster": "https://image.tmdb.org/t/p/w500/owy4NDDpDL0akInVTYjS8RFBDrY.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/qKWDHofjMHPSEOTLaixkC9ZmjTT.jpg",
+      "releaseInfo": "2025",
+      "imdbRating": "7.5",
+      "genres": [
+        "Dramat",
+        "Thriller"
+      ]
+    },
+    {
       "id": "tt17009710",
       "type": "movie",
       "name": "Anatomia upadku",
       "posterShape": "poster",
-      "description": "✨ AI Pick: Inteligentny dramat sądowy i przenikliwa analiza rozpadu relacji o wysokiej precyzji.\n\nGdy spokojne życie rodziny we francuskich Alpach przerywa tragedia, a żonę podejrzewa się o zabójstwo męża, ich pozornie szczęśliwy związek zostaje poddany wnikliwej - i brutalnej - wiwisekcji.",
+      "description": "✨ AI Pick: Inteligentny thriller psychologiczny z niejednoznaczną zagadką morderstwa.\n\nGdy spokojne życie rodziny we francuskich Alpach przerywa tragedia, a żonę podejrzewa się o zabójstwo męża, ich pozornie szczęśliwy związek zostaje poddany wnikliwej - i brutalnej - wiwisekcji.",
       "poster": "https://image.tmdb.org/t/p/w500/w0lVbJFCYA5Nz8rdpBIHHnZi7Xq.jpg",
       "background": "https://image.tmdb.org/t/p/w1280/lDVl2jf6VB8ODl1olZ6FLvOV1gX.jpg",
       "releaseInfo": "2023",
@@ -30,37 +45,6 @@
         "Thriller",
         "Tajemnica",
         "Kryminał"
-      ]
-    },
-    {
-      "id": "tt12300742",
-      "type": "movie",
-      "name": "Bugonia",
-      "posterShape": "poster",
-      "description": "Wpływowa dyrektor generalna wielkiej korporacji zostaje porwana przez dwóch mężczyzn, którzy mają bzika na punkcie teorii spiskowych. Uważają, że kobieta jest kosmitką, a ich plan zakłada ratunek Ziemi przed domniemaną inwazją obcych.",
-      "poster": "https://image.tmdb.org/t/p/w500/inKvg8MT59w7wsxq1MggjTZqROn.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/tN3pTxkQoP96wtaEahYuRVdUWb2.jpg",
-      "releaseInfo": "2025",
-      "imdbRating": "7.4",
-      "genres": [
-        "Sci-Fi",
-        "Thriller",
-        "Komedia"
-      ]
-    },
-    {
-      "id": "tt32916440",
-      "type": "movie",
-      "name": "Wielki Marty",
-      "posterShape": "poster",
-      "description": "Marty chce być gwiazdą. Nagnie więc wszystkie reguły, wejdzie w sojusze z ludźmi, od których powinien trzymać się z daleka, gotów będzie uwieść każdą kobietę, byleby tylko zrealizować swoje marzenie o wielkości.",
-      "poster": "https://image.tmdb.org/t/p/w500/owy4NDDpDL0akInVTYjS8RFBDrY.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/qKWDHofjMHPSEOTLaixkC9ZmjTT.jpg",
-      "releaseInfo": "2025",
-      "imdbRating": "7.5",
-      "genres": [
-        "Dramat",
-        "Thriller"
       ]
     },
     {
@@ -80,6 +64,22 @@
       ]
     },
     {
+      "id": "tt12300742",
+      "type": "movie",
+      "name": "Bugonia",
+      "posterShape": "poster",
+      "description": "Wpływowa dyrektor generalna wielkiej korporacji zostaje porwana przez dwóch mężczyzn, którzy mają bzika na punkcie teorii spiskowych. Uważają, że kobieta jest kosmitką, a ich plan zakłada ratunek Ziemi przed domniemaną inwazją obcych.",
+      "poster": "https://image.tmdb.org/t/p/w500/inKvg8MT59w7wsxq1MggjTZqROn.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/tN3pTxkQoP96wtaEahYuRVdUWb2.jpg",
+      "releaseInfo": "2025",
+      "imdbRating": "7.4",
+      "genres": [
+        "Sci-Fi",
+        "Thriller",
+        "Komedia"
+      ]
+    },
+    {
       "id": "tt12262116",
       "type": "movie",
       "name": "Trzynaście Żyć",
@@ -92,22 +92,6 @@
       "genres": [
         "Dramat",
         "Thriller"
-      ]
-    },
-    {
-      "id": "tt32547691",
-      "type": "movie",
-      "name": "Niebo nad Normandią",
-      "posterShape": "poster",
-      "description": "72 godziny przed lądowaniem w Normandii, losy świata mają zależeć od… pogody. Wojna to nie tylko bitwy, to w szczególności strategie i decyzje, których skutki odczuć mogą miliony. Pracujący dla brytyjskiej armii meteorolog James Stagg musi",
-      "poster": "https://image.tmdb.org/t/p/w500/xNe7pYodPHrK3MxwYpFSoxlvrOY.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/apfyLCPVFttB8oXcsLJ7q0NSFLx.jpg",
-      "releaseInfo": "2026",
-      "imdbRating": "7.3",
-      "genres": [
-        "Thriller",
-        "Historyczny",
-        "Wojenny"
       ]
     },
     {
@@ -247,6 +231,21 @@
       "genres": [
         "Animacja",
         "Sci-Fi",
+        "Thriller"
+      ]
+    },
+    {
+      "id": "tt27534307",
+      "type": "movie",
+      "name": "Nie mów zła",
+      "posterShape": "poster",
+      "description": "Kiedy amerykańska rodzina zostaje zaproszona na weekend do idyllicznej wiejskiej posiadłości czarującej brytyjskiej rodziny, z którą zaprzyjaźnili się na wakacjach, to to, co zaczyna się jako wymarzone wakacje, szybko przeradza się w pokręc",
+      "poster": "https://image.tmdb.org/t/p/w500/8BzM7JG894sKtEQz7A4AWlEnR0W.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/1fL2S8LKxCVE9KoPRBXeagmBtex.jpg",
+      "releaseInfo": "2024",
+      "imdbRating": "6.8",
+      "genres": [
+        "Horror",
         "Thriller"
       ]
     }

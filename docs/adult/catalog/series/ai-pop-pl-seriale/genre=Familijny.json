@@ -17,6 +17,23 @@
       ]
     },
     {
+      "id": "tt0852863",
+      "type": "series",
+      "name": "Fineasz i Ferb",
+      "posterShape": "poster",
+      "description": "[W trakcie · 6 sez.]\n\nDwaj przyrodni bracia o niebywałej wyobraźni - Fineasz Flynn i małomówny, zielonowłosy Ferbie Fletcher nie cierpią nudy, więc co dzień wymyślają coraz to nowe i szalone plany na spędzenie wakacyjnych chwil. Ich starsza siostra Fretka, nieus",
+      "poster": "https://image.tmdb.org/t/p/w500/hnAWa44lYwD19z06hCQuZs1YjKl.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/5MWFjQ3NuNtNeOE9FdrVLeNMNPs.jpg",
+      "releaseInfo": "2007",
+      "imdbRating": "8.1",
+      "genres": [
+        "Animacja",
+        "Komedia",
+        "Familijny",
+        "Sci-Fi & Fantasy"
+      ]
+    },
+    {
       "id": "tt1942683",
       "type": "series",
       "name": "Niesamowity świat Gumballa",
@@ -65,23 +82,6 @@
       ]
     },
     {
-      "id": "tt12324366",
-      "type": "series",
-      "name": "Percy Jackson i bogowie olimpijscy",
-      "posterShape": "poster",
-      "description": "[W trakcie · 3 sez.]\n\nPercy Jackson wyrusza na niebezpieczną misję. Umykając potworom i wywodząc w pole bogów, podróżuje przez całą Amerykę, aby odszukać należący do Zeusa piorun piorunów i zapobiec wojnie totalnej. Misja, w której towarzyszą mu Annabeth i Grove",
-      "poster": "https://image.tmdb.org/t/p/w500/tzEF3ixPKYZYNfYVGaWrx3EOTrN.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/dLIKNqBi9L1cVbwuniXkaNOsIXg.jpg",
-      "releaseInfo": "2023",
-      "imdbRating": "7.0",
-      "genres": [
-        "Akcja i Przygoda",
-        "Sci-Fi & Fantasy",
-        "Dramat",
-        "Familijny"
-      ]
-    },
-    {
       "id": "tt1865718",
       "type": "series",
       "name": "Wodogrzmoty małe",
@@ -112,6 +112,23 @@
       "genres": [
         "Animacja",
         "Komedia",
+        "Familijny"
+      ]
+    },
+    {
+      "id": "tt12324366",
+      "type": "series",
+      "name": "Percy Jackson i bogowie olimpijscy",
+      "posterShape": "poster",
+      "description": "[W trakcie · 3 sez.]\n\nPercy Jackson wyrusza na niebezpieczną misję. Umykając potworom i wywodząc w pole bogów, podróżuje przez całą Amerykę, aby odszukać należący do Zeusa piorun piorunów i zapobiec wojnie totalnej. Misja, w której towarzyszą mu Annabeth i Grove",
+      "poster": "https://image.tmdb.org/t/p/w500/tzEF3ixPKYZYNfYVGaWrx3EOTrN.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/dLIKNqBi9L1cVbwuniXkaNOsIXg.jpg",
+      "releaseInfo": "2023",
+      "imdbRating": "7.0",
+      "genres": [
+        "Akcja i Przygoda",
+        "Sci-Fi & Fantasy",
+        "Dramat",
         "Familijny"
       ]
     }

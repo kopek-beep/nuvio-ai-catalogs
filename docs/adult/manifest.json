@@ -35,11 +35,11 @@
             "Dramat",
             "Thriller",
             "Komedia",
-            "Kryminał",
             "Romans",
-            "Historyczny",
+            "Kryminał",
             "Horror",
-            "Akcja"
+            "Historyczny",
+            "Sci-Fi"
           ],
           "isRequired": false
         }
@@ -74,13 +74,13 @@
           "name": "genre",
           "options": [
             "Dramat",
-            "Historyczny",
             "Komedia",
+            "Historyczny",
             "Thriller",
-            "Romans",
             "Akcja",
-            "Wojenny",
-            "Dokumentalny"
+            "Horror",
+            "Romans",
+            "Wojenny"
           ],
           "isRequired": false
         }
@@ -117,8 +117,8 @@
           "options": [
             "Akcja",
             "Dramat",
-            "Sci-Fi",
             "Przygodowy",
+            "Sci-Fi",
             "Thriller",
             "Komedia",
             "Fantasy",
@@ -138,8 +138,8 @@
           "options": [
             "Dramat",
             "Kryminał",
-            "Komedia",
             "Tajemnica",
+            "Komedia",
             "Sci-Fi & Fantasy",
             "Akcja i Przygoda",
             "Animacja",
@@ -178,20 +178,7 @@
     {
       "type": "movie",
       "id": "ai-pl-top5-filmy",
-      "name": "Polskie Najlepiej Oceniane Filmy (do 5 lat)",
-      "extra": [
-        {
-          "name": "genre",
-          "options": [
-            "Dramat",
-            "Historyczny",
-            "Kryminał",
-            "Akcja",
-            "Komedia"
-          ],
-          "isRequired": false
-        }
-      ]
+      "name": "Polskie Najlepiej Oceniane Filmy (do 5 lat)"
     },
     {
       "type": "series",
@@ -204,8 +191,7 @@
             "Dramat",
             "Kryminał",
             "Tajemnica",
-            "Akcja i Przygoda",
-            "Komedia"
+            "Akcja i Przygoda"
           ],
           "isRequired": false
         }
@@ -223,10 +209,10 @@
             "Historyczny",
             "Komedia",
             "Thriller",
-            "Wojenny",
             "Kryminał",
+            "Wojenny",
             "Romans",
-            "Tajemnica"
+            "Akcja"
           ],
           "isRequired": false
         }
@@ -241,13 +227,13 @@
           "name": "genre",
           "options": [
             "Dramat",
-            "Komedia",
             "Kryminał",
+            "Komedia",
             "Akcja i Przygoda",
-            "War & Politics",
             "Sci-Fi & Fantasy",
-            "Familijny",
-            "Animacja"
+            "War & Politics",
+            "Tajemnica",
+            "Familijny"
           ],
           "isRequired": false
         }
