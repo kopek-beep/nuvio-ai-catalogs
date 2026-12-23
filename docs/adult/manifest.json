@@ -36,10 +36,7 @@
             "Thriller",
             "Komedia",
             "Romans",
-            "Kryminał",
-            "Horror",
-            "Historyczny",
-            "Sci-Fi"
+            "Horror"
           ],
           "isRequired": false
         }
@@ -54,11 +51,12 @@
           "name": "genre",
           "options": [
             "Dramat",
+            "Komedia",
             "Kryminał",
             "Tajemnica",
-            "Komedia",
-            "Dokumentalny",
             "Sci-Fi & Fantasy",
+            "Dokumentalny",
+            "Animacja",
             "Familijny"
           ],
           "isRequired": false
@@ -75,12 +73,12 @@
           "options": [
             "Dramat",
             "Komedia",
-            "Historyczny",
             "Thriller",
+            "Historyczny",
             "Akcja",
             "Horror",
             "Romans",
-            "Wojenny"
+            "Sci-Fi"
           ],
           "isRequired": false
         }
@@ -95,12 +93,12 @@
           "name": "genre",
           "options": [
             "Dramat",
-            "Kryminał",
             "Komedia",
-            "Tajemnica",
             "Sci-Fi & Fantasy",
-            "Akcja i Przygoda",
             "Animacja",
+            "Kryminał",
+            "Tajemnica",
+            "Akcja i Przygoda",
             "Dokumentalny"
           ],
           "isRequired": false
@@ -115,12 +113,12 @@
         {
           "name": "genre",
           "options": [
-            "Akcja",
             "Dramat",
+            "Akcja",
             "Przygodowy",
             "Sci-Fi",
-            "Thriller",
             "Komedia",
+            "Thriller",
             "Fantasy",
             "Kryminał"
           ],
@@ -137,9 +135,9 @@
           "name": "genre",
           "options": [
             "Dramat",
+            "Komedia",
             "Kryminał",
             "Tajemnica",
-            "Komedia",
             "Sci-Fi & Fantasy",
             "Akcja i Przygoda",
             "Animacja",
@@ -183,19 +181,7 @@
     {
       "type": "series",
       "id": "ai-pl-top5-seriale",
-      "name": "Polskie Najlepiej Oceniane Seriale (do 5 lat)",
-      "extra": [
-        {
-          "name": "genre",
-          "options": [
-            "Dramat",
-            "Kryminał",
-            "Tajemnica",
-            "Akcja i Przygoda"
-          ],
-          "isRequired": false
-        }
-      ]
+      "name": "Polskie Najlepiej Oceniane Seriale (do 5 lat)"
     },
     {
       "type": "movie",
@@ -206,12 +192,12 @@
           "name": "genre",
           "options": [
             "Dramat",
-            "Historyczny",
             "Komedia",
+            "Historyczny",
             "Thriller",
-            "Kryminał",
             "Wojenny",
             "Romans",
+            "Kryminał",
             "Akcja"
           ],
           "isRequired": false
@@ -227,13 +213,13 @@
           "name": "genre",
           "options": [
             "Dramat",
-            "Kryminał",
             "Komedia",
+            "Kryminał",
             "Akcja i Przygoda",
             "Sci-Fi & Fantasy",
             "War & Politics",
-            "Tajemnica",
-            "Familijny"
+            "Familijny",
+            "Animacja"
           ],
           "isRequired": false
         }

@@ -1,27 +1,11 @@
 {
   "metas": [
     {
-      "id": "tt0110912",
-      "type": "movie",
-      "name": "Pulp Fiction",
-      "posterShape": "poster",
-      "description": "✨ AI Pick: Bezwzględny, surowy kryminał o skomplikowanych relacjach przestępców.\n\nPłatni mordercy, Jules i Vincent, dostają zlecenie, by odzyskać z rąk przypadkowych rabusiów tajemniczą walizkę bossa mafii. Nie dość tego, Vincent dostaje kolejną robotę - na czas nieobecności gangstera w mieście ma zaopiekować się jego po",
-      "poster": "https://image.tmdb.org/t/p/w500/5Whi9po8MTPyUTxAioXfyXGHNQE.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/suaEOtk1N1sgg2MTM7oZd2cfVp3.jpg",
-      "releaseInfo": "1994",
-      "imdbRating": "8.8",
-      "genres": [
-        "Thriller",
-        "Kryminał",
-        "Komedia"
-      ]
-    },
-    {
       "id": "tt0114369",
       "type": "movie",
       "name": "Siedem",
       "posterShape": "poster",
-      "description": "✨ AI Pick: Mroczny, deszczowy thriller proceduralny o poszukiwaniu seryjnego mordercy.\n\nOdchodzący na emeryturę stary policyjny wyga William Somerset ma przekazać swoje obowiązki młodemu detektywowi Davidovi Millsowi. Różni ich wszystko: spokój, rozsądek, zmęczenie życiem i zawodem Somerseta kontrastuje z energią, porywczością",
+      "description": "✨ AI Pick: Duszny, bezkompromisowy kryminał proceduralny i thriller psychologiczny o gęstej, mrocznej atmosferze.\n\nOdchodzący na emeryturę stary policyjny wyga William Somerset ma przekazać swoje obowiązki młodemu detektywowi Davidovi Millsowi. Różni ich wszystko: spokój, rozsądek, zmęczenie życiem i zawodem Somerseta kontrastuje z energią, porywczością",
       "poster": "https://image.tmdb.org/t/p/w500/jKstsinBR4nXRzmOItLjmpt9CQ4.jpg",
       "background": "https://image.tmdb.org/t/p/w1280/jwBs4djVIe9Kz3Vu9rsI9aEEKWU.jpg",
       "releaseInfo": "1995",
@@ -33,11 +17,27 @@
       ]
     },
     {
+      "id": "tt0113277",
+      "type": "movie",
+      "name": "Gorączka",
+      "posterShape": "poster",
+      "description": "✨ AI Pick: Epicki, szorstki dramat kryminalny o moralnie niejednoznacznych zawodowcach po obu stronach prawa.\n\nKiedy Al Pacino i Robert De Niro wyrównują rachunki, \"Gorączka\" gwałtownie wzrasta. Film w reżyserii i na podstawie scenariusza Michaela Manna składa się z niesamowitych ujęć, w których scenę napadu na bank Mike Clark z \"USA Today\" nazwał \"",
+      "poster": "https://image.tmdb.org/t/p/w500/ksc8jAUScgrtXomBPnoXLlktEV.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/uI22JkEMediWyiRqhllNqeeGtW0.jpg",
+      "releaseInfo": "1995",
+      "imdbRating": "8.3",
+      "genres": [
+        "Kryminał",
+        "Dramat",
+        "Akcja"
+      ]
+    },
+    {
       "id": "tt0099685",
       "type": "movie",
       "name": "Chłopcy z ferajny",
       "posterShape": "poster",
-      "description": "✨ AI Pick: Autentyczny, bezkompromisowy portret mechanizmów rządzących mafią.\n\nW filmie \"Chłopcy z ferajny\" w formie epizodów opowiedziana zostaje autentyczna historia kariery nowojorskiego mafiozo, Henry'ego Hilla (Ray Liotta), który w ciągu 30 lat, od popełniającego małe przestępstwa gangstera, dochodzi do kierownic",
+      "description": "✨ AI Pick: Oparty na faktach, brutalnie szczery dramat gangsterski ukazujący świat mafii bez jakichkolwiek złudzeń.\n\nW filmie \"Chłopcy z ferajny\" w formie epizodów opowiedziana zostaje autentyczna historia kariery nowojorskiego mafiozo, Henry'ego Hilla (Ray Liotta), który w ciągu 30 lat, od popełniającego małe przestępstwa gangstera, dochodzi do kierownic",
       "poster": "https://image.tmdb.org/t/p/w500/m9taboMOrt6h7sTLkGfOBSqp3qr.jpg",
       "background": "https://image.tmdb.org/t/p/w1280/6qgSKYgkHLL0vAVbsqRfo8KmZgL.jpg",
       "releaseInfo": "1990",
@@ -48,35 +48,35 @@
       ]
     },
     {
-      "id": "tt7286456",
+      "id": "tt1877830",
       "type": "movie",
-      "name": "Joker",
+      "name": "Batman",
       "posterShape": "poster",
-      "description": "✨ AI Pick: Dojrzałe, psychologiczne studium popadania w obłęd i społecznej alienacji.\n\nHistoria jednego z cieszących się najgorszą sławą super-przestępców uniwersum DC — Jokera po raz pierwszy na wielkim ekranie. Przedstawiony przez Phillipsa obraz kultowego czarnego charakteru, Arthura Flecka, człowieka zepchniętego na margi",
-      "poster": "https://image.tmdb.org/t/p/w500/opwCl56Zi8mextLETtM3d0ryVFU.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/rlay2M5QYvi6igbGcFjq8jxeusY.jpg",
-      "releaseInfo": "2019",
-      "imdbRating": "8.3",
+      "description": "✨ AI Pick: Mroczny, deszczowy kryminał noir stawiający na ciężką atmosferę śledztwa i realizm zamiast komiksowej lekkości.\n\nDwa lata pod postacią Batmana i strach w sercach kryminalistów sprawiły, że Bruce Wayne ujrzał najmroczniejsze oblicze Gotham City. Mając u boku jedynie garstkę zaufanych sojuszników - w tym Alfreda Pennywortha i porucznika Jamesa Gordona -",
+      "poster": "https://image.tmdb.org/t/p/w500/qpqCvFzHH8GfAteK4pkuT4Hwlhi.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/rvtdN5XkWAfGX6xDuPL6yYS2seK.jpg",
+      "releaseInfo": "2022",
+      "imdbRating": "7.8",
       "genres": [
         "Kryminał",
-        "Thriller",
-        "Dramat"
+        "Tajemnica",
+        "Thriller"
       ]
     },
     {
-      "id": "tt0113277",
+      "id": "tt0110912",
       "type": "movie",
-      "name": "Gorączka",
+      "name": "Pulp Fiction",
       "posterShape": "poster",
-      "description": "✨ AI Pick: Trzymający w napięciu kryminał proceduralny o starciu detektywa z gangsterem.\n\nKiedy Al Pacino i Robert De Niro wyrównują rachunki, \"Gorączka\" gwałtownie wzrasta. Film w reżyserii i na podstawie scenariusza Michaela Manna składa się z niesamowitych ujęć, w których scenę napadu na bank Mike Clark z \"USA Today\" nazwał \"",
-      "poster": "https://image.tmdb.org/t/p/w500/ksc8jAUScgrtXomBPnoXLlktEV.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/uI22JkEMediWyiRqhllNqeeGtW0.jpg",
-      "releaseInfo": "1995",
-      "imdbRating": "8.3",
+      "description": "✨ AI Pick: Kultowy dramat kryminalny o wyrazistych antybohaterach, czarnej satyrze i błyskotliwych dialogach.\n\nPłatni mordercy, Jules i Vincent, dostają zlecenie, by odzyskać z rąk przypadkowych rabusiów tajemniczą walizkę bossa mafii. Nie dość tego, Vincent dostaje kolejną robotę - na czas nieobecności gangstera w mieście ma zaopiekować się jego po",
+      "poster": "https://image.tmdb.org/t/p/w500/5Whi9po8MTPyUTxAioXfyXGHNQE.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/suaEOtk1N1sgg2MTM7oZd2cfVp3.jpg",
+      "releaseInfo": "1994",
+      "imdbRating": "8.8",
       "genres": [
+        "Thriller",
         "Kryminał",
-        "Dramat",
-        "Akcja"
+        "Komedia"
       ]
     },
     {
@@ -93,22 +93,6 @@
         "Akcja",
         "Sci-Fi",
         "Kryminał"
-      ]
-    },
-    {
-      "id": "tt1877830",
-      "type": "movie",
-      "name": "Batman",
-      "posterShape": "poster",
-      "description": "✨ AI Pick: Mroczna, realistyczna i brudna wersja śledztwa w skorumpowanym mieście.\n\nDwa lata pod postacią Batmana i strach w sercach kryminalistów sprawiły, że Bruce Wayne ujrzał najmroczniejsze oblicze Gotham City. Mając u boku jedynie garstkę zaufanych sojuszników - w tym Alfreda Pennywortha i porucznika Jamesa Gordona -",
-      "poster": "https://image.tmdb.org/t/p/w500/qpqCvFzHH8GfAteK4pkuT4Hwlhi.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/rvtdN5XkWAfGX6xDuPL6yYS2seK.jpg",
-      "releaseInfo": "2022",
-      "imdbRating": "7.8",
-      "genres": [
-        "Kryminał",
-        "Tajemnica",
-        "Thriller"
       ]
     },
     {
@@ -136,12 +120,28 @@
       "poster": "https://image.tmdb.org/t/p/w500/FDnz4NWOE4VIYgSqh7j9CAzFv4.jpg",
       "background": "https://image.tmdb.org/t/p/w1280/hhBoWDKmq9u8V2qi0Rtm3XGiydn.jpg",
       "releaseInfo": "2026",
-      "imdbRating": "7.5",
+      "imdbRating": "7.4",
       "genres": [
         "Animacja",
         "Sci-Fi",
         "Kryminał",
         "Tajemnica"
+      ]
+    },
+    {
+      "id": "tt7286456",
+      "type": "movie",
+      "name": "Joker",
+      "posterShape": "poster",
+      "description": "Historia jednego z cieszących się najgorszą sławą super-przestępców uniwersum DC — Jokera po raz pierwszy na wielkim ekranie. Przedstawiony przez Phillipsa obraz kultowego czarnego charakteru, Arthura Flecka, człowieka zepchniętego na margi",
+      "poster": "https://image.tmdb.org/t/p/w500/opwCl56Zi8mextLETtM3d0ryVFU.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/rlay2M5QYvi6igbGcFjq8jxeusY.jpg",
+      "releaseInfo": "2019",
+      "imdbRating": "8.3",
+      "genres": [
+        "Kryminał",
+        "Thriller",
+        "Dramat"
       ]
     },
     {
@@ -176,6 +176,22 @@
       ]
     },
     {
+      "id": "tt0086250",
+      "type": "movie",
+      "name": "Człowiek z blizną",
+      "posterShape": "poster",
+      "description": "Al Pacino w roli niezapomnianego Tony’ego Montany, jednego z najbardziej bezwzględnych gangsterów w historii kina. Wyreżyserowany przez Briana De Palmę i wyprodukowany przez Martina Bergmana (twórcy filmowej wersji legendarnego \"Ojca chrzes",
+      "poster": "https://image.tmdb.org/t/p/w500/en0c1qbCGC0WEBviAhGfmlyJjIH.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/cCvp5Sni75agCtyJkNOMapORUQV.jpg",
+      "releaseInfo": "1983",
+      "imdbRating": "8.3",
+      "genres": [
+        "Akcja",
+        "Kryminał",
+        "Dramat"
+      ]
+    },
+    {
       "id": "tt8946378",
       "type": "movie",
       "name": "Na noże",
@@ -192,19 +208,35 @@
       ]
     },
     {
-      "id": "tt0086250",
+      "id": "tt0477348",
       "type": "movie",
-      "name": "Człowiek z blizną",
+      "name": "To nie jest kraj dla starych ludzi",
       "posterShape": "poster",
-      "description": "Al Pacino w roli niezapomnianego Tony’ego Montany, jednego z najbardziej bezwzględnych gangsterów w historii kina. Wyreżyserowany przez Briana De Palmę i wyprodukowany przez Martina Bergmana (twórcy filmowej wersji legendarnego \"Ojca chrzes",
-      "poster": "https://image.tmdb.org/t/p/w500/en0c1qbCGC0WEBviAhGfmlyJjIH.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/cCvp5Sni75agCtyJkNOMapORUQV.jpg",
-      "releaseInfo": "1983",
-      "imdbRating": "8.3",
+      "description": "Mroczny thriller braci Coen (Ethana i Joela), rozwijający się w prawdziwy dramat egzystencjalny - na 8 nominacji do Oskara. Pewien myśliwy natrafia niedaleko granicy z Meksykiem na przedziwne znalezisko: paczki heroiny, 2 000 000 dolarów i",
+      "poster": "https://image.tmdb.org/t/p/w500/3ep7Ot5m3qgcBubF7cxcpcc2CIY.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/fCCvn3xsG29TGKJPvZgTRppsDgk.jpg",
+      "releaseInfo": "2007",
+      "imdbRating": "8.2",
       "genres": [
-        "Akcja",
         "Kryminał",
-        "Dramat"
+        "Thriller",
+        "Western"
+      ]
+    },
+    {
+      "id": "tt39390497",
+      "type": "movie",
+      "name": "Pojmanie El Chapo",
+      "posterShape": "poster",
+      "description": "Dwaj meksykańscy agenci muszą przetrwać ostatnie godziny swojej służby po tym, jak pokrzyżowali plany przywódcy kartelu w tym dramacie policyjnym zainspirowanym prawdziwymi wydarzeniami.",
+      "poster": "https://image.tmdb.org/t/p/w500/my8euQR37XeJ8lfLz3XgBR03R45.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/c4U96GrPRfnNrS01mBtqnocvlLJ.jpg",
+      "releaseInfo": "2026",
+      "imdbRating": "6.7",
+      "genres": [
+        "Kryminał",
+        "Akcja",
+        "Thriller"
       ]
     }
   ]

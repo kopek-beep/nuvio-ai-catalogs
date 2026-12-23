@@ -1,22 +1,6 @@
 {
   "metas": [
     {
-      "id": "tt4574334",
-      "type": "series",
-      "name": "Stranger Things",
-      "posterShape": "poster",
-      "description": "[Zakończony · 5 sez.]\n\nW małym miasteczku znika chłopiec. Wkrótce mieszkańcy odkrywają tajemnicę sekretnych eksperymentów, przerażających sił nadprzyrodzonych i małej dziwnej dziewczynki.",
-      "poster": "https://image.tmdb.org/t/p/w500/uOOtwVbSr4QDjAGIifLDwpb2Pdl.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/9P4IIMYY3HifqeruZq0ZZ9g7YUi.jpg",
-      "releaseInfo": "2016",
-      "imdbRating": "8.6",
-      "genres": [
-        "Akcja i Przygoda",
-        "Tajemnica",
-        "Sci-Fi & Fantasy"
-      ]
-    },
-    {
       "id": "tt5622316",
       "type": "series",
       "name": "The Chosen. Wybrani",
@@ -30,6 +14,38 @@
         "Akcja i Przygoda",
         "Familijny",
         "Dramat"
+      ]
+    },
+    {
+      "id": "tt2861424",
+      "type": "series",
+      "name": "Rick i Morty",
+      "posterShape": "poster",
+      "description": "[W trakcie · 9 sez.]\n\nGłównymi bohaterami są dziadek i wnuczek. Dziadek, Rick, to szalony wynalazca, który podróżuje przez odległe światy z taką swobodą, z jaką inni dziadkowie spacerują po parku. Wnuczek, Morty, to zwykły dzieciak, zakochany w koleżance z klasy",
+      "poster": "https://image.tmdb.org/t/p/w500/uoWZzv4ZAE3va25VmscOjymXr2o.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/iFOkrSrJRwE27PwbyQeYLlMJXzw.jpg",
+      "releaseInfo": "2013",
+      "imdbRating": "9.0",
+      "genres": [
+        "Animacja",
+        "Komedia",
+        "Sci-Fi & Fantasy",
+        "Akcja i Przygoda"
+      ]
+    },
+    {
+      "id": "tt7631058",
+      "type": "series",
+      "name": "Władca Pierścieni: Pierścienie Władzy",
+      "posterShape": "poster",
+      "description": "[W trakcie · 3 sez.]\n\nAkcja serialu nie będzie skupiać się na wydarzeniach znanych już z filmu. Osadzona zostanie w Drugiej Erze Sródziemia, w czasach, gdy Sauron dochodził do władzy, a my poznamy nowych bohaterów i zobaczymy kilku już znanych. Ujrzymy też wiele",
+      "poster": "https://image.tmdb.org/t/p/w500/2i3IdggcknnGeiPyn7qajWkGZrU.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/uVOcz7JBOuZxsx9IYpx6Ah174LX.jpg",
+      "releaseInfo": "2022",
+      "imdbRating": "6.8",
+      "genres": [
+        "Akcja i Przygoda",
+        "Sci-Fi & Fantasy"
       ]
     },
     {
@@ -79,6 +95,22 @@
       "genres": [
         "Dramat",
         "Akcja i Przygoda",
+        "Sci-Fi & Fantasy"
+      ]
+    },
+    {
+      "id": "tt4574334",
+      "type": "series",
+      "name": "Stranger Things",
+      "posterShape": "poster",
+      "description": "[Zakończony · 5 sez.]\n\nW małym miasteczku znika chłopiec. Wkrótce mieszkańcy odkrywają tajemnicę sekretnych eksperymentów, przerażających sił nadprzyrodzonych i małej dziwnej dziewczynki.",
+      "poster": "https://image.tmdb.org/t/p/w500/uOOtwVbSr4QDjAGIifLDwpb2Pdl.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/9P4IIMYY3HifqeruZq0ZZ9g7YUi.jpg",
+      "releaseInfo": "2016",
+      "imdbRating": "8.6",
+      "genres": [
+        "Akcja i Przygoda",
+        "Tajemnica",
         "Sci-Fi & Fantasy"
       ]
     },
@@ -147,21 +179,6 @@
       ]
     },
     {
-      "id": "tt1190634",
-      "type": "series",
-      "name": "The Boys",
-      "posterShape": "poster",
-      "description": "[Zakończony · 5 sez.]\n\nProdukcja jest oparta na popularnej serii komiksów autorstwa Gartha Ennisa oraz Daricka Robertsona. Serial opowiada historię tytułowej, tajnej grupy agentów, która została powołana, aby kontrolować zachowania superbohaterów, które stają się",
-      "poster": "https://image.tmdb.org/t/p/w500/in1R2dDc421JxsoRWaIIAqVI2KE.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/bq28ajZaoMyzEIm6REelqyqtEDZ.jpg",
-      "releaseInfo": "2019",
-      "imdbRating": "8.5",
-      "genres": [
-        "Sci-Fi & Fantasy",
-        "Akcja i Przygoda"
-      ]
-    },
-    {
       "id": "tt0455275",
       "type": "series",
       "name": "Skazany na śmierć",
@@ -178,6 +195,21 @@
       ]
     },
     {
+      "id": "tt1190634",
+      "type": "series",
+      "name": "The Boys",
+      "posterShape": "poster",
+      "description": "[Zakończony · 5 sez.]\n\nProdukcja jest oparta na popularnej serii komiksów autorstwa Gartha Ennisa oraz Daricka Robertsona. Serial opowiada historię tytułowej, tajnej grupy agentów, która została powołana, aby kontrolować zachowania superbohaterów, które stają się",
+      "poster": "https://image.tmdb.org/t/p/w500/in1R2dDc421JxsoRWaIIAqVI2KE.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/bq28ajZaoMyzEIm6REelqyqtEDZ.jpg",
+      "releaseInfo": "2019",
+      "imdbRating": "8.5",
+      "genres": [
+        "Sci-Fi & Fantasy",
+        "Akcja i Przygoda"
+      ]
+    },
+    {
       "id": "tt0279600",
       "type": "series",
       "name": "Tajemnice Smallville",
@@ -191,6 +223,24 @@
         "Sci-Fi & Fantasy",
         "Akcja i Przygoda",
         "Dramat"
+      ]
+    },
+    {
+      "id": "tt1865718",
+      "type": "series",
+      "name": "Wodogrzmoty małe",
+      "posterShape": "poster",
+      "description": "[Zakończony · 2 sez.]\n\nKiedy rodzice Dippera i Mejbel wygrywają bilety na wakacyjny rejs luksusowym statkiem, rodzeństwo trafia do jedynego dyspozycyjnego krewnego – wujka Stana. Nie byłoby w tym nic dziwnego, gdyby nie fakt, że podstarzały wujaszek jest czarną o",
+      "poster": "https://image.tmdb.org/t/p/w500/4J7Wr6zaemzcxEjzmaPwxwP31Jp.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/l0XvAI856XdyDYEfr1njztjH7u0.jpg",
+      "releaseInfo": "2012",
+      "imdbRating": "8.9",
+      "genres": [
+        "Animacja",
+        "Akcja i Przygoda",
+        "Komedia",
+        "Tajemnica",
+        "Familijny"
       ]
     },
     {
@@ -223,59 +273,6 @@
       "genres": [
         "Sci-Fi & Fantasy",
         "Akcja i Przygoda"
-      ]
-    },
-    {
-      "id": "tt1865718",
-      "type": "series",
-      "name": "Wodogrzmoty małe",
-      "posterShape": "poster",
-      "description": "[Zakończony · 2 sez.]\n\nKiedy rodzice Dippera i Mejbel wygrywają bilety na wakacyjny rejs luksusowym statkiem, rodzeństwo trafia do jedynego dyspozycyjnego krewnego – wujka Stana. Nie byłoby w tym nic dziwnego, gdyby nie fakt, że podstarzały wujaszek jest czarną o",
-      "poster": "https://image.tmdb.org/t/p/w500/4J7Wr6zaemzcxEjzmaPwxwP31Jp.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/l0XvAI856XdyDYEfr1njztjH7u0.jpg",
-      "releaseInfo": "2012",
-      "imdbRating": "8.9",
-      "genres": [
-        "Animacja",
-        "Akcja i Przygoda",
-        "Komedia",
-        "Tajemnica",
-        "Familijny"
-      ]
-    },
-    {
-      "id": "tt0458290",
-      "type": "series",
-      "name": "Gwiezdne wojny. Wojny klonów",
-      "posterShape": "poster",
-      "description": "[Zakończony · 7 sez.]\n\nYoda, Obi-Wan Kenobi, Anakin Skywalker, Mistrz Windu i inni Rycerze Jedi przewodzą Wielkiej Armii Republiki przeciwko armii droidów Separatystów.",
-      "poster": "https://image.tmdb.org/t/p/w500/xDP12TfIuiN12eZe1wjP9ualjK.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/m6eRgkR1KC6Mr6gKx6gKCzSn6vD.jpg",
-      "releaseInfo": "2008",
-      "imdbRating": "8.5",
-      "genres": [
-        "Akcja i Przygoda",
-        "Sci-Fi & Fantasy",
-        "Animacja",
-        "Dramat",
-        "War & Politics"
-      ]
-    },
-    {
-      "id": "tt12324366",
-      "type": "series",
-      "name": "Percy Jackson i bogowie olimpijscy",
-      "posterShape": "poster",
-      "description": "[W trakcie · 3 sez.]\n\nPercy Jackson wyrusza na niebezpieczną misję. Umykając potworom i wywodząc w pole bogów, podróżuje przez całą Amerykę, aby odszukać należący do Zeusa piorun piorunów i zapobiec wojnie totalnej. Misja, w której towarzyszą mu Annabeth i Grove",
-      "poster": "https://image.tmdb.org/t/p/w500/tzEF3ixPKYZYNfYVGaWrx3EOTrN.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/dLIKNqBi9L1cVbwuniXkaNOsIXg.jpg",
-      "releaseInfo": "2023",
-      "imdbRating": "7.0",
-      "genres": [
-        "Akcja i Przygoda",
-        "Sci-Fi & Fantasy",
-        "Dramat",
-        "Familijny"
       ]
     }
   ]

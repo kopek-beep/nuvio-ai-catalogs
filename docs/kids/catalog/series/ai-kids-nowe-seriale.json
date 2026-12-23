@@ -1,17 +1,19 @@
 {
   "metas": [
     {
-      "id": "tt40476444",
+      "id": "tt21057046",
       "type": "series",
-      "name": "Garfield",
+      "name": "Zagładnicy",
       "posterShape": "poster",
-      "description": "✨ AI Pick: Uwielbiany przez wszystkich leniwy, pomarańczowy kot Garfield powraca w nowej przygodzie pełnej humoru.\n\n[W trakcie · 1 sez.]\n\nFollows Garfield, the lasagna-loving orange cat, along with his owner Jon Arbuckle and Odie the dog, as they navigate daily life and various adventures.",
-      "poster": "https://image.tmdb.org/t/p/w500/2ce5kjic2Ed0QNiigGVsQnOW8LD.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/jIDrv6pj4vXXDOfmeC202Ajd32N.jpg",
+      "description": "[W trakcie · 1 sez.] · 🔊 PL dubbing lub lektor\n\nBobby i Romy są przekonani, że Skowytowo, ich francuskie miasteczko na wybrzeżu, skrywa zło. Podczas polowania na potwory natrafiają na megalit – bramę do Skowytowa. Przypadkowo ją otwierają, uwalniając siły nadprzyrodzone. Bobby zostaje pr",
+      "poster": "https://image.tmdb.org/t/p/w500/fGJ8ih2KLUtkOPPKwqjXkBDXrvo.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/dT7ARI93vfbP1Tf8fuVfDFMyQqE.jpg",
       "releaseInfo": "2026",
-      "imdbRating": "6.7",
+      "imdbRating": "7.6",
       "genres": [
         "Animacja",
+        "Sci-Fi & Fantasy",
+        "Akcja i Przygoda",
         "Komedia",
         "Familijny"
       ]
@@ -21,11 +23,11 @@
       "type": "series",
       "name": "LEGO One Piece",
       "posterShape": "poster",
-      "description": "✨ AI Pick: Kultowa historia Luffy'ego i Słomkowych w zwariowanym, klockowym wydaniu LEGO idealnym dla chłopców.\n\n[Miniserial · 2 odc.] · 🔊 PL dubbing lub lektor\n\nSłomkowi wypływają na szerokie wody w dwuczęściowej LEGO-opowieści! Dołącz do Luffy’ego, Nami, Usoppa i reszty załogi w epickiej podróży — odtworzonej klocek za klockiem.",
+      "description": "[Miniserial · 2 odc.] · 🔊 PL dubbing lub lektor\n\nSłomkowi wypływają na szerokie wody w dwuczęściowej LEGO-opowieści! Dołącz do Luffy’ego, Nami, Usoppa i reszty załogi w epickiej podróży — odtworzonej klocek za klockiem.",
       "poster": "https://image.tmdb.org/t/p/w500/n8gokJdtX6EQul52u04pJOwe4MV.jpg",
       "background": "https://image.tmdb.org/t/p/w1280/qA8U2ABepV5E2BcNIBcgUaFy4fM.jpg",
       "releaseInfo": "2026",
-      "imdbRating": "6.7",
+      "imdbRating": "6.6",
       "genres": [
         "Animacja",
         "Akcja i Przygoda",
@@ -35,19 +37,33 @@
       ]
     },
     {
-      "id": "tt21057046",
+      "id": "tt35673115",
       "type": "series",
-      "name": "Zagładnicy",
+      "name": "Hollywood Arts",
       "posterShape": "poster",
-      "description": "✨ AI Pick: Tajemnicza i pełna akcji przygoda na francuskim wybrzeżu dla fanów dreszczyku emocji.\n\n[W trakcie · 1 sez.] · 🔊 PL dubbing lub lektor\n\nBobby i Romy są przekonani, że Skowytowo, ich francuskie miasteczko na wybrzeżu, skrywa zło. Podczas polowania na potwory natrafiają na megalit – bramę do Skowytowa. Przypadkowo ją otwierają, uwalniając siły nadprzyrodzone. Bobby zostaje pr",
-      "poster": "https://image.tmdb.org/t/p/w500/fGJ8ih2KLUtkOPPKwqjXkBDXrvo.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/dT7ARI93vfbP1Tf8fuVfDFMyQqE.jpg",
+      "description": "[W trakcie · 1 sez.] · 📝 PL lektor lub napisy\n\nRuszają lekcje w Hollywood Arts. Samozwańcza ikona Trina Vega wraca do szkoły, by poprowadzić nastoletnich artystów chaotyczną i pełną perypetii drogą do sukcesu.",
+      "poster": "https://image.tmdb.org/t/p/w500/xsL1ig6Tyi0j9AZPt23yZprslGS.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/2wjP481Z3G6NlXoUFutN5vcnqzC.jpg",
       "releaseInfo": "2026",
-      "imdbRating": "7.6",
+      "imdbRating": "6.2",
+      "genres": [
+        "Komedia",
+        "Dramat",
+        "Familijny"
+      ]
+    },
+    {
+      "id": "tt40476444",
+      "type": "series",
+      "name": "Garfield",
+      "posterShape": "poster",
+      "description": "[W trakcie · 1 sez.]\n\nFollows Garfield, the lasagna-loving orange cat, along with his owner Jon Arbuckle and Odie the dog, as they navigate daily life and various adventures.",
+      "poster": "https://image.tmdb.org/t/p/w500/2ce5kjic2Ed0QNiigGVsQnOW8LD.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/jIDrv6pj4vXXDOfmeC202Ajd32N.jpg",
+      "releaseInfo": "2026",
+      "imdbRating": "6.7",
       "genres": [
         "Animacja",
-        "Sci-Fi & Fantasy",
-        "Akcja i Przygoda",
         "Komedia",
         "Familijny"
       ]

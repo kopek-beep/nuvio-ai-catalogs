@@ -1,42 +1,11 @@
 {
   "metas": [
     {
-      "id": "tt20561198",
-      "type": "movie",
-      "name": "Bękart",
-      "posterShape": "poster",
-      "description": "✨ AI Pick: Surowy dramat o walce człowieka z bezwzględną, dziką naturą.\n\nAdaptacja Arcela to porywający dramat o niepoddającej się człowiekowi naturze, wielkich marzeniach i jeszcze większym poświęceniu. O zemście, miłości i potępieniu. To historia o dumnym i nieulegającym przeciwnościom mężczyźnie oraz o kobiec",
-      "poster": "https://image.tmdb.org/t/p/w500/VFl6STJnUXdTxUlVv6693ccSDM.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/pERcOAR1Teg4sLDDqRXj1TBjVsn.jpg",
-      "releaseInfo": "2023",
-      "imdbRating": "7.7",
-      "genres": [
-        "Akcja",
-        "Dramat",
-        "Historyczny"
-      ]
-    },
-    {
-      "id": "tt14961016",
-      "type": "movie",
-      "name": "I'm Still Here",
-      "posterShape": "poster",
-      "description": "✨ AI Pick: Mocny dramat społeczny osadzony w realiach mrocznej dyktatury w Brazylii.\n\nW Rio de Janeiro w latach 70., podczas dyktatury, były zastępca Marcelo Rubens Paiva został zabrany z domu przez żołnierzy na przesłuchanie. Nigdy go nie odnaleziono. Poszukiwanie prawdy trwa 30 długich lat. A gdy zaczynają pojawiać się odp",
-      "poster": "https://image.tmdb.org/t/p/w500/zNAw7jK8bwCK56rIW676pdgkwhd.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/x0pkoGlwWdkzRxgQioD3cUG0awu.jpg",
-      "releaseInfo": "2024",
-      "imdbRating": "8.1",
-      "genres": [
-        "Dramat",
-        "Historyczny"
-      ]
-    },
-    {
       "id": "tt7160372",
       "type": "movie",
       "name": "Strefa interesów",
       "posterShape": "poster",
-      "description": "✨ AI Pick: Chłodny i przerażający realizm codzienności komendanta Auschwitz-Birkenau.\n\nKomendant obozu koncentracyjnego Auschwitz-Birkenau Rudolf Höss i jego żona Hedwiga próbują ułożyć sobie rodzinne życie w domu z ogrodem, który znajduje się tuż obok obozu.",
+      "description": "✨ AI Pick: Chłodny, bezkompromisowy realizm historyczny o codzienności za murem Auschwitz, pozbawiony taniego patosu.\n\nKomendant obozu koncentracyjnego Auschwitz-Birkenau Rudolf Höss i jego żona Hedwiga próbują ułożyć sobie rodzinne życie w domu z ogrodem, który znajduje się tuż obok obozu.",
       "poster": "https://image.tmdb.org/t/p/w500/mjPOHmLivqBN9Aj1VDDrv5SOoIo.jpg",
       "background": "https://image.tmdb.org/t/p/w1280/pnTSOKcYnvdpQNQElAtJM1rWOxH.jpg",
       "releaseInfo": "2023",
@@ -48,18 +17,50 @@
       ]
     },
     {
-      "id": "tt29567915",
+      "id": "tt10462154",
       "type": "movie",
-      "name": "Norymberga",
+      "name": "Bezcenny pakunek",
       "posterShape": "poster",
-      "description": "✨ AI Pick: Poważne zmierzenie się z rozliczeniem nazistowskich zbrodni w Norymberdze.\n\nJest rok 1945. Cały świat żyje rozpoczynającym się w niemieckiej Norymberdze procesem nazistowskich zbrodniarzy wojennych. Prokurator Robert H. Jackson, który jest głównym oskarżycielem z ramienia Stanów Zjednoczonych ma świadomość jak trud",
-      "poster": "https://image.tmdb.org/t/p/w500/gvDlUs4YlU9vrATXbMVbPePVjmk.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/mxKVTRDApGP2vtsruji4cNGXioD.jpg",
-      "releaseInfo": "2025",
-      "imdbRating": "7.3",
+      "description": "✨ AI Pick: Powściągliwy, poruszający francuski dramat wojenny osadzony w realiach Zagłady i transportów do Auschwitz.\n\nW lesie mieszkają drwal i jego żona. Mają tylko psa, trwa zima, cierpią głód. Kobieta codziennie modli się o coś z przejeżdżającego nieopodal pociągu — coś, co pomoże im przetrwać. Znajduje w lesie owinięte w biało-niebieski tałes dziecko,",
+      "poster": "https://image.tmdb.org/t/p/w500/tPakN7T2T6VHd3Q7kPmASbHfq9P.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/oaYeZs1DMdyJC1Q2WJNBZ6uT6no.jpg",
+      "releaseInfo": "2024",
+      "imdbRating": "7.1",
       "genres": [
-        "Historyczny",
-        "Dramat"
+        "Animacja",
+        "Dramat",
+        "Historyczny"
+      ]
+    },
+    {
+      "id": "tt20561198",
+      "type": "movie",
+      "name": "Bękart",
+      "posterShape": "poster",
+      "description": "✨ AI Pick: Surowy, naturalistyczny dramat historyczny z Madsem Mikkelsenem o bezlitosnej walce człowieka z naturą i klasową pogardą.\n\nAdaptacja Arcela to porywający dramat o niepoddającej się człowiekowi naturze, wielkich marzeniach i jeszcze większym poświęceniu. O zemście, miłości i potępieniu. To historia o dumnym i nieulegającym przeciwnościom mężczyźnie oraz o kobiec",
+      "poster": "https://image.tmdb.org/t/p/w500/VFl6STJnUXdTxUlVv6693ccSDM.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/pERcOAR1Teg4sLDDqRXj1TBjVsn.jpg",
+      "releaseInfo": "2023",
+      "imdbRating": "7.7",
+      "genres": [
+        "Akcja",
+        "Dramat",
+        "Historyczny"
+      ]
+    },
+    {
+      "id": "tt28240284",
+      "type": "movie",
+      "name": "To End All War: Oppenheimer & the Atomic Bomb",
+      "posterShape": "poster",
+      "description": "✨ AI Pick: Rzetelny dokument historyczny o kulisach II wojny światowej, projekcie Manhattan i moralnym ciężarze bomby atomowej.\n\nDowiedz się, jak nieustępliwa determinacja jednego człowieka i wynalezienie bomby atomowej na zawsze zmieniły charakter wojny, doprowadziły do ​​śmierci setek tysięcy ludzi i wywołały masową histerię.",
+      "poster": "https://image.tmdb.org/t/p/w500/xwkYWcs8aypUtk3xDRUh0ndo4GA.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/wBuMF4MmmF3XDaTpvx3gNWbq0tR.jpg",
+      "releaseInfo": "2023",
+      "imdbRating": "7.4",
+      "genres": [
+        "Dokumentalny",
+        "Historyczny"
       ]
     },
     {
@@ -67,76 +68,13 @@
       "type": "movie",
       "name": "Bracia ze stali",
       "posterShape": "poster",
-      "description": "✨ AI Pick: Surowa, biograficzna historia tragicznych losów sportowej rodziny.\n\nSurowy teksański ojciec – głowa rodu Von Erich – zrobi wszystko, by jego synowie osiągnęli w sporcie to, czego on sam nie zdołał. Za kulisami wrestlerskich widowisk, na punkcie których w latach 80. oszalała Ameryka, kryją się jednak brutaln",
+      "description": "✨ AI Pick: Oparta na faktach, gorzka historia rodzinnej tragedii i toksycznej presji, nakręcona z surową powagą.\n\nSurowy teksański ojciec – głowa rodu Von Erich – zrobi wszystko, by jego synowie osiągnęli w sporcie to, czego on sam nie zdołał. Za kulisami wrestlerskich widowisk, na punkcie których w latach 80. oszalała Ameryka, kryją się jednak brutaln",
       "poster": "https://image.tmdb.org/t/p/w500/9Ob9SxZuOUdQS51v8EOtGbt0eq2.jpg",
       "background": "https://image.tmdb.org/t/p/w1280/mTJgBqtRNOMox06T40q6AyXfhGP.jpg",
       "releaseInfo": "2023",
       "imdbRating": "7.5",
       "genres": [
         "Dramat",
-        "Historyczny"
-      ]
-    },
-    {
-      "id": "tt16277242",
-      "type": "movie",
-      "name": "Śnieżne bractwo",
-      "posterShape": "poster",
-      "description": "✨ AI Pick: Przejmujący naturalizm i walka o przetrwanie w ekstremalnych warunkach.\n\n13 października 1972 r. lot 571 urugwajskich sił powietrznych, wyczarterowany w celu zabrania drużyny rugby do Chile, rozbija się o lodowiec w sercu Andów.",
-      "poster": "https://image.tmdb.org/t/p/w500/u6AkoRWDyQGWEwE2Sj6qizLRkK2.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/md848EEPm3dHZOqwGxxTVwH2vu5.jpg",
-      "releaseInfo": "2023",
-      "imdbRating": "7.8",
-      "genres": [
-        "Dramat",
-        "Historyczny"
-      ]
-    },
-    {
-      "id": "tt5537002",
-      "type": "movie",
-      "name": "Czas krwawego księżyca",
-      "posterShape": "poster",
-      "description": "✨ AI Pick: Dojrzała, historyczna opowieść o chciwości, zbrodni i skomplikowanych relacjach.\n\nGdy w latach 20. XX wieku w Oklahomie zostają odkryte złoża ropy na terenie zamieszkałym przez Osedżiów, ktoś zaczyna mordować członków plemienia, aż do akcji wkracza FBI, by rozwiązać zagadkę.",
-      "poster": "https://image.tmdb.org/t/p/w500/oA1EDzdHhAMkslPxtiVIRW4T3I4.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/jwjCWMPWSQ7h3sqG4mqI7pMEZu0.jpg",
-      "releaseInfo": "2023",
-      "imdbRating": "7.5",
-      "genres": [
-        "Kryminał",
-        "Historyczny",
-        "Dramat"
-      ]
-    },
-    {
-      "id": "tt28553375",
-      "type": "movie",
-      "name": "De Gaulle: Ruch Oporu",
-      "posterShape": "poster",
-      "description": "✨ AI Pick: Historyczny dramat o honorze i politycznych rozdrożach okupowanej Francji.\n\nCzerwiec 1940 roku. Francja podpisuje zawieszenie broni, a generał Charles de Gaulle ucieka do Londynu, by kontynuować walkę. Bez armii, pieniędzy i poparcia próbuje przekonać świat, że wojna jeszcze się nie skończyła. Wkrótce do jego spraw",
-      "poster": "https://image.tmdb.org/t/p/w500/nwgEAaNjsnzTa1QFDE8kDS5VsDr.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/eZA5G4Ahe02jpVnF3bzy02F5wqD.jpg",
-      "releaseInfo": "2026",
-      "imdbRating": "7.5",
-      "genres": [
-        "Historyczny",
-        "Dramat",
-        "Wojenny"
-      ]
-    },
-    {
-      "id": "tt3031654",
-      "type": "movie",
-      "name": "Ennio",
-      "posterShape": "poster",
-      "description": "Portret Ennio Morricone, najpopularniejszego i najbardziej płodnego kompozytora filmowego XX wieku, ulubieńca międzynarodowej publiczności, dwukrotnego zdobywcy Oscara i autora ponad pięciuset niezapomnianych partytur.",
-      "poster": "https://image.tmdb.org/t/p/w500/4nVy5CpU94O1bfBFXsDx67x2C4a.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/iytQNneOp4lNSKktRh9T6Fo3UXk.jpg",
-      "releaseInfo": "2022",
-      "imdbRating": "8.2",
-      "genres": [
-        "Dokumentalny",
-        "Muzyczny",
         "Historyczny"
       ]
     },
@@ -155,98 +93,6 @@
         "Dramat",
         "Historyczny",
         "Wojenny"
-      ]
-    },
-    {
-      "id": "tt13389730",
-      "type": "movie",
-      "name": "Simone, le voyage du siècle",
-      "posterShape": "poster",
-      "description": "Simone Veil's life story through the pivotal events of Twentieth Century. Her childhood, her political battles, her tragedies. An intimate and epic portrait of an extraordinary woman who eminently challenged and transformed her era defendin",
-      "poster": "https://image.tmdb.org/t/p/w500/lhPz5QuVvA220M7ZqTbShmb5Pxl.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/p30hhjHTRFA08f3Bo3GENQCu6ST.jpg",
-      "releaseInfo": "2022",
-      "imdbRating": "6.8",
-      "genres": [
-        "Dramat",
-        "Historyczny"
-      ]
-    },
-    {
-      "id": "tt31514146",
-      "type": "movie",
-      "name": "I Swear",
-      "posterShape": "poster",
-      "description": "John Davidson, u którego w wieku 15 lat zdiagnozowano zespół Tourette'a, wbrew przeciwnościom losu przechodzi on przez trudny okres dojrzewania i wchodzi w dorosłość. Czerpie inspirację z życzliwości innych ludzi i odkrywa w ten sposób swój",
-      "poster": "https://image.tmdb.org/t/p/w500/vUwyhNWBKkSwK8ELvEeBRwV724h.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/4mKczHAW4XPDXGk7V5k7Ui3dgUk.jpg",
-      "releaseInfo": "2025",
-      "imdbRating": "8.3",
-      "genres": [
-        "Dramat",
-        "Historyczny"
-      ]
-    },
-    {
-      "id": "tt21800162",
-      "type": "movie",
-      "name": "Jutro będzie nasze",
-      "posterShape": "poster",
-      "description": "W powojennych Włoszech rodzina typowej gospodyni domowej Delii jest w chaosie z powodu zbliżających się zaręczyn ukochanej pierworodnej Marcelli. Nadejście tajemniczego listu sprawi jednak, że Delia odważy się stawić czoła znęcającemu się n",
-      "poster": "https://image.tmdb.org/t/p/w500/nIYvUAsLI5YKNtKMb7KB87rE4sZ.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/fNXUCk54vGcoKr34olN14ohUSFY.jpg",
-      "releaseInfo": "2023",
-      "imdbRating": "7.7",
-      "genres": [
-        "Historyczny",
-        "Komedia",
-        "Dramat"
-      ]
-    },
-    {
-      "id": "tt13097932",
-      "type": "movie",
-      "name": "Jedno życie",
-      "posterShape": "poster",
-      "description": "Niezwykła prawdziwa historia Nicholasa Wintona, który ocalił ponad 600 dzieci z rąk hitlerowców. Jego historia ujrzała światło dzienne dopiero po 40 latach i wzruszyła miliony ludzi na całym świecie.",
-      "poster": "https://image.tmdb.org/t/p/w500/5GuVY0aic5FIeiy1VxFpYpS6dRO.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/7kgDHoXEk0EySTczcmaYpPDBFQS.jpg",
-      "releaseInfo": "2023",
-      "imdbRating": "7.5",
-      "genres": [
-        "Historyczny",
-        "Dramat"
-      ]
-    },
-    {
-      "id": "tt28240284",
-      "type": "movie",
-      "name": "To End All War: Oppenheimer & the Atomic Bomb",
-      "posterShape": "poster",
-      "description": "Dowiedz się, jak nieustępliwa determinacja jednego człowieka i wynalezienie bomby atomowej na zawsze zmieniły charakter wojny, doprowadziły do ​​śmierci setek tysięcy ludzi i wywołały masową histerię.",
-      "poster": "https://image.tmdb.org/t/p/w500/xwkYWcs8aypUtk3xDRUh0ndo4GA.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/wBuMF4MmmF3XDaTpvx3gNWbq0tR.jpg",
-      "releaseInfo": "2023",
-      "imdbRating": "7.4",
-      "genres": [
-        "Dokumentalny",
-        "Historyczny"
-      ]
-    },
-    {
-      "id": "tt15301048",
-      "type": "movie",
-      "name": "Argentyna, 1985",
-      "posterShape": "poster",
-      "description": "\"Argentina, 1985\" to historia inspirowana prawdziwymi wydarzeniami. Julio Strassera i Luis Moreno Ocampo to dwaj prokuratorzy, którzy w 1985 roku odważyli się podjąć dochodzenia i ścigania zbrodni najbardziej krwawej dyktatury wojskowej Arg",
-      "poster": "https://image.tmdb.org/t/p/w500/ncgTRuUwJZwQOUUpIvs7RNTvAnZ.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/gh1Rghpf3BIISHSAw9GsObG4TN3.jpg",
-      "releaseInfo": "2022",
-      "imdbRating": "7.6",
-      "genres": [
-        "Dramat",
-        "Historyczny",
-        "Kryminał"
       ]
     },
     {
