@@ -1,18 +1,19 @@
 {
   "metas": [
     {
-      "id": "tt0083271",
+      "id": "tt0076750",
       "type": "movie",
-      "name": "Vabank",
+      "name": "Sprawa Gorgonowej",
       "posterShape": "poster",
-      "description": "✨ AI Pick: Klasyczna, błyskotliwa polska komedia kryminalna z PRL.\n\nDoświadczony kasiarz Henryk Kwinto zbiera grupę włamywaczy, aby obrobić bank Gustawa Kramera. Skok na kasę jest zarazem elementem osobistej zemsty na prezesie banku.",
-      "poster": "https://image.tmdb.org/t/p/w500/9dJWToqtIghRBkC62CldV4JMdeH.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/y4tFR7iZTPJ2pREvDTlTkauvWZ5.jpg",
-      "releaseInfo": "1981",
-      "imdbRating": "7.8",
+      "description": "✨ AI Pick: Znakomity, rzetelny dramat sądowy oparty na głośnych faktach z lat 30. o mechanizmach linczu.\n\nHistoria dochodzenia i rozprawy sądowej głośnego zabójstwa, do którego doszło w latach 30 -tych.  30 grudnia 1931 roku w willi inż. Henryka Zaremby w Brzuchowicach k. Lwowa zamordowana została jego siedemnastoletnia córka. O morderstwo oska",
+      "poster": "https://image.tmdb.org/t/p/w500/upsgVMb5mH4dJM49nN9t5QHKDC9.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/iPZs8xvfgePktAiPNXfb1buIGLw.jpg",
+      "releaseInfo": "1977",
+      "imdbRating": "7.1",
       "genres": [
+        "Dramat",
         "Kryminał",
-        "Komedia",
+        "Tajemnica",
         "Historyczny"
       ]
     },
@@ -21,7 +22,7 @@
       "type": "movie",
       "name": "Korczak",
       "posterShape": "poster",
-      "description": "✨ AI Pick: Etyczny i emocjonalny ciężar oporu w cieniu Zagłady.\n\nJanusz Korczak przed wojną znany był głównie dzięki swym audycjom radiowym. Gdy w 1936 roku jego program został zdjęty z anteny, doktor poświęcił się całkowicie opiece nad sierotami. Gdy wybuchła wojna Korczak znalazł się w warszawskim getc",
+      "description": "✨ AI Pick: Poruszający, surowy zapis wojennej tragedii warszawskiego getta w reżyserii Andrzeja Wajdy.\n\nJanusz Korczak przed wojną znany był głównie dzięki swym audycjom radiowym. Gdy w 1936 roku jego program został zdjęty z anteny, doktor poświęcił się całkowicie opiece nad sierotami. Gdy wybuchła wojna Korczak znalazł się w warszawskim getc",
       "poster": "https://image.tmdb.org/t/p/w500/oCrjLiap6UXaqqD18s7ZziwJlwV.jpg",
       "background": "https://image.tmdb.org/t/p/w1280/4lV7RWF2XnoWlExYQM0ibfVS4or.jpg",
       "releaseInfo": "1990",
@@ -33,11 +34,90 @@
       ]
     },
     {
+      "id": "tt0060401",
+      "type": "movie",
+      "name": "Faraon",
+      "posterShape": "poster",
+      "description": "✨ AI Pick: Wybitne studium bezwzględnych mechanizmów władzy i politycznych intryg zrealizowane z epickim rozmachem.\n\nMłody, ambitny faraon chce odzyskać władzę z rąk kapłanów, których kontrola nad świątyniami i zbożem w Egipcie zagraża jego panowaniu.",
+      "poster": "https://image.tmdb.org/t/p/w500/ln2CgJI4Exj144I46iG8n5PocnO.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/oHxgUzwwLv0a9EQfsmnUxaoFVSC.jpg",
+      "releaseInfo": "1966",
+      "imdbRating": "7.3",
+      "genres": [
+        "Historyczny",
+        "Dramat"
+      ]
+    },
+    {
+      "id": "tt5186236",
+      "type": "movie",
+      "name": "Powidoki",
+      "posterShape": "poster",
+      "description": "Intymny zapis ostatniego okresu życia pioniera awangardy w Polsce lat 20. i 30. XX w. Głównym bohaterem jest artysta, który nie poddał się obowiązującemu socrealizmowi i doświadczył dramatycznych skutków swoich wyborów. Opowieść o tym, jak",
+      "poster": "https://image.tmdb.org/t/p/w500/wQLCoJN7Ua3Q0GGi2nlf8Bcu74D.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/vqI9awXaqs64a9wW8DwjgIWa5Gj.jpg",
+      "releaseInfo": "2016",
+      "imdbRating": "7.0",
+      "genres": [
+        "Dramat",
+        "Historyczny"
+      ]
+    },
+    {
+      "id": "tt0082294",
+      "type": "movie",
+      "name": "Dreszcze",
+      "posterShape": "poster",
+      "description": "✨ AI Pick: Odważny, psychologicznie precyzyjny dramat o manipulacji i indoktrynacji młodzieży w czasach stalinizmu.\n\nJest rok 1955. Kraj ogarnia kolejna fala represji. Ojciec 13-letniego Tomka zostaje aresztowany pod pretekstem \"wroga ludu\". Matka wysyła chłopca na obóz harcerski, mając nadzieję, że w ten sposób pomoże mu w odnalezieniu się w komunistyczn",
+      "poster": "https://image.tmdb.org/t/p/w500/pxRSy34ZyL6ElWp1dibd1Yx3RWK.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/sYjMlZYMItg2q4KCzgE0d6ZDcRO.jpg",
+      "releaseInfo": "1981",
+      "imdbRating": "6.9",
+      "genres": [
+        "Dramat",
+        "Historyczny"
+      ]
+    },
+    {
+      "id": "tt32869207",
+      "type": "movie",
+      "name": "Pojedynek",
+      "posterShape": "poster",
+      "description": "Jest rok 1939. Świat pogrąża się w chaosie. Tysiące Polaków, przetrzymywanych przez Rosjan w dawnym klasztorze, poddawane są brutalnej indoktrynacji. Ambitny agent wroga stawia sobie za punkt honoru złamanie oporu jednego z nich. To młody p",
+      "poster": "https://image.tmdb.org/t/p/w500/oj1tjoaPugZ15gOu2B1xZGNCblv.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/vdEBPtIH2NtD1ddVNuxm7DbG3Ab.jpg",
+      "releaseInfo": "2026",
+      "imdbRating": "6.3",
+      "genres": [
+        "Historyczny",
+        "Thriller",
+        "Wojenny"
+      ]
+    },
+    {
+      "id": "tt3470928",
+      "type": "movie",
+      "name": "Kamienie na szaniec",
+      "posterShape": "poster",
+      "description": "Latem 1939 r. \"Rudy\", \"Zośka\" i \"Alek\" kończą liceum. We wrześniu wybucha wojna. Przyjaciele podejmują walkę z okupantem. Organizują akcje \"małego sabotażu\", z czasem przechodzą do Grup Szturmowych, gdzie obejmują dowództwo. Stają się żołni",
+      "poster": "https://image.tmdb.org/t/p/w500/inLLUI9YqHBZEpz6MIU35Ygyp12.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/aFLlJ16Iq439taolf0VR88Dbe39.jpg",
+      "releaseInfo": "2014",
+      "imdbRating": "6.2",
+      "genres": [
+        "Dramat",
+        "Akcja",
+        "Wojenny",
+        "Thriller",
+        "Historyczny"
+      ]
+    },
+    {
       "id": "tt8706988",
       "type": "movie",
       "name": "Kurier",
       "posterShape": "poster",
-      "description": "✨ AI Pick: Napięcie przededniu narodowej tragedii historycznej.\n\nFabuła filmu opowiada o kilkunastu dniach przed wybuchem Powstania, kiedy dowództwo Armii Krajowej rozważa wszystkie za i przeciw rozpoczęciu otwartej bitwy z Niemcami. Trudna misja, jakiej podjął się Nowak-Jeziorański, polegała na przedost",
+      "description": "Fabuła filmu opowiada o kilkunastu dniach przed wybuchem Powstania, kiedy dowództwo Armii Krajowej rozważa wszystkie za i przeciw rozpoczęciu otwartej bitwy z Niemcami. Trudna misja, jakiej podjął się Nowak-Jeziorański, polegała na przedost",
       "poster": "https://image.tmdb.org/t/p/w500/bKnEtWCBnMKAw80WMnd6NPkHgdP.jpg",
       "background": "https://image.tmdb.org/t/p/w1280/w5fJZQASD37RuXDiFL9bYMQXhFk.jpg",
       "releaseInfo": "2019",
@@ -65,38 +145,6 @@
       ]
     },
     {
-      "id": "tt5475734",
-      "type": "movie",
-      "name": "Dywizjon 303. Historia prawdziwa",
-      "posterShape": "poster",
-      "description": "✨ AI Pick: Dynamiczne kino o heroizmie polskich lotników.\n\nFilm to prawdziwa historia polskich asów przestworzy, inspirowana bestsellerem Arkadego Fiedlera o tym samym tytule. Polscy lotnicy, początkowo niedoceniani i wyśmiewani, stają się legendą. W ramach Królewskich Sił Powietrznych Wielkiej Bry",
-      "poster": "https://image.tmdb.org/t/p/w500/6hOWgc4TiZMzw68UGne9RbrVOdW.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/sbkSGGHFtTfKMVIkYLBVWXWTX57.jpg",
-      "releaseInfo": "2018",
-      "imdbRating": "5.5",
-      "genres": [
-        "Wojenny",
-        "Dramat",
-        "Historyczny"
-      ]
-    },
-    {
-      "id": "tt0064785",
-      "type": "movie",
-      "name": "Pan Wołodyjowski",
-      "posterShape": "poster",
-      "description": "Po śmierci narzeczonej pułkownik Wołodyjowski z rozpaczy wstępuje do zakonu. Tymczasem kraj znów szykuje się do wojny z tureckim najeźdźcą. Zagłoba znajduje sposób, by \"mały żołnierz\" znów wrócił do służby. Przypadkowo na leśnej drodze ryce",
-      "poster": "https://image.tmdb.org/t/p/w500/2DKoblRQQIvvrtxXsTrXg7rJ4et.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/arvKnOUz6EvB5Do8EMD9MuwZYXp.jpg",
-      "releaseInfo": "1969",
-      "imdbRating": "7.2",
-      "genres": [
-        "Historyczny",
-        "Przygodowy",
-        "Wojenny"
-      ]
-    },
-    {
       "id": "tt0095012",
       "type": "movie",
       "name": "Diabeł",
@@ -113,6 +161,22 @@
       ]
     },
     {
+      "id": "tt0083271",
+      "type": "movie",
+      "name": "Vabank",
+      "posterShape": "poster",
+      "description": "Doświadczony kasiarz Henryk Kwinto zbiera grupę włamywaczy, aby obrobić bank Gustawa Kramera. Skok na kasę jest zarazem elementem osobistej zemsty na prezesie banku.",
+      "poster": "https://image.tmdb.org/t/p/w500/9dJWToqtIghRBkC62CldV4JMdeH.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/y4tFR7iZTPJ2pREvDTlTkauvWZ5.jpg",
+      "releaseInfo": "1981",
+      "imdbRating": "7.8",
+      "genres": [
+        "Kryminał",
+        "Komedia",
+        "Historyczny"
+      ]
+    },
+    {
       "id": "tt2113820",
       "type": "movie",
       "name": "Wałęsa. Człowiek z nadziei",
@@ -122,100 +186,6 @@
       "background": "https://image.tmdb.org/t/p/w1280/k1gbnFXnyAwyNVoPaX5N0ArYrEF.jpg",
       "releaseInfo": "2013",
       "imdbRating": "6.5",
-      "genres": [
-        "Dramat",
-        "Historyczny"
-      ]
-    },
-    {
-      "id": "tt0357037",
-      "type": "movie",
-      "name": "Pornografia",
-      "posterShape": "poster",
-      "description": "Okupowana Polska, rok 1943. Fryderyk, reżyser, i Witold, pisarz, wyruszają do majątku Hipolita, znajomego Witolda. W spokojnej atmosferze prowincji, gdzie niemal udaje się zapomnieć o trwającej wojnie, mężczyźni zaczynają toczyć tajemniczą,",
-      "poster": "https://image.tmdb.org/t/p/w500/3m20ys4C39K17RNbJ5e8M5P47fI.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/5sV4j5o4hkOnUzvWrUJm9JnwbS8.jpg",
-      "releaseInfo": "2003",
-      "imdbRating": "6.1",
-      "genres": [
-        "Historyczny",
-        "Wojenny",
-        "Romans"
-      ]
-    },
-    {
-      "id": "tt9121954",
-      "type": "movie",
-      "name": "Ikar. Legenda Mietka Kosza",
-      "posterShape": "poster",
-      "description": "Mieczysław Kosz to postać autentyczna. Przyszły geniusz fortepianu od wczesnego dzieciństwa niedowidzi. Na operację oczu jest za późno - chłopiec, odesłany przez matkę do zakładu dla dzieci ociemniałych, zupełnie traci wzrok. Odkrywa inny s",
-      "poster": "https://image.tmdb.org/t/p/w500/y6lyzX5ZDiX1ZUs76y5rjPz6WRa.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/nda5i1Qjh6LIO9KEv5nGJLFDVgz.jpg",
-      "releaseInfo": "2019",
-      "imdbRating": "6.6",
-      "genres": [
-        "Dramat",
-        "Historyczny"
-      ]
-    },
-    {
-      "id": "tt0060401",
-      "type": "movie",
-      "name": "Faraon",
-      "posterShape": "poster",
-      "description": "Młody, ambitny faraon chce odzyskać władzę z rąk kapłanów, których kontrola nad świątyniami i zbożem w Egipcie zagraża jego panowaniu.",
-      "poster": "https://image.tmdb.org/t/p/w500/ln2CgJI4Exj144I46iG8n5PocnO.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/oHxgUzwwLv0a9EQfsmnUxaoFVSC.jpg",
-      "releaseInfo": "1966",
-      "imdbRating": "7.3",
-      "genres": [
-        "Historyczny",
-        "Dramat"
-      ]
-    },
-    {
-      "id": "tt0060847",
-      "type": "movie",
-      "name": "Popioły",
-      "posterShape": "poster",
-      "description": "Ekranizacja powieści Stefana Żeromskiego. Akcja filmu rozpoczyna się latem 1798 roku, w chwili, gdy podróżujący po Włoszech książę Gintułt wraca do Polski. Los styka go tu z młodym szlachcicem Rafałem Olbromskim, który zostaje jego sekretar",
-      "poster": "https://image.tmdb.org/t/p/w500/t0ytkejwNei7UbArOj8nPs4wC8r.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/uP3nXeSH6ZD9L76ycGHH9JmUhIf.jpg",
-      "releaseInfo": "1965",
-      "imdbRating": "7.1",
-      "genres": [
-        "Wojenny",
-        "Dramat",
-        "Historyczny"
-      ]
-    },
-    {
-      "id": "tt0076750",
-      "type": "movie",
-      "name": "Sprawa Gorgonowej",
-      "posterShape": "poster",
-      "description": "Historia dochodzenia i rozprawy sądowej głośnego zabójstwa, do którego doszło w latach 30 -tych.  30 grudnia 1931 roku w willi inż. Henryka Zaremby w Brzuchowicach k. Lwowa zamordowana została jego siedemnastoletnia córka. O morderstwo oska",
-      "poster": "https://image.tmdb.org/t/p/w500/upsgVMb5mH4dJM49nN9t5QHKDC9.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/iPZs8xvfgePktAiPNXfb1buIGLw.jpg",
-      "releaseInfo": "1977",
-      "imdbRating": "7.1",
-      "genres": [
-        "Dramat",
-        "Kryminał",
-        "Tajemnica",
-        "Historyczny"
-      ]
-    },
-    {
-      "id": "tt0082294",
-      "type": "movie",
-      "name": "Dreszcze",
-      "posterShape": "poster",
-      "description": "Jest rok 1955. Kraj ogarnia kolejna fala represji. Ojciec 13-letniego Tomka zostaje aresztowany pod pretekstem \"wroga ludu\". Matka wysyła chłopca na obóz harcerski, mając nadzieję, że w ten sposób pomoże mu w odnalezieniu się w komunistyczn",
-      "poster": "https://image.tmdb.org/t/p/w500/pxRSy34ZyL6ElWp1dibd1Yx3RWK.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/sYjMlZYMItg2q4KCzgE0d6ZDcRO.jpg",
-      "releaseInfo": "1981",
-      "imdbRating": "6.9",
       "genres": [
         "Dramat",
         "Historyczny"
@@ -237,36 +207,49 @@
       ]
     },
     {
-      "id": "tt3470928",
+      "id": "tt0357037",
       "type": "movie",
-      "name": "Kamienie na szaniec",
+      "name": "Pornografia",
       "posterShape": "poster",
-      "description": "Latem 1939 r. \"Rudy\", \"Zośka\" i \"Alek\" kończą liceum. We wrześniu wybucha wojna. Przyjaciele podejmują walkę z okupantem. Organizują akcje \"małego sabotażu\", z czasem przechodzą do Grup Szturmowych, gdzie obejmują dowództwo. Stają się żołni",
-      "poster": "https://image.tmdb.org/t/p/w500/inLLUI9YqHBZEpz6MIU35Ygyp12.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/aFLlJ16Iq439taolf0VR88Dbe39.jpg",
-      "releaseInfo": "2014",
-      "imdbRating": "6.2",
+      "description": "Okupowana Polska, rok 1943. Fryderyk, reżyser, i Witold, pisarz, wyruszają do majątku Hipolita, znajomego Witolda. W spokojnej atmosferze prowincji, gdzie niemal udaje się zapomnieć o trwającej wojnie, mężczyźni zaczynają toczyć tajemniczą,",
+      "poster": "https://image.tmdb.org/t/p/w500/4Gi0kcwu7ls3oLyMeTJnwbNjAYs.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/5sV4j5o4hkOnUzvWrUJm9JnwbS8.jpg",
+      "releaseInfo": "2003",
+      "imdbRating": "6.1",
+      "genres": [
+        "Historyczny",
+        "Wojenny",
+        "Romans"
+      ]
+    },
+    {
+      "id": "tt8983230",
+      "type": "movie",
+      "name": "Broad Peak",
+      "posterShape": "poster",
+      "description": "W 1988 roku, po miesiącach przygotowań oraz tysiącach wydanych dolarów, międzynarodowa zimowa wyprawa mająca na celu zdobycie najtrudniejszej góry świata, K2, kończy się niepowodzeniem. Pomimo poczucia klęski szerzącego się wśród himalaistó",
+      "poster": "https://image.tmdb.org/t/p/w500/trbZSMZHzRf7uAPieWwvQ81J0dr.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/mssCqICnOv70yv0JHsCgaFvMAMe.jpg",
+      "releaseInfo": "2022",
+      "imdbRating": "6.1",
       "genres": [
         "Dramat",
-        "Akcja",
-        "Wojenny",
-        "Thriller",
         "Historyczny"
       ]
     },
     {
-      "id": "tt32869207",
+      "id": "tt0064785",
       "type": "movie",
-      "name": "Pojedynek",
+      "name": "Pan Wołodyjowski",
       "posterShape": "poster",
-      "description": "Jest rok 1939. Świat pogrąża się w chaosie. Tysiące Polaków, przetrzymywanych przez Rosjan w dawnym klasztorze, poddawane są brutalnej indoktrynacji. Ambitny agent wroga stawia sobie za punkt honoru złamanie oporu jednego z nich. To młody p",
-      "poster": "https://image.tmdb.org/t/p/w500/oj1tjoaPugZ15gOu2B1xZGNCblv.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/vdEBPtIH2NtD1ddVNuxm7DbG3Ab.jpg",
-      "releaseInfo": "2026",
-      "imdbRating": "6.3",
+      "description": "Po śmierci narzeczonej pułkownik Wołodyjowski z rozpaczy wstępuje do zakonu. Tymczasem kraj znów szykuje się do wojny z tureckim najeźdźcą. Zagłoba znajduje sposób, by \"mały żołnierz\" znów wrócił do służby. Przypadkowo na leśnej drodze ryce",
+      "poster": "https://image.tmdb.org/t/p/w500/2DKoblRQQIvvrtxXsTrXg7rJ4et.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/arvKnOUz6EvB5Do8EMD9MuwZYXp.jpg",
+      "releaseInfo": "1969",
+      "imdbRating": "7.2",
       "genres": [
         "Historyczny",
-        "Thriller",
+        "Przygodowy",
         "Wojenny"
       ]
     },
@@ -287,33 +270,66 @@
       ]
     },
     {
-      "id": "tt5186236",
+      "id": "tt0060847",
       "type": "movie",
-      "name": "Powidoki",
+      "name": "Popioły",
       "posterShape": "poster",
-      "description": "Intymny zapis ostatniego okresu życia pioniera awangardy w Polsce lat 20. i 30. XX w. Głównym bohaterem jest artysta, który nie poddał się obowiązującemu socrealizmowi i doświadczył dramatycznych skutków swoich wyborów. Opowieść o tym, jak",
-      "poster": "https://image.tmdb.org/t/p/w500/wQLCoJN7Ua3Q0GGi2nlf8Bcu74D.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/vqI9awXaqs64a9wW8DwjgIWa5Gj.jpg",
-      "releaseInfo": "2016",
-      "imdbRating": "7.0",
+      "description": "Ekranizacja powieści Stefana Żeromskiego. Akcja filmu rozpoczyna się latem 1798 roku, w chwili, gdy podróżujący po Włoszech książę Gintułt wraca do Polski. Los styka go tu z młodym szlachcicem Rafałem Olbromskim, który zostaje jego sekretar",
+      "poster": "https://image.tmdb.org/t/p/w500/t0ytkejwNei7UbArOj8nPs4wC8r.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/uP3nXeSH6ZD9L76ycGHH9JmUhIf.jpg",
+      "releaseInfo": "1965",
+      "imdbRating": "7.1",
       "genres": [
+        "Wojenny",
         "Dramat",
         "Historyczny"
       ]
     },
     {
-      "id": "tt0069492",
+      "id": "tt39261166",
       "type": "movie",
-      "name": "Wesele",
+      "name": "33 zdjęcia z getta",
       "posterShape": "poster",
-      "description": "Mistrzowska adaptacja dramatu Stanisława Wyspiańskiego, dokonana przez Andrzeja Wajdę. Odpowiedni klimat epoki został stworzony poprzez kolorystykę, scenografię, kostiumy ale również, a może przede wszystkim przez muzykę. Mistrz Wajda w dos",
-      "poster": "https://image.tmdb.org/t/p/w500/8lF6C6i4z411K051D8GYHGaIVcs.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/3uT2LA3EkfgzErJlRo335ZJ5ue3.jpg",
-      "releaseInfo": "1973",
-      "imdbRating": "6.9",
+      "description": "Historia odkrycia unikalnych zdjęć z powstania w getcie warszawskim w 1943 r., potajemnie wykonanych przez strażaka Leszka Grzywaczewskiego.",
+      "poster": "https://image.tmdb.org/t/p/w500/f4vxsgw0OGWY3GXQwzmirypX9mf.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/yTaTgOkANNCN5AVVBxNKg6KN4q7.jpg",
+      "releaseInfo": "2025",
+      "imdbRating": "6.6",
       "genres": [
+        "Dokumentalny",
+        "Historyczny",
+        "Wojenny"
+      ]
+    },
+    {
+      "id": "tt0086584",
+      "type": "movie",
+      "name": "Wierna rzeka",
+      "posterShape": "poster",
+      "description": "Ciężko ranny powstaniec, książę Józef Odrowąż, wyczołguje się z pobojowiska. Resztkami sił dociera do zrujnowanego dworku, w którym żyje szlachcianka Salomea Brynicka. Poruszona stanem Józefa, postanawia go ratować. Lekarz z miasteczka prze",
+      "poster": "https://image.tmdb.org/t/p/w500/xr5DJcjAjh2w8Pyf0VKvZuVVqOk.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/9hod3KK7vtEz4V5MXDiDJ22ZfzD.jpg",
+      "releaseInfo": "1987",
+      "imdbRating": "6.8",
+      "genres": [
+        "Romans",
         "Dramat",
-        "Fantasy",
+        "Historyczny"
+      ]
+    },
+    {
+      "id": "tt7203520",
+      "type": "movie",
+      "name": "Wilkołak",
+      "posterShape": "poster",
+      "description": "Lato 1945 roku. Dla ośmiorga dzieci wyzwolonych z obozu Gross-Rosen zostaje utworzony prowizoryczny sierociniec w opuszczonym pałacu wśród lasów. Ich opiekunką staje się dwudziestoletnia Hanka, również była więźniarka. Po okropieństwach obo",
+      "poster": "https://image.tmdb.org/t/p/w500/bYEV5w6mDeWSi0KQ57D1VfUhdlm.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/264l5unkfbaHeUEv0J4HbaUUyxJ.jpg",
+      "releaseInfo": "2019",
+      "imdbRating": "6.0",
+      "genres": [
+        "Horror",
+        "Wojenny",
         "Historyczny"
       ]
     },
@@ -333,47 +349,17 @@
       ]
     },
     {
-      "id": "tt1324055",
+      "id": "tt5475734",
       "type": "movie",
-      "name": "Młyn i krzyż",
+      "name": "Dywizjon 303. Historia prawdziwa",
       "posterShape": "poster",
-      "description": "Jest rok 1564. W Niderlandach trwa okres ucisku politycznego i religijnego. Panujący hiszpańscy Habsburgowie, wyznawcy katolicyzmu, krwawo zwalczają reformację. W tych realiach historycznych Pieter Bruegel maluje swoje dzieło - niezwykły ob",
-      "poster": "https://image.tmdb.org/t/p/w500/5bmXhuDM13zEF8sp5bfDChJAb2S.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/osjuwnDnIGW0MpHJgcSRBUjPsZ6.jpg",
-      "releaseInfo": "2011",
-      "imdbRating": "6.9",
+      "description": "Film to prawdziwa historia polskich asów przestworzy, inspirowana bestsellerem Arkadego Fiedlera o tym samym tytule. Polscy lotnicy, początkowo niedoceniani i wyśmiewani, stają się legendą. W ramach Królewskich Sił Powietrznych Wielkiej Bry",
+      "poster": "https://image.tmdb.org/t/p/w500/6hOWgc4TiZMzw68UGne9RbrVOdW.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/sbkSGGHFtTfKMVIkYLBVWXWTX57.jpg",
+      "releaseInfo": "2018",
+      "imdbRating": "5.5",
       "genres": [
-        "Dramat",
-        "Historyczny"
-      ]
-    },
-    {
-      "id": "tt8983230",
-      "type": "movie",
-      "name": "Broad Peak",
-      "posterShape": "poster",
-      "description": "W 1988 roku, po miesiącach przygotowań oraz tysiącach wydanych dolarów, międzynarodowa zimowa wyprawa mająca na celu zdobycie najtrudniejszej góry świata, K2, kończy się niepowodzeniem. Pomimo poczucia klęski szerzącego się wśród himalaistó",
-      "poster": "https://image.tmdb.org/t/p/w500/trbZSMZHzRf7uAPieWwvQ81J0dr.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/mssCqICnOv70yv0JHsCgaFvMAMe.jpg",
-      "releaseInfo": "2022",
-      "imdbRating": "6.1",
-      "genres": [
-        "Dramat",
-        "Historyczny"
-      ]
-    },
-    {
-      "id": "tt0086584",
-      "type": "movie",
-      "name": "Wierna rzeka",
-      "posterShape": "poster",
-      "description": "Ciężko ranny powstaniec, książę Józef Odrowąż, wyczołguje się z pobojowiska. Resztkami sił dociera do zrujnowanego dworku, w którym żyje szlachcianka Salomea Brynicka. Poruszona stanem Józefa, postanawia go ratować. Lekarz z miasteczka prze",
-      "poster": "https://image.tmdb.org/t/p/w500/xr5DJcjAjh2w8Pyf0VKvZuVVqOk.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/9hod3KK7vtEz4V5MXDiDJ22ZfzD.jpg",
-      "releaseInfo": "1987",
-      "imdbRating": "6.8",
-      "genres": [
-        "Romans",
+        "Wojenny",
         "Dramat",
         "Historyczny"
       ]

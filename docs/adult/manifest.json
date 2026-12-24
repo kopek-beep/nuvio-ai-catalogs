@@ -33,10 +33,11 @@
           "name": "genre",
           "options": [
             "Dramat",
-            "Thriller",
             "Komedia",
-            "Romans",
-            "Horror"
+            "Thriller",
+            "Kryminał",
+            "Akcja",
+            "Romans"
           ],
           "isRequired": false
         }
@@ -52,10 +53,10 @@
           "options": [
             "Dramat",
             "Komedia",
-            "Kryminał",
-            "Tajemnica",
             "Sci-Fi & Fantasy",
+            "Kryminał",
             "Dokumentalny",
+            "Tajemnica",
             "Animacja",
             "Familijny"
           ],
@@ -73,12 +74,12 @@
           "options": [
             "Dramat",
             "Komedia",
-            "Thriller",
-            "Historyczny",
-            "Akcja",
             "Horror",
-            "Romans",
-            "Sci-Fi"
+            "Thriller",
+            "Akcja",
+            "Sci-Fi",
+            "Historyczny",
+            "Fantasy"
           ],
           "isRequired": false
         }
@@ -95,10 +96,10 @@
             "Dramat",
             "Komedia",
             "Sci-Fi & Fantasy",
-            "Animacja",
+            "Akcja i Przygoda",
             "Kryminał",
             "Tajemnica",
-            "Akcja i Przygoda",
+            "Animacja",
             "Dokumentalny"
           ],
           "isRequired": false
@@ -113,12 +114,12 @@
         {
           "name": "genre",
           "options": [
-            "Dramat",
             "Akcja",
+            "Dramat",
             "Przygodowy",
             "Sci-Fi",
-            "Komedia",
             "Thriller",
+            "Komedia",
             "Fantasy",
             "Kryminał"
           ],
@@ -135,8 +136,8 @@
           "name": "genre",
           "options": [
             "Dramat",
-            "Komedia",
             "Kryminał",
+            "Komedia",
             "Tajemnica",
             "Sci-Fi & Fantasy",
             "Akcja i Przygoda",
@@ -150,18 +151,7 @@
     {
       "type": "movie",
       "id": "ai-dokumentalne-filmy",
-      "name": "Dokumentalne Filmy (do 2 lat)",
-      "extra": [
-        {
-          "name": "genre",
-          "options": [
-            "Dokumentalny",
-            "Muzyczny",
-            "Historyczny"
-          ],
-          "isRequired": false
-        }
-      ]
+      "name": "Dokumentalne Filmy (do 2 lat)"
     },
     {
       "type": "movie",
@@ -192,10 +182,10 @@
           "name": "genre",
           "options": [
             "Dramat",
-            "Komedia",
             "Historyczny",
-            "Thriller",
+            "Komedia",
             "Wojenny",
+            "Thriller",
             "Romans",
             "Kryminał",
             "Akcja"
@@ -218,8 +208,8 @@
             "Akcja i Przygoda",
             "Sci-Fi & Fantasy",
             "War & Politics",
-            "Familijny",
-            "Animacja"
+            "Tajemnica",
+            "Familijny"
           ],
           "isRequired": false
         }

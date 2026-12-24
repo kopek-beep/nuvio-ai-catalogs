@@ -5,9 +5,9 @@
       "type": "movie",
       "name": "Gladiator",
       "posterShape": "poster",
-      "description": "✨ AI Pick: Surowy, epicki dramat historyczny o zdradzie i zemście, zrealizowany z dużym ciężarem dramatycznym.\n\nGenerał Maximus zakończył kolejną udaną wyprawę wojenną. Zmuszony do ucieczki przez zazdrosnego o jego wpływy u Cesarza dziedzica tronu Commodusa, Maximus trafia do niewoli i zostaje gladiatorem. Powraca do Rzymu z zamiarem pomszczenia śmie",
+      "description": "✨ AI Pick: Monumentalne kino historyczne z wyrazistym, zmuszonym do walki bohaterem.\n\nGenerał Maximus zakończył kolejną udaną wyprawę wojenną. Zmuszony do ucieczki przez zazdrosnego o jego wpływy u Cesarza dziedzica tronu Commodusa, Maximus trafia do niewoli i zostaje gladiatorem. Powraca do Rzymu z zamiarem pomszczenia śmie",
       "poster": "https://image.tmdb.org/t/p/w500/1f0U34P6OFPXvfQta556VfXZqiC.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/Ar7QuJ7sJEiC0oP3I8fKBKIQD9u.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/hND7xAaxxBgaIspp9iMsaEXOSTz.jpg",
       "releaseInfo": "2000",
       "imdbRating": "8.5",
       "genres": [
@@ -17,44 +17,13 @@
       ]
     },
     {
-      "id": "tt1160419",
-      "type": "movie",
-      "name": "Diuna",
-      "posterShape": "poster",
-      "description": "Diuna opowiada historię niezwykłej, pełnej przygód i emocji podróży Paula Atreidesa (Timothée Chalamet). Temu genialnemu i utalentowanemu młodemu człowiekowi pisane jest wspaniałe przeznaczenie, którego on sam nie jest w stanie pojąć. Najpi",
-      "poster": "https://image.tmdb.org/t/p/w500/4L3Dkdujbrq5EKcrVdWEdTEvhtb.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/xS0g3s4blsiPmtpjjb7chFjI1ip.jpg",
-      "releaseInfo": "2021",
-      "imdbRating": "8.0",
-      "genres": [
-        "Sci-Fi",
-        "Przygodowy"
-      ]
-    },
-    {
-      "id": "tt0120737",
-      "type": "movie",
-      "name": "Władca Pierścieni: Drużyna Pierścienia",
-      "posterShape": "poster",
-      "description": "Ekranizacja pierwszej części trylogii Tolkiena, \"Drużyna Pierścienia\" zapoznaje widzów z czarodziejskim światem Śródziemia i jego mieszkańcami - ludźmi, hobbitami, elfami, krasnoludami, czarodziejami, trollami i orkami. W tej części trylogi",
-      "poster": "https://image.tmdb.org/t/p/w500/bjWRzhXUXTNPnwptBkXQzCflVBE.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/oiwc338EoBgS4sEI2ixAny4KQKg.jpg",
-      "releaseInfo": "2001",
-      "imdbRating": "8.9",
-      "genres": [
-        "Przygodowy",
-        "Fantasy",
-        "Akcja"
-      ]
-    },
-    {
       "id": "tt0088763",
       "type": "movie",
       "name": "Powrót do przyszłości",
       "posterShape": "poster",
       "description": "Połowa lat 80, miasteczko Hill Valley... Młody, sympatyczny Marty (Michael J. Fox) przyjaźni się z pewnym osobliwym, starszym człowiekiem, doktorem Emmetem Brownem (Christopher Lloyd). Kiedy Marty przenosi się w czasie za pomocą wehikułu cz",
       "poster": "https://image.tmdb.org/t/p/w500/2fEoQxuMRzebtqwHICuyM6B0HTH.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/5bzPWQ2dFUl2aZKkp7ILJVVkRed.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/qskzmLTbarKnXDbo2HRj4NJ3vcW.jpg",
       "releaseInfo": "1985",
       "imdbRating": "8.5",
       "genres": [
@@ -64,19 +33,34 @@
       ]
     },
     {
-      "id": "tt0076759",
+      "id": "tt0120737",
       "type": "movie",
-      "name": "Gwiezdne wojny",
+      "name": "Władca Pierścieni: Drużyna Pierścienia",
       "posterShape": "poster",
-      "description": "Gwiezdne wojny: Część IV - Nowa nadzieja  Rycerze Jedi zostali wytępieni, a Imperium żelazną ręka sprawuje rządy nad całą galaktyką. Mała grupa Rebeliantów podejmuje walkę kradnąc tajne plany najpotężniejszej broni Imperium - tzw. Gwiazdy Ś",
-      "poster": "https://image.tmdb.org/t/p/w500/A9GSgK58GgzllTIi7eZ2BjqvOwF.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/zqkmTXzjkAgXmEWLRsY4UpTWCeo.jpg",
-      "releaseInfo": "1977",
-      "imdbRating": "8.6",
+      "description": "Ekranizacja pierwszej części trylogii Tolkiena, \"Drużyna Pierścienia\" zapoznaje widzów z czarodziejskim światem Śródziemia i jego mieszkańcami - ludźmi, hobbitami, elfami, krasnoludami, czarodziejami, trollami i orkami. W tej części trylogi",
+      "poster": "https://image.tmdb.org/t/p/w500/bjWRzhXUXTNPnwptBkXQzCflVBE.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/z51Wzj94hvAIsWfknifKTqKJRwp.jpg",
+      "releaseInfo": "2001",
+      "imdbRating": "8.9",
       "genres": [
         "Przygodowy",
-        "Akcja",
-        "Sci-Fi"
+        "Fantasy",
+        "Akcja"
+      ]
+    },
+    {
+      "id": "tt1160419",
+      "type": "movie",
+      "name": "Diuna",
+      "posterShape": "poster",
+      "description": "Diuna opowiada historię niezwykłej, pełnej przygód i emocji podróży Paula Atreidesa (Timothée Chalamet). Temu genialnemu i utalentowanemu młodemu człowiekowi pisane jest wspaniałe przeznaczenie, którego on sam nie jest w stanie pojąć. Najpi",
+      "poster": "https://image.tmdb.org/t/p/w500/4L3Dkdujbrq5EKcrVdWEdTEvhtb.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/fAccm71iLrz8MTZ5ite2hgWV7I4.jpg",
+      "releaseInfo": "2021",
+      "imdbRating": "8.0",
+      "genres": [
+        "Sci-Fi",
+        "Przygodowy"
       ]
     },
     {
@@ -91,72 +75,6 @@
       "imdbRating": "7.7",
       "genres": [
         "Przygodowy",
-        "Fantasy"
-      ]
-    },
-    {
-      "id": "tt4633694",
-      "type": "movie",
-      "name": "Spider-Man Uniwersum",
-      "posterShape": "poster",
-      "description": "Miles Morales jest nastolatkiem, który odkrywa w sobie moce podobne do tych, jakimi posługuje się Spider-Man, podobnie zresztą jak on, jest superbohaterem; nazywany jest często Ultimate Spider-Man, działa w uniwersum zwanym Ziemia-1610. Jes",
-      "poster": "https://image.tmdb.org/t/p/w500/grU91DJPDzJv0sqDyEhzOEgwWEH.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/1ntePsIqeklfmrQJqZPncCydsqY.jpg",
-      "releaseInfo": "2018",
-      "imdbRating": "8.4",
-      "genres": [
-        "Animacja",
-        "Akcja",
-        "Przygodowy",
-        "Sci-Fi"
-      ]
-    },
-    {
-      "id": "tt0903624",
-      "type": "movie",
-      "name": "Hobbit: Niezwykła podróż",
-      "posterShape": "poster",
-      "description": "Akcja rozgrywa się na 77 lat przed wydarzeniami z \"Władcy Pierścieni\", opowiada historię niziołka Bilba Bagginsa, który za namową czarodzieja Gandalfa i krasnoluda Thorina Dębowej Tarczy wyrusza, aby pomóc w znalezieniu Arcykamienia Thraina",
-      "poster": "https://image.tmdb.org/t/p/w500/z8QVNWqPxJQtOUIz5zEZBIJ28cF.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/xyXmtuvsoM5J3yNad0nvcetpBdY.jpg",
-      "releaseInfo": "2012",
-      "imdbRating": "7.8",
-      "genres": [
-        "Przygodowy",
-        "Fantasy",
-        "Akcja"
-      ]
-    },
-    {
-      "id": "tt1392170",
-      "type": "movie",
-      "name": "Igrzyska śmierci",
-      "posterShape": "poster",
-      "description": "Katniss pochodzi z Dwunastego Dystryktu, jednego z najbiedniejszych regionów w państwie Panem. Kiedy jej młodsza siostra zostaje wylosowana do udziału w Głodowych Igrzyskach, corocznym turnieju organizowanym przez bezwzględne władze, Katnis",
-      "poster": "https://image.tmdb.org/t/p/w500/kstugEPWNFAYucCpia16nA9vwKv.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/eVYChqJavS1DCXFeJE2lzVUMLKp.jpg",
-      "releaseInfo": "2012",
-      "imdbRating": "7.2",
-      "genres": [
-        "Sci-Fi",
-        "Przygodowy",
-        "Akcja",
-        "Thriller"
-      ]
-    },
-    {
-      "id": "tt33764258",
-      "type": "movie",
-      "name": "Odyseja",
-      "posterShape": "poster",
-      "description": "Odyseusz, legendarny grecki król Itaki, po wojnie trojańskiej wyrusza w długą i niebezpieczną podróż do domu, opisując swoje spotkania z mitycznymi istotami, takimi jak cyklop Polifem, syreny i czarownica-bogini Circe.",
-      "poster": "https://image.tmdb.org/t/p/w500/1g2v4Gg8kVe6P1p5Tz5IA69BPBN.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/c7btGYblBnfAaw713WvFM0Kimc7.jpg",
-      "releaseInfo": "2026",
-      "imdbRating": "8.3",
-      "genres": [
-        "Przygodowy",
-        "Akcja",
         "Fantasy"
       ]
     },
@@ -177,6 +95,38 @@
       ]
     },
     {
+      "id": "tt0076759",
+      "type": "movie",
+      "name": "Gwiezdne wojny",
+      "posterShape": "poster",
+      "description": "Gwiezdne wojny: Część IV - Nowa nadzieja  Rycerze Jedi zostali wytępieni, a Imperium żelazną ręka sprawuje rządy nad całą galaktyką. Mała grupa Rebeliantów podejmuje walkę kradnąc tajne plany najpotężniejszej broni Imperium - tzw. Gwiazdy Ś",
+      "poster": "https://image.tmdb.org/t/p/w500/A9GSgK58GgzllTIi7eZ2BjqvOwF.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/zqkmTXzjkAgXmEWLRsY4UpTWCeo.jpg",
+      "releaseInfo": "1977",
+      "imdbRating": "8.6",
+      "genres": [
+        "Przygodowy",
+        "Akcja",
+        "Sci-Fi"
+      ]
+    },
+    {
+      "id": "tt10676052",
+      "type": "movie",
+      "name": "Fantastyczna 4: Pierwsze kroki",
+      "posterShape": "poster",
+      "description": "Na tle tętniącego życiem, retrofuturystycznego świata inspirowanego latami 60. XX wieku, Pierwsza Rodzina Marvela jest zmuszona pogodzić rolę bohaterów z siłą więzi rodzinnych, broniąc jednocześnie Ziemi przed żarłocznym bogiem kosmosu o im",
+      "poster": "https://image.tmdb.org/t/p/w500/A22uCKwag8Yve79Hwc46nXWXHFw.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/s94NjfKkcSczZ1FembwmQZwsuwY.jpg",
+      "releaseInfo": "2025",
+      "imdbRating": "6.8",
+      "genres": [
+        "Sci-Fi",
+        "Przygodowy",
+        "Akcja"
+      ]
+    },
+    {
       "id": "tt0848228",
       "type": "movie",
       "name": "Avengers",
@@ -193,17 +143,17 @@
       ]
     },
     {
-      "id": "tt35538033",
+      "id": "tt20969586",
       "type": "movie",
-      "name": "Resident Evil",
+      "name": "Thunderbolts*",
       "posterShape": "poster",
-      "description": "Bryan pracuje jako kurier medyczny, przewożąc organy między szpitalami na potrzeby przeszczepów. Późną zimową nocą otrzymuje zlecenie dostarczenia pojemnika do szpitala Raccoon General Hospital w Raccoon City w Kolorado. Podczas jazdy przez",
-      "poster": "https://image.tmdb.org/t/p/w500/gAgWJhUSQWCgtKR8170nMkYlBda.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/vqNSvCFknXObgqn7nOFrJVEeGht.jpg",
-      "releaseInfo": "2026",
-      "imdbRating": "7.4",
+      "description": "Grupa złoczyńców zostaje zrekrutowana przez rząd, aby wykonać tajną misję. Współpraca pod presją pokaże, czy złoczyńcy potrafią stać się bohaterami, zanim dosięgnie ich przeszłość.",
+      "poster": "https://image.tmdb.org/t/p/w500/5lUC0WJjwJtB5AO9v8NV6ZzfrIh.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/rthMuZfFv4fqEU4JVbgSW9wQ8rs.jpg",
+      "releaseInfo": "2025",
+      "imdbRating": "7.1",
       "genres": [
-        "Horror",
+        "Akcja",
         "Sci-Fi",
         "Przygodowy"
       ]
@@ -215,45 +165,29 @@
       "posterShape": "poster",
       "description": "Nastoletnia Prue wyrusza do magicznego lasu, by odnaleźć porwanego brata i odkryć świat, o którego istnieniu nie miała pojęcia.",
       "poster": "https://image.tmdb.org/t/p/w500/gGNOZLrDE6EiOAqxbROS1K0FjQb.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/sl5NJ1vtyhP9Vr88bB4blULsJYp.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/cf7cL3raEGYTGa3qT8LOas7QWgN.jpg",
       "releaseInfo": "2026",
       "imdbRating": "8.4",
       "genres": [
         "Animacja",
-        "Przygodowy",
-        "Fantasy"
+        "Fantasy",
+        "Przygodowy"
       ]
     },
     {
-      "id": "tt2250912",
+      "id": "tt9376612",
       "type": "movie",
-      "name": "Spider-Man: Homecoming",
+      "name": "Shang-Chi i legenda dziesięciu pierścieni",
       "posterShape": "poster",
-      "description": "Młody Peter Parker / Spider-Man (Tom Holland), który zadebiutował w filmie \"Kapitan Ameryka: Wojna bohaterów\", zaczyna rozumieć i kontrolować nowo odkrytą tożsamość super bohatera. Po wstrząsających doświadczeniach z Avengersami, Peter wrac",
-      "poster": "https://image.tmdb.org/t/p/w500/2lY3hLaHnMhsOSZxOhefzyhcE7x.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/fn4n6uOYcB6Uh89nbNPoU2w80RV.jpg",
-      "releaseInfo": "2017",
-      "imdbRating": "7.4",
+      "description": "Wywodzący się z legendarnego rodu 14-letni Shang-Chi (Simu Liu) po traumatycznych wydarzeniach z dzieciństwa ucieka do San Francisco, by tam zacząć z dala od swojej rodziny nowe, zwyczajne życie. Przeszłość jednak nie chce o nim zapomnieć.",
+      "poster": "https://image.tmdb.org/t/p/w500/aNRsP3d6UYrbO1XxGE0zYBZUihq.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/zxWAv1A34kdYslBi4ekMDtgIGUt.jpg",
+      "releaseInfo": "2021",
+      "imdbRating": "7.3",
       "genres": [
         "Akcja",
         "Przygodowy",
-        "Sci-Fi"
-      ]
-    },
-    {
-      "id": "tt0062622",
-      "type": "movie",
-      "name": "2001: Odyseja kosmiczna",
-      "posterShape": "poster",
-      "description": "\"2001: Odyseja kosmiczna\" to wyprawa w krainę jutra, mapa ludzkiego przeznaczenia, droga do nieskończoności i fascynująca opowieść o starciu człowieka z maszyną - arcydzieło sztuki filmowej, które wyróżniono Oscarem za efekty specjalne. Ins",
-      "poster": "https://image.tmdb.org/t/p/w500/z5m9wsdN9qDP3zrxAiB76Zmui1q.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/w5IDXtifKntw0ajv2co7jFlTQDM.jpg",
-      "releaseInfo": "1968",
-      "imdbRating": "8.3",
-      "genres": [
-        "Sci-Fi",
-        "Tajemnica",
-        "Przygodowy"
+        "Fantasy"
       ]
     },
     {
@@ -274,6 +208,22 @@
       ]
     },
     {
+      "id": "tt2250912",
+      "type": "movie",
+      "name": "Spider-Man: Homecoming",
+      "posterShape": "poster",
+      "description": "Młody Peter Parker / Spider-Man (Tom Holland), który zadebiutował w filmie \"Kapitan Ameryka: Wojna bohaterów\", zaczyna rozumieć i kontrolować nowo odkrytą tożsamość super bohatera. Po wstrząsających doświadczeniach z Avengersami, Peter wrac",
+      "poster": "https://image.tmdb.org/t/p/w500/2lY3hLaHnMhsOSZxOhefzyhcE7x.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/fn4n6uOYcB6Uh89nbNPoU2w80RV.jpg",
+      "releaseInfo": "2017",
+      "imdbRating": "7.4",
+      "genres": [
+        "Akcja",
+        "Przygodowy",
+        "Sci-Fi"
+      ]
+    },
+    {
       "id": "tt0499549",
       "type": "movie",
       "name": "Avatar",
@@ -287,6 +237,55 @@
         "Sci-Fi",
         "Akcja",
         "Przygodowy"
+      ]
+    },
+    {
+      "id": "tt0062622",
+      "type": "movie",
+      "name": "2001: Odyseja kosmiczna",
+      "posterShape": "poster",
+      "description": "\"2001: Odyseja kosmiczna\" to wyprawa w krainę jutra, mapa ludzkiego przeznaczenia, droga do nieskończoności i fascynująca opowieść o starciu człowieka z maszyną - arcydzieło sztuki filmowej, które wyróżniono Oscarem za efekty specjalne. Ins",
+      "poster": "https://image.tmdb.org/t/p/w500/z5m9wsdN9qDP3zrxAiB76Zmui1q.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/w5IDXtifKntw0ajv2co7jFlTQDM.jpg",
+      "releaseInfo": "1968",
+      "imdbRating": "8.3",
+      "genres": [
+        "Sci-Fi",
+        "Tajemnica",
+        "Przygodowy"
+      ]
+    },
+    {
+      "id": "tt14948432",
+      "type": "movie",
+      "name": "Czerwona jedynka",
+      "posterShape": "poster",
+      "description": "Kiedy Święty Mikołaj – kryptonim: CZERWONA JEDYNKA – zostaje porwany, szef ochrony bieguna północnego musi podjąć współpracę z owianym najgorszą na świecie sławą łowcą nagród. Ich pełne akcji zadanie zabierze ich w podróż po świecie, a wszy",
+      "poster": "https://image.tmdb.org/t/p/w500/8xfBpl0zisD9wgEvJ1o1egHx5Ep.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/rOmUuQEZfPXglwFs5ELLLUDKodL.jpg",
+      "releaseInfo": "2024",
+      "imdbRating": "6.2",
+      "genres": [
+        "Akcja",
+        "Przygodowy",
+        "Komedia",
+        "Fantasy"
+      ]
+    },
+    {
+      "id": "tt0903624",
+      "type": "movie",
+      "name": "Hobbit: Niezwykła podróż",
+      "posterShape": "poster",
+      "description": "Akcja rozgrywa się na 77 lat przed wydarzeniami z \"Władcy Pierścieni\", opowiada historię niziołka Bilba Bagginsa, który za namową czarodzieja Gandalfa i krasnoluda Thorina Dębowej Tarczy wyrusza, aby pomóc w znalezieniu Arcykamienia Thraina",
+      "poster": "https://image.tmdb.org/t/p/w500/z8QVNWqPxJQtOUIz5zEZBIJ28cF.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/e9XpCB9XoTSvek6O7PNvJMhSlIK.jpg",
+      "releaseInfo": "2012",
+      "imdbRating": "7.8",
+      "genres": [
+        "Przygodowy",
+        "Fantasy",
+        "Akcja"
       ]
     },
     {
@@ -306,19 +305,19 @@
       ]
     },
     {
-      "id": "tt9376612",
+      "id": "tt5950044",
       "type": "movie",
-      "name": "Shang-Chi i legenda dziesięciu pierścieni",
+      "name": "Superman",
       "posterShape": "poster",
-      "description": "Wywodzący się z legendarnego rodu 14-letni Shang-Chi (Simu Liu) po traumatycznych wydarzeniach z dzieciństwa ucieka do San Francisco, by tam zacząć z dala od swojej rodziny nowe, zwyczajne życie. Przeszłość jednak nie chce o nim zapomnieć.",
-      "poster": "https://image.tmdb.org/t/p/w500/aNRsP3d6UYrbO1XxGE0zYBZUihq.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/r7K6Xt0RX4Mw0cAbZVw5cyb1Tux.jpg",
-      "releaseInfo": "2021",
-      "imdbRating": "7.3",
+      "description": "Superman, dziennikarz z Metropolis, wyrusza w podróż, aby pogodzić swoje kryptońskie dziedzictwo z ludzkim wychowaniem jako Clark Kent.",
+      "poster": "https://image.tmdb.org/t/p/w500/g2e0gcSTFcyPkBqs3vKK1YpqBsy.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/uSB5Qjieirfvy5nUoCyWaGzOizY.jpg",
+      "releaseInfo": "2025",
+      "imdbRating": "7.0",
       "genres": [
-        "Akcja",
+        "Sci-Fi",
         "Przygodowy",
-        "Fantasy"
+        "Akcja"
       ]
     },
     {
@@ -354,20 +353,19 @@
       ]
     },
     {
-      "id": "tt14948432",
+      "id": "tt6710474",
       "type": "movie",
-      "name": "Czerwona jedynka",
+      "name": "Wszystko wszędzie naraz",
       "posterShape": "poster",
-      "description": "Kiedy Święty Mikołaj – kryptonim: CZERWONA JEDYNKA – zostaje porwany, szef ochrony bieguna północnego musi podjąć współpracę z owianym najgorszą na świecie sławą łowcą nagród. Ich pełne akcji zadanie zabierze ich w podróż po świecie, a wszy",
-      "poster": "https://image.tmdb.org/t/p/w500/8xfBpl0zisD9wgEvJ1o1egHx5Ep.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/rOmUuQEZfPXglwFs5ELLLUDKodL.jpg",
-      "releaseInfo": "2024",
-      "imdbRating": "6.2",
+      "description": "Evelyn Wang, borykająca się z trudami codzienności mama w średnim wieku, natrafia na klucz do „multiwersum”: sieci przecinających się ze sobą światów, gdzie może zbadać wszystkie drogi życiowe, którymi nie poszła: począwszy od gwiazdy filmo",
+      "poster": "https://image.tmdb.org/t/p/w500/jBJJVeYcfEQPTn9nEL3kv4jgd2D.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/fIwiFha3WPu5nHkBeMQ4GzEk0Hv.jpg",
+      "releaseInfo": "2022",
+      "imdbRating": "7.7",
       "genres": [
         "Akcja",
         "Przygodowy",
-        "Komedia",
-        "Fantasy"
+        "Sci-Fi"
       ]
     },
     {
@@ -387,51 +385,19 @@
       ]
     },
     {
-      "id": "tt5950044",
+      "id": "tt10545296",
       "type": "movie",
-      "name": "Superman",
+      "name": "Igrzyska śmierci: Ballada ptaków i węży",
       "posterShape": "poster",
-      "description": "Superman, dziennikarz z Metropolis, wyrusza w podróż, aby pogodzić swoje kryptońskie dziedzictwo z ludzkim wychowaniem jako Clark Kent.",
-      "poster": "https://image.tmdb.org/t/p/w500/g2e0gcSTFcyPkBqs3vKK1YpqBsy.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/eGX66zonvc4bXg3rM08RUxdYSDx.jpg",
-      "releaseInfo": "2025",
-      "imdbRating": "7.0",
+      "description": "Dziesiąte Głodowe Igrzyska. Osiemnastoletni Coriolanus Snow chce skorzystać z szansy, jaką daje rola mentora. Jego potężny niegdyś ród podupadł i przyszłość chłopaka zależy od tego, czy zdoła pokonać konkurentów. Tyle że fortuna mu nie sprz",
+      "poster": "https://image.tmdb.org/t/p/w500/hTm3t6aSH4EC5Woisnwp8wjcEKQ.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/bk1TitfD4YIGrM6AvljonMCtfnl.jpg",
+      "releaseInfo": "2023",
+      "imdbRating": "6.6",
       "genres": [
         "Sci-Fi",
-        "Przygodowy",
-        "Akcja"
-      ]
-    },
-    {
-      "id": "tt1517268",
-      "type": "movie",
-      "name": "Barbie",
-      "posterShape": "poster",
-      "description": "Barbieland to bajkowa kraina, w której każda Barbie odnosi niesamowite sukcesy, wiodąc bajkowe życie pełne zabawy, brokatu i pięknych kreacji! Nieodłącznym elementem codzienności każdej lalki jest radość i tocząca się dookoła niej egzystenc",
-      "poster": "https://image.tmdb.org/t/p/w500/iuFNMS8U5cb6xfzi51Dbkovj7vM.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/1esAE8sLJRWWFsLLeh5r3g2WanI.jpg",
-      "releaseInfo": "2023",
-      "imdbRating": "6.7",
-      "genres": [
-        "Komedia",
-        "Przygodowy",
-        "Fantasy"
-      ]
-    },
-    {
-      "id": "tt6710474",
-      "type": "movie",
-      "name": "Wszystko wszędzie naraz",
-      "posterShape": "poster",
-      "description": "Evelyn Wang, borykająca się z trudami codzienności mama w średnim wieku, natrafia na klucz do „multiwersum”: sieci przecinających się ze sobą światów, gdzie może zbadać wszystkie drogi życiowe, którymi nie poszła: począwszy od gwiazdy filmo",
-      "poster": "https://image.tmdb.org/t/p/w500/jBJJVeYcfEQPTn9nEL3kv4jgd2D.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/fIwiFha3WPu5nHkBeMQ4GzEk0Hv.jpg",
-      "releaseInfo": "2022",
-      "imdbRating": "7.7",
-      "genres": [
         "Akcja",
-        "Przygodowy",
-        "Sci-Fi"
+        "Przygodowy"
       ]
     },
     {
@@ -448,6 +414,39 @@
         "Akcja",
         "Przygodowy",
         "Komedia"
+      ]
+    },
+    {
+      "id": "tt26743210",
+      "type": "movie",
+      "name": "Jak wytresować smoka",
+      "posterShape": "poster",
+      "description": "Na surowej wyspie Berk, gdzie wikingowie i smoki są zaciekłymi wrogami od pokoleń, Czkawka wyróżnia się, rzucając wyzwanie wiekom tradycji, gdy zaprzyjaźnia się z Szczerbatkiem, budzącym grozę smokiem Nocnej Furii. Ich nieprawdopodobna więź",
+      "poster": "https://image.tmdb.org/t/p/w500/qzkgpqhSSJiJVCSXU2OwwCOUSqu.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/AeDzjt00Hfh9CuW7TIUdYBJmWYM.jpg",
+      "releaseInfo": "2025",
+      "imdbRating": "7.7",
+      "genres": [
+        "Fantasy",
+        "Familijny",
+        "Akcja",
+        "Przygodowy"
+      ]
+    },
+    {
+      "id": "tt1517268",
+      "type": "movie",
+      "name": "Barbie",
+      "posterShape": "poster",
+      "description": "Barbieland to bajkowa kraina, w której każda Barbie odnosi niesamowite sukcesy, wiodąc bajkowe życie pełne zabawy, brokatu i pięknych kreacji! Nieodłącznym elementem codzienności każdej lalki jest radość i tocząca się dookoła niej egzystenc",
+      "poster": "https://image.tmdb.org/t/p/w500/iuFNMS8U5cb6xfzi51Dbkovj7vM.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/1esAE8sLJRWWFsLLeh5r3g2WanI.jpg",
+      "releaseInfo": "2023",
+      "imdbRating": "6.7",
+      "genres": [
+        "Komedia",
+        "Przygodowy",
+        "Fantasy"
       ]
     },
     {
@@ -499,53 +498,35 @@
       ]
     },
     {
-      "id": "tt32333324",
+      "id": "tt0032138",
       "type": "movie",
-      "name": "Batman: Knightfall Part 1: Knightfall",
+      "name": "Czarnoksiężnik z Oz",
       "posterShape": "poster",
-      "description": "Gdy tajemniczy kolos znany jedynie jako Bane uwalnia z Azylu Arkham wszystkich arcywrogów Batmana, Mroczny Rycerz zostaje doprowadzony do granic wytrzymałości psychicznej i fizycznej.",
-      "poster": "https://image.tmdb.org/t/p/w500/360qdtu2hLnqMu8SVHMywn420w1.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/caBIySpwuFi2i7ynvHIlnxJLOdN.jpg",
-      "releaseInfo": "2026",
-      "imdbRating": "7.7",
+      "description": "Tornado przenosi małą Dorotkę i dom jej wujostwa do czarodziejskiej krainy Oz. Przez przypadek jedna z czarownic zostaje przygnieciona przez lądujący budynek. Jej siostra przysięga dziewczynce zemstę. By jej uniknąć, Dorotka musi dotrzeć do",
+      "poster": "https://image.tmdb.org/t/p/w500/adAH2gVRCfik2Xe5s2l7UGnD1Ph.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/g1OvTd1eF346vmx8qsJnjaiooZ6.jpg",
+      "releaseInfo": "1939",
+      "imdbRating": "8.1",
       "genres": [
-        "Animacja",
-        "Akcja",
         "Przygodowy",
-        "Dramat"
-      ]
-    },
-    {
-      "id": "tt26743210",
-      "type": "movie",
-      "name": "Jak wytresować smoka",
-      "posterShape": "poster",
-      "description": "Na surowej wyspie Berk, gdzie wikingowie i smoki są zaciekłymi wrogami od pokoleń, Czkawka wyróżnia się, rzucając wyzwanie wiekom tradycji, gdy zaprzyjaźnia się z Szczerbatkiem, budzącym grozę smokiem Nocnej Furii. Ich nieprawdopodobna więź",
-      "poster": "https://image.tmdb.org/t/p/w500/qzkgpqhSSJiJVCSXU2OwwCOUSqu.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/8J6UlIFcU7eZfq9iCLbgc8Auklg.jpg",
-      "releaseInfo": "2025",
-      "imdbRating": "7.7",
-      "genres": [
         "Fantasy",
-        "Familijny",
-        "Akcja",
-        "Przygodowy"
+        "Familijny"
       ]
     },
     {
-      "id": "tt0948470",
+      "id": "tt0087182",
       "type": "movie",
-      "name": "Niesamowity Spider-Man",
+      "name": "Diuna",
       "posterShape": "poster",
-      "description": "Nowa obsada, nowy reżyser, nowa historia. Czy zupełnie nowe podejście do najbardziej kasowego komiksu wszech czasów się powiedzie? Jak widać na przykładzie serii o Bondzie, odświeżenie tematu może okazać się wielkim sukcesem. Peter Parker t",
-      "poster": "https://image.tmdb.org/t/p/w500/yEunJcOO74PT9ghWwpJFa1ifoEF.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/sxskOU71CO8LaNX2LOtjYFUtKv7.jpg",
-      "releaseInfo": "2012",
-      "imdbRating": "7.0",
+      "description": "Rok 10 191. Imperator przekazuj rodowi Atrydów planetę Dune. Jedyne źródło Przyprawy, substancji pozwalającej na podróż międzygwiezdną. Nie podoba się to Baronowi rodu Harkonnen, który do tej pory trzymał pieczę nad planetą. Tuż po przeprow",
+      "poster": "https://image.tmdb.org/t/p/w500/Acw3zv7VthjW5upasibyTR2G409.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/5wJ2tckpvwcxGCAgZiccodwEJpf.jpg",
+      "releaseInfo": "1984",
+      "imdbRating": "6.2",
       "genres": [
         "Akcja",
-        "Przygodowy",
-        "Sci-Fi"
+        "Sci-Fi",
+        "Przygodowy"
       ]
     },
     {

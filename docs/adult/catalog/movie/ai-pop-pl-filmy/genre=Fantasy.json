@@ -1,22 +1,6 @@
 {
   "metas": [
     {
-      "id": "tt0120737",
-      "type": "movie",
-      "name": "Władca Pierścieni: Drużyna Pierścienia",
-      "posterShape": "poster",
-      "description": "Ekranizacja pierwszej części trylogii Tolkiena, \"Drużyna Pierścienia\" zapoznaje widzów z czarodziejskim światem Śródziemia i jego mieszkańcami - ludźmi, hobbitami, elfami, krasnoludami, czarodziejami, trollami i orkami. W tej części trylogi",
-      "poster": "https://image.tmdb.org/t/p/w500/bjWRzhXUXTNPnwptBkXQzCflVBE.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/oiwc338EoBgS4sEI2ixAny4KQKg.jpg",
-      "releaseInfo": "2001",
-      "imdbRating": "8.9",
-      "genres": [
-        "Przygodowy",
-        "Fantasy",
-        "Akcja"
-      ]
-    },
-    {
       "id": "tt0038650",
       "type": "movie",
       "name": "To wspaniałe życie",
@@ -33,19 +17,19 @@
       ]
     },
     {
-      "id": "tt0170016",
+      "id": "tt0120737",
       "type": "movie",
-      "name": "Grinch: Świąt nie będzie",
+      "name": "Władca Pierścieni: Drużyna Pierścienia",
       "posterShape": "poster",
-      "description": "Na górskim szczycie, w ciemnej jaskini mieszka złośliwy Grinch, który nie cierpi świąt Bożego Narodzenia. Postanawia zepsuć je mieszkańcom leżącego w pobliżu miasteczka. Mała Cindy Lou chcę na własną rękę rozprawić się z Grinchem i jest got",
-      "poster": "https://image.tmdb.org/t/p/w500/zBQWTcFqiLimmLLUVR9SrRXQNF3.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/sy0vo1cmpKqwPRiMUiJ45jyLsX7.jpg",
-      "releaseInfo": "2000",
-      "imdbRating": "6.4",
+      "description": "Ekranizacja pierwszej części trylogii Tolkiena, \"Drużyna Pierścienia\" zapoznaje widzów z czarodziejskim światem Śródziemia i jego mieszkańcami - ludźmi, hobbitami, elfami, krasnoludami, czarodziejami, trollami i orkami. W tej części trylogi",
+      "poster": "https://image.tmdb.org/t/p/w500/bjWRzhXUXTNPnwptBkXQzCflVBE.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/z51Wzj94hvAIsWfknifKTqKJRwp.jpg",
+      "releaseInfo": "2001",
+      "imdbRating": "8.9",
       "genres": [
-        "Familijny",
-        "Komedia",
-        "Fantasy"
+        "Przygodowy",
+        "Fantasy",
+        "Akcja"
       ]
     },
     {
@@ -64,67 +48,35 @@
       ]
     },
     {
-      "id": "tt0903624",
-      "type": "movie",
-      "name": "Hobbit: Niezwykła podróż",
-      "posterShape": "poster",
-      "description": "Akcja rozgrywa się na 77 lat przed wydarzeniami z \"Władcy Pierścieni\", opowiada historię niziołka Bilba Bagginsa, który za namową czarodzieja Gandalfa i krasnoluda Thorina Dębowej Tarczy wyrusza, aby pomóc w znalezieniu Arcykamienia Thraina",
-      "poster": "https://image.tmdb.org/t/p/w500/z8QVNWqPxJQtOUIz5zEZBIJ28cF.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/xyXmtuvsoM5J3yNad0nvcetpBdY.jpg",
-      "releaseInfo": "2012",
-      "imdbRating": "7.8",
-      "genres": [
-        "Przygodowy",
-        "Fantasy",
-        "Akcja"
-      ]
-    },
-    {
-      "id": "tt33764258",
-      "type": "movie",
-      "name": "Odyseja",
-      "posterShape": "poster",
-      "description": "Odyseusz, legendarny grecki król Itaki, po wojnie trojańskiej wyrusza w długą i niebezpieczną podróż do domu, opisując swoje spotkania z mitycznymi istotami, takimi jak cyklop Polifem, syreny i czarownica-bogini Circe.",
-      "poster": "https://image.tmdb.org/t/p/w500/1g2v4Gg8kVe6P1p5Tz5IA69BPBN.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/c7btGYblBnfAaw713WvFM0Kimc7.jpg",
-      "releaseInfo": "2026",
-      "imdbRating": "8.3",
-      "genres": [
-        "Przygodowy",
-        "Akcja",
-        "Fantasy"
-      ]
-    },
-    {
       "id": "tt2056785",
       "type": "movie",
       "name": "Kroniki lasu. Wildwood",
       "posterShape": "poster",
       "description": "Nastoletnia Prue wyrusza do magicznego lasu, by odnaleźć porwanego brata i odkryć świat, o którego istnieniu nie miała pojęcia.",
       "poster": "https://image.tmdb.org/t/p/w500/gGNOZLrDE6EiOAqxbROS1K0FjQb.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/sl5NJ1vtyhP9Vr88bB4blULsJYp.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/cf7cL3raEGYTGa3qT8LOas7QWgN.jpg",
       "releaseInfo": "2026",
       "imdbRating": "8.4",
       "genres": [
         "Animacja",
-        "Przygodowy",
-        "Fantasy"
+        "Fantasy",
+        "Przygodowy"
       ]
     },
     {
-      "id": "tt29611136",
+      "id": "tt9376612",
       "type": "movie",
-      "name": "Wiklinowy mąż",
+      "name": "Shang-Chi i legenda dziesięciu pierścieni",
       "posterShape": "poster",
-      "description": "Wykluczona przez społeczność rybaczka zleca miejscowemu koszykarzowi wyplecenie dla niej męża. Gdy jednak wiklinowy człowiek okazuje się kimś niezwykłym, jego pojawienie się wywołuje zazdrość i chaos, które zagrażają spokojowi całej wioski.",
-      "poster": "https://image.tmdb.org/t/p/w500/l8gbeIft14iCQKLrVZNmCgNe3sA.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/9vVJCgiUJXbUSFOz1P4QOxHYnUU.jpg",
-      "releaseInfo": "2026",
-      "imdbRating": "7.2",
+      "description": "Wywodzący się z legendarnego rodu 14-letni Shang-Chi (Simu Liu) po traumatycznych wydarzeniach z dzieciństwa ucieka do San Francisco, by tam zacząć z dala od swojej rodziny nowe, zwyczajne życie. Przeszłość jednak nie chce o nim zapomnieć.",
+      "poster": "https://image.tmdb.org/t/p/w500/aNRsP3d6UYrbO1XxGE0zYBZUihq.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/zxWAv1A34kdYslBi4ekMDtgIGUt.jpg",
+      "releaseInfo": "2021",
+      "imdbRating": "7.3",
       "genres": [
-        "Romans",
-        "Fantasy",
-        "Komedia"
+        "Akcja",
+        "Przygodowy",
+        "Fantasy"
       ]
     },
     {
@@ -145,19 +97,36 @@
       ]
     },
     {
-      "id": "tt9376612",
+      "id": "tt14948432",
       "type": "movie",
-      "name": "Shang-Chi i legenda dziesięciu pierścieni",
+      "name": "Czerwona jedynka",
       "posterShape": "poster",
-      "description": "Wywodzący się z legendarnego rodu 14-letni Shang-Chi (Simu Liu) po traumatycznych wydarzeniach z dzieciństwa ucieka do San Francisco, by tam zacząć z dala od swojej rodziny nowe, zwyczajne życie. Przeszłość jednak nie chce o nim zapomnieć.",
-      "poster": "https://image.tmdb.org/t/p/w500/aNRsP3d6UYrbO1XxGE0zYBZUihq.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/r7K6Xt0RX4Mw0cAbZVw5cyb1Tux.jpg",
-      "releaseInfo": "2021",
-      "imdbRating": "7.3",
+      "description": "Kiedy Święty Mikołaj – kryptonim: CZERWONA JEDYNKA – zostaje porwany, szef ochrony bieguna północnego musi podjąć współpracę z owianym najgorszą na świecie sławą łowcą nagród. Ich pełne akcji zadanie zabierze ich w podróż po świecie, a wszy",
+      "poster": "https://image.tmdb.org/t/p/w500/8xfBpl0zisD9wgEvJ1o1egHx5Ep.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/rOmUuQEZfPXglwFs5ELLLUDKodL.jpg",
+      "releaseInfo": "2024",
+      "imdbRating": "6.2",
       "genres": [
         "Akcja",
         "Przygodowy",
+        "Komedia",
         "Fantasy"
+      ]
+    },
+    {
+      "id": "tt0903624",
+      "type": "movie",
+      "name": "Hobbit: Niezwykła podróż",
+      "posterShape": "poster",
+      "description": "Akcja rozgrywa się na 77 lat przed wydarzeniami z \"Władcy Pierścieni\", opowiada historię niziołka Bilba Bagginsa, który za namową czarodzieja Gandalfa i krasnoluda Thorina Dębowej Tarczy wyrusza, aby pomóc w znalezieniu Arcykamienia Thraina",
+      "poster": "https://image.tmdb.org/t/p/w500/z8QVNWqPxJQtOUIz5zEZBIJ28cF.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/e9XpCB9XoTSvek6O7PNvJMhSlIK.jpg",
+      "releaseInfo": "2012",
+      "imdbRating": "7.8",
+      "genres": [
+        "Przygodowy",
+        "Fantasy",
+        "Akcja"
       ]
     },
     {
@@ -193,36 +162,38 @@
       ]
     },
     {
-      "id": "tt14948432",
+      "id": "tt0104940",
       "type": "movie",
-      "name": "Czerwona jedynka",
+      "name": "Opowieść wigilijna Muppetów",
       "posterShape": "poster",
-      "description": "Kiedy Święty Mikołaj – kryptonim: CZERWONA JEDYNKA – zostaje porwany, szef ochrony bieguna północnego musi podjąć współpracę z owianym najgorszą na świecie sławą łowcą nagród. Ich pełne akcji zadanie zabierze ich w podróż po świecie, a wszy",
-      "poster": "https://image.tmdb.org/t/p/w500/8xfBpl0zisD9wgEvJ1o1egHx5Ep.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/rOmUuQEZfPXglwFs5ELLLUDKodL.jpg",
-      "releaseInfo": "2024",
-      "imdbRating": "6.2",
+      "description": "Skąpiec Ebenezer Scrooge nienawidzi Świąt Bożego Narodzenia. W noc wigilijną odwiedzają go trzy duchy: przeszłości, teraźniejszości i przyszłości.",
+      "poster": "https://image.tmdb.org/t/p/w500/ssrV29QSVVJuemBHho0Qx7pFYak.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/vB72692xGSputU8Dv4pvZNrdUf5.jpg",
+      "releaseInfo": "1992",
+      "imdbRating": "7.8",
       "genres": [
-        "Akcja",
-        "Przygodowy",
+        "Muzyczny",
         "Komedia",
-        "Fantasy"
+        "Familijny",
+        "Fantasy",
+        "Dramat"
       ]
     },
     {
-      "id": "tt0319343",
+      "id": "tt26743210",
       "type": "movie",
-      "name": "Elf",
+      "name": "Jak wytresować smoka",
       "posterShape": "poster",
-      "description": "Podczas świąt Bożego Narodzenia Mikołaj tradycyjnie rozdaje prezenty w domach wszystkich dzieci. Nie zauważył jednak, że w jednym z mieszkań do jego worka wkrada się malutki chłopczyk, który odlatuje razem z nim. Chłopak szybko dorasta i pr",
-      "poster": "https://image.tmdb.org/t/p/w500/tVBP14d2hKS8SC9oLyTxMM4bqIc.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/5nhp41gx49vXjwXuDXJwQrRFsng.jpg",
-      "releaseInfo": "2003",
-      "imdbRating": "7.1",
+      "description": "Na surowej wyspie Berk, gdzie wikingowie i smoki są zaciekłymi wrogami od pokoleń, Czkawka wyróżnia się, rzucając wyzwanie wiekom tradycji, gdy zaprzyjaźnia się z Szczerbatkiem, budzącym grozę smokiem Nocnej Furii. Ich nieprawdopodobna więź",
+      "poster": "https://image.tmdb.org/t/p/w500/qzkgpqhSSJiJVCSXU2OwwCOUSqu.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/AeDzjt00Hfh9CuW7TIUdYBJmWYM.jpg",
+      "releaseInfo": "2025",
+      "imdbRating": "7.7",
       "genres": [
-        "Komedia",
+        "Fantasy",
         "Familijny",
-        "Fantasy"
+        "Akcja",
+        "Przygodowy"
       ]
     },
     {
@@ -242,37 +213,35 @@
       ]
     },
     {
-      "id": "tt14205554",
+      "id": "tt0087363",
       "type": "movie",
-      "name": "K-popowe łowczynie demonów",
+      "name": "Gremliny rozrabiają",
       "posterShape": "poster",
-      "description": "Gwiazdy K-popu Rumi, Mira i Zoey w przerwach między koncertami na pełnych stadionach bronią fanów przed nadnaturalnymi zagrożeniami, korzystając ze swoich tajemnych mocy.",
-      "poster": "https://image.tmdb.org/t/p/w500/guBpuzpNWk3U0omEeFk9qqL3hzH.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/w3Bi0wygeFQctn6AqFTwhGNXRwL.jpg",
-      "releaseInfo": "2025",
-      "imdbRating": "7.4",
+      "description": "Trzymaj go z dala od wody. Chroń przed jasnym światłem. I najważniejsze! Żeby nie wiem jak płakał, żeby nie wiem jak błagał, nigdy, przenigdy nie karm go po północy. Tych oto instrukcji musi przestrzegać Billy Peltzer, gdy dostaje w prezenc",
+      "poster": "https://image.tmdb.org/t/p/w500/nYRCYOXIRQYQt9SZakLuI6d21SJ.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/5UX6M0aEphiW6Xmy5rpYX75glbo.jpg",
+      "releaseInfo": "1984",
+      "imdbRating": "7.3",
       "genres": [
         "Fantasy",
-        "Muzyczny",
-        "Komedia",
-        "Animacja"
+        "Horror",
+        "Komedia"
       ]
     },
     {
-      "id": "tt26743210",
+      "id": "tt0032138",
       "type": "movie",
-      "name": "Jak wytresować smoka",
+      "name": "Czarnoksiężnik z Oz",
       "posterShape": "poster",
-      "description": "Na surowej wyspie Berk, gdzie wikingowie i smoki są zaciekłymi wrogami od pokoleń, Czkawka wyróżnia się, rzucając wyzwanie wiekom tradycji, gdy zaprzyjaźnia się z Szczerbatkiem, budzącym grozę smokiem Nocnej Furii. Ich nieprawdopodobna więź",
-      "poster": "https://image.tmdb.org/t/p/w500/qzkgpqhSSJiJVCSXU2OwwCOUSqu.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/8J6UlIFcU7eZfq9iCLbgc8Auklg.jpg",
-      "releaseInfo": "2025",
-      "imdbRating": "7.7",
+      "description": "Tornado przenosi małą Dorotkę i dom jej wujostwa do czarodziejskiej krainy Oz. Przez przypadek jedna z czarownic zostaje przygnieciona przez lądujący budynek. Jej siostra przysięga dziewczynce zemstę. By jej uniknąć, Dorotka musi dotrzeć do",
+      "poster": "https://image.tmdb.org/t/p/w500/adAH2gVRCfik2Xe5s2l7UGnD1Ph.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/g1OvTd1eF346vmx8qsJnjaiooZ6.jpg",
+      "releaseInfo": "1939",
+      "imdbRating": "8.1",
       "genres": [
+        "Przygodowy",
         "Fantasy",
-        "Familijny",
-        "Akcja",
-        "Przygodowy"
+        "Familijny"
       ]
     },
     {
@@ -289,6 +258,23 @@
         "Fantasy",
         "Przygodowy",
         "Akcja"
+      ]
+    },
+    {
+      "id": "tt14205554",
+      "type": "movie",
+      "name": "K-popowe łowczynie demonów",
+      "posterShape": "poster",
+      "description": "Gwiazdy K-popu Rumi, Mira i Zoey w przerwach między koncertami na pełnych stadionach bronią fanów przed nadnaturalnymi zagrożeniami, korzystając ze swoich tajemnych mocy.",
+      "poster": "https://image.tmdb.org/t/p/w500/aYm6w4caAZr3aD8EDlxZSdQDdxe.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/w3Bi0wygeFQctn6AqFTwhGNXRwL.jpg",
+      "releaseInfo": "2025",
+      "imdbRating": "7.4",
+      "genres": [
+        "Fantasy",
+        "Muzyczny",
+        "Komedia",
+        "Animacja"
       ]
     }
   ]

@@ -17,23 +17,6 @@
       ]
     },
     {
-      "id": "tt0852863",
-      "type": "series",
-      "name": "Fineasz i Ferb",
-      "posterShape": "poster",
-      "description": "[W trakcie · 6 sez.]\n\nDwaj przyrodni bracia o niebywałej wyobraźni - Fineasz Flynn i małomówny, zielonowłosy Ferbie Fletcher nie cierpią nudy, więc co dzień wymyślają coraz to nowe i szalone plany na spędzenie wakacyjnych chwil. Ich starsza siostra Fretka, nieus",
-      "poster": "https://image.tmdb.org/t/p/w500/hnAWa44lYwD19z06hCQuZs1YjKl.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/5MWFjQ3NuNtNeOE9FdrVLeNMNPs.jpg",
-      "releaseInfo": "2007",
-      "imdbRating": "8.1",
-      "genres": [
-        "Animacja",
-        "Komedia",
-        "Familijny",
-        "Sci-Fi & Fantasy"
-      ]
-    },
-    {
       "id": "tt1942683",
       "type": "series",
       "name": "Niesamowity świat Gumballa",
@@ -48,6 +31,23 @@
         "Familijny",
         "Sci-Fi & Fantasy",
         "Komedia"
+      ]
+    },
+    {
+      "id": "tt0852863",
+      "type": "series",
+      "name": "Fineasz i Ferb",
+      "posterShape": "poster",
+      "description": "[W trakcie · 6 sez.]\n\nDwaj przyrodni bracia o niebywałej wyobraźni - Fineasz Flynn i małomówny, zielonowłosy Ferbie Fletcher nie cierpią nudy, więc co dzień wymyślają coraz to nowe i szalone plany na spędzenie wakacyjnych chwil. Ich starsza siostra Fretka, nieus",
+      "poster": "https://image.tmdb.org/t/p/w500/hnAWa44lYwD19z06hCQuZs1YjKl.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/5MWFjQ3NuNtNeOE9FdrVLeNMNPs.jpg",
+      "releaseInfo": "2007",
+      "imdbRating": "8.1",
+      "genres": [
+        "Animacja",
+        "Komedia",
+        "Familijny",
+        "Sci-Fi & Fantasy"
       ]
     },
     {
@@ -66,38 +66,6 @@
       ]
     },
     {
-      "id": "tt6226232",
-      "type": "series",
-      "name": "Młody Sheldon",
-      "posterShape": "poster",
-      "description": "[Zakończony · 7 sez.]\n\nDzieciństwo Sheldona Coopera - geniusza znanego z serialu „Teoria wielkiego podrywu”.",
-      "poster": "https://image.tmdb.org/t/p/w500/rRcNivaUUlH7DLWA0WcZsr3UBDX.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/nlDBlCtorM7nx130wYnfR5ZmyLX.jpg",
-      "releaseInfo": "2017",
-      "imdbRating": "7.8",
-      "genres": [
-        "Komedia",
-        "Familijny",
-        "Dramat"
-      ]
-    },
-    {
-      "id": "tt0206512",
-      "type": "series",
-      "name": "SpongeBob Kanciastoporty",
-      "posterShape": "poster",
-      "description": "[W trakcie · 18 sez.]\n\nSpongeBob Kanciastoporty, czyli zabawna gąbka, która nosi kanciaste portki i mieszka w domku z ananasa na dnie Oceanu, w miejscowości Bikini Dolne. Jego największą życiową ambicją jest bycie najlepszym w Oceanie kucharzem, specjalistą w sma",
-      "poster": "https://image.tmdb.org/t/p/w500/nqclsLs0QXNJHbrAghwgBDOMhSu.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/f3f5OzzYd8m3zN47DAjKs0sbx00.jpg",
-      "releaseInfo": "1999",
-      "imdbRating": "8.2",
-      "genres": [
-        "Animacja",
-        "Komedia",
-        "Familijny"
-      ]
-    },
-    {
       "id": "tt1865718",
       "type": "series",
       "name": "Wodogrzmoty małe",
@@ -110,9 +78,9 @@
       "genres": [
         "Animacja",
         "Akcja i Przygoda",
-        "Komedia",
         "Tajemnica",
-        "Familijny"
+        "Familijny",
+        "Sci-Fi & Fantasy"
       ]
     }
   ]

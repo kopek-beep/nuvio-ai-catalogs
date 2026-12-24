@@ -1,6 +1,21 @@
 {
   "metas": [
     {
+      "id": "tt18412256",
+      "type": "movie",
+      "name": "Obcy. Romulus",
+      "posterShape": "poster",
+      "description": "✨ AI Pick: Klimatyczne kino grozy z elementami science-fiction w starym, mrocznym stylu.\n\nPodczas przeszukiwania głębin opuszczonej stacji kosmicznej grupa młodych kolonizatorów kosmosu staje twarzą w twarz z najbardziej przerażającą formą życia we wszechświecie.",
+      "poster": "https://image.tmdb.org/t/p/w500/6FsZvai0QZDdtOf2ideSRUZZyg.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/iYqSQaWDttQIQzsxg9xHyg0bttG.jpg",
+      "releaseInfo": "2024",
+      "imdbRating": "7.1",
+      "genres": [
+        "Horror",
+        "Sci-Fi"
+      ]
+    },
+    {
       "id": "tt12300742",
       "type": "movie",
       "name": "Bugonia",
@@ -14,6 +29,21 @@
         "Sci-Fi",
         "Thriller",
         "Komedia"
+      ]
+    },
+    {
+      "id": "tt17526714",
+      "type": "movie",
+      "name": "Substancja",
+      "posterShape": "poster",
+      "description": "Zanikająca gwiazda decyduje się na zażycie narkotyku dostępnego na czarnym rynku – substancji replikującej komórki, która tymczasowo pozwala jej stać się młodszą, lepszą wersją siebie.",
+      "poster": "https://image.tmdb.org/t/p/w500/eDghsNBgWC5AtJ3BQ5ghQXKqXUC.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/bVSOgrxasVJF6V71T7v2KfBRSzu.jpg",
+      "releaseInfo": "2024",
+      "imdbRating": "7.2",
+      "genres": [
+        "Horror",
+        "Sci-Fi"
       ]
     },
     {
@@ -31,118 +61,6 @@
         "Akcja",
         "Przygodowy",
         "Komedia"
-      ]
-    },
-    {
-      "id": "tt36463894",
-      "type": "movie",
-      "name": "Predator: Pogromca zabójców",
-      "posterShape": "poster",
-      "description": "Oryginalna animowana antologia opowiada o trójce największych wojowników w historii ludzkości: skandynawskiej wojowniczce, która prowadzi swojego syna w wyprawie po krwawą zemstę; wojowniku ninja w feudalnej Japonii, który występuje przeciw",
-      "poster": "https://image.tmdb.org/t/p/w500/1MEV1CssOHKFxWm4h2RUnMc3nBp.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/3AGZKVr2DPT9H53gYtkSEC1tK1E.jpg",
-      "releaseInfo": "2025",
-      "imdbRating": "7.4",
-      "genres": [
-        "Animacja",
-        "Akcja",
-        "Sci-Fi",
-        "Thriller"
-      ]
-    },
-    {
-      "id": "tt14230458",
-      "type": "movie",
-      "name": "Biedne istoty",
-      "posterShape": "poster",
-      "description": "\"Biedne istoty\" w reżyserii Yorgosa Lanthimosa to niesamowita opowieść o ewolucji Belli Baxter (Emma Stone), młodej kobiety, która zostaje przywrócona do życia przez genialnego i niekonwencjonalnego naukowca, doktora Godwina Baxtera (Willem",
-      "poster": "https://image.tmdb.org/t/p/w500/avGy3y80hhM9D6wfXXOuzEKIME0.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/zh6IdheEYinU4TPtorWsjx6qPQE.jpg",
-      "releaseInfo": "2023",
-      "imdbRating": "7.7",
-      "genres": [
-        "Sci-Fi",
-        "Romans",
-        "Komedia"
-      ]
-    },
-    {
-      "id": "tt13429870",
-      "type": "movie",
-      "name": "Pies i Robot",
-      "posterShape": "poster",
-      "description": "Za oknem kolorowy, pełen życia i śmiechu Nowy Jork. Zwierzęta, tak jak ludzie, żyją swoimi sprawami, zakochują się, kłócą, znajdują przyjaciół – wszyscy z wyjątkiem Psa, który ze swojego mieszkania patrzy na zwariowane miasto ze smutkiem i",
-      "poster": "https://image.tmdb.org/t/p/w500/2UL8aZu39AzY9tde2mzGAYk9XBO.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/hIeEpk2w1dnC9ly9ZJwwbunH2Cx.jpg",
-      "releaseInfo": "2023",
-      "imdbRating": "7.6",
-      "genres": [
-        "Animacja",
-        "Dramat",
-        "Komedia",
-        "Sci-Fi"
-      ]
-    },
-    {
-      "id": "tt20969586",
-      "type": "movie",
-      "name": "Thunderbolts*",
-      "posterShape": "poster",
-      "description": "Grupa złoczyńców zostaje zrekrutowana przez rząd, aby wykonać tajną misję. Współpraca pod presją pokaże, czy złoczyńcy potrafią stać się bohaterami, zanim dosięgnie ich przeszłość.",
-      "poster": "https://image.tmdb.org/t/p/w500/5lUC0WJjwJtB5AO9v8NV6ZzfrIh.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/rthMuZfFv4fqEU4JVbgSW9wQ8rs.jpg",
-      "releaseInfo": "2025",
-      "imdbRating": "7.1",
-      "genres": [
-        "Akcja",
-        "Sci-Fi",
-        "Przygodowy"
-      ]
-    },
-    {
-      "id": "tt17526714",
-      "type": "movie",
-      "name": "Substancja",
-      "posterShape": "poster",
-      "description": "Zanikająca gwiazda decyduje się na zażycie narkotyku dostępnego na czarnym rynku – substancji replikującej komórki, która tymczasowo pozwala jej stać się młodszą, lepszą wersją siebie.",
-      "poster": "https://image.tmdb.org/t/p/w500/eDghsNBgWC5AtJ3BQ5ghQXKqXUC.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/9Whl7RAzes0oMaFAeSqD8ttN3fl.jpg",
-      "releaseInfo": "2024",
-      "imdbRating": "7.2",
-      "genres": [
-        "Horror",
-        "Sci-Fi"
-      ]
-    },
-    {
-      "id": "tt26915336",
-      "type": "movie",
-      "name": "Mars Express. Świat, który nadejdzie",
-      "posterShape": "poster",
-      "description": "W niedalekiej przyszłości prywatna detektywka Aline Ruby i pomagający jej android Carlos Rivera zostają wynajęci przez wpływowego biznesmena, aby wytropić niebezpiecznego hakera. Oboje trafiają na Marsa, gdzie wpadają na trop mrocznej zagad",
-      "poster": "https://image.tmdb.org/t/p/w500/uvjQetf2K2lwoy2Q1paVhvUma06.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/yIOw17XdfsoCaydtrkzlZBCcHk6.jpg",
-      "releaseInfo": "2023",
-      "imdbRating": "7.5",
-      "genres": [
-        "Animacja",
-        "Sci-Fi",
-        "Thriller"
-      ]
-    },
-    {
-      "id": "tt18412256",
-      "type": "movie",
-      "name": "Obcy. Romulus",
-      "posterShape": "poster",
-      "description": "Podczas przeszukiwania głębin opuszczonej stacji kosmicznej grupa młodych kolonizatorów kosmosu staje twarzą w twarz z najbardziej przerażającą formą życia we wszechświecie.",
-      "poster": "https://image.tmdb.org/t/p/w500/6FsZvai0QZDdtOf2ideSRUZZyg.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/iYqSQaWDttQIQzsxg9xHyg0bttG.jpg",
-      "releaseInfo": "2024",
-      "imdbRating": "7.1",
-      "genres": [
-        "Horror",
-        "Sci-Fi"
       ]
     },
     {
