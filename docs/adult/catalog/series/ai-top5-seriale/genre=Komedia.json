@@ -1,41 +1,11 @@
 {
   "metas": [
     {
-      "id": "tt14403178",
-      "type": "series",
-      "name": "Awantura",
-      "posterShape": "poster",
-      "description": "✨ AI Pick: Głęboko psychologiczny, mroczny dramat o zderzeniu dwóch skrajnych osobowości i konsekwencjach eskalacji konfliktu.\n\n[W trakcie · 2 sez.]\n\nIncydent przemocy drogowej między sfrustrowanym pracownikiem fizycznym i niespełnioną bizneswoman wywołuje konflikt, który stopniowo wyciąga z nich to, co najgorsze.",
-      "poster": "https://image.tmdb.org/t/p/w500/25ih0Xq2zWbxhhKxwhvswKYQyEr.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/2VHbof9yaNhovEnaancBkXEULCT.jpg",
-      "releaseInfo": "2023",
-      "imdbRating": "8.0",
-      "genres": [
-        "Komedia",
-        "Dramat"
-      ]
-    },
-    {
-      "id": "tt10802170",
-      "type": "series",
-      "name": "Próba generalna",
-      "posterShape": "poster",
-      "description": "✨ AI Pick: Gryząca, błyskotliwa satyra i eksperyment społeczny Nathana Fieldera o ludzkiej naturze i kontroli.\n\n[W trakcie · 2 sez.]\n\nNathan Fielder powraca do telewizji z nowym serialem, który bada, jak daleko może się posunąć jeden człowiek, aby zmniejszyć niepewność codziennego życia.",
-      "poster": "https://image.tmdb.org/t/p/w500/nhDQEjc0IZvb0JbVhHM9dUryiLn.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/tMG8CERbBIGmDAGm5IetMy5m8hF.jpg",
-      "releaseInfo": "2022",
-      "imdbRating": "8.5",
-      "genres": [
-        "Komedia",
-        "Dokumentalny"
-      ]
-    },
-    {
       "id": "tt13210838",
       "type": "series",
       "name": "Dżentelmeni",
       "posterShape": "poster",
-      "description": "✨ AI Pick: Błyskotliwy dramat przestępczy Guy Ritchiego ze skomplikowanymi, moralnie dwuznacznymi bohaterami półświatka.\n\n[W trakcie · 3 sez.]\n\nKiedy arystokrata Eddie dziedziczy rodzinną posiadłość, odkrywa, że jest ona siedzibą narkotykowego imperium, a jego właściciele nigdzie się nie wybierają.",
+      "description": "✨ AI Pick: Stylowe, mroczne kino gangsterskie z wieloma wątkami kryminalnymi i wyrazistymi postaciami.\n\n[W trakcie · 3 sez.]\n\nKiedy arystokrata Eddie dziedziczy rodzinną posiadłość, odkrywa, że jest ona siedzibą narkotykowego imperium, a jego właściciele nigdzie się nie wybierają.",
       "poster": "https://image.tmdb.org/t/p/w500/uNr3wjTfyLBtK8g7IovVk5Lnaz7.jpg",
       "background": "https://image.tmdb.org/t/p/w1280/yG1wltFmkX5c5ocACKfpX0tp3SY.jpg",
       "releaseInfo": "2024",
@@ -47,11 +17,26 @@
       ]
     },
     {
+      "id": "tt14403178",
+      "type": "series",
+      "name": "Awantura",
+      "posterShape": "poster",
+      "description": "✨ AI Pick: Słodko-gorzki dramat psychologiczny ukazujący skutki tłumionej agresji i frustracji.\n\n[W trakcie · 2 sez.]\n\nIncydent przemocy drogowej między sfrustrowanym pracownikiem fizycznym i niespełnioną bizneswoman wywołuje konflikt, który stopniowo wyciąga z nich to, co najgorsze.",
+      "poster": "https://image.tmdb.org/t/p/w500/25ih0Xq2zWbxhhKxwhvswKYQyEr.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/2VHbof9yaNhovEnaancBkXEULCT.jpg",
+      "releaseInfo": "2023",
+      "imdbRating": "8.0",
+      "genres": [
+        "Komedia",
+        "Dramat"
+      ]
+    },
+    {
       "id": "tt27846061",
       "type": "series",
       "name": "Ludwig",
       "posterShape": "poster",
-      "description": "✨ AI Pick: Inteligentny kryminał z wybitnym warsztatem, śledzący samotnika rozwiązującego zbrodnie w poszukiwaniu brata.\n\n[W trakcie · 2 sez.]\n\nJohn Taylor żyje w cichej samotności, projektując łamigłówki pod pseudonimem \"Ludwig\". Kiedy jego identyczny bliźniak, James, znika z powierzchni ziemi, John przejmuje tożsamość brata, aby odkryć jego miejsce pobytu.",
+      "description": "✨ AI Pick: Przemyślany brytyjski kryminał z zagadką detektywistyczną i zniuansowanym bohaterem.\n\n[W trakcie · 2 sez.]\n\nJohn Taylor żyje w cichej samotności, projektując łamigłówki pod pseudonimem \"Ludwig\". Kiedy jego identyczny bliźniak, James, znika z powierzchni ziemi, John przejmuje tożsamość brata, aby odkryć jego miejsce pobytu.",
       "poster": "https://image.tmdb.org/t/p/w500/6xpAG4tJKhRT6y2Uxw2nAJareoQ.jpg",
       "background": "https://image.tmdb.org/t/p/w1280/9HQnJdzu92M81huqyT9jQQyaU6P.jpg",
       "releaseInfo": "2024",
@@ -60,104 +45,6 @@
         "Tajemnica",
         "Kryminał",
         "Dramat",
-        "Komedia"
-      ]
-    },
-    {
-      "id": "tt31137273",
-      "type": "series",
-      "name": "Margo jest spłukana",
-      "posterShape": "poster",
-      "description": "[W trakcie · 1 sez.]\n\nAspirująca pisarka Margo Millet zachodzi w ciążę, przez co musi rzucić studia i stawić czoła problemom finansowym. Kiedy jednak w jej życiu zjawia się jej ojciec, były zawodowy zapaśnik, z którym nie miała kontaktu, Margo odkrywa zaskakując",
-      "poster": "https://image.tmdb.org/t/p/w500/nxaVzwFUIGPdjrMNuAOwnNXzUQW.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/r1lGjwTRF0RGYFHzvt3SupArmRy.jpg",
-      "releaseInfo": "2026",
-      "imdbRating": "7.3",
-      "genres": [
-        "Dramat",
-        "Komedia"
-      ]
-    },
-    {
-      "id": "tt13624052",
-      "type": "series",
-      "name": "Niepokonani",
-      "posterShape": "poster",
-      "description": "[Miniserial · 8 odc.]\n\nFinałowy mecz wprowadza spore zamieszanie w życiu ośmiorga bohaterów.",
-      "poster": "https://image.tmdb.org/t/p/w500/wQK7H0q41U7CmHyJlOsgtIm1x54.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/l3RyxkgMEm6E4D1uZDwQfi0P9TK.jpg",
-      "releaseInfo": "2025",
-      "imdbRating": "8.0",
-      "genres": [
-        "Animacja",
-        "Komedia",
-        "Dramat",
-        "Familijny"
-      ]
-    },
-    {
-      "id": "tt38821531",
-      "type": "series",
-      "name": "Moje 3 grosze",
-      "posterShape": "poster",
-      "description": "[Miniserial · 8 odc.]\n\nGdy Dzikus zadziera z gangsterami, Zero i jego przyjaciele postanawiają razem pomóc koledze, choć ledwie sobie radzą z własnym życiem.",
-      "poster": "https://image.tmdb.org/t/p/w500/shZKtVrBDS5tAFPp0yXLzdxVIyY.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/paQMPDcFDbuHT5noXwJsmIflHYN.jpg",
-      "releaseInfo": "2026",
-      "imdbRating": "8.3",
-      "genres": [
-        "Animacja",
-        "Komedia",
-        "Dramat",
-        "Kryminał"
-      ]
-    },
-    {
-      "id": "tt32604054",
-      "type": "series",
-      "name": "Zwyczajny Serial: Zaginione Taśmy",
-      "posterShape": "poster",
-      "description": "[W trakcie · 1 sez.]\n\n\"Zaginione taśmy\" odsłaniają niepublikowane, pełne chaosu i humoru przygody Mordechaja, Rigby'ego, Atlety, Papcia i reszty ekipy, pokazując ich najbardziej szalone i tajemnicze historie.",
-      "poster": "https://image.tmdb.org/t/p/w500/ceKQFwc2E63FsfboSPKPGGeV9vo.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/43Tu4TnFO57R6eK6XUBFGJrazrZ.jpg",
-      "releaseInfo": "2026",
-      "imdbRating": "8.7",
-      "genres": [
-        "Animacja",
-        "Komedia",
-        "Akcja i Przygoda",
-        "Sci-Fi & Fantasy"
-      ]
-    },
-    {
-      "id": "tt7216636",
-      "type": "series",
-      "name": "Hazbin Hotel",
-      "posterShape": "poster",
-      "description": "[W trakcie · 5 sez.]\n\nCharlie Gwiazda Zaranna, księżniczka Piekieł, próbuje przekonać anioły i demony, że dusze da się odkupić. Śpiewaj i przeklinaj do wtóru tej animowanej muzycznej komedii dla dorosłych, która opowiada o drugiej szansie.",
-      "poster": "https://image.tmdb.org/t/p/w500/aVYHMW8pdzJ9qG1OGRMKyGy9xor.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/9K6QtLqyocVHgIZe4yqCIl1q2ZR.jpg",
-      "releaseInfo": "2024",
-      "imdbRating": "7.6",
-      "genres": [
-        "Animacja",
-        "Komedia",
-        "Dramat",
-        "Sci-Fi & Fantasy"
-      ]
-    },
-    {
-      "id": "tt20859904",
-      "type": "series",
-      "name": "Beavis i Butt-head",
-      "posterShape": "poster",
-      "description": "[W trakcie · 4 sez.]\n\nBeavis i Butt-Head kontynuuje losy dwóch głupkowatych nastolatków, którzy wciąż mieszkają w małym miasteczku, prowadząc absurdalne rozmowy i komentując współczesną kulturę. Serial porusza współczesne tematy, takie jak media społecznościowe",
-      "poster": "https://image.tmdb.org/t/p/w500/75am8jsmRHHcpIPkm4RyrMn851A.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/j9K1F7lWLHk0BsdDYRgP9V68HUm.jpg",
-      "releaseInfo": "2022",
-      "imdbRating": "8.4",
-      "genres": [
-        "Animacja",
         "Komedia"
       ]
     },
@@ -179,6 +66,38 @@
       ]
     },
     {
+      "id": "tt10802170",
+      "type": "series",
+      "name": "Próba generalna",
+      "posterShape": "poster",
+      "description": "[W trakcie · 2 sez.]\n\nNathan Fielder powraca do telewizji z nowym serialem, który bada, jak daleko może się posunąć jeden człowiek, aby zmniejszyć niepewność codziennego życia.",
+      "poster": "https://image.tmdb.org/t/p/w500/nhDQEjc0IZvb0JbVhHM9dUryiLn.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/tMG8CERbBIGmDAGm5IetMy5m8hF.jpg",
+      "releaseInfo": "2022",
+      "imdbRating": "8.5",
+      "genres": [
+        "Komedia",
+        "Dokumentalny"
+      ]
+    },
+    {
+      "id": "tt32604054",
+      "type": "series",
+      "name": "Zwyczajny Serial: Zaginione Taśmy",
+      "posterShape": "poster",
+      "description": "[W trakcie · 1 sez.]\n\n\"Zaginione taśmy\" odsłaniają niepublikowane, pełne chaosu i humoru przygody Mordechaja, Rigby'ego, Atlety, Papcia i reszty ekipy, pokazując ich najbardziej szalone i tajemnicze historie.",
+      "poster": "https://image.tmdb.org/t/p/w500/ceKQFwc2E63FsfboSPKPGGeV9vo.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/43Tu4TnFO57R6eK6XUBFGJrazrZ.jpg",
+      "releaseInfo": "2026",
+      "imdbRating": "8.7",
+      "genres": [
+        "Animacja",
+        "Komedia",
+        "Akcja i Przygoda",
+        "Sci-Fi & Fantasy"
+      ]
+    },
+    {
       "id": "tt40197357",
       "type": "series",
       "name": "Hoży doktorzy - powrót",
@@ -190,6 +109,57 @@
       "imdbRating": "8.2",
       "genres": [
         "Komedia"
+      ]
+    },
+    {
+      "id": "tt7216636",
+      "type": "series",
+      "name": "Hazbin Hotel",
+      "posterShape": "poster",
+      "description": "[W trakcie · 5 sez.]\n\nCharlie Gwiazda Zaranna, księżniczka Piekieł, próbuje przekonać anioły i demony, że dusze da się odkupić. Śpiewaj i przeklinaj do wtóru tej animowanej muzycznej komedii dla dorosłych, która opowiada o drugiej szansie.",
+      "poster": "https://image.tmdb.org/t/p/w500/aVYHMW8pdzJ9qG1OGRMKyGy9xor.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/9K6QtLqyocVHgIZe4yqCIl1q2ZR.jpg",
+      "releaseInfo": "2024",
+      "imdbRating": "7.6",
+      "genres": [
+        "Animacja",
+        "Komedia",
+        "Dramat",
+        "Sci-Fi & Fantasy"
+      ]
+    },
+    {
+      "id": "tt38821531",
+      "type": "series",
+      "name": "Moje 3 grosze",
+      "posterShape": "poster",
+      "description": "[Miniserial · 8 odc.]\n\nGdy Dzikus zadziera z gangsterami, Zero i jego przyjaciele postanawiają razem pomóc koledze, choć ledwie sobie radzą z własnym życiem.",
+      "poster": "https://image.tmdb.org/t/p/w500/shZKtVrBDS5tAFPp0yXLzdxVIyY.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/paQMPDcFDbuHT5noXwJsmIflHYN.jpg",
+      "releaseInfo": "2026",
+      "imdbRating": "8.3",
+      "genres": [
+        "Animacja",
+        "Komedia",
+        "Dramat",
+        "Kryminał"
+      ]
+    },
+    {
+      "id": "tt13624052",
+      "type": "series",
+      "name": "Niepokonani",
+      "posterShape": "poster",
+      "description": "[Miniserial · 8 odc.]\n\nFinałowy mecz wprowadza spore zamieszanie w życiu ośmiorga bohaterów.",
+      "poster": "https://image.tmdb.org/t/p/w500/wQK7H0q41U7CmHyJlOsgtIm1x54.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/l3RyxkgMEm6E4D1uZDwQfi0P9TK.jpg",
+      "releaseInfo": "2025",
+      "imdbRating": "8.0",
+      "genres": [
+        "Animacja",
+        "Komedia",
+        "Dramat",
+        "Familijny"
       ]
     },
     {
@@ -208,20 +178,33 @@
       ]
     },
     {
-      "id": "tt15248880",
+      "id": "tt20859904",
       "type": "series",
-      "name": "Pora na przygodę: Fionna i Cake",
+      "name": "Beavis i Butt-head",
       "posterShape": "poster",
-      "description": "[W trakcie · 2 sez.]\n\nFionna i Cake - z pomocą byłego Króla Lodu, Simona Petrikova - wyruszają w pełną przygód podróż do multiwersum.",
-      "poster": "https://image.tmdb.org/t/p/w500/k9HyoS3cVO03rG0RJTLneYhDdwv.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/vRAM2el4bAygzUWfwXdt34E71Ee.jpg",
-      "releaseInfo": "2023",
-      "imdbRating": "8.6",
+      "description": "[W trakcie · 4 sez.]\n\nBeavis i Butt-Head kontynuuje losy dwóch głupkowatych nastolatków, którzy wciąż mieszkają w małym miasteczku, prowadząc absurdalne rozmowy i komentując współczesną kulturę. Serial porusza współczesne tematy, takie jak media społecznościowe",
+      "poster": "https://image.tmdb.org/t/p/w500/75am8jsmRHHcpIPkm4RyrMn851A.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/j9K1F7lWLHk0BsdDYRgP9V68HUm.jpg",
+      "releaseInfo": "2022",
+      "imdbRating": "8.4",
       "genres": [
         "Animacja",
-        "Akcja i Przygoda",
-        "Komedia",
-        "Sci-Fi & Fantasy"
+        "Komedia"
+      ]
+    },
+    {
+      "id": "tt31137273",
+      "type": "series",
+      "name": "Margo jest spłukana",
+      "posterShape": "poster",
+      "description": "[W trakcie · 1 sez.]\n\nAspirująca pisarka Margo Millet zachodzi w ciążę, przez co musi rzucić studia i stawić czoła problemom finansowym. Kiedy jednak w jej życiu zjawia się jej ojciec, były zawodowy zapaśnik, z którym nie miała kontaktu, Margo odkrywa zaskakując",
+      "poster": "https://image.tmdb.org/t/p/w500/nxaVzwFUIGPdjrMNuAOwnNXzUQW.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/r1lGjwTRF0RGYFHzvt3SupArmRy.jpg",
+      "releaseInfo": "2026",
+      "imdbRating": "7.3",
+      "genres": [
+        "Dramat",
+        "Komedia"
       ]
     },
     {
@@ -259,21 +242,6 @@
       ]
     },
     {
-      "id": "tt23649128",
-      "type": "series",
-      "name": "Studio",
-      "posterShape": "poster",
-      "description": "[W trakcie · 2 sez.]\n\nSeth Rogen wciela się w rolę nowo mianowanego szefa studia filmowego. Rozpaczliwie pragnąc akceptacji gwiazd, wraz ze swoim zespołem wykonawczym w Continental Studios musi pogodzić wymagania korporacyjne z twórczymi ambicjami, aby ocalić zn",
-      "poster": "https://image.tmdb.org/t/p/w500/4zPB5pRYR3Y5DJMap1Mo1wISHWZ.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/qqqo3P0txcP5ES3ZQ7YR4SmUwam.jpg",
-      "releaseInfo": "2025",
-      "imdbRating": "8.0",
-      "genres": [
-        "Komedia",
-        "Dramat"
-      ]
-    },
-    {
       "id": "tt27440006",
       "type": "series",
       "name": "Świat mnie nie pokona",
@@ -285,6 +253,21 @@
       "imdbRating": "8.0",
       "genres": [
         "Animacja",
+        "Komedia",
+        "Dramat"
+      ]
+    },
+    {
+      "id": "tt14362262",
+      "type": "series",
+      "name": "Szara eminencja",
+      "posterShape": "poster",
+      "description": "[W trakcie · 4 sez.]\n\nGuillermo Francella w roli Elisea, dozorcy ekskluzywnego apartamentowca. Choć pozornie uprzejmy i potulny, Eliseo uważa się za wszechmogącą postać w tej wspólnocie. Miesza się w sprawy lokatorów i pociąga za sznurki według uznania. Zależy m",
+      "poster": "https://image.tmdb.org/t/p/w500/auLfPWNMfQTeByx7mH5dwTzfALo.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/9500oMhworfyr2lWrkZ4F2rJtgh.jpg",
+      "releaseInfo": "2022",
+      "imdbRating": "8.0",
+      "genres": [
         "Komedia",
         "Dramat"
       ]
@@ -306,18 +289,19 @@
       ]
     },
     {
-      "id": "tt14362262",
+      "id": "tt10611608",
       "type": "series",
-      "name": "Szara eminencja",
+      "name": "Filuś i Kubuś",
       "posterShape": "poster",
-      "description": "[W trakcie · 4 sez.]\n\nGuillermo Francella w roli Elisea, dozorcy ekskluzywnego apartamentowca. Choć pozornie uprzejmy i potulny, Eliseo uważa się za wszechmogącą postać w tej wspólnocie. Miesza się w sprawy lokatorów i pociąga za sznurki według uznania. Zależy m",
-      "poster": "https://image.tmdb.org/t/p/w500/auLfPWNMfQTeByx7mH5dwTzfALo.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/9500oMhworfyr2lWrkZ4F2rJtgh.jpg",
+      "description": "[Zakończony · 3 sez.]\n\nOparty na popularnej grze komputerowej serial animowany, w którym impulsywny Filuś i jego uległy brat Kubuś co rusz pakują się w nowe kłopoty.",
+      "poster": "https://image.tmdb.org/t/p/w500/l6nGUyxKCi7ODvyfc8qQShliVEd.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/hdA9Tz16tfwfW1k7x66APoLrkdk.jpg",
       "releaseInfo": "2022",
-      "imdbRating": "8.0",
+      "imdbRating": "7.4",
       "genres": [
+        "Animacja",
         "Komedia",
-        "Dramat"
+        "Familijny"
       ]
     },
     {
@@ -350,6 +334,20 @@
       ]
     },
     {
+      "id": "tt14824792",
+      "type": "series",
+      "name": "ted",
+      "posterShape": "poster",
+      "description": "[Zakończony · 2 sez.]\n\nGdy chwila sławy mija, Ted, wulgarny miś pluszowy, wprowadza się z powrotem do najlepszego przyjaciela Johna, który mieszka w skromnym mieszkaniu w Bostonie.",
+      "poster": "https://image.tmdb.org/t/p/w500/cPn71YFDENH0JkWUezlsLyWmLfN.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/xaiKpxuf9YGuTsqpdK5HSbD8M8f.jpg",
+      "releaseInfo": "2024",
+      "imdbRating": "7.9",
+      "genres": [
+        "Komedia"
+      ]
+    },
+    {
       "id": "tt26545971",
       "type": "series",
       "name": "Hanno ucciso l'Uomo Ragno - La leggendaria storia degli 883",
@@ -363,20 +361,6 @@
         "Komedia",
         "Dramat",
         "Dokumentalny"
-      ]
-    },
-    {
-      "id": "tt14824792",
-      "type": "series",
-      "name": "ted",
-      "posterShape": "poster",
-      "description": "[Zakończony · 2 sez.]\n\nGdy chwila sławy mija, Ted, wulgarny miś pluszowy, wprowadza się z powrotem do najlepszego przyjaciela Johna, który mieszka w skromnym mieszkaniu w Bostonie.",
-      "poster": "https://image.tmdb.org/t/p/w500/cPn71YFDENH0JkWUezlsLyWmLfN.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/xaiKpxuf9YGuTsqpdK5HSbD8M8f.jpg",
-      "releaseInfo": "2024",
-      "imdbRating": "7.9",
-      "genres": [
-        "Komedia"
       ]
     },
     {
@@ -411,18 +395,19 @@
       ]
     },
     {
-      "id": "tt31710249",
+      "id": "tt17543592",
       "type": "series",
-      "name": "Mistrz kija",
+      "name": "Will Trent",
       "posterShape": "poster",
-      "description": "[W trakcie · 2 sez.]\n\nPryce Cahill zmierzał ku golfowej wielkości, gdy załamanie nerwowe na polu golfowym zakończyło jego karierę. Teraz, walcząc o utrzymanie się na powierzchni, poświęca się całkowicie, by zostać mentorem Santiego, nastoletniego golfisty o ogro",
-      "poster": "https://image.tmdb.org/t/p/w500/qo6u8apBMNNiNTQyAJSCJaQWIbM.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/pr1vZU0cxyWEtrXSaozLZiLFfxr.jpg",
-      "releaseInfo": "2025",
-      "imdbRating": "7.3",
+      "description": "[W trakcie · 5 sez.]\n\nAgent specjalny Will Trent z Biura Śledczego Georgii (GBI) po narodzinach został porzucony i musiał przejść przez trudny okres dojrzewania w przeciążonym systemie opieki zastępczej w Atlancie. Jednak teraz, wiedziony determinacją, by wykorz",
+      "poster": "https://image.tmdb.org/t/p/w500/qG5O46gUxxYGImld03tl2zLhvrg.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/9pGzG5CYx2XM8JFFQvMk9Z3z9ze.jpg",
+      "releaseInfo": "2023",
+      "imdbRating": "7.7",
       "genres": [
-        "Komedia",
-        "Dramat"
+        "Kryminał",
+        "Dramat",
+        "Komedia"
       ]
     },
     {
@@ -440,19 +425,18 @@
       ]
     },
     {
-      "id": "tt17543592",
+      "id": "tt31710249",
       "type": "series",
-      "name": "Will Trent",
+      "name": "Mistrz kija",
       "posterShape": "poster",
-      "description": "[W trakcie · 5 sez.]\n\nAgent specjalny Will Trent z Biura Śledczego Georgii (GBI) po narodzinach został porzucony i musiał przejść przez trudny okres dojrzewania w przeciążonym systemie opieki zastępczej w Atlancie. Jednak teraz, wiedziony determinacją, by wykorz",
-      "poster": "https://image.tmdb.org/t/p/w500/qG5O46gUxxYGImld03tl2zLhvrg.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/9pGzG5CYx2XM8JFFQvMk9Z3z9ze.jpg",
-      "releaseInfo": "2023",
-      "imdbRating": "7.7",
+      "description": "[W trakcie · 2 sez.]\n\nPryce Cahill zmierzał ku golfowej wielkości, gdy załamanie nerwowe na polu golfowym zakończyło jego karierę. Teraz, walcząc o utrzymanie się na powierzchni, poświęca się całkowicie, by zostać mentorem Santiego, nastoletniego golfisty o ogro",
+      "poster": "https://image.tmdb.org/t/p/w500/qo6u8apBMNNiNTQyAJSCJaQWIbM.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/2Bt2uXrIOQASBAsni2AGGqCCF14.jpg",
+      "releaseInfo": "2025",
+      "imdbRating": "7.3",
       "genres": [
-        "Kryminał",
-        "Dramat",
-        "Komedia"
+        "Komedia",
+        "Dramat"
       ]
     },
     {
@@ -495,6 +479,21 @@
       "background": "https://image.tmdb.org/t/p/w1280/zzMmUE7aRRtHR9GL90zrtvlqXlm.jpg",
       "releaseInfo": "2023",
       "imdbRating": "6.9",
+      "genres": [
+        "Komedia",
+        "Dramat"
+      ]
+    },
+    {
+      "id": "tt19500224",
+      "type": "series",
+      "name": "Based on a True Story",
+      "posterShape": "poster",
+      "description": "[Anulowany · 2 sez.]\n\nAgentka nieruchomości, były gwiazdor tenisa oraz zwykły hydraulik próbują zarobić na podcaście true crime.",
+      "poster": "https://image.tmdb.org/t/p/w500/5xPLk78TFStBi1dQAlG2mnoSK60.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/yVWlvUHX02ARZte4aBep6GPkkck.jpg",
+      "releaseInfo": "2023",
+      "imdbRating": "7.1",
       "genres": [
         "Komedia",
         "Dramat"

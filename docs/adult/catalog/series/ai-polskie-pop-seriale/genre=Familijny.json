@@ -1,6 +1,38 @@
 {
   "metas": [
     {
+      "id": "tt0486172",
+      "type": "series",
+      "name": "Opowiadania Muminków",
+      "posterShape": "poster",
+      "description": "[Zakończony · 1 sez.]\n\nPolski serial animowany powstały latach 1977-1982 w łódzkim studiu Se-ma-for na podstawie scenariuszy napisanych przez Marię Kossakowską i Lucjana Dembińskiego, opartych na cyklu powieści Tove Jansson.",
+      "poster": "https://image.tmdb.org/t/p/w500/bstIS2OlK3AfkwWviZJDFUr7AeK.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/rdGan3JnMvDmyuyVKAYR5yccEhc.jpg",
+      "releaseInfo": "1978",
+      "imdbRating": "7.3",
+      "genres": [
+        "Animacja",
+        "Familijny",
+        "Sci-Fi & Fantasy"
+      ]
+    },
+    {
+      "id": "tt36895254",
+      "type": "series",
+      "name": "Akademia Pana Kleksa: wersja rozszerzona",
+      "posterShape": "poster",
+      "description": "[Miniserial · 5 odc.]\n\nDwunastolatka przeżywa przygodę życia, gdy odkrywa czarodziejskie korzenie swojej rodziny i otrzymuje niezwykłe zaproszenie do akademii magii!",
+      "poster": "https://image.tmdb.org/t/p/w500/pR63pMcvJyiT7k7f8N0HA8NjP7X.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/l4KlqcpdloNOvGge0ZKeGDu8ZQO.jpg",
+      "releaseInfo": "2024",
+      "imdbRating": "7.5",
+      "genres": [
+        "Familijny",
+        "Akcja i Przygoda",
+        "Sci-Fi & Fantasy"
+      ]
+    },
+    {
       "id": "tt0482076",
       "type": "series",
       "name": "Niania",
@@ -76,21 +108,6 @@
         "Sci-Fi & Fantasy",
         "Komedia",
         "Akcja i Przygoda"
-      ]
-    },
-    {
-      "id": "tt0069104",
-      "type": "series",
-      "name": "Podróż za jeden uśmiech",
-      "posterShape": "poster",
-      "description": "[Miniserial · 7 odc.]\n\nBohaterami są dwaj kuzyni, Duduś i Poldek. Po zakończeniu roku szkolnego wyjeżdżają na wakacje nad morze. Ojciec Poldka musi pilnie wyjechać służbowo, a ciotka Ania wybiera w ostatniej chwili wyjazd z ukochanym – chłopcy ruszą w podróż sami",
-      "poster": "https://image.tmdb.org/t/p/w500/rUPb2qjhACCOr27k33hqkZptgpr.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/a5WMZIPN1KljiPbJJgsZ0fQFa3i.jpg",
-      "releaseInfo": "1972",
-      "imdbRating": "7.4",
-      "genres": [
-        "Akcja i Przygoda",
-        "Familijny"
       ]
     }
   ]

@@ -17,20 +17,19 @@
       ]
     },
     {
-      "id": "tt2861424",
+      "id": "tt4574334",
       "type": "series",
-      "name": "Rick i Morty",
+      "name": "Stranger Things",
       "posterShape": "poster",
-      "description": "[W trakcie · 9 sez.]\n\nGłównymi bohaterami są dziadek i wnuczek. Dziadek, Rick, to szalony wynalazca, który podróżuje przez odległe światy z taką swobodą, z jaką inni dziadkowie spacerują po parku. Wnuczek, Morty, to zwykły dzieciak, zakochany w koleżance z klasy",
-      "poster": "https://image.tmdb.org/t/p/w500/uoWZzv4ZAE3va25VmscOjymXr2o.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/iFOkrSrJRwE27PwbyQeYLlMJXzw.jpg",
-      "releaseInfo": "2013",
-      "imdbRating": "9.0",
+      "description": "[Zakończony · 5 sez.]\n\nW małym miasteczku znika chłopiec. Wkrótce mieszkańcy odkrywają tajemnicę sekretnych eksperymentów, przerażających sił nadprzyrodzonych i małej dziwnej dziewczynki.",
+      "poster": "https://image.tmdb.org/t/p/w500/uOOtwVbSr4QDjAGIifLDwpb2Pdl.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/9P4IIMYY3HifqeruZq0ZZ9g7YUi.jpg",
+      "releaseInfo": "2016",
+      "imdbRating": "8.6",
       "genres": [
-        "Animacja",
-        "Komedia",
-        "Sci-Fi & Fantasy",
-        "Akcja i Przygoda"
+        "Akcja i Przygoda",
+        "Tajemnica",
+        "Sci-Fi & Fantasy"
       ]
     },
     {
@@ -51,35 +50,20 @@
       ]
     },
     {
-      "id": "tt0056751",
+      "id": "tt2861424",
       "type": "series",
-      "name": "Doctor Who",
+      "name": "Rick i Morty",
       "posterShape": "poster",
-      "description": "[Zakończony · 26 sez.]\n\nBrytyjski serial science fiction produkowany przez BBC. Tajemniczy, dziwaczny osobnik przedstawiającym się po prostu jako Doktor podróżuje w czasie i przestrzeni za pomocą urządzenia o nazwie T.A.R.D.I.S., które z kolei zakamuflowane jest w",
-      "poster": "https://image.tmdb.org/t/p/w500/xinqAmYrZ1TEwowcQhgTkZVtVE0.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/8VWgyQjExeMgeg6Qzv6agduMU1A.jpg",
-      "releaseInfo": "1963",
-      "imdbRating": "8.4",
+      "description": "[W trakcie · 9 sez.]\n\nGłównymi bohaterami są dziadek i wnuczek. Dziadek, Rick, to szalony wynalazca, który podróżuje przez odległe światy z taką swobodą, z jaką inni dziadkowie spacerują po parku. Wnuczek, Morty, to zwykły dzieciak, zakochany w koleżance z klasy",
+      "poster": "https://image.tmdb.org/t/p/w500/uoWZzv4ZAE3va25VmscOjymXr2o.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/iFOkrSrJRwE27PwbyQeYLlMJXzw.jpg",
+      "releaseInfo": "2013",
+      "imdbRating": "9.0",
       "genres": [
-        "Dramat",
-        "Akcja i Przygoda",
-        "Sci-Fi & Fantasy"
-      ]
-    },
-    {
-      "id": "tt4574334",
-      "type": "series",
-      "name": "Stranger Things",
-      "posterShape": "poster",
-      "description": "[Zakończony · 5 sez.]\n\nW małym miasteczku znika chłopiec. Wkrótce mieszkańcy odkrywają tajemnicę sekretnych eksperymentów, przerażających sił nadprzyrodzonych i małej dziwnej dziewczynki.",
-      "poster": "https://image.tmdb.org/t/p/w500/uOOtwVbSr4QDjAGIifLDwpb2Pdl.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/9P4IIMYY3HifqeruZq0ZZ9g7YUi.jpg",
-      "releaseInfo": "2016",
-      "imdbRating": "8.6",
-      "genres": [
-        "Akcja i Przygoda",
-        "Tajemnica",
-        "Sci-Fi & Fantasy"
+        "Animacja",
+        "Komedia",
+        "Sci-Fi & Fantasy",
+        "Akcja i Przygoda"
       ]
     },
     {
@@ -100,6 +84,22 @@
       ]
     },
     {
+      "id": "tt0436992",
+      "type": "series",
+      "name": "Doktor Who",
+      "posterShape": "poster",
+      "description": "[Zakończony · 13 sez.]\n\nRose Tyler pracuje w domu towarowym w Londynie. Prowadzi monotonne, przeciętne życie, do momentu, w którym manekiny sklepowe próbują ją zabić. Ratuje ją nieznajomy, który nazywa siebie Doktorem. Rose zaintrygowana nieznajomym bez namysłu po",
+      "poster": "https://image.tmdb.org/t/p/w500/lHfmc6d8pOVFrD0eOKPiDbjeucG.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/vcFW09U4834DyFOeRZpsx9x1D3S.jpg",
+      "releaseInfo": "2005",
+      "imdbRating": "8.5",
+      "genres": [
+        "Akcja i Przygoda",
+        "Dramat",
+        "Sci-Fi & Fantasy"
+      ]
+    },
+    {
       "id": "tt7631058",
       "type": "series",
       "name": "Władca Pierścieni: Pierścienie Władzy",
@@ -112,38 +112,6 @@
       "genres": [
         "Akcja i Przygoda",
         "Sci-Fi & Fantasy"
-      ]
-    },
-    {
-      "id": "tt0149460",
-      "type": "series",
-      "name": "Futurama",
-      "posterShape": "poster",
-      "description": "[Zakończony · 11 sez.]\n\nPhilip J. Fry przez przypadek hibernuje się i budzi w odległej przyszłości, gdzie poznaje krewnego, profesora Hubert J. Farnswortha, który postanawia zatrudnić chłopaka jako kuriera.",
-      "poster": "https://image.tmdb.org/t/p/w500/eM8bbTn8C8vUwwS6upzzm7gX31u.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/4xKG4S1IyLIglHbCYGJDsptgQNh.jpg",
-      "releaseInfo": "1999",
-      "imdbRating": "8.5",
-      "genres": [
-        "Animacja",
-        "Komedia",
-        "Sci-Fi & Fantasy"
-      ]
-    },
-    {
-      "id": "tt6741278",
-      "type": "series",
-      "name": "NIEZWYCIĘŻONY",
-      "posterShape": "poster",
-      "description": "[W trakcie · 5 sez.]\n\nKiedy 17-letni Mark Grayson odziedzicza po ojcu supermoce, dołącza do niego w gronie najpotężniejszych superbohaterów na Ziemi. To spełnienie jego największych marzeń – ale wszystko zmienia się po pewnym wstrząsającym wydarzeniu.",
-      "poster": "https://image.tmdb.org/t/p/w500/lqUV2HyORKA4zdPCl7sGzgL9jXA.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/o5QLdLh4SDkY4yDncW0qTZXETdD.jpg",
-      "releaseInfo": "2021",
-      "imdbRating": "8.7",
-      "genres": [
-        "Animacja",
-        "Sci-Fi & Fantasy",
-        "Akcja i Przygoda"
       ]
     },
     {
@@ -178,22 +146,6 @@
       ]
     },
     {
-      "id": "tt0118276",
-      "type": "series",
-      "name": "Buffy: Postrach wampirów",
-      "posterShape": "poster",
-      "description": "[Zakończony · 7 sez.]\n\n16-letnia Buffy została „wybrana”. Jej przeznaczeniem jest zabijanie wampirów. Po przeprowadzce do małego, kalifornijskiego miasteczka Sunnydale chce rozpocząć nowe życie. Kłopot w tym że Sunnydale leży na tzw. Wrotach Piekieł, przez które",
-      "poster": "https://image.tmdb.org/t/p/w500/i5PNQ8RjBa2qLI2PlGR7tvOHAWI.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/lBmlLro9ZfY815ZXE5NKhYNxPRQ.jpg",
-      "releaseInfo": "1997",
-      "imdbRating": "8.3",
-      "genres": [
-        "Komedia",
-        "Dramat",
-        "Sci-Fi & Fantasy"
-      ]
-    },
-    {
       "id": "tt0106179",
       "type": "series",
       "name": "Z Archiwum X",
@@ -207,6 +159,22 @@
         "Tajemnica",
         "Sci-Fi & Fantasy",
         "Kryminał"
+      ]
+    },
+    {
+      "id": "tt0118276",
+      "type": "series",
+      "name": "Buffy: Postrach wampirów",
+      "posterShape": "poster",
+      "description": "[Zakończony · 7 sez.]\n\n16-letnia Buffy została „wybrana”. Jej przeznaczeniem jest zabijanie wampirów. Po przeprowadzce do małego, kalifornijskiego miasteczka Sunnydale chce rozpocząć nowe życie. Kłopot w tym że Sunnydale leży na tzw. Wrotach Piekieł, przez które",
+      "poster": "https://image.tmdb.org/t/p/w500/i5PNQ8RjBa2qLI2PlGR7tvOHAWI.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/lBmlLro9ZfY815ZXE5NKhYNxPRQ.jpg",
+      "releaseInfo": "1997",
+      "imdbRating": "8.3",
+      "genres": [
+        "Komedia",
+        "Dramat",
+        "Sci-Fi & Fantasy"
       ]
     },
     {
@@ -257,23 +225,6 @@
       ]
     },
     {
-      "id": "tt1710308",
-      "type": "series",
-      "name": "Zwyczajny serial",
-      "posterShape": "poster",
-      "description": "[Zakończony · 8 sez.]\n\nMordechaj i Rigbi to dwaj najlepsi kumple, którzy przenoszą problemy i nudy swojej szarej pracy do super miejsc.",
-      "poster": "https://image.tmdb.org/t/p/w500/8ASxUq1SqHAvZIblccBHTFr2nop.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/bhF63Jd90gRYyTHd4y5GCGA2vX6.jpg",
-      "releaseInfo": "2010",
-      "imdbRating": "8.6",
-      "genres": [
-        "Animacja",
-        "Komedia",
-        "Akcja i Przygoda",
-        "Sci-Fi & Fantasy"
-      ]
-    },
-    {
       "id": "tt1865718",
       "type": "series",
       "name": "Wodogrzmoty małe",
@@ -288,6 +239,23 @@
         "Akcja i Przygoda",
         "Tajemnica",
         "Familijny",
+        "Sci-Fi & Fantasy"
+      ]
+    },
+    {
+      "id": "tt1710308",
+      "type": "series",
+      "name": "Zwyczajny serial",
+      "posterShape": "poster",
+      "description": "[Zakończony · 8 sez.]\n\nMordechaj i Rigbi to dwaj najlepsi kumple, którzy przenoszą problemy i nudy swojej szarej pracy do super miejsc.",
+      "poster": "https://image.tmdb.org/t/p/w500/8ASxUq1SqHAvZIblccBHTFr2nop.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/bhF63Jd90gRYyTHd4y5GCGA2vX6.jpg",
+      "releaseInfo": "2010",
+      "imdbRating": "8.6",
+      "genres": [
+        "Animacja",
+        "Komedia",
+        "Akcja i Przygoda",
         "Sci-Fi & Fantasy"
       ]
     },
@@ -323,6 +291,21 @@
       ]
     },
     {
+      "id": "tt3107288",
+      "type": "series",
+      "name": "Flash",
+      "posterShape": "poster",
+      "description": "[Zakończony · 9 sez.]\n\nMłody naukowiec w wyniku eksplozji laboratorium i porażenia piorunem zostaje obdarzony niesamowitą szybkością, którą wykorzystuje do walki ze złem.",
+      "poster": "https://image.tmdb.org/t/p/w500/yZevl2vHQgmosfwUdVNzviIfaWS.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/gFkHcIh7iE5G0oVOgpmY8ONQjhl.jpg",
+      "releaseInfo": "2014",
+      "imdbRating": "7.4",
+      "genres": [
+        "Dramat",
+        "Sci-Fi & Fantasy"
+      ]
+    },
+    {
       "id": "tt1119644",
       "type": "series",
       "name": "Fringe: Na granicy światów",
@@ -351,21 +334,6 @@
       "genres": [
         "Dramat",
         "Tajemnica",
-        "Sci-Fi & Fantasy"
-      ]
-    },
-    {
-      "id": "tt3107288",
-      "type": "series",
-      "name": "Flash",
-      "posterShape": "poster",
-      "description": "[Zakończony · 9 sez.]\n\nMłody naukowiec w wyniku eksplozji laboratorium i porażenia piorunem zostaje obdarzony niesamowitą szybkością, którą wykorzystuje do walki ze złem.",
-      "poster": "https://image.tmdb.org/t/p/w500/yZevl2vHQgmosfwUdVNzviIfaWS.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/gFkHcIh7iE5G0oVOgpmY8ONQjhl.jpg",
-      "releaseInfo": "2014",
-      "imdbRating": "7.4",
-      "genres": [
-        "Dramat",
         "Sci-Fi & Fantasy"
       ]
     },

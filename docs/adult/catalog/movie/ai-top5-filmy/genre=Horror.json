@@ -1,26 +1,11 @@
 {
   "metas": [
     {
-      "id": "tt18412256",
-      "type": "movie",
-      "name": "Obcy. Romulus",
-      "posterShape": "poster",
-      "description": "✨ AI Pick: Klimatyczne kino grozy z elementami science-fiction w starym, mrocznym stylu.\n\nPodczas przeszukiwania głębin opuszczonej stacji kosmicznej grupa młodych kolonizatorów kosmosu staje twarzą w twarz z najbardziej przerażającą formą życia we wszechświecie.",
-      "poster": "https://image.tmdb.org/t/p/w500/6FsZvai0QZDdtOf2ideSRUZZyg.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/iYqSQaWDttQIQzsxg9xHyg0bttG.jpg",
-      "releaseInfo": "2024",
-      "imdbRating": "7.1",
-      "genres": [
-        "Horror",
-        "Sci-Fi"
-      ]
-    },
-    {
       "id": "tt7144666",
       "type": "movie",
       "name": "Czarny telefon",
       "posterShape": "poster",
-      "description": "✨ AI Pick: Duszny horror z elementami thrillera i psychologiczną głębią postaci.\n\nNieśmiały, ale sprytny 13–letni Finney Shaw zostaje uprowadzony przez sadystycznego zabójcę i uwięziony w dźwiękoszczelnej piwnicy, gdzie krzyki na nic się nie zdadzą. Kiedy odłączony od kabla telefon powieszony na ścianie piwnicy zaczyna d",
+      "description": "✨ AI Pick: Mroczny thriller psychologiczny z elementami grozy o uwięzionym chłopcu.\n\nNieśmiały, ale sprytny 13–letni Finney Shaw zostaje uprowadzony przez sadystycznego zabójcę i uwięziony w dźwiękoszczelnej piwnicy, gdzie krzyki na nic się nie zdadzą. Kiedy odłączony od kabla telefon powieszony na ścianie piwnicy zaczyna d",
       "poster": "https://image.tmdb.org/t/p/w500/bXhs4x9FNbOOWqDZwiODbAdkcTd.jpg",
       "background": "https://image.tmdb.org/t/p/w1280/AfvIjhDu9p64jKcmohS4hsPG95Q.jpg",
       "releaseInfo": "2022",
@@ -31,15 +16,15 @@
       ]
     },
     {
-      "id": "tt17526714",
+      "id": "tt18412256",
       "type": "movie",
-      "name": "Substancja",
+      "name": "Obcy. Romulus",
       "posterShape": "poster",
-      "description": "Zanikająca gwiazda decyduje się na zażycie narkotyku dostępnego na czarnym rynku – substancji replikującej komórki, która tymczasowo pozwala jej stać się młodszą, lepszą wersją siebie.",
-      "poster": "https://image.tmdb.org/t/p/w500/eDghsNBgWC5AtJ3BQ5ghQXKqXUC.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/bVSOgrxasVJF6V71T7v2KfBRSzu.jpg",
+      "description": "✨ AI Pick: Klasyczny, klaustrofobiczny horror science-fiction pełen napięcia.\n\nPodczas przeszukiwania głębin opuszczonej stacji kosmicznej grupa młodych kolonizatorów kosmosu staje twarzą w twarz z najbardziej przerażającą formą życia we wszechświecie.",
+      "poster": "https://image.tmdb.org/t/p/w500/6FsZvai0QZDdtOf2ideSRUZZyg.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/iYqSQaWDttQIQzsxg9xHyg0bttG.jpg",
       "releaseInfo": "2024",
-      "imdbRating": "7.2",
+      "imdbRating": "7.1",
       "genres": [
         "Horror",
         "Sci-Fi"
@@ -61,6 +46,21 @@
       ]
     },
     {
+      "id": "tt17526714",
+      "type": "movie",
+      "name": "Substancja",
+      "posterShape": "poster",
+      "description": "Zanikająca gwiazda decyduje się na zażycie narkotyku dostępnego na czarnym rynku – substancji replikującej komórki, która tymczasowo pozwala jej stać się młodszą, lepszą wersją siebie.",
+      "poster": "https://image.tmdb.org/t/p/w500/eDghsNBgWC5AtJ3BQ5ghQXKqXUC.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/bVSOgrxasVJF6V71T7v2KfBRSzu.jpg",
+      "releaseInfo": "2024",
+      "imdbRating": "7.2",
+      "genres": [
+        "Horror",
+        "Sci-Fi"
+      ]
+    },
+    {
       "id": "tt27534307",
       "type": "movie",
       "name": "Nie mów zła",
@@ -76,6 +76,20 @@
       ]
     },
     {
+      "id": "tt14966898",
+      "type": "movie",
+      "name": "Późna noc z diabłem",
+      "posterShape": "poster",
+      "description": "Rok 1977. Jack Delroy, gospodarz nocnego talk show dla cierpiących na bezsenność, który rok wcześniej w tragicznych okolicznościach stracił żonę, walczy ze spadającymi wynikami oglądalności. W Halloween zaprasza do studia specjalnego gościa",
+      "poster": "https://image.tmdb.org/t/p/w500/mu8LRWT9GHkfiyHm7kgxT6YNvMW.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/umyOinNa6vqqnqoVc9QqzyaapUz.jpg",
+      "releaseInfo": "2024",
+      "imdbRating": "7.0",
+      "genres": [
+        "Horror"
+      ]
+    },
+    {
       "id": "tt24216998",
       "type": "movie",
       "name": "Humanitarna wampirzyca poszukuje osób chcących popełnić samobójstwo",
@@ -88,20 +102,6 @@
       "genres": [
         "Komedia",
         "Fantasy",
-        "Horror"
-      ]
-    },
-    {
-      "id": "tt14966898",
-      "type": "movie",
-      "name": "Późna noc z diabłem",
-      "posterShape": "poster",
-      "description": "Rok 1977. Jack Delroy, gospodarz nocnego talk show dla cierpiących na bezsenność, który rok wcześniej w tragicznych okolicznościach stracił żonę, walczy ze spadającymi wynikami oglądalności. W Halloween zaprasza do studia specjalnego gościa",
-      "poster": "https://image.tmdb.org/t/p/w500/mu8LRWT9GHkfiyHm7kgxT6YNvMW.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/umyOinNa6vqqnqoVc9QqzyaapUz.jpg",
-      "releaseInfo": "2024",
-      "imdbRating": "7.0",
-      "genres": [
         "Horror"
       ]
     },

@@ -1,43 +1,11 @@
 {
   "metas": [
     {
-      "id": "tt37118301",
-      "type": "movie",
-      "name": "Minotaur",
-      "posterShape": "poster",
-      "description": "✨ AI Pick: Mroczny i duszny dramat korporacyjny z wyrazistym, skomplikowanym bohaterem pasującym do gustu.\n\nGleb, dyrektor rosyjskiej firmy przygotowuje się do zwolnienia pracowników. Jednocześnie odkrywa, że żona go zdradza.",
-      "poster": "https://image.tmdb.org/t/p/w500/7XH2vaVsishBS0GuCgO3bOXfCaB.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/m992n3hkPkncKK2n2UDi5FJabRv.jpg",
-      "releaseInfo": "2026",
-      "imdbRating": "7.6",
-      "genres": [
-        "Dramat",
-        "Kryminał",
-        "Thriller"
-      ]
-    },
-    {
-      "id": "tt10098420",
-      "type": "movie",
-      "name": "Drummer Boy",
-      "posterShape": "poster",
-      "description": "✨ AI Pick: Poruszający dramat wojenny o surowych realiach walki o niepodległość.\n\nW obliczu amerykańskiej walki o niepodległość młody dobosz, zniewolona kobieta oraz rozdarta wewnętrznymi podziałami rodzina poszukują wolności. Pośród bitew muzyka niesie nadzieję – to głęboko ludzka opowieść o wierze i przebaczeniu.",
-      "poster": "https://image.tmdb.org/t/p/w500/bhjdgMm2fFrysSzVqv5RwRwIbVf.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/5KF459N6jOfRV7kV9XV7ZQdCLKK.jpg",
-      "releaseInfo": "2026",
-      "imdbRating": "7.0",
-      "genres": [
-        "Wojenny",
-        "Romans",
-        "Muzyczny"
-      ]
-    },
-    {
       "id": "tt38973703",
       "type": "movie",
       "name": "W cudzym imieniu",
       "posterShape": "poster",
-      "description": "✨ AI Pick: Napięty thriller o skomplikowanej psychologii i mrocznej tajemnicy.\n\nRankiem 24 grudnia mężczyzna zgłasza się na policję i przyznaje się do zabójstwa dwóch lub trzech osób. Jednak za jego zeznaniami kryje się o wiele trudniejsze pytanie: dlaczego zdecydował się oddać w ręce policji akurat wtedy i co chce osi",
+      "description": "✨ AI Pick: Mroczny thriller psychologiczny z niejednoznacznym moralnie śledztwem i gęstą atmosferą tajemnicy.\n\nRankiem 24 grudnia mężczyzna zgłasza się na policję i przyznaje się do zabójstwa dwóch lub trzech osób. Jednak za jego zeznaniami kryje się o wiele trudniejsze pytanie: dlaczego zdecydował się oddać w ręce policji akurat wtedy i co chce osi",
       "poster": "https://image.tmdb.org/t/p/w500/weldO9h8Xob6GiDnWLufo2EixAn.jpg",
       "background": "https://image.tmdb.org/t/p/w1280/o8lwVSOsDpSrnxPi3C10lx1bPj3.jpg",
       "releaseInfo": "2026",
@@ -49,11 +17,59 @@
       ]
     },
     {
+      "id": "tt37118301",
+      "type": "movie",
+      "name": "Minotaur",
+      "posterShape": "poster",
+      "description": "✨ AI Pick: Surowy dramat kryminalny ukazujący bezwzględne kulisy korporacyjnych decyzji i graniczne sytuacje.\n\nGleb, dyrektor rosyjskiej firmy przygotowuje się do zwolnienia pracowników. Jednocześnie odkrywa, że żona go zdradza.",
+      "poster": "https://image.tmdb.org/t/p/w500/7XH2vaVsishBS0GuCgO3bOXfCaB.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/m992n3hkPkncKK2n2UDi5FJabRv.jpg",
+      "releaseInfo": "2026",
+      "imdbRating": "7.6",
+      "genres": [
+        "Dramat",
+        "Kryminał",
+        "Thriller"
+      ]
+    },
+    {
+      "id": "tt36482679",
+      "type": "movie",
+      "name": "The Only Living Pickpocket in New York",
+      "posterShape": "poster",
+      "description": "✨ AI Pick: Metodyczny i realistyczny dramat kryminalny o starzejącym się kieszonkowcu w zmieniającym się świecie.\n\nHarry Lehman is an aging pickpocket who plies his trade with ever-diminishing returns in a drastically changed New York. Wallets stuffed with cash have been replaced by easily cancelled credit cards, and Harry struggles to make ends meet as",
+      "poster": "https://image.tmdb.org/t/p/w500/pNdB9va2AEPQe9UfhKAdIt8nus9.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/oahXjJ0UxnkJthITntGMrXVXQsJ.jpg",
+      "releaseInfo": "2026",
+      "imdbRating": "7.0",
+      "genres": [
+        "Kryminał",
+        "Dramat",
+        "Thriller"
+      ]
+    },
+    {
+      "id": "tt34385689",
+      "type": "movie",
+      "name": "Papierowy tygrys",
+      "posterShape": "poster",
+      "description": "✨ AI Pick: Złożona, męska intryga kryminalna o próbie przetrwania i cenie amerykańskiego snu.\n\nDwaj bracia dążą do spełnienia amerykańskiego snu, jednak zostają wplątani w niebezpieczną intrygę rosyjskiej mafii, która terroryzuje ich rodzinę, wystawiając ich więź na próbę, ponieważ zdrada staje się możliwa.",
+      "poster": "https://image.tmdb.org/t/p/w500/kvSyOt6VysdkV3JSWQ2y3CLZRjG.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/7QshsnWS3NIZp60qMgcYm1C6dxm.jpg",
+      "releaseInfo": "2026",
+      "imdbRating": "6.7",
+      "genres": [
+        "Kryminał",
+        "Dramat",
+        "Thriller"
+      ]
+    },
+    {
       "id": "tt23411728",
       "type": "movie",
       "name": "Spirala",
       "posterShape": "poster",
-      "description": "✨ AI Pick: Gęsty thriller psychologiczny z duszną atmosferą i niejasnymi motywami.\n\nPodczas burzy Anna pojawia się nagle w mieszkaniu studenckim swojej córki Alice, wyjawiając jej, że ​​cała historia ich rodziny opiera się na kłamstwie.",
+      "description": "✨ AI Pick: Gęsty thriller psychologiczny z tajemniczą intrygą rodzinną budowaną w napięciu.\n\nPodczas burzy Anna pojawia się nagle w mieszkaniu studenckim swojej córki Alice, wyjawiając jej, że ​​cała historia ich rodziny opiera się na kłamstwie.",
       "poster": "https://image.tmdb.org/t/p/w500/6GisyPsQBvnpgMKXqtPuwJqpZzl.jpg",
       "background": "https://image.tmdb.org/t/p/w1280/jsnatGViKLWlW3iqr2wrZNWSrRB.jpg",
       "releaseInfo": "2026",
@@ -68,7 +84,7 @@
       "type": "movie",
       "name": "Nędznicy",
       "posterShape": "poster",
-      "description": "✨ AI Pick: Klasyczny, głęboki dramat historyczny o bezkompromisowej walce o godność.\n\nFrancja u progu rewolucji. Jeana Valjeana, dawniej skazaniec, dziś szanowany członek społeczności nie może uciec przed swoją przeszłością. Złowrogi oficer policji i były strażnik więzienny Javert jest zdeterminowany by doprowadzić Valjeana",
+      "description": "✨ AI Pick: Klasyczna opowieść historyczna o odkupieniu, zasadach moralnych i ludzkiej tragedii w czasach rewolucji.\n\nFrancja u progu rewolucji. Jeana Valjeana, dawniej skazaniec, dziś szanowany członek społeczności nie może uciec przed swoją przeszłością. Złowrogi oficer policji i były strażnik więzienny Javert jest zdeterminowany by doprowadzić Valjeana",
       "poster": "https://image.tmdb.org/t/p/w500/tY3CoBNTCpvJayVRLqIIGDa4Ep8.jpg",
       "background": "https://image.tmdb.org/t/p/w1280/2IAY24dGrbGnafJ3ENXmCDTDvxg.jpg",
       "releaseInfo": "2026",
@@ -80,27 +96,11 @@
       ]
     },
     {
-      "id": "tt34385689",
-      "type": "movie",
-      "name": "Papierowy tygrys",
-      "posterShape": "poster",
-      "description": "✨ AI Pick: Surowy kryminał o braciach wplątanych w niebezpieczną, moralnie śliską intrygę.\n\nDwaj bracia dążą do spełnienia amerykańskiego snu, jednak zostają wplątani w niebezpieczną intrygę rosyjskiej mafii, która terroryzuje ich rodzinę, wystawiając ich więź na próbę, ponieważ zdrada staje się możliwa.",
-      "poster": "https://image.tmdb.org/t/p/w500/kvSyOt6VysdkV3JSWQ2y3CLZRjG.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/7QshsnWS3NIZp60qMgcYm1C6dxm.jpg",
-      "releaseInfo": "2026",
-      "imdbRating": "6.8",
-      "genres": [
-        "Kryminał",
-        "Dramat",
-        "Thriller"
-      ]
-    },
-    {
       "id": "tt39390497",
       "type": "movie",
       "name": "Pojmanie El Chapo",
       "posterShape": "poster",
-      "description": "✨ AI Pick: Surowy i bezkompromisowy film akcji i thrillera kryminalnego o meksykańskich kartelach.\n\nDwaj meksykańscy agenci muszą przetrwać ostatnie godziny swojej służby po tym, jak pokrzyżowali plany przywódcy kartelu w tym dramacie policyjnym zainspirowanym prawdziwymi wydarzeniami.",
+      "description": "✨ AI Pick: Trzymający w napięciu kryminał operacyjny ukazujący bezwzględną walkę z kartelami.\n\nDwaj meksykańscy agenci muszą przetrwać ostatnie godziny swojej służby po tym, jak pokrzyżowali plany przywódcy kartelu w tym dramacie policyjnym zainspirowanym prawdziwymi wydarzeniami.",
       "poster": "https://image.tmdb.org/t/p/w500/my8euQR37XeJ8lfLz3XgBR03R45.jpg",
       "background": "https://image.tmdb.org/t/p/w1280/c4U96GrPRfnNrS01mBtqnocvlLJ.jpg",
       "releaseInfo": "2026",
@@ -116,7 +116,7 @@
       "type": "movie",
       "name": "Wszyscy moi wrogowie",
       "posterShape": "poster",
-      "description": "✨ AI Pick: Głęboki dramat społeczny o charyzmatycznym outsiderze na prowincji.\n\nNa uboczu prowincjonalnej Ameryki żyje charyzmatyczny outsider, muzyk i lokalny przedsiębiorca, który przewodzi nietuzinkowej społeczności. Gdy po latach do jego życia niespodziewanie wraca przybrana córka, mężczyzna dostrzega szansę na odb",
+      "description": "✨ AI Pick: Prowincjonalny dramat kryminalny z wyrazistym, skomplikowanym bohaterem na skraju prawa.\n\nNa uboczu prowincjonalnej Ameryki żyje charyzmatyczny outsider, muzyk i lokalny przedsiębiorca, który przewodzi nietuzinkowej społeczności. Gdy po latach do jego życia niespodziewanie wraca przybrana córka, mężczyzna dostrzega szansę na odb",
       "poster": "https://image.tmdb.org/t/p/w500/16Wpy400dsr1tFthDQXw2FL3nIl.jpg",
       "background": "https://image.tmdb.org/t/p/w1280/nBSlvQrDX60rmngwcxMeMq33I9m.jpg",
       "releaseInfo": "2026",
@@ -127,34 +127,17 @@
       ]
     },
     {
-      "id": "tt36482679",
+      "id": "tt35450621",
       "type": "movie",
-      "name": "The Only Living Pickpocket in New York",
+      "name": "Karma",
       "posterShape": "poster",
-      "description": "✨ AI Pick: Kryminalny dramat o starzejącym się złodzieju w brutalnej, miejskiej rzeczywistości.\n\nHarry Lehman is an aging pickpocket who plies his trade with ever-diminishing returns in a drastically changed New York. Wallets stuffed with cash have been replaced by easily cancelled credit cards, and Harry struggles to make ends meet as",
-      "poster": "https://image.tmdb.org/t/p/w500/pNdB9va2AEPQe9UfhKAdIt8nus9.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/oahXjJ0UxnkJthITntGMrXVXQsJ.jpg",
+      "description": "✨ AI Pick: Mroczny thriller ze świetnie zbudowanym napięciem i przeszłością powracającą w odciętej od świata wsi.\n\nW wiosce w północnej Hiszpanii Jeanne próbuje odbudować swoje życie z Danielem, który nic nie wie o jej burzliwej przeszłości. Pewnego dnia Mateo, sześcioletni chrześniak Jeanne, tajemniczo znika… Aby uciec przed policją, która szybko zaczy",
+      "poster": "https://image.tmdb.org/t/p/w500/hwEZ6fOtXX9mIZHSZPoOJW7AvmP.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/dqDUQGXNTdG67Gr7zGoV6GTR0gw.jpg",
       "releaseInfo": "2026",
-      "imdbRating": "7.0",
+      "imdbRating": "7.1",
       "genres": [
-        "Kryminał",
-        "Dramat",
         "Thriller"
-      ]
-    },
-    {
-      "id": "tt38058097",
-      "type": "movie",
-      "name": "Club Kid",
-      "posterShape": "poster",
-      "description": "✨ AI Pick: Sł słodko-gorzki dramat obyczajowy o niespodziewanych życiowych zwrotach.\n\nGdy Peter dowiaduje się, że ma 10-letniego syna, jego beztroskie życie nocnego imprezowicza wywraca się do góry nogami.",
-      "poster": "https://image.tmdb.org/t/p/w500/o1qMU0ZB5XDX8IXJFFu3AkhOqjh.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/4gOsPyhL50VaSpmHXffquJsbYQB.jpg",
-      "releaseInfo": "2026",
-      "imdbRating": "8.1",
-      "genres": [
-        "Dramat",
-        "Komedia"
       ]
     },
     {
@@ -162,7 +145,7 @@
       "type": "movie",
       "name": "Żołnierz widmo",
       "posterShape": "poster",
-      "description": "✨ AI Pick: Mroczne kino akcji i sensacji z bohaterem skrywającym ciężką przeszłość.\n\nHenry „Fitz” Fitzgerald przez lata żył w ukryciu, z dala od cywilizacji, skrywając przeszłość, o której wie niewielu. Kiedy jednak potężna zagraniczna korporacja wkracza do jego rodzinnego miasta, by przejąć ziemię sąsiadów dla ogromnego zy",
+      "description": "✨ AI Pick: Surowy thriller o weteranie zmuszonym do konfrontacji z mroczną przeszłością.\n\nHenry „Fitz” Fitzgerald przez lata żył w ukryciu, z dala od cywilizacji, skrywając przeszłość, o której wie niewielu. Kiedy jednak potężna zagraniczna korporacja wkracza do jego rodzinnego miasta, by przejąć ziemię sąsiadów dla ogromnego zy",
       "poster": "https://image.tmdb.org/t/p/w500/8Y4oJ5iUs3hgPcDB3SIEmsNYjZk.jpg",
       "background": "https://image.tmdb.org/t/p/w1280/3yBbNsYEvhpC5IFTOie4muljvsI.jpg",
       "releaseInfo": "2026",
@@ -173,19 +156,50 @@
       ]
     },
     {
-      "id": "tt31450459",
+      "id": "tt14371256",
       "type": "movie",
-      "name": "Digger",
+      "name": "Klara i Słońce",
       "posterShape": "poster",
-      "description": "✨ AI Pick: Intrygujący dramat science-fiction z silnym podtekstem psychologicznym.\n\nNajpotężniejszy człowiek na świecie wyrusza na desperacką misję, by udowodnić, że jest wybawcą ludzkości zanim katastrofa, którą sam wywołał, zniszczy wszystko.",
-      "poster": "https://image.tmdb.org/t/p/w500/2aN8UGVhTSGYP6EggPkzoAelDmJ.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/rrII8v7ExyX9KzyHopW6B9mfrOD.jpg",
+      "description": "✨ AI Pick: Słodko-gorzka, refleksyjna opowieść o relacjach i emocjach w świecie nowej technologii.\n\nTo historia Klary (Jenna Ortega), robota zasilanego energią słoneczną, stworzonego po to, by wspierać i towarzyszyć ludziom w ich codziennym życiu. Kiedy Klara poznaje Josie (Mia Tharia), każda z nich od razu wyczuwa w drugiej pokrewną dusz",
+      "poster": "https://image.tmdb.org/t/p/w500/xqovj2p6HRsgHxN81qYAYF4StgM.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/2Zk5jRXUlrfkU3RsutMPMHey1Y.jpg",
       "releaseInfo": "2026",
-      "imdbRating": "7.5",
+      "imdbRating": "6.2",
       "genres": [
-        "Komedia",
-        "Dramat",
+        "Sci-Fi",
+        "Dramat"
+      ]
+    },
+    {
+      "id": "tt21285562",
+      "type": "movie",
+      "name": "Gwiazdozbiór Psa",
+      "posterShape": "poster",
+      "description": "✨ AI Pick: Ponury obraz przetrwania po wyniszczającej pandemii z dojrzałym motywem samotności.\n\nAkcja rozgrywa się w Kolorado po pandemii grypy, która zabiła większość ludzkości, gdzie obserwujemy poczynania garstki ocalałych. Cywilny pilot o imieniu Hig mieszka w hangarze lotniczym ze swoim psem i towarzyszy im były żołnierz Bangley,",
+      "poster": "https://image.tmdb.org/t/p/w500/kywmjGFWDlOsmQEyPq63fJFcBXy.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/3k7GzxOdLZkN3eZsuhLi2eRzkXO.jpg",
+      "releaseInfo": "2026",
+      "imdbRating": "6.2",
+      "genres": [
+        "Akcja",
+        "Thriller",
         "Sci-Fi"
+      ]
+    },
+    {
+      "id": "tt10098420",
+      "type": "movie",
+      "name": "Drummer Boy",
+      "posterShape": "poster",
+      "description": "✨ AI Pick: Dramat wojenny osadzony w realiach rewolucji amerykańskiej, unikający taniego patosu.\n\nW obliczu amerykańskiej walki o niepodległość młody dobosz, zniewolona kobieta oraz rozdarta wewnętrznymi podziałami rodzina poszukują wolności. Pośród bitew muzyka niesie nadzieję – to głęboko ludzka opowieść o wierze i przebaczeniu.",
+      "poster": "https://image.tmdb.org/t/p/w500/bhjdgMm2fFrysSzVqv5RwRwIbVf.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/5KF459N6jOfRV7kV9XV7ZQdCLKK.jpg",
+      "releaseInfo": "2026",
+      "imdbRating": "7.0",
+      "genres": [
+        "Wojenny",
+        "Romans",
+        "Muzyczny"
       ]
     },
     {
@@ -193,7 +207,7 @@
       "type": "movie",
       "name": "Hershey",
       "posterShape": "poster",
-      "description": "✨ AI Pick: Solidna biografia historyczna ukazująca realia minionej epoki bez lukru.\n\nHistoria oparta na życiu Miltona Hersheya, założyciela kultowej firmy produkującej czekoladę. Niezłomność i determinacja Miltona w dążeniu do podboju świata słodyczy pozwalają mu przejść drogę od bankructwa do spektakularnego sukcesu, a mił",
+      "description": "✨ AI Pick: Dopracowany dramat historyczny o determinacji i budowaniu imperium od podstaw.\n\nHistoria oparta na życiu Miltona Hersheya, założyciela kultowej firmy produkującej czekoladę. Niezłomność i determinacja Miltona w dążeniu do podboju świata słodyczy pozwalają mu przejść drogę od bankructwa do spektakularnego sukcesu, a mił",
       "poster": "https://image.tmdb.org/t/p/w500/ojd8Gu2bPsOzdMz6Ip5AYDu4Vki.jpg",
       "background": "https://image.tmdb.org/t/p/w1280/mFAalGTR6PBJPPNbjVklMJ6OhSB.jpg",
       "releaseInfo": "2026",
@@ -205,17 +219,18 @@
       ]
     },
     {
-      "id": "tt38884617",
+      "id": "tt38058097",
       "type": "movie",
-      "name": "Piekarnia cudów",
+      "name": "Club Kid",
       "posterShape": "poster",
-      "description": "✨ AI Pick: Kameralny dramat o poszukiwaniu sensu życia i nagłych przełomach.\n\nWłaścicielka piekarni w Chicago jest oszołomiona cudownym odkryciem, które stawia przed nią wyzwanie: odzyskać stracony czas, zagoić dawne rany i odnaleźć nowy sens w nieoczekiwanych okolicznościach.",
-      "poster": "https://image.tmdb.org/t/p/w500/vMKcxhnR9ZLpJZLADFsFA7D6TP8.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/5XVXXqwh4hTQuumWzALn3R3Yf89.jpg",
+      "description": "✨ AI Pick: Słodko-gorzki dramat obyczajowy o odpowiedzialności i wywróceniu dotychczasowego życia do góry nogami.\n\nGdy Peter dowiaduje się, że ma 10-letniego syna, jego beztroskie życie nocnego imprezowicza wywraca się do góry nogami.",
+      "poster": "https://image.tmdb.org/t/p/w500/o1qMU0ZB5XDX8IXJFFu3AkhOqjh.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/4gOsPyhL50VaSpmHXffquJsbYQB.jpg",
       "releaseInfo": "2026",
-      "imdbRating": "6.9",
+      "imdbRating": "8.0",
       "genres": [
-        "Dramat"
+        "Dramat",
+        "Komedia"
       ]
     },
     {
@@ -223,13 +238,89 @@
       "type": "movie",
       "name": "La Gradiva",
       "posterShape": "poster",
-      "description": "✨ AI Pick: Klimatyczny dramat osadzony w starożytnych ruinach z refleksyjnym tonem.\n\nAmid the ancient ruins of Pompeii, a group of French teenagers on a class trip to Naples grapple with anxiety and exhilaration ahead of their high school graduation.",
+      "description": "Amid the ancient ruins of Pompeii, a group of French teenagers on a class trip to Naples grapple with anxiety and exhilaration ahead of their high school graduation.",
       "poster": "https://image.tmdb.org/t/p/w500/aFrhFiIhdf2klvXq8VFcB06b5pS.jpg",
       "background": "https://image.tmdb.org/t/p/w1280/kt8bR6HCWto7MRzLy1J67OVeOpy.jpg",
       "releaseInfo": "2026",
       "imdbRating": "7.4",
       "genres": [
         "Dramat"
+      ]
+    },
+    {
+      "id": "tt31450459",
+      "type": "movie",
+      "name": "Digger",
+      "posterShape": "poster",
+      "description": "Najpotężniejszy człowiek na świecie wyrusza na desperacką misję, by udowodnić, że jest wybawcą ludzkości zanim katastrofa, którą sam wywołał, zniszczy wszystko.",
+      "poster": "https://image.tmdb.org/t/p/w500/2aN8UGVhTSGYP6EggPkzoAelDmJ.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/rrII8v7ExyX9KzyHopW6B9mfrOD.jpg",
+      "releaseInfo": "2026",
+      "imdbRating": "7.5",
+      "genres": [
+        "Komedia",
+        "Dramat",
+        "Sci-Fi"
+      ]
+    },
+    {
+      "id": "tt40311603",
+      "type": "movie",
+      "name": "Ghosts: The Possession of Button House",
+      "posterShape": "poster",
+      "description": "Kontynuacja oryginalnego brytyjskiego serialu telewizyjnego z 2019 roku. Dla Alison, Mike’a, Mii oraz duchów jest to kwestia życia i śmierci.",
+      "poster": "https://image.tmdb.org/t/p/w500/2gpk2qdgMGCvju44Lp04rTBT86G.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/r87Uwf5yvL69fBWsZHGR2OTbD1A.jpg",
+      "releaseInfo": "2026",
+      "imdbRating": "7.4",
+      "genres": [
+        "Fantasy",
+        "Komedia"
+      ]
+    },
+    {
+      "id": "tt28014327",
+      "type": "movie",
+      "name": "Katastrofa w duecie",
+      "posterShape": "poster",
+      "description": "Jest zimna wojna. Pilot marynarki wojennej USA w wyniku tajnej misji zostaje uwięziony za liniami wroga. Jego jedyną szansą na przeżycie jest zawarcie sojuszu z ekscentrycznym byłym agentem KGB.",
+      "poster": "https://image.tmdb.org/t/p/w500/fZy8RBq5sbQqE4yABltRJ0fILpd.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/g7Ccid5kuD7A8hXWlsQiNfwOxaD.jpg",
+      "releaseInfo": "2026",
+      "imdbRating": "6.8",
+      "genres": [
+        "Akcja",
+        "Komedia"
+      ]
+    },
+    {
+      "id": "tt29714073",
+      "type": "movie",
+      "name": "Zgniłek",
+      "posterShape": "poster",
+      "description": "Maria, nauczycielka szkoły podstawowej, robi wszystko, co w jej mocy, by zainspirować klasę 10-latków, ale nie udaje jej się to z powodu wulgarnego i agresywnego ucznia.",
+      "poster": "https://image.tmdb.org/t/p/w500/pcPLnxCThCIo9JFQIMFX4kAE5Yz.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/ybw7n7aXtAX7EELvo8McJDyOiFF.jpg",
+      "releaseInfo": "2026",
+      "imdbRating": "6.7",
+      "genres": [
+        "Komedia",
+        "Thriller"
+      ]
+    },
+    {
+      "id": "tt34374553",
+      "type": "movie",
+      "name": "Victorian Psycho",
+      "posterShape": "poster",
+      "description": "Panna Winifred Notty jest guwernantką, która przybywa do posępnego Ensor House, by podjąć nową pracę i nauczyć manier dzieci właścicieli. Nie wiedzą oni jednak, że w sercu guwernantki drzemie mrok, który w każdej chwili może się obudzić, a",
+      "poster": "https://image.tmdb.org/t/p/w500/peBNPmj9WkSpU9M8KP2IyYuB3Cz.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/84Sh7J9uvMjqEqEyRsKXaiSBcjP.jpg",
+      "releaseInfo": "2026",
+      "imdbRating": "6.0",
+      "genres": [
+        "Horror",
+        "Thriller"
       ]
     },
     {
@@ -249,6 +340,21 @@
       ]
     },
     {
+      "id": "tt37027309",
+      "type": "movie",
+      "name": "Solidna terapia",
+      "posterShape": "poster",
+      "description": "Znany psychoanalityk nie wierzy już w tradycyjne metody terapii. Przekonany, że gabinet konsultacyjny jest niewystarczający, zaczyna potajemnie ingerować w życie swoich pacjentów i przesuwać granice swojej praktyki, co zdaje się potwierdzać",
+      "poster": "https://image.tmdb.org/t/p/w500/vaok2Dm7suKG2gEY2cKBXL4OMYf.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/3eZQoaWm2cDE2QV02GUHUrWsxAC.jpg",
+      "releaseInfo": "2026",
+      "imdbRating": "6.2",
+      "genres": [
+        "Komedia",
+        "Dramat"
+      ]
+    },
+    {
       "id": "tt31349844",
       "type": "movie",
       "name": "Runner",
@@ -262,51 +368,6 @@
         "Akcja",
         "Komedia",
         "Thriller"
-      ]
-    },
-    {
-      "id": "tt40311603",
-      "type": "movie",
-      "name": "Ghosts: The Possession of Button House",
-      "posterShape": "poster",
-      "description": "Kontynuacja oryginalnego brytyjskiego serialu telewizyjnego z 2019 roku. Dla Alison, Mike’a, Mii oraz duchów jest to kwestia życia i śmierci.",
-      "poster": "https://image.tmdb.org/t/p/w500/2gpk2qdgMGCvju44Lp04rTBT86G.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/r87Uwf5yvL69fBWsZHGR2OTbD1A.jpg",
-      "releaseInfo": "2026",
-      "imdbRating": "7.4",
-      "genres": [
-        "Fantasy",
-        "Komedia"
-      ]
-    },
-    {
-      "id": "tt21285562",
-      "type": "movie",
-      "name": "Gwiazdozbiór Psa",
-      "posterShape": "poster",
-      "description": "Akcja rozgrywa się w Kolorado po pandemii grypy, która zabiła większość ludzkości, gdzie obserwujemy poczynania garstki ocalałych. Cywilny pilot o imieniu Hig mieszka w hangarze lotniczym ze swoim psem i towarzyszy im były żołnierz Bangley,",
-      "poster": "https://image.tmdb.org/t/p/w500/kywmjGFWDlOsmQEyPq63fJFcBXy.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/3k7GzxOdLZkN3eZsuhLi2eRzkXO.jpg",
-      "releaseInfo": "2026",
-      "imdbRating": "6.2",
-      "genres": [
-        "Akcja",
-        "Thriller",
-        "Sci-Fi"
-      ]
-    },
-    {
-      "id": "tt43063916",
-      "type": "movie",
-      "name": "Loco México Mágico",
-      "posterShape": "poster",
-      "description": "A man finds the best motivation to secure and save his town: making an independent Mexican film.",
-      "poster": "https://image.tmdb.org/t/p/w500/eCUYoQP0tB5mfwVUT3NidnoQCI3.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/8gg1n99c3LC0SEq99FLIDDXVSa.jpg",
-      "releaseInfo": "2026",
-      "imdbRating": "6.6",
-      "genres": [
-        "Komedia"
       ]
     },
     {
@@ -325,77 +386,20 @@
       ]
     },
     {
-      "id": "tt37027309",
+      "id": "tt18270542",
       "type": "movie",
-      "name": "Solidna terapia",
+      "name": "Ray Gunn",
       "posterShape": "poster",
-      "description": "Znany psychoanalityk nie wierzy już w tradycyjne metody terapii. Przekonany, że gabinet konsultacyjny jest niewystarczający, zaczyna potajemnie ingerować w życie swoich pacjentów i przesuwać granice swojej praktyki, co zdaje się potwierdzać",
-      "poster": "https://image.tmdb.org/t/p/w500/vaok2Dm7suKG2gEY2cKBXL4OMYf.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/3eZQoaWm2cDE2QV02GUHUrWsxAC.jpg",
+      "description": "W Metropii — gigantycznym mieście w alternatywnej przyszłości widzianej z perspektywy roku 1939 — prywatny detektyw Raymond Gunn zostaje wciągnięty w sprawę, w której pojawiają się kosmici, zagadka morderstwa oraz gwiazda multimediów Venus",
+      "poster": "https://image.tmdb.org/t/p/w500/FDnz4NWOE4VIYgSqh7j9CAzFv4.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/hhBoWDKmq9u8V2qi0Rtm3XGiydn.jpg",
       "releaseInfo": "2026",
-      "imdbRating": "6.2",
+      "imdbRating": "7.4",
       "genres": [
-        "Komedia",
-        "Dramat"
-      ]
-    },
-    {
-      "id": "tt39126701",
-      "type": "movie",
-      "name": "Miłość na Gwiazdkę: spełnione życzenie",
-      "posterShape": "poster",
-      "description": "Po nieudanej randce w ciemno Lindsey i Philip przypadkowo wpadają na siebie w Walt Disney World Resort, gdzie jedno świąteczne życzenie daje im szansę na wspólne „i żyli długo i szczęśliwie”.",
-      "poster": "https://image.tmdb.org/t/p/w500/rcVNIggskAKC26W1dd4U4r8duTz.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/ckxSssQZ0EeD9Glsg4VJwe9DKIa.jpg",
-      "releaseInfo": "2026",
-      "imdbRating": "6.0",
-      "genres": [
-        "Romans",
-        "Komedia",
-        "film TV"
-      ]
-    },
-    {
-      "id": "tt39518280",
-      "type": "movie",
-      "name": "Papi Ricky: La Película",
-      "posterShape": "poster",
-      "description": "Alicia returns to Chile to introduce her future husband, an eccentric young Spanish hipster who embodies modernity. His arrival causes a family upheaval, and the clash with the conservative Papi Ricky and the irreverent Catrala leads both p",
-      "poster": "https://image.tmdb.org/t/p/w500/y0EhzwaNnpMezpIDNoBcRCoAhMN.jpg",
-      "releaseInfo": "2026",
-      "imdbRating": "6.0",
-      "genres": [
-        "Komedia",
-        "Romans"
-      ]
-    },
-    {
-      "id": "tt34374553",
-      "type": "movie",
-      "name": "Victorian Psycho",
-      "posterShape": "poster",
-      "description": "Panna Winifred Notty jest guwernantką, która przybywa do posępnego Ensor House, by podjąć nową pracę i nauczyć manier dzieci właścicieli. Nie wiedzą oni jednak, że w sercu guwernantki drzemie mrok, który w każdej chwili może się obudzić, a",
-      "poster": "https://image.tmdb.org/t/p/w500/peBNPmj9WkSpU9M8KP2IyYuB3Cz.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/84Sh7J9uvMjqEqEyRsKXaiSBcjP.jpg",
-      "releaseInfo": "2026",
-      "imdbRating": "6.0",
-      "genres": [
-        "Horror",
-        "Thriller"
-      ]
-    },
-    {
-      "id": "tt37764533",
-      "type": "movie",
-      "name": "Tres de más",
-      "posterShape": "poster",
-      "description": "Julia and Ernesto's perfect relationship, careers, and child-free life are upended when they wake to find three kids calling them mom and dad. They must learn to parent while discovering the children's origins.",
-      "poster": "https://image.tmdb.org/t/p/w500/bG87VicPzkGtlrl9v2oXS56oeIL.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/bERXJB7QSf3T8hlwN8RCzWToTAM.jpg",
-      "releaseInfo": "2026",
-      "imdbRating": "5.2",
-      "genres": [
-        "Komedia"
+        "Animacja",
+        "Sci-Fi",
+        "Kryminał",
+        "Tajemnica"
       ]
     },
     {
@@ -415,62 +419,50 @@
       ]
     },
     {
-      "id": "tt46024769",
+      "id": "tt43063916",
       "type": "movie",
-      "name": "Insecta",
+      "name": "Loco México Mágico",
       "posterShape": "poster",
-      "description": "A celebrated horror novelist returns to an isolated estate to say goodbye to her dying father, only to discover that the monstrous imaginary insect that tormented her childhood may have been real all along.",
-      "poster": "https://image.tmdb.org/t/p/w500/3FzjY7P79R5sb3hCQUWEy7MT6Fs.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/9RrHsR3lIIdxN0GY0luzu3h3cRS.jpg",
+      "description": "A man finds the best motivation to secure and save his town: making an independent Mexican film.",
+      "poster": "https://image.tmdb.org/t/p/w500/eCUYoQP0tB5mfwVUT3NidnoQCI3.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/8gg1n99c3LC0SEq99FLIDDXVSa.jpg",
       "releaseInfo": "2026",
-      "imdbRating": "4.8",
+      "imdbRating": "6.6",
       "genres": [
-        "Horror"
-      ]
-    },
-    {
-      "id": "tt36069890",
-      "type": "movie",
-      "name": "Stream of Terror",
-      "posterShape": "poster",
-      "description": "When her picture-perfect life is shattered by a series of live streamed murders, Tiffany must confront a masked killer targeting her inner circle-before she becomes the last to go live.",
-      "poster": "https://image.tmdb.org/t/p/w500/7FMnlbVQ3aSCPQq4CW27xY5X22R.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/AnQT4b4GVupQ8D7frNORto12qLR.jpg",
-      "releaseInfo": "2026",
-      "imdbRating": "3.5",
-      "genres": [
-        "Horror",
-        "Thriller"
-      ]
-    },
-    {
-      "id": "tt14371256",
-      "type": "movie",
-      "name": "Klara i Słońce",
-      "posterShape": "poster",
-      "description": "To historia Klary (Jenna Ortega), robota zasilanego energią słoneczną, stworzonego po to, by wspierać i towarzyszyć ludziom w ich codziennym życiu. Kiedy Klara poznaje Josie (Mia Tharia), każda z nich od razu wyczuwa w drugiej pokrewną dusz",
-      "poster": "https://image.tmdb.org/t/p/w500/xqovj2p6HRsgHxN81qYAYF4StgM.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/2Zk5jRXUlrfkU3RsutMPMHey1Y.jpg",
-      "releaseInfo": "2026",
-      "imdbRating": "6.2",
-      "genres": [
-        "Sci-Fi",
-        "Dramat"
-      ]
-    },
-    {
-      "id": "tt28014327",
-      "type": "movie",
-      "name": "Katastrofa w duecie",
-      "posterShape": "poster",
-      "description": "Jest zimna wojna. Pilot marynarki wojennej USA w wyniku tajnej misji zostaje uwięziony za liniami wroga. Jego jedyną szansą na przeżycie jest zawarcie sojuszu z ekscentrycznym byłym agentem KGB.",
-      "poster": "https://image.tmdb.org/t/p/w500/fZy8RBq5sbQqE4yABltRJ0fILpd.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/g7Ccid5kuD7A8hXWlsQiNfwOxaD.jpg",
-      "releaseInfo": "2026",
-      "imdbRating": "6.8",
-      "genres": [
-        "Akcja",
         "Komedia"
+      ]
+    },
+    {
+      "id": "tt2056785",
+      "type": "movie",
+      "name": "Kroniki lasu. Wildwood",
+      "posterShape": "poster",
+      "description": "Nastoletnia Prue wyrusza do magicznego lasu, by odnaleźć porwanego brata i odkryć świat, o którego istnieniu nie miała pojęcia.",
+      "poster": "https://image.tmdb.org/t/p/w500/gGNOZLrDE6EiOAqxbROS1K0FjQb.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/cf7cL3raEGYTGa3qT8LOas7QWgN.jpg",
+      "releaseInfo": "2026",
+      "imdbRating": "8.4",
+      "genres": [
+        "Animacja",
+        "Fantasy",
+        "Przygodowy"
+      ]
+    },
+    {
+      "id": "tt18259538",
+      "type": "movie",
+      "name": "Awatar Aang: Ostatni władca wiatru",
+      "posterShape": "poster",
+      "description": "Aang i jego przyjaciele stawiają czoło nowemu zagrożeniu, próbując zabezpieczyć potężną moc zdolną ocalić kulturę władców powietrza przed ostatecznym wyginięciem.",
+      "poster": "https://image.tmdb.org/t/p/w500/jU2EutuBYYAqypugTkU12qI0qis.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/ezbrL1dMymKQZw7mDEWa2ZTzN7d.jpg",
+      "releaseInfo": "2026",
+      "imdbRating": "7.6",
+      "genres": [
+        "Animacja",
+        "Przygodowy",
+        "Fantasy",
+        "Akcja"
       ]
     },
     {
@@ -487,6 +479,78 @@
         "Animacja",
         "Komedia",
         "Przygodowy"
+      ]
+    },
+    {
+      "id": "tt39518280",
+      "type": "movie",
+      "name": "Papi Ricky: La Película",
+      "posterShape": "poster",
+      "description": "Alicia returns to Chile to introduce her future husband, an eccentric young Spanish hipster who embodies modernity. His arrival causes a family upheaval, and the clash with the conservative Papi Ricky and the irreverent Catrala leads both p",
+      "poster": "https://image.tmdb.org/t/p/w500/y0EhzwaNnpMezpIDNoBcRCoAhMN.jpg",
+      "releaseInfo": "2026",
+      "imdbRating": "6.0",
+      "genres": [
+        "Komedia",
+        "Romans"
+      ]
+    },
+    {
+      "id": "tt46024769",
+      "type": "movie",
+      "name": "Insecta",
+      "posterShape": "poster",
+      "description": "A celebrated horror novelist returns to an isolated estate to say goodbye to her dying father, only to discover that the monstrous imaginary insect that tormented her childhood may have been real all along.",
+      "poster": "https://image.tmdb.org/t/p/w500/3FzjY7P79R5sb3hCQUWEy7MT6Fs.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/9RrHsR3lIIdxN0GY0luzu3h3cRS.jpg",
+      "releaseInfo": "2026",
+      "imdbRating": "4.8",
+      "genres": [
+        "Horror"
+      ]
+    },
+    {
+      "id": "tt34890576",
+      "type": "movie",
+      "name": "Clayface",
+      "posterShape": "poster",
+      "description": "„Clayface” ukazuje przerażającą przemianę mężczyzny z wschodzącej gwiazdy Hollywood w oszpeconą ofiarę szukającą zemsty, w historii, która zgłębia utratę człowieczeństwa i zniszczenie wynikające z wszechogarniającej obsesji.",
+      "poster": "https://image.tmdb.org/t/p/w500/9l1NuFjel2j89hiuiJbsxfblqjy.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/egKlexikp6Gty2xgd7TacPnS3oF.jpg",
+      "releaseInfo": "2026",
+      "imdbRating": "7.3",
+      "genres": [
+        "Horror",
+        "Thriller",
+        "Sci-Fi"
+      ]
+    },
+    {
+      "id": "tt37764533",
+      "type": "movie",
+      "name": "Tres de más",
+      "posterShape": "poster",
+      "description": "Julia and Ernesto's perfect relationship, careers, and child-free life are upended when they wake to find three kids calling them mom and dad. They must learn to parent while discovering the children's origins.",
+      "poster": "https://image.tmdb.org/t/p/w500/bG87VicPzkGtlrl9v2oXS56oeIL.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/bERXJB7QSf3T8hlwN8RCzWToTAM.jpg",
+      "releaseInfo": "2026",
+      "imdbRating": "5.2",
+      "genres": [
+        "Komedia"
+      ]
+    },
+    {
+      "id": "tt38884617",
+      "type": "movie",
+      "name": "Piekarnia cudów",
+      "posterShape": "poster",
+      "description": "Właścicielka piekarni w Chicago jest oszołomiona cudownym odkryciem, które stawia przed nią wyzwanie: odzyskać stracony czas, zagoić dawne rany i odnaleźć nowy sens w nieoczekiwanych okolicznościach.",
+      "poster": "https://image.tmdb.org/t/p/w500/vMKcxhnR9ZLpJZLADFsFA7D6TP8.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/5XVXXqwh4hTQuumWzALn3R3Yf89.jpg",
+      "releaseInfo": "2026",
+      "imdbRating": "6.9",
+      "genres": [
+        "Dramat"
       ]
     }
   ]

@@ -1,27 +1,11 @@
 {
   "metas": [
     {
-      "id": "tt0088763",
-      "type": "movie",
-      "name": "Powrót do przyszłości",
-      "posterShape": "poster",
-      "description": "Połowa lat 80, miasteczko Hill Valley... Młody, sympatyczny Marty (Michael J. Fox) przyjaźni się z pewnym osobliwym, starszym człowiekiem, doktorem Emmetem Brownem (Christopher Lloyd). Kiedy Marty przenosi się w czasie za pomocą wehikułu cz",
-      "poster": "https://image.tmdb.org/t/p/w500/2fEoQxuMRzebtqwHICuyM6B0HTH.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/qskzmLTbarKnXDbo2HRj4NJ3vcW.jpg",
-      "releaseInfo": "1985",
-      "imdbRating": "8.5",
-      "genres": [
-        "Przygodowy",
-        "Komedia",
-        "Sci-Fi"
-      ]
-    },
-    {
       "id": "tt0314331",
       "type": "movie",
       "name": "To właśnie miłość",
       "posterShape": "poster",
-      "description": "Nadchodzi Boże Narodzenie w Londynie. Były gwiazdor rocka Billy Mack nagrywa swój przebój w bożonarodzeniowej wersji. Jamie dowiaduje się, że jego dziewczyna ma romans z jego bratem. Peter i Juliet właśnie wzięli ślub, jednak Juliet nie umi",
+      "description": "✨ AI Pick: Ulubiona przez widzów świąteczna komedia obyczajowa z plejadą gwiazd.\n\nNadchodzi Boże Narodzenie w Londynie. Były gwiazdor rocka Billy Mack nagrywa swój przebój w bożonarodzeniowej wersji. Jamie dowiaduje się, że jego dziewczyna ma romans z jego bratem. Peter i Juliet właśnie wzięli ślub, jednak Juliet nie umi",
       "poster": "https://image.tmdb.org/t/p/w500/oYhZ8GAf9jaB1yDJh8YjJFoxZId.jpg",
       "background": "https://image.tmdb.org/t/p/w1280/xUWf5xX0AnZgAnYXAMk03zTbsef.jpg",
       "releaseInfo": "2003",
@@ -62,6 +46,22 @@
         "Komedia",
         "Dramat",
         "Romans"
+      ]
+    },
+    {
+      "id": "tt0088763",
+      "type": "movie",
+      "name": "Powrót do przyszłości",
+      "posterShape": "poster",
+      "description": "Połowa lat 80, miasteczko Hill Valley... Młody, sympatyczny Marty (Michael J. Fox) przyjaźni się z pewnym osobliwym, starszym człowiekiem, doktorem Emmetem Brownem (Christopher Lloyd). Kiedy Marty przenosi się w czasie za pomocą wehikułu cz",
+      "poster": "https://image.tmdb.org/t/p/w500/2fEoQxuMRzebtqwHICuyM6B0HTH.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/qskzmLTbarKnXDbo2HRj4NJ3vcW.jpg",
+      "releaseInfo": "1985",
+      "imdbRating": "8.5",
+      "genres": [
+        "Przygodowy",
+        "Komedia",
+        "Sci-Fi"
       ]
     },
     {
@@ -209,22 +209,6 @@
       ]
     },
     {
-      "id": "tt33071426",
-      "type": "movie",
-      "name": "Drama",
-      "posterShape": "poster",
-      "description": "Pozornie idealna para przechodzi kryzys, gdy na kilka dni przed ślubem na jaw wychodzą skrywane tajemnice.",
-      "poster": "https://image.tmdb.org/t/p/w500/hLh6Ivz2Iyl0dr1QGN11GMiFYIh.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/1oKLEA9JOhvaBwLpqjROisvWMy7.jpg",
-      "releaseInfo": "2026",
-      "imdbRating": "7.1",
-      "genres": [
-        "Romans",
-        "Komedia",
-        "Dramat"
-      ]
-    },
-    {
       "id": "tt1517268",
       "type": "movie",
       "name": "Barbie",
@@ -287,19 +271,19 @@
       ]
     },
     {
-      "id": "tt8946378",
+      "id": "tt33071426",
       "type": "movie",
-      "name": "Na noże",
+      "name": "Drama",
       "posterShape": "poster",
-      "description": "Słynny autor powieści kryminalnych Harlan Trombley zostaje znaleziony martwy w swej posiadłości dzień po 85-tych urodzinach. Śledztwo prowadzi równie elegancki, co dociekliwy detektyw Benoit Blanc. Dzień przed fatalnym zejściem Trombleya w",
-      "poster": "https://image.tmdb.org/t/p/w500/fIcDjkeKcLcKuADQHK0MKl5uag2.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/4HWAQu28e2yaWrtupFPGFkdNU7V.jpg",
-      "releaseInfo": "2019",
-      "imdbRating": "7.9",
+      "description": "Pozornie idealna para przechodzi kryzys, gdy na kilka dni przed ślubem na jaw wychodzą skrywane tajemnice.",
+      "poster": "https://image.tmdb.org/t/p/w500/hLh6Ivz2Iyl0dr1QGN11GMiFYIh.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/1oKLEA9JOhvaBwLpqjROisvWMy7.jpg",
+      "releaseInfo": "2026",
+      "imdbRating": "7.1",
       "genres": [
+        "Romans",
         "Komedia",
-        "Kryminał",
-        "Tajemnica"
+        "Dramat"
       ]
     },
     {

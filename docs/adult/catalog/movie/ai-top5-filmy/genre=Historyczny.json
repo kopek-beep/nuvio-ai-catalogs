@@ -5,7 +5,7 @@
       "type": "movie",
       "name": "To End All War: Oppenheimer & the Atomic Bomb",
       "posterShape": "poster",
-      "description": "✨ AI Pick: Poważny dokument historyczny o determinacji i moralnych dylematach wokół bomby atomowej.\n\nDowiedz się, jak nieustępliwa determinacja jednego człowieka i wynalezienie bomby atomowej na zawsze zmieniły charakter wojny, doprowadziły do ​​śmierci setek tysięcy ludzi i wywołały masową histerię.",
+      "description": "✨ AI Pick: Bezwzględny dramat historyczny o powstaniu bomby atomowej wpisujący się w surowy realizm.\n\nDowiedz się, jak nieustępliwa determinacja jednego człowieka i wynalezienie bomby atomowej na zawsze zmieniły charakter wojny, doprowadziły do ​​śmierci setek tysięcy ludzi i wywołały masową histerię.",
       "poster": "https://image.tmdb.org/t/p/w500/ymxZSkcHheCYZPlQQhoV6Sc9hsM.jpg",
       "background": "https://image.tmdb.org/t/p/w1280/wBuMF4MmmF3XDaTpvx3gNWbq0tR.jpg",
       "releaseInfo": "2023",
@@ -20,7 +20,7 @@
       "type": "movie",
       "name": "Air",
       "posterShape": "poster",
-      "description": "✨ AI Pick: Fascynujący dramat historyczny oparty na faktach, ukazujący kulisy wielkiego biznesu.\n\nOpowieść o przełomowej współpracy między Michaelem Jordanem a nowo powstałym działem koszykówki Nike, która zrewolucjonizowała świat sportu i kultury.",
+      "description": "✨ AI Pick: Ambitny dramat historyczny ukazujący kulisy legendarnej współpracy biznesowej i sportowej.\n\nOpowieść o przełomowej współpracy między Michaelem Jordanem a nowo powstałym działem koszykówki Nike, która zrewolucjonizowała świat sportu i kultury.",
       "poster": "https://image.tmdb.org/t/p/w500/9WnzA0kJKB8uHVFUx584A4Jevaf.jpg",
       "background": "https://image.tmdb.org/t/p/w1280/aT3sRVqgpkyCo23fp9myVfKPWbA.jpg",
       "releaseInfo": "2023",
@@ -28,22 +28,6 @@
       "genres": [
         "Dramat",
         "Historyczny"
-      ]
-    },
-    {
-      "id": "tt3704428",
-      "type": "movie",
-      "name": "Elvis",
-      "posterShape": "poster",
-      "description": "Historia Elvisa Presleya zgłębia złożoną, ponad dwudziestoletnią relację Presleya z Parkerem, która rozpoczęła się wraz z początkiem bezprecedensowej kariery piosenkarza, na tle ewoluującego krajobrazu kulturowego i końca amerykańskiej niew",
-      "poster": "https://image.tmdb.org/t/p/w500/qBOKWqAFbveZ4ryjJJwbie6tXkQ.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/rLo9T9jEg67UZPq3midjLnTUYYi.jpg",
-      "releaseInfo": "2022",
-      "imdbRating": "7.3",
-      "genres": [
-        "Muzyczny",
-        "Historyczny",
-        "Dramat"
       ]
     },
     {
@@ -76,6 +60,22 @@
       "genres": [
         "Dramat",
         "Historyczny"
+      ]
+    },
+    {
+      "id": "tt3704428",
+      "type": "movie",
+      "name": "Elvis",
+      "posterShape": "poster",
+      "description": "Historia Elvisa Presleya zgłębia złożoną, ponad dwudziestoletnią relację Presleya z Parkerem, która rozpoczęła się wraz z początkiem bezprecedensowej kariery piosenkarza, na tle ewoluującego krajobrazu kulturowego i końca amerykańskiej niew",
+      "poster": "https://image.tmdb.org/t/p/w500/qBOKWqAFbveZ4ryjJJwbie6tXkQ.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/rLo9T9jEg67UZPq3midjLnTUYYi.jpg",
+      "releaseInfo": "2022",
+      "imdbRating": "7.3",
+      "genres": [
+        "Muzyczny",
+        "Historyczny",
+        "Dramat"
       ]
     }
   ]

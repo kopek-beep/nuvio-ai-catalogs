@@ -5,11 +5,11 @@
       "type": "movie",
       "name": "Club Kid",
       "posterShape": "poster",
-      "description": "✨ AI Pick: Sł słodko-gorzki dramat obyczajowy o niespodziewanych życiowych zwrotach.\n\nGdy Peter dowiaduje się, że ma 10-letniego syna, jego beztroskie życie nocnego imprezowicza wywraca się do góry nogami.",
+      "description": "✨ AI Pick: Słodko-gorzki dramat obyczajowy o odpowiedzialności i wywróceniu dotychczasowego życia do góry nogami.\n\nGdy Peter dowiaduje się, że ma 10-letniego syna, jego beztroskie życie nocnego imprezowicza wywraca się do góry nogami.",
       "poster": "https://image.tmdb.org/t/p/w500/o1qMU0ZB5XDX8IXJFFu3AkhOqjh.jpg",
       "background": "https://image.tmdb.org/t/p/w1280/4gOsPyhL50VaSpmHXffquJsbYQB.jpg",
       "releaseInfo": "2026",
-      "imdbRating": "8.1",
+      "imdbRating": "8.0",
       "genres": [
         "Dramat",
         "Komedia"
@@ -20,7 +20,7 @@
       "type": "movie",
       "name": "Digger",
       "posterShape": "poster",
-      "description": "✨ AI Pick: Intrygujący dramat science-fiction z silnym podtekstem psychologicznym.\n\nNajpotężniejszy człowiek na świecie wyrusza na desperacką misję, by udowodnić, że jest wybawcą ludzkości zanim katastrofa, którą sam wywołał, zniszczy wszystko.",
+      "description": "Najpotężniejszy człowiek na świecie wyrusza na desperacką misję, by udowodnić, że jest wybawcą ludzkości zanim katastrofa, którą sam wywołał, zniszczy wszystko.",
       "poster": "https://image.tmdb.org/t/p/w500/2aN8UGVhTSGYP6EggPkzoAelDmJ.jpg",
       "background": "https://image.tmdb.org/t/p/w1280/rrII8v7ExyX9KzyHopW6B9mfrOD.jpg",
       "releaseInfo": "2026",
@@ -29,6 +29,66 @@
         "Komedia",
         "Dramat",
         "Sci-Fi"
+      ]
+    },
+    {
+      "id": "tt40311603",
+      "type": "movie",
+      "name": "Ghosts: The Possession of Button House",
+      "posterShape": "poster",
+      "description": "Kontynuacja oryginalnego brytyjskiego serialu telewizyjnego z 2019 roku. Dla Alison, Mike’a, Mii oraz duchów jest to kwestia życia i śmierci.",
+      "poster": "https://image.tmdb.org/t/p/w500/2gpk2qdgMGCvju44Lp04rTBT86G.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/r87Uwf5yvL69fBWsZHGR2OTbD1A.jpg",
+      "releaseInfo": "2026",
+      "imdbRating": "7.4",
+      "genres": [
+        "Fantasy",
+        "Komedia"
+      ]
+    },
+    {
+      "id": "tt28014327",
+      "type": "movie",
+      "name": "Katastrofa w duecie",
+      "posterShape": "poster",
+      "description": "Jest zimna wojna. Pilot marynarki wojennej USA w wyniku tajnej misji zostaje uwięziony za liniami wroga. Jego jedyną szansą na przeżycie jest zawarcie sojuszu z ekscentrycznym byłym agentem KGB.",
+      "poster": "https://image.tmdb.org/t/p/w500/fZy8RBq5sbQqE4yABltRJ0fILpd.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/g7Ccid5kuD7A8hXWlsQiNfwOxaD.jpg",
+      "releaseInfo": "2026",
+      "imdbRating": "6.8",
+      "genres": [
+        "Akcja",
+        "Komedia"
+      ]
+    },
+    {
+      "id": "tt29714073",
+      "type": "movie",
+      "name": "Zgniłek",
+      "posterShape": "poster",
+      "description": "Maria, nauczycielka szkoły podstawowej, robi wszystko, co w jej mocy, by zainspirować klasę 10-latków, ale nie udaje jej się to z powodu wulgarnego i agresywnego ucznia.",
+      "poster": "https://image.tmdb.org/t/p/w500/pcPLnxCThCIo9JFQIMFX4kAE5Yz.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/ybw7n7aXtAX7EELvo8McJDyOiFF.jpg",
+      "releaseInfo": "2026",
+      "imdbRating": "6.7",
+      "genres": [
+        "Komedia",
+        "Thriller"
+      ]
+    },
+    {
+      "id": "tt37027309",
+      "type": "movie",
+      "name": "Solidna terapia",
+      "posterShape": "poster",
+      "description": "Znany psychoanalityk nie wierzy już w tradycyjne metody terapii. Przekonany, że gabinet konsultacyjny jest niewystarczający, zaczyna potajemnie ingerować w życie swoich pacjentów i przesuwać granice swojej praktyki, co zdaje się potwierdzać",
+      "poster": "https://image.tmdb.org/t/p/w500/vaok2Dm7suKG2gEY2cKBXL4OMYf.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/3eZQoaWm2cDE2QV02GUHUrWsxAC.jpg",
+      "releaseInfo": "2026",
+      "imdbRating": "6.2",
+      "genres": [
+        "Komedia",
+        "Dramat"
       ]
     },
     {
@@ -48,18 +108,34 @@
       ]
     },
     {
-      "id": "tt40311603",
+      "id": "tt39385923",
       "type": "movie",
-      "name": "Ghosts: The Possession of Button House",
+      "name": "Drużyna mistrzów",
       "posterShape": "poster",
-      "description": "Kontynuacja oryginalnego brytyjskiego serialu telewizyjnego z 2019 roku. Dla Alison, Mike’a, Mii oraz duchów jest to kwestia życia i śmierci.",
-      "poster": "https://image.tmdb.org/t/p/w500/2gpk2qdgMGCvju44Lp04rTBT86G.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/r87Uwf5yvL69fBWsZHGR2OTbD1A.jpg",
+      "description": "Marco to skompromitowany trener koszykówki, który po wybuchu gniewu zostaje zmuszony do trenowania Squinternati, drużyny dzieci z zaburzeniami neurologicznymi i niepełnosprawnością intelektualną z parafii w prowincji Bolonia. To, co początk",
+      "poster": "https://image.tmdb.org/t/p/w500/yeejjq0swfwzg87k5cdh44TRdSk.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/7wxoJmFd8NCkE3cgpuXpO9XQtT0.jpg",
       "releaseInfo": "2026",
-      "imdbRating": "7.4",
+      "imdbRating": "6.0",
       "genres": [
-        "Fantasy",
-        "Komedia"
+        "Komedia",
+        "Dramat"
+      ]
+    },
+    {
+      "id": "tt37281055",
+      "type": "movie",
+      "name": "Buddy",
+      "posterShape": "poster",
+      "description": "Grupa dzieci zostaje uwięziona w surrealistycznym serialu dla dzieci.",
+      "poster": "https://image.tmdb.org/t/p/w500/1BdZbNvl1SfrrX8J9X5tQzN6Ivu.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/kghxBvN7f3vUt377yjO4ygbefYN.jpg",
+      "releaseInfo": "2026",
+      "imdbRating": "6.5",
+      "genres": [
+        "Horror",
+        "Komedia",
+        "Fantasy"
       ]
     },
     {
@@ -77,49 +153,19 @@
       ]
     },
     {
-      "id": "tt39385923",
+      "id": "tt39399214",
       "type": "movie",
-      "name": "Drużyna mistrzów",
+      "name": "Gungo y Los Juegos Cavernícolas",
       "posterShape": "poster",
-      "description": "Marco to skompromitowany trener koszykówki, który po wybuchu gniewu zostaje zmuszony do trenowania Squinternati, drużyny dzieci z zaburzeniami neurologicznymi i niepełnosprawnością intelektualną z parafii w prowincji Bolonia. To, co początk",
-      "poster": "https://image.tmdb.org/t/p/w500/yeejjq0swfwzg87k5cdh44TRdSk.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/7wxoJmFd8NCkE3cgpuXpO9XQtT0.jpg",
+      "description": "Gungo is a scrawny, spoiled young caveman who has lived a life of luxury as the son of the tribal chief. In an age where only the strongest survive, he’d rather perform his “Tik-Rocks” dances than hunt or fight. But when he’s falsely accuse",
+      "poster": "https://image.tmdb.org/t/p/w500/mQNBZITnRDwhRGRqWzM7dPEFoXn.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/upxQBHRpgUJx33d1iG6rpzg0M5S.jpg",
       "releaseInfo": "2026",
-      "imdbRating": "6.0",
+      "imdbRating": "5.9",
       "genres": [
+        "Animacja",
         "Komedia",
-        "Dramat"
-      ]
-    },
-    {
-      "id": "tt37027309",
-      "type": "movie",
-      "name": "Solidna terapia",
-      "posterShape": "poster",
-      "description": "Znany psychoanalityk nie wierzy już w tradycyjne metody terapii. Przekonany, że gabinet konsultacyjny jest niewystarczający, zaczyna potajemnie ingerować w życie swoich pacjentów i przesuwać granice swojej praktyki, co zdaje się potwierdzać",
-      "poster": "https://image.tmdb.org/t/p/w500/vaok2Dm7suKG2gEY2cKBXL4OMYf.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/3eZQoaWm2cDE2QV02GUHUrWsxAC.jpg",
-      "releaseInfo": "2026",
-      "imdbRating": "6.2",
-      "genres": [
-        "Komedia",
-        "Dramat"
-      ]
-    },
-    {
-      "id": "tt39126701",
-      "type": "movie",
-      "name": "Miłość na Gwiazdkę: spełnione życzenie",
-      "posterShape": "poster",
-      "description": "Po nieudanej randce w ciemno Lindsey i Philip przypadkowo wpadają na siebie w Walt Disney World Resort, gdzie jedno świąteczne życzenie daje im szansę na wspólne „i żyli długo i szczęśliwie”.",
-      "poster": "https://image.tmdb.org/t/p/w500/rcVNIggskAKC26W1dd4U4r8duTz.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/ckxSssQZ0EeD9Glsg4VJwe9DKIa.jpg",
-      "releaseInfo": "2026",
-      "imdbRating": "6.0",
-      "genres": [
-        "Romans",
-        "Komedia",
-        "film TV"
+        "Przygodowy"
       ]
     },
     {
@@ -148,53 +194,6 @@
       "imdbRating": "5.2",
       "genres": [
         "Komedia"
-      ]
-    },
-    {
-      "id": "tt37281055",
-      "type": "movie",
-      "name": "Buddy",
-      "posterShape": "poster",
-      "description": "Grupa dzieci zostaje uwięziona w surrealistycznym serialu dla dzieci.",
-      "poster": "https://image.tmdb.org/t/p/w500/1BdZbNvl1SfrrX8J9X5tQzN6Ivu.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/kghxBvN7f3vUt377yjO4ygbefYN.jpg",
-      "releaseInfo": "2026",
-      "imdbRating": "6.5",
-      "genres": [
-        "Horror",
-        "Komedia",
-        "Fantasy"
-      ]
-    },
-    {
-      "id": "tt28014327",
-      "type": "movie",
-      "name": "Katastrofa w duecie",
-      "posterShape": "poster",
-      "description": "Jest zimna wojna. Pilot marynarki wojennej USA w wyniku tajnej misji zostaje uwięziony za liniami wroga. Jego jedyną szansą na przeżycie jest zawarcie sojuszu z ekscentrycznym byłym agentem KGB.",
-      "poster": "https://image.tmdb.org/t/p/w500/fZy8RBq5sbQqE4yABltRJ0fILpd.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/g7Ccid5kuD7A8hXWlsQiNfwOxaD.jpg",
-      "releaseInfo": "2026",
-      "imdbRating": "6.8",
-      "genres": [
-        "Akcja",
-        "Komedia"
-      ]
-    },
-    {
-      "id": "tt39399214",
-      "type": "movie",
-      "name": "Gungo y Los Juegos Cavernícolas",
-      "posterShape": "poster",
-      "description": "Gungo is a scrawny, spoiled young caveman who has lived a life of luxury as the son of the tribal chief. In an age where only the strongest survive, he’d rather perform his “Tik-Rocks” dances than hunt or fight. But when he’s falsely accuse",
-      "poster": "https://image.tmdb.org/t/p/w500/mQNBZITnRDwhRGRqWzM7dPEFoXn.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/upxQBHRpgUJx33d1iG6rpzg0M5S.jpg",
-      "releaseInfo": "2026",
-      "imdbRating": "5.9",
-      "genres": [
-        "Animacja",
-        "Komedia",
-        "Przygodowy"
       ]
     }
   ]
