@@ -1,59 +1,11 @@
 {
   "metas": [
     {
-      "id": "tt37118301",
-      "type": "movie",
-      "name": "Minotaur",
-      "posterShape": "poster",
-      "description": "✨ AI Pick: Surowy dramat kryminalny ukazujący bezwzględne kulisy korporacyjnych decyzji i graniczne sytuacje.\n\nGleb, dyrektor rosyjskiej firmy przygotowuje się do zwolnienia pracowników. Jednocześnie odkrywa, że żona go zdradza.",
-      "poster": "https://image.tmdb.org/t/p/w500/7XH2vaVsishBS0GuCgO3bOXfCaB.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/m992n3hkPkncKK2n2UDi5FJabRv.jpg",
-      "releaseInfo": "2026",
-      "imdbRating": "7.6",
-      "genres": [
-        "Dramat",
-        "Kryminał",
-        "Thriller"
-      ]
-    },
-    {
-      "id": "tt36482679",
-      "type": "movie",
-      "name": "The Only Living Pickpocket in New York",
-      "posterShape": "poster",
-      "description": "✨ AI Pick: Metodyczny i realistyczny dramat kryminalny o starzejącym się kieszonkowcu w zmieniającym się świecie.\n\nHarry Lehman is an aging pickpocket who plies his trade with ever-diminishing returns in a drastically changed New York. Wallets stuffed with cash have been replaced by easily cancelled credit cards, and Harry struggles to make ends meet as",
-      "poster": "https://image.tmdb.org/t/p/w500/pNdB9va2AEPQe9UfhKAdIt8nus9.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/oahXjJ0UxnkJthITntGMrXVXQsJ.jpg",
-      "releaseInfo": "2026",
-      "imdbRating": "7.0",
-      "genres": [
-        "Kryminał",
-        "Dramat",
-        "Thriller"
-      ]
-    },
-    {
-      "id": "tt34385689",
-      "type": "movie",
-      "name": "Papierowy tygrys",
-      "posterShape": "poster",
-      "description": "✨ AI Pick: Złożona, męska intryga kryminalna o próbie przetrwania i cenie amerykańskiego snu.\n\nDwaj bracia dążą do spełnienia amerykańskiego snu, jednak zostają wplątani w niebezpieczną intrygę rosyjskiej mafii, która terroryzuje ich rodzinę, wystawiając ich więź na próbę, ponieważ zdrada staje się możliwa.",
-      "poster": "https://image.tmdb.org/t/p/w500/kvSyOt6VysdkV3JSWQ2y3CLZRjG.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/7QshsnWS3NIZp60qMgcYm1C6dxm.jpg",
-      "releaseInfo": "2026",
-      "imdbRating": "6.7",
-      "genres": [
-        "Kryminał",
-        "Dramat",
-        "Thriller"
-      ]
-    },
-    {
       "id": "tt39390497",
       "type": "movie",
       "name": "Pojmanie El Chapo",
       "posterShape": "poster",
-      "description": "✨ AI Pick: Trzymający w napięciu kryminał operacyjny ukazujący bezwzględną walkę z kartelami.\n\nDwaj meksykańscy agenci muszą przetrwać ostatnie godziny swojej służby po tym, jak pokrzyżowali plany przywódcy kartelu w tym dramacie policyjnym zainspirowanym prawdziwymi wydarzeniami.",
+      "description": "✨ AI Pick: Surowe, bezkompromisowe kino kryminalne o meksykańskich agentach osaczonych przez kartel.\n\nDwaj meksykańscy agenci muszą przetrwać ostatnie godziny swojej służby po tym, jak pokrzyżowali plany przywódcy kartelu w tym dramacie policyjnym zainspirowanym prawdziwymi wydarzeniami.",
       "poster": "https://image.tmdb.org/t/p/w500/my8euQR37XeJ8lfLz3XgBR03R45.jpg",
       "background": "https://image.tmdb.org/t/p/w1280/c4U96GrPRfnNrS01mBtqnocvlLJ.jpg",
       "releaseInfo": "2026",
@@ -65,11 +17,59 @@
       ]
     },
     {
+      "id": "tt34385689",
+      "type": "movie",
+      "name": "Papierowy tygrys",
+      "posterShape": "poster",
+      "description": "✨ AI Pick: Mroczny dramat kryminalny o braciach wplątanych w niebezpieczną intrygę w pogoni za amerykańskim snem.\n\nDwaj bracia dążą do spełnienia amerykańskiego snu, jednak zostają wplątani w niebezpieczną intrygę rosyjskiej mafii, która terroryzuje ich rodzinę, wystawiając ich więź na próbę, ponieważ zdrada staje się możliwa.",
+      "poster": "https://image.tmdb.org/t/p/w500/kvSyOt6VysdkV3JSWQ2y3CLZRjG.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/7QshsnWS3NIZp60qMgcYm1C6dxm.jpg",
+      "releaseInfo": "2026",
+      "imdbRating": "6.7",
+      "genres": [
+        "Kryminał",
+        "Dramat",
+        "Thriller"
+      ]
+    },
+    {
+      "id": "tt36482679",
+      "type": "movie",
+      "name": "The Only Living Pickpocket in New York",
+      "posterShape": "poster",
+      "description": "✨ AI Pick: Słodko-gorzki, naturalistyczny dramat o starzejącym się nowojorskim kieszonkowcu.\n\nHarry Lehman is an aging pickpocket who plies his trade with ever-diminishing returns in a drastically changed New York. Wallets stuffed with cash have been replaced by easily cancelled credit cards, and Harry struggles to make ends meet as",
+      "poster": "https://image.tmdb.org/t/p/w500/pNdB9va2AEPQe9UfhKAdIt8nus9.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/oahXjJ0UxnkJthITntGMrXVXQsJ.jpg",
+      "releaseInfo": "2026",
+      "imdbRating": "7.0",
+      "genres": [
+        "Kryminał",
+        "Dramat",
+        "Thriller"
+      ]
+    },
+    {
+      "id": "tt37118301",
+      "type": "movie",
+      "name": "Minotaur",
+      "posterShape": "poster",
+      "description": "✨ AI Pick: Ponury i skrupulatny dramat psychologiczno-kryminalny o bezwzględnych realiach korporacyjnych.\n\nGleb, dyrektor rosyjskiej firmy przygotowuje się do zwolnienia pracowników. Jednocześnie odkrywa, że żona go zdradza.",
+      "poster": "https://image.tmdb.org/t/p/w500/7XH2vaVsishBS0GuCgO3bOXfCaB.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/m992n3hkPkncKK2n2UDi5FJabRv.jpg",
+      "releaseInfo": "2026",
+      "imdbRating": "7.6",
+      "genres": [
+        "Dramat",
+        "Kryminał",
+        "Thriller"
+      ]
+    },
+    {
       "id": "tt27706593",
       "type": "movie",
       "name": "Wszyscy moi wrogowie",
       "posterShape": "poster",
-      "description": "✨ AI Pick: Prowincjonalny dramat kryminalny z wyrazistym, skomplikowanym bohaterem na skraju prawa.\n\nNa uboczu prowincjonalnej Ameryki żyje charyzmatyczny outsider, muzyk i lokalny przedsiębiorca, który przewodzi nietuzinkowej społeczności. Gdy po latach do jego życia niespodziewanie wraca przybrana córka, mężczyzna dostrzega szansę na odb",
+      "description": "✨ AI Pick: Mroczny dramat kryminalny z amerykańskiej prowincji o uwikłaniu i skomplikowanych relacjach.\n\nNa uboczu prowincjonalnej Ameryki żyje charyzmatyczny outsider, muzyk i lokalny przedsiębiorca, który przewodzi nietuzinkowej społeczności. Gdy po latach do jego życia niespodziewanie wraca przybrana córka, mężczyzna dostrzega szansę na odb",
       "poster": "https://image.tmdb.org/t/p/w500/16Wpy400dsr1tFthDQXw2FL3nIl.jpg",
       "background": "https://image.tmdb.org/t/p/w1280/nBSlvQrDX60rmngwcxMeMq33I9m.jpg",
       "releaseInfo": "2026",
@@ -93,23 +93,6 @@
         "Akcja",
         "Kryminał",
         "Thriller"
-      ]
-    },
-    {
-      "id": "tt18270542",
-      "type": "movie",
-      "name": "Ray Gunn",
-      "posterShape": "poster",
-      "description": "W Metropii — gigantycznym mieście w alternatywnej przyszłości widzianej z perspektywy roku 1939 — prywatny detektyw Raymond Gunn zostaje wciągnięty w sprawę, w której pojawiają się kosmici, zagadka morderstwa oraz gwiazda multimediów Venus",
-      "poster": "https://image.tmdb.org/t/p/w500/FDnz4NWOE4VIYgSqh7j9CAzFv4.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/hhBoWDKmq9u8V2qi0Rtm3XGiydn.jpg",
-      "releaseInfo": "2026",
-      "imdbRating": "7.4",
-      "genres": [
-        "Animacja",
-        "Sci-Fi",
-        "Kryminał",
-        "Tajemnica"
       ]
     }
   ]

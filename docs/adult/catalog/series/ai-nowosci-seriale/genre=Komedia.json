@@ -1,11 +1,27 @@
 {
   "metas": [
     {
+      "id": "tt37196475",
+      "type": "series",
+      "name": "Frisco King",
+      "posterShape": "poster",
+      "description": "✨ AI Pick: Surowy dramat gangsterski o byłym skazańcu budującym przestępcze imperium na przedmieściach.\n\n[W trakcie · 1 sez.]\n\nDoświadczony były skazaniec buduje przestępcze imperium w zamożnym podmiejskim miasteczku.",
+      "poster": "https://image.tmdb.org/t/p/w500/9wNdTWthGpTZZaOBKlO07pK77pU.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/4rBugdmBu7ZgrWnh5Gp5qgwvdQ.jpg",
+      "releaseInfo": "2026",
+      "imdbRating": "7.1",
+      "genres": [
+        "Kryminał",
+        "Dramat",
+        "Komedia"
+      ]
+    },
+    {
       "id": "tt36329495",
       "type": "series",
       "name": "Honey",
       "posterShape": "poster",
-      "description": "✨ AI Pick: Zimnowojenny dramat szpiegowski z gęstym klimatem Berlina Wschodniego lat 80.\n\n[Miniserial · 6 odc.]\n\nBerlin Wschodni, 1982 rok. 24-letnia Marta jest tajną agentką MI6, działającą w głębokim zakonspirowaniu. Otoczona przez wrogów i nieustannie narażona na dekonspirację, robi wszystko, by uniknąć wykrycia przez Friedricha Baumana – nowego sz",
+      "description": "✨ AI Pick: Klimatyczny serial kryminalno-szpiegowski osadzony w realiach Berlina Wschodniego z 1982 roku.\n\n[Miniserial · 6 odc.]\n\nBerlin Wschodni, 1982 rok. 24-letnia Marta jest tajną agentką MI6, działającą w głębokim zakonspirowaniu. Otoczona przez wrogów i nieustannie narażona na dekonspirację, robi wszystko, by uniknąć wykrycia przez Friedricha Baumana – nowego sz",
       "poster": "https://image.tmdb.org/t/p/w500/wKrubUacVFYxSjYBkiZYrgiCjXh.jpg",
       "background": "https://image.tmdb.org/t/p/w1280/aNCRT8I1LTnw8vQSqPoSPWUtLEL.jpg",
       "releaseInfo": "2026",
@@ -13,22 +29,6 @@
       "genres": [
         "Komedia",
         "Kryminał"
-      ]
-    },
-    {
-      "id": "tt37196475",
-      "type": "series",
-      "name": "Frisco King",
-      "posterShape": "poster",
-      "description": "✨ AI Pick: Brudny świat przestępczości i dążenie do władzy w surowym dramacie kryminalnym.\n\n[W trakcie · 1 sez.]\n\nDoświadczony były skazaniec buduje przestępcze imperium w zamożnym podmiejskim miasteczku.",
-      "poster": "https://image.tmdb.org/t/p/w500/9wNdTWthGpTZZaOBKlO07pK77pU.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/4rBugdmBu7ZgrWnh5Gp5qgwvdQ.jpg",
-      "releaseInfo": "2026",
-      "imdbRating": "7.2",
-      "genres": [
-        "Kryminał",
-        "Dramat",
-        "Komedia"
       ]
     },
     {
@@ -123,37 +123,6 @@
       ]
     },
     {
-      "id": "tt32020831",
-      "type": "series",
-      "name": "Ze świata Legalnej Blondynki: Elle",
-      "posterShape": "poster",
-      "description": "[W trakcie · 2 sez.]\n\nZanim Elle Woods trafiła na Harvard, w 1995 roku musiała zmierzyć się z burzliwymi wodami liceum, gdzie czekały ją trudne przyjaźnie, zakazane romanse i kontrowersyjne wybory modowe. W tym nieoczekiwanym rozdziale jej dorastania obserwujemy",
-      "poster": "https://image.tmdb.org/t/p/w500/ydw9mRB2nV7uh2FFjJn0Nq3Y1dU.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/truh4rtTUdRVYGeT0n17dxvdv41.jpg",
-      "releaseInfo": "2026",
-      "imdbRating": "6.9",
-      "genres": [
-        "Komedia",
-        "Dramat"
-      ]
-    },
-    {
-      "id": "tt37692332",
-      "type": "series",
-      "name": "Prezydent Curtis",
-      "posterShape": "poster",
-      "description": "[W trakcie · 1 sez.]\n\nSerial śledzi prezydenta i jego ekscentryczny zespół, mierzących się z niezwykłymi kryzysami – od dyplomacji po zjawiska paranormalne.",
-      "poster": "https://image.tmdb.org/t/p/w500/l8w8xqeCYH0RFeWqfnHvXj8Xii2.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/yoTP91XZZjSvE2gZgGvwNxVW96w.jpg",
-      "releaseInfo": "2026",
-      "imdbRating": "7.1",
-      "genres": [
-        "Animacja",
-        "Komedia",
-        "Sci-Fi & Fantasy"
-      ]
-    },
-    {
       "id": "tt35673115",
       "type": "series",
       "name": "Hollywood Arts",
@@ -203,6 +172,20 @@
       ]
     },
     {
+      "id": "tt6773088",
+      "type": "series",
+      "name": "Bracia",
+      "posterShape": "poster",
+      "description": "[W trakcie · 1 sez.]\n\nHollywoodzcy aktorzy Matthew McConaughey i Woody Harrelson od lat są najlepszymi przyjaciółmi – ale rodzinna tajemnica wskazuje, że ich więź może być znacznie głębsza.",
+      "poster": "https://image.tmdb.org/t/p/w500/pWRunpSjk8A8xHdF0kcENtchmpB.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/aLE7R8QZPpTiWZS48PS22i2OWbl.jpg",
+      "releaseInfo": "2026",
+      "imdbRating": "6.2",
+      "genres": [
+        "Komedia"
+      ]
+    },
+    {
       "id": "tt35926686",
       "type": "series",
       "name": "It Gets Worse",
@@ -218,17 +201,21 @@
       ]
     },
     {
-      "id": "tt6773088",
+      "id": "tt41538904",
       "type": "series",
-      "name": "Bracia",
+      "name": "LEGO One Piece",
       "posterShape": "poster",
-      "description": "[W trakcie · 1 sez.]\n\nHollywoodzcy aktorzy Matthew McConaughey i Woody Harrelson od lat są najlepszymi przyjaciółmi – ale rodzinna tajemnica wskazuje, że ich więź może być znacznie głębsza.",
-      "poster": "https://image.tmdb.org/t/p/w500/pWRunpSjk8A8xHdF0kcENtchmpB.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/aLE7R8QZPpTiWZS48PS22i2OWbl.jpg",
+      "description": "[Miniserial · 2 odc.]\n\nSłomkowi wypływają na szerokie wody w dwuczęściowej LEGO-opowieści! Dołącz do Luffy’ego, Nami, Usoppa i reszty załogi w epickiej podróży — odtworzonej klocek za klockiem.",
+      "poster": "https://image.tmdb.org/t/p/w500/n8gokJdtX6EQul52u04pJOwe4MV.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/qA8U2ABepV5E2BcNIBcgUaFy4fM.jpg",
       "releaseInfo": "2026",
-      "imdbRating": "6.2",
+      "imdbRating": "6.7",
       "genres": [
-        "Komedia"
+        "Animacja",
+        "Akcja i Przygoda",
+        "Sci-Fi & Fantasy",
+        "Komedia",
+        "Familijny"
       ]
     },
     {
@@ -257,24 +244,6 @@
       "imdbRating": "6.2",
       "genres": [
         "Komedia"
-      ]
-    },
-    {
-      "id": "tt41538904",
-      "type": "series",
-      "name": "LEGO One Piece",
-      "posterShape": "poster",
-      "description": "[Miniserial · 2 odc.]\n\nSłomkowi wypływają na szerokie wody w dwuczęściowej LEGO-opowieści! Dołącz do Luffy’ego, Nami, Usoppa i reszty załogi w epickiej podróży — odtworzonej klocek za klockiem.",
-      "poster": "https://image.tmdb.org/t/p/w500/n8gokJdtX6EQul52u04pJOwe4MV.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/qA8U2ABepV5E2BcNIBcgUaFy4fM.jpg",
-      "releaseInfo": "2026",
-      "imdbRating": "6.6",
-      "genres": [
-        "Animacja",
-        "Akcja i Przygoda",
-        "Sci-Fi & Fantasy",
-        "Komedia",
-        "Familijny"
       ]
     },
     {

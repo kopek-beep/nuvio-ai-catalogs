@@ -5,7 +5,7 @@
       "type": "series",
       "name": "Park Jurajski: Teoria chaosu",
       "posterShape": "poster",
-      "description": "✨ AI Pick: Dynamiczna animowana przygoda w świecie dinozaurów pełna zagadek, ucieczek i odkryć naukowych.\n\n[Zakończony · 4 sez.] · 🎙️ PL dubbing prawdopodobny · 📺 Netflix\n\nEkipa z Obozu Kredowego próbuje rozwiązać trudną zagadkę po odkryciu globalnego spisku, który zagraża dinozaurom — oraz im samym.",
+      "description": "✨ AI Pick: Emocjonująca animacja science-fiction ze świata Parku Jurajskiego.\n\n[Zakończony · 4 sez.] · 🎙️ PL dubbing prawdopodobny · 📺 Netflix\n\nEkipa z Obozu Kredowego próbuje rozwiązać trudną zagadkę po odkryciu globalnego spisku, który zagraża dinozaurom — oraz im samym.",
       "poster": "https://image.tmdb.org/t/p/w500/cAMrd9FUHOTuUPwgNu1naIAMLht.jpg",
       "background": "https://image.tmdb.org/t/p/w1280/qjPC0KYEhdWAIPmCtAkg0j1iJXC.jpg",
       "releaseInfo": "2024",
@@ -37,38 +37,6 @@
       ]
     },
     {
-      "id": "tt9203042",
-      "type": "series",
-      "name": "Dzieciaki móżdżaki",
-      "posterShape": "poster",
-      "description": "[W trakcie · 1 sez.] · 🎙️ PL dubbing prawdopodobny · 📺 Netflix\n\nZarazki, emocje, media społecznościowe — a wszystko to wyjaśnione w przyjazny sposób, dzięki któremu lepiej zrozumiesz swoje codzienne życie.",
-      "poster": "https://image.tmdb.org/t/p/w500/dUohAmBL8vT4M7jVKHvoG0lgpBN.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/mHpgWzQEp8jTdDJLRffr0GqyOaK.jpg",
-      "releaseInfo": "2018",
-      "imdbRating": "8.1",
-      "genres": [
-        "Dokumentalny",
-        "Kids"
-      ]
-    },
-    {
-      "id": "tt0376390",
-      "type": "series",
-      "name": "Kaczor Dodgers",
-      "posterShape": "poster",
-      "description": "[Zakończony · 3 sez.] · 🔊 PL dubbing lub lektor\n\nSerial jest swoistą parodią filmów science fiction. Opowiada o dzielnym Kaczorze Dodgersie, który walczy w przestworzach kosmicznych w obronie Ziemi przeciwko Marsjanom i innym zagrożeniom z kosmosu jako kapitan gwiezdnego statku Ziemskiego",
-      "poster": "https://image.tmdb.org/t/p/w500/d2PpdUKSTHSLsnlkScMyHkAxC2i.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/q8Eiw6XBQ9urbaKmP9ChxkjOZmw.jpg",
-      "releaseInfo": "2003",
-      "imdbRating": "7.7",
-      "genres": [
-        "Animacja",
-        "Komedia",
-        "Sci-Fi & Fantasy",
-        "Kids"
-      ]
-    },
-    {
       "id": "tt0115108",
       "type": "series",
       "name": "Beast Wars: Transformers",
@@ -81,22 +49,6 @@
       "genres": [
         "Animacja",
         "Akcja i Przygoda",
-        "Kids"
-      ]
-    },
-    {
-      "id": "tt7697062",
-      "type": "series",
-      "name": "Glitch Tech",
-      "posterShape": "poster",
-      "description": "[Anulowany · 2 sez.] · 🎙️ PL dubbing prawdopodobny · 📺 Netflix\n\nPara nastolatków pracuje w sklepie z grami wideo, który służy za przykrywkę dla ich prawdziwego zajęcia: łapania potworów z gier, które wkradły się do naszego świata.",
-      "poster": "https://image.tmdb.org/t/p/w500/ptaLIPlXnWcGtOaY7YwmPBUWABN.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/rnv1s6xdivTspAoACuIpCYWEwql.jpg",
-      "releaseInfo": "2020",
-      "imdbRating": "7.6",
-      "genres": [
-        "Animacja",
-        "Sci-Fi & Fantasy",
         "Kids"
       ]
     },
@@ -134,6 +86,39 @@
       ]
     },
     {
+      "id": "tt0376390",
+      "type": "series",
+      "name": "Kaczor Dodgers",
+      "posterShape": "poster",
+      "description": "[Zakończony · 3 sez.] · 🔊 PL dubbing lub lektor\n\nSerial jest swoistą parodią filmów science fiction. Opowiada o dzielnym Kaczorze Dodgersie, który walczy w przestworzach kosmicznych w obronie Ziemi przeciwko Marsjanom i innym zagrożeniom z kosmosu jako kapitan gwiezdnego statku Ziemskiego",
+      "poster": "https://image.tmdb.org/t/p/w500/d2PpdUKSTHSLsnlkScMyHkAxC2i.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/q8Eiw6XBQ9urbaKmP9ChxkjOZmw.jpg",
+      "releaseInfo": "2003",
+      "imdbRating": "7.7",
+      "genres": [
+        "Animacja",
+        "Komedia",
+        "Sci-Fi & Fantasy",
+        "Kids"
+      ]
+    },
+    {
+      "id": "tt7697062",
+      "type": "series",
+      "name": "Glitch Tech",
+      "posterShape": "poster",
+      "description": "[Anulowany · 2 sez.] · 🎙️ PL dubbing prawdopodobny · 📺 Netflix\n\nPara nastolatków pracuje w sklepie z grami wideo, który służy za przykrywkę dla ich prawdziwego zajęcia: łapania potworów z gier, które wkradły się do naszego świata.",
+      "poster": "https://image.tmdb.org/t/p/w500/ptaLIPlXnWcGtOaY7YwmPBUWABN.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/rnv1s6xdivTspAoACuIpCYWEwql.jpg",
+      "releaseInfo": "2020",
+      "imdbRating": "7.6",
+      "genres": [
+        "Animacja",
+        "Sci-Fi & Fantasy",
+        "Kids"
+      ]
+    },
+    {
       "id": "tt13961348",
       "type": "series",
       "name": "Sonic Prime",
@@ -167,6 +152,38 @@
       ]
     },
     {
+      "id": "tt9203042",
+      "type": "series",
+      "name": "Dzieciaki móżdżaki",
+      "posterShape": "poster",
+      "description": "[W trakcie · 1 sez.] · 🎙️ PL dubbing prawdopodobny · 📺 Netflix\n\nZarazki, emocje, media społecznościowe — a wszystko to wyjaśnione w przyjazny sposób, dzięki któremu lepiej zrozumiesz swoje codzienne życie.",
+      "poster": "https://image.tmdb.org/t/p/w500/dUohAmBL8vT4M7jVKHvoG0lgpBN.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/mHpgWzQEp8jTdDJLRffr0GqyOaK.jpg",
+      "releaseInfo": "2018",
+      "imdbRating": "8.1",
+      "genres": [
+        "Dokumentalny",
+        "Kids"
+      ]
+    },
+    {
+      "id": "tt0244926",
+      "type": "series",
+      "name": "Rocket Power",
+      "posterShape": "poster",
+      "description": "[Zakończony · 3 sez.]\n\nThe daily lives of four friends who enjoy extreme sports, surfing, and getting into some crazy situations.",
+      "poster": "https://image.tmdb.org/t/p/w500/2As5aMc84mtTurD2DfDLytNLhkh.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/oBGchglw5lgrW7jc5UYK7IHsi4X.jpg",
+      "releaseInfo": "1999",
+      "imdbRating": "6.9",
+      "genres": [
+        "Animacja",
+        "Komedia",
+        "Familijny",
+        "Kids"
+      ]
+    },
+    {
       "id": "tt10659366",
       "type": "series",
       "name": "Snoopy w kosmosie: W poszukiwaniu życia",
@@ -196,23 +213,6 @@
         "Komedia",
         "Akcja i Przygoda",
         "Sci-Fi & Fantasy",
-        "Kids"
-      ]
-    },
-    {
-      "id": "tt0244926",
-      "type": "series",
-      "name": "Rocket Power",
-      "posterShape": "poster",
-      "description": "[Zakończony · 3 sez.]\n\nThe daily lives of four friends who enjoy extreme sports, surfing, and getting into some crazy situations.",
-      "poster": "https://image.tmdb.org/t/p/w500/2As5aMc84mtTurD2DfDLytNLhkh.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/oBGchglw5lgrW7jc5UYK7IHsi4X.jpg",
-      "releaseInfo": "1999",
-      "imdbRating": "6.9",
-      "genres": [
-        "Animacja",
-        "Komedia",
-        "Familijny",
         "Kids"
       ]
     },

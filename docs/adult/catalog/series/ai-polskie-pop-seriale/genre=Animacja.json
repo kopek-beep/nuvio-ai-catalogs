@@ -1,22 +1,6 @@
 {
   "metas": [
     {
-      "id": "tt0486172",
-      "type": "series",
-      "name": "Opowiadania Muminków",
-      "posterShape": "poster",
-      "description": "[Zakończony · 1 sez.]\n\nPolski serial animowany powstały latach 1977-1982 w łódzkim studiu Se-ma-for na podstawie scenariuszy napisanych przez Marię Kossakowską i Lucjana Dembińskiego, opartych na cyklu powieści Tove Jansson.",
-      "poster": "https://image.tmdb.org/t/p/w500/bstIS2OlK3AfkwWviZJDFUr7AeK.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/rdGan3JnMvDmyuyVKAYR5yccEhc.jpg",
-      "releaseInfo": "1978",
-      "imdbRating": "7.3",
-      "genres": [
-        "Animacja",
-        "Familijny",
-        "Sci-Fi & Fantasy"
-      ]
-    },
-    {
       "id": "tt1790606",
       "type": "series",
       "name": "Włatcy móch",
@@ -29,6 +13,23 @@
       "genres": [
         "Animacja",
         "Komedia"
+      ]
+    },
+    {
+      "id": "tt13624584",
+      "type": "series",
+      "name": "Bogdan Boner: Egzorcysta",
+      "posterShape": "poster",
+      "description": "[W trakcie · 7 sez.]\n\nBogdan Boner, ostro pijący egzorcysta samouk, powraca! Zrobił się jeszcze bardziej pomysłowy, wulgarny i zabójczy, więc demony mają sie czego obawiać.",
+      "poster": "https://image.tmdb.org/t/p/w500/8ed6ObDGwIPRQPvtoFLHgBKlmUU.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/3zgAja3EqdM5pZBEFhgGRrJupgY.jpg",
+      "releaseInfo": "2020",
+      "imdbRating": "6.6",
+      "genres": [
+        "Animacja",
+        "Komedia",
+        "Sci-Fi & Fantasy",
+        "Akcja i Przygoda"
       ]
     },
     {
@@ -48,20 +49,19 @@
       ]
     },
     {
-      "id": "tt13624584",
+      "id": "tt8875960",
       "type": "series",
-      "name": "Bogdan Boner: Egzorcysta",
+      "name": "Egzorcysta",
       "posterShape": "poster",
-      "description": "[W trakcie · 7 sez.]\n\nBogdan Boner, ostro pijący egzorcysta samouk, powraca! Zrobił się jeszcze bardziej pomysłowy, wulgarny i zabójczy, więc demony mają sie czego obawiać.",
-      "poster": "https://image.tmdb.org/t/p/w500/8ed6ObDGwIPRQPvtoFLHgBKlmUU.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/3zgAja3EqdM5pZBEFhgGRrJupgY.jpg",
-      "releaseInfo": "2020",
-      "imdbRating": "6.5",
+      "description": "[Zakończony · 3 sez.]\n\nEgzorcysta to człowiek do którego dzwoni się w ostateczności. Na co dzień zajmuje się pracami budowlano-remontowymi. Ale w ramach powołania – walczy z demonami, wampirami, duchami i tym podobnym cholerstwem.",
+      "poster": "https://image.tmdb.org/t/p/w500/2ChombTRxbrJbSXPE6ZS9yr0uFW.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/kcjUlIEKCv1e1ilwcLfR2O7SyqO.jpg",
+      "releaseInfo": "2017",
+      "imdbRating": "7.6",
       "genres": [
-        "Animacja",
         "Komedia",
-        "Sci-Fi & Fantasy",
-        "Akcja i Przygoda"
+        "Animacja",
+        "Sci-Fi & Fantasy"
       ]
     },
     {
@@ -75,22 +75,6 @@
       "imdbRating": "7.2",
       "genres": [
         "Familijny",
-        "Animacja",
-        "Sci-Fi & Fantasy"
-      ]
-    },
-    {
-      "id": "tt8875960",
-      "type": "series",
-      "name": "Egzorcysta",
-      "posterShape": "poster",
-      "description": "[Zakończony · 3 sez.]\n\nEgzorcysta to człowiek do którego dzwoni się w ostateczności. Na co dzień zajmuje się pracami budowlano-remontowymi. Ale w ramach powołania – walczy z demonami, wampirami, duchami i tym podobnym cholerstwem.",
-      "poster": "https://image.tmdb.org/t/p/w500/2ChombTRxbrJbSXPE6ZS9yr0uFW.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/kcjUlIEKCv1e1ilwcLfR2O7SyqO.jpg",
-      "releaseInfo": "2017",
-      "imdbRating": "7.6",
-      "genres": [
-        "Komedia",
         "Animacja",
         "Sci-Fi & Fantasy"
       ]

@@ -5,7 +5,7 @@
       "type": "movie",
       "name": "To wspaniałe życie",
       "posterShape": "poster",
-      "description": "✨ AI Pick: Ciepły, klasyczny dramat świąteczny dający optymistyczną perspektywę na życie.\n\nGeorge Bailey (James Stewart) wraz ze swoim wujem (Thomas Mitchell) kieruje budowlaną kasą oszczędności w małym miasteczku. Niemal całkowicie poświęca się pracy, pomagając potrzebującym w uzyskaniu własnego mieszkania. Niestety, tuż przed B",
+      "description": "George Bailey (James Stewart) wraz ze swoim wujem (Thomas Mitchell) kieruje budowlaną kasą oszczędności w małym miasteczku. Niemal całkowicie poświęca się pracy, pomagając potrzebującym w uzyskaniu własnego mieszkania. Niestety, tuż przed B",
       "poster": "https://image.tmdb.org/t/p/w500/5CkXMVRyqlyL1DsUz1CPH4hmFGK.jpg",
       "background": "https://image.tmdb.org/t/p/w1280/ch3lDc4xQ9MpsNEpnRhvR8PIxxK.jpg",
       "releaseInfo": "1946",
@@ -14,6 +14,86 @@
         "Dramat",
         "Familijny",
         "Fantasy"
+      ]
+    },
+    {
+      "id": "tt0120737",
+      "type": "movie",
+      "name": "Władca Pierścieni: Drużyna Pierścienia",
+      "posterShape": "poster",
+      "description": "Ekranizacja pierwszej części trylogii Tolkiena, \"Drużyna Pierścienia\" zapoznaje widzów z czarodziejskim światem Śródziemia i jego mieszkańcami - ludźmi, hobbitami, elfami, krasnoludami, czarodziejami, trollami i orkami. W tej części trylogi",
+      "poster": "https://image.tmdb.org/t/p/w500/bjWRzhXUXTNPnwptBkXQzCflVBE.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/z51Wzj94hvAIsWfknifKTqKJRwp.jpg",
+      "releaseInfo": "2001",
+      "imdbRating": "8.9",
+      "genres": [
+        "Przygodowy",
+        "Fantasy",
+        "Akcja"
+      ]
+    },
+    {
+      "id": "tt0241527",
+      "type": "movie",
+      "name": "Harry Potter i Kamień Filozoficzny",
+      "posterShape": "poster",
+      "description": "Harry Potter dowiaduje się, w dniu swoich 11-tych urodzin, że jest osieroconym dzieckiem dwojga potężnych czarodziejów i sam posiada magiczne zdolności. W Szkole Magii i Czarodziejstwa w Hogwarcie przeżywa największą przygodę swojego życia.",
+      "poster": "https://image.tmdb.org/t/p/w500/wNRk1vec98vfAQa2YdZOt7h0DGe.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/lvOLivVeX3DVVcwfVkxKf0R22D8.jpg",
+      "releaseInfo": "2001",
+      "imdbRating": "7.7",
+      "genres": [
+        "Przygodowy",
+        "Fantasy"
+      ]
+    },
+    {
+      "id": "tt9376612",
+      "type": "movie",
+      "name": "Shang-Chi i legenda dziesięciu pierścieni",
+      "posterShape": "poster",
+      "description": "Wywodzący się z legendarnego rodu 14-letni Shang-Chi (Simu Liu) po traumatycznych wydarzeniach z dzieciństwa ucieka do San Francisco, by tam zacząć z dala od swojej rodziny nowe, zwyczajne życie. Przeszłość jednak nie chce o nim zapomnieć.",
+      "poster": "https://image.tmdb.org/t/p/w500/aNRsP3d6UYrbO1XxGE0zYBZUihq.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/zxWAv1A34kdYslBi4ekMDtgIGUt.jpg",
+      "releaseInfo": "2021",
+      "imdbRating": "7.3",
+      "genres": [
+        "Akcja",
+        "Przygodowy",
+        "Fantasy"
+      ]
+    },
+    {
+      "id": "tt2056785",
+      "type": "movie",
+      "name": "Kroniki lasu. Wildwood",
+      "posterShape": "poster",
+      "description": "Nastoletnia Prue wyrusza do magicznego lasu, by odnaleźć porwanego brata i odkryć świat, o którego istnieniu nie miała pojęcia.",
+      "poster": "https://image.tmdb.org/t/p/w500/gGNOZLrDE6EiOAqxbROS1K0FjQb.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/cf7cL3raEGYTGa3qT8LOas7QWgN.jpg",
+      "releaseInfo": "2026",
+      "imdbRating": "8.4",
+      "genres": [
+        "Animacja",
+        "Fantasy",
+        "Przygodowy"
+      ]
+    },
+    {
+      "id": "tt18259538",
+      "type": "movie",
+      "name": "Awatar Aang: Ostatni władca wiatru",
+      "posterShape": "poster",
+      "description": "Aang i jego przyjaciele stawiają czoło nowemu zagrożeniu, próbując zabezpieczyć potężną moc zdolną ocalić kulturę władców powietrza przed ostatecznym wyginięciem.",
+      "poster": "https://image.tmdb.org/t/p/w500/jU2EutuBYYAqypugTkU12qI0qis.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/ezbrL1dMymKQZw7mDEWa2ZTzN7d.jpg",
+      "releaseInfo": "2026",
+      "imdbRating": "7.6",
+      "genres": [
+        "Animacja",
+        "Przygodowy",
+        "Fantasy",
+        "Akcja"
       ]
     },
     {
@@ -79,6 +159,22 @@
         "Przygodowy",
         "Fantasy",
         "Akcja"
+      ]
+    },
+    {
+      "id": "tt0096061",
+      "type": "movie",
+      "name": "Wigilijny show",
+      "posterShape": "poster",
+      "description": "Frank Cross jest skorumpowanym szefem sieci telewizyjnej. Skąpy, arogancki i władczy mężczyzna poświęca czas głównie pomnażaniu majątku. Nawet święta mają dla niego znaczenie tylko w kontekście wzrostu oglądalności programów telewizyjnych.",
+      "poster": "https://image.tmdb.org/t/p/w500/7daMJbeK2147UHf14dPGSKQPdp9.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/6Cld2xtKYfWnWK3w3gfJRRA82vd.jpg",
+      "releaseInfo": "1988",
+      "imdbRating": "6.9",
+      "genres": [
+        "Fantasy",
+        "Komedia",
+        "Dramat"
       ]
     },
     {

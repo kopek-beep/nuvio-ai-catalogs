@@ -5,7 +5,7 @@
       "type": "movie",
       "name": "Czarny telefon",
       "posterShape": "poster",
-      "description": "✨ AI Pick: Mroczny thriller psychologiczny z elementami grozy o uwięzionym chłopcu.\n\nNieśmiały, ale sprytny 13–letni Finney Shaw zostaje uprowadzony przez sadystycznego zabójcę i uwięziony w dźwiękoszczelnej piwnicy, gdzie krzyki na nic się nie zdadzą. Kiedy odłączony od kabla telefon powieszony na ścianie piwnicy zaczyna d",
+      "description": "✨ AI Pick: Mroczny i klaustrofobiczny thriller z elementami grozy i skutecznym napięciem.\n\nNieśmiały, ale sprytny 13–letni Finney Shaw zostaje uprowadzony przez sadystycznego zabójcę i uwięziony w dźwiękoszczelnej piwnicy, gdzie krzyki na nic się nie zdadzą. Kiedy odłączony od kabla telefon powieszony na ścianie piwnicy zaczyna d",
       "poster": "https://image.tmdb.org/t/p/w500/bXhs4x9FNbOOWqDZwiODbAdkcTd.jpg",
       "background": "https://image.tmdb.org/t/p/w1280/AfvIjhDu9p64jKcmohS4hsPG95Q.jpg",
       "releaseInfo": "2022",
@@ -20,7 +20,7 @@
       "type": "movie",
       "name": "Bestie",
       "posterShape": "poster",
-      "description": "✨ AI Pick: Gęsty, trzymający w napięciu thriller psychologiczny z mocnym tłem moralnym.\n\nAntoine (Denis Ménochet) i Olga (Marina Foïs) to francuska para, która osiedliła się w jednej z wiosek hiszpańskiej Galicji. Zajmują się tam uprawą warzyw i renowacją opuszczonych domów. Ich koegzystencja z miejscową ludnością jest jednak d",
+      "description": "✨ AI Pick: Mroczny, trzymający w napięciu thriller psychologiczny o narastającej wrogości.\n\nAntoine (Denis Ménochet) i Olga (Marina Foïs) to francuska para, która osiedliła się w jednej z wiosek hiszpańskiej Galicji. Zajmują się tam uprawą warzyw i renowacją opuszczonych domów. Ich koegzystencja z miejscową ludnością jest jednak d",
       "poster": "https://image.tmdb.org/t/p/w500/porCAB66BfEpYwjI5q4cAq3g2Uk.jpg",
       "background": "https://image.tmdb.org/t/p/w1280/vlhzpgLDoiiMCNa3Jxj2VcuRAoD.jpg",
       "releaseInfo": "2022",
@@ -31,19 +31,19 @@
       ]
     },
     {
-      "id": "tt12300742",
+      "id": "tt26915336",
       "type": "movie",
-      "name": "Bugonia",
+      "name": "Mars Express. Świat, który nadejdzie",
       "posterShape": "poster",
-      "description": "✨ AI Pick: Napiętnowany absurdem, intrygujący thriller o porwaniu korporacyjnej szefowej.\n\nWpływowa dyrektor generalna wielkiej korporacji zostaje porwana przez dwóch mężczyzn, którzy mają bzika na punkcie teorii spiskowych. Uważają, że kobieta jest kosmitką, a ich plan zakłada ratunek Ziemi przed domniemaną inwazją obcych.",
-      "poster": "https://image.tmdb.org/t/p/w500/inKvg8MT59w7wsxq1MggjTZqROn.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/tN3pTxkQoP96wtaEahYuRVdUWb2.jpg",
-      "releaseInfo": "2025",
-      "imdbRating": "7.4",
+      "description": "W niedalekiej przyszłości prywatna detektywka Aline Ruby i pomagający jej android Carlos Rivera zostają wynajęci przez wpływowego biznesmena, aby wytropić niebezpiecznego hakera. Oboje trafiają na Marsa, gdzie wpadają na trop mrocznej zagad",
+      "poster": "https://image.tmdb.org/t/p/w500/uvjQetf2K2lwoy2Q1paVhvUma06.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/yIOw17XdfsoCaydtrkzlZBCcHk6.jpg",
+      "releaseInfo": "2023",
+      "imdbRating": "7.5",
       "genres": [
+        "Animacja",
         "Sci-Fi",
-        "Thriller",
-        "Komedia"
+        "Thriller"
       ]
     },
     {
@@ -60,6 +60,38 @@
         "Akcja",
         "Komedia",
         "Thriller"
+      ]
+    },
+    {
+      "id": "tt7181546",
+      "type": "movie",
+      "name": "Ballerina. Z uniwersum Johna Wicka",
+      "posterShape": "poster",
+      "description": "Osierocona przez porywacza, który zabił jej ojca i uprowadził młodszą siostrę, 7-letnia Eve trafia do rodziny zastępczej. Przepełniona gniewem i żądzą zemsty zwraca na siebie uwagę tajemniczej organizacji Ruska Roma, która przygarnia ją i d",
+      "poster": "https://image.tmdb.org/t/p/w500/6FtePYJr2E6mlqCNLpa8TN4i8AG.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/1yktYsxkmUtUFTUnCAUaqG6FEiz.jpg",
+      "releaseInfo": "2025",
+      "imdbRating": "6.8",
+      "genres": [
+        "Akcja",
+        "Thriller",
+        "Kryminał"
+      ]
+    },
+    {
+      "id": "tt12300742",
+      "type": "movie",
+      "name": "Bugonia",
+      "posterShape": "poster",
+      "description": "Wpływowa dyrektor generalna wielkiej korporacji zostaje porwana przez dwóch mężczyzn, którzy mają bzika na punkcie teorii spiskowych. Uważają, że kobieta jest kosmitką, a ich plan zakłada ratunek Ziemi przed domniemaną inwazją obcych.",
+      "poster": "https://image.tmdb.org/t/p/w500/inKvg8MT59w7wsxq1MggjTZqROn.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/tN3pTxkQoP96wtaEahYuRVdUWb2.jpg",
+      "releaseInfo": "2025",
+      "imdbRating": "7.4",
+      "genres": [
+        "Sci-Fi",
+        "Thriller",
+        "Komedia"
       ]
     },
     {

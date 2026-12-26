@@ -1,43 +1,11 @@
 {
   "metas": [
     {
-      "id": "tt0084548",
-      "type": "movie",
-      "name": "Przesłuchanie",
-      "posterShape": "poster",
-      "description": "✨ AI Pick: Bezkompromisowy, surowy dramat o stalinowskim terrorze i psychologicznej walce o godność.\n\nArtystka kabaretowa zostaje upita w restauracji przez dwóch mężczyzn, a następnie przewieziona do więzienia. SB żąda od niej zeznań obciążających kolegę z zespołu. W ciągu długich miesięcy okrutnego śledztwa trwa zmaganie oprawców z ofiarą,",
-      "poster": "https://image.tmdb.org/t/p/w500/diRFffvdByzXJySKniYeFPKuwbs.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/hTkBjpiUjzhrJEBE6b25hMfA9CW.jpg",
-      "releaseInfo": "1989",
-      "imdbRating": "7.9",
-      "genres": [
-        "Dramat",
-        "Thriller",
-        "Kryminał"
-      ]
-    },
-    {
-      "id": "tt2209300",
-      "type": "movie",
-      "name": "Pokłosie",
-      "posterShape": "poster",
-      "description": "✨ AI Pick: Mroczny, gęsty thriller ujawniający bolesną prawdę o wojennej przeszłości polskiej wsi.\n\nFranciszek Kalina po latach emigracji przyjeżdża do Polski, zaalarmowany wiadomością, że jego młodszy brat popadł w konflikt z mieszkańcami swojej wsi. Po przyjeździe odkrywa, że przyczyną jest mroczna tajemnica sprzed lat. Skłóceni od lat",
-      "poster": "https://image.tmdb.org/t/p/w500/nOvZaOA5d0rDx7hg3XaC2TLNeAF.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/jmlATmv6IEIDfrX9vrxoT3epLa9.jpg",
-      "releaseInfo": "2012",
-      "imdbRating": "7.3",
-      "genres": [
-        "Tajemnica",
-        "Dramat",
-        "Thriller"
-      ]
-    },
-    {
       "id": "tt0105185",
       "type": "movie",
       "name": "Psy",
       "posterShape": "poster",
-      "description": "✨ AI Pick: Kultowy polski neo-noir o mrocznych kulisach transformacji ustrojowej i twardych zasadach.\n\nGrupa funkcjonariuszy Służby Bezpieczeństwa zostaje po weryfikacji przeniesiona do policji i rozpoczyna walkę ze zorganizowaną grupą groźnych przestępców. Główny bohater, Franz, z wykształcenia prawnik, swoją \"karierę\" w SB i stabilną pozyc",
+      "description": "✨ AI Pick: Mroczny, bezkompromisowy polski kryminał o transformacji ustrojowej i byłych ubeckich funkcjonariuszach.\n\nGrupa funkcjonariuszy Służby Bezpieczeństwa zostaje po weryfikacji przeniesiona do policji i rozpoczyna walkę ze zorganizowaną grupą groźnych przestępców. Główny bohater, Franz, z wykształcenia prawnik, swoją \"karierę\" w SB i stabilną pozyc",
       "poster": "https://image.tmdb.org/t/p/w500/hyMnhtGLlsCs6qFPAc6wh130epN.jpg",
       "background": "https://image.tmdb.org/t/p/w1280/sPSLFoxI747wwdxsX2d1rDBLI4z.jpg",
       "releaseInfo": "1992",
@@ -49,17 +17,78 @@
       ]
     },
     {
+      "id": "tt2209300",
+      "type": "movie",
+      "name": "Pokłosie",
+      "posterShape": "poster",
+      "description": "✨ AI Pick: Ponury, trudny i skrupulatny thriller rozliczający traumatyczną historię polskiej wsi.\n\nFranciszek Kalina po latach emigracji przyjeżdża do Polski, zaalarmowany wiadomością, że jego młodszy brat popadł w konflikt z mieszkańcami swojej wsi. Po przyjeździe odkrywa, że przyczyną jest mroczna tajemnica sprzed lat. Skłóceni od lat",
+      "poster": "https://image.tmdb.org/t/p/w500/nOvZaOA5d0rDx7hg3XaC2TLNeAF.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/jmlATmv6IEIDfrX9vrxoT3epLa9.jpg",
+      "releaseInfo": "2012",
+      "imdbRating": "7.3",
+      "genres": [
+        "Tajemnica",
+        "Dramat",
+        "Thriller"
+      ]
+    },
+    {
+      "id": "tt0084548",
+      "type": "movie",
+      "name": "Przesłuchanie",
+      "posterShape": "poster",
+      "description": "✨ AI Pick: Surowy, wstrząsający dramat o stalinowskim aparacie represji bez ugrzeczniania historii.\n\nArtystka kabaretowa zostaje upita w restauracji przez dwóch mężczyzn, a następnie przewieziona do więzienia. SB żąda od niej zeznań obciążających kolegę z zespołu. W ciągu długich miesięcy okrutnego śledztwa trwa zmaganie oprawców z ofiarą,",
+      "poster": "https://image.tmdb.org/t/p/w500/diRFffvdByzXJySKniYeFPKuwbs.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/hTkBjpiUjzhrJEBE6b25hMfA9CW.jpg",
+      "releaseInfo": "1989",
+      "imdbRating": "7.9",
+      "genres": [
+        "Dramat",
+        "Thriller",
+        "Kryminał"
+      ]
+    },
+    {
       "id": "tt0056291",
       "type": "movie",
       "name": "Nóż w wodzie",
       "posterShape": "poster",
-      "description": "✨ AI Pick: Mistrzowskie studium psychologicznej rywalizacji i napięcia w kameralnej przestrzeni.\n\nDziennikarz Andrzej (Leon Niemczyk) i jego atrakcyjna żona Krystyna (Jolanta Umecka) wyjeżdżają na jednodniowy rejs jachtem. Po drodze nad jezioro zabierają młodego autostopowicza (Zygmunt Malanowicz), a następnie zapraszają go na jacht. Na",
+      "description": "✨ AI Pick: Gęsty od napięcia, mroczny kameralny thriller psychologiczny autorstwa Romana Polańskiego.\n\nDziennikarz Andrzej (Leon Niemczyk) i jego atrakcyjna żona Krystyna (Jolanta Umecka) wyjeżdżają na jednodniowy rejs jachtem. Po drodze nad jezioro zabierają młodego autostopowicza (Zygmunt Malanowicz), a następnie zapraszają go na jacht. Na",
       "poster": "https://image.tmdb.org/t/p/w500/rEROSauyj7eMfg1YUVI7LLp2EuZ.jpg",
       "background": "https://image.tmdb.org/t/p/w1280/hlS23ABq7d8BwAeB9LKfZ2Xum8L.jpg",
       "releaseInfo": "1962",
       "imdbRating": "7.4",
       "genres": [
         "Dramat",
+        "Thriller"
+      ]
+    },
+    {
+      "id": "tt30235784",
+      "type": "movie",
+      "name": "Zima pod znakiem wrony",
+      "posterShape": "poster",
+      "description": "✨ AI Pick: Gęsty, niepokojący thriller osadzony w mrocznych realiach stanu wojennego.\n\n12 grudnia 1981 roku, Joan Andrews, brytyjska profesor psychiatrii ląduje w Warszawie, żeby wziąć udział w międzynarodowej konferencji. Z lotniska odbiera ją młoda doktorantka Alina i zawozi prosto na konferencję. Jej wystąpienie zostaje pr",
+      "poster": "https://image.tmdb.org/t/p/w500/U5vhHOZnpnmiW3rQiyDGBssVqK.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/2V3EgEgyF3cq93Pw63pcUeb0PNT.jpg",
+      "releaseInfo": "2026",
+      "imdbRating": "6.2",
+      "genres": [
+        "Dramat",
+        "Thriller"
+      ]
+    },
+    {
+      "id": "tt1994537",
+      "type": "movie",
+      "name": "Kret",
+      "posterShape": "poster",
+      "description": "✨ AI Pick: Duszny thriller psychologiczny o mrocznych tajemnicach z przeszłości i lustracyjnej traumie.\n\nOdkąd Paweł rozkręcił wraz z ojcem Zygmuntem wspólny interes, jego rodzina zaczyna coraz optymistyczniej patrzeć w przyszłość. Ich marzenia o dostatnim życiu przekreśla pewnego dnia artykuł, który godzi w dobre imię Zygmunta. Z dnia na dzie",
+      "poster": "https://image.tmdb.org/t/p/w500/lCpICMpfxEcUFGc78YsQAUB8VUL.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/m7kfjkVb8gOi0WlCcChslp9aEOx.jpg",
+      "releaseInfo": "2011",
+      "imdbRating": "6.3",
+      "genres": [
         "Thriller"
       ]
     },
@@ -79,17 +108,18 @@
       ]
     },
     {
-      "id": "tt30235784",
+      "id": "tt5328350",
       "type": "movie",
-      "name": "Zima pod znakiem wrony",
+      "name": "Pokot",
       "posterShape": "poster",
-      "description": "12 grudnia 1981 roku, Joan Andrews, brytyjska profesor psychiatrii ląduje w Warszawie, żeby wziąć udział w międzynarodowej konferencji. Z lotniska odbiera ją młoda doktorantka Alina i zawozi prosto na konferencję. Jej wystąpienie zostaje pr",
-      "poster": "https://image.tmdb.org/t/p/w500/U5vhHOZnpnmiW3rQiyDGBssVqK.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/2V3EgEgyF3cq93Pw63pcUeb0PNT.jpg",
-      "releaseInfo": "2026",
-      "imdbRating": "6.2",
+      "description": "Zniknięcie jej psów i śmierć kolejnych myśliwych zakłóca spokojne leśne życie emerytowanej inżynierki. Kobieta próbuje dojść do tego, co tak naprawdę się stało.",
+      "poster": "https://image.tmdb.org/t/p/w500/5otKZKh2nKJx7rdItsr3K1zVBAo.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/p5rlMIvxWI7jBXur6wjeNiaZVPj.jpg",
+      "releaseInfo": "2017",
+      "imdbRating": "6.3",
       "genres": [
-        "Dramat",
+        "Kryminał",
+        "Tajemnica",
         "Thriller"
       ]
     },
@@ -144,34 +174,17 @@
       ]
     },
     {
-      "id": "tt13723064",
+      "id": "tt6666648",
       "type": "movie",
-      "name": "Wszyscy moi przyjaciele nie żyją",
+      "name": "Amok",
       "posterShape": "poster",
-      "description": "Impreza sylwestrowa grupy młodych ludzi szybko przeradza się w wielki dramat, podczas którego kończą się nadzieje na miłość, a tajemnice wychodzą na jaw.",
-      "poster": "https://image.tmdb.org/t/p/w500/fYsgNphEYGdAAuDM2TUMCpC0Q1v.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/cGJUnIquDE7SZpCS7YDG29roLwL.jpg",
-      "releaseInfo": "2020",
-      "imdbRating": "5.9",
-      "genres": [
-        "Komedia",
-        "Dramat",
-        "Thriller"
-      ]
-    },
-    {
-      "id": "tt5328350",
-      "type": "movie",
-      "name": "Pokot",
-      "posterShape": "poster",
-      "description": "Zniknięcie jej psów i śmierć kolejnych myśliwych zakłóca spokojne leśne życie emerytowanej inżynierki. Kobieta próbuje dojść do tego, co tak naprawdę się stało.",
-      "poster": "https://image.tmdb.org/t/p/w500/5otKZKh2nKJx7rdItsr3K1zVBAo.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/p5rlMIvxWI7jBXur6wjeNiaZVPj.jpg",
+      "description": "Odrą dryfuje zmasakrowane ciało z pętlą u szyi i nóg. Po kilku dniach zostaje znalezione przez rybaków. Przerażające odkrycie zostaje nagłośnione przez media i trafia do wszystkich serwisów informacyjnych w kraju. Ofiarą okazuje się archite",
+      "poster": "https://image.tmdb.org/t/p/w500/mOsM7P1CMkmI06IozjKpz1vD3LP.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/c5grLyQ7SbFhDtSID95mHyTwwjQ.jpg",
       "releaseInfo": "2017",
-      "imdbRating": "6.3",
+      "imdbRating": "5.7",
       "genres": [
         "Kryminał",
-        "Tajemnica",
         "Thriller"
       ]
     },
@@ -207,17 +220,50 @@
       ]
     },
     {
-      "id": "tt3646722",
+      "id": "tt3953260",
       "type": "movie",
-      "name": "Fotograf",
+      "name": "Hel",
       "posterShape": "poster",
-      "description": "Na terenie współczesnej Moskwy grasuje nieuchwytny seryjny morderca. Funkcjonariusze nadali mu przydomek \"Fotograf\", gdyż przy ciałach swoich ofiar zostawia kartoniki z numerami, stosowane przez ekipy śledcze, kiedy fotografują zwłoki i pot",
-      "poster": "https://image.tmdb.org/t/p/w500/7nNHWzHHAyjD4n5i8kkxvS390T8.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/yncVNYhWAEFazzerm8g0P233vBN.jpg",
-      "releaseInfo": "2014",
-      "imdbRating": "6.0",
+      "description": "W tajemniczych okolicznościach ginie trójka turystów. Kail i striptizerka z lokalnego baru o popełnienie zbrodni podejrzewają Jacka, amerykańskiego pisarza, który przyjechał na Hel, by pracować nad nowym scenariuszem. Niebawem śledztwo odkr",
+      "poster": "https://image.tmdb.org/t/p/w500/kwvQRclbdEfIeikuphQR0OcnVfo.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/g870nzMOVLQK53nunKJ91h3vqBi.jpg",
+      "releaseInfo": "2016",
+      "imdbRating": "3.8",
       "genres": [
-        "Thriller"
+        "Thriller",
+        "Tajemnica"
+      ]
+    },
+    {
+      "id": "tt1514837",
+      "type": "movie",
+      "name": "Rewers",
+      "posterShape": "poster",
+      "description": "Lata 50. XX w. Pochodząca z inteligenckiej rodziny Sabina Jankowska pracuje w dziale poezji w redakcji warszawskiego wydawnictwa. Mieszka z matką i babką. Choć skończyła trzydzieści lat, u jej boku nie ma mężczyzny. Matka postanawia znaleźć",
+      "poster": "https://image.tmdb.org/t/p/w500/lmU9wqNlBvNLKx1GsZo6G0hstzP.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/bKokMgTPVNqU4YZUUydzY6kCf5y.jpg",
+      "releaseInfo": "2009",
+      "imdbRating": "7.0",
+      "genres": [
+        "Komedia",
+        "Dramat",
+        "Thriller",
+        "Romans"
+      ]
+    },
+    {
+      "id": "tt7051048",
+      "type": "movie",
+      "name": "Fuga",
+      "posterShape": "poster",
+      "description": "Alicja nie pamięta przeszłości, nie wie kim jest. Kiedy po dwóch latach od zniknięcia zostaje odnaleziona przez rodzinę, nie chce wracać do dawnego, zapomnianego życia.",
+      "poster": "https://image.tmdb.org/t/p/w500/niqdMprsDT7O7P1m2zDiYvVI0AX.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/2MIzIgZ7j3K2XyHsEO1aFtubKWc.jpg",
+      "releaseInfo": "2018",
+      "imdbRating": "6.2",
+      "genres": [
+        "Thriller",
+        "Dramat"
       ]
     },
     {
@@ -233,21 +279,6 @@
       "genres": [
         "Dramat",
         "Thriller"
-      ]
-    },
-    {
-      "id": "tt3953260",
-      "type": "movie",
-      "name": "Hel",
-      "posterShape": "poster",
-      "description": "W tajemniczych okolicznościach ginie trójka turystów. Kail i striptizerka z lokalnego baru o popełnienie zbrodni podejrzewają Jacka, amerykańskiego pisarza, który przyjechał na Hel, by pracować nad nowym scenariuszem. Niebawem śledztwo odkr",
-      "poster": "https://image.tmdb.org/t/p/w500/kwvQRclbdEfIeikuphQR0OcnVfo.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/g870nzMOVLQK53nunKJ91h3vqBi.jpg",
-      "releaseInfo": "2016",
-      "imdbRating": "3.8",
-      "genres": [
-        "Thriller",
-        "Tajemnica"
       ]
     }
   ]

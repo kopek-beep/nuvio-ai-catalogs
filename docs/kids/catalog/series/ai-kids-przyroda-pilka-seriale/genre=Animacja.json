@@ -1,11 +1,27 @@
 {
   "metas": [
     {
+      "id": "tt0284738",
+      "type": "series",
+      "name": "Byli sobie podróżnicy",
+      "posterShape": "poster",
+      "description": "✨ AI Pick: Edukacyjna i wciągająca podróż przez dzieje ludzkich odkryć i podróżników.\n\n[Zakończony · 1 sez.] · 🎙️ PL dubbing prawdopodobny · 📺 CDA Premium, Polsat Box Go\n\nTrudno uwierzyć, ale zaledwie kilka wieków temu nasza Ziemia stanowiła dla swych mieszkańców, nieznaną, niezbadaną i pełną tajemnic przestrzeń... \"Byli sobie podróżnicy\" to pasjonująca opowieść o wielkich odkryciach geograficznych i ludziac",
+      "poster": "https://image.tmdb.org/t/p/w500/3xqGd64b3fmyxaJ8THPtoOjxyfV.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/u7NsbWhqnGCo1ErIXOzcuXXwfFS.jpg",
+      "releaseInfo": "1996",
+      "imdbRating": "7.5",
+      "genres": [
+        "Animacja",
+        "Dokumentalny",
+        "Familijny"
+      ]
+    },
+    {
       "id": "tt29899148",
       "type": "series",
       "name": "Park Jurajski: Teoria chaosu",
       "posterShape": "poster",
-      "description": "✨ AI Pick: Dynamiczna animowana przygoda w świecie dinozaurów pełna zagadek, ucieczek i odkryć naukowych.\n\n[Zakończony · 4 sez.] · 🎙️ PL dubbing prawdopodobny · 📺 Netflix\n\nEkipa z Obozu Kredowego próbuje rozwiązać trudną zagadkę po odkryciu globalnego spisku, który zagraża dinozaurom — oraz im samym.",
+      "description": "✨ AI Pick: Emocjonująca animacja science-fiction ze świata Parku Jurajskiego.\n\n[Zakończony · 4 sez.] · 🎙️ PL dubbing prawdopodobny · 📺 Netflix\n\nEkipa z Obozu Kredowego próbuje rozwiązać trudną zagadkę po odkryciu globalnego spisku, który zagraża dinozaurom — oraz im samym.",
       "poster": "https://image.tmdb.org/t/p/w500/cAMrd9FUHOTuUPwgNu1naIAMLht.jpg",
       "background": "https://image.tmdb.org/t/p/w1280/qjPC0KYEhdWAIPmCtAkg0j1iJXC.jpg",
       "releaseInfo": "2024",
@@ -19,27 +35,11 @@
       ]
     },
     {
-      "id": "tt0284738",
-      "type": "series",
-      "name": "Byli sobie podróżnicy",
-      "posterShape": "poster",
-      "description": "✨ AI Pick: Klasyczny serial edukacyjny, w którym wraz z Mistrzem odkryjesz największe wyprawy badaczy w historii.\n\n[Zakończony · 1 sez.] · 🎙️ PL dubbing prawdopodobny · 📺 CDA Premium, Polsat Box Go\n\nTrudno uwierzyć, ale zaledwie kilka wieków temu nasza Ziemia stanowiła dla swych mieszkańców, nieznaną, niezbadaną i pełną tajemnic przestrzeń... \"Byli sobie podróżnicy\" to pasjonująca opowieść o wielkich odkryciach geograficznych i ludziac",
-      "poster": "https://image.tmdb.org/t/p/w500/3xqGd64b3fmyxaJ8THPtoOjxyfV.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/u7NsbWhqnGCo1ErIXOzcuXXwfFS.jpg",
-      "releaseInfo": "1996",
-      "imdbRating": "7.5",
-      "genres": [
-        "Animacja",
-        "Dokumentalny",
-        "Familijny"
-      ]
-    },
-    {
       "id": "tt1356885",
       "type": "series",
       "name": "Była sobie Ziemia",
       "posterShape": "poster",
-      "description": "✨ AI Pick: Mądra i ciekawa animacja z kultowej serii wyjaśniająca, jak działają ekosystemy i jak dbać o Ziemię.\n\n[Zakończony · 1 sez.] · 🎙️ PL dubbing prawdopodobny · 📺 CDA Premium, Polsat Box Go\n\nZiemia ma swoja wytrzymałość, którą ludzie eksploatują bez umiaru. A przecież od tego, co robimy dziś, zależy to, jak będzie wyglądało życie przyszłych pokoleń. Jak na naszą planetę i nasze zdrowie wpływa zanieczyszczenie środowiska? Co moż",
+      "description": "✨ AI Pick: Mądra animacja edukacyjna o ekologii i przyszłości naszej Ziemi.\n\n[Zakończony · 1 sez.] · 🎙️ PL dubbing prawdopodobny · 📺 CDA Premium, Polsat Box Go\n\nZiemia ma swoja wytrzymałość, którą ludzie eksploatują bez umiaru. A przecież od tego, co robimy dziś, zależy to, jak będzie wyglądało życie przyszłych pokoleń. Jak na naszą planetę i nasze zdrowie wpływa zanieczyszczenie środowiska? Co moż",
       "poster": "https://image.tmdb.org/t/p/w500/k45hXwxQIljdJYLe1pU6MRuCRwM.jpg",
       "background": "https://image.tmdb.org/t/p/w1280/oqZYM4ful7fJ5XMm597eEyiiVjZ.jpg",
       "releaseInfo": "2008",
@@ -47,6 +47,22 @@
       "genres": [
         "Animacja",
         "Dokumentalny",
+        "Familijny"
+      ]
+    },
+    {
+      "id": "tt14076044",
+      "type": "series",
+      "name": "W poszukiwaniu CzarLa",
+      "posterShape": "poster",
+      "description": "[Zakończony · 3 sez.] · 🎙️ PL dubbing prawdopodobny · 📺 Apple TV, Apple TV Amazon Channel\n\nZmuszona do ucieczki z podziemnego sanktuarium i wyjścia na powierzchnię Eva odkrywa świat, jakiego się nie spodziewała. Podróżując przez niebezpieczne tereny i nieznane cywilizacje, Eva szuka odpowiedzi na kluczowe pytanie: czy jest ostatn",
+      "poster": "https://image.tmdb.org/t/p/w500/xWyh8yx7JKnL3SNYOJzalDNtaBs.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/6F3Ze4oSes4SD5XfqsXirRLLUsO.jpg",
+      "releaseInfo": "2024",
+      "imdbRating": "7.6",
+      "genres": [
+        "Animacja",
+        "Sci-Fi & Fantasy",
         "Familijny"
       ]
     },
@@ -86,41 +102,6 @@
       ]
     },
     {
-      "id": "tt5515212",
-      "type": "series",
-      "name": "Wielka Szóstka: Serial",
-      "posterShape": "poster",
-      "description": "[Zakończony · 3 sez.] · 🎙️ PL dubbing prawdopodobny · 📺 Disney Plus\n\nAkcja serialu animowanego Big Hero 6 The Series rozpoczyna się zaraz po wydarzeniach z filmu Wielka Szóstka. Produkcja opowiada o dalszych przygodach 14-letniego geniusza, Hiro i jego przyjaciela-robota Baymaxa. Chłopiec musi odnaleźć się j",
-      "poster": "https://image.tmdb.org/t/p/w500/u84K5W6H5Rc75tOBzzPE6gH2K6.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/mCt3coepPkF6QlDQSO9tqI46yIV.jpg",
-      "releaseInfo": "2017",
-      "imdbRating": "7.2",
-      "genres": [
-        "Akcja i Przygoda",
-        "Animacja",
-        "Komedia",
-        "Familijny",
-        "Sci-Fi & Fantasy"
-      ]
-    },
-    {
-      "id": "tt0376390",
-      "type": "series",
-      "name": "Kaczor Dodgers",
-      "posterShape": "poster",
-      "description": "[Zakończony · 3 sez.] · 🔊 PL dubbing lub lektor\n\nSerial jest swoistą parodią filmów science fiction. Opowiada o dzielnym Kaczorze Dodgersie, który walczy w przestworzach kosmicznych w obronie Ziemi przeciwko Marsjanom i innym zagrożeniom z kosmosu jako kapitan gwiezdnego statku Ziemskiego",
-      "poster": "https://image.tmdb.org/t/p/w500/d2PpdUKSTHSLsnlkScMyHkAxC2i.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/q8Eiw6XBQ9urbaKmP9ChxkjOZmw.jpg",
-      "releaseInfo": "2003",
-      "imdbRating": "7.7",
-      "genres": [
-        "Animacja",
-        "Komedia",
-        "Sci-Fi & Fantasy",
-        "Kids"
-      ]
-    },
-    {
       "id": "tt0115108",
       "type": "series",
       "name": "Beast Wars: Transformers",
@@ -134,57 +115,6 @@
         "Animacja",
         "Akcja i Przygoda",
         "Kids"
-      ]
-    },
-    {
-      "id": "tt2474952",
-      "type": "series",
-      "name": "Bravest Warriors",
-      "posterShape": "poster",
-      "description": "[Anulowany · 4 sez.]\n\nIn the year 3085, Chris, Beth, Wallow and Danny,  four teenage heroes-for-hire, warp through the universe to save adorable aliens and their worlds using the power of their emotions.",
-      "poster": "https://image.tmdb.org/t/p/w500/2Fjkjr3m6cLB8PKtZOooE3D9Dg8.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/LJ8Hi0ZIZz9EcguKoULFkDcIw7.jpg",
-      "releaseInfo": "2012",
-      "imdbRating": "8.0",
-      "genres": [
-        "Akcja i Przygoda",
-        "Animacja",
-        "Komedia",
-        "Sci-Fi & Fantasy",
-        "Familijny"
-      ]
-    },
-    {
-      "id": "tt7697062",
-      "type": "series",
-      "name": "Glitch Tech",
-      "posterShape": "poster",
-      "description": "[Anulowany · 2 sez.] · 🎙️ PL dubbing prawdopodobny · 📺 Netflix\n\nPara nastolatków pracuje w sklepie z grami wideo, który służy za przykrywkę dla ich prawdziwego zajęcia: łapania potworów z gier, które wkradły się do naszego świata.",
-      "poster": "https://image.tmdb.org/t/p/w500/ptaLIPlXnWcGtOaY7YwmPBUWABN.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/rnv1s6xdivTspAoACuIpCYWEwql.jpg",
-      "releaseInfo": "2020",
-      "imdbRating": "7.6",
-      "genres": [
-        "Animacja",
-        "Sci-Fi & Fantasy",
-        "Kids"
-      ]
-    },
-    {
-      "id": "tt8041658",
-      "type": "series",
-      "name": "Moon Girl i Diabelski Dinozaur",
-      "posterShape": "poster",
-      "description": "[Zakończony · 2 sez.] · 🎙️ PL dubbing prawdopodobny · 📺 Disney Plus\n\nPo tym, jak 13-letnia super-geniusz Lunella przypadkowo przenosi dziesięciotonowego T-Rexa, Diabelskiego Dinozaura do dzisiejszego Nowego Jorku przez wir czasu, duet bohaterów współpracuje, aby chronić Lower East Side przed niebezpieczeństw",
-      "poster": "https://image.tmdb.org/t/p/w500/zEGYSeA7pAFIQ3AxAvdNFI6y8lB.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/ieZ9AdB3yJF9jZSVO39zZ9d4D1y.jpg",
-      "releaseInfo": "2023",
-      "imdbRating": "7.4",
-      "genres": [
-        "Animacja",
-        "Kids",
-        "Sci-Fi & Fantasy",
-        "Akcja i Przygoda"
       ]
     },
     {
@@ -205,19 +135,38 @@
       ]
     },
     {
-      "id": "tt32490790",
+      "id": "tt5515212",
       "type": "series",
-      "name": "Snoopy na obozie",
+      "name": "Wielka Szóstka: Serial",
       "posterShape": "poster",
-      "description": "[W trakcie · 2 sez.] · 🎙️ PL dubbing prawdopodobny · 📺 Apple TV, Apple TV Amazon Channel\n\nGdy Snoopy i skauci odkrywają, że ich drużynie grozi rozwiązanie, wyruszają na wyprawę, by zdobyć odznaki. Tymczasem Charlie Brown wraz z przyjaciółmi rozkoszują się latem na obozie.",
-      "poster": "https://image.tmdb.org/t/p/w500/b5IZM7zM115RNuqpDHMPUuD3hM9.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/i9FbVGQLjZC9hF3RI2o94UUADHG.jpg",
-      "releaseInfo": "2024",
-      "imdbRating": "7.6",
+      "description": "[Zakończony · 3 sez.] · 🎙️ PL dubbing prawdopodobny · 📺 Disney Plus\n\nAkcja serialu animowanego Big Hero 6 The Series rozpoczyna się zaraz po wydarzeniach z filmu Wielka Szóstka. Produkcja opowiada o dalszych przygodach 14-letniego geniusza, Hiro i jego przyjaciela-robota Baymaxa. Chłopiec musi odnaleźć się j",
+      "poster": "https://image.tmdb.org/t/p/w500/u84K5W6H5Rc75tOBzzPE6gH2K6.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/mCt3coepPkF6QlDQSO9tqI46yIV.jpg",
+      "releaseInfo": "2017",
+      "imdbRating": "7.2",
+      "genres": [
+        "Akcja i Przygoda",
+        "Animacja",
+        "Komedia",
+        "Familijny",
+        "Sci-Fi & Fantasy"
+      ]
+    },
+    {
+      "id": "tt8041658",
+      "type": "series",
+      "name": "Moon Girl i Diabelski Dinozaur",
+      "posterShape": "poster",
+      "description": "[Zakończony · 2 sez.] · 🎙️ PL dubbing prawdopodobny · 📺 Disney Plus\n\nPo tym, jak 13-letnia super-geniusz Lunella przypadkowo przenosi dziesięciotonowego T-Rexa, Diabelskiego Dinozaura do dzisiejszego Nowego Jorku przez wir czasu, duet bohaterów współpracuje, aby chronić Lower East Side przed niebezpieczeństw",
+      "poster": "https://image.tmdb.org/t/p/w500/zEGYSeA7pAFIQ3AxAvdNFI6y8lB.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/ieZ9AdB3yJF9jZSVO39zZ9d4D1y.jpg",
+      "releaseInfo": "2023",
+      "imdbRating": "7.4",
       "genres": [
         "Animacja",
         "Kids",
-        "Familijny"
+        "Sci-Fi & Fantasy",
+        "Akcja i Przygoda"
       ]
     },
     {
@@ -235,6 +184,73 @@
         "Sci-Fi & Fantasy",
         "Familijny",
         "Akcja i Przygoda"
+      ]
+    },
+    {
+      "id": "tt32490790",
+      "type": "series",
+      "name": "Snoopy na obozie",
+      "posterShape": "poster",
+      "description": "[W trakcie · 2 sez.] · 🎙️ PL dubbing prawdopodobny · 📺 Apple TV, Apple TV Amazon Channel\n\nGdy Snoopy i skauci odkrywają, że ich drużynie grozi rozwiązanie, wyruszają na wyprawę, by zdobyć odznaki. Tymczasem Charlie Brown wraz z przyjaciółmi rozkoszują się latem na obozie.",
+      "poster": "https://image.tmdb.org/t/p/w500/b5IZM7zM115RNuqpDHMPUuD3hM9.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/i9FbVGQLjZC9hF3RI2o94UUADHG.jpg",
+      "releaseInfo": "2024",
+      "imdbRating": "7.6",
+      "genres": [
+        "Animacja",
+        "Kids",
+        "Familijny"
+      ]
+    },
+    {
+      "id": "tt0376390",
+      "type": "series",
+      "name": "Kaczor Dodgers",
+      "posterShape": "poster",
+      "description": "[Zakończony · 3 sez.] · 🔊 PL dubbing lub lektor\n\nSerial jest swoistą parodią filmów science fiction. Opowiada o dzielnym Kaczorze Dodgersie, który walczy w przestworzach kosmicznych w obronie Ziemi przeciwko Marsjanom i innym zagrożeniom z kosmosu jako kapitan gwiezdnego statku Ziemskiego",
+      "poster": "https://image.tmdb.org/t/p/w500/d2PpdUKSTHSLsnlkScMyHkAxC2i.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/q8Eiw6XBQ9urbaKmP9ChxkjOZmw.jpg",
+      "releaseInfo": "2003",
+      "imdbRating": "7.7",
+      "genres": [
+        "Animacja",
+        "Komedia",
+        "Sci-Fi & Fantasy",
+        "Kids"
+      ]
+    },
+    {
+      "id": "tt7697062",
+      "type": "series",
+      "name": "Glitch Tech",
+      "posterShape": "poster",
+      "description": "[Anulowany · 2 sez.] · 🎙️ PL dubbing prawdopodobny · 📺 Netflix\n\nPara nastolatków pracuje w sklepie z grami wideo, który służy za przykrywkę dla ich prawdziwego zajęcia: łapania potworów z gier, które wkradły się do naszego świata.",
+      "poster": "https://image.tmdb.org/t/p/w500/ptaLIPlXnWcGtOaY7YwmPBUWABN.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/rnv1s6xdivTspAoACuIpCYWEwql.jpg",
+      "releaseInfo": "2020",
+      "imdbRating": "7.6",
+      "genres": [
+        "Animacja",
+        "Sci-Fi & Fantasy",
+        "Kids"
+      ]
+    },
+    {
+      "id": "tt2474952",
+      "type": "series",
+      "name": "Bravest Warriors",
+      "posterShape": "poster",
+      "description": "[Anulowany · 4 sez.]\n\nIn the year 3085, Chris, Beth, Wallow and Danny,  four teenage heroes-for-hire, warp through the universe to save adorable aliens and their worlds using the power of their emotions.",
+      "poster": "https://image.tmdb.org/t/p/w500/2Fjkjr3m6cLB8PKtZOooE3D9Dg8.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/LJ8Hi0ZIZz9EcguKoULFkDcIw7.jpg",
+      "releaseInfo": "2012",
+      "imdbRating": "8.0",
+      "genres": [
+        "Akcja i Przygoda",
+        "Animacja",
+        "Komedia",
+        "Sci-Fi & Fantasy",
+        "Familijny"
       ]
     },
     {
@@ -271,6 +287,23 @@
       ]
     },
     {
+      "id": "tt0244926",
+      "type": "series",
+      "name": "Rocket Power",
+      "posterShape": "poster",
+      "description": "[Zakończony · 3 sez.]\n\nThe daily lives of four friends who enjoy extreme sports, surfing, and getting into some crazy situations.",
+      "poster": "https://image.tmdb.org/t/p/w500/2As5aMc84mtTurD2DfDLytNLhkh.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/oBGchglw5lgrW7jc5UYK7IHsi4X.jpg",
+      "releaseInfo": "1999",
+      "imdbRating": "6.9",
+      "genres": [
+        "Animacja",
+        "Komedia",
+        "Familijny",
+        "Kids"
+      ]
+    },
+    {
       "id": "tt10659366",
       "type": "series",
       "name": "Snoopy w kosmosie: W poszukiwaniu życia",
@@ -300,23 +333,6 @@
         "Komedia",
         "Akcja i Przygoda",
         "Sci-Fi & Fantasy",
-        "Kids"
-      ]
-    },
-    {
-      "id": "tt0244926",
-      "type": "series",
-      "name": "Rocket Power",
-      "posterShape": "poster",
-      "description": "[Zakończony · 3 sez.]\n\nThe daily lives of four friends who enjoy extreme sports, surfing, and getting into some crazy situations.",
-      "poster": "https://image.tmdb.org/t/p/w500/2As5aMc84mtTurD2DfDLytNLhkh.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/oBGchglw5lgrW7jc5UYK7IHsi4X.jpg",
-      "releaseInfo": "1999",
-      "imdbRating": "6.9",
-      "genres": [
-        "Animacja",
-        "Komedia",
-        "Familijny",
         "Kids"
       ]
     },

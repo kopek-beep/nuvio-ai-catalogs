@@ -5,7 +5,7 @@
       "type": "movie",
       "name": "12 gniewnych ludzi",
       "posterShape": "poster",
-      "description": "✨ AI Pick: Arcydzieło dramaturgii sądowej o moralności i próbie charakterów w sytuacji granicznej.\n\nTuż po zakończonej rozprawie sądowej zaczyna się zebranie przysięgłych. Mają oni rozstrzygnąć o losie jednego imigranta, który rzekomo dopuścił się morderstwa na swoim ojcu. Obradom przewodniczy Przysięgły nr 1. Pierwsze głosowanie dla wiel",
+      "description": "✨ AI Pick: Mistrzowski dramat sądowy oparty na precyzyjnym studium psychologicznym postaci.\n\nTuż po zakończonej rozprawie sądowej zaczyna się zebranie przysięgłych. Mają oni rozstrzygnąć o losie jednego imigranta, który rzekomo dopuścił się morderstwa na swoim ojcu. Obradom przewodniczy Przysięgły nr 1. Pierwsze głosowanie dla wiel",
       "poster": "https://image.tmdb.org/t/p/w500/zASEq60XYKIPZ4kHOzP9f1pC06P.jpg",
       "background": "https://image.tmdb.org/t/p/w1280/qqHQsStV6exghCM7zbObuYBiYxw.jpg",
       "releaseInfo": "1957",
@@ -15,19 +15,33 @@
       ]
     },
     {
-      "id": "tt0361748",
+      "id": "tt0137523",
       "type": "movie",
-      "name": "Bękarty wojny",
+      "name": "Podziemny krąg",
       "posterShape": "poster",
-      "description": "✨ AI Pick: Bezwzględne, naturalistyczne kino wojenne Quentina Tarantino pełne napięcia.\n\nAkcja filmu rozpoczyna się w okupowanej Francji podczas egzekucji rodziny Shosanny Dreyfus, której dziewczyna jest świadkiem. Egzekucji dokonuje nazistowski pułkownik Hans Landa. Shosannie udaje się uciec i wyjechać do Paryża, gdzie, jako w",
-      "poster": "https://image.tmdb.org/t/p/w500/xYoYYRo0vZNa0VJAOvXtfRPCi3S.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/bMJxwgLyD47CDQ6BFCT2AMMlID7.jpg",
-      "releaseInfo": "2009",
-      "imdbRating": "8.4",
+      "description": "✨ AI Pick: Kultowy, bezkompromisowy thriller o buncie przeciwko konsumpcyjnemu społeczeństwu.\n\nCierpiący na bezsenność mężczyzna poznaje gardzącego konsumpcyjnym stylem życia Tylera Durdena, który jest jego zupełnym przeciwieństwem.",
+      "poster": "https://image.tmdb.org/t/p/w500/efBb4gjjKneUoBVgfFOUu2OwihS.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/c6OLXfKAk5BKeR6broC8pYiCquX.jpg",
+      "releaseInfo": "1999",
+      "imdbRating": "8.8",
       "genres": [
         "Dramat",
-        "Thriller",
-        "Wojenny"
+        "Thriller"
+      ]
+    },
+    {
+      "id": "tt0099685",
+      "type": "movie",
+      "name": "Chłopcy z ferajny",
+      "posterShape": "poster",
+      "description": "✨ AI Pick: Klasyczna, bezkompromisowa saga gangsterska o mechanizmach mafijnego świata.\n\nW filmie \"Chłopcy z ferajny\" w formie epizodów opowiedziana zostaje autentyczna historia kariery nowojorskiego mafiozo, Henry'ego Hilla (Ray Liotta), który w ciągu 30 lat, od popełniającego małe przestępstwa gangstera, dochodzi do kierownic",
+      "poster": "https://image.tmdb.org/t/p/w500/m9taboMOrt6h7sTLkGfOBSqp3qr.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/6qgSKYgkHLL0vAVbsqRfo8KmZgL.jpg",
+      "releaseInfo": "1990",
+      "imdbRating": "8.7",
+      "genres": [
+        "Dramat",
+        "Kryminał"
       ]
     },
     {
@@ -35,7 +49,7 @@
       "type": "movie",
       "name": "Gorączka",
       "posterShape": "poster",
-      "description": "✨ AI Pick: Klasyczny, mistrzowsko zrealizowany kryminał gangsterski o moralnych wyborach.\n\nKiedy Al Pacino i Robert De Niro wyrównują rachunki, \"Gorączka\" gwałtownie wzrasta. Film w reżyserii i na podstawie scenariusza Michaela Manna składa się z niesamowitych ujęć, w których scenę napadu na bank Mike Clark z \"USA Today\" nazwał \"",
+      "description": "✨ AI Pick: Arcydzieło kina sensacyjnego z głębokim rysem psychologicznym głównych bohaterów.\n\nKiedy Al Pacino i Robert De Niro wyrównują rachunki, \"Gorączka\" gwałtownie wzrasta. Film w reżyserii i na podstawie scenariusza Michaela Manna składa się z niesamowitych ujęć, w których scenę napadu na bank Mike Clark z \"USA Today\" nazwał \"",
       "poster": "https://image.tmdb.org/t/p/w500/ksc8jAUScgrtXomBPnoXLlktEV.jpg",
       "background": "https://image.tmdb.org/t/p/w1280/uI22JkEMediWyiRqhllNqeeGtW0.jpg",
       "releaseInfo": "1995",
@@ -47,11 +61,27 @@
       ]
     },
     {
+      "id": "tt0361748",
+      "type": "movie",
+      "name": "Bękarty wojny",
+      "posterShape": "poster",
+      "description": "✨ AI Pick: Surowe, wstrząsające kino wojenne Quentina Tarantino bez zbędnego patosu.\n\nAkcja filmu rozpoczyna się w okupowanej Francji podczas egzekucji rodziny Shosanny Dreyfus, której dziewczyna jest świadkiem. Egzekucji dokonuje nazistowski pułkownik Hans Landa. Shosannie udaje się uciec i wyjechać do Paryża, gdzie, jako w",
+      "poster": "https://image.tmdb.org/t/p/w500/xYoYYRo0vZNa0VJAOvXtfRPCi3S.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/bMJxwgLyD47CDQ6BFCT2AMMlID7.jpg",
+      "releaseInfo": "2009",
+      "imdbRating": "8.4",
+      "genres": [
+        "Dramat",
+        "Thriller",
+        "Wojenny"
+      ]
+    },
+    {
       "id": "tt1205489",
       "type": "movie",
       "name": "Gran Torino",
       "posterShape": "poster",
-      "description": "✨ AI Pick: Głęboki dramat o weteranie wojennym zmagającym się z przeszłością i sąsiedztwem.\n\nWalt Kowalski to staroświecki, zamknięty w sobie weteran wojny. Poznajemy go w momencie, gdy stracił żonę. Odseparowany od rodziny i sąsiadów stara się prowadzić spokojne życie. Los mu na to jednak nie pozwala, ktoś bowiem usiłuje ukraść je",
+      "description": "✨ AI Pick: Ciężki, realistyczny dramat o weteranie zmagającym się z własną przeszłością.\n\nWalt Kowalski to staroświecki, zamknięty w sobie weteran wojny. Poznajemy go w momencie, gdy stracił żonę. Odseparowany od rodziny i sąsiadów stara się prowadzić spokojne życie. Los mu na to jednak nie pozwala, ktoś bowiem usiłuje ukraść je",
       "poster": "https://image.tmdb.org/t/p/w500/wKGL2A2E9BQRTmyBv0TDM36E47Q.jpg",
       "background": "https://image.tmdb.org/t/p/w1280/sO2coXOiWWZL0sr6RsWTS3tu0J9.jpg",
       "releaseInfo": "2008",
@@ -61,42 +91,11 @@
       ]
     },
     {
-      "id": "tt0099685",
-      "type": "movie",
-      "name": "Chłopcy z ferajny",
-      "posterShape": "poster",
-      "description": "✨ AI Pick: Kanoniczna saga gangsterska oparta na faktach, ukazująca mechanizmy mafii.\n\nW filmie \"Chłopcy z ferajny\" w formie epizodów opowiedziana zostaje autentyczna historia kariery nowojorskiego mafiozo, Henry'ego Hilla (Ray Liotta), który w ciągu 30 lat, od popełniającego małe przestępstwa gangstera, dochodzi do kierownic",
-      "poster": "https://image.tmdb.org/t/p/w500/m9taboMOrt6h7sTLkGfOBSqp3qr.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/6qgSKYgkHLL0vAVbsqRfo8KmZgL.jpg",
-      "releaseInfo": "1990",
-      "imdbRating": "8.7",
-      "genres": [
-        "Dramat",
-        "Kryminał"
-      ]
-    },
-    {
-      "id": "tt0482571",
-      "type": "movie",
-      "name": "Prestiż",
-      "posterShape": "poster",
-      "description": "✨ AI Pick: Zawiły i pełen zwrotów akcji thriller psychologiczny o rywalizacji iluzjonistów.\n\nTajemnicza opowieść o dwóch iluzjonistach między którymi rodzi się zażarta rywalizacja, która przeradza się w wojnę na sztuczki i nieposkromione pragnienie odkrycia tajemnic zawodowych rywala. Gdy nadchodzi chwila konfrontacji obu bohaterów",
-      "poster": "https://image.tmdb.org/t/p/w500/osBXpsFTRtpXpnxo81XRceymWNj.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/yaExZh6qE2cfyK3o4kAMEq0mkgy.jpg",
-      "releaseInfo": "2006",
-      "imdbRating": "8.5",
-      "genres": [
-        "Dramat",
-        "Tajemnica",
-        "Sci-Fi"
-      ]
-    },
-    {
       "id": "tt7286456",
       "type": "movie",
       "name": "Joker",
       "posterShape": "poster",
-      "description": "✨ AI Pick: Zniuansowany, psychologiczny portret jednostki spchniętej na margines społeczeństwa.\n\nHistoria jednego z cieszących się najgorszą sławą super-przestępców uniwersum DC — Jokera po raz pierwszy na wielkim ekranie. Przedstawiony przez Phillipsa obraz kultowego czarnego charakteru, Arthura Flecka, człowieka zepchniętego na margi",
+      "description": "✨ AI Pick: Mroczne, naturalistyczne studium upadku jednostki spchniętej na margines.\n\nHistoria jednego z cieszących się najgorszą sławą super-przestępców uniwersum DC — Jokera po raz pierwszy na wielkim ekranie. Przedstawiony przez Phillipsa obraz kultowego czarnego charakteru, Arthura Flecka, człowieka zepchniętego na margi",
       "poster": "https://image.tmdb.org/t/p/w500/opwCl56Zi8mextLETtM3d0ryVFU.jpg",
       "background": "https://image.tmdb.org/t/p/w1280/rlay2M5QYvi6igbGcFjq8jxeusY.jpg",
       "releaseInfo": "2019",
@@ -108,11 +107,27 @@
       ]
     },
     {
+      "id": "tt0172495",
+      "type": "movie",
+      "name": "Gladiator",
+      "posterShape": "poster",
+      "description": "✨ AI Pick: Wielkie widowisko historyczne z mocnym dramatycznym i emocjonalnym fundamentem.\n\nGenerał Maximus zakończył kolejną udaną wyprawę wojenną. Zmuszony do ucieczki przez zazdrosnego o jego wpływy u Cesarza dziedzica tronu Commodusa, Maximus trafia do niewoli i zostaje gladiatorem. Powraca do Rzymu z zamiarem pomszczenia śmie",
+      "poster": "https://image.tmdb.org/t/p/w500/1f0U34P6OFPXvfQta556VfXZqiC.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/hND7xAaxxBgaIspp9iMsaEXOSTz.jpg",
+      "releaseInfo": "2000",
+      "imdbRating": "8.5",
+      "genres": [
+        "Akcja",
+        "Dramat",
+        "Przygodowy"
+      ]
+    },
+    {
       "id": "tt2084970",
       "type": "movie",
       "name": "Gra tajemnic",
       "posterShape": "poster",
-      "description": "✨ AI Pick: Historyczny dramat biograficzny o walce z czasem i systemem w czasie wojny.\n\nNieprzeciętnie utalentowany brytyjski matematyk Alan Turing w kluczowym momencie II wojny światowej łamie niemiecki kod Enigmy. Po wojnie prowadzi badania, których efektem jest powstanie komputera. Mimo ogromnych zasług geniusz staje się of",
+      "description": "✨ AI Pick: Napięty dramat historyczny o geniuszu zmagającym się z czasem i wojenną tajemnicą.\n\nNieprzeciętnie utalentowany brytyjski matematyk Alan Turing w kluczowym momencie II wojny światowej łamie niemiecki kod Enigmy. Po wojnie prowadzi badania, których efektem jest powstanie komputera. Mimo ogromnych zasług geniusz staje się of",
       "poster": "https://image.tmdb.org/t/p/w500/2gh7XNJXzM0dWpQ6dMrm0T1HXuP.jpg",
       "background": "https://image.tmdb.org/t/p/w1280/8FCHJ21JBQOgATY2WI8vwYAiXg8.jpg",
       "releaseInfo": "2014",
@@ -125,50 +140,19 @@
       ]
     },
     {
-      "id": "tt0137523",
+      "id": "tt0482571",
       "type": "movie",
-      "name": "Podziemny krąg",
+      "name": "Prestiż",
       "posterShape": "poster",
-      "description": "✨ AI Pick: Kultowy, bezkompromisowy dramat psychologiczny krytykujący konsumpcyjny styl życia.\n\nCierpiący na bezsenność mężczyzna poznaje gardzącego konsumpcyjnym stylem życia Tylera Durdena, który jest jego zupełnym przeciwieństwem.",
-      "poster": "https://image.tmdb.org/t/p/w500/efBb4gjjKneUoBVgfFOUu2OwihS.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/c6OLXfKAk5BKeR6broC8pYiCquX.jpg",
-      "releaseInfo": "1999",
-      "imdbRating": "8.8",
+      "description": "✨ AI Pick: Intrygujący, pełen zwrotów akcji thriller psychologiczny o obsesyjnej rywalizacji.\n\nTajemnicza opowieść o dwóch iluzjonistach między którymi rodzi się zażarta rywalizacja, która przeradza się w wojnę na sztuczki i nieposkromione pragnienie odkrycia tajemnic zawodowych rywala. Gdy nadchodzi chwila konfrontacji obu bohaterów",
+      "poster": "https://image.tmdb.org/t/p/w500/osBXpsFTRtpXpnxo81XRceymWNj.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/yaExZh6qE2cfyK3o4kAMEq0mkgy.jpg",
+      "releaseInfo": "2006",
+      "imdbRating": "8.5",
       "genres": [
         "Dramat",
-        "Thriller"
-      ]
-    },
-    {
-      "id": "tt0038650",
-      "type": "movie",
-      "name": "To wspaniałe życie",
-      "posterShape": "poster",
-      "description": "✨ AI Pick: Ciepły, klasyczny dramat świąteczny dający optymistyczną perspektywę na życie.\n\nGeorge Bailey (James Stewart) wraz ze swoim wujem (Thomas Mitchell) kieruje budowlaną kasą oszczędności w małym miasteczku. Niemal całkowicie poświęca się pracy, pomagając potrzebującym w uzyskaniu własnego mieszkania. Niestety, tuż przed B",
-      "poster": "https://image.tmdb.org/t/p/w500/5CkXMVRyqlyL1DsUz1CPH4hmFGK.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/ch3lDc4xQ9MpsNEpnRhvR8PIxxK.jpg",
-      "releaseInfo": "1946",
-      "imdbRating": "8.6",
-      "genres": [
-        "Dramat",
-        "Familijny",
-        "Fantasy"
-      ]
-    },
-    {
-      "id": "tt0314331",
-      "type": "movie",
-      "name": "To właśnie miłość",
-      "posterShape": "poster",
-      "description": "✨ AI Pick: Ulubiona przez widzów świąteczna komedia obyczajowa z plejadą gwiazd.\n\nNadchodzi Boże Narodzenie w Londynie. Były gwiazdor rocka Billy Mack nagrywa swój przebój w bożonarodzeniowej wersji. Jamie dowiaduje się, że jego dziewczyna ma romans z jego bratem. Peter i Juliet właśnie wzięli ślub, jednak Juliet nie umi",
-      "poster": "https://image.tmdb.org/t/p/w500/oYhZ8GAf9jaB1yDJh8YjJFoxZId.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/xUWf5xX0AnZgAnYXAMk03zTbsef.jpg",
-      "releaseInfo": "2003",
-      "imdbRating": "7.5",
-      "genres": [
-        "Komedia",
-        "Romans",
-        "Dramat"
+        "Tajemnica",
+        "Sci-Fi"
       ]
     },
     {
@@ -188,19 +172,34 @@
       ]
     },
     {
-      "id": "tt0172495",
+      "id": "tt0038650",
       "type": "movie",
-      "name": "Gladiator",
+      "name": "To wspaniałe życie",
       "posterShape": "poster",
-      "description": "Generał Maximus zakończył kolejną udaną wyprawę wojenną. Zmuszony do ucieczki przez zazdrosnego o jego wpływy u Cesarza dziedzica tronu Commodusa, Maximus trafia do niewoli i zostaje gladiatorem. Powraca do Rzymu z zamiarem pomszczenia śmie",
-      "poster": "https://image.tmdb.org/t/p/w500/1f0U34P6OFPXvfQta556VfXZqiC.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/hND7xAaxxBgaIspp9iMsaEXOSTz.jpg",
-      "releaseInfo": "2000",
-      "imdbRating": "8.5",
+      "description": "George Bailey (James Stewart) wraz ze swoim wujem (Thomas Mitchell) kieruje budowlaną kasą oszczędności w małym miasteczku. Niemal całkowicie poświęca się pracy, pomagając potrzebującym w uzyskaniu własnego mieszkania. Niestety, tuż przed B",
+      "poster": "https://image.tmdb.org/t/p/w500/5CkXMVRyqlyL1DsUz1CPH4hmFGK.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/ch3lDc4xQ9MpsNEpnRhvR8PIxxK.jpg",
+      "releaseInfo": "1946",
+      "imdbRating": "8.6",
       "genres": [
-        "Akcja",
         "Dramat",
-        "Przygodowy"
+        "Familijny",
+        "Fantasy"
+      ]
+    },
+    {
+      "id": "tt11378946",
+      "type": "movie",
+      "name": "Michael",
+      "posterShape": "poster",
+      "description": "Film pokazuje historię Michaela Jacksona nie tylko przez pryzmat jego muzyki - od momentu, gdy został odkryty jako wokalista Jackson Five, aż po czasy, gdy stał się wizjonerem i dążył do tego, by zostać największym artystą rozrywkowym na św",
+      "poster": "https://image.tmdb.org/t/p/w500/dueFqKLvjftnELZaGYwY7xinfaI.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/ufSwlnECLoUbBjPrFqEQcWBzHwc.jpg",
+      "releaseInfo": "2026",
+      "imdbRating": "7.3",
+      "genres": [
+        "Muzyczny",
+        "Dramat"
       ]
     },
     {
@@ -220,6 +219,22 @@
       ]
     },
     {
+      "id": "tt0314331",
+      "type": "movie",
+      "name": "To właśnie miłość",
+      "posterShape": "poster",
+      "description": "Nadchodzi Boże Narodzenie w Londynie. Były gwiazdor rocka Billy Mack nagrywa swój przebój w bożonarodzeniowej wersji. Jamie dowiaduje się, że jego dziewczyna ma romans z jego bratem. Peter i Juliet właśnie wzięli ślub, jednak Juliet nie umi",
+      "poster": "https://image.tmdb.org/t/p/w500/oYhZ8GAf9jaB1yDJh8YjJFoxZId.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/xUWf5xX0AnZgAnYXAMk03zTbsef.jpg",
+      "releaseInfo": "2003",
+      "imdbRating": "7.5",
+      "genres": [
+        "Komedia",
+        "Romans",
+        "Dramat"
+      ]
+    },
+    {
       "id": "tt2543164",
       "type": "movie",
       "name": "Nowy początek",
@@ -233,21 +248,6 @@
         "Dramat",
         "Sci-Fi",
         "Tajemnica"
-      ]
-    },
-    {
-      "id": "tt0112579",
-      "type": "movie",
-      "name": "Co się wydarzyło w Madison County",
-      "posterShape": "poster",
-      "description": "Jest jesień 1965 roku. Francesca (Meryl Streep), gospodyni domowa, mieszka na farmie z mężem i dwójką dzieci. Pewnego dnia przed drzwiami jej domu pojawia się fotograf, Robert Kincaid (Clint Eastwood), który przyjechał do Madison County, ab",
-      "poster": "https://image.tmdb.org/t/p/w500/mDWclZ4Fw0jEBpQOgki4MxBDI0u.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/70N7NT8JPiOD2gr9BzRX8uXwcng.jpg",
-      "releaseInfo": "1995",
-      "imdbRating": "7.6",
-      "genres": [
-        "Dramat",
-        "Romans"
       ]
     },
     {
@@ -313,6 +313,22 @@
       ]
     },
     {
+      "id": "tt0120663",
+      "type": "movie",
+      "name": "Oczy szeroko zamknięte",
+      "posterShape": "poster",
+      "description": "Bill Harford jest lekarzem, a jego żona Alice prowadzi galerię. Wraz z córeczką zajmują apartament na Manhattanie. Są zamożni i obracają się wśród bardzo wpływowych ludzi. W ich długoletnie, spokojne małżeństwo zaczyna wkradać się nuda. Pew",
+      "poster": "https://image.tmdb.org/t/p/w500/eP0DXI35LdMfnPjKXCiHnrWM0hg.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/cAZ87S5bONxKMMAlPxK8LZvdOcm.jpg",
+      "releaseInfo": "1999",
+      "imdbRating": "7.5",
+      "genres": [
+        "Dramat",
+        "Thriller",
+        "Tajemnica"
+      ]
+    },
+    {
       "id": "tt3659388",
       "type": "movie",
       "name": "Marsjanin",
@@ -326,21 +342,6 @@
         "Sci-Fi",
         "Dramat",
         "Przygodowy"
-      ]
-    },
-    {
-      "id": "tt0414387",
-      "type": "movie",
-      "name": "Duma i uprzedzenie",
-      "posterShape": "poster",
-      "description": "Do malowniczego Netherfield przybywa przystojny i bogaty Charles Bingley z zamiarem osiedlenia się tam na stałe. Przybysz wzbudza żywe zainteresowanie lokalnej społeczności, zwłaszcza niezamożnych panien na wydaniu. Na zawarciu bliższej zna",
-      "poster": "https://image.tmdb.org/t/p/w500/A3kDdu7YVBBt2Z4bNIyvXq59S1p.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/1Onam6oWyFAUCcoxtdWkACtEiNr.jpg",
-      "releaseInfo": "2005",
-      "imdbRating": "7.8",
-      "genres": [
-        "Dramat",
-        "Romans"
       ]
     },
     {
@@ -358,6 +359,22 @@
       ]
     },
     {
+      "id": "tt0039628",
+      "type": "movie",
+      "name": "Cud na 34 ulicy",
+      "posterShape": "poster",
+      "description": "Sieć sklepów Macy'ego organizuje coroczną przedświąteczną paradę. Z powodu niedyspozycji zatrudnionego Św. Mikołaja, zaangażowany zostaje sympatyczny staruszek, Kris Kringle, który utrzymuje, że jest prawdziwym Świętym Mikołajem. Doris Walk",
+      "poster": "https://image.tmdb.org/t/p/w500/vehuIm3y6BeMI7mYjxzaA1H8M0k.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/rSnMQ82mFlpBLRt2UvohO6sgemd.jpg",
+      "releaseInfo": "1947",
+      "imdbRating": "7.9",
+      "genres": [
+        "Komedia",
+        "Dramat",
+        "Familijny"
+      ]
+    },
+    {
       "id": "tt16311594",
       "type": "movie",
       "name": "F1: Film",
@@ -369,6 +386,22 @@
       "imdbRating": "7.6",
       "genres": [
         "Akcja",
+        "Dramat"
+      ]
+    },
+    {
+      "id": "tt0096061",
+      "type": "movie",
+      "name": "Wigilijny show",
+      "posterShape": "poster",
+      "description": "Frank Cross jest skorumpowanym szefem sieci telewizyjnej. Skąpy, arogancki i władczy mężczyzna poświęca czas głównie pomnażaniu majątku. Nawet święta mają dla niego znaczenie tylko w kontekście wzrostu oglądalności programów telewizyjnych.",
+      "poster": "https://image.tmdb.org/t/p/w500/7daMJbeK2147UHf14dPGSKQPdp9.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/6Cld2xtKYfWnWK3w3gfJRRA82vd.jpg",
+      "releaseInfo": "1988",
+      "imdbRating": "6.9",
+      "genres": [
+        "Fantasy",
+        "Komedia",
         "Dramat"
       ]
     },
@@ -416,20 +449,6 @@
       "imdbRating": "8.2",
       "genres": [
         "Komedia",
-        "Dramat"
-      ]
-    },
-    {
-      "id": "tt0405159",
-      "type": "movie",
-      "name": "Za wszelką cenę",
-      "posterShape": "poster",
-      "description": "Frankie Dunn w swoim życiu wytrenował wielu świetnych bokserów. Jego jedynym przyjacielem jest były bokser Scrap. Pewnego dnia u Dunna zjawia się 30-letnia Maggie Fitzgerald. Maggie jest utalentowana, dokładnie wie czego chce i zrobi wszyst",
-      "poster": "https://image.tmdb.org/t/p/w500/mBuiYOIdKa5o8AEYGPtMxwaEpSk.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/oGMomeS7bE43eN8SGJUaKvQnmud.jpg",
-      "releaseInfo": "2004",
-      "imdbRating": "8.1",
-      "genres": [
         "Dramat"
       ]
     },
@@ -493,21 +512,6 @@
       "genres": [
         "Romans",
         "Dramat"
-      ]
-    },
-    {
-      "id": "tt0458352",
-      "type": "movie",
-      "name": "Diabeł ubiera się u Prady",
-      "posterShape": "poster",
-      "description": "Młoda dziewczyna zdobywa upragnioną pracę w jednym z najbardziej prestiżowych nowojorskich magazynów poświęconych modzie, mając nadzieję, że otworzy jej to drogę do wielkiej kariery. Pech w tym, że jej bezwzględna szefowa to kobieta z piekł",
-      "poster": "https://image.tmdb.org/t/p/w500/8PLZbXClHZog3aAEkesGp5K8dUs.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/gkh6Nt8DtY1XT4gQsyFq9XAVJlJ.jpg",
-      "releaseInfo": "2006",
-      "imdbRating": "7.0",
-      "genres": [
-        "Dramat",
-        "Komedia"
       ]
     },
     {

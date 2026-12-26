@@ -1,6 +1,21 @@
 {
   "metas": [
     {
+      "id": "tt0121955",
+      "type": "series",
+      "name": "Miasteczko South Park",
+      "posterShape": "poster",
+      "description": "✨ AI Pick: Bezwzględna i bezkompromisowa satyra społeczna z celną, ostrą obserwacją współczesności.\n\n[W trakcie · 30 sez.]\n\nSouth Park jest jednym z najpopularniejszych i zarazem kontrowersyjnych seriali animowanych na świecie. Opowiada o czterech 8-letnich chłopcach. Eric Cartman, Stan Marsh, Kyle Broflovski i Kenny McCormick mieszkają w zaśnieżonym miasteczku",
+      "poster": "https://image.tmdb.org/t/p/w500/k7n2EVge7G77eMr3brztRGG1fFU.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/3UviYOlhn8EgXMBuiT6MnUuo1w9.jpg",
+      "releaseInfo": "1997",
+      "imdbRating": "8.7",
+      "genres": [
+        "Komedia",
+        "Animacja"
+      ]
+    },
+    {
       "id": "tt0096697",
       "type": "series",
       "name": "Simpsonowie",
@@ -33,18 +48,20 @@
       ]
     },
     {
-      "id": "tt0121955",
+      "id": "tt2861424",
       "type": "series",
-      "name": "Miasteczko South Park",
+      "name": "Rick i Morty",
       "posterShape": "poster",
-      "description": "[W trakcie · 30 sez.]\n\nSouth Park jest jednym z najpopularniejszych i zarazem kontrowersyjnych seriali animowanych na świecie. Opowiada o czterech 8-letnich chłopcach. Eric Cartman, Stan Marsh, Kyle Broflovski i Kenny McCormick mieszkają w zaśnieżonym miasteczku",
-      "poster": "https://image.tmdb.org/t/p/w500/k7n2EVge7G77eMr3brztRGG1fFU.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/3UviYOlhn8EgXMBuiT6MnUuo1w9.jpg",
-      "releaseInfo": "1997",
-      "imdbRating": "8.7",
+      "description": "[W trakcie · 9 sez.]\n\nGłównymi bohaterami są dziadek i wnuczek. Dziadek, Rick, to szalony wynalazca, który podróżuje przez odległe światy z taką swobodą, z jaką inni dziadkowie spacerują po parku. Wnuczek, Morty, to zwykły dzieciak, zakochany w koleżance z klasy",
+      "poster": "https://image.tmdb.org/t/p/w500/uoWZzv4ZAE3va25VmscOjymXr2o.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/iFOkrSrJRwE27PwbyQeYLlMJXzw.jpg",
+      "releaseInfo": "2013",
+      "imdbRating": "9.0",
       "genres": [
+        "Animacja",
         "Komedia",
-        "Animacja"
+        "Sci-Fi & Fantasy",
+        "Akcja i Przygoda"
       ]
     },
     {
@@ -60,23 +77,6 @@
       "genres": [
         "Animacja",
         "Komedia"
-      ]
-    },
-    {
-      "id": "tt2861424",
-      "type": "series",
-      "name": "Rick i Morty",
-      "posterShape": "poster",
-      "description": "[W trakcie · 9 sez.]\n\nGłównymi bohaterami są dziadek i wnuczek. Dziadek, Rick, to szalony wynalazca, który podróżuje przez odległe światy z taką swobodą, z jaką inni dziadkowie spacerują po parku. Wnuczek, Morty, to zwykły dzieciak, zakochany w koleżance z klasy",
-      "poster": "https://image.tmdb.org/t/p/w500/uoWZzv4ZAE3va25VmscOjymXr2o.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/iFOkrSrJRwE27PwbyQeYLlMJXzw.jpg",
-      "releaseInfo": "2013",
-      "imdbRating": "9.0",
-      "genres": [
-        "Animacja",
-        "Komedia",
-        "Sci-Fi & Fantasy",
-        "Akcja i Przygoda"
       ]
     },
     {
@@ -143,6 +143,22 @@
       ]
     },
     {
+      "id": "tt3398228",
+      "type": "series",
+      "name": "BoJack Horseman",
+      "posterShape": "poster",
+      "description": "[Zakończony · 6 sez.]\n\nOto najbardziej uwielbiany koń sitcomów lat 90. - 20 lat później. BoJack Horseman był niegdyś gwiazdą serialu telewizyjnego \"Horsin' Around\", ale dziś to wymięty, noszący stare swetry, malkontent.",
+      "poster": "https://image.tmdb.org/t/p/w500/6JFWzlChcGgLiIUo2COgNlWGFKy.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/81BCTObfPk0EvarJpUgnGXHvM9x.jpg",
+      "releaseInfo": "2014",
+      "imdbRating": "8.8",
+      "genres": [
+        "Animacja",
+        "Komedia",
+        "Dramat"
+      ]
+    },
+    {
       "id": "tt0103359",
       "type": "series",
       "name": "Batman",
@@ -160,19 +176,20 @@
       ]
     },
     {
-      "id": "tt3398228",
+      "id": "tt1710308",
       "type": "series",
-      "name": "BoJack Horseman",
+      "name": "Zwyczajny serial",
       "posterShape": "poster",
-      "description": "[Zakończony · 6 sez.]\n\nOto najbardziej uwielbiany koń sitcomów lat 90. - 20 lat później. BoJack Horseman był niegdyś gwiazdą serialu telewizyjnego \"Horsin' Around\", ale dziś to wymięty, noszący stare swetry, malkontent.",
-      "poster": "https://image.tmdb.org/t/p/w500/6JFWzlChcGgLiIUo2COgNlWGFKy.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/81BCTObfPk0EvarJpUgnGXHvM9x.jpg",
-      "releaseInfo": "2014",
-      "imdbRating": "8.8",
+      "description": "[Zakończony · 8 sez.]\n\nMordechaj i Rigbi to dwaj najlepsi kumple, którzy przenoszą problemy i nudy swojej szarej pracy do super miejsc.",
+      "poster": "https://image.tmdb.org/t/p/w500/8ASxUq1SqHAvZIblccBHTFr2nop.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/bhF63Jd90gRYyTHd4y5GCGA2vX6.jpg",
+      "releaseInfo": "2010",
+      "imdbRating": "8.6",
       "genres": [
         "Animacja",
         "Komedia",
-        "Dramat"
+        "Akcja i Przygoda",
+        "Sci-Fi & Fantasy"
       ]
     },
     {
@@ -190,23 +207,6 @@
         "Akcja i Przygoda",
         "Tajemnica",
         "Familijny",
-        "Sci-Fi & Fantasy"
-      ]
-    },
-    {
-      "id": "tt1710308",
-      "type": "series",
-      "name": "Zwyczajny serial",
-      "posterShape": "poster",
-      "description": "[Zakończony · 8 sez.]\n\nMordechaj i Rigbi to dwaj najlepsi kumple, którzy przenoszą problemy i nudy swojej szarej pracy do super miejsc.",
-      "poster": "https://image.tmdb.org/t/p/w500/8ASxUq1SqHAvZIblccBHTFr2nop.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/bhF63Jd90gRYyTHd4y5GCGA2vX6.jpg",
-      "releaseInfo": "2010",
-      "imdbRating": "8.6",
-      "genres": [
-        "Animacja",
-        "Komedia",
-        "Akcja i Przygoda",
         "Sci-Fi & Fantasy"
       ]
     }

@@ -39,7 +39,7 @@
             "Fantasy",
             "Dramat",
             "Sci-Fi",
-            "Akcja"
+            "Tajemnica"
           ],
           "isRequired": false
         }
@@ -53,12 +53,12 @@
         {
           "name": "genre",
           "options": [
-            "Animacja",
             "Familijny",
+            "Animacja",
             "Komedia",
             "Kids",
-            "Akcja i Przygoda",
-            "Sci-Fi & Fantasy"
+            "Sci-Fi & Fantasy",
+            "Akcja i Przygoda"
           ],
           "isRequired": false
         }
@@ -120,7 +120,7 @@
             "Komedia",
             "Sci-Fi",
             "Fantasy",
-            "Dramat"
+            "Akcja"
           ],
           "isRequired": false
         }

@@ -5,7 +5,7 @@
       "type": "movie",
       "name": "Czarny telefon",
       "posterShape": "poster",
-      "description": "✨ AI Pick: Mroczny thriller psychologiczny z elementami grozy o uwięzionym chłopcu.\n\nNieśmiały, ale sprytny 13–letni Finney Shaw zostaje uprowadzony przez sadystycznego zabójcę i uwięziony w dźwiękoszczelnej piwnicy, gdzie krzyki na nic się nie zdadzą. Kiedy odłączony od kabla telefon powieszony na ścianie piwnicy zaczyna d",
+      "description": "✨ AI Pick: Mroczny i klaustrofobiczny thriller z elementami grozy i skutecznym napięciem.\n\nNieśmiały, ale sprytny 13–letni Finney Shaw zostaje uprowadzony przez sadystycznego zabójcę i uwięziony w dźwiękoszczelnej piwnicy, gdzie krzyki na nic się nie zdadzą. Kiedy odłączony od kabla telefon powieszony na ścianie piwnicy zaczyna d",
       "poster": "https://image.tmdb.org/t/p/w500/bXhs4x9FNbOOWqDZwiODbAdkcTd.jpg",
       "background": "https://image.tmdb.org/t/p/w1280/AfvIjhDu9p64jKcmohS4hsPG95Q.jpg",
       "releaseInfo": "2022",
@@ -16,11 +16,26 @@
       ]
     },
     {
+      "id": "tt17526714",
+      "type": "movie",
+      "name": "Substancja",
+      "posterShape": "poster",
+      "description": "✨ AI Pick: Odważny, bezkompromisowy horror sci-fi o obsesji młodości i jej cenie.\n\nZanikająca gwiazda decyduje się na zażycie narkotyku dostępnego na czarnym rynku – substancji replikującej komórki, która tymczasowo pozwala jej stać się młodszą, lepszą wersją siebie.",
+      "poster": "https://image.tmdb.org/t/p/w500/eDghsNBgWC5AtJ3BQ5ghQXKqXUC.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/bVSOgrxasVJF6V71T7v2KfBRSzu.jpg",
+      "releaseInfo": "2024",
+      "imdbRating": "7.2",
+      "genres": [
+        "Horror",
+        "Sci-Fi"
+      ]
+    },
+    {
       "id": "tt18412256",
       "type": "movie",
       "name": "Obcy. Romulus",
       "posterShape": "poster",
-      "description": "✨ AI Pick: Klasyczny, klaustrofobiczny horror science-fiction pełen napięcia.\n\nPodczas przeszukiwania głębin opuszczonej stacji kosmicznej grupa młodych kolonizatorów kosmosu staje twarzą w twarz z najbardziej przerażającą formą życia we wszechświecie.",
+      "description": "✨ AI Pick: Klaustrofobiczne kino grozy w gęstym, kultowym klimacie science-fiction.\n\nPodczas przeszukiwania głębin opuszczonej stacji kosmicznej grupa młodych kolonizatorów kosmosu staje twarzą w twarz z najbardziej przerażającą formą życia we wszechświecie.",
       "poster": "https://image.tmdb.org/t/p/w500/6FsZvai0QZDdtOf2ideSRUZZyg.jpg",
       "background": "https://image.tmdb.org/t/p/w1280/iYqSQaWDttQIQzsxg9xHyg0bttG.jpg",
       "releaseInfo": "2024",
@@ -43,21 +58,6 @@
       "genres": [
         "Horror",
         "Tajemnica"
-      ]
-    },
-    {
-      "id": "tt17526714",
-      "type": "movie",
-      "name": "Substancja",
-      "posterShape": "poster",
-      "description": "Zanikająca gwiazda decyduje się na zażycie narkotyku dostępnego na czarnym rynku – substancji replikującej komórki, która tymczasowo pozwala jej stać się młodszą, lepszą wersją siebie.",
-      "poster": "https://image.tmdb.org/t/p/w500/eDghsNBgWC5AtJ3BQ5ghQXKqXUC.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/bVSOgrxasVJF6V71T7v2KfBRSzu.jpg",
-      "releaseInfo": "2024",
-      "imdbRating": "7.2",
-      "genres": [
-        "Horror",
-        "Sci-Fi"
       ]
     },
     {
