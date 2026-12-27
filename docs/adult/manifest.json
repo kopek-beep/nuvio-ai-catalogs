@@ -35,8 +35,8 @@
             "Dramat",
             "Thriller",
             "Komedia",
-            "Kryminał",
-            "Akcja"
+            "Romans",
+            "Kryminał"
           ],
           "isRequired": false
         }
@@ -53,9 +53,11 @@
             "Dramat",
             "Komedia",
             "Kryminał",
-            "Dokumentalny",
             "Sci-Fi & Fantasy",
-            "Tajemnica"
+            "Animacja",
+            "Akcja i Przygoda",
+            "Familijny",
+            "Dokumentalny"
           ],
           "isRequired": false
         }
@@ -71,12 +73,12 @@
           "options": [
             "Dramat",
             "Komedia",
+            "Akcja",
             "Horror",
+            "Przygodowy",
             "Thriller",
             "Sci-Fi",
-            "Akcja",
-            "Muzyczny",
-            "Historyczny"
+            "Fantasy"
           ],
           "isRequired": false
         }
@@ -96,8 +98,8 @@
             "Sci-Fi & Fantasy",
             "Kryminał",
             "Tajemnica",
-            "Dokumentalny",
-            "Animacja"
+            "Animacja",
+            "Dokumentalny"
           ],
           "isRequired": false
         }
@@ -112,13 +114,13 @@
           "name": "genre",
           "options": [
             "Akcja",
-            "Przygodowy",
             "Dramat",
             "Sci-Fi",
+            "Przygodowy",
             "Komedia",
             "Thriller",
             "Fantasy",
-            "Kryminał"
+            "Tajemnica"
           ],
           "isRequired": false
         }
@@ -179,9 +181,9 @@
           "name": "genre",
           "options": [
             "Dramat",
-            "Komedia",
-            "Historyczny",
             "Thriller",
+            "Historyczny",
+            "Komedia",
             "Kryminał",
             "Wojenny",
             "Romans",
@@ -205,7 +207,7 @@
             "Akcja i Przygoda",
             "Sci-Fi & Fantasy",
             "War & Politics",
-            "Animacja",
+            "Familijny",
             "Tajemnica"
           ],
           "isRequired": false

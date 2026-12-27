@@ -1,18 +1,19 @@
 {
   "metas": [
     {
-      "id": "tt10804178",
+      "id": "tt8618118",
       "type": "movie",
-      "name": "Jak zostałem gangsterem. Historia prawdziwa",
+      "name": "Plagi Breslau",
       "posterShape": "poster",
-      "description": "✨ AI Pick: Męskie, realistyczne kino gangsterskie osadzone w polskich realiach lat 90.\n\nAkcja filmu zaczyna się w latach 70. – już wtedy młody Bohater wie, że adrenalina smakuje bardziej niż mleko w proszku. Z czasem odkrywa też pragnienie pieniędzy, władzy i bycia ponad prawem. Rozpoczyna się transformacja, a jego gangsterski",
-      "poster": "https://image.tmdb.org/t/p/w500/kXfR0pprbVDKejYvppgO1U7XN4C.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/pHvHLrbvMogNMH1l7Uon3VzE3px.jpg",
-      "releaseInfo": "2019",
-      "imdbRating": "6.9",
+      "description": "✨ AI Pick: Mroczny, brutalny polski kryminał z mocno zarysowanym, brudnym klimatem współczesnego Wrocławia.\n\nWspółczesny Wrocław. Codziennie o tej samej porze nieznany sprawca dokonuje brutalnych morderstw. Helena Ruś, policjantka z tutejszego komisariatu, podejrzewa, że za zabójstwami stoi jedna osoba. Tymczasem policyjny partner Heleny, Bronson",
+      "poster": "https://image.tmdb.org/t/p/w500/hcLCLWYuLJFHrN4y23YxHTlZVsV.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/n8IlbxbfK34s3bjAcVjcgNZpBrd.jpg",
+      "releaseInfo": "2018",
+      "imdbRating": "6.0",
       "genres": [
         "Kryminał",
-        "Akcja"
+        "Akcja",
+        "Thriller"
       ]
     },
     {
@@ -50,6 +51,21 @@
       ]
     },
     {
+      "id": "tt0322120",
+      "type": "movie",
+      "name": "E=mc²",
+      "posterShape": "poster",
+      "description": "Maks, młody doktor filozofii, dorabia do skromnej pensji, pisząc różne prace na zamówienie. Jedną z jego klientek jest Stella, dziewczyna gangstera Ramzesa, którą wyręcza w napisaniu pracy magisterskiej. Niebawem i sam Ramzes składa mu prop",
+      "poster": "https://image.tmdb.org/t/p/w500/cY3Jv6as4IQjdQdybvDz9YHw3BT.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/rbFvIeRROVIW3pXlmd1PbcP14lU.jpg",
+      "releaseInfo": "2002",
+      "imdbRating": "5.5",
+      "genres": [
+        "Akcja",
+        "Komedia"
+      ]
+    },
+    {
       "id": "tt8706988",
       "type": "movie",
       "name": "Kurier",
@@ -66,34 +82,18 @@
       ]
     },
     {
-      "id": "tt8618118",
+      "id": "tt10804178",
       "type": "movie",
-      "name": "Plagi Breslau",
+      "name": "Jak zostałem gangsterem. Historia prawdziwa",
       "posterShape": "poster",
-      "description": "Współczesny Wrocław. Codziennie o tej samej porze nieznany sprawca dokonuje brutalnych morderstw. Helena Ruś, policjantka z tutejszego komisariatu, podejrzewa, że za zabójstwami stoi jedna osoba. Tymczasem policyjny partner Heleny, Bronson",
-      "poster": "https://image.tmdb.org/t/p/w500/hcLCLWYuLJFHrN4y23YxHTlZVsV.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/n8IlbxbfK34s3bjAcVjcgNZpBrd.jpg",
-      "releaseInfo": "2018",
-      "imdbRating": "6.0",
+      "description": "Akcja filmu zaczyna się w latach 70. – już wtedy młody Bohater wie, że adrenalina smakuje bardziej niż mleko w proszku. Z czasem odkrywa też pragnienie pieniędzy, władzy i bycia ponad prawem. Rozpoczyna się transformacja, a jego gangsterski",
+      "poster": "https://image.tmdb.org/t/p/w500/kXfR0pprbVDKejYvppgO1U7XN4C.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/pHvHLrbvMogNMH1l7Uon3VzE3px.jpg",
+      "releaseInfo": "2019",
+      "imdbRating": "6.9",
       "genres": [
         "Kryminał",
-        "Akcja",
-        "Thriller"
-      ]
-    },
-    {
-      "id": "tt0322120",
-      "type": "movie",
-      "name": "E=mc²",
-      "posterShape": "poster",
-      "description": "Maks, młody doktor filozofii, dorabia do skromnej pensji, pisząc różne prace na zamówienie. Jedną z jego klientek jest Stella, dziewczyna gangstera Ramzesa, którą wyręcza w napisaniu pracy magisterskiej. Niebawem i sam Ramzes składa mu prop",
-      "poster": "https://image.tmdb.org/t/p/w500/cY3Jv6as4IQjdQdybvDz9YHw3BT.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/rbFvIeRROVIW3pXlmd1PbcP14lU.jpg",
-      "releaseInfo": "2002",
-      "imdbRating": "5.5",
-      "genres": [
-        "Akcja",
-        "Komedia"
+        "Akcja"
       ]
     },
     {
@@ -154,6 +154,20 @@
       "imdbRating": "5.3",
       "genres": [
         "Thriller",
+        "Akcja"
+      ]
+    },
+    {
+      "id": "tt0213134",
+      "type": "movie",
+      "name": "Operacja Samum",
+      "posterShape": "poster",
+      "description": "Józef Mayer, kiedyś as polskiego wywiadu postanawia ratować aresztowanego i uwięzionego w Iraku syna. Rozpoczyna działania na własną rękę i wyrusza w bardzo ryzykowną podróż. Nie zdaje sobie sprawy, że uwolnienie syna nie będzie jego jedyną",
+      "poster": "https://image.tmdb.org/t/p/w500/s6SgW4cVE7RcyZG1wkZ6oOEopCh.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/Am4OISeikym8dQU6pGBNDPxq98D.jpg",
+      "releaseInfo": "1999",
+      "imdbRating": "5.4",
+      "genres": [
         "Akcja"
       ]
     }

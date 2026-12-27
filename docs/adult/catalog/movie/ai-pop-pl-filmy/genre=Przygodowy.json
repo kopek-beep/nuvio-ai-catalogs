@@ -1,38 +1,6 @@
 {
   "metas": [
     {
-      "id": "tt0172495",
-      "type": "movie",
-      "name": "Gladiator",
-      "posterShape": "poster",
-      "description": "✨ AI Pick: Wielkie widowisko historyczne z mocnym dramatycznym i emocjonalnym fundamentem.\n\nGenerał Maximus zakończył kolejną udaną wyprawę wojenną. Zmuszony do ucieczki przez zazdrosnego o jego wpływy u Cesarza dziedzica tronu Commodusa, Maximus trafia do niewoli i zostaje gladiatorem. Powraca do Rzymu z zamiarem pomszczenia śmie",
-      "poster": "https://image.tmdb.org/t/p/w500/1f0U34P6OFPXvfQta556VfXZqiC.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/hND7xAaxxBgaIspp9iMsaEXOSTz.jpg",
-      "releaseInfo": "2000",
-      "imdbRating": "8.5",
-      "genres": [
-        "Akcja",
-        "Dramat",
-        "Przygodowy"
-      ]
-    },
-    {
-      "id": "tt0088763",
-      "type": "movie",
-      "name": "Powrót do przyszłości",
-      "posterShape": "poster",
-      "description": "Połowa lat 80, miasteczko Hill Valley... Młody, sympatyczny Marty (Michael J. Fox) przyjaźni się z pewnym osobliwym, starszym człowiekiem, doktorem Emmetem Brownem (Christopher Lloyd). Kiedy Marty przenosi się w czasie za pomocą wehikułu cz",
-      "poster": "https://image.tmdb.org/t/p/w500/2fEoQxuMRzebtqwHICuyM6B0HTH.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/qskzmLTbarKnXDbo2HRj4NJ3vcW.jpg",
-      "releaseInfo": "1985",
-      "imdbRating": "8.5",
-      "genres": [
-        "Przygodowy",
-        "Komedia",
-        "Sci-Fi"
-      ]
-    },
-    {
       "id": "tt0120737",
       "type": "movie",
       "name": "Władca Pierścieni: Drużyna Pierścienia",
@@ -64,37 +32,6 @@
       ]
     },
     {
-      "id": "tt0848228",
-      "type": "movie",
-      "name": "Avengers",
-      "posterShape": "poster",
-      "description": "W obliczu globalnego zagrożenia Nick Fury, szef międzynarodowej agencji S.H.I.E.L.D. czuwającej nad światowym bezpieczeństwem, musi skompletować niezwykłą drużynę, która będzie potrafiła stawić czoła bezwzględnemu wrogowi. Iron Man, Thor, K",
-      "poster": "https://image.tmdb.org/t/p/w500/RYMX2wcKCBAr24UyPD7xwmjaTn.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/9BBTo63ANSmhC4e6r62OJFuK2GL.jpg",
-      "releaseInfo": "2012",
-      "imdbRating": "8.0",
-      "genres": [
-        "Sci-Fi",
-        "Akcja",
-        "Przygodowy"
-      ]
-    },
-    {
-      "id": "tt0241527",
-      "type": "movie",
-      "name": "Harry Potter i Kamień Filozoficzny",
-      "posterShape": "poster",
-      "description": "Harry Potter dowiaduje się, w dniu swoich 11-tych urodzin, że jest osieroconym dzieckiem dwojga potężnych czarodziejów i sam posiada magiczne zdolności. W Szkole Magii i Czarodziejstwa w Hogwarcie przeżywa największą przygodę swojego życia.",
-      "poster": "https://image.tmdb.org/t/p/w500/wNRk1vec98vfAQa2YdZOt7h0DGe.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/lvOLivVeX3DVVcwfVkxKf0R22D8.jpg",
-      "releaseInfo": "2001",
-      "imdbRating": "7.7",
-      "genres": [
-        "Przygodowy",
-        "Fantasy"
-      ]
-    },
-    {
       "id": "tt0076759",
       "type": "movie",
       "name": "Gwiezdne wojny",
@@ -111,131 +48,34 @@
       ]
     },
     {
-      "id": "tt0371746",
+      "id": "tt0088763",
       "type": "movie",
-      "name": "Iron Man",
+      "name": "Powrót do przyszłości",
       "posterShape": "poster",
-      "description": "\"Iron Man\" to historia miliardera, przemysłowca i genialnego wynalazcy Tony’ego Starka (Robert Downey Jr.), szefa Stark Industries, głównego dostawcy broni dla rządu USA. Beztroski styl życia Tony’ego zmienia się na zawsze, kiedy po testach",
-      "poster": "https://image.tmdb.org/t/p/w500/78lPtwv72eTNqFW9COBYI0dWDJa.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/cKvDv2LpwVEqbdXWoQl4XgGN6le.jpg",
-      "releaseInfo": "2008",
-      "imdbRating": "7.9",
+      "description": "Połowa lat 80, miasteczko Hill Valley... Młody, sympatyczny Marty (Michael J. Fox) przyjaźni się z pewnym osobliwym, starszym człowiekiem, doktorem Emmetem Brownem (Christopher Lloyd). Kiedy Marty przenosi się w czasie za pomocą wehikułu cz",
+      "poster": "https://image.tmdb.org/t/p/w500/2fEoQxuMRzebtqwHICuyM6B0HTH.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/qskzmLTbarKnXDbo2HRj4NJ3vcW.jpg",
+      "releaseInfo": "1985",
+      "imdbRating": "8.5",
       "genres": [
-        "Akcja",
-        "Sci-Fi",
-        "Przygodowy"
-      ]
-    },
-    {
-      "id": "tt9376612",
-      "type": "movie",
-      "name": "Shang-Chi i legenda dziesięciu pierścieni",
-      "posterShape": "poster",
-      "description": "Wywodzący się z legendarnego rodu 14-letni Shang-Chi (Simu Liu) po traumatycznych wydarzeniach z dzieciństwa ucieka do San Francisco, by tam zacząć z dala od swojej rodziny nowe, zwyczajne życie. Przeszłość jednak nie chce o nim zapomnieć.",
-      "poster": "https://image.tmdb.org/t/p/w500/aNRsP3d6UYrbO1XxGE0zYBZUihq.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/zxWAv1A34kdYslBi4ekMDtgIGUt.jpg",
-      "releaseInfo": "2021",
-      "imdbRating": "7.3",
-      "genres": [
-        "Akcja",
         "Przygodowy",
-        "Fantasy"
-      ]
-    },
-    {
-      "id": "tt10676052",
-      "type": "movie",
-      "name": "Fantastyczna 4: Pierwsze kroki",
-      "posterShape": "poster",
-      "description": "Na tle tętniącego życiem, retrofuturystycznego świata inspirowanego latami 60. XX wieku, Pierwsza Rodzina Marvela jest zmuszona pogodzić rolę bohaterów z siłą więzi rodzinnych, broniąc jednocześnie Ziemi przed żarłocznym bogiem kosmosu o im",
-      "poster": "https://image.tmdb.org/t/p/w500/A22uCKwag8Yve79Hwc46nXWXHFw.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/s94NjfKkcSczZ1FembwmQZwsuwY.jpg",
-      "releaseInfo": "2025",
-      "imdbRating": "6.8",
-      "genres": [
-        "Sci-Fi",
-        "Przygodowy",
-        "Akcja"
-      ]
-    },
-    {
-      "id": "tt20969586",
-      "type": "movie",
-      "name": "Thunderbolts*",
-      "posterShape": "poster",
-      "description": "Grupa złoczyńców zostaje zrekrutowana przez rząd, aby wykonać tajną misję. Współpraca pod presją pokaże, czy złoczyńcy potrafią stać się bohaterami, zanim dosięgnie ich przeszłość.",
-      "poster": "https://image.tmdb.org/t/p/w500/5lUC0WJjwJtB5AO9v8NV6ZzfrIh.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/rthMuZfFv4fqEU4JVbgSW9wQ8rs.jpg",
-      "releaseInfo": "2025",
-      "imdbRating": "7.1",
-      "genres": [
-        "Akcja",
-        "Sci-Fi",
-        "Przygodowy"
-      ]
-    },
-    {
-      "id": "tt2250912",
-      "type": "movie",
-      "name": "Spider-Man: Homecoming",
-      "posterShape": "poster",
-      "description": "Młody Peter Parker / Spider-Man (Tom Holland), który zadebiutował w filmie \"Kapitan Ameryka: Wojna bohaterów\", zaczyna rozumieć i kontrolować nowo odkrytą tożsamość super bohatera. Po wstrząsających doświadczeniach z Avengersami, Peter wrac",
-      "poster": "https://image.tmdb.org/t/p/w500/2lY3hLaHnMhsOSZxOhefzyhcE7x.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/fn4n6uOYcB6Uh89nbNPoU2w80RV.jpg",
-      "releaseInfo": "2017",
-      "imdbRating": "7.4",
-      "genres": [
-        "Akcja",
-        "Przygodowy",
+        "Komedia",
         "Sci-Fi"
       ]
     },
     {
-      "id": "tt2056785",
+      "id": "tt0062622",
       "type": "movie",
-      "name": "Kroniki lasu. Wildwood",
+      "name": "2001: Odyseja kosmiczna",
       "posterShape": "poster",
-      "description": "Nastoletnia Prue wyrusza do magicznego lasu, by odnaleźć porwanego brata i odkryć świat, o którego istnieniu nie miała pojęcia.",
-      "poster": "https://image.tmdb.org/t/p/w500/gGNOZLrDE6EiOAqxbROS1K0FjQb.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/cf7cL3raEGYTGa3qT8LOas7QWgN.jpg",
-      "releaseInfo": "2026",
-      "imdbRating": "8.4",
-      "genres": [
-        "Animacja",
-        "Fantasy",
-        "Przygodowy"
-      ]
-    },
-    {
-      "id": "tt18259538",
-      "type": "movie",
-      "name": "Awatar Aang: Ostatni władca wiatru",
-      "posterShape": "poster",
-      "description": "Aang i jego przyjaciele stawiają czoło nowemu zagrożeniu, próbując zabezpieczyć potężną moc zdolną ocalić kulturę władców powietrza przed ostatecznym wyginięciem.",
-      "poster": "https://image.tmdb.org/t/p/w500/jU2EutuBYYAqypugTkU12qI0qis.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/ezbrL1dMymKQZw7mDEWa2ZTzN7d.jpg",
-      "releaseInfo": "2026",
-      "imdbRating": "7.6",
-      "genres": [
-        "Animacja",
-        "Przygodowy",
-        "Fantasy",
-        "Akcja"
-      ]
-    },
-    {
-      "id": "tt0499549",
-      "type": "movie",
-      "name": "Avatar",
-      "posterShape": "poster",
-      "description": "Rok 2154. Jake Sully, sparaliżowany były żołnierz piechoty morskiej, otrzymuje szansę odzyskania zdrowego ciała. Musi jednak wziąć udział w specjalnym programie militarnym. Ma trafić na Pandorę, planetę zamieszkiwaną przez Na'vi - człekopod",
-      "poster": "https://image.tmdb.org/t/p/w500/6DfNtptjkIrevq4mDAB0XDXT0NO.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/vL5LR6WdxWPjLPFRLe133jXWsh5.jpg",
-      "releaseInfo": "2009",
-      "imdbRating": "7.9",
+      "description": "\"2001: Odyseja kosmiczna\" to wyprawa w krainę jutra, mapa ludzkiego przeznaczenia, droga do nieskończoności i fascynująca opowieść o starciu człowieka z maszyną - arcydzieło sztuki filmowej, które wyróżniono Oscarem za efekty specjalne. Ins",
+      "poster": "https://image.tmdb.org/t/p/w500/z5m9wsdN9qDP3zrxAiB76Zmui1q.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/w5IDXtifKntw0ajv2co7jFlTQDM.jpg",
+      "releaseInfo": "1968",
+      "imdbRating": "8.3",
       "genres": [
         "Sci-Fi",
-        "Akcja",
+        "Tajemnica",
         "Przygodowy"
       ]
     },
@@ -257,35 +97,116 @@
       ]
     },
     {
-      "id": "tt0062622",
+      "id": "tt12042730",
       "type": "movie",
-      "name": "2001: Odyseja kosmiczna",
+      "name": "Projekt Hail Mary",
       "posterShape": "poster",
-      "description": "\"2001: Odyseja kosmiczna\" to wyprawa w krainę jutra, mapa ludzkiego przeznaczenia, droga do nieskończoności i fascynująca opowieść o starciu człowieka z maszyną - arcydzieło sztuki filmowej, które wyróżniono Oscarem za efekty specjalne. Ins",
-      "poster": "https://image.tmdb.org/t/p/w500/z5m9wsdN9qDP3zrxAiB76Zmui1q.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/w5IDXtifKntw0ajv2co7jFlTQDM.jpg",
-      "releaseInfo": "1968",
-      "imdbRating": "8.3",
+      "description": "📌 Z Twojej listy Do Obejrzenia\n\nNauczyciel nauk ścisłych Ryland Grace budzi się na statku kosmicznym lata świetlne od domu, nie pamiętając, kim jest ani jak się tam znalazł. Gdy wraca mu pamięć, zaczyna odkrywać swoją misję: rozwiązać zagadkę tajemniczej substancji powodu",
+      "poster": "https://image.tmdb.org/t/p/w500/sQWgdoo3qM6dMLdpfXD804XZhwY.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/x8b8YeTtLk7uLgUQmxJzpwEU2Ux.jpg",
+      "releaseInfo": "2026",
+      "imdbRating": "8.2",
       "genres": [
         "Sci-Fi",
-        "Tajemnica",
+        "Przygodowy",
+        "Komedia"
+      ]
+    },
+    {
+      "id": "tt18259538",
+      "type": "movie",
+      "name": "Awatar Aang: Ostatni władca wiatru",
+      "posterShape": "poster",
+      "description": "Aang i jego przyjaciele stawiają czoło nowemu zagrożeniu, próbując zabezpieczyć potężną moc zdolną ocalić kulturę władców powietrza przed ostatecznym wyginięciem.",
+      "poster": "https://image.tmdb.org/t/p/w500/jU2EutuBYYAqypugTkU12qI0qis.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/ezbrL1dMymKQZw7mDEWa2ZTzN7d.jpg",
+      "releaseInfo": "2026",
+      "imdbRating": "7.6",
+      "genres": [
+        "Animacja",
+        "Przygodowy",
+        "Fantasy",
+        "Akcja"
+      ]
+    },
+    {
+      "id": "tt1431045",
+      "type": "movie",
+      "name": "Deadpool",
+      "posterShape": "poster",
+      "description": "Wade Wilson (Ryan Reynolds) - niegdyś agent służb specjalnych, a obecnie najemnik - poddany zostaje nielegalnemu eksperymentowi, w wyniku którego nabywa niezwykłych mocy samouzdrawiania. Odtąd staje się znany jako \"Deadpool\" i wyposażony w",
+      "poster": "https://image.tmdb.org/t/p/w500/3E53WEZJqP6aM84D8CckXx4pIHw.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/en971MEXui9diirXlogOrPKmsEn.jpg",
+      "releaseInfo": "2016",
+      "imdbRating": "8.0",
+      "genres": [
+        "Akcja",
+        "Przygodowy",
+        "Komedia"
+      ]
+    },
+    {
+      "id": "tt0172495",
+      "type": "movie",
+      "name": "Gladiator",
+      "posterShape": "poster",
+      "description": "Generał Maximus zakończył kolejną udaną wyprawę wojenną. Zmuszony do ucieczki przez zazdrosnego o jego wpływy u Cesarza dziedzica tronu Commodusa, Maximus trafia do niewoli i zostaje gladiatorem. Powraca do Rzymu z zamiarem pomszczenia śmie",
+      "poster": "https://image.tmdb.org/t/p/w500/1f0U34P6OFPXvfQta556VfXZqiC.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/hND7xAaxxBgaIspp9iMsaEXOSTz.jpg",
+      "releaseInfo": "2000",
+      "imdbRating": "8.5",
+      "genres": [
+        "Akcja",
+        "Dramat",
         "Przygodowy"
       ]
     },
     {
-      "id": "tt30825738",
+      "id": "tt2250912",
       "type": "movie",
-      "name": "Gwiezdne wojny: Mandalorian i Grogu",
+      "name": "Spider-Man: Homecoming",
       "posterShape": "poster",
-      "description": "Złowieszcze Imperium upadło, a imperialni watażkowie rozpierzchli się po Galaktyce. Kiełkująca Nowa Republika pragnie ochronić wszystko, o co walczyła Rebelia. Werbuje więc legendarnego łowcę nagród, Mandalorianina Din Djarina i jego młodeg",
-      "poster": "https://image.tmdb.org/t/p/w500/ftHUyDqg1LGQhcvj4mWKuXnXpZO.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/ysLlsAxwgNSxBWHCgTKJrmjxpRQ.jpg",
-      "releaseInfo": "2026",
-      "imdbRating": "6.7",
+      "description": "Młody Peter Parker / Spider-Man (Tom Holland), który zadebiutował w filmie \"Kapitan Ameryka: Wojna bohaterów\", zaczyna rozumieć i kontrolować nowo odkrytą tożsamość super bohatera. Po wstrząsających doświadczeniach z Avengersami, Peter wrac",
+      "poster": "https://image.tmdb.org/t/p/w500/2lY3hLaHnMhsOSZxOhefzyhcE7x.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/fn4n6uOYcB6Uh89nbNPoU2w80RV.jpg",
+      "releaseInfo": "2017",
+      "imdbRating": "7.4",
       "genres": [
         "Akcja",
         "Przygodowy",
         "Sci-Fi"
+      ]
+    },
+    {
+      "id": "tt0499549",
+      "type": "movie",
+      "name": "Avatar",
+      "posterShape": "poster",
+      "description": "Rok 2154. Jake Sully, sparaliżowany były żołnierz piechoty morskiej, otrzymuje szansę odzyskania zdrowego ciała. Musi jednak wziąć udział w specjalnym programie militarnym. Ma trafić na Pandorę, planetę zamieszkiwaną przez Na'vi - człekopod",
+      "poster": "https://image.tmdb.org/t/p/w500/6DfNtptjkIrevq4mDAB0XDXT0NO.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/vL5LR6WdxWPjLPFRLe133jXWsh5.jpg",
+      "releaseInfo": "2009",
+      "imdbRating": "7.9",
+      "genres": [
+        "Sci-Fi",
+        "Akcja",
+        "Przygodowy"
+      ]
+    },
+    {
+      "id": "tt0325980",
+      "type": "movie",
+      "name": "Piraci z Karaibów. Klątwa Czarnej Perły",
+      "posterShape": "poster",
+      "description": "Karaiby, wiek XVIII. Beztroskie, wręcz idylliczne, pirackie życie pełnego zawadiackiego wdzięku Kapitana Jacka Sparrowa (Johnny Depp), wali się w gruzy, gdy dosięga go ręka Nemesis w osobie przebiegłego i podstępnego Kapitana Barbossy (Geof",
+      "poster": "https://image.tmdb.org/t/p/w500/uqReraSvOaQXLkFp3TjqQQT2daf.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/uRNgkJSkNBFbbn9fPsEjDIy8Sh3.jpg",
+      "releaseInfo": "2003",
+      "imdbRating": "8.1",
+      "genres": [
+        "Przygodowy",
+        "Fantasy",
+        "Akcja"
       ]
     },
     {
@@ -337,6 +258,22 @@
       ]
     },
     {
+      "id": "tt1825683",
+      "type": "movie",
+      "name": "Czarna Pantera",
+      "posterShape": "poster",
+      "description": "T’Challa (Chadwick Boseman) po śmierci swojego ojca, króla Wakandy, wraca do rodzinnego kraju, by objąć tron. Wkrótce Wakanda zostaje napadnięta przez dawnego wroga. W obliczu niebezpieczeństwa młody władca zbiera sojuszników i robi wszystk",
+      "poster": "https://image.tmdb.org/t/p/w500/hHR6hcnt4UQIH2306R6gYKPG6Y4.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/19Ed4XgjahPm4U8JT7SnntERIlt.jpg",
+      "releaseInfo": "2018",
+      "imdbRating": "7.3",
+      "genres": [
+        "Akcja",
+        "Przygodowy",
+        "Sci-Fi"
+      ]
+    },
+    {
       "id": "tt0363771",
       "type": "movie",
       "name": "Opowieści z Narnii: Lew, Czarownica i stara szafa",
@@ -350,22 +287,6 @@
         "Przygodowy",
         "Familijny",
         "Fantasy"
-      ]
-    },
-    {
-      "id": "tt0325980",
-      "type": "movie",
-      "name": "Piraci z Karaibów. Klątwa Czarnej Perły",
-      "posterShape": "poster",
-      "description": "Karaiby, wiek XVIII. Beztroskie, wręcz idylliczne, pirackie życie pełnego zawadiackiego wdzięku Kapitana Jacka Sparrowa (Johnny Depp), wali się w gruzy, gdy dosięga go ręka Nemesis w osobie przebiegłego i podstępnego Kapitana Barbossy (Geof",
-      "poster": "https://image.tmdb.org/t/p/w500/uqReraSvOaQXLkFp3TjqQQT2daf.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/uRNgkJSkNBFbbn9fPsEjDIy8Sh3.jpg",
-      "releaseInfo": "2003",
-      "imdbRating": "8.1",
-      "genres": [
-        "Przygodowy",
-        "Fantasy",
-        "Akcja"
       ]
     },
     {
@@ -385,15 +306,31 @@
       ]
     },
     {
-      "id": "tt1825683",
+      "id": "tt1211837",
       "type": "movie",
-      "name": "Czarna Pantera",
+      "name": "Doktor Strange",
       "posterShape": "poster",
-      "description": "T’Challa (Chadwick Boseman) po śmierci swojego ojca, króla Wakandy, wraca do rodzinnego kraju, by objąć tron. Wkrótce Wakanda zostaje napadnięta przez dawnego wroga. W obliczu niebezpieczeństwa młody władca zbiera sojuszników i robi wszystk",
-      "poster": "https://image.tmdb.org/t/p/w500/hHR6hcnt4UQIH2306R6gYKPG6Y4.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/b6ZJZHUdMEFECvGiDpJjlfUWela.jpg",
-      "releaseInfo": "2018",
-      "imdbRating": "7.3",
+      "description": "‌Stephen Strange (Benedict Cumberbatch) jest aroganckim i ambitnym neurochirurgiem. Jego życie wywraca się do góry nogami, gdy w wypadku samochodowym doznaje kontuzji rąk. Po nieudanych próbach wyleczenia szuka porady u Jonathana (Benjamin",
+      "poster": "https://image.tmdb.org/t/p/w500/xo3HkJBvxqPUpPzTlRte7ThDBp9.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/kkoiH8ZWxJ9WSAjOadGtuHUQxbm.jpg",
+      "releaseInfo": "2016",
+      "imdbRating": "7.5",
+      "genres": [
+        "Fantasy",
+        "Przygodowy",
+        "Akcja"
+      ]
+    },
+    {
+      "id": "tt3480822",
+      "type": "movie",
+      "name": "Czarna Wdowa",
+      "posterShape": "poster",
+      "description": "\"Czarna Wdowa\" to szpiegowski thriller od Marvel Studios. Tytułowa bohaterka, Natasza Romanow (Scarlett Johansson), musi się zmierzyć z dawną traumą, gdy złowroga organizacja znów wkracza w jej życie. Ścigana przez potężnych, bezwzględnych",
+      "poster": "https://image.tmdb.org/t/p/w500/1nRyZsPtfqhkk7KboSOT1XA0Ep7.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/keIxh0wPr2Ymj0Btjh4gW7JJ89e.jpg",
+      "releaseInfo": "2021",
+      "imdbRating": "6.6",
       "genres": [
         "Akcja",
         "Przygodowy",
@@ -417,39 +354,6 @@
       ]
     },
     {
-      "id": "tt1431045",
-      "type": "movie",
-      "name": "Deadpool",
-      "posterShape": "poster",
-      "description": "Wade Wilson (Ryan Reynolds) - niegdyś agent służb specjalnych, a obecnie najemnik - poddany zostaje nielegalnemu eksperymentowi, w wyniku którego nabywa niezwykłych mocy samouzdrawiania. Odtąd staje się znany jako \"Deadpool\" i wyposażony w",
-      "poster": "https://image.tmdb.org/t/p/w500/3E53WEZJqP6aM84D8CckXx4pIHw.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/en971MEXui9diirXlogOrPKmsEn.jpg",
-      "releaseInfo": "2016",
-      "imdbRating": "8.0",
-      "genres": [
-        "Akcja",
-        "Przygodowy",
-        "Komedia"
-      ]
-    },
-    {
-      "id": "tt26743210",
-      "type": "movie",
-      "name": "Jak wytresować smoka",
-      "posterShape": "poster",
-      "description": "Na surowej wyspie Berk, gdzie wikingowie i smoki są zaciekłymi wrogami od pokoleń, Czkawka wyróżnia się, rzucając wyzwanie wiekom tradycji, gdy zaprzyjaźnia się z Szczerbatkiem, budzącym grozę smokiem Nocnej Furii. Ich nieprawdopodobna więź",
-      "poster": "https://image.tmdb.org/t/p/w500/qzkgpqhSSJiJVCSXU2OwwCOUSqu.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/AeDzjt00Hfh9CuW7TIUdYBJmWYM.jpg",
-      "releaseInfo": "2025",
-      "imdbRating": "7.7",
-      "genres": [
-        "Fantasy",
-        "Familijny",
-        "Akcja",
-        "Przygodowy"
-      ]
-    },
-    {
       "id": "tt1517268",
       "type": "movie",
       "name": "Barbie",
@@ -463,54 +367,6 @@
         "Komedia",
         "Przygodowy",
         "Fantasy"
-      ]
-    },
-    {
-      "id": "tt3480822",
-      "type": "movie",
-      "name": "Czarna Wdowa",
-      "posterShape": "poster",
-      "description": "\"Czarna Wdowa\" to szpiegowski thriller od Marvel Studios. Tytułowa bohaterka, Natasza Romanow (Scarlett Johansson), musi się zmierzyć z dawną traumą, gdy złowroga organizacja znów wkracza w jej życie. Ścigana przez potężnych, bezwzględnych",
-      "poster": "https://image.tmdb.org/t/p/w500/1nRyZsPtfqhkk7KboSOT1XA0Ep7.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/keIxh0wPr2Ymj0Btjh4gW7JJ89e.jpg",
-      "releaseInfo": "2021",
-      "imdbRating": "6.6",
-      "genres": [
-        "Akcja",
-        "Przygodowy",
-        "Sci-Fi"
-      ]
-    },
-    {
-      "id": "tt0478970",
-      "type": "movie",
-      "name": "Ant-Man",
-      "posterShape": "poster",
-      "description": "Hank Pym, wybitny naukowiec zostaje zaproszony przez córkę i dawnego protegowanego, Darrena Crossa do siedziby swojej byłej firmy, gdzie uzyskuje informacje o stworzeniu żółtego skafandra, wzorowanego na stroju Ant-Mana, który kiedyś nosił.",
-      "poster": "https://image.tmdb.org/t/p/w500/hdOTyG0b5eaDgMV12H2VCFMQ6cj.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/1K3JmSNUN8OpjYsCjc0Hy0SYxAb.jpg",
-      "releaseInfo": "2015",
-      "imdbRating": "7.2",
-      "genres": [
-        "Sci-Fi",
-        "Przygodowy",
-        "Akcja"
-      ]
-    },
-    {
-      "id": "tt1211837",
-      "type": "movie",
-      "name": "Doktor Strange",
-      "posterShape": "poster",
-      "description": "‌Stephen Strange (Benedict Cumberbatch) jest aroganckim i ambitnym neurochirurgiem. Jego życie wywraca się do góry nogami, gdy w wypadku samochodowym doznaje kontuzji rąk. Po nieudanych próbach wyleczenia szuka porady u Jonathana (Benjamin",
-      "poster": "https://image.tmdb.org/t/p/w500/xo3HkJBvxqPUpPzTlRte7ThDBp9.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/kkoiH8ZWxJ9WSAjOadGtuHUQxbm.jpg",
-      "releaseInfo": "2016",
-      "imdbRating": "7.5",
-      "genres": [
-        "Fantasy",
-        "Przygodowy",
-        "Akcja"
       ]
     },
     {
@@ -530,6 +386,37 @@
       ]
     },
     {
+      "id": "tt30825738",
+      "type": "movie",
+      "name": "Gwiezdne wojny: Mandalorian i Grogu",
+      "posterShape": "poster",
+      "description": "Złowieszcze Imperium upadło, a imperialni watażkowie rozpierzchli się po Galaktyce. Kiełkująca Nowa Republika pragnie ochronić wszystko, o co walczyła Rebelia. Werbuje więc legendarnego łowcę nagród, Mandalorianina Din Djarina i jego młodeg",
+      "poster": "https://image.tmdb.org/t/p/w500/ftHUyDqg1LGQhcvj4mWKuXnXpZO.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/ysLlsAxwgNSxBWHCgTKJrmjxpRQ.jpg",
+      "releaseInfo": "2026",
+      "imdbRating": "6.7",
+      "genres": [
+        "Akcja",
+        "Przygodowy",
+        "Sci-Fi"
+      ]
+    },
+    {
+      "id": "tt0332452",
+      "type": "movie",
+      "name": "Troja",
+      "posterShape": "poster",
+      "description": "Ludzie walczą od stuleci. Niektórzy ze względu na władzę, inni z powodu chwały lub honoru, niektórzy zaś z miłości. W starożytnej Grecji namiętność, jaka połączyła parę najbardziej znanych kochanków w literaturze świata - Parysa, księcia Tr",
+      "poster": "https://image.tmdb.org/t/p/w500/zXfcFQCjNWACKfkhwYpAIcQbG7k.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/ZPcC5hJh21QiW0jmhMQhZeSoGu.jpg",
+      "releaseInfo": "2004",
+      "imdbRating": "7.3",
+      "genres": [
+        "Akcja",
+        "Przygodowy"
+      ]
+    },
+    {
       "id": "tt0087182",
       "type": "movie",
       "name": "Diuna",
@@ -543,6 +430,22 @@
         "Akcja",
         "Sci-Fi",
         "Przygodowy"
+      ]
+    },
+    {
+      "id": "tt0478970",
+      "type": "movie",
+      "name": "Ant-Man",
+      "posterShape": "poster",
+      "description": "Hank Pym, wybitny naukowiec zostaje zaproszony przez córkę i dawnego protegowanego, Darrena Crossa do siedziby swojej byłej firmy, gdzie uzyskuje informacje o stworzeniu żółtego skafandra, wzorowanego na stroju Ant-Mana, który kiedyś nosił.",
+      "poster": "https://image.tmdb.org/t/p/w500/hdOTyG0b5eaDgMV12H2VCFMQ6cj.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/1K3JmSNUN8OpjYsCjc0Hy0SYxAb.jpg",
+      "releaseInfo": "2015",
+      "imdbRating": "7.2",
+      "genres": [
+        "Sci-Fi",
+        "Przygodowy",
+        "Akcja"
       ]
     },
     {

@@ -1,22 +1,6 @@
 {
   "metas": [
     {
-      "id": "tt5622316",
-      "type": "series",
-      "name": "The Chosen. Wybrani",
-      "posterShape": "poster",
-      "description": "[W trakcie · 7 sez.]\n\nCharyzmatyczny rybak walczący z długiem, piękna kobieta zmagająca się z demonami i utalentowany księgowy wykluczony ze społeczeństwa. Oni jako pierwsi spotykają Jezusa, który dokonując cudów, rozpoczyna swoją misję, aby zmienić świat. Jeszc",
-      "poster": "https://image.tmdb.org/t/p/w500/nr0r7YTn1l84KLG1iCSO5ofHTvO.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/2YQFwn9aF7huTFHxn9lFTAn14F.jpg",
-      "releaseInfo": "2019",
-      "imdbRating": "9.1",
-      "genres": [
-        "Akcja i Przygoda",
-        "Familijny",
-        "Dramat"
-      ]
-    },
-    {
       "id": "tt1942683",
       "type": "series",
       "name": "Niesamowity świat Gumballa",
@@ -31,6 +15,22 @@
         "Familijny",
         "Sci-Fi & Fantasy",
         "Komedia"
+      ]
+    },
+    {
+      "id": "tt5622316",
+      "type": "series",
+      "name": "The Chosen. Wybrani",
+      "posterShape": "poster",
+      "description": "[W trakcie · 7 sez.]\n\nCharyzmatyczny rybak walczący z długiem, piękna kobieta zmagająca się z demonami i utalentowany księgowy wykluczony ze społeczeństwa. Oni jako pierwsi spotykają Jezusa, który dokonując cudów, rozpoczyna swoją misję, aby zmienić świat. Jeszc",
+      "poster": "https://image.tmdb.org/t/p/w500/nr0r7YTn1l84KLG1iCSO5ofHTvO.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/2YQFwn9aF7huTFHxn9lFTAn14F.jpg",
+      "releaseInfo": "2019",
+      "imdbRating": "9.1",
+      "genres": [
+        "Akcja i Przygoda",
+        "Familijny",
+        "Dramat"
       ]
     },
     {
@@ -51,21 +51,6 @@
       ]
     },
     {
-      "id": "tt0106004",
-      "type": "series",
-      "name": "Frasier",
-      "posterShape": "poster",
-      "description": "[Zakończony · 11 sez.]\n\nEkscentryczny terapeuta z Bostonu przeprowadza się do Seattle, aby zacząć życie od nowa. Dzieli się wiedzą w swoim programie radiowym i przeżywa problemy w życiu prywatnym.",
-      "poster": "https://image.tmdb.org/t/p/w500/gYAb6GCVEFsU9hzMCG5rxaxoIv3.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/4FqKFhF4BrNsrK3EdRpVJofVqCp.jpg",
-      "releaseInfo": "1993",
-      "imdbRating": "8.2",
-      "genres": [
-        "Komedia",
-        "Familijny"
-      ]
-    },
-    {
       "id": "tt1865718",
       "type": "series",
       "name": "Wodogrzmoty małe",
@@ -81,6 +66,21 @@
         "Tajemnica",
         "Familijny",
         "Sci-Fi & Fantasy"
+      ]
+    },
+    {
+      "id": "tt0106004",
+      "type": "series",
+      "name": "Frasier",
+      "posterShape": "poster",
+      "description": "[Zakończony · 11 sez.]\n\nEkscentryczny terapeuta z Bostonu przeprowadza się do Seattle, aby zacząć życie od nowa. Dzieli się wiedzą w swoim programie radiowym i przeżywa problemy w życiu prywatnym.",
+      "poster": "https://image.tmdb.org/t/p/w500/gYAb6GCVEFsU9hzMCG5rxaxoIv3.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/4FqKFhF4BrNsrK3EdRpVJofVqCp.jpg",
+      "releaseInfo": "1993",
+      "imdbRating": "8.2",
+      "genres": [
+        "Komedia",
+        "Familijny"
       ]
     }
   ]

@@ -1,36 +1,19 @@
 {
   "metas": [
     {
-      "id": "tt0076750",
+      "id": "tt0099949",
       "type": "movie",
-      "name": "Sprawa Gorgonowej",
+      "name": "Korczak",
       "posterShape": "poster",
-      "description": "✨ AI Pick: Skrupulatny, metodyczny dramat sądowy i kryminalny oparty na głośnej prawdziwej historii.\n\nHistoria dochodzenia i rozprawy sądowej głośnego zabójstwa, do którego doszło w latach 30 -tych.  30 grudnia 1931 roku w willi inż. Henryka Zaremby w Brzuchowicach k. Lwowa zamordowana została jego siedemnastoletnia córka. O morderstwo oska",
-      "poster": "https://image.tmdb.org/t/p/w500/upsgVMb5mH4dJM49nN9t5QHKDC9.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/iPZs8xvfgePktAiPNXfb1buIGLw.jpg",
-      "releaseInfo": "1977",
-      "imdbRating": "7.1",
+      "description": "✨ AI Pick: Poruszający, bezkompromisowy obraz o godności i człowieczeństwie w obliczu ostatecznej zagłady.\n\nJanusz Korczak przed wojną znany był głównie dzięki swym audycjom radiowym. Gdy w 1936 roku jego program został zdjęty z anteny, doktor poświęcił się całkowicie opiece nad sierotami. Gdy wybuchła wojna Korczak znalazł się w warszawskim getc",
+      "poster": "https://image.tmdb.org/t/p/w500/oCrjLiap6UXaqqD18s7ZziwJlwV.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/4lV7RWF2XnoWlExYQM0ibfVS4or.jpg",
+      "releaseInfo": "1990",
+      "imdbRating": "7.4",
       "genres": [
         "Dramat",
-        "Kryminał",
-        "Tajemnica",
-        "Historyczny"
-      ]
-    },
-    {
-      "id": "tt0083271",
-      "type": "movie",
-      "name": "Vabank",
-      "posterShape": "poster",
-      "description": "✨ AI Pick: Kultowa polska komedia kryminalna z doskonałą obsadą i genialnie skonstruowaną intrygą.\n\nDoświadczony kasiarz Henryk Kwinto zbiera grupę włamywaczy, aby obrobić bank Gustawa Kramera. Skok na kasę jest zarazem elementem osobistej zemsty na prezesie banku.",
-      "poster": "https://image.tmdb.org/t/p/w500/9dJWToqtIghRBkC62CldV4JMdeH.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/y4tFR7iZTPJ2pREvDTlTkauvWZ5.jpg",
-      "releaseInfo": "1981",
-      "imdbRating": "7.8",
-      "genres": [
-        "Kryminał",
-        "Komedia",
-        "Historyczny"
+        "Historyczny",
+        "Wojenny"
       ]
     },
     {
@@ -38,7 +21,7 @@
       "type": "movie",
       "name": "Powidoki",
       "posterShape": "poster",
-      "description": "Intymny zapis ostatniego okresu życia pioniera awangardy w Polsce lat 20. i 30. XX w. Głównym bohaterem jest artysta, który nie poddał się obowiązującemu socrealizmowi i doświadczył dramatycznych skutków swoich wyborów. Opowieść o tym, jak",
+      "description": "✨ AI Pick: Skupiony na psychologicznym portrecie artysty dramat o walce jednostki z opresyjnym systemem.\n\nIntymny zapis ostatniego okresu życia pioniera awangardy w Polsce lat 20. i 30. XX w. Głównym bohaterem jest artysta, który nie poddał się obowiązującemu socrealizmowi i doświadczył dramatycznych skutków swoich wyborów. Opowieść o tym, jak",
       "poster": "https://image.tmdb.org/t/p/w500/wQLCoJN7Ua3Q0GGi2nlf8Bcu74D.jpg",
       "background": "https://image.tmdb.org/t/p/w1280/vqI9awXaqs64a9wW8DwjgIWa5Gj.jpg",
       "releaseInfo": "2016",
@@ -59,6 +42,22 @@
       "releaseInfo": "1966",
       "imdbRating": "7.3",
       "genres": [
+        "Historyczny",
+        "Dramat"
+      ]
+    },
+    {
+      "id": "tt0095012",
+      "type": "movie",
+      "name": "Diabeł",
+      "posterShape": "poster",
+      "description": "Styczeń 1793 roku. Wojska pruskie na mocy układów rozbiorowych wkraczają do Wielkopolski. Z klasztoru, w którym żołnierze dokonują rzezi, nieznajomy wyprowadza Jakuba, niedoszłego królobójcę, i młodą zakonnicę. Jakub jest świadkiem ślubu za",
+      "poster": "https://image.tmdb.org/t/p/w500/dKoWmSs6btbp3qKJlhUrp5vU52S.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/f3lrCW306jyBkh16QwM5gEtH1kI.jpg",
+      "releaseInfo": "1972",
+      "imdbRating": "7.0",
+      "genres": [
+        "Horror",
         "Historyczny",
         "Dramat"
       ]
@@ -98,34 +97,35 @@
       ]
     },
     {
-      "id": "tt0095012",
+      "id": "tt0076750",
       "type": "movie",
-      "name": "Diabeł",
+      "name": "Sprawa Gorgonowej",
       "posterShape": "poster",
-      "description": "Styczeń 1793 roku. Wojska pruskie na mocy układów rozbiorowych wkraczają do Wielkopolski. Z klasztoru, w którym żołnierze dokonują rzezi, nieznajomy wyprowadza Jakuba, niedoszłego królobójcę, i młodą zakonnicę. Jakub jest świadkiem ślubu za",
-      "poster": "https://image.tmdb.org/t/p/w500/dKoWmSs6btbp3qKJlhUrp5vU52S.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/f3lrCW306jyBkh16QwM5gEtH1kI.jpg",
-      "releaseInfo": "1972",
-      "imdbRating": "7.0",
+      "description": "Historia dochodzenia i rozprawy sądowej głośnego zabójstwa, do którego doszło w latach 30 -tych.  30 grudnia 1931 roku w willi inż. Henryka Zaremby w Brzuchowicach k. Lwowa zamordowana została jego siedemnastoletnia córka. O morderstwo oska",
+      "poster": "https://image.tmdb.org/t/p/w500/upsgVMb5mH4dJM49nN9t5QHKDC9.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/iPZs8xvfgePktAiPNXfb1buIGLw.jpg",
+      "releaseInfo": "1977",
+      "imdbRating": "7.1",
       "genres": [
-        "Horror",
-        "Historyczny",
-        "Dramat"
+        "Dramat",
+        "Kryminał",
+        "Tajemnica",
+        "Historyczny"
       ]
     },
     {
-      "id": "tt0295168",
+      "id": "tt0083271",
       "type": "movie",
-      "name": "Angelus",
+      "name": "Vabank",
       "posterShape": "poster",
-      "description": "Przeddzień II wojny światowej. Mistrz tajemniczej grupy różokrzyżowców ostrzega swoich uczniów przed trzema nadchodzącymi znakami zniszczenia. W obliczu tych przepowiedni, członkowie komuny podejmują próbę ocalenia ludzkości, wierząc, że ko",
-      "poster": "https://image.tmdb.org/t/p/w500/8Ny27wDklGZ3Xxw09vKVc5njyYG.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/4vVhnPxA8fXoZ4bV27fN6jkPE3d.jpg",
-      "releaseInfo": "2001",
-      "imdbRating": "6.9",
+      "description": "Doświadczony kasiarz Henryk Kwinto zbiera grupę włamywaczy, aby obrobić bank Gustawa Kramera. Skok na kasę jest zarazem elementem osobistej zemsty na prezesie banku.",
+      "poster": "https://image.tmdb.org/t/p/w500/9dJWToqtIghRBkC62CldV4JMdeH.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/y4tFR7iZTPJ2pREvDTlTkauvWZ5.jpg",
+      "releaseInfo": "1981",
+      "imdbRating": "7.8",
       "genres": [
+        "Kryminał",
         "Komedia",
-        "Fantasy",
         "Historyczny"
       ]
     },
@@ -146,15 +146,94 @@
       ]
     },
     {
-      "id": "tt2113820",
+      "id": "tt32869207",
       "type": "movie",
-      "name": "Wałęsa. Człowiek z nadziei",
+      "name": "Pojedynek",
       "posterShape": "poster",
-      "description": "Zdobywca Oscara Andrzej Wajda przedstawia historię wielkich przemian, która przetoczyła się nie tylko przez zebrania partyjne, wiece i Okrągły Stół, ale także przez jedno z mieszkań na gdańskim osiedlu z wielkiej płyty. Reżyser wdzierając s",
-      "poster": "https://image.tmdb.org/t/p/w500/rmDqg20hm8sS43ToN8hdOKflEiC.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/k1gbnFXnyAwyNVoPaX5N0ArYrEF.jpg",
-      "releaseInfo": "2013",
-      "imdbRating": "6.5",
+      "description": "Jest rok 1939. Świat pogrąża się w chaosie. Tysiące Polaków, przetrzymywanych przez Rosjan w dawnym klasztorze, poddawane są brutalnej indoktrynacji. Ambitny agent wroga stawia sobie za punkt honoru złamanie oporu jednego z nich. To młody p",
+      "poster": "https://image.tmdb.org/t/p/w500/oj1tjoaPugZ15gOu2B1xZGNCblv.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/vdEBPtIH2NtD1ddVNuxm7DbG3Ab.jpg",
+      "releaseInfo": "2026",
+      "imdbRating": "6.3",
+      "genres": [
+        "Historyczny",
+        "Thriller",
+        "Wojenny"
+      ]
+    },
+    {
+      "id": "tt6712374",
+      "type": "movie",
+      "name": "Kamerdyner",
+      "posterShape": "poster",
+      "description": "Mateusz, nisko urodzony i wychowany wśród arystokratów sierota cierpi z powodu zakazanej miłości, podczas gdy trzy narody walczą o kontrolę nad jego okolicą na przestrzeni 40 lat.",
+      "poster": "https://image.tmdb.org/t/p/w500/zAvSaKtVWphTUb7OegxgAFgsEoB.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/iRO3LX9fPBTxjhZtM1KikWPf9w.jpg",
+      "releaseInfo": "2018",
+      "imdbRating": "6.2",
+      "genres": [
+        "Historyczny",
+        "Romans",
+        "Wojenny"
+      ]
+    },
+    {
+      "id": "tt0053148",
+      "type": "movie",
+      "name": "Orzeł",
+      "posterShape": "poster",
+      "description": "Po kapitulacji Rzeczpospolitej w kampanii wrześniowej dowództwo \"Orła\" decyduje się nie składać broni i walczyć dalej. Okręt wymyka się niemieckiej obławie i zawija do neutralnej Estonii. W Tallinie załoga uzupełnia paliwo i zostawia ciężko",
+      "poster": "https://image.tmdb.org/t/p/w500/jZ4k0CPLjYwjVre5DJlwHzHLwuf.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/36yr47kAkpUdGu08n1gG57yH33f.jpg",
+      "releaseInfo": "1959",
+      "imdbRating": "7.2",
+      "genres": [
+        "Wojenny",
+        "Dramat",
+        "Historyczny"
+      ]
+    },
+    {
+      "id": "tt0071633",
+      "type": "movie",
+      "name": "Hubal",
+      "posterShape": "poster",
+      "description": "Dramatyczny obraz opowiada wojenne losy legendarnego dowódcy - majora Henryka Dobrzańskiego i dowodzonego przez niego oddziału. Mimo kapitulacji, major Dobrzański ślubuje pozostać w mundurze i walczyć przeciwko Niemcom. Organizuje ochotnicz",
+      "poster": "https://image.tmdb.org/t/p/w500/atAHij3pH0wwjbWcpZxygtIzodL.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/jIFPSFvkXmeTd4ylpHK6m7qlT05.jpg",
+      "releaseInfo": "1973",
+      "imdbRating": "6.8",
+      "genres": [
+        "Wojenny",
+        "Dramat",
+        "Historyczny"
+      ]
+    },
+    {
+      "id": "tt0111221",
+      "type": "movie",
+      "name": "Śmierć jak kromka chleba",
+      "posterShape": "poster",
+      "description": "Katowice, noc z 12 na 13 grudnia 1981 roku. Jednostki wojskowe zajmują strategiczne punkty miasta. Grupa zomowców, rozbijając związkową ochronę, wyciąga z mieszkania przewodniczącego Komisji Zakładowej NSZZ Solidarność w kopalni \"Wujek\". Wi",
+      "poster": "https://image.tmdb.org/t/p/w500/6HQYw6ETNEsKQAsN8Qef3YXe9Py.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/6Wn7od1n5ID4eMLTjacmRdjxb4I.jpg",
+      "releaseInfo": "1994",
+      "imdbRating": "6.9",
+      "genres": [
+        "Dramat",
+        "Historyczny"
+      ]
+    },
+    {
+      "id": "tt0073460",
+      "type": "movie",
+      "name": "Noce i dnie",
+      "posterShape": "poster",
+      "description": "Saga rodzinna, dwóch pokoleń rodziny Niechciców, ukazanie na tle przemian, społeczeństwa polskiego w latach 1865-1914.",
+      "poster": "https://image.tmdb.org/t/p/w500/dPL9fiLIcfzO9CXF9RPWIyQJ5fE.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/52iisOEhfwyMdEZwh9T3eoyLwQQ.jpg",
+      "releaseInfo": "1975",
+      "imdbRating": "7.4",
       "genres": [
         "Dramat",
         "Historyczny"
@@ -192,80 +271,16 @@
       ]
     },
     {
-      "id": "tt6712374",
+      "id": "tt2113820",
       "type": "movie",
-      "name": "Kamerdyner",
+      "name": "Wałęsa. Człowiek z nadziei",
       "posterShape": "poster",
-      "description": "Mateusz, nisko urodzony i wychowany wśród arystokratów sierota cierpi z powodu zakazanej miłości, podczas gdy trzy narody walczą o kontrolę nad jego okolicą na przestrzeni 40 lat.",
-      "poster": "https://image.tmdb.org/t/p/w500/zAvSaKtVWphTUb7OegxgAFgsEoB.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/iRO3LX9fPBTxjhZtM1KikWPf9w.jpg",
-      "releaseInfo": "2018",
-      "imdbRating": "6.2",
+      "description": "Zdobywca Oscara Andrzej Wajda przedstawia historię wielkich przemian, która przetoczyła się nie tylko przez zebrania partyjne, wiece i Okrągły Stół, ale także przez jedno z mieszkań na gdańskim osiedlu z wielkiej płyty. Reżyser wdzierając s",
+      "poster": "https://image.tmdb.org/t/p/w500/rmDqg20hm8sS43ToN8hdOKflEiC.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/k1gbnFXnyAwyNVoPaX5N0ArYrEF.jpg",
+      "releaseInfo": "2013",
+      "imdbRating": "6.5",
       "genres": [
-        "Historyczny",
-        "Romans",
-        "Wojenny"
-      ]
-    },
-    {
-      "id": "tt32869207",
-      "type": "movie",
-      "name": "Pojedynek",
-      "posterShape": "poster",
-      "description": "Jest rok 1939. Świat pogrąża się w chaosie. Tysiące Polaków, przetrzymywanych przez Rosjan w dawnym klasztorze, poddawane są brutalnej indoktrynacji. Ambitny agent wroga stawia sobie za punkt honoru złamanie oporu jednego z nich. To młody p",
-      "poster": "https://image.tmdb.org/t/p/w500/oj1tjoaPugZ15gOu2B1xZGNCblv.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/vdEBPtIH2NtD1ddVNuxm7DbG3Ab.jpg",
-      "releaseInfo": "2026",
-      "imdbRating": "6.3",
-      "genres": [
-        "Historyczny",
-        "Thriller",
-        "Wojenny"
-      ]
-    },
-    {
-      "id": "tt0097721",
-      "type": "movie",
-      "name": "Lawa: Opowieść o \"Dziadach\" Adama Mickiewicza",
-      "posterShape": "poster",
-      "description": "Pierwsza ekranizacja \"Dziadów\" Adama Mickiewicza. Akcja rozpoczyna się na ziemi wileńskiej w przeddzień Święta Zmarłych. W zrujnowanym dworku zjawia się widmo Poety. Powrócił on w rodzinne strony, by przeżyć na nowo młodzieńczą miłość do Ma",
-      "poster": "https://image.tmdb.org/t/p/w500/vWwfQAKkIJDEp1CftIEbxEMuAqM.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/42XT0q5pGDY8GXkyOJI3AmHXkEH.jpg",
-      "releaseInfo": "1989",
-      "imdbRating": "6.7",
-      "genres": [
-        "Dramat",
-        "Historyczny"
-      ]
-    },
-    {
-      "id": "tt0064785",
-      "type": "movie",
-      "name": "Pan Wołodyjowski",
-      "posterShape": "poster",
-      "description": "Po śmierci narzeczonej pułkownik Wołodyjowski z rozpaczy wstępuje do zakonu. Tymczasem kraj znów szykuje się do wojny z tureckim najeźdźcą. Zagłoba znajduje sposób, by \"mały żołnierz\" znów wrócił do służby. Przypadkowo na leśnej drodze ryce",
-      "poster": "https://image.tmdb.org/t/p/w500/2DKoblRQQIvvrtxXsTrXg7rJ4et.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/arvKnOUz6EvB5Do8EMD9MuwZYXp.jpg",
-      "releaseInfo": "1969",
-      "imdbRating": "7.2",
-      "genres": [
-        "Historyczny",
-        "Przygodowy",
-        "Wojenny"
-      ]
-    },
-    {
-      "id": "tt0060847",
-      "type": "movie",
-      "name": "Popioły",
-      "posterShape": "poster",
-      "description": "Ekranizacja powieści Stefana Żeromskiego. Akcja filmu rozpoczyna się latem 1798 roku, w chwili, gdy podróżujący po Włoszech książę Gintułt wraca do Polski. Los styka go tu z młodym szlachcicem Rafałem Olbromskim, który zostaje jego sekretar",
-      "poster": "https://image.tmdb.org/t/p/w500/t0ytkejwNei7UbArOj8nPs4wC8r.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/uP3nXeSH6ZD9L76ycGHH9JmUhIf.jpg",
-      "releaseInfo": "1965",
-      "imdbRating": "7.1",
-      "genres": [
-        "Wojenny",
         "Dramat",
         "Historyczny"
       ]
@@ -303,15 +318,15 @@
       ]
     },
     {
-      "id": "tt0111221",
+      "id": "tt0097721",
       "type": "movie",
-      "name": "Śmierć jak kromka chleba",
+      "name": "Lawa: Opowieść o \"Dziadach\" Adama Mickiewicza",
       "posterShape": "poster",
-      "description": "Katowice, noc z 12 na 13 grudnia 1981 roku. Jednostki wojskowe zajmują strategiczne punkty miasta. Grupa zomowców, rozbijając związkową ochronę, wyciąga z mieszkania przewodniczącego Komisji Zakładowej NSZZ Solidarność w kopalni \"Wujek\". Wi",
-      "poster": "https://image.tmdb.org/t/p/w500/6HQYw6ETNEsKQAsN8Qef3YXe9Py.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/6Wn7od1n5ID4eMLTjacmRdjxb4I.jpg",
-      "releaseInfo": "1994",
-      "imdbRating": "6.9",
+      "description": "Pierwsza ekranizacja \"Dziadów\" Adama Mickiewicza. Akcja rozpoczyna się na ziemi wileńskiej w przeddzień Święta Zmarłych. W zrujnowanym dworku zjawia się widmo Poety. Powrócił on w rodzinne strony, by przeżyć na nowo młodzieńczą miłość do Ma",
+      "poster": "https://image.tmdb.org/t/p/w500/vWwfQAKkIJDEp1CftIEbxEMuAqM.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/42XT0q5pGDY8GXkyOJI3AmHXkEH.jpg",
+      "releaseInfo": "1989",
+      "imdbRating": "6.7",
       "genres": [
         "Dramat",
         "Historyczny"

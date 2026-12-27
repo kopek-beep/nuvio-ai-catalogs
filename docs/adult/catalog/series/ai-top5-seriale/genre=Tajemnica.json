@@ -1,38 +1,6 @@
 {
   "metas": [
     {
-      "id": "tt31314751",
-      "type": "series",
-      "name": "To jej wina",
-      "posterShape": "poster",
-      "description": "✨ AI Pick: Druzgocący thriller obyczajowy z wątkiem kryminalnym i gęstą atmosferą tajemnicy.\n\n[Miniserial · 8 odc.]\n\nMarissa Irvine przyjeżdża, aby odebrać swojego syna po spotkaniu z kolegą, ale kobieta, która otwiera drzwi, nie ma pojęcia, gdzie jest dziecko.",
-      "poster": "https://image.tmdb.org/t/p/w500/7WCn6UKobNR7x6z11tWHRNAk8FC.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/uv0LVwNM8mZcwhCa5pd6FJxvKDz.jpg",
-      "releaseInfo": "2025",
-      "imdbRating": "7.5",
-      "genres": [
-        "Tajemnica",
-        "Kryminał"
-      ]
-    },
-    {
-      "id": "tt27846061",
-      "type": "series",
-      "name": "Ludwig",
-      "posterShape": "poster",
-      "description": "✨ AI Pick: Mądry i metodyczny brytyjski serial detektywistyczny stawiający na psychologię i zagadki.\n\n[W trakcie · 2 sez.]\n\nJohn Taylor żyje w cichej samotności, projektując łamigłówki pod pseudonimem \"Ludwig\". Kiedy jego identyczny bliźniak, James, znika z powierzchni ziemi, John przejmuje tożsamość brata, aby odkryć jego miejsce pobytu.",
-      "poster": "https://image.tmdb.org/t/p/w500/6xpAG4tJKhRT6y2Uxw2nAJareoQ.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/9HQnJdzu92M81huqyT9jQQyaU6P.jpg",
-      "releaseInfo": "2024",
-      "imdbRating": "8.1",
-      "genres": [
-        "Tajemnica",
-        "Kryminał",
-        "Dramat",
-        "Komedia"
-      ]
-    },
-    {
       "id": "tt22091076",
       "type": "series",
       "name": "Genialna Morgan",
@@ -46,6 +14,38 @@
         "Dramat",
         "Kryminał",
         "Tajemnica"
+      ]
+    },
+    {
+      "id": "tt31314751",
+      "type": "series",
+      "name": "To jej wina",
+      "posterShape": "poster",
+      "description": "[Miniserial · 8 odc.]\n\nMarissa Irvine przyjeżdża, aby odebrać swojego syna po spotkaniu z kolegą, ale kobieta, która otwiera drzwi, nie ma pojęcia, gdzie jest dziecko.",
+      "poster": "https://image.tmdb.org/t/p/w500/7WCn6UKobNR7x6z11tWHRNAk8FC.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/uv0LVwNM8mZcwhCa5pd6FJxvKDz.jpg",
+      "releaseInfo": "2025",
+      "imdbRating": "7.5",
+      "genres": [
+        "Tajemnica",
+        "Kryminał"
+      ]
+    },
+    {
+      "id": "tt27995113",
+      "type": "series",
+      "name": "Black Doves",
+      "posterShape": "poster",
+      "description": "[W trakcie · 2 sez.]\n\nGdy agentka działająca pod przykrywką żony polityka dowiaduje się, że zamordowano jej kochanka, stary przyjaciel zabójca pomaga jej odkryć prawdę — i dokonać zemsty.",
+      "poster": "https://image.tmdb.org/t/p/w500/srlsyEfIBz2MNWBndVc3opOaNGS.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/uyL0MH8gtDlChQKpfpkVoUP41VY.jpg",
+      "releaseInfo": "2024",
+      "imdbRating": "7.2",
+      "genres": [
+        "Akcja i Przygoda",
+        "Dramat",
+        "Tajemnica",
+        "Kryminał"
       ]
     },
     {
@@ -77,39 +77,6 @@
       "genres": [
         "Dramat",
         "Komedia",
-        "Tajemnica",
-        "Kryminał"
-      ]
-    },
-    {
-      "id": "tt28118211",
-      "type": "series",
-      "name": "Przewodnik po zbrodni według grzecznej dziewczynki",
-      "posterShape": "poster",
-      "description": "[W trakcie · 3 sez.]\n\nPip Fitz-Amobi, błyskotliwa kobieta, nie jest pewna, czy pięć lat temu uczennica Andie Bell została zamordowana przez swojego kochanka Sal Singha. Jak daleko się posuną, aby chronić Pipa przed poznaniem prawdy, jeśli Sal Singh okaże się, że",
-      "poster": "https://image.tmdb.org/t/p/w500/iSLf4SRTbT5euMszQvWwjvQP8rf.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/8zLyVhEsH6SM9diX7CUUWcaRlk0.jpg",
-      "releaseInfo": "2024",
-      "imdbRating": "6.8",
-      "genres": [
-        "Dramat",
-        "Kryminał",
-        "Tajemnica"
-      ]
-    },
-    {
-      "id": "tt27995113",
-      "type": "series",
-      "name": "Black Doves",
-      "posterShape": "poster",
-      "description": "[W trakcie · 2 sez.]\n\nGdy agentka działająca pod przykrywką żony polityka dowiaduje się, że zamordowano jej kochanka, stary przyjaciel zabójca pomaga jej odkryć prawdę — i dokonać zemsty.",
-      "poster": "https://image.tmdb.org/t/p/w500/srlsyEfIBz2MNWBndVc3opOaNGS.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/uyL0MH8gtDlChQKpfpkVoUP41VY.jpg",
-      "releaseInfo": "2024",
-      "imdbRating": "7.2",
-      "genres": [
-        "Akcja i Przygoda",
-        "Dramat",
         "Tajemnica",
         "Kryminał"
       ]
