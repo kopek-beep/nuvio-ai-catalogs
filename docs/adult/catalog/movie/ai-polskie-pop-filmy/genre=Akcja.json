@@ -1,35 +1,19 @@
 {
   "metas": [
     {
-      "id": "tt8618118",
+      "id": "tt8706988",
       "type": "movie",
-      "name": "Plagi Breslau",
+      "name": "Kurier",
       "posterShape": "poster",
-      "description": "✨ AI Pick: Mroczny, brutalny polski kryminał z mocno zarysowanym, brudnym klimatem współczesnego Wrocławia.\n\nWspółczesny Wrocław. Codziennie o tej samej porze nieznany sprawca dokonuje brutalnych morderstw. Helena Ruś, policjantka z tutejszego komisariatu, podejrzewa, że za zabójstwami stoi jedna osoba. Tymczasem policyjny partner Heleny, Bronson",
-      "poster": "https://image.tmdb.org/t/p/w500/hcLCLWYuLJFHrN4y23YxHTlZVsV.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/n8IlbxbfK34s3bjAcVjcgNZpBrd.jpg",
-      "releaseInfo": "2018",
-      "imdbRating": "6.0",
+      "description": "Fabuła filmu opowiada o kilkunastu dniach przed wybuchem Powstania, kiedy dowództwo Armii Krajowej rozważa wszystkie za i przeciw rozpoczęciu otwartej bitwy z Niemcami. Trudna misja, jakiej podjął się Nowak-Jeziorański, polegała na przedost",
+      "poster": "https://image.tmdb.org/t/p/w500/bKnEtWCBnMKAw80WMnd6NPkHgdP.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/w5fJZQASD37RuXDiFL9bYMQXhFk.jpg",
+      "releaseInfo": "2019",
+      "imdbRating": "5.9",
       "genres": [
-        "Kryminał",
+        "Historyczny",
         "Akcja",
-        "Thriller"
-      ]
-    },
-    {
-      "id": "tt0097253",
-      "type": "movie",
-      "name": "Deja vu",
-      "posterShape": "poster",
-      "description": "Odessa. Rok 1925. Do portu wpływa statek z Ameryki. Na pokładzie jest wynajęty przez chicagowską mafię Johnny Pollack. Ma zabić Micka Nitscha, gangstera-zdrajcę, który uciekł do ZSRR.",
-      "poster": "https://image.tmdb.org/t/p/w500/wZ8UYRvIeVjC9GjxBMERWvzpt4a.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/rSK9U2acisLsqMpiabzZspcH93D.jpg",
-      "releaseInfo": "1990",
-      "imdbRating": "7.5",
-      "genres": [
-        "Komedia",
-        "Kryminał",
-        "Akcja"
+        "Wojenny"
       ]
     },
     {
@@ -51,6 +35,38 @@
       ]
     },
     {
+      "id": "tt0097253",
+      "type": "movie",
+      "name": "Deja vu",
+      "posterShape": "poster",
+      "description": "Odessa. Rok 1925. Do portu wpływa statek z Ameryki. Na pokładzie jest wynajęty przez chicagowską mafię Johnny Pollack. Ma zabić Micka Nitscha, gangstera-zdrajcę, który uciekł do ZSRR.",
+      "poster": "https://image.tmdb.org/t/p/w500/wZ8UYRvIeVjC9GjxBMERWvzpt4a.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/rSK9U2acisLsqMpiabzZspcH93D.jpg",
+      "releaseInfo": "1990",
+      "imdbRating": "7.5",
+      "genres": [
+        "Komedia",
+        "Kryminał",
+        "Akcja"
+      ]
+    },
+    {
+      "id": "tt8618118",
+      "type": "movie",
+      "name": "Plagi Breslau",
+      "posterShape": "poster",
+      "description": "Współczesny Wrocław. Codziennie o tej samej porze nieznany sprawca dokonuje brutalnych morderstw. Helena Ruś, policjantka z tutejszego komisariatu, podejrzewa, że za zabójstwami stoi jedna osoba. Tymczasem policyjny partner Heleny, Bronson",
+      "poster": "https://image.tmdb.org/t/p/w500/hcLCLWYuLJFHrN4y23YxHTlZVsV.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/n8IlbxbfK34s3bjAcVjcgNZpBrd.jpg",
+      "releaseInfo": "2018",
+      "imdbRating": "6.0",
+      "genres": [
+        "Kryminał",
+        "Akcja",
+        "Thriller"
+      ]
+    },
+    {
       "id": "tt0322120",
       "type": "movie",
       "name": "E=mc²",
@@ -63,22 +79,6 @@
       "genres": [
         "Akcja",
         "Komedia"
-      ]
-    },
-    {
-      "id": "tt8706988",
-      "type": "movie",
-      "name": "Kurier",
-      "posterShape": "poster",
-      "description": "Fabuła filmu opowiada o kilkunastu dniach przed wybuchem Powstania, kiedy dowództwo Armii Krajowej rozważa wszystkie za i przeciw rozpoczęciu otwartej bitwy z Niemcami. Trudna misja, jakiej podjął się Nowak-Jeziorański, polegała na przedost",
-      "poster": "https://image.tmdb.org/t/p/w500/bKnEtWCBnMKAw80WMnd6NPkHgdP.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/w5fJZQASD37RuXDiFL9bYMQXhFk.jpg",
-      "releaseInfo": "2019",
-      "imdbRating": "5.9",
-      "genres": [
-        "Historyczny",
-        "Akcja",
-        "Wojenny"
       ]
     },
     {

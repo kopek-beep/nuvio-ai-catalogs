@@ -5,7 +5,7 @@
       "type": "movie",
       "name": "To wspaniałe życie",
       "posterShape": "poster",
-      "description": "✨ AI Pick: Ciepłe, tradycyjne kino świąteczne stanowiące idealny psychologiczny kontrapunkt.\n\nGeorge Bailey (James Stewart) wraz ze swoim wujem (Thomas Mitchell) kieruje budowlaną kasą oszczędności w małym miasteczku. Niemal całkowicie poświęca się pracy, pomagając potrzebującym w uzyskaniu własnego mieszkania. Niestety, tuż przed B",
+      "description": "✨ AI Pick: Ciepły, klasyczny dramat stanowiący wzruszającą i bezpieczną odskocznię od trudnych tematów.\n\nGeorge Bailey (James Stewart) wraz ze swoim wujem (Thomas Mitchell) kieruje budowlaną kasą oszczędności w małym miasteczku. Niemal całkowicie poświęca się pracy, pomagając potrzebującym w uzyskaniu własnego mieszkania. Niestety, tuż przed B",
       "poster": "https://image.tmdb.org/t/p/w500/5CkXMVRyqlyL1DsUz1CPH4hmFGK.jpg",
       "background": "https://image.tmdb.org/t/p/w1280/ch3lDc4xQ9MpsNEpnRhvR8PIxxK.jpg",
       "releaseInfo": "1946",
@@ -33,18 +33,17 @@
       ]
     },
     {
-      "id": "tt0170016",
+      "id": "tt0241527",
       "type": "movie",
-      "name": "Grinch: Świąt nie będzie",
+      "name": "Harry Potter i Kamień Filozoficzny",
       "posterShape": "poster",
-      "description": "Na górskim szczycie, w ciemnej jaskini mieszka złośliwy Grinch, który nie cierpi świąt Bożego Narodzenia. Postanawia zepsuć je mieszkańcom leżącego w pobliżu miasteczka. Mała Cindy Lou chcę na własną rękę rozprawić się z Grinchem i jest got",
-      "poster": "https://image.tmdb.org/t/p/w500/zBQWTcFqiLimmLLUVR9SrRXQNF3.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/sy0vo1cmpKqwPRiMUiJ45jyLsX7.jpg",
-      "releaseInfo": "2000",
-      "imdbRating": "6.4",
+      "description": "Harry Potter dowiaduje się, w dniu swoich 11-tych urodzin, że jest osieroconym dzieckiem dwojga potężnych czarodziejów i sam posiada magiczne zdolności. W Szkole Magii i Czarodziejstwa w Hogwarcie przeżywa największą przygodę swojego życia.",
+      "poster": "https://image.tmdb.org/t/p/w500/wNRk1vec98vfAQa2YdZOt7h0DGe.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/lvOLivVeX3DVVcwfVkxKf0R22D8.jpg",
+      "releaseInfo": "2001",
+      "imdbRating": "7.7",
       "genres": [
-        "Familijny",
-        "Komedia",
+        "Przygodowy",
         "Fantasy"
       ]
     },
@@ -93,6 +92,22 @@
       "imdbRating": "7.6",
       "genres": [
         "Animacja",
+        "Przygodowy",
+        "Fantasy",
+        "Akcja"
+      ]
+    },
+    {
+      "id": "tt0800369",
+      "type": "movie",
+      "name": "Thor",
+      "posterShape": "poster",
+      "description": "Thor (Chris Hemsworth) to potężny, lecz niezwykle arogancki wojownik. Jego działania doprowadzają do zaostrzenia zażegnanego niegdyś konfliktu. Jego ojciec, Odyn (Anthony Hopkins), najwyższy spośród bogów, poirytowany zachowaniem syna wyrzu",
+      "poster": "https://image.tmdb.org/t/p/w500/prSfAi1xGrhLQNxVSUFh61xQ4Qy.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/1wOu8rdvPxU1ObHi20VcRhfNpbo.jpg",
+      "releaseInfo": "2011",
+      "imdbRating": "7.0",
+      "genres": [
         "Przygodowy",
         "Fantasy",
         "Akcja"
@@ -181,6 +196,38 @@
       ]
     },
     {
+      "id": "tt26743210",
+      "type": "movie",
+      "name": "Jak wytresować smoka",
+      "posterShape": "poster",
+      "description": "Na surowej wyspie Berk, gdzie wikingowie i smoki są zaciekłymi wrogami od pokoleń, Czkawka wyróżnia się, rzucając wyzwanie wiekom tradycji, gdy zaprzyjaźnia się z Szczerbatkiem, budzącym grozę smokiem Nocnej Furii. Ich nieprawdopodobna więź",
+      "poster": "https://image.tmdb.org/t/p/w500/qzkgpqhSSJiJVCSXU2OwwCOUSqu.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/AeDzjt00Hfh9CuW7TIUdYBJmWYM.jpg",
+      "releaseInfo": "2025",
+      "imdbRating": "7.7",
+      "genres": [
+        "Fantasy",
+        "Familijny",
+        "Akcja",
+        "Przygodowy"
+      ]
+    },
+    {
+      "id": "tt5040012",
+      "type": "movie",
+      "name": "Nosferatu",
+      "posterShape": "poster",
+      "description": "Niemcy, XIX wiek. Młoda udręczona kobieta staje się obiektem obsesji starożytnego transylwańskiego wampira, który zaczyna ją prześladować. Wprowadza do jej życia niewypowiedziany horror.",
+      "poster": "https://image.tmdb.org/t/p/w500/d0B8xDdqBZlzlPEzES8lu5LlNQn.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/uWOJbarUXfVf6B4o0368dh138eR.jpg",
+      "releaseInfo": "2024",
+      "imdbRating": "7.1",
+      "genres": [
+        "Horror",
+        "Fantasy"
+      ]
+    },
+    {
       "id": "tt1211837",
       "type": "movie",
       "name": "Doktor Strange",
@@ -226,22 +273,6 @@
         "Komedia",
         "Przygodowy",
         "Fantasy"
-      ]
-    },
-    {
-      "id": "tt0800369",
-      "type": "movie",
-      "name": "Thor",
-      "posterShape": "poster",
-      "description": "Thor (Chris Hemsworth) to potężny, lecz niezwykle arogancki wojownik. Jego działania doprowadzają do zaostrzenia zażegnanego niegdyś konfliktu. Jego ojciec, Odyn (Anthony Hopkins), najwyższy spośród bogów, poirytowany zachowaniem syna wyrzu",
-      "poster": "https://image.tmdb.org/t/p/w500/prSfAi1xGrhLQNxVSUFh61xQ4Qy.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/1wOu8rdvPxU1ObHi20VcRhfNpbo.jpg",
-      "releaseInfo": "2011",
-      "imdbRating": "7.0",
-      "genres": [
-        "Przygodowy",
-        "Fantasy",
-        "Akcja"
       ]
     },
     {

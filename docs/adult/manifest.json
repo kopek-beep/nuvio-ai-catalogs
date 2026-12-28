@@ -27,20 +27,7 @@
     {
       "type": "movie",
       "id": "ai-nowosci-filmy",
-      "name": "Nowości Filmy",
-      "extra": [
-        {
-          "name": "genre",
-          "options": [
-            "Dramat",
-            "Thriller",
-            "Komedia",
-            "Romans",
-            "Kryminał"
-          ],
-          "isRequired": false
-        }
-      ]
+      "name": "Nowości Filmy"
     },
     {
       "type": "series",
@@ -54,9 +41,6 @@
             "Komedia",
             "Kryminał",
             "Sci-Fi & Fantasy",
-            "Animacja",
-            "Akcja i Przygoda",
-            "Familijny",
             "Dokumentalny"
           ],
           "isRequired": false
@@ -73,12 +57,9 @@
           "options": [
             "Dramat",
             "Komedia",
-            "Akcja",
             "Horror",
-            "Przygodowy",
-            "Thriller",
-            "Sci-Fi",
-            "Fantasy"
+            "Akcja",
+            "Przygodowy"
           ],
           "isRequired": false
         }
@@ -113,14 +94,14 @@
         {
           "name": "genre",
           "options": [
-            "Akcja",
             "Dramat",
-            "Sci-Fi",
+            "Akcja",
             "Przygodowy",
-            "Komedia",
+            "Sci-Fi",
             "Thriller",
+            "Komedia",
             "Fantasy",
-            "Tajemnica"
+            "Kryminał"
           ],
           "isRequired": false
         }
@@ -140,8 +121,7 @@
             "Tajemnica",
             "Sci-Fi & Fantasy",
             "Akcja i Przygoda",
-            "Animacja",
-            "Familijny"
+            "Animacja"
           ],
           "isRequired": false
         }
@@ -181,9 +161,9 @@
           "name": "genre",
           "options": [
             "Dramat",
-            "Thriller",
-            "Historyczny",
             "Komedia",
+            "Historyczny",
+            "Thriller",
             "Kryminał",
             "Wojenny",
             "Romans",

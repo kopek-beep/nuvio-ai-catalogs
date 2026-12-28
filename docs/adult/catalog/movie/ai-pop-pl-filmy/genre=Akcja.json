@@ -5,7 +5,7 @@
       "type": "movie",
       "name": "Gorączka",
       "posterShape": "poster",
-      "description": "✨ AI Pick: Gęsty, inteligentny dramat kryminalny o starciu dwóch zdeterminowanych umysłów.\n\nKiedy Al Pacino i Robert De Niro wyrównują rachunki, \"Gorączka\" gwałtownie wzrasta. Film w reżyserii i na podstawie scenariusza Michaela Manna składa się z niesamowitych ujęć, w których scenę napadu na bank Mike Clark z \"USA Today\" nazwał \"",
+      "description": "✨ AI Pick: Perfekcyjnie zrealizowany dramat kryminalny o starciu dwóch zdeterminowanych profesjonalistów.\n\nKiedy Al Pacino i Robert De Niro wyrównują rachunki, \"Gorączka\" gwałtownie wzrasta. Film w reżyserii i na podstawie scenariusza Michaela Manna składa się z niesamowitych ujęć, w których scenę napadu na bank Mike Clark z \"USA Today\" nazwał \"",
       "poster": "https://image.tmdb.org/t/p/w500/ksc8jAUScgrtXomBPnoXLlktEV.jpg",
       "background": "https://image.tmdb.org/t/p/w1280/uI22JkEMediWyiRqhllNqeeGtW0.jpg",
       "releaseInfo": "1995",
@@ -17,27 +17,11 @@
       ]
     },
     {
-      "id": "tt0372784",
-      "type": "movie",
-      "name": "Batman - Początek",
-      "posterShape": "poster",
-      "description": "✨ AI Pick: Realistyczne, ugruntowane psychologicznie narodziny ikony bez patosu.\n\n\"Batman Początek\", dzieło cenionego reżysera Christophera Nolana, odkrywa tajemnicę narodzin legendarnego Mrocznego Rycerza. Po tragicznej śmierci rodziców, rozczarowany życiem spadkobierca fortuny Wayne'ów, Bruce (Christian Bale), podróżuj",
-      "poster": "https://image.tmdb.org/t/p/w500/cub46jQ4bLQYYbpbSL9Q24wofS2.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/9IIBboV7MCT0bTxzXHmWK1Hq558.jpg",
-      "releaseInfo": "2005",
-      "imdbRating": "8.2",
-      "genres": [
-        "Dramat",
-        "Kryminał",
-        "Akcja"
-      ]
-    },
-    {
       "id": "tt0095016",
       "type": "movie",
       "name": "Szklana pułapka",
       "posterShape": "poster",
-      "description": "✨ AI Pick: Klasyczny, doskonale skonstruowany film sensacyjny osadzony w świątyni konsumpcji.\n\nNakatomi Plaza, Los Angeles. Trwa gwiazdkowe przyjęcie dla pracowników Nakatomi Corporation. Radosny nastrój zmienia się w paraliżujący strach, kiedy w ciągu kilku minut budynek zostaje opanowany przez grupę terrorystów z Hansem Gruberem (A",
+      "description": "✨ AI Pick: Klasyczny, trzymający w napięciu film akcji osadzony w świątecznej scenerii.\n\nNakatomi Plaza, Los Angeles. Trwa gwiazdkowe przyjęcie dla pracowników Nakatomi Corporation. Radosny nastrój zmienia się w paraliżujący strach, kiedy w ciągu kilku minut budynek zostaje opanowany przez grupę terrorystów z Hansem Gruberem (A",
       "poster": "https://image.tmdb.org/t/p/w500/qGQYMBuC3A6s6Jp3tHuDUCk09ZC.jpg",
       "background": "https://image.tmdb.org/t/p/w1280/uNfsaypC3jeSkNhN2ulMEE5926.jpg",
       "releaseInfo": "1988",
@@ -45,22 +29,6 @@
       "genres": [
         "Akcja",
         "Thriller"
-      ]
-    },
-    {
-      "id": "tt0120737",
-      "type": "movie",
-      "name": "Władca Pierścieni: Drużyna Pierścienia",
-      "posterShape": "poster",
-      "description": "Ekranizacja pierwszej części trylogii Tolkiena, \"Drużyna Pierścienia\" zapoznaje widzów z czarodziejskim światem Śródziemia i jego mieszkańcami - ludźmi, hobbitami, elfami, krasnoludami, czarodziejami, trollami i orkami. W tej części trylogi",
-      "poster": "https://image.tmdb.org/t/p/w500/bjWRzhXUXTNPnwptBkXQzCflVBE.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/z51Wzj94hvAIsWfknifKTqKJRwp.jpg",
-      "releaseInfo": "2001",
-      "imdbRating": "8.9",
-      "genres": [
-        "Przygodowy",
-        "Fantasy",
-        "Akcja"
       ]
     },
     {
@@ -95,6 +63,38 @@
       ]
     },
     {
+      "id": "tt0372784",
+      "type": "movie",
+      "name": "Batman - Początek",
+      "posterShape": "poster",
+      "description": "\"Batman Początek\", dzieło cenionego reżysera Christophera Nolana, odkrywa tajemnicę narodzin legendarnego Mrocznego Rycerza. Po tragicznej śmierci rodziców, rozczarowany życiem spadkobierca fortuny Wayne'ów, Bruce (Christian Bale), podróżuj",
+      "poster": "https://image.tmdb.org/t/p/w500/cub46jQ4bLQYYbpbSL9Q24wofS2.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/9IIBboV7MCT0bTxzXHmWK1Hq558.jpg",
+      "releaseInfo": "2005",
+      "imdbRating": "8.2",
+      "genres": [
+        "Dramat",
+        "Kryminał",
+        "Akcja"
+      ]
+    },
+    {
+      "id": "tt0120737",
+      "type": "movie",
+      "name": "Władca Pierścieni: Drużyna Pierścienia",
+      "posterShape": "poster",
+      "description": "Ekranizacja pierwszej części trylogii Tolkiena, \"Drużyna Pierścienia\" zapoznaje widzów z czarodziejskim światem Śródziemia i jego mieszkańcami - ludźmi, hobbitami, elfami, krasnoludami, czarodziejami, trollami i orkami. W tej części trylogi",
+      "poster": "https://image.tmdb.org/t/p/w500/bjWRzhXUXTNPnwptBkXQzCflVBE.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/z51Wzj94hvAIsWfknifKTqKJRwp.jpg",
+      "releaseInfo": "2001",
+      "imdbRating": "8.9",
+      "genres": [
+        "Przygodowy",
+        "Fantasy",
+        "Akcja"
+      ]
+    },
+    {
       "id": "tt0076759",
       "type": "movie",
       "name": "Gwiezdne wojny",
@@ -111,18 +111,19 @@
       ]
     },
     {
-      "id": "tt0145487",
+      "id": "tt0371746",
       "type": "movie",
-      "name": "Spider-Man",
+      "name": "Iron Man",
       "posterShape": "poster",
-      "description": "Przeciętny nastolatek, Peter Parker (Tobey Maguire) przeistacza się w superbohatera pod wpływem ukąszenia przez radioaktywnego pająka. Kiedy jego ukochany wuj zostaje brutalnie zamordowany przez włamywaczy, Peter przysięga sobie, że użyje s",
-      "poster": "https://image.tmdb.org/t/p/w500/or6XJBVpcEbIkma0V9zshnbEtx4.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/jHxCeXnSchAuwHnmVatTgqMYdX8.jpg",
-      "releaseInfo": "2002",
-      "imdbRating": "7.5",
+      "description": "\"Iron Man\" to historia miliardera, przemysłowca i genialnego wynalazcy Tony’ego Starka (Robert Downey Jr.), szefa Stark Industries, głównego dostawcy broni dla rządu USA. Beztroski styl życia Tony’ego zmienia się na zawsze, kiedy po testach",
+      "poster": "https://image.tmdb.org/t/p/w500/78lPtwv72eTNqFW9COBYI0dWDJa.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/cKvDv2LpwVEqbdXWoQl4XgGN6le.jpg",
+      "releaseInfo": "2008",
+      "imdbRating": "7.9",
       "genres": [
         "Akcja",
-        "Sci-Fi"
+        "Sci-Fi",
+        "Przygodowy"
       ]
     },
     {
@@ -160,19 +161,18 @@
       ]
     },
     {
-      "id": "tt1431045",
+      "id": "tt0082971",
       "type": "movie",
-      "name": "Deadpool",
+      "name": "Indiana Jones i poszukiwacze zaginionej Arki",
       "posterShape": "poster",
-      "description": "Wade Wilson (Ryan Reynolds) - niegdyś agent służb specjalnych, a obecnie najemnik - poddany zostaje nielegalnemu eksperymentowi, w wyniku którego nabywa niezwykłych mocy samouzdrawiania. Odtąd staje się znany jako \"Deadpool\" i wyposażony w",
-      "poster": "https://image.tmdb.org/t/p/w500/3E53WEZJqP6aM84D8CckXx4pIHw.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/en971MEXui9diirXlogOrPKmsEn.jpg",
-      "releaseInfo": "2016",
-      "imdbRating": "8.0",
+      "description": "Dr. Indiana Jones (Harrison Ford) jest archeologiem, który łączy wykłady uniwersyteckie z ekspedycjami badawczymi. Właśnie powrócił z ostatniej, w trakcie której odniósł porażkę w rywalizacji z naukowcem pracującym dla nazistów. Nie dane je",
+      "poster": "https://image.tmdb.org/t/p/w500/bvDtNNt9skWNip11BNtHZHICDX2.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/zPACwR32amTNvzId9qyapCWXYDJ.jpg",
+      "releaseInfo": "1981",
+      "imdbRating": "8.4",
       "genres": [
-        "Akcja",
         "Przygodowy",
-        "Komedia"
+        "Akcja"
       ]
     },
     {
@@ -189,6 +189,22 @@
         "Akcja",
         "Dramat",
         "Przygodowy"
+      ]
+    },
+    {
+      "id": "tt1431045",
+      "type": "movie",
+      "name": "Deadpool",
+      "posterShape": "poster",
+      "description": "Wade Wilson (Ryan Reynolds) - niegdyś agent służb specjalnych, a obecnie najemnik - poddany zostaje nielegalnemu eksperymentowi, w wyniku którego nabywa niezwykłych mocy samouzdrawiania. Odtąd staje się znany jako \"Deadpool\" i wyposażony w",
+      "poster": "https://image.tmdb.org/t/p/w500/3E53WEZJqP6aM84D8CckXx4pIHw.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/en971MEXui9diirXlogOrPKmsEn.jpg",
+      "releaseInfo": "2016",
+      "imdbRating": "8.0",
+      "genres": [
+        "Akcja",
+        "Przygodowy",
+        "Komedia"
       ]
     },
     {
@@ -225,6 +241,38 @@
       ]
     },
     {
+      "id": "tt0800369",
+      "type": "movie",
+      "name": "Thor",
+      "posterShape": "poster",
+      "description": "Thor (Chris Hemsworth) to potężny, lecz niezwykle arogancki wojownik. Jego działania doprowadzają do zaostrzenia zażegnanego niegdyś konfliktu. Jego ojciec, Odyn (Anthony Hopkins), najwyższy spośród bogów, poirytowany zachowaniem syna wyrzu",
+      "poster": "https://image.tmdb.org/t/p/w500/prSfAi1xGrhLQNxVSUFh61xQ4Qy.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/1wOu8rdvPxU1ObHi20VcRhfNpbo.jpg",
+      "releaseInfo": "2011",
+      "imdbRating": "7.0",
+      "genres": [
+        "Przygodowy",
+        "Fantasy",
+        "Akcja"
+      ]
+    },
+    {
+      "id": "tt31349844",
+      "type": "movie",
+      "name": "Runner",
+      "posterShape": "poster",
+      "description": "Hank Malone, były żołnierz przyzwyczajony do realizowania najtrudniejszych zadań, otrzymuje pozornie prostą misję: dostarczyć zdrową wątrobę potrzebną do pilnego przeszczepu siedmioletniej dziewczynki. Wraz z nieoczekiwanym partnerem Benem",
+      "poster": "https://image.tmdb.org/t/p/w500/fIwdJQM6xKnKPi0TeN3ubtqHJCS.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/npXZNWjOEYrqdMDPQ11SGBrXqAG.jpg",
+      "releaseInfo": "2026",
+      "imdbRating": "6.2",
+      "genres": [
+        "Akcja",
+        "Komedia",
+        "Thriller"
+      ]
+    },
+    {
       "id": "tt0499549",
       "type": "movie",
       "name": "Avatar",
@@ -238,22 +286,6 @@
         "Sci-Fi",
         "Akcja",
         "Przygodowy"
-      ]
-    },
-    {
-      "id": "tt0325980",
-      "type": "movie",
-      "name": "Piraci z Karaibów. Klątwa Czarnej Perły",
-      "posterShape": "poster",
-      "description": "Karaiby, wiek XVIII. Beztroskie, wręcz idylliczne, pirackie życie pełnego zawadiackiego wdzięku Kapitana Jacka Sparrowa (Johnny Depp), wali się w gruzy, gdy dosięga go ręka Nemesis w osobie przebiegłego i podstępnego Kapitana Barbossy (Geof",
-      "poster": "https://image.tmdb.org/t/p/w500/uqReraSvOaQXLkFp3TjqQQT2daf.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/uRNgkJSkNBFbbn9fPsEjDIy8Sh3.jpg",
-      "releaseInfo": "2003",
-      "imdbRating": "8.1",
-      "genres": [
-        "Przygodowy",
-        "Fantasy",
-        "Akcja"
       ]
     },
     {
@@ -273,6 +305,22 @@
       ]
     },
     {
+      "id": "tt0325980",
+      "type": "movie",
+      "name": "Piraci z Karaibów. Klątwa Czarnej Perły",
+      "posterShape": "poster",
+      "description": "Karaiby, wiek XVIII. Beztroskie, wręcz idylliczne, pirackie życie pełnego zawadiackiego wdzięku Kapitana Jacka Sparrowa (Johnny Depp), wali się w gruzy, gdy dosięga go ręka Nemesis w osobie przebiegłego i podstępnego Kapitana Barbossy (Geof",
+      "poster": "https://image.tmdb.org/t/p/w500/uqReraSvOaQXLkFp3TjqQQT2daf.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/uRNgkJSkNBFbbn9fPsEjDIy8Sh3.jpg",
+      "releaseInfo": "2003",
+      "imdbRating": "8.1",
+      "genres": [
+        "Przygodowy",
+        "Fantasy",
+        "Akcja"
+      ]
+    },
+    {
       "id": "tt31193180",
       "type": "movie",
       "name": "Grzesznicy",
@@ -286,37 +334,6 @@
         "Horror",
         "Akcja",
         "Thriller"
-      ]
-    },
-    {
-      "id": "tt12003946",
-      "type": "movie",
-      "name": "Dzika noc",
-      "posterShape": "poster",
-      "description": "Kiedy pewna, bogata rodzina zostaje zakładnikami w Wigilię, przestępcy nie są przygotowani na niespodziewanego bojownika. Święty Mikołaj (David Harbour) jest na miejscu i ma zamiar pokazać, dlaczego Mikołaj nie będzie taki święty.",
-      "poster": "https://image.tmdb.org/t/p/w500/sNAIEU3fzUp44UKWNAf2vCHxgZu.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/4osLKux8s7ieEdP9XwmNk446uxm.jpg",
-      "releaseInfo": "2022",
-      "imdbRating": "6.7",
-      "genres": [
-        "Akcja",
-        "Komedia"
-      ]
-    },
-    {
-      "id": "tt0903624",
-      "type": "movie",
-      "name": "Hobbit: Niezwykła podróż",
-      "posterShape": "poster",
-      "description": "Akcja rozgrywa się na 77 lat przed wydarzeniami z \"Władcy Pierścieni\", opowiada historię niziołka Bilba Bagginsa, który za namową czarodzieja Gandalfa i krasnoluda Thorina Dębowej Tarczy wyrusza, aby pomóc w znalezieniu Arcykamienia Thraina",
-      "poster": "https://image.tmdb.org/t/p/w500/z8QVNWqPxJQtOUIz5zEZBIJ28cF.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/e9XpCB9XoTSvek6O7PNvJMhSlIK.jpg",
-      "releaseInfo": "2012",
-      "imdbRating": "7.8",
-      "genres": [
-        "Przygodowy",
-        "Fantasy",
-        "Akcja"
       ]
     },
     {
@@ -336,6 +353,22 @@
       ]
     },
     {
+      "id": "tt0903624",
+      "type": "movie",
+      "name": "Hobbit: Niezwykła podróż",
+      "posterShape": "poster",
+      "description": "Akcja rozgrywa się na 77 lat przed wydarzeniami z \"Władcy Pierścieni\", opowiada historię niziołka Bilba Bagginsa, który za namową czarodzieja Gandalfa i krasnoluda Thorina Dębowej Tarczy wyrusza, aby pomóc w znalezieniu Arcykamienia Thraina",
+      "poster": "https://image.tmdb.org/t/p/w500/z8QVNWqPxJQtOUIz5zEZBIJ28cF.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/e9XpCB9XoTSvek6O7PNvJMhSlIK.jpg",
+      "releaseInfo": "2012",
+      "imdbRating": "7.8",
+      "genres": [
+        "Przygodowy",
+        "Fantasy",
+        "Akcja"
+      ]
+    },
+    {
       "id": "tt1825683",
       "type": "movie",
       "name": "Czarna Pantera",
@@ -345,6 +378,22 @@
       "background": "https://image.tmdb.org/t/p/w1280/19Ed4XgjahPm4U8JT7SnntERIlt.jpg",
       "releaseInfo": "2018",
       "imdbRating": "7.3",
+      "genres": [
+        "Akcja",
+        "Przygodowy",
+        "Sci-Fi"
+      ]
+    },
+    {
+      "id": "tt6710474",
+      "type": "movie",
+      "name": "Wszystko wszędzie naraz",
+      "posterShape": "poster",
+      "description": "Evelyn Wang, borykająca się z trudami codzienności mama w średnim wieku, natrafia na klucz do „multiwersum”: sieci przecinających się ze sobą światów, gdzie może zbadać wszystkie drogi życiowe, którymi nie poszła: począwszy od gwiazdy filmo",
+      "poster": "https://image.tmdb.org/t/p/w500/jBJJVeYcfEQPTn9nEL3kv4jgd2D.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/fIwiFha3WPu5nHkBeMQ4GzEk0Hv.jpg",
+      "releaseInfo": "2022",
+      "imdbRating": "7.7",
       "genres": [
         "Akcja",
         "Przygodowy",
@@ -367,19 +416,20 @@
       ]
     },
     {
-      "id": "tt6710474",
+      "id": "tt26743210",
       "type": "movie",
-      "name": "Wszystko wszędzie naraz",
+      "name": "Jak wytresować smoka",
       "posterShape": "poster",
-      "description": "Evelyn Wang, borykająca się z trudami codzienności mama w średnim wieku, natrafia na klucz do „multiwersum”: sieci przecinających się ze sobą światów, gdzie może zbadać wszystkie drogi życiowe, którymi nie poszła: począwszy od gwiazdy filmo",
-      "poster": "https://image.tmdb.org/t/p/w500/jBJJVeYcfEQPTn9nEL3kv4jgd2D.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/fIwiFha3WPu5nHkBeMQ4GzEk0Hv.jpg",
-      "releaseInfo": "2022",
+      "description": "Na surowej wyspie Berk, gdzie wikingowie i smoki są zaciekłymi wrogami od pokoleń, Czkawka wyróżnia się, rzucając wyzwanie wiekom tradycji, gdy zaprzyjaźnia się z Szczerbatkiem, budzącym grozę smokiem Nocnej Furii. Ich nieprawdopodobna więź",
+      "poster": "https://image.tmdb.org/t/p/w500/qzkgpqhSSJiJVCSXU2OwwCOUSqu.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/AeDzjt00Hfh9CuW7TIUdYBJmWYM.jpg",
+      "releaseInfo": "2025",
       "imdbRating": "7.7",
       "genres": [
+        "Fantasy",
+        "Familijny",
         "Akcja",
-        "Przygodowy",
-        "Sci-Fi"
+        "Przygodowy"
       ]
     },
     {
@@ -399,6 +449,22 @@
       ]
     },
     {
+      "id": "tt0086250",
+      "type": "movie",
+      "name": "Człowiek z blizną",
+      "posterShape": "poster",
+      "description": "Al Pacino w roli niezapomnianego Tony’ego Montany, jednego z najbardziej bezwzględnych gangsterów w historii kina. Wyreżyserowany przez Briana De Palmę i wyprodukowany przez Martina Bergmana (twórcy filmowej wersji legendarnego \"Ojca chrzes",
+      "poster": "https://image.tmdb.org/t/p/w500/en0c1qbCGC0WEBviAhGfmlyJjIH.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/cCvp5Sni75agCtyJkNOMapORUQV.jpg",
+      "releaseInfo": "1983",
+      "imdbRating": "8.3",
+      "genres": [
+        "Akcja",
+        "Kryminał",
+        "Dramat"
+      ]
+    },
+    {
       "id": "tt3480822",
       "type": "movie",
       "name": "Czarna Wdowa",
@@ -412,22 +478,6 @@
         "Akcja",
         "Przygodowy",
         "Sci-Fi"
-      ]
-    },
-    {
-      "id": "tt0066999",
-      "type": "movie",
-      "name": "Brudny Harry",
-      "posterShape": "poster",
-      "description": "W swojej sztandarowej roli Clint Eastwood wcielił się w postać przebiegłego policyjnego detektywa z San Francisco, który jest najlepszy w tym co robi. Bezwzględny snajper Scorpio (Andrew Robinson) zabił już dwoje niewinnych ludzi. Harry Cal",
-      "poster": "https://image.tmdb.org/t/p/w500/cr0nai1uS8Qyc3zoirMIj8wzhM9.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/3m9hY5uixci0XpUawRG0mGEUe4r.jpg",
-      "releaseInfo": "1971",
-      "imdbRating": "7.7",
-      "genres": [
-        "Akcja",
-        "Kryminał",
-        "Thriller"
       ]
     },
     {
@@ -447,19 +497,19 @@
       ]
     },
     {
-      "id": "tt0948470",
+      "id": "tt0066999",
       "type": "movie",
-      "name": "Niesamowity Spider-Man",
+      "name": "Brudny Harry",
       "posterShape": "poster",
-      "description": "Nowa obsada, nowy reżyser, nowa historia. Czy zupełnie nowe podejście do najbardziej kasowego komiksu wszech czasów się powiedzie? Jak widać na przykładzie serii o Bondzie, odświeżenie tematu może okazać się wielkim sukcesem. Peter Parker t",
-      "poster": "https://image.tmdb.org/t/p/w500/yEunJcOO74PT9ghWwpJFa1ifoEF.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/sxskOU71CO8LaNX2LOtjYFUtKv7.jpg",
-      "releaseInfo": "2012",
-      "imdbRating": "7.0",
+      "description": "W swojej sztandarowej roli Clint Eastwood wcielił się w postać przebiegłego policyjnego detektywa z San Francisco, który jest najlepszy w tym co robi. Bezwzględny snajper Scorpio (Andrew Robinson) zabił już dwoje niewinnych ludzi. Harry Cal",
+      "poster": "https://image.tmdb.org/t/p/w500/cr0nai1uS8Qyc3zoirMIj8wzhM9.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/3m9hY5uixci0XpUawRG0mGEUe4r.jpg",
+      "releaseInfo": "1971",
+      "imdbRating": "7.7",
       "genres": [
         "Akcja",
-        "Przygodowy",
-        "Sci-Fi"
+        "Kryminał",
+        "Thriller"
       ]
     },
     {
@@ -479,21 +529,6 @@
       ]
     },
     {
-      "id": "tt0332452",
-      "type": "movie",
-      "name": "Troja",
-      "posterShape": "poster",
-      "description": "Ludzie walczą od stuleci. Niektórzy ze względu na władzę, inni z powodu chwały lub honoru, niektórzy zaś z miłości. W starożytnej Grecji namiętność, jaka połączyła parę najbardziej znanych kochanków w literaturze świata - Parysa, księcia Tr",
-      "poster": "https://image.tmdb.org/t/p/w500/zXfcFQCjNWACKfkhwYpAIcQbG7k.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/ZPcC5hJh21QiW0jmhMQhZeSoGu.jpg",
-      "releaseInfo": "2004",
-      "imdbRating": "7.3",
-      "genres": [
-        "Akcja",
-        "Przygodowy"
-      ]
-    },
-    {
       "id": "tt0087182",
       "type": "movie",
       "name": "Diuna",
@@ -507,38 +542,6 @@
         "Akcja",
         "Sci-Fi",
         "Przygodowy"
-      ]
-    },
-    {
-      "id": "tt0478970",
-      "type": "movie",
-      "name": "Ant-Man",
-      "posterShape": "poster",
-      "description": "Hank Pym, wybitny naukowiec zostaje zaproszony przez córkę i dawnego protegowanego, Darrena Crossa do siedziby swojej byłej firmy, gdzie uzyskuje informacje o stworzeniu żółtego skafandra, wzorowanego na stroju Ant-Mana, który kiedyś nosił.",
-      "poster": "https://image.tmdb.org/t/p/w500/hdOTyG0b5eaDgMV12H2VCFMQ6cj.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/1K3JmSNUN8OpjYsCjc0Hy0SYxAb.jpg",
-      "releaseInfo": "2015",
-      "imdbRating": "7.2",
-      "genres": [
-        "Sci-Fi",
-        "Przygodowy",
-        "Akcja"
-      ]
-    },
-    {
-      "id": "tt0800369",
-      "type": "movie",
-      "name": "Thor",
-      "posterShape": "poster",
-      "description": "Thor (Chris Hemsworth) to potężny, lecz niezwykle arogancki wojownik. Jego działania doprowadzają do zaostrzenia zażegnanego niegdyś konfliktu. Jego ojciec, Odyn (Anthony Hopkins), najwyższy spośród bogów, poirytowany zachowaniem syna wyrzu",
-      "poster": "https://image.tmdb.org/t/p/w500/prSfAi1xGrhLQNxVSUFh61xQ4Qy.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/1wOu8rdvPxU1ObHi20VcRhfNpbo.jpg",
-      "releaseInfo": "2011",
-      "imdbRating": "7.0",
-      "genres": [
-        "Przygodowy",
-        "Fantasy",
-        "Akcja"
       ]
     },
     {

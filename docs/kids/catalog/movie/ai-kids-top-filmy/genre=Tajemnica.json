@@ -1,22 +1,22 @@
 {
   "metas": [
     {
-      "id": "tt2162709",
+      "id": "tt2586070",
       "type": "movie",
-      "name": "Scooby-Doo! Pogromcy Wampirów",
+      "name": "Scooby-Doo i maska Błękitnego Sokoła",
       "posterShape": "poster",
-      "description": "🎙️ PL dubbing prawdopodobny · 📺 Apple TV Store, YouTube, CHILI\n\nZupełnie nowy, pełnometrażowy film serii Scooby-Doo! W roli głównej: Wampiry, strachy i… śpiewający Scooby! Kiedy Daphne ma być gwiazdą filmu o wampirach okazuje się, że nie są one tylko fantazją! Czy dzielni pogromcy zagadek dadzą radę wam",
-      "poster": "https://image.tmdb.org/t/p/w500/rgbshmGOSWmMx8G9H0OD2q1Z7Mr.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/d5RN3KFPnMLGtIIHoGpNHUMtbsL.jpg",
+      "description": "🎙️ PL dubbing prawdopodobny · 📺 Apple TV Store, YouTube, Amazon Video\n\nNowy film pełnometrażowy. Bohaterska i zagadkowa przygoda Scooby-Doo na Zjeździe Komiksomaniaków w słonecznej Kalifornii! Główną atrakcją wydarzenia są bohaterowie popularnych komiksów - Herculoids, Frankenstein Młodszy i Kosmiczny Duch. Zb",
+      "poster": "https://image.tmdb.org/t/p/w500/qcSjTyzy1IOt2W7nR4X3uWUx2xj.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/ypDqQFcJUq2AZ6roVB6O5Nxac75.jpg",
       "releaseInfo": "2012",
-      "imdbRating": "6.3",
+      "imdbRating": "6.6",
       "genres": [
-        "Familijny",
         "Animacja",
-        "Tajemnica",
-        "Przygodowy",
         "Komedia",
-        "Fantasy"
+        "Fantasy",
+        "Przygodowy",
+        "Familijny",
+        "Tajemnica"
       ]
     },
     {
@@ -57,22 +57,21 @@
       ]
     },
     {
-      "id": "tt4215766",
+      "id": "tt6425560",
       "type": "movie",
-      "name": "Scooby-Doo! Pora księżycowego potwora",
+      "name": "Scooby-Doo! Na Dzikim Zachodzie",
       "posterShape": "poster",
-      "description": "🎙️ PL dubbing prawdopodobny · 📺 Apple TV Store, Amazon Video, CHILI\n\nPo wygraniu pięciu ostatnich miejsc w loterii, Scooby-Doo, Kudłaty, Fred, Daphne i Velma wyruszają w przestrzeń w zupełnie nowym statku miliardera Sly Barona, o nazwie Sly Star One. Wszystko jest bardzo zabawne, do momentu w którym obce sił",
-      "poster": "https://image.tmdb.org/t/p/w500/gwyT0ljh8mVViwO6N5p4ACcIsW5.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/m4nLaQmnppjbxozI55OHtda5rOl.jpg",
-      "releaseInfo": "2015",
-      "imdbRating": "6.4",
+      "description": "🎙️ PL dubbing prawdopodobny · 📺 Apple TV Store, Amazon Video, CHILI\n\nGdy Scooby, Shaggy i reszta ferajny odwiedzają ranczo, odkrywają, że okolica nawiedzona jest przez ducha kowboja Jacka Dappera, z którego broni strzela jednak prawdziwy ogień. Czy zatem i sama zjawa jest równie prawdziwa? A może ktoś się po",
+      "poster": "https://image.tmdb.org/t/p/w500/7gbCgVgv1hdKSJaxr4fTC1jfw49.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/kEmUiByLncHy5tQTdNYDvom8UR.jpg",
+      "releaseInfo": "2017",
+      "imdbRating": "6.6",
       "genres": [
-        "Przygodowy",
         "Animacja",
         "Familijny",
-        "Komedia",
         "Tajemnica",
-        "Sci-Fi"
+        "Komedia",
+        "Western"
       ]
     },
     {
@@ -89,6 +88,42 @@
         "Animacja",
         "Komedia",
         "Familijny",
+        "Tajemnica"
+      ]
+    },
+    {
+      "id": "tt2162709",
+      "type": "movie",
+      "name": "Scooby-Doo! Pogromcy Wampirów",
+      "posterShape": "poster",
+      "description": "🎙️ PL dubbing prawdopodobny · 📺 Apple TV Store, YouTube, CHILI\n\nZupełnie nowy, pełnometrażowy film serii Scooby-Doo! W roli głównej: Wampiry, strachy i… śpiewający Scooby! Kiedy Daphne ma być gwiazdą filmu o wampirach okazuje się, że nie są one tylko fantazją! Czy dzielni pogromcy zagadek dadzą radę wam",
+      "poster": "https://image.tmdb.org/t/p/w500/rgbshmGOSWmMx8G9H0OD2q1Z7Mr.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/d5RN3KFPnMLGtIIHoGpNHUMtbsL.jpg",
+      "releaseInfo": "2012",
+      "imdbRating": "6.3",
+      "genres": [
+        "Familijny",
+        "Animacja",
+        "Tajemnica",
+        "Przygodowy",
+        "Komedia",
+        "Fantasy"
+      ]
+    },
+    {
+      "id": "tt2235542",
+      "type": "movie",
+      "name": "Scooby-Doo: Wielka draka wilkołaka",
+      "posterShape": "poster",
+      "description": "🎙️ PL dubbing prawdopodobny · 📺 Apple TV Store, Amazon Video, Rakuten TV\n\nNajnowsza opowieść o losach czteronożnego bohatera rozgrywa się w… cyrku. Tutaj Tajemniczej Spółki jeszcze nie było! Scooby-Doo wraz ze swoją wierną, nieustraszoną drużyną stara się rozwikłać zagadkę tajemniczego wilkołaka, który nawiedza a",
+      "poster": "https://image.tmdb.org/t/p/w500/8B140s7kPBy4FgEVP4mo5llGaE2.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/e4FPEArBE5sChp2ZGBgxP7UdsXL.jpg",
+      "releaseInfo": "2012",
+      "imdbRating": "6.7",
+      "genres": [
+        "Familijny",
+        "Animacja",
+        "Komedia",
         "Tajemnica"
       ]
     },
@@ -111,57 +146,22 @@
       ]
     },
     {
-      "id": "tt6425560",
+      "id": "tt4215766",
       "type": "movie",
-      "name": "Scooby-Doo! Na Dzikim Zachodzie",
+      "name": "Scooby-Doo! Pora księżycowego potwora",
       "posterShape": "poster",
-      "description": "🎙️ PL dubbing prawdopodobny · 📺 Apple TV Store, Amazon Video, CHILI\n\nGdy Scooby, Shaggy i reszta ferajny odwiedzają ranczo, odkrywają, że okolica nawiedzona jest przez ducha kowboja Jacka Dappera, z którego broni strzela jednak prawdziwy ogień. Czy zatem i sama zjawa jest równie prawdziwa? A może ktoś się po",
-      "poster": "https://image.tmdb.org/t/p/w500/7gbCgVgv1hdKSJaxr4fTC1jfw49.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/kEmUiByLncHy5tQTdNYDvom8UR.jpg",
-      "releaseInfo": "2017",
-      "imdbRating": "6.6",
+      "description": "🎙️ PL dubbing prawdopodobny · 📺 Apple TV Store, Amazon Video, CHILI\n\nPo wygraniu pięciu ostatnich miejsc w loterii, Scooby-Doo, Kudłaty, Fred, Daphne i Velma wyruszają w przestrzeń w zupełnie nowym statku miliardera Sly Barona, o nazwie Sly Star One. Wszystko jest bardzo zabawne, do momentu w którym obce sił",
+      "poster": "https://image.tmdb.org/t/p/w500/gwyT0ljh8mVViwO6N5p4ACcIsW5.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/m4nLaQmnppjbxozI55OHtda5rOl.jpg",
+      "releaseInfo": "2015",
+      "imdbRating": "6.4",
       "genres": [
-        "Animacja",
-        "Familijny",
-        "Tajemnica",
-        "Komedia",
-        "Western"
-      ]
-    },
-    {
-      "id": "tt2235542",
-      "type": "movie",
-      "name": "Scooby-Doo: Wielka draka wilkołaka",
-      "posterShape": "poster",
-      "description": "🎙️ PL dubbing prawdopodobny · 📺 Apple TV Store, Amazon Video, Rakuten TV\n\nNajnowsza opowieść o losach czteronożnego bohatera rozgrywa się w… cyrku. Tutaj Tajemniczej Spółki jeszcze nie było! Scooby-Doo wraz ze swoją wierną, nieustraszoną drużyną stara się rozwikłać zagadkę tajemniczego wilkołaka, który nawiedza a",
-      "poster": "https://image.tmdb.org/t/p/w500/8B140s7kPBy4FgEVP4mo5llGaE2.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/e4FPEArBE5sChp2ZGBgxP7UdsXL.jpg",
-      "releaseInfo": "2012",
-      "imdbRating": "6.7",
-      "genres": [
-        "Familijny",
-        "Animacja",
-        "Komedia",
-        "Tajemnica"
-      ]
-    },
-    {
-      "id": "tt2586070",
-      "type": "movie",
-      "name": "Scooby-Doo i maska Błękitnego Sokoła",
-      "posterShape": "poster",
-      "description": "🎙️ PL dubbing prawdopodobny · 📺 Apple TV Store, YouTube, Amazon Video\n\nNowy film pełnometrażowy. Bohaterska i zagadkowa przygoda Scooby-Doo na Zjeździe Komiksomaniaków w słonecznej Kalifornii! Główną atrakcją wydarzenia są bohaterowie popularnych komiksów - Herculoids, Frankenstein Młodszy i Kosmiczny Duch. Zb",
-      "poster": "https://image.tmdb.org/t/p/w500/qcSjTyzy1IOt2W7nR4X3uWUx2xj.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/ypDqQFcJUq2AZ6roVB6O5Nxac75.jpg",
-      "releaseInfo": "2012",
-      "imdbRating": "6.6",
-      "genres": [
-        "Animacja",
-        "Komedia",
-        "Fantasy",
         "Przygodowy",
+        "Animacja",
         "Familijny",
-        "Tajemnica"
+        "Komedia",
+        "Tajemnica",
+        "Sci-Fi"
       ]
     },
     {
@@ -183,24 +183,6 @@
       ]
     },
     {
-      "id": "tt3919322",
-      "type": "movie",
-      "name": "Scooby Doo i Frankenstrachy",
-      "posterShape": "poster",
-      "description": "🎙️ PL dubbing prawdopodobny · 📺 YouTube, Amazon Video, CHILI\n\nVelma dowiaduje się, że odziedziczyła po swoim stryjecznym dziadku, baronie von Dinkensteinie, nawiedzony zamek w upiornym mieście Transylwanii w Pensylwanii. Kiedy przyjaciele przekonują Velmę, aby zgłosiła się po swój spadek, duch barona",
-      "poster": "https://image.tmdb.org/t/p/w500/9Ql1KEdLPr0bl5503qFiUscDT1q.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/8y0TzKXeyQa56YVduWU3R63d361.jpg",
-      "releaseInfo": "2014",
-      "imdbRating": "6.6",
-      "genres": [
-        "Animacja",
-        "Familijny",
-        "Tajemnica",
-        "Komedia",
-        "Sci-Fi"
-      ]
-    },
-    {
       "id": "tt1421378",
       "type": "movie",
       "name": "Scooby-Doo! i miecz samuraja",
@@ -217,6 +199,24 @@
         "Komedia",
         "Akcja",
         "Fantasy"
+      ]
+    },
+    {
+      "id": "tt3919322",
+      "type": "movie",
+      "name": "Scooby Doo i Frankenstrachy",
+      "posterShape": "poster",
+      "description": "🎙️ PL dubbing prawdopodobny · 📺 YouTube, Amazon Video, CHILI\n\nVelma dowiaduje się, że odziedziczyła po swoim stryjecznym dziadku, baronie von Dinkensteinie, nawiedzony zamek w upiornym mieście Transylwanii w Pensylwanii. Kiedy przyjaciele przekonują Velmę, aby zgłosiła się po swój spadek, duch barona",
+      "poster": "https://image.tmdb.org/t/p/w500/9Ql1KEdLPr0bl5503qFiUscDT1q.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/8y0TzKXeyQa56YVduWU3R63d361.jpg",
+      "releaseInfo": "2014",
+      "imdbRating": "6.6",
+      "genres": [
+        "Animacja",
+        "Familijny",
+        "Tajemnica",
+        "Komedia",
+        "Sci-Fi"
       ]
     },
     {

@@ -5,13 +5,29 @@
       "type": "movie",
       "name": "Obcy: 8 pasażer Nostromo",
       "posterShape": "poster",
-      "description": "✨ AI Pick: Kultowy, klaustrofobiczny survival horror o brutalnym zderzeniu z nieznanym.\n\nW pierwszym rozdziale przerażającej sagi \"Obcy\", załoga statku Nostromo odpowiada na sygnał wołania o pomoc pochodzący z opustoszałej planety i odkrywa śmiercionośną formę życia, która wykorzystuje ludzkie ciało do swego rozwoju. Teraz wszy",
+      "description": "✨ AI Pick: Kultowy, klaustrofobiczny horror sci-fi o walce o przetrwanie w surowych warunkach.\n\nW pierwszym rozdziale przerażającej sagi \"Obcy\", załoga statku Nostromo odpowiada na sygnał wołania o pomoc pochodzący z opustoszałej planety i odkrywa śmiercionośną formę życia, która wykorzystuje ludzkie ciało do swego rozwoju. Teraz wszy",
       "poster": "https://image.tmdb.org/t/p/w500/nJmcM3Kw0vOeaErYu9pIzKs9ZRW.jpg",
       "background": "https://image.tmdb.org/t/p/w1280/gZbcm1ADEXuxs1TsBVOBdk4heGI.jpg",
       "releaseInfo": "1979",
       "imdbRating": "8.4",
       "genres": [
         "Horror",
+        "Sci-Fi"
+      ]
+    },
+    {
+      "id": "tt0482571",
+      "type": "movie",
+      "name": "Prestiż",
+      "posterShape": "poster",
+      "description": "✨ AI Pick: Misterny dramat psychologiczny z elementami tajemnicy o obsesyjnej rywalizacji iluzjonistów.\n\nTajemnicza opowieść o dwóch iluzjonistach między którymi rodzi się zażarta rywalizacja, która przeradza się w wojnę na sztuczki i nieposkromione pragnienie odkrycia tajemnic zawodowych rywala. Gdy nadchodzi chwila konfrontacji obu bohaterów",
+      "poster": "https://image.tmdb.org/t/p/w500/osBXpsFTRtpXpnxo81XRceymWNj.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/qc9zR02j2apoEwMdptMYBoAFYUC.jpg",
+      "releaseInfo": "2006",
+      "imdbRating": "8.5",
+      "genres": [
+        "Dramat",
+        "Tajemnica",
         "Sci-Fi"
       ]
     },
@@ -47,22 +63,6 @@
       ]
     },
     {
-      "id": "tt0482571",
-      "type": "movie",
-      "name": "Prestiż",
-      "posterShape": "poster",
-      "description": "Tajemnicza opowieść o dwóch iluzjonistach między którymi rodzi się zażarta rywalizacja, która przeradza się w wojnę na sztuczki i nieposkromione pragnienie odkrycia tajemnic zawodowych rywala. Gdy nadchodzi chwila konfrontacji obu bohaterów",
-      "poster": "https://image.tmdb.org/t/p/w500/osBXpsFTRtpXpnxo81XRceymWNj.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/qc9zR02j2apoEwMdptMYBoAFYUC.jpg",
-      "releaseInfo": "2006",
-      "imdbRating": "8.5",
-      "genres": [
-        "Dramat",
-        "Tajemnica",
-        "Sci-Fi"
-      ]
-    },
-    {
       "id": "tt0133093",
       "type": "movie",
       "name": "Matrix",
@@ -72,53 +72,6 @@
       "background": "https://image.tmdb.org/t/p/w1280/bFrAd2tAgmuS81EOSrNobqZ0eks.jpg",
       "releaseInfo": "1999",
       "imdbRating": "8.7",
-      "genres": [
-        "Akcja",
-        "Sci-Fi"
-      ]
-    },
-    {
-      "id": "tt0076759",
-      "type": "movie",
-      "name": "Gwiezdne wojny",
-      "posterShape": "poster",
-      "description": "Gwiezdne wojny: Część IV - Nowa nadzieja  Rycerze Jedi zostali wytępieni, a Imperium żelazną ręka sprawuje rządy nad całą galaktyką. Mała grupa Rebeliantów podejmuje walkę kradnąc tajne plany najpotężniejszej broni Imperium - tzw. Gwiazdy Ś",
-      "poster": "https://image.tmdb.org/t/p/w500/A9GSgK58GgzllTIi7eZ2BjqvOwF.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/zqkmTXzjkAgXmEWLRsY4UpTWCeo.jpg",
-      "releaseInfo": "1977",
-      "imdbRating": "8.6",
-      "genres": [
-        "Przygodowy",
-        "Akcja",
-        "Sci-Fi"
-      ]
-    },
-    {
-      "id": "tt0088763",
-      "type": "movie",
-      "name": "Powrót do przyszłości",
-      "posterShape": "poster",
-      "description": "Połowa lat 80, miasteczko Hill Valley... Młody, sympatyczny Marty (Michael J. Fox) przyjaźni się z pewnym osobliwym, starszym człowiekiem, doktorem Emmetem Brownem (Christopher Lloyd). Kiedy Marty przenosi się w czasie za pomocą wehikułu cz",
-      "poster": "https://image.tmdb.org/t/p/w500/2fEoQxuMRzebtqwHICuyM6B0HTH.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/qskzmLTbarKnXDbo2HRj4NJ3vcW.jpg",
-      "releaseInfo": "1985",
-      "imdbRating": "8.5",
-      "genres": [
-        "Przygodowy",
-        "Komedia",
-        "Sci-Fi"
-      ]
-    },
-    {
-      "id": "tt0145487",
-      "type": "movie",
-      "name": "Spider-Man",
-      "posterShape": "poster",
-      "description": "Przeciętny nastolatek, Peter Parker (Tobey Maguire) przeistacza się w superbohatera pod wpływem ukąszenia przez radioaktywnego pająka. Kiedy jego ukochany wuj zostaje brutalnie zamordowany przez włamywaczy, Peter przysięga sobie, że użyje s",
-      "poster": "https://image.tmdb.org/t/p/w500/or6XJBVpcEbIkma0V9zshnbEtx4.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/jHxCeXnSchAuwHnmVatTgqMYdX8.jpg",
-      "releaseInfo": "2002",
-      "imdbRating": "7.5",
       "genres": [
         "Akcja",
         "Sci-Fi"
@@ -141,6 +94,54 @@
       ]
     },
     {
+      "id": "tt0076759",
+      "type": "movie",
+      "name": "Gwiezdne wojny",
+      "posterShape": "poster",
+      "description": "Gwiezdne wojny: Część IV - Nowa nadzieja  Rycerze Jedi zostali wytępieni, a Imperium żelazną ręka sprawuje rządy nad całą galaktyką. Mała grupa Rebeliantów podejmuje walkę kradnąc tajne plany najpotężniejszej broni Imperium - tzw. Gwiazdy Ś",
+      "poster": "https://image.tmdb.org/t/p/w500/A9GSgK58GgzllTIi7eZ2BjqvOwF.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/zqkmTXzjkAgXmEWLRsY4UpTWCeo.jpg",
+      "releaseInfo": "1977",
+      "imdbRating": "8.6",
+      "genres": [
+        "Przygodowy",
+        "Akcja",
+        "Sci-Fi"
+      ]
+    },
+    {
+      "id": "tt0371746",
+      "type": "movie",
+      "name": "Iron Man",
+      "posterShape": "poster",
+      "description": "\"Iron Man\" to historia miliardera, przemysłowca i genialnego wynalazcy Tony’ego Starka (Robert Downey Jr.), szefa Stark Industries, głównego dostawcy broni dla rządu USA. Beztroski styl życia Tony’ego zmienia się na zawsze, kiedy po testach",
+      "poster": "https://image.tmdb.org/t/p/w500/78lPtwv72eTNqFW9COBYI0dWDJa.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/cKvDv2LpwVEqbdXWoQl4XgGN6le.jpg",
+      "releaseInfo": "2008",
+      "imdbRating": "7.9",
+      "genres": [
+        "Akcja",
+        "Sci-Fi",
+        "Przygodowy"
+      ]
+    },
+    {
+      "id": "tt0088763",
+      "type": "movie",
+      "name": "Powrót do przyszłości",
+      "posterShape": "poster",
+      "description": "Połowa lat 80, miasteczko Hill Valley... Młody, sympatyczny Marty (Michael J. Fox) przyjaźni się z pewnym osobliwym, starszym człowiekiem, doktorem Emmetem Brownem (Christopher Lloyd). Kiedy Marty przenosi się w czasie za pomocą wehikułu cz",
+      "poster": "https://image.tmdb.org/t/p/w500/2fEoQxuMRzebtqwHICuyM6B0HTH.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/qskzmLTbarKnXDbo2HRj4NJ3vcW.jpg",
+      "releaseInfo": "1985",
+      "imdbRating": "8.5",
+      "genres": [
+        "Przygodowy",
+        "Komedia",
+        "Sci-Fi"
+      ]
+    },
+    {
       "id": "tt18270542",
       "type": "movie",
       "name": "Ray Gunn",
@@ -158,34 +159,18 @@
       ]
     },
     {
-      "id": "tt12042730",
+      "id": "tt34890576",
       "type": "movie",
-      "name": "Projekt Hail Mary",
+      "name": "Clayface",
       "posterShape": "poster",
-      "description": "📌 Z Twojej listy Do Obejrzenia\n\nNauczyciel nauk ścisłych Ryland Grace budzi się na statku kosmicznym lata świetlne od domu, nie pamiętając, kim jest ani jak się tam znalazł. Gdy wraca mu pamięć, zaczyna odkrywać swoją misję: rozwiązać zagadkę tajemniczej substancji powodu",
-      "poster": "https://image.tmdb.org/t/p/w500/sQWgdoo3qM6dMLdpfXD804XZhwY.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/x8b8YeTtLk7uLgUQmxJzpwEU2Ux.jpg",
+      "description": "„Clayface” ukazuje przerażającą przemianę mężczyzny z wschodzącej gwiazdy Hollywood w oszpeconą ofiarę szukającą zemsty, w historii, która zgłębia utratę człowieczeństwa i zniszczenie wynikające z wszechogarniającej obsesji.",
+      "poster": "https://image.tmdb.org/t/p/w500/9l1NuFjel2j89hiuiJbsxfblqjy.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/egKlexikp6Gty2xgd7TacPnS3oF.jpg",
       "releaseInfo": "2026",
-      "imdbRating": "8.2",
+      "imdbRating": "7.3",
       "genres": [
-        "Sci-Fi",
-        "Przygodowy",
-        "Komedia"
-      ]
-    },
-    {
-      "id": "tt2250912",
-      "type": "movie",
-      "name": "Spider-Man: Homecoming",
-      "posterShape": "poster",
-      "description": "Młody Peter Parker / Spider-Man (Tom Holland), który zadebiutował w filmie \"Kapitan Ameryka: Wojna bohaterów\", zaczyna rozumieć i kontrolować nowo odkrytą tożsamość super bohatera. Po wstrząsających doświadczeniach z Avengersami, Peter wrac",
-      "poster": "https://image.tmdb.org/t/p/w500/2lY3hLaHnMhsOSZxOhefzyhcE7x.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/fn4n6uOYcB6Uh89nbNPoU2w80RV.jpg",
-      "releaseInfo": "2017",
-      "imdbRating": "7.4",
-      "genres": [
-        "Akcja",
-        "Przygodowy",
+        "Horror",
+        "Thriller",
         "Sci-Fi"
       ]
     },
@@ -202,6 +187,22 @@
       "genres": [
         "Horror",
         "Tajemnica",
+        "Sci-Fi"
+      ]
+    },
+    {
+      "id": "tt2250912",
+      "type": "movie",
+      "name": "Spider-Man: Homecoming",
+      "posterShape": "poster",
+      "description": "Młody Peter Parker / Spider-Man (Tom Holland), który zadebiutował w filmie \"Kapitan Ameryka: Wojna bohaterów\", zaczyna rozumieć i kontrolować nowo odkrytą tożsamość super bohatera. Po wstrząsających doświadczeniach z Avengersami, Peter wrac",
+      "poster": "https://image.tmdb.org/t/p/w500/2lY3hLaHnMhsOSZxOhefzyhcE7x.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/fn4n6uOYcB6Uh89nbNPoU2w80RV.jpg",
+      "releaseInfo": "2017",
+      "imdbRating": "7.4",
+      "genres": [
+        "Akcja",
+        "Przygodowy",
         "Sci-Fi"
       ]
     },
@@ -399,22 +400,6 @@
       ]
     },
     {
-      "id": "tt0948470",
-      "type": "movie",
-      "name": "Niesamowity Spider-Man",
-      "posterShape": "poster",
-      "description": "Nowa obsada, nowy reżyser, nowa historia. Czy zupełnie nowe podejście do najbardziej kasowego komiksu wszech czasów się powiedzie? Jak widać na przykładzie serii o Bondzie, odświeżenie tematu może okazać się wielkim sukcesem. Peter Parker t",
-      "poster": "https://image.tmdb.org/t/p/w500/yEunJcOO74PT9ghWwpJFa1ifoEF.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/sxskOU71CO8LaNX2LOtjYFUtKv7.jpg",
-      "releaseInfo": "2012",
-      "imdbRating": "7.0",
-      "genres": [
-        "Akcja",
-        "Przygodowy",
-        "Sci-Fi"
-      ]
-    },
-    {
       "id": "tt30825738",
       "type": "movie",
       "name": "Gwiezdne wojny: Mandalorian i Grogu",
@@ -444,22 +429,6 @@
         "Akcja",
         "Sci-Fi",
         "Przygodowy"
-      ]
-    },
-    {
-      "id": "tt0478970",
-      "type": "movie",
-      "name": "Ant-Man",
-      "posterShape": "poster",
-      "description": "Hank Pym, wybitny naukowiec zostaje zaproszony przez córkę i dawnego protegowanego, Darrena Crossa do siedziby swojej byłej firmy, gdzie uzyskuje informacje o stworzeniu żółtego skafandra, wzorowanego na stroju Ant-Mana, który kiedyś nosił.",
-      "poster": "https://image.tmdb.org/t/p/w500/hdOTyG0b5eaDgMV12H2VCFMQ6cj.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/1K3JmSNUN8OpjYsCjc0Hy0SYxAb.jpg",
-      "releaseInfo": "2015",
-      "imdbRating": "7.2",
-      "genres": [
-        "Sci-Fi",
-        "Przygodowy",
-        "Akcja"
       ]
     },
     {

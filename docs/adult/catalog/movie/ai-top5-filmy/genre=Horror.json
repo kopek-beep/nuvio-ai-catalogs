@@ -5,7 +5,7 @@
       "type": "movie",
       "name": "Substancja",
       "posterShape": "poster",
-      "description": "✨ AI Pick: Bezwzględna, gęsta i niepokojąca wiwisekcja obsesji na punkcie młodości.\n\nZanikająca gwiazda decyduje się na zażycie narkotyku dostępnego na czarnym rynku – substancji replikującej komórki, która tymczasowo pozwala jej stać się młodszą, lepszą wersją siebie.",
+      "description": "✨ AI Pick: Mroczny i brutalny thriller psychologiczny zgłębiający obsesję na punkcie idealnego piękna.\n\nZanikająca gwiazda decyduje się na zażycie narkotyku dostępnego na czarnym rynku – substancji replikującej komórki, która tymczasowo pozwala jej stać się młodszą, lepszą wersją siebie.",
       "poster": "https://image.tmdb.org/t/p/w500/eDghsNBgWC5AtJ3BQ5ghQXKqXUC.jpg",
       "background": "https://image.tmdb.org/t/p/w1280/bVSOgrxasVJF6V71T7v2KfBRSzu.jpg",
       "releaseInfo": "2024",
@@ -16,40 +16,11 @@
       ]
     },
     {
-      "id": "tt26581740",
-      "type": "movie",
-      "name": "Zniknięcia",
-      "posterShape": "poster",
-      "description": "Dzieci z jednej klasy, poza jednym chłopcem, tajemniczo przepadają bez wieści tej samej nocy. Rozpoczyna się śledztwo, które szybko odmienia życie ich nauczycielki, Justine Gandy w koszmar. Społeczność miasteczka odwraca się od niej, a dyre",
-      "poster": "https://image.tmdb.org/t/p/w500/fr5qImekooiYvI3VYijy6cRvcPF.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/8VyTWJrNEyV2MTWvniDVp0MpOAe.jpg",
-      "releaseInfo": "2025",
-      "imdbRating": "7.4",
-      "genres": [
-        "Horror",
-        "Tajemnica"
-      ]
-    },
-    {
-      "id": "tt14966898",
-      "type": "movie",
-      "name": "Późna noc z diabłem",
-      "posterShape": "poster",
-      "description": "Rok 1977. Jack Delroy, gospodarz nocnego talk show dla cierpiących na bezsenność, który rok wcześniej w tragicznych okolicznościach stracił żonę, walczy ze spadającymi wynikami oglądalności. W Halloween zaprasza do studia specjalnego gościa",
-      "poster": "https://image.tmdb.org/t/p/w500/mu8LRWT9GHkfiyHm7kgxT6YNvMW.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/umyOinNa6vqqnqoVc9QqzyaapUz.jpg",
-      "releaseInfo": "2024",
-      "imdbRating": "7.0",
-      "genres": [
-        "Horror"
-      ]
-    },
-    {
       "id": "tt27534307",
       "type": "movie",
       "name": "Nie mów zła",
       "posterShape": "poster",
-      "description": "Kiedy amerykańska rodzina zostaje zaproszona na weekend do idyllicznej wiejskiej posiadłości czarującej brytyjskiej rodziny, z którą zaprzyjaźnili się na wakacjach, to to, co zaczyna się jako wymarzone wakacje, szybko przeradza się w pokręc",
+      "description": "✨ AI Pick: Niepokojący thriller psychologiczny zmuszający do refleksji nad granicami dobrego wychowania.\n\nKiedy amerykańska rodzina zostaje zaproszona na weekend do idyllicznej wiejskiej posiadłości czarującej brytyjskiej rodziny, z którą zaprzyjaźnili się na wakacjach, to to, co zaczyna się jako wymarzone wakacje, szybko przeradza się w pokręc",
       "poster": "https://image.tmdb.org/t/p/w500/8BzM7JG894sKtEQz7A4AWlEnR0W.jpg",
       "background": "https://image.tmdb.org/t/p/w1280/1fL2S8LKxCVE9KoPRBXeagmBtex.jpg",
       "releaseInfo": "2024",
@@ -57,6 +28,20 @@
       "genres": [
         "Horror",
         "Thriller"
+      ]
+    },
+    {
+      "id": "tt14966898",
+      "type": "movie",
+      "name": "Późna noc z diabłem",
+      "posterShape": "poster",
+      "description": "✨ AI Pick: Klimatyczny horror z lat 70., w którym bohater stawia czoła moralnym konsekwencjom swojej ambicji.\n\nRok 1977. Jack Delroy, gospodarz nocnego talk show dla cierpiących na bezsenność, który rok wcześniej w tragicznych okolicznościach stracił żonę, walczy ze spadającymi wynikami oglądalności. W Halloween zaprasza do studia specjalnego gościa",
+      "poster": "https://image.tmdb.org/t/p/w500/mu8LRWT9GHkfiyHm7kgxT6YNvMW.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/umyOinNa6vqqnqoVc9QqzyaapUz.jpg",
+      "releaseInfo": "2024",
+      "imdbRating": "7.0",
+      "genres": [
+        "Horror"
       ]
     },
     {
@@ -87,6 +72,21 @@
       "imdbRating": "7.0",
       "genres": [
         "Horror"
+      ]
+    },
+    {
+      "id": "tt26581740",
+      "type": "movie",
+      "name": "Zniknięcia",
+      "posterShape": "poster",
+      "description": "Dzieci z jednej klasy, poza jednym chłopcem, tajemniczo przepadają bez wieści tej samej nocy. Rozpoczyna się śledztwo, które szybko odmienia życie ich nauczycielki, Justine Gandy w koszmar. Społeczność miasteczka odwraca się od niej, a dyre",
+      "poster": "https://image.tmdb.org/t/p/w500/fr5qImekooiYvI3VYijy6cRvcPF.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/8VyTWJrNEyV2MTWvniDVp0MpOAe.jpg",
+      "releaseInfo": "2025",
+      "imdbRating": "7.4",
+      "genres": [
+        "Horror",
+        "Tajemnica"
       ]
     }
   ]

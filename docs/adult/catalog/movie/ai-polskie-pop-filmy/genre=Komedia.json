@@ -1,6 +1,21 @@
 {
   "metas": [
     {
+      "id": "tt0425622",
+      "type": "movie",
+      "name": "Vinci",
+      "posterShape": "poster",
+      "description": "✨ AI Pick: Inteligentna polska komedia kryminalna w reżyserii Juliusza Machulskiego.\n\nPo wyjściu z więzienia Cuma, złodziej dzieł sztuki, prosi dawnego wspólnika o pomoc w kradzieży bezcennego obrazu — problem w tym, że jego przyjaciel pracuje teraz dla policji.",
+      "poster": "https://image.tmdb.org/t/p/w500/iaRRMChNuPUcYN22KSg05BjJLBj.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/AgFrceDa45lqEJVj1fi8jTKFOZI.jpg",
+      "releaseInfo": "2004",
+      "imdbRating": "6.9",
+      "genres": [
+        "Kryminał",
+        "Komedia"
+      ]
+    },
+    {
       "id": "tt0097253",
       "type": "movie",
       "name": "Deja vu",
@@ -14,6 +29,21 @@
         "Komedia",
         "Kryminał",
         "Akcja"
+      ]
+    },
+    {
+      "id": "tt0114204",
+      "type": "movie",
+      "name": "Pułkownik Kwiatkowski",
+      "posterShape": "poster",
+      "description": "Tytułowy bohater, lekarz wojskowy, operuje w koszarowym szpitalu na Ziemiach Zachodnich Kiziora, pułkownika UB. W nagrodę za udany zabieg Kwiatkowski otrzymuje tygodniowy urlop. Wraz z przyjacielem jedzie wyszabrowaną ciężarówką do Warszawy",
+      "poster": "https://image.tmdb.org/t/p/w500/q6Jb1IdOJ8k7QO9vk3tJkaMGyIF.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/afVowAl99Vqjo3Ji6RyFI17Tk5r.jpg",
+      "releaseInfo": "1996",
+      "imdbRating": "7.0",
+      "genres": [
+        "Komedia",
+        "Historyczny"
       ]
     },
     {
@@ -43,67 +73,6 @@
       "imdbRating": "5.5",
       "genres": [
         "Akcja",
-        "Komedia"
-      ]
-    },
-    {
-      "id": "tt5127398",
-      "type": "movie",
-      "name": "Planeta Singli",
-      "posterShape": "poster",
-      "description": "Ania jest uroczą, romantyczną, ale niezbyt pewną siebie nauczycielką, poszukującą idealnego mężczyzny na internetowych portalach randkowych. Przypadkiem, w walentynkowy wieczór, spotyka showmana Tomka, który prowadzi najpopularniejszy i naj",
-      "poster": "https://image.tmdb.org/t/p/w500/7bePLXgvcpj2xlQfT9CUwVE7QLy.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/yyWMsx7mqnHtuOk7afwXuKONucH.jpg",
-      "releaseInfo": "2016",
-      "imdbRating": "6.8",
-      "genres": [
-        "Komedia",
-        "Romans"
-      ]
-    },
-    {
-      "id": "tt13723064",
-      "type": "movie",
-      "name": "Wszyscy moi przyjaciele nie żyją",
-      "posterShape": "poster",
-      "description": "Impreza sylwestrowa grupy młodych ludzi szybko przeradza się w wielki dramat, podczas którego kończą się nadzieje na miłość, a tajemnice wychodzą na jaw.",
-      "poster": "https://image.tmdb.org/t/p/w500/fYsgNphEYGdAAuDM2TUMCpC0Q1v.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/cGJUnIquDE7SZpCS7YDG29roLwL.jpg",
-      "releaseInfo": "2020",
-      "imdbRating": "5.9",
-      "genres": [
-        "Komedia",
-        "Dramat",
-        "Thriller"
-      ]
-    },
-    {
-      "id": "tt0105430",
-      "type": "movie",
-      "name": "Smacznego, telewizorku",
-      "posterShape": "poster",
-      "description": "The TV-obsessed burgomaster of a Polish town and his equally addicted wife are literally sucked into their set, vanishing from the living room. Their three bewildered children must band together to pull Mom and Dad back out of the televisio",
-      "poster": "https://image.tmdb.org/t/p/w500/6ou7fOgICnKwJPm2F91ADh7bZjT.jpg",
-      "releaseInfo": "1992",
-      "imdbRating": "5.0",
-      "genres": [
-        "Komedia",
-        "Familijny",
-        "Sci-Fi"
-      ]
-    },
-    {
-      "id": "tt0425622",
-      "type": "movie",
-      "name": "Vinci",
-      "posterShape": "poster",
-      "description": "Po wyjściu z więzienia Cuma, złodziej dzieł sztuki, prosi dawnego wspólnika o pomoc w kradzieży bezcennego obrazu — problem w tym, że jego przyjaciel pracuje teraz dla policji.",
-      "poster": "https://image.tmdb.org/t/p/w500/iaRRMChNuPUcYN22KSg05BjJLBj.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/AgFrceDa45lqEJVj1fi8jTKFOZI.jpg",
-      "releaseInfo": "2004",
-      "imdbRating": "6.9",
-      "genres": [
-        "Kryminał",
         "Komedia"
       ]
     },
@@ -155,6 +124,21 @@
       ]
     },
     {
+      "id": "tt13162484",
+      "type": "movie",
+      "name": "Listy do M. 4",
+      "posterShape": "poster",
+      "description": "Cicha noc, na całej połaci śnieg, a spokój i radość w sercach wszystkich? Nie tym razem! W życiu bohaterów „Listów do M.” nadchodzi świąteczna zawierucha: Mel będzie musiał dostosować się do nowych standardów pracy, Karina i Szczepan wdrożą",
+      "poster": "https://image.tmdb.org/t/p/w500/mWcLpeEaJRgKuJM9Xjwb3YzxnqR.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/k2k3YWCYyGVINNEEDpgS7R50oFe.jpg",
+      "releaseInfo": "2021",
+      "imdbRating": "5.2",
+      "genres": [
+        "Komedia",
+        "Romans"
+      ]
+    },
+    {
       "id": "tt2209426",
       "type": "movie",
       "name": "Mój rower",
@@ -167,6 +151,22 @@
       "genres": [
         "Dramat",
         "Komedia"
+      ]
+    },
+    {
+      "id": "tt14741860",
+      "type": "movie",
+      "name": "Niebezpieczni dżentelmeni",
+      "posterShape": "poster",
+      "description": "Tadeusz Boy-Żeleński, Witkacy, Joseph Conrad i Bronisław Malinowski, cztery znakomitości zakopiańskiej bohemy, budzą się po mocno zakrapianej, całonocnej imprezie. Głowy pękają im od kaca, nikt nic nie pamięta, a sytuacji nie poprawia znale",
+      "poster": "https://image.tmdb.org/t/p/w500/eOkOcQbDwbKe5ZW9EgWJJZQxBC9.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/2yCy3hUEviStsaTWEKGtIRozf0m.jpg",
+      "releaseInfo": "2023",
+      "imdbRating": "6.1",
+      "genres": [
+        "Komedia",
+        "Kryminał",
+        "Historyczny"
       ]
     },
     {
@@ -186,32 +186,16 @@
       ]
     },
     {
-      "id": "tt0210056",
+      "id": "tt0377651",
       "type": "movie",
-      "name": "Fuks",
+      "name": "Ciało",
       "posterShape": "poster",
-      "description": "Dwa rozbite radiowozy policyjne, zniszczenie mienia przez podpalenie za pomocą ładunku wybuchowego, kradzież samochodu. Nieźle, jak na jedną noc! Taki jest bilans osiemnastych urodzin Aleksa - głównego bohatera sensacyjnej komedii romantycz",
-      "poster": "https://image.tmdb.org/t/p/w500/z6VGEoa8IAU6yV0GunR2OAxo4zL.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/ku7mvHEMZlVejvgkfc8dbIjmYy8.jpg",
-      "releaseInfo": "1999",
-      "imdbRating": "6.0",
+      "description": "Pewien człowiek znajduje w pociągu zwłoki. Boi się jednak powiadomić policję, ponieważ jest złodziejem, a do tego ma ze sobą sporo trefnego towaru. Zdesperowany postanawia podrzucić te zwłoki komuś innemu...",
+      "poster": "https://image.tmdb.org/t/p/w500/w749zu7OGl95FZJ5GSp7Lihj8so.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/tNBSseFGnBW1cSoupYRJnwIBFIh.jpg",
+      "releaseInfo": "2003",
+      "imdbRating": "6.3",
       "genres": [
-        "Komedia",
-        "Kryminał"
-      ]
-    },
-    {
-      "id": "tt10518924",
-      "type": "movie",
-      "name": "(Nie)znajomi",
-      "posterShape": "poster",
-      "description": "Grupa przyjaciół decyduje się zagrać w trakcie kolacji w niewinną grę. Do zakończenia spotkania wszyscy muszą ujawniać wiadomości przychodzące na ich telefony, a rozmowy mają odbywać się w trybie głośnomówiącym. Jak możemy się spodziewać, t",
-      "poster": "https://image.tmdb.org/t/p/w500/sPH9BHqzSMVKiaZBEukdBZkn1vs.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/d6pAvZGrycXxzmlBPzhh3JsYlNU.jpg",
-      "releaseInfo": "2019",
-      "imdbRating": "6.8",
-      "genres": [
-        "Dramat",
         "Komedia"
       ]
     },
@@ -231,17 +215,45 @@
       ]
     },
     {
-      "id": "tt9526784",
+      "id": "tt5268648",
       "type": "movie",
-      "name": "Śniegu już nigdy nie będzie",
+      "name": "Listy do M. 2",
       "posterShape": "poster",
-      "description": "Białe ściany domów i sztucznie wybielone zęby, a za fasadą bogactwa – dramaty, problemy, dolegliwości. Do złudnie szczęśliwego świata polskiej klasy wyższej przybywa Żenia: masażysta, uzdrowiciel, być może anioł. Czy jednak cuda naprawdę si",
-      "poster": "https://image.tmdb.org/t/p/w500/8rcxMxxAcvfPISdxNE47yCOdPr9.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/kXgtY2BKrRJ1pysWDUw2tERd6Wf.jpg",
-      "releaseInfo": "2021",
-      "imdbRating": "6.4",
+      "description": "Od wydarzeń znanych z „Listów do M” minęły równo cztery lata i wszyscy bohaterowie przygotowują się do kolejnej Wigilii. Mikołaj, który znalazł szczęście u boku Doris, wciąż nie może zdecydować się na oświadczyny, co prowokuje jego syna Kos",
+      "poster": "https://image.tmdb.org/t/p/w500/sBhIcqMRMNfXlyGa9KXQjC0GhTq.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/hoJC8IUBg26pjR58MoYtTW8XSwG.jpg",
+      "releaseInfo": "2015",
+      "imdbRating": "5.6",
       "genres": [
-        "Dramat",
+        "Komedia",
+        "Romans"
+      ]
+    },
+    {
+      "id": "tt0114989",
+      "type": "movie",
+      "name": "Wrzeciono czasu",
+      "posterShape": "poster",
+      "description": "Starzejący się filmowiec, bez reszty oddany swojej sztuce, ale odczuwający już brzemię lat, jego żona aktorka, wierna i wyrozumiała towarzyszka życia i ta trzecia. Młoda, ponętna dziewczyna, fascynująca przeżywającego gorycz starzenia się m",
+      "poster": "https://image.tmdb.org/t/p/w500/2AaZTQ1m5cCgot0zpDCc2wDSdPy.jpg",
+      "releaseInfo": "1996",
+      "imdbRating": "6.5",
+      "genres": [
+        "Romans",
+        "Komedia",
+        "Dramat"
+      ]
+    },
+    {
+      "id": "tt1283473",
+      "type": "movie",
+      "name": "Boisko bezdomnych",
+      "posterShape": "poster",
+      "description": "Ksiądz, Kosmonauta, Minister, Wariat, Górnik, Rolnik i facet z wyrokiem... Co może ich łączyć? Na razie miejsce zamieszkania - Dworzec Centralny. Wkrótce dołączy do nich były piłkarz reprezentacji Polski, którego wielką karierę przerwała ko",
+      "poster": "https://image.tmdb.org/t/p/w500/4oqhhWEIReqZkQcsSgAxo1E0vn9.jpg",
+      "releaseInfo": "2008",
+      "imdbRating": "6.9",
+      "genres": [
         "Komedia"
       ]
     },
@@ -261,31 +273,18 @@
       ]
     },
     {
-      "id": "tt1283473",
+      "id": "tt0210056",
       "type": "movie",
-      "name": "Boisko bezdomnych",
+      "name": "Fuks",
       "posterShape": "poster",
-      "description": "Ksiądz, Kosmonauta, Minister, Wariat, Górnik, Rolnik i facet z wyrokiem... Co może ich łączyć? Na razie miejsce zamieszkania - Dworzec Centralny. Wkrótce dołączy do nich były piłkarz reprezentacji Polski, którego wielką karierę przerwała ko",
-      "poster": "https://image.tmdb.org/t/p/w500/4oqhhWEIReqZkQcsSgAxo1E0vn9.jpg",
-      "releaseInfo": "2008",
-      "imdbRating": "6.9",
+      "description": "Dwa rozbite radiowozy policyjne, zniszczenie mienia przez podpalenie za pomocą ładunku wybuchowego, kradzież samochodu. Nieźle, jak na jedną noc! Taki jest bilans osiemnastych urodzin Aleksa - głównego bohatera sensacyjnej komedii romantycz",
+      "poster": "https://image.tmdb.org/t/p/w500/z6VGEoa8IAU6yV0GunR2OAxo4zL.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/ku7mvHEMZlVejvgkfc8dbIjmYy8.jpg",
+      "releaseInfo": "1999",
+      "imdbRating": "6.0",
       "genres": [
-        "Komedia"
-      ]
-    },
-    {
-      "id": "tt0114989",
-      "type": "movie",
-      "name": "Wrzeciono czasu",
-      "posterShape": "poster",
-      "description": "Starzejący się filmowiec, bez reszty oddany swojej sztuce, ale odczuwający już brzemię lat, jego żona aktorka, wierna i wyrozumiała towarzyszka życia i ta trzecia. Młoda, ponętna dziewczyna, fascynująca przeżywającego gorycz starzenia się m",
-      "poster": "https://image.tmdb.org/t/p/w500/2AaZTQ1m5cCgot0zpDCc2wDSdPy.jpg",
-      "releaseInfo": "1996",
-      "imdbRating": "6.5",
-      "genres": [
-        "Romans",
         "Komedia",
-        "Dramat"
+        "Kryminał"
       ]
     },
     {
@@ -300,6 +299,51 @@
       "imdbRating": "7.3",
       "genres": [
         "Komedia"
+      ]
+    },
+    {
+      "id": "tt19757058",
+      "type": "movie",
+      "name": "Lombard",
+      "posterShape": "poster",
+      "description": "W mieście zwanym \"polskim Detroit\", Jola i Wiesiek próbują ratować upadający biznes i rozpadający się związek. Przy ulicy Wytrwałych 1, każdego dnia walczą o przetrwanie, wspierając jednocześnie mieszkańców zubożałej, poprzemysłowej dzielni",
+      "poster": "https://image.tmdb.org/t/p/w500/jqlX3OMwldhRaouWql2P2QUmazb.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/dafAAlTLVpiAA7teUhUGlIwCfDp.jpg",
+      "releaseInfo": "2022",
+      "imdbRating": "7.3",
+      "genres": [
+        "Dokumentalny",
+        "Komedia"
+      ]
+    },
+    {
+      "id": "tt0123889",
+      "type": "movie",
+      "name": "Historie miłosne",
+      "posterShape": "poster",
+      "description": "Bohaterem każdej z czterech opowieści jest inny mężczyzna, który staje przed dylematem moralnym. Adiunkt polonistki odkrywa, że kocha go studentka. Ksiądz dowiaduje się, że ma córkę. Pułkownik musi wybrać między uczuciem a karierą. Oszukany",
+      "poster": "https://image.tmdb.org/t/p/w500/ppYJO0rznTHwcoCaicCwzr9FajK.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/9mhiWYXjggkfE8ENqC3fHFe2ul0.jpg",
+      "releaseInfo": "1997",
+      "imdbRating": "7.0",
+      "genres": [
+        "Romans",
+        "Komedia"
+      ]
+    },
+    {
+      "id": "tt1511447",
+      "type": "movie",
+      "name": "Ostatnia akcja",
+      "posterShape": "poster",
+      "description": "Mateusz Zuber pracuje jako kelner w klubie prowadzącego nielegalne interesy mecenasa Szary. Pewnego dnia chłopak staje w obronie koleżanki, za co zostaje wyrzucony z pracy. Chcąc odebrać należną wypłatę, Zuber udaje się do klubu, gdzie zost",
+      "poster": "https://image.tmdb.org/t/p/w500/fpNYjSgpxF8Xt9UcfCho9xrQ2w9.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/fmKOW12yN1ueLlB3HaXzID0UPad.jpg",
+      "releaseInfo": "2009",
+      "imdbRating": "5.1",
+      "genres": [
+        "Komedia",
+        "Kryminał"
       ]
     },
     {

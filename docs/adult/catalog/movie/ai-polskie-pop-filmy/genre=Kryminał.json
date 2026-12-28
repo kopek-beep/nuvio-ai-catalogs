@@ -1,27 +1,11 @@
 {
   "metas": [
     {
-      "id": "tt0105185",
-      "type": "movie",
-      "name": "Psy",
-      "posterShape": "poster",
-      "description": "✨ AI Pick: Kultowy, bezkompromisowy obraz polskiej transformacji, pełny surowego realizmu i trudnych moralnych wyborów.\n\nGrupa funkcjonariuszy Służby Bezpieczeństwa zostaje po weryfikacji przeniesiona do policji i rozpoczyna walkę ze zorganizowaną grupą groźnych przestępców. Główny bohater, Franz, z wykształcenia prawnik, swoją \"karierę\" w SB i stabilną pozyc",
-      "poster": "https://image.tmdb.org/t/p/w500/hyMnhtGLlsCs6qFPAc6wh130epN.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/sPSLFoxI747wwdxsX2d1rDBLI4z.jpg",
-      "releaseInfo": "1992",
-      "imdbRating": "7.6",
-      "genres": [
-        "Kryminał",
-        "Thriller",
-        "Dramat"
-      ]
-    },
-    {
       "id": "tt0084548",
       "type": "movie",
       "name": "Przesłuchanie",
       "posterShape": "poster",
-      "description": "✨ AI Pick: Wstrząsający, ponury dramat psychologiczny obnażający brutalną mechanikę systemu i opresji władzy.\n\nArtystka kabaretowa zostaje upita w restauracji przez dwóch mężczyzn, a następnie przewieziona do więzienia. SB żąda od niej zeznań obciążających kolegę z zespołu. W ciągu długich miesięcy okrutnego śledztwa trwa zmaganie oprawców z ofiarą,",
+      "description": "✨ AI Pick: Bezkompromisowy i surowy dramat o przerażających realiach przesłuchań w czasach stalinizmu.\n\nArtystka kabaretowa zostaje upita w restauracji przez dwóch mężczyzn, a następnie przewieziona do więzienia. SB żąda od niej zeznań obciążających kolegę z zespołu. W ciągu długich miesięcy okrutnego śledztwa trwa zmaganie oprawców z ofiarą,",
       "poster": "https://image.tmdb.org/t/p/w500/diRFffvdByzXJySKniYeFPKuwbs.jpg",
       "background": "https://image.tmdb.org/t/p/w1280/hTkBjpiUjzhrJEBE6b25hMfA9CW.jpg",
       "releaseInfo": "1989",
@@ -33,19 +17,51 @@
       ]
     },
     {
-      "id": "tt8618118",
+      "id": "tt0105185",
       "type": "movie",
-      "name": "Plagi Breslau",
+      "name": "Psy",
       "posterShape": "poster",
-      "description": "✨ AI Pick: Mroczny, brutalny polski kryminał z mocno zarysowanym, brudnym klimatem współczesnego Wrocławia.\n\nWspółczesny Wrocław. Codziennie o tej samej porze nieznany sprawca dokonuje brutalnych morderstw. Helena Ruś, policjantka z tutejszego komisariatu, podejrzewa, że za zabójstwami stoi jedna osoba. Tymczasem policyjny partner Heleny, Bronson",
-      "poster": "https://image.tmdb.org/t/p/w500/hcLCLWYuLJFHrN4y23YxHTlZVsV.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/n8IlbxbfK34s3bjAcVjcgNZpBrd.jpg",
-      "releaseInfo": "2018",
-      "imdbRating": "6.0",
+      "description": "✨ AI Pick: Mroczny i brutalny klasyk polskiego kina kryminalnego o transformacji ustrójowej.\n\nGrupa funkcjonariuszy Służby Bezpieczeństwa zostaje po weryfikacji przeniesiona do policji i rozpoczyna walkę ze zorganizowaną grupą groźnych przestępców. Główny bohater, Franz, z wykształcenia prawnik, swoją \"karierę\" w SB i stabilną pozyc",
+      "poster": "https://image.tmdb.org/t/p/w500/hyMnhtGLlsCs6qFPAc6wh130epN.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/sPSLFoxI747wwdxsX2d1rDBLI4z.jpg",
+      "releaseInfo": "1992",
+      "imdbRating": "7.6",
       "genres": [
         "Kryminał",
-        "Akcja",
-        "Thriller"
+        "Thriller",
+        "Dramat"
+      ]
+    },
+    {
+      "id": "tt0076750",
+      "type": "movie",
+      "name": "Sprawa Gorgonowej",
+      "posterShape": "poster",
+      "description": "✨ AI Pick: Skrupulatny i gęsty dramat sądowy przedstawiający kulisy głośnego procesu z lat 30.\n\nHistoria dochodzenia i rozprawy sądowej głośnego zabójstwa, do którego doszło w latach 30 -tych.  30 grudnia 1931 roku w willi inż. Henryka Zaremby w Brzuchowicach k. Lwowa zamordowana została jego siedemnastoletnia córka. O morderstwo oska",
+      "poster": "https://image.tmdb.org/t/p/w500/upsgVMb5mH4dJM49nN9t5QHKDC9.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/iPZs8xvfgePktAiPNXfb1buIGLw.jpg",
+      "releaseInfo": "1977",
+      "imdbRating": "7.1",
+      "genres": [
+        "Dramat",
+        "Kryminał",
+        "Tajemnica",
+        "Historyczny"
+      ]
+    },
+    {
+      "id": "tt0425622",
+      "type": "movie",
+      "name": "Vinci",
+      "posterShape": "poster",
+      "description": "✨ AI Pick: Inteligentna polska komedia kryminalna w reżyserii Juliusza Machulskiego.\n\nPo wyjściu z więzienia Cuma, złodziej dzieł sztuki, prosi dawnego wspólnika o pomoc w kradzieży bezcennego obrazu — problem w tym, że jego przyjaciel pracuje teraz dla policji.",
+      "poster": "https://image.tmdb.org/t/p/w500/iaRRMChNuPUcYN22KSg05BjJLBj.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/AgFrceDa45lqEJVj1fi8jTKFOZI.jpg",
+      "releaseInfo": "2004",
+      "imdbRating": "6.9",
+      "genres": [
+        "Kryminał",
+        "Komedia"
       ]
     },
     {
@@ -65,51 +81,35 @@
       ]
     },
     {
-      "id": "tt10886166",
+      "id": "tt8618118",
       "type": "movie",
-      "name": "365 dni",
+      "name": "Plagi Breslau",
       "posterShape": "poster",
-      "description": "Kobieta zostaje porwana przez nieznoszącego sprzeciwu szefa mafii, który daje jej 365 dni na to, by go pokochała.",
-      "poster": "https://image.tmdb.org/t/p/w500/ibaDBJBAvWd4J5lzfbpq1PJ6ZU1.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/29mZ5bR5m2w3xuvwJH7BHMFQQwH.jpg",
-      "releaseInfo": "2020",
-      "imdbRating": "3.3",
-      "genres": [
-        "Romans",
-        "Dramat",
-        "Kryminał"
-      ]
-    },
-    {
-      "id": "tt0425622",
-      "type": "movie",
-      "name": "Vinci",
-      "posterShape": "poster",
-      "description": "Po wyjściu z więzienia Cuma, złodziej dzieł sztuki, prosi dawnego wspólnika o pomoc w kradzieży bezcennego obrazu — problem w tym, że jego przyjaciel pracuje teraz dla policji.",
-      "poster": "https://image.tmdb.org/t/p/w500/iaRRMChNuPUcYN22KSg05BjJLBj.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/AgFrceDa45lqEJVj1fi8jTKFOZI.jpg",
-      "releaseInfo": "2004",
-      "imdbRating": "6.9",
+      "description": "Współczesny Wrocław. Codziennie o tej samej porze nieznany sprawca dokonuje brutalnych morderstw. Helena Ruś, policjantka z tutejszego komisariatu, podejrzewa, że za zabójstwami stoi jedna osoba. Tymczasem policyjny partner Heleny, Bronson",
+      "poster": "https://image.tmdb.org/t/p/w500/hcLCLWYuLJFHrN4y23YxHTlZVsV.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/n8IlbxbfK34s3bjAcVjcgNZpBrd.jpg",
+      "releaseInfo": "2018",
+      "imdbRating": "6.0",
       "genres": [
         "Kryminał",
-        "Komedia"
+        "Akcja",
+        "Thriller"
       ]
     },
     {
-      "id": "tt0076750",
+      "id": "tt5328350",
       "type": "movie",
-      "name": "Sprawa Gorgonowej",
+      "name": "Pokot",
       "posterShape": "poster",
-      "description": "Historia dochodzenia i rozprawy sądowej głośnego zabójstwa, do którego doszło w latach 30 -tych.  30 grudnia 1931 roku w willi inż. Henryka Zaremby w Brzuchowicach k. Lwowa zamordowana została jego siedemnastoletnia córka. O morderstwo oska",
-      "poster": "https://image.tmdb.org/t/p/w500/upsgVMb5mH4dJM49nN9t5QHKDC9.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/iPZs8xvfgePktAiPNXfb1buIGLw.jpg",
-      "releaseInfo": "1977",
-      "imdbRating": "7.1",
+      "description": "Zniknięcie jej psów i śmierć kolejnych myśliwych zakłóca spokojne leśne życie emerytowanej inżynierki. Kobieta próbuje dojść do tego, co tak naprawdę się stało.",
+      "poster": "https://image.tmdb.org/t/p/w500/5otKZKh2nKJx7rdItsr3K1zVBAo.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/p5rlMIvxWI7jBXur6wjeNiaZVPj.jpg",
+      "releaseInfo": "2017",
+      "imdbRating": "6.3",
       "genres": [
-        "Dramat",
         "Kryminał",
         "Tajemnica",
-        "Historyczny"
+        "Thriller"
       ]
     },
     {
@@ -140,22 +140,6 @@
       "imdbRating": "5.7",
       "genres": [
         "Kryminał",
-        "Thriller"
-      ]
-    },
-    {
-      "id": "tt5328350",
-      "type": "movie",
-      "name": "Pokot",
-      "posterShape": "poster",
-      "description": "Zniknięcie jej psów i śmierć kolejnych myśliwych zakłóca spokojne leśne życie emerytowanej inżynierki. Kobieta próbuje dojść do tego, co tak naprawdę się stało.",
-      "poster": "https://image.tmdb.org/t/p/w500/5otKZKh2nKJx7rdItsr3K1zVBAo.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/p5rlMIvxWI7jBXur6wjeNiaZVPj.jpg",
-      "releaseInfo": "2017",
-      "imdbRating": "6.3",
-      "genres": [
-        "Kryminał",
-        "Tajemnica",
         "Thriller"
       ]
     },
@@ -191,19 +175,19 @@
       ]
     },
     {
-      "id": "tt3667610",
+      "id": "tt14741860",
       "type": "movie",
-      "name": "Ziarno prawdy",
+      "name": "Niebezpieczni dżentelmeni",
       "posterShape": "poster",
-      "description": "Wybitny prokurator przenosi się do Sandomierza, gdzie musi rozwiązać zagadkę morderstwa. W czasie śledztwa na jaw wychodzi historia sprzed ponad 60 lat.",
-      "poster": "https://image.tmdb.org/t/p/w500/vSHuoOaPTFjKkw97VWA2Z5fJytz.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/n0Ft9Dh1yAiOHvntnjhsdHT28nk.jpg",
-      "releaseInfo": "2015",
-      "imdbRating": "6.6",
+      "description": "Tadeusz Boy-Żeleński, Witkacy, Joseph Conrad i Bronisław Malinowski, cztery znakomitości zakopiańskiej bohemy, budzą się po mocno zakrapianej, całonocnej imprezie. Głowy pękają im od kaca, nikt nic nie pamięta, a sytuacji nie poprawia znale",
+      "poster": "https://image.tmdb.org/t/p/w500/eOkOcQbDwbKe5ZW9EgWJJZQxBC9.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/2yCy3hUEviStsaTWEKGtIRozf0m.jpg",
+      "releaseInfo": "2023",
+      "imdbRating": "6.1",
       "genres": [
-        "Tajemnica",
-        "Thriller",
-        "Kryminał"
+        "Komedia",
+        "Kryminał",
+        "Historyczny"
       ]
     },
     {
@@ -232,6 +216,21 @@
       "background": "https://image.tmdb.org/t/p/w1280/ku7mvHEMZlVejvgkfc8dbIjmYy8.jpg",
       "releaseInfo": "1999",
       "imdbRating": "6.0",
+      "genres": [
+        "Komedia",
+        "Kryminał"
+      ]
+    },
+    {
+      "id": "tt1511447",
+      "type": "movie",
+      "name": "Ostatnia akcja",
+      "posterShape": "poster",
+      "description": "Mateusz Zuber pracuje jako kelner w klubie prowadzącego nielegalne interesy mecenasa Szary. Pewnego dnia chłopak staje w obronie koleżanki, za co zostaje wyrzucony z pracy. Chcąc odebrać należną wypłatę, Zuber udaje się do klubu, gdzie zost",
+      "poster": "https://image.tmdb.org/t/p/w500/fpNYjSgpxF8Xt9UcfCho9xrQ2w9.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/fmKOW12yN1ueLlB3HaXzID0UPad.jpg",
+      "releaseInfo": "2009",
+      "imdbRating": "5.1",
       "genres": [
         "Komedia",
         "Kryminał"

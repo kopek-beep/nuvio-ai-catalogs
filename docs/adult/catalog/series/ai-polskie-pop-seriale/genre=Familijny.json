@@ -1,21 +1,6 @@
 {
   "metas": [
     {
-      "id": "tt0482076",
-      "type": "series",
-      "name": "Niania",
-      "posterShape": "poster",
-      "description": "[Zakończony · 9 sez.]\n\nDziewczyna z warszawskiej Pragi - Frania Maj - po utracie pracy i rozstaniu z narzeczonym, przypadkiem obejmuje posadę niani w domu majętnego producenta telewizyjnego. Pełna humoru i energii Frania zaprowadza nowe porządki w nieco przesadni",
-      "poster": "https://image.tmdb.org/t/p/w500/znEQ8BTB4HiHd7NT9W6rC34rw9n.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/zMprtyFNOiwKE7KQ04WDS9fBsI5.jpg",
-      "releaseInfo": "2005",
-      "imdbRating": "5.5",
-      "genres": [
-        "Komedia",
-        "Familijny"
-      ]
-    },
-    {
       "id": "tt36895254",
       "type": "series",
       "name": "Akademia Pana Kleksa: wersja rozszerzona",
@@ -29,6 +14,21 @@
         "Familijny",
         "Akcja i Przygoda",
         "Sci-Fi & Fantasy"
+      ]
+    },
+    {
+      "id": "tt0482076",
+      "type": "series",
+      "name": "Niania",
+      "posterShape": "poster",
+      "description": "[Zakończony · 9 sez.]\n\nDziewczyna z warszawskiej Pragi - Frania Maj - po utracie pracy i rozstaniu z narzeczonym, przypadkiem obejmuje posadę niani w domu majętnego producenta telewizyjnego. Pełna humoru i energii Frania zaprowadza nowe porządki w nieco przesadni",
+      "poster": "https://image.tmdb.org/t/p/w500/znEQ8BTB4HiHd7NT9W6rC34rw9n.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/zMprtyFNOiwKE7KQ04WDS9fBsI5.jpg",
+      "releaseInfo": "2005",
+      "imdbRating": "5.5",
+      "genres": [
+        "Komedia",
+        "Familijny"
       ]
     },
     {
@@ -92,6 +92,21 @@
         "Sci-Fi & Fantasy",
         "Komedia",
         "Akcja i Przygoda"
+      ]
+    },
+    {
+      "id": "tt0069104",
+      "type": "series",
+      "name": "Podróż za jeden uśmiech",
+      "posterShape": "poster",
+      "description": "[Miniserial · 7 odc.]\n\nBohaterami są dwaj kuzyni, Duduś i Poldek. Po zakończeniu roku szkolnego wyjeżdżają na wakacje nad morze. Ojciec Poldka musi pilnie wyjechać służbowo, a ciotka Ania wybiera w ostatniej chwili wyjazd z ukochanym – chłopcy ruszą w podróż sami",
+      "poster": "https://image.tmdb.org/t/p/w500/rUPb2qjhACCOr27k33hqkZptgpr.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/a5WMZIPN1KljiPbJJgsZ0fQFa3i.jpg",
+      "releaseInfo": "1972",
+      "imdbRating": "7.4",
+      "genres": [
+        "Akcja i Przygoda",
+        "Familijny"
       ]
     }
   ]
