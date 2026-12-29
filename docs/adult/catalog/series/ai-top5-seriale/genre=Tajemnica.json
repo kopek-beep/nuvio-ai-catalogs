@@ -1,11 +1,27 @@
 {
   "metas": [
     {
+      "id": "tt2953250",
+      "type": "series",
+      "name": "Lśniące dziewczyny",
+      "posterShape": "poster",
+      "description": "✨ AI Pick: Gęsty kryminał psychologiczny z elementami śledztwa po latach.\n\n[Miniserial · 8 odc.]\n\nKirby Mazrachi odkrywa, że niedawne morderstwo jest powiązane z brutalnym atakiem sprzed lat, który wpłynął na jej postrzeganie rzeczywistości. Łączy siły z doświadczonym reporterem Danem Velazquezem, by lepiej zrozumieć wciąż zmieniającą s",
+      "poster": "https://image.tmdb.org/t/p/w500/ajZYpMvpO6WtQS5YczKLJC4zmwN.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/1cEOLsPv7I1Dzo6i24u7PnR6TsF.jpg",
+      "releaseInfo": "2022",
+      "imdbRating": "7.4",
+      "genres": [
+        "Dramat",
+        "Tajemnica",
+        "Kryminał"
+      ]
+    },
+    {
       "id": "tt26656917",
       "type": "series",
       "name": "Agencja",
       "posterShape": "poster",
-      "description": "✨ AI Pick: Gęsty od napięcia realistyczny dramat szpiegowski o psychicznych kosztach podwójnego życia agenta.\n\n[W trakcie · 2 sez.]\n\nTajny agent CIA Martian otrzymuje rozkaz porzucenia życia pod przykrywką i powrotu na londyński posterunek. Kiedy miłość, którą porzucił, niespodziewanie pojawia się ponownie, ich romans rozpala się na nowo, stawiając jego karierę, prawdziw",
+      "description": "✨ AI Pick: Zawiłe śledztwo agenta CIA w mrocznym londynskim klimacie.\n\n[W trakcie · 2 sez.]\n\nTajny agent CIA Martian otrzymuje rozkaz porzucenia życia pod przykrywką i powrotu na londyński posterunek. Kiedy miłość, którą porzucił, niespodziewanie pojawia się ponownie, ich romans rozpala się na nowo, stawiając jego karierę, prawdziw",
       "poster": "https://image.tmdb.org/t/p/w500/uYbHqoWt2le4mQ1FVsEWRC8nFnX.jpg",
       "background": "https://image.tmdb.org/t/p/w1280/o9gr7EoGPDU1IIv8Buzm2neklUM.jpg",
       "releaseInfo": "2024",
@@ -16,11 +32,28 @@
       ]
     },
     {
+      "id": "tt18347622",
+      "type": "series",
+      "name": "Ciała",
+      "posterShape": "poster",
+      "description": "✨ AI Pick: Skomplikowana zagadka kryminalna rozpisana na wiele osi czasu.\n\n[Miniserial · 8 odc.]\n\nCzworo detektywów. Cztery osie czasu. Jedna ofiara. Aby ocalić przyszłość Wielkiej Brytanii, muszą najpierw rozwiązać sprawę morderstwa, które zmieniło bieg historii.",
+      "poster": "https://image.tmdb.org/t/p/w500/qWX71nLvoLsBNPEjddZMC75lq6I.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/zdE0HzIFadTkGliGyh8DbMuZ3IH.jpg",
+      "releaseInfo": "2023",
+      "imdbRating": "7.3",
+      "genres": [
+        "Kryminał",
+        "Tajemnica",
+        "Sci-Fi & Fantasy",
+        "Dramat"
+      ]
+    },
+    {
       "id": "tt27995113",
       "type": "series",
       "name": "Black Doves",
       "posterShape": "poster",
-      "description": "✨ AI Pick: Mroczny brytyjski thriller szpiegowski w londyńskiej scenerii, skupiony na zdradzie i cenie lojalności.\n\n[W trakcie · 2 sez.]\n\nGdy agentka działająca pod przykrywką żony polityka dowiaduje się, że zamordowano jej kochanka, stary przyjaciel zabójca pomaga jej odkryć prawdę — i dokonać zemsty.",
+      "description": "✨ AI Pick: Napięta szpiegowska intryga z moralnymi dylematami w tle.\n\n[W trakcie · 2 sez.]\n\nGdy agentka działająca pod przykrywką żony polityka dowiaduje się, że zamordowano jej kochanka, stary przyjaciel zabójca pomaga jej odkryć prawdę — i dokonać zemsty.",
       "poster": "https://image.tmdb.org/t/p/w500/srlsyEfIBz2MNWBndVc3opOaNGS.jpg",
       "background": "https://image.tmdb.org/t/p/w1280/uyL0MH8gtDlChQKpfpkVoUP41VY.jpg",
       "releaseInfo": "2024",
@@ -50,22 +83,6 @@
       ]
     },
     {
-      "id": "tt22091076",
-      "type": "series",
-      "name": "Genialna Morgan",
-      "posterShape": "poster",
-      "description": "[W trakcie · 3 sez.]\n\nMorgan jest samotną matką o wyjątkowym umyśle, której niekonwencjonalny talent do rozwiązywania przestępstw prowadzi do niezwykłej i niepowstrzymanej współpracy z doświadczonym detektywem.",
-      "poster": "https://image.tmdb.org/t/p/w500/tINVHuyjneY58DjgKOpVrx3cQzS.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/yVP12H81dwaay5B7GVqgO893q2c.jpg",
-      "releaseInfo": "2024",
-      "imdbRating": "7.5",
-      "genres": [
-        "Dramat",
-        "Kryminał",
-        "Tajemnica"
-      ]
-    },
-    {
       "id": "tt13016388",
       "type": "series",
       "name": "Problem trzech ciał",
@@ -78,39 +95,6 @@
       "genres": [
         "Sci-Fi & Fantasy",
         "Tajemnica",
-        "Dramat"
-      ]
-    },
-    {
-      "id": "tt8415836",
-      "type": "series",
-      "name": "Gabinet osobliwości Guillermo del Toro",
-      "posterShape": "poster",
-      "description": "[Miniserial · 8 odc.]\n\nNiezwykłe koszmary w ośmiu mrożących krew w żyłach opowieściach. Wizualnie olśniewająca, przerażająca antologia horroru pod patronatem Guillermo del Toro.",
-      "poster": "https://image.tmdb.org/t/p/w500/a91e9hpWwfCqxJI4xM9Q2RhuxgI.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/gM1diqqPFu5oRpEVsx84SPBYvV3.jpg",
-      "releaseInfo": "2022",
-      "imdbRating": "7.0",
-      "genres": [
-        "Dramat",
-        "Tajemnica",
-        "Sci-Fi & Fantasy"
-      ]
-    },
-    {
-      "id": "tt18347622",
-      "type": "series",
-      "name": "Ciała",
-      "posterShape": "poster",
-      "description": "[Miniserial · 8 odc.]\n\nCzworo detektywów. Cztery osie czasu. Jedna ofiara. Aby ocalić przyszłość Wielkiej Brytanii, muszą najpierw rozwiązać sprawę morderstwa, które zmieniło bieg historii.",
-      "poster": "https://image.tmdb.org/t/p/w500/qWX71nLvoLsBNPEjddZMC75lq6I.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/zdE0HzIFadTkGliGyh8DbMuZ3IH.jpg",
-      "releaseInfo": "2023",
-      "imdbRating": "7.3",
-      "genres": [
-        "Kryminał",
-        "Tajemnica",
-        "Sci-Fi & Fantasy",
         "Dramat"
       ]
     },
@@ -174,6 +158,22 @@
         "Sci-Fi & Fantasy",
         "Tajemnica",
         "Akcja i Przygoda"
+      ]
+    },
+    {
+      "id": "tt8415836",
+      "type": "series",
+      "name": "Gabinet osobliwości Guillermo del Toro",
+      "posterShape": "poster",
+      "description": "[Miniserial · 8 odc.]\n\nNiezwykłe koszmary w ośmiu mrożących krew w żyłach opowieściach. Wizualnie olśniewająca, przerażająca antologia horroru pod patronatem Guillermo del Toro.",
+      "poster": "https://image.tmdb.org/t/p/w500/a91e9hpWwfCqxJI4xM9Q2RhuxgI.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/gM1diqqPFu5oRpEVsx84SPBYvV3.jpg",
+      "releaseInfo": "2022",
+      "imdbRating": "7.0",
+      "genres": [
+        "Dramat",
+        "Tajemnica",
+        "Sci-Fi & Fantasy"
       ]
     },
     {

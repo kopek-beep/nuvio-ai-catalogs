@@ -5,7 +5,7 @@
       "type": "series",
       "name": "Czterej pancerni i pies",
       "posterShape": "poster",
-      "description": "✨ AI Pick: Klasyczne, pełne przygód polskie kino w wojennym pejzażu dawnych dekad.\n\n[Zakończony · 3 sez.]\n\nTytułowi \"Czterej Pancerni\" to Jan Kos (Janek), Gustaw Jeleń (Gustlik), Grigorij Saakaszwili (Grześ) i Olgierd Jarosz (Olgierd) oraz wilczur Szarik. W późniejszych odcinkach do załogi, zamiast Olgierda, dołącza Tomasz Czereśniak (Tomuś). Pa",
+      "description": "✨ AI Pick: Kultowa epopeja wojenna osadzona w realiach frontowych zmagań.\n\n[Zakończony · 3 sez.]\n\nTytułowi \"Czterej Pancerni\" to Jan Kos (Janek), Gustaw Jeleń (Gustlik), Grigorij Saakaszwili (Grześ) i Olgierd Jarosz (Olgierd) oraz wilczur Szarik. W późniejszych odcinkach do załogi, zamiast Olgierda, dołącza Tomasz Czereśniak (Tomuś). Pa",
       "poster": "https://image.tmdb.org/t/p/w500/mP3CkGW34GhJZ3IEgjrV8zap9nP.jpg",
       "background": "https://image.tmdb.org/t/p/w1280/q2LkhJtYF4bXKLf1QwHNIAdHL4D.jpg",
       "releaseInfo": "1966",
@@ -20,7 +20,7 @@
       "type": "series",
       "name": "Stawka większa niż życie",
       "posterShape": "poster",
-      "description": "✨ AI Pick: Kultowa, wciągająca opowieść szpiegowską osadzona w realiach II wojny światowej.\n\n[Zakończony · 1 sez.]\n\nAkcja zaczyna się w roku 1941. Młody Polak Stanisław Kolicki rozpoczyna współpracę z wywiadem radzieckim. Przedostaje się na stronę sojusznika i przekazuje informacje o koncentracji niemieckich wojsk wzdłuż granicy. W tym samym czasie wywia",
+      "description": "✨ AI Pick: Klasyczna, trzymająca w napięciu szpiegowska intryga wojennej machiny.\n\n[Zakończony · 1 sez.]\n\nAkcja zaczyna się w roku 1941. Młody Polak Stanisław Kolicki rozpoczyna współpracę z wywiadem radzieckim. Przedostaje się na stronę sojusznika i przekazuje informacje o koncentracji niemieckich wojsk wzdłuż granicy. W tym samym czasie wywia",
       "poster": "https://image.tmdb.org/t/p/w500/8u4pMkQZHg8N17cngL0ah8qVZOG.jpg",
       "background": "https://image.tmdb.org/t/p/w1280/58LHPb9efTQOCIlsUyTeYfRmHo0.jpg",
       "releaseInfo": "1968",
@@ -77,6 +77,21 @@
       ]
     },
     {
+      "id": "tt5733116",
+      "type": "series",
+      "name": "Sensacje XX wieku",
+      "posterShape": "poster",
+      "description": "[Zakończony · 2 sez.]\n\nProgram „Sensacje XX wieku” przedstawiania najważniejsze wydarzenia polityczne, gospodarcze i militarnego poprzedniego wieku. Od początku swojego istnienia program przeszedł ogromne zmiany. Ze skromnego projektu realizowanego w studiu telew",
+      "poster": "https://image.tmdb.org/t/p/w500/ddcOSfkUxqusC9vOzFOPDmFQJt3.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/ge1MASiUV7VVn12ZvtkHWf9ZPqy.jpg",
+      "releaseInfo": "1983",
+      "imdbRating": "8.0",
+      "genres": [
+        "Dokumentalny",
+        "War & Politics"
+      ]
+    },
+    {
       "id": "tt6466540",
       "type": "series",
       "name": "Wojenne dziewczyny",
@@ -89,21 +104,6 @@
       "genres": [
         "Dramat",
         "Akcja i Przygoda",
-        "War & Politics"
-      ]
-    },
-    {
-      "id": "tt5733116",
-      "type": "series",
-      "name": "Sensacje XX wieku",
-      "posterShape": "poster",
-      "description": "[Zakończony · 2 sez.]\n\nProgram „Sensacje XX wieku” przedstawiania najważniejsze wydarzenia polityczne, gospodarcze i militarnego poprzedniego wieku. Od początku swojego istnienia program przeszedł ogromne zmiany. Ze skromnego projektu realizowanego w studiu telew",
-      "poster": "https://image.tmdb.org/t/p/w500/ddcOSfkUxqusC9vOzFOPDmFQJt3.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/ge1MASiUV7VVn12ZvtkHWf9ZPqy.jpg",
-      "releaseInfo": "1983",
-      "imdbRating": "8.0",
-      "genres": [
-        "Dokumentalny",
         "War & Politics"
       ]
     },
@@ -121,6 +121,22 @@
         "Dramat",
         "War & Politics",
         "Akcja i Przygoda"
+      ]
+    },
+    {
+      "id": "tt31921484",
+      "type": "series",
+      "name": "Gra z Cieniem",
+      "posterShape": "poster",
+      "description": "[W trakcie · 2 sez.]\n\nSerial, który wciąga widzów w świat szpiegowskich intryg w Polsce Ludowej na początku lat 50. Głównym wątkiem jest zniknięcie szpiega o kryptonimie „Cień”, który pracował dla brytyjskiego wywiadu i dostarczał cenne informacje o polskim prze",
+      "poster": "https://image.tmdb.org/t/p/w500/4brbSEMEOMbszOhAORKYFVsUlng.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/1vWeDCMw86QnpAOJgAAqICNastZ.jpg",
+      "releaseInfo": "2024",
+      "imdbRating": "6.9",
+      "genres": [
+        "War & Politics",
+        "Akcja i Przygoda",
+        "Kryminał"
       ]
     }
   ]

@@ -1,36 +1,51 @@
 {
   "metas": [
     {
-      "id": "tt32499579",
+      "id": "tt18347622",
       "type": "series",
-      "name": "Nawiedzony biznes",
+      "name": "Ciała",
       "posterShape": "poster",
-      "description": "[W trakcie · 2 sez.]\n\nSamotna matka wprowadza się do odziedziczonego po bracie hotelu i spotyka poczciwego ducha oraz uciążliwych gości, którzy nie mają zamiaru się wymeldować.",
-      "poster": "https://image.tmdb.org/t/p/w500/A4zntxXC11aKZ8rW6ILf61GKu6Q.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/lqsufP0yMhQ04SZx3ZlXTay4whw.jpg",
-      "releaseInfo": "2025",
-      "imdbRating": "7.8",
+      "description": "✨ AI Pick: Skomplikowana zagadka kryminalna rozpisana na wiele osi czasu.\n\n[Miniserial · 8 odc.]\n\nCzworo detektywów. Cztery osie czasu. Jedna ofiara. Aby ocalić przyszłość Wielkiej Brytanii, muszą najpierw rozwiązać sprawę morderstwa, które zmieniło bieg historii.",
+      "poster": "https://image.tmdb.org/t/p/w500/qWX71nLvoLsBNPEjddZMC75lq6I.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/zdE0HzIFadTkGliGyh8DbMuZ3IH.jpg",
+      "releaseInfo": "2023",
+      "imdbRating": "7.3",
       "genres": [
-        "Animacja",
-        "Komedia",
+        "Kryminał",
+        "Tajemnica",
+        "Sci-Fi & Fantasy",
+        "Dramat"
+      ]
+    },
+    {
+      "id": "tt2934286",
+      "type": "series",
+      "name": "Halo",
+      "posterShape": "poster",
+      "description": "[Anulowany · 2 sez.]\n\nSerial pokazuje epicki, 26-wieczny konflikt między ludzkością a obcym zagrożeniem znanym jako Przymierze. „Halo” splata osobiste historie z akcją, przygodą i wizją przyszłości.",
+      "poster": "https://image.tmdb.org/t/p/w500/4UmNhZCEu8Vt3byMvNxNEPyf8EY.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/zW0v2YT74C6tRafzqqBkfSqLAN0.jpg",
+      "releaseInfo": "2022",
+      "imdbRating": "7.3",
+      "genres": [
         "Sci-Fi & Fantasy",
         "Akcja i Przygoda"
       ]
     },
     {
-      "id": "tt13062500",
+      "id": "tt30444310",
       "type": "series",
-      "name": "The Walking Dead: Daryl Dixon",
+      "name": "Pamiętniki Mordbota",
       "posterShape": "poster",
-      "description": "[W trakcie · 4 sez.]\n\nPodróż Daryla przez zniszczoną Francję w nadziei na znalezienie drogi powrotnej do domu.",
-      "poster": "https://image.tmdb.org/t/p/w500/sP5QdW9FN18XWcA4ROz3MPAQBTx.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/rvy6fX3FVBuAZQZLUU9edw8heQr.jpg",
-      "releaseInfo": "2023",
-      "imdbRating": "7.5",
+      "description": "[W trakcie · 1 sez.]\n\nW zaawansowanej technologicznie przyszłości ochroniarski robot potajemnie zyskuje wolną wolę. Aby pozostać w ukryciu, niechętnie zgadza się chronić naukowców na niebezpiecznej planecie... choć tak naprawdę wolałby po prostu oglądać telenowe",
+      "poster": "https://image.tmdb.org/t/p/w500/nliVjcZwyGAst0jFGXm1OwcpFBc.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/if4r7bXrDH50GhNwCo3Bz8F2LOg.jpg",
+      "releaseInfo": "2025",
+      "imdbRating": "7.4",
       "genres": [
-        "Sci-Fi & Fantasy",
-        "Akcja i Przygoda",
-        "Dramat"
+        "Komedia",
+        "Dramat",
+        "Sci-Fi & Fantasy"
       ]
     },
     {
@@ -50,35 +65,19 @@
       ]
     },
     {
-      "id": "tt20723374",
+      "id": "tt13062500",
       "type": "series",
-      "name": "Gwiezdne wojny: Opowieści Jedi",
+      "name": "The Walking Dead: Daryl Dixon",
       "posterShape": "poster",
-      "description": "[Miniserial · 6 odc.]\n\nPodróż w głąb życia dwóch odmiennych Jedi - Ahsoki Tano i Hrabiego Dooku. Oboje staną przed decyzjami, które zdefiniują ich przeznaczenie.",
-      "poster": "https://image.tmdb.org/t/p/w500/8eSYGyDBUV5VECq6iyRGF8BEn8L.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/vp52Er9JebGn49GG37jFTwx15Lw.jpg",
-      "releaseInfo": "2022",
-      "imdbRating": "8.1",
+      "description": "[W trakcie · 4 sez.]\n\nPodróż Daryla przez zniszczoną Francję w nadziei na znalezienie drogi powrotnej do domu.",
+      "poster": "https://image.tmdb.org/t/p/w500/sP5QdW9FN18XWcA4ROz3MPAQBTx.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/rvy6fX3FVBuAZQZLUU9edw8heQr.jpg",
+      "releaseInfo": "2023",
+      "imdbRating": "7.5",
       "genres": [
-        "Animacja",
         "Sci-Fi & Fantasy",
-        "Akcja i Przygoda"
-      ]
-    },
-    {
-      "id": "tt8415836",
-      "type": "series",
-      "name": "Gabinet osobliwości Guillermo del Toro",
-      "posterShape": "poster",
-      "description": "[Miniserial · 8 odc.]\n\nNiezwykłe koszmary w ośmiu mrożących krew w żyłach opowieściach. Wizualnie olśniewająca, przerażająca antologia horroru pod patronatem Guillermo del Toro.",
-      "poster": "https://image.tmdb.org/t/p/w500/a91e9hpWwfCqxJI4xM9Q2RhuxgI.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/gM1diqqPFu5oRpEVsx84SPBYvV3.jpg",
-      "releaseInfo": "2022",
-      "imdbRating": "7.0",
-      "genres": [
-        "Dramat",
-        "Tajemnica",
-        "Sci-Fi & Fantasy"
+        "Akcja i Przygoda",
+        "Dramat"
       ]
     },
     {
@@ -99,54 +98,6 @@
       ]
     },
     {
-      "id": "tt2934286",
-      "type": "series",
-      "name": "Halo",
-      "posterShape": "poster",
-      "description": "[Anulowany · 2 sez.]\n\nSerial pokazuje epicki, 26-wieczny konflikt między ludzkością a obcym zagrożeniem znanym jako Przymierze. „Halo” splata osobiste historie z akcją, przygodą i wizją przyszłości.",
-      "poster": "https://image.tmdb.org/t/p/w500/4UmNhZCEu8Vt3byMvNxNEPyf8EY.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/zW0v2YT74C6tRafzqqBkfSqLAN0.jpg",
-      "releaseInfo": "2022",
-      "imdbRating": "7.3",
-      "genres": [
-        "Sci-Fi & Fantasy",
-        "Akcja i Przygoda"
-      ]
-    },
-    {
-      "id": "tt18347622",
-      "type": "series",
-      "name": "Ciała",
-      "posterShape": "poster",
-      "description": "[Miniserial · 8 odc.]\n\nCzworo detektywów. Cztery osie czasu. Jedna ofiara. Aby ocalić przyszłość Wielkiej Brytanii, muszą najpierw rozwiązać sprawę morderstwa, które zmieniło bieg historii.",
-      "poster": "https://image.tmdb.org/t/p/w500/qWX71nLvoLsBNPEjddZMC75lq6I.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/zdE0HzIFadTkGliGyh8DbMuZ3IH.jpg",
-      "releaseInfo": "2023",
-      "imdbRating": "7.3",
-      "genres": [
-        "Kryminał",
-        "Tajemnica",
-        "Sci-Fi & Fantasy",
-        "Dramat"
-      ]
-    },
-    {
-      "id": "tt30444310",
-      "type": "series",
-      "name": "Pamiętniki Mordbota",
-      "posterShape": "poster",
-      "description": "[W trakcie · 1 sez.]\n\nW zaawansowanej technologicznie przyszłości ochroniarski robot potajemnie zyskuje wolną wolę. Aby pozostać w ukryciu, niechętnie zgadza się chronić naukowców na niebezpiecznej planecie... choć tak naprawdę wolałby po prostu oglądać telenowe",
-      "poster": "https://image.tmdb.org/t/p/w500/nliVjcZwyGAst0jFGXm1OwcpFBc.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/if4r7bXrDH50GhNwCo3Bz8F2LOg.jpg",
-      "releaseInfo": "2025",
-      "imdbRating": "7.4",
-      "genres": [
-        "Komedia",
-        "Dramat",
-        "Sci-Fi & Fantasy"
-      ]
-    },
-    {
       "id": "tt15571732",
       "type": "series",
       "name": "To zawsze Agatha",
@@ -159,6 +110,22 @@
       "genres": [
         "Sci-Fi & Fantasy",
         "Tajemnica"
+      ]
+    },
+    {
+      "id": "tt14681924",
+      "type": "series",
+      "name": "Moje przygody z Supermanem",
+      "posterShape": "poster",
+      "description": "[W trakcie · 3 sez.]\n\nClark Kent, Lois Lane i Jimmy Olsen ratują swoje miasto przed siłami, które chcą je zniszczyć.",
+      "poster": "https://image.tmdb.org/t/p/w500/5tSYQF3VEnn7qtnnWMtOmjCZn2u.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/oqjqeOsF2D0APsiHdoE2VI88fbd.jpg",
+      "releaseInfo": "2023",
+      "imdbRating": "7.6",
+      "genres": [
+        "Animacja",
+        "Akcja i Przygoda",
+        "Sci-Fi & Fantasy"
       ]
     },
     {
@@ -225,22 +192,6 @@
       ]
     },
     {
-      "id": "tt14681924",
-      "type": "series",
-      "name": "Moje przygody z Supermanem",
-      "posterShape": "poster",
-      "description": "[W trakcie · 3 sez.]\n\nClark Kent, Lois Lane i Jimmy Olsen ratują swoje miasto przed siłami, które chcą je zniszczyć.",
-      "poster": "https://image.tmdb.org/t/p/w500/5tSYQF3VEnn7qtnnWMtOmjCZn2u.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/oqjqeOsF2D0APsiHdoE2VI88fbd.jpg",
-      "releaseInfo": "2023",
-      "imdbRating": "7.6",
-      "genres": [
-        "Animacja",
-        "Akcja i Przygoda",
-        "Sci-Fi & Fantasy"
-      ]
-    },
-    {
       "id": "tt12324366",
       "type": "series",
       "name": "Percy Jackson i bogowie olimpijscy",
@@ -274,6 +225,38 @@
       ]
     },
     {
+      "id": "tt26545355",
+      "type": "series",
+      "name": "Koszmarne Komando",
+      "posterShape": "poster",
+      "description": "[W trakcie · 2 sez.]\n\nSerial animowany DC, w którym grupa potworów stanowi ostatnią deskę ratunku w misjach uznawanych za zbyt niebezpieczne dla ludzi.",
+      "poster": "https://image.tmdb.org/t/p/w500/o82LBTJ0yXVNwwt2D9Y1IMjGnKa.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/y8T8BhptuHFPR0hCGcUSMyUfUfm.jpg",
+      "releaseInfo": "2024",
+      "imdbRating": "7.8",
+      "genres": [
+        "Animacja",
+        "Sci-Fi & Fantasy",
+        "Akcja i Przygoda"
+      ]
+    },
+    {
+      "id": "tt8415836",
+      "type": "series",
+      "name": "Gabinet osobliwości Guillermo del Toro",
+      "posterShape": "poster",
+      "description": "[Miniserial · 8 odc.]\n\nNiezwykłe koszmary w ośmiu mrożących krew w żyłach opowieściach. Wizualnie olśniewająca, przerażająca antologia horroru pod patronatem Guillermo del Toro.",
+      "poster": "https://image.tmdb.org/t/p/w500/a91e9hpWwfCqxJI4xM9Q2RhuxgI.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/gM1diqqPFu5oRpEVsx84SPBYvV3.jpg",
+      "releaseInfo": "2022",
+      "imdbRating": "7.0",
+      "genres": [
+        "Dramat",
+        "Tajemnica",
+        "Sci-Fi & Fantasy"
+      ]
+    },
+    {
       "id": "tt9018736",
       "type": "series",
       "name": "Awatar: Ostatni władca wiatru",
@@ -291,21 +274,6 @@
       ]
     },
     {
-      "id": "tt13623632",
-      "type": "series",
-      "name": "Obcy: Ziemia",
-      "posterShape": "poster",
-      "description": "[W trakcie · 1 sez.]\n\nW roku 2120 Ziemią rządzi pięć korporacji: Prodigy, Weyland-Yutani, Lynch, Dynamic oraz Threshold. W tym czasie oprócz ludzi istnieją cyborgi (istoty łączące części biologiczne i sztuczne) oraz syntetyki (humanoidalne roboty wyposażone w sz",
-      "poster": "https://image.tmdb.org/t/p/w500/7GsGKvn8uaqha6CtCuNXtQ3AAYC.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/sVxit4vKQZnrHejeQupBYadP22g.jpg",
-      "releaseInfo": "2025",
-      "imdbRating": "7.1",
-      "genres": [
-        "Sci-Fi & Fantasy",
-        "Dramat"
-      ]
-    },
-    {
       "id": "tt17220216",
       "type": "series",
       "name": "Monarch: dziedzictwo potworów",
@@ -319,6 +287,21 @@
         "Sci-Fi & Fantasy",
         "Dramat",
         "Akcja i Przygoda"
+      ]
+    },
+    {
+      "id": "tt13623632",
+      "type": "series",
+      "name": "Obcy: Ziemia",
+      "posterShape": "poster",
+      "description": "[W trakcie · 1 sez.]\n\nW roku 2120 Ziemią rządzi pięć korporacji: Prodigy, Weyland-Yutani, Lynch, Dynamic oraz Threshold. W tym czasie oprócz ludzi istnieją cyborgi (istoty łączące części biologiczne i sztuczne) oraz syntetyki (humanoidalne roboty wyposażone w sz",
+      "poster": "https://image.tmdb.org/t/p/w500/7GsGKvn8uaqha6CtCuNXtQ3AAYC.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/sVxit4vKQZnrHejeQupBYadP22g.jpg",
+      "releaseInfo": "2025",
+      "imdbRating": "7.1",
+      "genres": [
+        "Sci-Fi & Fantasy",
+        "Dramat"
       ]
     },
     {
@@ -355,6 +338,21 @@
       ]
     },
     {
+      "id": "tt13668894",
+      "type": "series",
+      "name": "Księga Boby Fetta",
+      "posterShape": "poster",
+      "description": "[Miniserial · 7 odc.]\n\nLegendarny łowca nagród Boba Fett i najemniczka Fennec Shand przybywają na pustynną planetę Tatooine w celu przejęcia władzy nad terenami rządzonymi niegdyś przez Jabbę Hutta i jego syndykat.",
+      "poster": "https://image.tmdb.org/t/p/w500/3O9yi5tEE9oUSFRXk1JMDLXHQW9.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/sjx6zjQI2dLGtEL0HGWsnq6UyLU.jpg",
+      "releaseInfo": "2021",
+      "imdbRating": "7.1",
+      "genres": [
+        "Akcja i Przygoda",
+        "Sci-Fi & Fantasy"
+      ]
+    },
+    {
       "id": "tt33204697",
       "type": "series",
       "name": "Ukryty poziom",
@@ -368,21 +366,6 @@
         "Animacja",
         "Sci-Fi & Fantasy",
         "Akcja i Przygoda"
-      ]
-    },
-    {
-      "id": "tt13668894",
-      "type": "series",
-      "name": "Księga Boby Fetta",
-      "posterShape": "poster",
-      "description": "[Miniserial · 7 odc.]\n\nLegendarny łowca nagród Boba Fett i najemniczka Fennec Shand przybywają na pustynną planetę Tatooine w celu przejęcia władzy nad terenami rządzonymi niegdyś przez Jabbę Hutta i jego syndykat.",
-      "poster": "https://image.tmdb.org/t/p/w500/3O9yi5tEE9oUSFRXk1JMDLXHQW9.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/sjx6zjQI2dLGtEL0HGWsnq6UyLU.jpg",
-      "releaseInfo": "2021",
-      "imdbRating": "7.1",
-      "genres": [
-        "Akcja i Przygoda",
-        "Sci-Fi & Fantasy"
       ]
     },
     {

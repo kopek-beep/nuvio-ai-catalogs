@@ -1,37 +1,6 @@
 {
   "metas": [
     {
-      "id": "tt0078748",
-      "type": "movie",
-      "name": "Obcy: 8 pasażer Nostromo",
-      "posterShape": "poster",
-      "description": "✨ AI Pick: Kultowy, klaustrofobiczny horror sci-fi o walce o przetrwanie w surowych warunkach.\n\nW pierwszym rozdziale przerażającej sagi \"Obcy\", załoga statku Nostromo odpowiada na sygnał wołania o pomoc pochodzący z opustoszałej planety i odkrywa śmiercionośną formę życia, która wykorzystuje ludzkie ciało do swego rozwoju. Teraz wszy",
-      "poster": "https://image.tmdb.org/t/p/w500/nJmcM3Kw0vOeaErYu9pIzKs9ZRW.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/gZbcm1ADEXuxs1TsBVOBdk4heGI.jpg",
-      "releaseInfo": "1979",
-      "imdbRating": "8.4",
-      "genres": [
-        "Horror",
-        "Sci-Fi"
-      ]
-    },
-    {
-      "id": "tt0482571",
-      "type": "movie",
-      "name": "Prestiż",
-      "posterShape": "poster",
-      "description": "✨ AI Pick: Misterny dramat psychologiczny z elementami tajemnicy o obsesyjnej rywalizacji iluzjonistów.\n\nTajemnicza opowieść o dwóch iluzjonistach między którymi rodzi się zażarta rywalizacja, która przeradza się w wojnę na sztuczki i nieposkromione pragnienie odkrycia tajemnic zawodowych rywala. Gdy nadchodzi chwila konfrontacji obu bohaterów",
-      "poster": "https://image.tmdb.org/t/p/w500/osBXpsFTRtpXpnxo81XRceymWNj.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/qc9zR02j2apoEwMdptMYBoAFYUC.jpg",
-      "releaseInfo": "2006",
-      "imdbRating": "8.5",
-      "genres": [
-        "Dramat",
-        "Tajemnica",
-        "Sci-Fi"
-      ]
-    },
-    {
       "id": "tt1375666",
       "type": "movie",
       "name": "Incepcja",
@@ -45,6 +14,69 @@
         "Akcja",
         "Sci-Fi",
         "Kryminał"
+      ]
+    },
+    {
+      "id": "tt0482571",
+      "type": "movie",
+      "name": "Prestiż",
+      "posterShape": "poster",
+      "description": "Tajemnicza opowieść o dwóch iluzjonistach między którymi rodzi się zażarta rywalizacja, która przeradza się w wojnę na sztuczki i nieposkromione pragnienie odkrycia tajemnic zawodowych rywala. Gdy nadchodzi chwila konfrontacji obu bohaterów",
+      "poster": "https://image.tmdb.org/t/p/w500/osBXpsFTRtpXpnxo81XRceymWNj.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/qc9zR02j2apoEwMdptMYBoAFYUC.jpg",
+      "releaseInfo": "2006",
+      "imdbRating": "8.5",
+      "genres": [
+        "Dramat",
+        "Tajemnica",
+        "Sci-Fi"
+      ]
+    },
+    {
+      "id": "tt0078748",
+      "type": "movie",
+      "name": "Obcy: 8 pasażer Nostromo",
+      "posterShape": "poster",
+      "description": "W pierwszym rozdziale przerażającej sagi \"Obcy\", załoga statku Nostromo odpowiada na sygnał wołania o pomoc pochodzący z opustoszałej planety i odkrywa śmiercionośną formę życia, która wykorzystuje ludzkie ciało do swego rozwoju. Teraz wszy",
+      "poster": "https://image.tmdb.org/t/p/w500/nJmcM3Kw0vOeaErYu9pIzKs9ZRW.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/gZbcm1ADEXuxs1TsBVOBdk4heGI.jpg",
+      "releaseInfo": "1979",
+      "imdbRating": "8.4",
+      "genres": [
+        "Horror",
+        "Sci-Fi"
+      ]
+    },
+    {
+      "id": "tt0062622",
+      "type": "movie",
+      "name": "2001: Odyseja kosmiczna",
+      "posterShape": "poster",
+      "description": "\"2001: Odyseja kosmiczna\" to wyprawa w krainę jutra, mapa ludzkiego przeznaczenia, droga do nieskończoności i fascynująca opowieść o starciu człowieka z maszyną - arcydzieło sztuki filmowej, które wyróżniono Oscarem za efekty specjalne. Ins",
+      "poster": "https://image.tmdb.org/t/p/w500/z5m9wsdN9qDP3zrxAiB76Zmui1q.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/w5IDXtifKntw0ajv2co7jFlTQDM.jpg",
+      "releaseInfo": "1968",
+      "imdbRating": "8.3",
+      "genres": [
+        "Sci-Fi",
+        "Tajemnica",
+        "Przygodowy"
+      ]
+    },
+    {
+      "id": "tt0088763",
+      "type": "movie",
+      "name": "Powrót do przyszłości",
+      "posterShape": "poster",
+      "description": "Połowa lat 80, miasteczko Hill Valley... Młody, sympatyczny Marty (Michael J. Fox) przyjaźni się z pewnym osobliwym, starszym człowiekiem, doktorem Emmetem Brownem (Christopher Lloyd). Kiedy Marty przenosi się w czasie za pomocą wehikułu cz",
+      "poster": "https://image.tmdb.org/t/p/w500/2fEoQxuMRzebtqwHICuyM6B0HTH.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/qskzmLTbarKnXDbo2HRj4NJ3vcW.jpg",
+      "releaseInfo": "1985",
+      "imdbRating": "8.5",
+      "genres": [
+        "Przygodowy",
+        "Komedia",
+        "Sci-Fi"
       ]
     },
     {
@@ -78,22 +110,6 @@
       ]
     },
     {
-      "id": "tt0062622",
-      "type": "movie",
-      "name": "2001: Odyseja kosmiczna",
-      "posterShape": "poster",
-      "description": "\"2001: Odyseja kosmiczna\" to wyprawa w krainę jutra, mapa ludzkiego przeznaczenia, droga do nieskończoności i fascynująca opowieść o starciu człowieka z maszyną - arcydzieło sztuki filmowej, które wyróżniono Oscarem za efekty specjalne. Ins",
-      "poster": "https://image.tmdb.org/t/p/w500/z5m9wsdN9qDP3zrxAiB76Zmui1q.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/w5IDXtifKntw0ajv2co7jFlTQDM.jpg",
-      "releaseInfo": "1968",
-      "imdbRating": "8.3",
-      "genres": [
-        "Sci-Fi",
-        "Tajemnica",
-        "Przygodowy"
-      ]
-    },
-    {
       "id": "tt0076759",
       "type": "movie",
       "name": "Gwiezdne wojny",
@@ -102,42 +118,10 @@
       "poster": "https://image.tmdb.org/t/p/w500/A9GSgK58GgzllTIi7eZ2BjqvOwF.jpg",
       "background": "https://image.tmdb.org/t/p/w1280/zqkmTXzjkAgXmEWLRsY4UpTWCeo.jpg",
       "releaseInfo": "1977",
-      "imdbRating": "8.6",
-      "genres": [
-        "Przygodowy",
-        "Akcja",
-        "Sci-Fi"
-      ]
-    },
-    {
-      "id": "tt0371746",
-      "type": "movie",
-      "name": "Iron Man",
-      "posterShape": "poster",
-      "description": "\"Iron Man\" to historia miliardera, przemysłowca i genialnego wynalazcy Tony’ego Starka (Robert Downey Jr.), szefa Stark Industries, głównego dostawcy broni dla rządu USA. Beztroski styl życia Tony’ego zmienia się na zawsze, kiedy po testach",
-      "poster": "https://image.tmdb.org/t/p/w500/78lPtwv72eTNqFW9COBYI0dWDJa.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/cKvDv2LpwVEqbdXWoQl4XgGN6le.jpg",
-      "releaseInfo": "2008",
-      "imdbRating": "7.9",
-      "genres": [
-        "Akcja",
-        "Sci-Fi",
-        "Przygodowy"
-      ]
-    },
-    {
-      "id": "tt0088763",
-      "type": "movie",
-      "name": "Powrót do przyszłości",
-      "posterShape": "poster",
-      "description": "Połowa lat 80, miasteczko Hill Valley... Młody, sympatyczny Marty (Michael J. Fox) przyjaźni się z pewnym osobliwym, starszym człowiekiem, doktorem Emmetem Brownem (Christopher Lloyd). Kiedy Marty przenosi się w czasie za pomocą wehikułu cz",
-      "poster": "https://image.tmdb.org/t/p/w500/2fEoQxuMRzebtqwHICuyM6B0HTH.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/qskzmLTbarKnXDbo2HRj4NJ3vcW.jpg",
-      "releaseInfo": "1985",
       "imdbRating": "8.5",
       "genres": [
         "Przygodowy",
-        "Komedia",
+        "Akcja",
         "Sci-Fi"
       ]
     },
@@ -156,22 +140,6 @@
         "Sci-Fi",
         "Kryminał",
         "Tajemnica"
-      ]
-    },
-    {
-      "id": "tt34890576",
-      "type": "movie",
-      "name": "Clayface",
-      "posterShape": "poster",
-      "description": "„Clayface” ukazuje przerażającą przemianę mężczyzny z wschodzącej gwiazdy Hollywood w oszpeconą ofiarę szukającą zemsty, w historii, która zgłębia utratę człowieczeństwa i zniszczenie wynikające z wszechogarniającej obsesji.",
-      "poster": "https://image.tmdb.org/t/p/w500/9l1NuFjel2j89hiuiJbsxfblqjy.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/egKlexikp6Gty2xgd7TacPnS3oF.jpg",
-      "releaseInfo": "2026",
-      "imdbRating": "7.3",
-      "genres": [
-        "Horror",
-        "Thriller",
-        "Sci-Fi"
       ]
     },
     {
@@ -272,22 +240,6 @@
       ]
     },
     {
-      "id": "tt0088247",
-      "type": "movie",
-      "name": "Elektroniczny morderca",
-      "posterShape": "poster",
-      "description": "W roku 2029 Ziemię opanowują gigantyczne super-komputery dążące do zagłady całego rodzaju ludzkiego. Wysyłają w przeszłość niezniszczalnego cyborga, - Terminatora, - by zabił Sarę Connor, kobietę której nienarodzony jeszcze syn ma stać się",
-      "poster": "https://image.tmdb.org/t/p/w500/ipUwhiE1gR2vZ6wmUyWd8PSWtY5.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/ffdqHMWkh1h9MABwIfbfRJhgFW6.jpg",
-      "releaseInfo": "1984",
-      "imdbRating": "8.1",
-      "genres": [
-        "Akcja",
-        "Thriller",
-        "Sci-Fi"
-      ]
-    },
-    {
       "id": "tt3659388",
       "type": "movie",
       "name": "Marsjanin",
@@ -301,6 +253,22 @@
         "Sci-Fi",
         "Dramat",
         "Przygodowy"
+      ]
+    },
+    {
+      "id": "tt0088247",
+      "type": "movie",
+      "name": "Elektroniczny morderca",
+      "posterShape": "poster",
+      "description": "W roku 2029 Ziemię opanowują gigantyczne super-komputery dążące do zagłady całego rodzaju ludzkiego. Wysyłają w przeszłość niezniszczalnego cyborga, - Terminatora, - by zabił Sarę Connor, kobietę której nienarodzony jeszcze syn ma stać się",
+      "poster": "https://image.tmdb.org/t/p/w500/ipUwhiE1gR2vZ6wmUyWd8PSWtY5.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/ffdqHMWkh1h9MABwIfbfRJhgFW6.jpg",
+      "releaseInfo": "1984",
+      "imdbRating": "8.1",
+      "genres": [
+        "Akcja",
+        "Thriller",
+        "Sci-Fi"
       ]
     },
     {
@@ -384,18 +352,18 @@
       ]
     },
     {
-      "id": "tt10545296",
+      "id": "tt0087182",
       "type": "movie",
-      "name": "Igrzyska śmierci: Ballada ptaków i węży",
+      "name": "Diuna",
       "posterShape": "poster",
-      "description": "Dziesiąte Głodowe Igrzyska. Osiemnastoletni Coriolanus Snow chce skorzystać z szansy, jaką daje rola mentora. Jego potężny niegdyś ród podupadł i przyszłość chłopaka zależy od tego, czy zdoła pokonać konkurentów. Tyle że fortuna mu nie sprz",
-      "poster": "https://image.tmdb.org/t/p/w500/hTm3t6aSH4EC5Woisnwp8wjcEKQ.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/bk1TitfD4YIGrM6AvljonMCtfnl.jpg",
-      "releaseInfo": "2023",
-      "imdbRating": "6.6",
+      "description": "Rok 10 191. Imperator przekazuj rodowi Atrydów planetę Dune. Jedyne źródło Przyprawy, substancji pozwalającej na podróż międzygwiezdną. Nie podoba się to Baronowi rodu Harkonnen, który do tej pory trzymał pieczę nad planetą. Tuż po przeprow",
+      "poster": "https://image.tmdb.org/t/p/w500/Acw3zv7VthjW5upasibyTR2G409.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/5wJ2tckpvwcxGCAgZiccodwEJpf.jpg",
+      "releaseInfo": "1984",
+      "imdbRating": "6.2",
       "genres": [
-        "Sci-Fi",
         "Akcja",
+        "Sci-Fi",
         "Przygodowy"
       ]
     },
@@ -413,22 +381,6 @@
         "Akcja",
         "Przygodowy",
         "Sci-Fi"
-      ]
-    },
-    {
-      "id": "tt0087182",
-      "type": "movie",
-      "name": "Diuna",
-      "posterShape": "poster",
-      "description": "Rok 10 191. Imperator przekazuj rodowi Atrydów planetę Dune. Jedyne źródło Przyprawy, substancji pozwalającej na podróż międzygwiezdną. Nie podoba się to Baronowi rodu Harkonnen, który do tej pory trzymał pieczę nad planetą. Tuż po przeprow",
-      "poster": "https://image.tmdb.org/t/p/w500/Acw3zv7VthjW5upasibyTR2G409.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/5wJ2tckpvwcxGCAgZiccodwEJpf.jpg",
-      "releaseInfo": "1984",
-      "imdbRating": "6.2",
-      "genres": [
-        "Akcja",
-        "Sci-Fi",
-        "Przygodowy"
       ]
     },
     {

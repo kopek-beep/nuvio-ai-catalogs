@@ -5,7 +5,7 @@
       "type": "movie",
       "name": "Gorączka",
       "posterShape": "poster",
-      "description": "✨ AI Pick: Perfekcyjnie zrealizowany dramat kryminalny o starciu dwóch zdeterminowanych profesjonalistów.\n\nKiedy Al Pacino i Robert De Niro wyrównują rachunki, \"Gorączka\" gwałtownie wzrasta. Film w reżyserii i na podstawie scenariusza Michaela Manna składa się z niesamowitych ujęć, w których scenę napadu na bank Mike Clark z \"USA Today\" nazwał \"",
+      "description": "✨ AI Pick: Arcydzieło kina kryminalnego: perfekcyjnie zaplanowane napady, psychologiczna głębia i pojedynek gigantów.\n\nKiedy Al Pacino i Robert De Niro wyrównują rachunki, \"Gorączka\" gwałtownie wzrasta. Film w reżyserii i na podstawie scenariusza Michaela Manna składa się z niesamowitych ujęć, w których scenę napadu na bank Mike Clark z \"USA Today\" nazwał \"",
       "poster": "https://image.tmdb.org/t/p/w500/ksc8jAUScgrtXomBPnoXLlktEV.jpg",
       "background": "https://image.tmdb.org/t/p/w1280/uI22JkEMediWyiRqhllNqeeGtW0.jpg",
       "releaseInfo": "1995",
@@ -21,7 +21,7 @@
       "type": "movie",
       "name": "Szklana pułapka",
       "posterShape": "poster",
-      "description": "✨ AI Pick: Klasyczny, trzymający w napięciu film akcji osadzony w świątecznej scenerii.\n\nNakatomi Plaza, Los Angeles. Trwa gwiazdkowe przyjęcie dla pracowników Nakatomi Corporation. Radosny nastrój zmienia się w paraliżujący strach, kiedy w ciągu kilku minut budynek zostaje opanowany przez grupę terrorystów z Hansem Gruberem (A",
+      "description": "✨ AI Pick: Wzorcowe, twarde kino akcji osadzone w wigilijny wieczór, pełne bezkompromisowej walki z terrorystami.\n\nNakatomi Plaza, Los Angeles. Trwa gwiazdkowe przyjęcie dla pracowników Nakatomi Corporation. Radosny nastrój zmienia się w paraliżujący strach, kiedy w ciągu kilku minut budynek zostaje opanowany przez grupę terrorystów z Hansem Gruberem (A",
       "poster": "https://image.tmdb.org/t/p/w500/qGQYMBuC3A6s6Jp3tHuDUCk09ZC.jpg",
       "background": "https://image.tmdb.org/t/p/w1280/uNfsaypC3jeSkNhN2ulMEE5926.jpg",
       "releaseInfo": "1988",
@@ -48,18 +48,18 @@
       ]
     },
     {
-      "id": "tt0133093",
+      "id": "tt0082971",
       "type": "movie",
-      "name": "Matrix",
+      "name": "Indiana Jones i poszukiwacze zaginionej Arki",
       "posterShape": "poster",
-      "description": "Thomas Anderson wiedzie podwójne życie - na co dzień pracuje w koncernie Meta Cortechs jako programista, prywatnie jest genialnym hackerem, działającym pod nickiem Neo. Pewnego dnia nawiązuje z nim kontakt tajemniczy Morfeusz - człowiek, kt",
-      "poster": "https://image.tmdb.org/t/p/w500/xiCMLkZOVlxFbvWJMHuf4FJvnuX.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/bFrAd2tAgmuS81EOSrNobqZ0eks.jpg",
-      "releaseInfo": "1999",
-      "imdbRating": "8.7",
+      "description": "Dr. Indiana Jones (Harrison Ford) jest archeologiem, który łączy wykłady uniwersyteckie z ekspedycjami badawczymi. Właśnie powrócił z ostatniej, w trakcie której odniósł porażkę w rywalizacji z naukowcem pracującym dla nazistów. Nie dane je",
+      "poster": "https://image.tmdb.org/t/p/w500/bvDtNNt9skWNip11BNtHZHICDX2.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/zPACwR32amTNvzId9qyapCWXYDJ.jpg",
+      "releaseInfo": "1981",
+      "imdbRating": "8.4",
       "genres": [
-        "Akcja",
-        "Sci-Fi"
+        "Przygodowy",
+        "Akcja"
       ]
     },
     {
@@ -76,6 +76,21 @@
         "Dramat",
         "Kryminał",
         "Akcja"
+      ]
+    },
+    {
+      "id": "tt0133093",
+      "type": "movie",
+      "name": "Matrix",
+      "posterShape": "poster",
+      "description": "Thomas Anderson wiedzie podwójne życie - na co dzień pracuje w koncernie Meta Cortechs jako programista, prywatnie jest genialnym hackerem, działającym pod nickiem Neo. Pewnego dnia nawiązuje z nim kontakt tajemniczy Morfeusz - człowiek, kt",
+      "poster": "https://image.tmdb.org/t/p/w500/xiCMLkZOVlxFbvWJMHuf4FJvnuX.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/bFrAd2tAgmuS81EOSrNobqZ0eks.jpg",
+      "releaseInfo": "1999",
+      "imdbRating": "8.7",
+      "genres": [
+        "Akcja",
+        "Sci-Fi"
       ]
     },
     {
@@ -103,44 +118,11 @@
       "poster": "https://image.tmdb.org/t/p/w500/A9GSgK58GgzllTIi7eZ2BjqvOwF.jpg",
       "background": "https://image.tmdb.org/t/p/w1280/zqkmTXzjkAgXmEWLRsY4UpTWCeo.jpg",
       "releaseInfo": "1977",
-      "imdbRating": "8.6",
+      "imdbRating": "8.5",
       "genres": [
         "Przygodowy",
         "Akcja",
         "Sci-Fi"
-      ]
-    },
-    {
-      "id": "tt0371746",
-      "type": "movie",
-      "name": "Iron Man",
-      "posterShape": "poster",
-      "description": "\"Iron Man\" to historia miliardera, przemysłowca i genialnego wynalazcy Tony’ego Starka (Robert Downey Jr.), szefa Stark Industries, głównego dostawcy broni dla rządu USA. Beztroski styl życia Tony’ego zmienia się na zawsze, kiedy po testach",
-      "poster": "https://image.tmdb.org/t/p/w500/78lPtwv72eTNqFW9COBYI0dWDJa.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/cKvDv2LpwVEqbdXWoQl4XgGN6le.jpg",
-      "releaseInfo": "2008",
-      "imdbRating": "7.9",
-      "genres": [
-        "Akcja",
-        "Sci-Fi",
-        "Przygodowy"
-      ]
-    },
-    {
-      "id": "tt14948432",
-      "type": "movie",
-      "name": "Czerwona jedynka",
-      "posterShape": "poster",
-      "description": "Kiedy Święty Mikołaj – kryptonim: CZERWONA JEDYNKA – zostaje porwany, szef ochrony bieguna północnego musi podjąć współpracę z owianym najgorszą na świecie sławą łowcą nagród. Ich pełne akcji zadanie zabierze ich w podróż po świecie, a wszy",
-      "poster": "https://image.tmdb.org/t/p/w500/8xfBpl0zisD9wgEvJ1o1egHx5Ep.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/rOmUuQEZfPXglwFs5ELLLUDKodL.jpg",
-      "releaseInfo": "2024",
-      "imdbRating": "6.2",
-      "genres": [
-        "Akcja",
-        "Przygodowy",
-        "Komedia",
-        "Fantasy"
       ]
     },
     {
@@ -157,21 +139,6 @@
         "Animacja",
         "Przygodowy",
         "Fantasy",
-        "Akcja"
-      ]
-    },
-    {
-      "id": "tt0082971",
-      "type": "movie",
-      "name": "Indiana Jones i poszukiwacze zaginionej Arki",
-      "posterShape": "poster",
-      "description": "Dr. Indiana Jones (Harrison Ford) jest archeologiem, który łączy wykłady uniwersyteckie z ekspedycjami badawczymi. Właśnie powrócił z ostatniej, w trakcie której odniósł porażkę w rywalizacji z naukowcem pracującym dla nazistów. Nie dane je",
-      "poster": "https://image.tmdb.org/t/p/w500/bvDtNNt9skWNip11BNtHZHICDX2.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/zPACwR32amTNvzId9qyapCWXYDJ.jpg",
-      "releaseInfo": "1981",
-      "imdbRating": "8.4",
-      "genres": [
-        "Przygodowy",
         "Akcja"
       ]
     },
@@ -257,22 +224,6 @@
       ]
     },
     {
-      "id": "tt31349844",
-      "type": "movie",
-      "name": "Runner",
-      "posterShape": "poster",
-      "description": "Hank Malone, były żołnierz przyzwyczajony do realizowania najtrudniejszych zadań, otrzymuje pozornie prostą misję: dostarczyć zdrową wątrobę potrzebną do pilnego przeszczepu siedmioletniej dziewczynki. Wraz z nieoczekiwanym partnerem Benem",
-      "poster": "https://image.tmdb.org/t/p/w500/fIwdJQM6xKnKPi0TeN3ubtqHJCS.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/npXZNWjOEYrqdMDPQ11SGBrXqAG.jpg",
-      "releaseInfo": "2026",
-      "imdbRating": "6.2",
-      "genres": [
-        "Akcja",
-        "Komedia",
-        "Thriller"
-      ]
-    },
-    {
       "id": "tt0499549",
       "type": "movie",
       "name": "Avatar",
@@ -289,19 +240,34 @@
       ]
     },
     {
-      "id": "tt0088247",
+      "id": "tt0086250",
       "type": "movie",
-      "name": "Elektroniczny morderca",
+      "name": "Człowiek z blizną",
       "posterShape": "poster",
-      "description": "W roku 2029 Ziemię opanowują gigantyczne super-komputery dążące do zagłady całego rodzaju ludzkiego. Wysyłają w przeszłość niezniszczalnego cyborga, - Terminatora, - by zabił Sarę Connor, kobietę której nienarodzony jeszcze syn ma stać się",
-      "poster": "https://image.tmdb.org/t/p/w500/ipUwhiE1gR2vZ6wmUyWd8PSWtY5.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/ffdqHMWkh1h9MABwIfbfRJhgFW6.jpg",
-      "releaseInfo": "1984",
-      "imdbRating": "8.1",
+      "description": "Al Pacino w roli niezapomnianego Tony’ego Montany, jednego z najbardziej bezwzględnych gangsterów w historii kina. Wyreżyserowany przez Briana De Palmę i wyprodukowany przez Martina Bergmana (twórcy filmowej wersji legendarnego \"Ojca chrzes",
+      "poster": "https://image.tmdb.org/t/p/w500/en0c1qbCGC0WEBviAhGfmlyJjIH.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/cCvp5Sni75agCtyJkNOMapORUQV.jpg",
+      "releaseInfo": "1983",
+      "imdbRating": "8.3",
       "genres": [
         "Akcja",
-        "Thriller",
-        "Sci-Fi"
+        "Kryminał",
+        "Dramat"
+      ]
+    },
+    {
+      "id": "tt0266697",
+      "type": "movie",
+      "name": "Kill Bill",
+      "posterShape": "poster",
+      "description": "Panna Młoda (Uma Thurman), należąca niegdyś do płatnych zabójców, a która obecnie spodziewa się dziecka, zostaje zdradzona w dniu swojego ślubu przez swojego szefa (David Carradine). Cudem unika śmierci, mimo iż została postrzelona w głowę.",
+      "poster": "https://image.tmdb.org/t/p/w500/v7TaX8kXMXs5yFFGR41guUDNcnB.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/iffzIhuLAO38Po6sh1s6ZEVwlNL.jpg",
+      "releaseInfo": "2003",
+      "imdbRating": "8.2",
+      "genres": [
+        "Akcja",
+        "Kryminał"
       ]
     },
     {
@@ -337,19 +303,19 @@
       ]
     },
     {
-      "id": "tt5950044",
+      "id": "tt0088247",
       "type": "movie",
-      "name": "Superman",
+      "name": "Elektroniczny morderca",
       "posterShape": "poster",
-      "description": "Superman, dziennikarz z Metropolis, wyrusza w podróż, aby pogodzić swoje kryptońskie dziedzictwo z ludzkim wychowaniem jako Clark Kent.",
-      "poster": "https://image.tmdb.org/t/p/w500/g2e0gcSTFcyPkBqs3vKK1YpqBsy.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/uSB5Qjieirfvy5nUoCyWaGzOizY.jpg",
-      "releaseInfo": "2025",
-      "imdbRating": "7.0",
+      "description": "W roku 2029 Ziemię opanowują gigantyczne super-komputery dążące do zagłady całego rodzaju ludzkiego. Wysyłają w przeszłość niezniszczalnego cyborga, - Terminatora, - by zabił Sarę Connor, kobietę której nienarodzony jeszcze syn ma stać się",
+      "poster": "https://image.tmdb.org/t/p/w500/ipUwhiE1gR2vZ6wmUyWd8PSWtY5.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/ffdqHMWkh1h9MABwIfbfRJhgFW6.jpg",
+      "releaseInfo": "1984",
+      "imdbRating": "8.1",
       "genres": [
-        "Sci-Fi",
-        "Przygodowy",
-        "Akcja"
+        "Akcja",
+        "Thriller",
+        "Sci-Fi"
       ]
     },
     {
@@ -365,6 +331,22 @@
       "genres": [
         "Przygodowy",
         "Fantasy",
+        "Akcja"
+      ]
+    },
+    {
+      "id": "tt5950044",
+      "type": "movie",
+      "name": "Superman",
+      "posterShape": "poster",
+      "description": "Superman, dziennikarz z Metropolis, wyrusza w podróż, aby pogodzić swoje kryptońskie dziedzictwo z ludzkim wychowaniem jako Clark Kent.",
+      "poster": "https://image.tmdb.org/t/p/w500/g2e0gcSTFcyPkBqs3vKK1YpqBsy.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/uSB5Qjieirfvy5nUoCyWaGzOizY.jpg",
+      "releaseInfo": "2025",
+      "imdbRating": "7.0",
+      "genres": [
+        "Sci-Fi",
+        "Przygodowy",
         "Akcja"
       ]
     },
@@ -433,38 +415,6 @@
       ]
     },
     {
-      "id": "tt1211837",
-      "type": "movie",
-      "name": "Doktor Strange",
-      "posterShape": "poster",
-      "description": "‌Stephen Strange (Benedict Cumberbatch) jest aroganckim i ambitnym neurochirurgiem. Jego życie wywraca się do góry nogami, gdy w wypadku samochodowym doznaje kontuzji rąk. Po nieudanych próbach wyleczenia szuka porady u Jonathana (Benjamin",
-      "poster": "https://image.tmdb.org/t/p/w500/xo3HkJBvxqPUpPzTlRte7ThDBp9.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/kkoiH8ZWxJ9WSAjOadGtuHUQxbm.jpg",
-      "releaseInfo": "2016",
-      "imdbRating": "7.5",
-      "genres": [
-        "Fantasy",
-        "Przygodowy",
-        "Akcja"
-      ]
-    },
-    {
-      "id": "tt0086250",
-      "type": "movie",
-      "name": "Człowiek z blizną",
-      "posterShape": "poster",
-      "description": "Al Pacino w roli niezapomnianego Tony’ego Montany, jednego z najbardziej bezwzględnych gangsterów w historii kina. Wyreżyserowany przez Briana De Palmę i wyprodukowany przez Martina Bergmana (twórcy filmowej wersji legendarnego \"Ojca chrzes",
-      "poster": "https://image.tmdb.org/t/p/w500/en0c1qbCGC0WEBviAhGfmlyJjIH.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/cCvp5Sni75agCtyJkNOMapORUQV.jpg",
-      "releaseInfo": "1983",
-      "imdbRating": "8.3",
-      "genres": [
-        "Akcja",
-        "Kryminał",
-        "Dramat"
-      ]
-    },
-    {
       "id": "tt3480822",
       "type": "movie",
       "name": "Czarna Wdowa",
@@ -481,19 +431,19 @@
       ]
     },
     {
-      "id": "tt10545296",
+      "id": "tt1211837",
       "type": "movie",
-      "name": "Igrzyska śmierci: Ballada ptaków i węży",
+      "name": "Doktor Strange",
       "posterShape": "poster",
-      "description": "Dziesiąte Głodowe Igrzyska. Osiemnastoletni Coriolanus Snow chce skorzystać z szansy, jaką daje rola mentora. Jego potężny niegdyś ród podupadł i przyszłość chłopaka zależy od tego, czy zdoła pokonać konkurentów. Tyle że fortuna mu nie sprz",
-      "poster": "https://image.tmdb.org/t/p/w500/hTm3t6aSH4EC5Woisnwp8wjcEKQ.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/bk1TitfD4YIGrM6AvljonMCtfnl.jpg",
-      "releaseInfo": "2023",
-      "imdbRating": "6.6",
+      "description": "‌Stephen Strange (Benedict Cumberbatch) jest aroganckim i ambitnym neurochirurgiem. Jego życie wywraca się do góry nogami, gdy w wypadku samochodowym doznaje kontuzji rąk. Po nieudanych próbach wyleczenia szuka porady u Jonathana (Benjamin",
+      "poster": "https://image.tmdb.org/t/p/w500/xo3HkJBvxqPUpPzTlRte7ThDBp9.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/kkoiH8ZWxJ9WSAjOadGtuHUQxbm.jpg",
+      "releaseInfo": "2016",
+      "imdbRating": "7.5",
       "genres": [
-        "Sci-Fi",
-        "Akcja",
-        "Przygodowy"
+        "Fantasy",
+        "Przygodowy",
+        "Akcja"
       ]
     },
     {
@@ -513,22 +463,6 @@
       ]
     },
     {
-      "id": "tt30825738",
-      "type": "movie",
-      "name": "Gwiezdne wojny: Mandalorian i Grogu",
-      "posterShape": "poster",
-      "description": "Złowieszcze Imperium upadło, a imperialni watażkowie rozpierzchli się po Galaktyce. Kiełkująca Nowa Republika pragnie ochronić wszystko, o co walczyła Rebelia. Werbuje więc legendarnego łowcę nagród, Mandalorianina Din Djarina i jego młodeg",
-      "poster": "https://image.tmdb.org/t/p/w500/ftHUyDqg1LGQhcvj4mWKuXnXpZO.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/ysLlsAxwgNSxBWHCgTKJrmjxpRQ.jpg",
-      "releaseInfo": "2026",
-      "imdbRating": "6.7",
-      "genres": [
-        "Akcja",
-        "Przygodowy",
-        "Sci-Fi"
-      ]
-    },
-    {
       "id": "tt0087182",
       "type": "movie",
       "name": "Diuna",
@@ -542,6 +476,22 @@
         "Akcja",
         "Sci-Fi",
         "Przygodowy"
+      ]
+    },
+    {
+      "id": "tt30825738",
+      "type": "movie",
+      "name": "Gwiezdne wojny: Mandalorian i Grogu",
+      "posterShape": "poster",
+      "description": "Złowieszcze Imperium upadło, a imperialni watażkowie rozpierzchli się po Galaktyce. Kiełkująca Nowa Republika pragnie ochronić wszystko, o co walczyła Rebelia. Werbuje więc legendarnego łowcę nagród, Mandalorianina Din Djarina i jego młodeg",
+      "poster": "https://image.tmdb.org/t/p/w500/ftHUyDqg1LGQhcvj4mWKuXnXpZO.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/ysLlsAxwgNSxBWHCgTKJrmjxpRQ.jpg",
+      "releaseInfo": "2026",
+      "imdbRating": "6.7",
+      "genres": [
+        "Akcja",
+        "Przygodowy",
+        "Sci-Fi"
       ]
     },
     {

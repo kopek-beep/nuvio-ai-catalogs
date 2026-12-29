@@ -5,7 +5,7 @@
       "type": "movie",
       "name": "Popiół i diament",
       "posterShape": "poster",
-      "description": "✨ AI Pick: Wybitne kino wojenne ukazujące tragizm moralnych wyborów w powojennej Polsce.\n\nMłody akowiec, Maciek Chełmicki, otrzymuje rozkaz zastrzelenia sekretarza KW PPR. Zbieg okoliczności powoduje, że zabija kogoś innego. Spotykając się twarzą w twarz ze swoją ofiarą doznaje szoku. Staje przed koniecznością powtórzenia zamach",
+      "description": "✨ AI Pick: Klasyczne, naturalistyczne kino wojenne z pogłębionym portretem psychologicznym pokolenia.\n\nMłody akowiec, Maciek Chełmicki, otrzymuje rozkaz zastrzelenia sekretarza KW PPR. Zbieg okoliczności powoduje, że zabija kogoś innego. Spotykając się twarzą w twarz ze swoją ofiarą doznaje szoku. Staje przed koniecznością powtórzenia zamach",
       "poster": "https://image.tmdb.org/t/p/w500/66yNLyK66WgySI7sZLXUfa7NRHp.jpg",
       "background": "https://image.tmdb.org/t/p/w1280/1QlZ3Kge4bCH01V3VibxckeVIiu.jpg",
       "releaseInfo": "1958",
@@ -17,27 +17,11 @@
       ]
     },
     {
-      "id": "tt0099949",
-      "type": "movie",
-      "name": "Korczak",
-      "posterShape": "poster",
-      "description": "✨ AI Pick: Poruszający dramat wojenny o odwadze i najtrudniejszych wyborach moralnych w obliczu zagłady.\n\nJanusz Korczak przed wojną znany był głównie dzięki swym audycjom radiowym. Gdy w 1936 roku jego program został zdjęty z anteny, doktor poświęcił się całkowicie opiece nad sierotami. Gdy wybuchła wojna Korczak znalazł się w warszawskim getc",
-      "poster": "https://image.tmdb.org/t/p/w500/oCrjLiap6UXaqqD18s7ZziwJlwV.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/4lV7RWF2XnoWlExYQM0ibfVS4or.jpg",
-      "releaseInfo": "1990",
-      "imdbRating": "7.4",
-      "genres": [
-        "Dramat",
-        "Historyczny",
-        "Wojenny"
-      ]
-    },
-    {
       "id": "tt0050585",
       "type": "movie",
       "name": "Kanał",
       "posterShape": "poster",
-      "description": "✨ AI Pick: Wstrząsający, naturalistyczny obraz walki o przetrwanie w kanałach ogarniętej powstaniem Warszawy.\n\nPowstanie Warszawskie. Tragiczne losy żołnierzy oddziału AK, którzy z pozycji na Mokotowie usiłują przedostać się kanałami do walczącego jeszcze Śródmieścia. Wszystkich czeka śmierć. Dowódca \"Zadra\" wraca do kanału, bo oszukany przez tchórz",
+      "description": "✨ AI Pick: Wstrząsający obraz Powstania Warszawskiego przesiąknięty brudną estetyką i beznadzieją.\n\nPowstanie Warszawskie. Tragiczne losy żołnierzy oddziału AK, którzy z pozycji na Mokotowie usiłują przedostać się kanałami do walczącego jeszcze Śródmieścia. Wszystkich czeka śmierć. Dowódca \"Zadra\" wraca do kanału, bo oszukany przez tchórz",
       "poster": "https://image.tmdb.org/t/p/w500/xQ8yk1V4Z2EwEtoAUdwOExCp02B.jpg",
       "background": "https://image.tmdb.org/t/p/w1280/kfuJtNiY3aevZHzSMA007pbVWqH.jpg",
       "releaseInfo": "1957",
@@ -52,7 +36,7 @@
       "type": "movie",
       "name": "Austeria",
       "posterShape": "poster",
-      "description": "Akcja filmu, rozgrywa się latem 1914 roku, w momencie wybuchu I wojny światowej. W przydrożnej karczmie prowadzonej przez Taga, kryje się grupą chasydów, uciekających ze swym cadykiem prze nadciągającym oddziałem Kozaków. Nie może ustrzec i",
+      "description": "✨ AI Pick: Gorzka epopeja wojenna osadzona w unikalnych realiach schyłku dawnego świata.\n\nAkcja filmu, rozgrywa się latem 1914 roku, w momencie wybuchu I wojny światowej. W przydrożnej karczmie prowadzonej przez Taga, kryje się grupą chasydów, uciekających ze swym cadykiem prze nadciągającym oddziałem Kozaków. Nie może ustrzec i",
       "poster": "https://image.tmdb.org/t/p/w500/w1wtxV7MWCnsTEqahwiADEu4z52.jpg",
       "background": "https://image.tmdb.org/t/p/w1280/zeQmHiZRZosE6XXp3X15zCakqRb.jpg",
       "releaseInfo": "1983",
@@ -128,6 +112,22 @@
       ]
     },
     {
+      "id": "tt10136434",
+      "type": "movie",
+      "name": "Zieja",
+      "posterShape": "poster",
+      "description": "Lata 70. XX w. Funkcjonariusz Urzędu Bezpieczeństwa Grosicki przesłuchuje księdza Jana Zieję, charyzmatycznego kapłana, współorganizatora Komitetu Obrony Robotników. Grosicki chce nakłonić duchownego do współpracy z aparatem bezpieczeństwa.",
+      "poster": "https://image.tmdb.org/t/p/w500/hASqMNs7fhZko6kFUpXNBpLzgVJ.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/29KIUtlROWJgsZ5ikUkzfin73Nn.jpg",
+      "releaseInfo": "2020",
+      "imdbRating": "5.8",
+      "genres": [
+        "Dramat",
+        "Wojenny",
+        "Historyczny"
+      ]
+    },
+    {
       "id": "tt0053465",
       "type": "movie",
       "name": "Zamach",
@@ -143,22 +143,6 @@
       ]
     },
     {
-      "id": "tt6712374",
-      "type": "movie",
-      "name": "Kamerdyner",
-      "posterShape": "poster",
-      "description": "Mateusz, nisko urodzony i wychowany wśród arystokratów sierota cierpi z powodu zakazanej miłości, podczas gdy trzy narody walczą o kontrolę nad jego okolicą na przestrzeni 40 lat.",
-      "poster": "https://image.tmdb.org/t/p/w500/zAvSaKtVWphTUb7OegxgAFgsEoB.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/iRO3LX9fPBTxjhZtM1KikWPf9w.jpg",
-      "releaseInfo": "2018",
-      "imdbRating": "6.2",
-      "genres": [
-        "Historyczny",
-        "Romans",
-        "Wojenny"
-      ]
-    },
-    {
       "id": "tt32869207",
       "type": "movie",
       "name": "Pojedynek",
@@ -171,6 +155,22 @@
       "genres": [
         "Historyczny",
         "Thriller",
+        "Wojenny"
+      ]
+    },
+    {
+      "id": "tt6712374",
+      "type": "movie",
+      "name": "Kamerdyner",
+      "posterShape": "poster",
+      "description": "Mateusz, nisko urodzony i wychowany wśród arystokratów sierota cierpi z powodu zakazanej miłości, podczas gdy trzy narody walczą o kontrolę nad jego okolicą na przestrzeni 40 lat.",
+      "poster": "https://image.tmdb.org/t/p/w500/zAvSaKtVWphTUb7OegxgAFgsEoB.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/iRO3LX9fPBTxjhZtM1KikWPf9w.jpg",
+      "releaseInfo": "2018",
+      "imdbRating": "6.2",
+      "genres": [
+        "Historyczny",
+        "Romans",
         "Wojenny"
       ]
     },
@@ -220,6 +220,22 @@
         "Historyczny",
         "Wojenny",
         "Romans"
+      ]
+    },
+    {
+      "id": "tt39261166",
+      "type": "movie",
+      "name": "33 zdjęcia z getta",
+      "posterShape": "poster",
+      "description": "Historia odkrycia unikalnych zdjęć z powstania w getcie warszawskim w 1943 r., potajemnie wykonanych przez strażaka Leszka Grzywaczewskiego.",
+      "poster": "https://image.tmdb.org/t/p/w500/f4vxsgw0OGWY3GXQwzmirypX9mf.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/yTaTgOkANNCN5AVVBxNKg6KN4q7.jpg",
+      "releaseInfo": "2025",
+      "imdbRating": "6.6",
+      "genres": [
+        "Dokumentalny",
+        "Historyczny",
+        "Wojenny"
       ]
     },
     {

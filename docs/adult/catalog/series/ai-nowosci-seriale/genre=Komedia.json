@@ -5,7 +5,7 @@
       "type": "series",
       "name": "Frisco King",
       "posterShape": "poster",
-      "description": "✨ AI Pick: Surowa opowieść gangsterska o byłym skazańcu budującym bezwzględne imperium przestępcze na przedmieściach.\n\n[W trakcie · 1 sez.]\n\nDoświadczony były skazaniec buduje przestępcze imperium w zamożnym podmiejskim miasteczku.",
+      "description": "✨ AI Pick: Bezwzględny dramat o budowaniu przestępczego imperium na przedmieściach.\n\n[W trakcie · 1 sez.]\n\nDoświadczony były skazaniec buduje przestępcze imperium w zamożnym podmiejskim miasteczku.",
       "poster": "https://image.tmdb.org/t/p/w500/9wNdTWthGpTZZaOBKlO07pK77pU.jpg",
       "background": "https://image.tmdb.org/t/p/w1280/4rBugdmBu7ZgrWnh5Gp5qgwvdQ.jpg",
       "releaseInfo": "2026",
@@ -21,11 +21,11 @@
       "type": "series",
       "name": "Honey",
       "posterShape": "poster",
-      "description": "✨ AI Pick: Zimnowojenna historia szpiegowska w realiach Berlina Wschodniego z nutą czarnego humoru i surowym klimatem.\n\n[Miniserial · 6 odc.]\n\nBerlin Wschodni, 1982 rok. 24-letnia Marta jest tajną agentką MI6, działającą w głębokim zakonspirowaniu. Otoczona przez wrogów i nieustannie narażona na dekonspirację, robi wszystko, by uniknąć wykrycia przez Friedricha Baumana – nowego sz",
+      "description": "✨ AI Pick: Szpiegowska intryga z brudną estetyką Berlina Wschodniego lat 80.\n\n[Miniserial · 6 odc.]\n\nBerlin Wschodni, 1982 rok. 24-letnia Marta jest tajną agentką MI6, działającą w głębokim zakonspirowaniu. Otoczona przez wrogów i nieustannie narażona na dekonspirację, robi wszystko, by uniknąć wykrycia przez Friedricha Baumana – nowego sz",
       "poster": "https://image.tmdb.org/t/p/w500/wKrubUacVFYxSjYBkiZYrgiCjXh.jpg",
       "background": "https://image.tmdb.org/t/p/w1280/aNCRT8I1LTnw8vQSqPoSPWUtLEL.jpg",
       "releaseInfo": "2026",
-      "imdbRating": "6.8",
+      "imdbRating": "6.9",
       "genres": [
         "Komedia",
         "Kryminał"
@@ -36,7 +36,7 @@
       "type": "series",
       "name": "Gutiérrez Is mai neim",
       "posterShape": "poster",
-      "description": "✨ AI Pick: Inteligentna satyra kryminalna zderzająca polityczne śledztwo w sprawie morderstwa z absurdem służb.\n\n[W trakcie · 1 sez.]\n\nDeputy Commissioner Gutierrez competes with the CIA to solve the murder of the Russian Ambassador with his unique style.",
+      "description": "✨ AI Pick: Inteligentna intryga i polityczny konflikt w międzynarodowym gronie.\n\n[W trakcie · 1 sez.]\n\nDeputy Commissioner Gutierrez competes with the CIA to solve the murder of the Russian Ambassador with his unique style.",
       "poster": "https://image.tmdb.org/t/p/w500/piKGYQc6slW2OHtzr6hWdKpfqMT.jpg",
       "background": "https://image.tmdb.org/t/p/w1280/a5BYpkrmhSdHiGrW5IU30PgKAmR.jpg",
       "releaseInfo": "2026",
@@ -44,6 +44,21 @@
       "genres": [
         "Komedia",
         "Dramat"
+      ]
+    },
+    {
+      "id": "tt41559147",
+      "type": "series",
+      "name": "Moria",
+      "posterShape": "poster",
+      "description": "[Miniserial · 8 odc.]\n\nW tej fabularyzowanej opowieści Moria Casán przekształca historię swojego życia w symboliczne widowisko o sławie, kontrowersjach i nieustannym zaczynaniu od nowa.",
+      "poster": "https://image.tmdb.org/t/p/w500/5T0cYK9C5UDVlqYGIYB8hcxq65T.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/wCqQrj4536IkhFlxDSytf4p3H09.jpg",
+      "releaseInfo": "2026",
+      "imdbRating": "6.9",
+      "genres": [
+        "Dramat",
+        "Komedia"
       ]
     },
     {
@@ -77,31 +92,31 @@
       ]
     },
     {
-      "id": "tt37692332",
+      "id": "tt35673115",
       "type": "series",
-      "name": "Prezydent Curtis",
+      "name": "Hollywood Arts",
       "posterShape": "poster",
-      "description": "[W trakcie · 1 sez.]\n\nSerial śledzi prezydenta i jego ekscentryczny zespół, mierzących się z niezwykłymi kryzysami – od dyplomacji po zjawiska paranormalne.",
-      "poster": "https://image.tmdb.org/t/p/w500/l8w8xqeCYH0RFeWqfnHvXj8Xii2.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/yoTP91XZZjSvE2gZgGvwNxVW96w.jpg",
+      "description": "[W trakcie · 1 sez.]\n\nRuszają lekcje w Hollywood Arts. Samozwańcza ikona Trina Vega wraca do szkoły, by poprowadzić nastoletnich artystów chaotyczną i pełną perypetii drogą do sukcesu.",
+      "poster": "https://image.tmdb.org/t/p/w500/xsL1ig6Tyi0j9AZPt23yZprslGS.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/2wjP481Z3G6NlXoUFutN5vcnqzC.jpg",
       "releaseInfo": "2026",
-      "imdbRating": "7.1",
+      "imdbRating": "6.2",
       "genres": [
-        "Animacja",
         "Komedia",
-        "Sci-Fi & Fantasy"
+        "Dramat",
+        "Familijny"
       ]
     },
     {
-      "id": "tt35926686",
+      "id": "tt33081352",
       "type": "series",
-      "name": "It Gets Worse",
+      "name": "Inny świat",
       "posterShape": "poster",
-      "description": "[W trakcie · 1 sez.]\n\nAfter being evicted, dysfunctional besties Ethan, Abi and Sam stumble through their twenties, clinging to friendship as the world falls apart.",
-      "poster": "https://image.tmdb.org/t/p/w500/xm3NMFDjgPRjgCmH5uo3LuVZYBX.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/c5nYh3atmgiUCpvVnS28lYxDopL.jpg",
+      "description": "[W trakcie · 1 sez.]\n\n\"Inny świat\" powraca na kampus Hillman College z nowym pokoleniem studentów i dobrze znanymi bohaterami. W centrum wydarzeń znajduje się Deborah Wayne (Maleah Joi Moon) - najmłodsza córka Whitley i Dwayne'a, wychowana pod troskliwym okiem r",
+      "poster": "https://image.tmdb.org/t/p/w500/mmE4RNbsPOwwRo5rnVRd1IXzgcZ.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/1lVbKPOVjTV02FtLqiPk9F9z1Fh.jpg",
       "releaseInfo": "2026",
-      "imdbRating": "6.6",
+      "imdbRating": "6.7",
       "genres": [
         "Komedia",
         "Dramat"
@@ -122,47 +137,18 @@
       ]
     },
     {
-      "id": "tt41559147",
+      "id": "tt35926686",
       "type": "series",
-      "name": "Moria",
+      "name": "It Gets Worse",
       "posterShape": "poster",
-      "description": "[Miniserial · 8 odc.]\n\nW tej fabularyzowanej opowieści Moria Casán przekształca historię swojego życia w symboliczne widowisko o sławie, kontrowersjach i nieustannym zaczynaniu od nowa.",
-      "poster": "https://image.tmdb.org/t/p/w500/5T0cYK9C5UDVlqYGIYB8hcxq65T.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/wCqQrj4536IkhFlxDSytf4p3H09.jpg",
+      "description": "[W trakcie · 1 sez.]\n\nAfter being evicted, dysfunctional besties Ethan, Abi and Sam stumble through their twenties, clinging to friendship as the world falls apart.",
+      "poster": "https://image.tmdb.org/t/p/w500/xm3NMFDjgPRjgCmH5uo3LuVZYBX.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/c5nYh3atmgiUCpvVnS28lYxDopL.jpg",
       "releaseInfo": "2026",
-      "imdbRating": "6.9",
-      "genres": [
-        "Dramat",
-        "Komedia"
-      ]
-    },
-    {
-      "id": "tt33078239",
-      "type": "series",
-      "name": "Eternally Yours",
-      "posterShape": "poster",
-      "description": "[W trakcie · 1 sez.]\n\nKomedia rodzinna skupiająca się na Charlesie i Liz — małżeństwie wampirów, których niegdyś namiętny romans po 500 latach wspólnego życia przerodził się w pozbawione emocji małżeństwo. Mieszkają we współczesnym Seattle wraz ze swoim ekscentr",
-      "poster": "https://image.tmdb.org/t/p/w500/tzwHkyX36oOYThWaBtUa0yYc5l0.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/gwCBpVEwXl21rTPr61MSG5L6nlX.jpg",
-      "releaseInfo": "2026",
-      "imdbRating": "6.9",
+      "imdbRating": "6.6",
       "genres": [
         "Komedia",
-        "Sci-Fi & Fantasy"
-      ]
-    },
-    {
-      "id": "tt44924447",
-      "type": "series",
-      "name": "Minimum bezpieczeństwa",
-      "posterShape": "poster",
-      "description": "[W trakcie · 1 sez.]\n\nCorinne Maillard z niesłabnącym idealizmem kieruje więzieniem Chénoise. Wspierają ją Jeff, zastępca zawsze trzymający się procedur, JP, strażnik lepiej dogadujący się z więźniami niż z kolegami z pracy, oraz Stéphanie, młoda strażniczka, kt",
-      "poster": "https://image.tmdb.org/t/p/w500/1jNrf4UwW6pkGnHPbtLsQk59kxY.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/aAWDj71XRCHhSrE0dnU6YrquMMY.jpg",
-      "releaseInfo": "2026",
-      "imdbRating": "6.2",
-      "genres": [
-        "Komedia"
+        "Dramat"
       ]
     },
     {
@@ -175,6 +161,20 @@
       "background": "https://image.tmdb.org/t/p/w1280/tJSM9kwCWHXgoYbrfmJ2vwiizWq.jpg",
       "releaseInfo": "2026",
       "imdbRating": "6.7",
+      "genres": [
+        "Komedia"
+      ]
+    },
+    {
+      "id": "tt44924447",
+      "type": "series",
+      "name": "Minimum bezpieczeństwa",
+      "posterShape": "poster",
+      "description": "[W trakcie · 1 sez.]\n\nCorinne Maillard z niesłabnącym idealizmem kieruje więzieniem Chénoise. Wspierają ją Jeff, zastępca zawsze trzymający się procedur, JP, strażnik lepiej dogadujący się z więźniami niż z kolegami z pracy, oraz Stéphanie, młoda strażniczka, kt",
+      "poster": "https://image.tmdb.org/t/p/w500/1jNrf4UwW6pkGnHPbtLsQk59kxY.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/aAWDj71XRCHhSrE0dnU6YrquMMY.jpg",
+      "releaseInfo": "2026",
+      "imdbRating": "6.2",
       "genres": [
         "Komedia"
       ]

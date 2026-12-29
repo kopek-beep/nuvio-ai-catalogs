@@ -27,7 +27,20 @@
     {
       "type": "movie",
       "id": "ai-nowosci-filmy",
-      "name": "Nowości Filmy"
+      "name": "Nowości Filmy",
+      "extra": [
+        {
+          "name": "genre",
+          "options": [
+            "Dramat",
+            "Thriller",
+            "Komedia",
+            "Kryminał",
+            "Romans"
+          ],
+          "isRequired": false
+        }
+      ]
     },
     {
       "type": "series",
@@ -40,7 +53,6 @@
             "Dramat",
             "Komedia",
             "Kryminał",
-            "Sci-Fi & Fantasy",
             "Dokumentalny"
           ],
           "isRequired": false
@@ -56,10 +68,9 @@
           "name": "genre",
           "options": [
             "Dramat",
-            "Komedia",
             "Horror",
-            "Akcja",
-            "Przygodowy"
+            "Thriller",
+            "Komedia"
           ],
           "isRequired": false
         }
@@ -75,12 +86,12 @@
           "options": [
             "Dramat",
             "Akcja i Przygoda",
-            "Komedia",
             "Sci-Fi & Fantasy",
             "Kryminał",
+            "Komedia",
             "Tajemnica",
-            "Animacja",
-            "Dokumentalny"
+            "Dokumentalny",
+            "War & Politics"
           ],
           "isRequired": false
         }
@@ -98,8 +109,8 @@
             "Akcja",
             "Przygodowy",
             "Sci-Fi",
-            "Thriller",
             "Komedia",
+            "Thriller",
             "Fantasy",
             "Kryminał"
           ],
@@ -117,8 +128,8 @@
           "options": [
             "Dramat",
             "Kryminał",
-            "Komedia",
             "Tajemnica",
+            "Komedia",
             "Sci-Fi & Fantasy",
             "Akcja i Przygoda",
             "Animacja"
@@ -164,9 +175,9 @@
             "Komedia",
             "Historyczny",
             "Thriller",
-            "Kryminał",
-            "Wojenny",
             "Romans",
+            "Wojenny",
+            "Kryminał",
             "Akcja"
           ],
           "isRequired": false
@@ -185,10 +196,9 @@
             "Komedia",
             "Kryminał",
             "Akcja i Przygoda",
-            "Sci-Fi & Fantasy",
             "War & Politics",
-            "Familijny",
-            "Tajemnica"
+            "Sci-Fi & Fantasy",
+            "Familijny"
           ],
           "isRequired": false
         }
