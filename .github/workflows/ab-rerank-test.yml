@@ -1,0 +1,25 @@
+name: A/B reranking test (Lite vs 3.8)
+on:
+  workflow_dispatch:
+jobs:
+  ab-test:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: pip install -r requirements.txt
+      - name: Run A/B reranking test
+        env:
+          GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+          SIMKL_CLIENT_ID: ${{ secrets.SIMKL_CLIENT_ID }}
+          SIMKL_REFRESH_TOKEN: ${{ secrets.SIMKL_REFRESH_TOKEN }}
+          TMDB_API_KEY: ${{ secrets.TMDB_API_KEY }}
+        run: python tools/ab_rerank_test.py
+      - uses: actions/upload-artifact@v4
+        with:
+          name: ab-rerank-report
+          path: |
+            ab_report.md
+            ab_report.json
