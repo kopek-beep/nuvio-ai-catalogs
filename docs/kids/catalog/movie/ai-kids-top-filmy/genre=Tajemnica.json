@@ -20,41 +20,21 @@
       ]
     },
     {
-      "id": "tt2162709",
+      "id": "tt6425560",
       "type": "movie",
-      "name": "Scooby-Doo! Pogromcy Wampirów",
+      "name": "Scooby-Doo! Na Dzikim Zachodzie",
       "posterShape": "poster",
-      "description": "🎙️ PL dubbing prawdopodobny · 📺 Apple TV Store, YouTube, CHILI\n\nZupełnie nowy, pełnometrażowy film serii Scooby-Doo! W roli głównej: Wampiry, strachy i… śpiewający Scooby! Kiedy Daphne ma być gwiazdą filmu o wampirach okazuje się, że nie są one tylko fantazją! Czy dzielni pogromcy zagadek dadzą radę wam",
-      "poster": "https://image.tmdb.org/t/p/w500/rgbshmGOSWmMx8G9H0OD2q1Z7Mr.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/d5RN3KFPnMLGtIIHoGpNHUMtbsL.jpg",
-      "releaseInfo": "2012",
-      "imdbRating": "6.3",
+      "description": "🎙️ PL dubbing prawdopodobny · 📺 Apple TV Store, Amazon Video, CHILI\n\nGdy Scooby, Shaggy i reszta ferajny odwiedzają ranczo, odkrywają, że okolica nawiedzona jest przez ducha kowboja Jacka Dappera, z którego broni strzela jednak prawdziwy ogień. Czy zatem i sama zjawa jest równie prawdziwa? A może ktoś się po",
+      "poster": "https://image.tmdb.org/t/p/w500/7gbCgVgv1hdKSJaxr4fTC1jfw49.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/kEmUiByLncHy5tQTdNYDvom8UR.jpg",
+      "releaseInfo": "2017",
+      "imdbRating": "6.6",
       "genres": [
-        "Familijny",
-        "Animacja",
-        "Tajemnica",
-        "Przygodowy",
-        "Komedia",
-        "Fantasy"
-      ]
-    },
-    {
-      "id": "tt4215766",
-      "type": "movie",
-      "name": "Scooby-Doo! Pora księżycowego potwora",
-      "posterShape": "poster",
-      "description": "🎙️ PL dubbing prawdopodobny · 📺 Apple TV Store, Amazon Video, CHILI\n\nPo wygraniu pięciu ostatnich miejsc w loterii, Scooby-Doo, Kudłaty, Fred, Daphne i Velma wyruszają w przestrzeń w zupełnie nowym statku miliardera Sly Barona, o nazwie Sly Star One. Wszystko jest bardzo zabawne, do momentu w którym obce sił",
-      "poster": "https://image.tmdb.org/t/p/w500/gwyT0ljh8mVViwO6N5p4ACcIsW5.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/m4nLaQmnppjbxozI55OHtda5rOl.jpg",
-      "releaseInfo": "2015",
-      "imdbRating": "6.4",
-      "genres": [
-        "Przygodowy",
         "Animacja",
         "Familijny",
-        "Komedia",
         "Tajemnica",
-        "Sci-Fi"
+        "Komedia",
+        "Western"
       ]
     },
     {
@@ -75,20 +55,39 @@
       ]
     },
     {
-      "id": "tt4717798",
+      "id": "tt3025994",
       "type": "movie",
-      "name": "Scooby-Doo i Kiss: Straszenie na scenie",
+      "name": "Scooby-Doo! Upiór w operze",
       "posterShape": "poster",
-      "description": "🎙️ PL dubbing prawdopodobny · 📺 Apple TV Store, Amazon Video, CHILI\n\nPrzygotuj się na mocne brzmienie! Scooby-Doo i Brygada Detektywów staje na scenie u boku legendarnej grupy rockowej Kiss w zupełnie nowej przygodzie nie-z-tego-świata! Dołącz do detektywów w Świecie Kiss – parku rozrywki dla fanów grupy – i",
-      "poster": "https://image.tmdb.org/t/p/w500/nTkQZPXZl9yx3tfPS9TSDZBdhHC.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/asiuMK2TcJGhbcn2dvHF2nLqpqw.jpg",
-      "releaseInfo": "2015",
-      "imdbRating": "6.4",
+      "description": "🎙️ PL dubbing prawdopodobny · 📺 Apple TV Store, YouTube, Amazon Video\n\nDołącz do Scooby-Doo, Kudłatego i Brygady Detektywów, którzy udają się do Chicago na konkurs talentów, wycieczkę po muzeach i degustowanie ogromnych ilości pizzy! Do ścisłego finału programu \"Talent Star\" zakwalifikowali się Fred i Daphne.",
+      "poster": "https://image.tmdb.org/t/p/w500/i0ughVvSyAfAPkFYTrfyEziQAFr.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/1GhYVdeeFzr4ZnVAolAblunYeSD.jpg",
+      "releaseInfo": "2013",
+      "imdbRating": "6.8",
+      "genres": [
+        "Familijny",
+        "Przygodowy",
+        "Animacja",
+        "Komedia",
+        "Tajemnica"
+      ]
+    },
+    {
+      "id": "tt2162709",
+      "type": "movie",
+      "name": "Scooby-Doo! Pogromcy Wampirów",
+      "posterShape": "poster",
+      "description": "🎙️ PL dubbing prawdopodobny · 📺 Apple TV Store, YouTube, CHILI\n\nZupełnie nowy, pełnometrażowy film serii Scooby-Doo! W roli głównej: Wampiry, strachy i… śpiewający Scooby! Kiedy Daphne ma być gwiazdą filmu o wampirach okazuje się, że nie są one tylko fantazją! Czy dzielni pogromcy zagadek dadzą radę wam",
+      "poster": "https://image.tmdb.org/t/p/w500/rgbshmGOSWmMx8G9H0OD2q1Z7Mr.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/d5RN3KFPnMLGtIIHoGpNHUMtbsL.jpg",
+      "releaseInfo": "2012",
+      "imdbRating": "6.3",
       "genres": [
         "Familijny",
         "Animacja",
-        "Komedia",
         "Tajemnica",
+        "Przygodowy",
+        "Komedia",
         "Fantasy"
       ]
     },
@@ -112,39 +111,57 @@
       ]
     },
     {
-      "id": "tt6425560",
+      "id": "tt2235542",
       "type": "movie",
-      "name": "Scooby-Doo! Na Dzikim Zachodzie",
+      "name": "Scooby-Doo: Wielka draka wilkołaka",
       "posterShape": "poster",
-      "description": "🎙️ PL dubbing prawdopodobny · 📺 Apple TV Store, Amazon Video, CHILI\n\nGdy Scooby, Shaggy i reszta ferajny odwiedzają ranczo, odkrywają, że okolica nawiedzona jest przez ducha kowboja Jacka Dappera, z którego broni strzela jednak prawdziwy ogień. Czy zatem i sama zjawa jest równie prawdziwa? A może ktoś się po",
-      "poster": "https://image.tmdb.org/t/p/w500/7gbCgVgv1hdKSJaxr4fTC1jfw49.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/kEmUiByLncHy5tQTdNYDvom8UR.jpg",
-      "releaseInfo": "2017",
-      "imdbRating": "6.6",
-      "genres": [
-        "Animacja",
-        "Familijny",
-        "Tajemnica",
-        "Komedia",
-        "Western"
-      ]
-    },
-    {
-      "id": "tt3025994",
-      "type": "movie",
-      "name": "Scooby-Doo! Upiór w operze",
-      "posterShape": "poster",
-      "description": "🎙️ PL dubbing prawdopodobny · 📺 Apple TV Store, YouTube, Amazon Video\n\nDołącz do Scooby-Doo, Kudłatego i Brygady Detektywów, którzy udają się do Chicago na konkurs talentów, wycieczkę po muzeach i degustowanie ogromnych ilości pizzy! Do ścisłego finału programu \"Talent Star\" zakwalifikowali się Fred i Daphne.",
-      "poster": "https://image.tmdb.org/t/p/w500/i0ughVvSyAfAPkFYTrfyEziQAFr.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/1GhYVdeeFzr4ZnVAolAblunYeSD.jpg",
-      "releaseInfo": "2013",
-      "imdbRating": "6.8",
+      "description": "🎙️ PL dubbing prawdopodobny · 📺 Apple TV Store, Amazon Video, Rakuten TV\n\nNajnowsza opowieść o losach czteronożnego bohatera rozgrywa się w… cyrku. Tutaj Tajemniczej Spółki jeszcze nie było! Scooby-Doo wraz ze swoją wierną, nieustraszoną drużyną stara się rozwikłać zagadkę tajemniczego wilkołaka, który nawiedza a",
+      "poster": "https://image.tmdb.org/t/p/w500/8B140s7kPBy4FgEVP4mo5llGaE2.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/e4FPEArBE5sChp2ZGBgxP7UdsXL.jpg",
+      "releaseInfo": "2012",
+      "imdbRating": "6.7",
       "genres": [
         "Familijny",
-        "Przygodowy",
         "Animacja",
         "Komedia",
         "Tajemnica"
+      ]
+    },
+    {
+      "id": "tt4717798",
+      "type": "movie",
+      "name": "Scooby-Doo i Kiss: Straszenie na scenie",
+      "posterShape": "poster",
+      "description": "🎙️ PL dubbing prawdopodobny · 📺 Apple TV Store, Amazon Video, CHILI\n\nPrzygotuj się na mocne brzmienie! Scooby-Doo i Brygada Detektywów staje na scenie u boku legendarnej grupy rockowej Kiss w zupełnie nowej przygodzie nie-z-tego-świata! Dołącz do detektywów w Świecie Kiss – parku rozrywki dla fanów grupy – i",
+      "poster": "https://image.tmdb.org/t/p/w500/nTkQZPXZl9yx3tfPS9TSDZBdhHC.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/asiuMK2TcJGhbcn2dvHF2nLqpqw.jpg",
+      "releaseInfo": "2015",
+      "imdbRating": "6.4",
+      "genres": [
+        "Familijny",
+        "Animacja",
+        "Komedia",
+        "Tajemnica",
+        "Fantasy"
+      ]
+    },
+    {
+      "id": "tt4215766",
+      "type": "movie",
+      "name": "Scooby-Doo! Pora księżycowego potwora",
+      "posterShape": "poster",
+      "description": "🎙️ PL dubbing prawdopodobny · 📺 Apple TV Store, Amazon Video, CHILI\n\nPo wygraniu pięciu ostatnich miejsc w loterii, Scooby-Doo, Kudłaty, Fred, Daphne i Velma wyruszają w przestrzeń w zupełnie nowym statku miliardera Sly Barona, o nazwie Sly Star One. Wszystko jest bardzo zabawne, do momentu w którym obce sił",
+      "poster": "https://image.tmdb.org/t/p/w500/gwyT0ljh8mVViwO6N5p4ACcIsW5.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/m4nLaQmnppjbxozI55OHtda5rOl.jpg",
+      "releaseInfo": "2015",
+      "imdbRating": "6.4",
+      "genres": [
+        "Przygodowy",
+        "Animacja",
+        "Familijny",
+        "Komedia",
+        "Tajemnica",
+        "Sci-Fi"
       ]
     },
     {
@@ -166,20 +183,22 @@
       ]
     },
     {
-      "id": "tt2235542",
+      "id": "tt1421378",
       "type": "movie",
-      "name": "Scooby-Doo: Wielka draka wilkołaka",
+      "name": "Scooby-Doo! i miecz samuraja",
       "posterShape": "poster",
-      "description": "🎙️ PL dubbing prawdopodobny · 📺 Apple TV Store, Amazon Video, Rakuten TV\n\nNajnowsza opowieść o losach czteronożnego bohatera rozgrywa się w… cyrku. Tutaj Tajemniczej Spółki jeszcze nie było! Scooby-Doo wraz ze swoją wierną, nieustraszoną drużyną stara się rozwikłać zagadkę tajemniczego wilkołaka, który nawiedza a",
-      "poster": "https://image.tmdb.org/t/p/w500/8B140s7kPBy4FgEVP4mo5llGaE2.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/e4FPEArBE5sChp2ZGBgxP7UdsXL.jpg",
-      "releaseInfo": "2012",
-      "imdbRating": "6.7",
+      "description": "🎙️ PL dubbing prawdopodobny · 📺 Apple TV Store, Amazon Video, Rakuten TV\n\nWieczne obiboki Scooby-Doo i Kudłaty muszą obudzić swoją energię życiową \"chi\", aby rozwiązać najnowszą tajemnicę! Brygada Detektywów podróżuje po świecie tropiąc transkontynentalny skarb, aby rozwiązać serię starożytnych zagadek. Muszą roz",
+      "poster": "https://image.tmdb.org/t/p/w500/qJ0UlWWrBn2fnAg4SifTJbDUuaf.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/v9rjmKUcvoUFUNx7XprWGiUmkau.jpg",
+      "releaseInfo": "2009",
+      "imdbRating": "6.4",
       "genres": [
         "Familijny",
+        "Tajemnica",
         "Animacja",
         "Komedia",
-        "Tajemnica"
+        "Akcja",
+        "Fantasy"
       ]
     },
     {
@@ -198,25 +217,6 @@
         "Tajemnica",
         "Komedia",
         "Sci-Fi"
-      ]
-    },
-    {
-      "id": "tt1421378",
-      "type": "movie",
-      "name": "Scooby-Doo! i miecz samuraja",
-      "posterShape": "poster",
-      "description": "🎙️ PL dubbing prawdopodobny · 📺 Apple TV Store, Amazon Video, Rakuten TV\n\nWieczne obiboki Scooby-Doo i Kudłaty muszą obudzić swoją energię życiową \"chi\", aby rozwiązać najnowszą tajemnicę! Brygada Detektywów podróżuje po świecie tropiąc transkontynentalny skarb, aby rozwiązać serię starożytnych zagadek. Muszą roz",
-      "poster": "https://image.tmdb.org/t/p/w500/qJ0UlWWrBn2fnAg4SifTJbDUuaf.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/v9rjmKUcvoUFUNx7XprWGiUmkau.jpg",
-      "releaseInfo": "2009",
-      "imdbRating": "6.4",
-      "genres": [
-        "Familijny",
-        "Tajemnica",
-        "Animacja",
-        "Komedia",
-        "Akcja",
-        "Fantasy"
       ]
     },
     {

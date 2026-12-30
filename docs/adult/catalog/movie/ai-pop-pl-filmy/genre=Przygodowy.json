@@ -17,37 +17,6 @@
       ]
     },
     {
-      "id": "tt0082971",
-      "type": "movie",
-      "name": "Indiana Jones i poszukiwacze zaginionej Arki",
-      "posterShape": "poster",
-      "description": "Dr. Indiana Jones (Harrison Ford) jest archeologiem, który łączy wykłady uniwersyteckie z ekspedycjami badawczymi. Właśnie powrócił z ostatniej, w trakcie której odniósł porażkę w rywalizacji z naukowcem pracującym dla nazistów. Nie dane je",
-      "poster": "https://image.tmdb.org/t/p/w500/bvDtNNt9skWNip11BNtHZHICDX2.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/zPACwR32amTNvzId9qyapCWXYDJ.jpg",
-      "releaseInfo": "1981",
-      "imdbRating": "8.4",
-      "genres": [
-        "Przygodowy",
-        "Akcja"
-      ]
-    },
-    {
-      "id": "tt0088763",
-      "type": "movie",
-      "name": "Powrót do przyszłości",
-      "posterShape": "poster",
-      "description": "Połowa lat 80, miasteczko Hill Valley... Młody, sympatyczny Marty (Michael J. Fox) przyjaźni się z pewnym osobliwym, starszym człowiekiem, doktorem Emmetem Brownem (Christopher Lloyd). Kiedy Marty przenosi się w czasie za pomocą wehikułu cz",
-      "poster": "https://image.tmdb.org/t/p/w500/2fEoQxuMRzebtqwHICuyM6B0HTH.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/qskzmLTbarKnXDbo2HRj4NJ3vcW.jpg",
-      "releaseInfo": "1985",
-      "imdbRating": "8.5",
-      "genres": [
-        "Przygodowy",
-        "Komedia",
-        "Sci-Fi"
-      ]
-    },
-    {
       "id": "tt1160419",
       "type": "movie",
       "name": "Diuna",
@@ -79,18 +48,34 @@
       ]
     },
     {
-      "id": "tt0241527",
+      "id": "tt0082971",
       "type": "movie",
-      "name": "Harry Potter i Kamień Filozoficzny",
+      "name": "Indiana Jones i poszukiwacze zaginionej Arki",
       "posterShape": "poster",
-      "description": "Harry Potter dowiaduje się, w dniu swoich 11-tych urodzin, że jest osieroconym dzieckiem dwojga potężnych czarodziejów i sam posiada magiczne zdolności. W Szkole Magii i Czarodziejstwa w Hogwarcie przeżywa największą przygodę swojego życia.",
-      "poster": "https://image.tmdb.org/t/p/w500/wNRk1vec98vfAQa2YdZOt7h0DGe.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/lvOLivVeX3DVVcwfVkxKf0R22D8.jpg",
-      "releaseInfo": "2001",
-      "imdbRating": "7.7",
+      "description": "Dr. Indiana Jones (Harrison Ford) jest archeologiem, który łączy wykłady uniwersyteckie z ekspedycjami badawczymi. Właśnie powrócił z ostatniej, w trakcie której odniósł porażkę w rywalizacji z naukowcem pracującym dla nazistów. Nie dane je",
+      "poster": "https://image.tmdb.org/t/p/w500/bvDtNNt9skWNip11BNtHZHICDX2.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/zPACwR32amTNvzId9qyapCWXYDJ.jpg",
+      "releaseInfo": "1981",
+      "imdbRating": "8.4",
       "genres": [
         "Przygodowy",
-        "Fantasy"
+        "Akcja"
+      ]
+    },
+    {
+      "id": "tt0088763",
+      "type": "movie",
+      "name": "Powrót do przyszłości",
+      "posterShape": "poster",
+      "description": "Połowa lat 80, miasteczko Hill Valley... Młody, sympatyczny Marty (Michael J. Fox) przyjaźni się z pewnym osobliwym, starszym człowiekiem, doktorem Emmetem Brownem (Christopher Lloyd). Kiedy Marty przenosi się w czasie za pomocą wehikułu cz",
+      "poster": "https://image.tmdb.org/t/p/w500/2fEoQxuMRzebtqwHICuyM6B0HTH.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/qskzmLTbarKnXDbo2HRj4NJ3vcW.jpg",
+      "releaseInfo": "1985",
+      "imdbRating": "8.5",
+      "genres": [
+        "Przygodowy",
+        "Komedia",
+        "Sci-Fi"
       ]
     },
     {
@@ -107,6 +92,21 @@
         "Przygodowy",
         "Akcja",
         "Sci-Fi"
+      ]
+    },
+    {
+      "id": "tt0241527",
+      "type": "movie",
+      "name": "Harry Potter i Kamień Filozoficzny",
+      "posterShape": "poster",
+      "description": "Harry Potter dowiaduje się, w dniu swoich 11-tych urodzin, że jest osieroconym dzieckiem dwojga potężnych czarodziejów i sam posiada magiczne zdolności. W Szkole Magii i Czarodziejstwa w Hogwarcie przeżywa największą przygodę swojego życia.",
+      "poster": "https://image.tmdb.org/t/p/w500/wNRk1vec98vfAQa2YdZOt7h0DGe.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/lvOLivVeX3DVVcwfVkxKf0R22D8.jpg",
+      "releaseInfo": "2001",
+      "imdbRating": "7.7",
+      "genres": [
+        "Przygodowy",
+        "Fantasy"
       ]
     },
     {
@@ -172,6 +172,22 @@
         "Akcja",
         "Przygodowy",
         "Sci-Fi"
+      ]
+    },
+    {
+      "id": "tt5950044",
+      "type": "movie",
+      "name": "Superman",
+      "posterShape": "poster",
+      "description": "Superman, dziennikarz z Metropolis, wyrusza w podróż, aby pogodzić swoje kryptońskie dziedzictwo z ludzkim wychowaniem jako Clark Kent.",
+      "poster": "https://image.tmdb.org/t/p/w500/g2e0gcSTFcyPkBqs3vKK1YpqBsy.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/uSB5Qjieirfvy5nUoCyWaGzOizY.jpg",
+      "releaseInfo": "2025",
+      "imdbRating": "7.0",
+      "genres": [
+        "Sci-Fi",
+        "Przygodowy",
+        "Akcja"
       ]
     },
     {
@@ -255,22 +271,6 @@
       ]
     },
     {
-      "id": "tt5950044",
-      "type": "movie",
-      "name": "Superman",
-      "posterShape": "poster",
-      "description": "Superman, dziennikarz z Metropolis, wyrusza w podróż, aby pogodzić swoje kryptońskie dziedzictwo z ludzkim wychowaniem jako Clark Kent.",
-      "poster": "https://image.tmdb.org/t/p/w500/g2e0gcSTFcyPkBqs3vKK1YpqBsy.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/uSB5Qjieirfvy5nUoCyWaGzOizY.jpg",
-      "releaseInfo": "2025",
-      "imdbRating": "7.0",
-      "genres": [
-        "Sci-Fi",
-        "Przygodowy",
-        "Akcja"
-      ]
-    },
-    {
       "id": "tt1825683",
       "type": "movie",
       "name": "Czarna Pantera",
@@ -280,22 +280,6 @@
       "background": "https://image.tmdb.org/t/p/w1280/19Ed4XgjahPm4U8JT7SnntERIlt.jpg",
       "releaseInfo": "2018",
       "imdbRating": "7.3",
-      "genres": [
-        "Akcja",
-        "Przygodowy",
-        "Sci-Fi"
-      ]
-    },
-    {
-      "id": "tt6710474",
-      "type": "movie",
-      "name": "Wszystko wszędzie naraz",
-      "posterShape": "poster",
-      "description": "Evelyn Wang, borykająca się z trudami codzienności mama w średnim wieku, natrafia na klucz do „multiwersum”: sieci przecinających się ze sobą światów, gdzie może zbadać wszystkie drogi życiowe, którymi nie poszła: począwszy od gwiazdy filmo",
-      "poster": "https://image.tmdb.org/t/p/w500/jBJJVeYcfEQPTn9nEL3kv4jgd2D.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/fIwiFha3WPu5nHkBeMQ4GzEk0Hv.jpg",
-      "releaseInfo": "2022",
-      "imdbRating": "7.7",
       "genres": [
         "Akcja",
         "Przygodowy",
@@ -319,20 +303,19 @@
       ]
     },
     {
-      "id": "tt26743210",
+      "id": "tt6710474",
       "type": "movie",
-      "name": "Jak wytresować smoka",
+      "name": "Wszystko wszędzie naraz",
       "posterShape": "poster",
-      "description": "Na surowej wyspie Berk, gdzie wikingowie i smoki są zaciekłymi wrogami od pokoleń, Czkawka wyróżnia się, rzucając wyzwanie wiekom tradycji, gdy zaprzyjaźnia się z Szczerbatkiem, budzącym grozę smokiem Nocnej Furii. Ich nieprawdopodobna więź",
-      "poster": "https://image.tmdb.org/t/p/w500/qzkgpqhSSJiJVCSXU2OwwCOUSqu.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/AeDzjt00Hfh9CuW7TIUdYBJmWYM.jpg",
-      "releaseInfo": "2025",
+      "description": "Evelyn Wang, borykająca się z trudami codzienności mama w średnim wieku, natrafia na klucz do „multiwersum”: sieci przecinających się ze sobą światów, gdzie może zbadać wszystkie drogi życiowe, którymi nie poszła: począwszy od gwiazdy filmo",
+      "poster": "https://image.tmdb.org/t/p/w500/jBJJVeYcfEQPTn9nEL3kv4jgd2D.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/fIwiFha3WPu5nHkBeMQ4GzEk0Hv.jpg",
+      "releaseInfo": "2022",
       "imdbRating": "7.7",
       "genres": [
-        "Fantasy",
-        "Familijny",
         "Akcja",
-        "Przygodowy"
+        "Przygodowy",
+        "Sci-Fi"
       ]
     },
     {
@@ -368,6 +351,22 @@
       ]
     },
     {
+      "id": "tt10545296",
+      "type": "movie",
+      "name": "Igrzyska śmierci: Ballada ptaków i węży",
+      "posterShape": "poster",
+      "description": "Dziesiąte Głodowe Igrzyska. Osiemnastoletni Coriolanus Snow chce skorzystać z szansy, jaką daje rola mentora. Jego potężny niegdyś ród podupadł i przyszłość chłopaka zależy od tego, czy zdoła pokonać konkurentów. Tyle że fortuna mu nie sprz",
+      "poster": "https://image.tmdb.org/t/p/w500/hTm3t6aSH4EC5Woisnwp8wjcEKQ.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/bk1TitfD4YIGrM6AvljonMCtfnl.jpg",
+      "releaseInfo": "2023",
+      "imdbRating": "6.6",
+      "genres": [
+        "Sci-Fi",
+        "Akcja",
+        "Przygodowy"
+      ]
+    },
+    {
       "id": "tt1517268",
       "type": "movie",
       "name": "Barbie",
@@ -381,6 +380,22 @@
         "Komedia",
         "Przygodowy",
         "Fantasy"
+      ]
+    },
+    {
+      "id": "tt0948470",
+      "type": "movie",
+      "name": "Niesamowity Spider-Man",
+      "posterShape": "poster",
+      "description": "Nowa obsada, nowy reżyser, nowa historia. Czy zupełnie nowe podejście do najbardziej kasowego komiksu wszech czasów się powiedzie? Jak widać na przykładzie serii o Bondzie, odświeżenie tematu może okazać się wielkim sukcesem. Peter Parker t",
+      "poster": "https://image.tmdb.org/t/p/w500/yEunJcOO74PT9ghWwpJFa1ifoEF.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/sxskOU71CO8LaNX2LOtjYFUtKv7.jpg",
+      "releaseInfo": "2012",
+      "imdbRating": "7.0",
+      "genres": [
+        "Akcja",
+        "Przygodowy",
+        "Sci-Fi"
       ]
     },
     {

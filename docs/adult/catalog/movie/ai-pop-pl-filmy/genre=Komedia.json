@@ -5,7 +5,7 @@
       "type": "movie",
       "name": "Pulp Fiction",
       "posterShape": "poster",
-      "description": "✨ AI Pick: Klasyka kina kryminalnego: nieliniowa narracja, bezbłędny czarny humor i zapadające w pamięć portrety gangsterów.\n\nPłatni mordercy, Jules i Vincent, dostają zlecenie, by odzyskać z rąk przypadkowych rabusiów tajemniczą walizkę bossa mafii. Nie dość tego, Vincent dostaje kolejną robotę - na czas nieobecności gangstera w mieście ma zaopiekować się jego po",
+      "description": "✨ AI Pick: Kultowy kryminał łączący brudny półświatek z gorzkim, satyrycznym humorem.\n\nPłatni mordercy, Jules i Vincent, dostają zlecenie, by odzyskać z rąk przypadkowych rabusiów tajemniczą walizkę bossa mafii. Nie dość tego, Vincent dostaje kolejną robotę - na czas nieobecności gangstera w mieście ma zaopiekować się jego po",
       "poster": "https://image.tmdb.org/t/p/w500/5Whi9po8MTPyUTxAioXfyXGHNQE.jpg",
       "background": "https://image.tmdb.org/t/p/w1280/suaEOtk1N1sgg2MTM7oZd2cfVp3.jpg",
       "releaseInfo": "1994",
@@ -21,7 +21,7 @@
       "type": "movie",
       "name": "To właśnie miłość",
       "posterShape": "poster",
-      "description": "✨ AI Pick: Ciepła, tradycyjna opowieść świąteczna – inteligentna i pełna uroku bezpieczna przystań dla widza.\n\nNadchodzi Boże Narodzenie w Londynie. Były gwiazdor rocka Billy Mack nagrywa swój przebój w bożonarodzeniowej wersji. Jamie dowiaduje się, że jego dziewczyna ma romans z jego bratem. Peter i Juliet właśnie wzięli ślub, jednak Juliet nie umi",
+      "description": "Nadchodzi Boże Narodzenie w Londynie. Były gwiazdor rocka Billy Mack nagrywa swój przebój w bożonarodzeniowej wersji. Jamie dowiaduje się, że jego dziewczyna ma romans z jego bratem. Peter i Juliet właśnie wzięli ślub, jednak Juliet nie umi",
       "poster": "https://image.tmdb.org/t/p/w500/oYhZ8GAf9jaB1yDJh8YjJFoxZId.jpg",
       "background": "https://image.tmdb.org/t/p/w1280/xUWf5xX0AnZgAnYXAMk03zTbsef.jpg",
       "releaseInfo": "2003",
@@ -30,38 +30,6 @@
         "Komedia",
         "Romans",
         "Dramat"
-      ]
-    },
-    {
-      "id": "tt0109830",
-      "type": "movie",
-      "name": "Forrest Gump",
-      "posterShape": "poster",
-      "description": "W ciągu trzech burzliwych dekad, Forrest zmienia się z lekceważonego inwalidy w gwiazdę amerykańskiego futbolu; z bohatera wojny w Wietnamie staje się królem krewetek; od honorów Białego Domu przechodzi w ramiona ukochanej. Jest odzwiercied",
-      "poster": "https://image.tmdb.org/t/p/w500/iixrNXX79OR7knBx1i9S51PfVlz.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/66Kn4XWhkuPkJxOJyPEx4U2CUfN.jpg",
-      "releaseInfo": "1994",
-      "imdbRating": "8.8",
-      "genres": [
-        "Komedia",
-        "Dramat",
-        "Romans"
-      ]
-    },
-    {
-      "id": "tt0088763",
-      "type": "movie",
-      "name": "Powrót do przyszłości",
-      "posterShape": "poster",
-      "description": "Połowa lat 80, miasteczko Hill Valley... Młody, sympatyczny Marty (Michael J. Fox) przyjaźni się z pewnym osobliwym, starszym człowiekiem, doktorem Emmetem Brownem (Christopher Lloyd). Kiedy Marty przenosi się w czasie za pomocą wehikułu cz",
-      "poster": "https://image.tmdb.org/t/p/w500/2fEoQxuMRzebtqwHICuyM6B0HTH.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/qskzmLTbarKnXDbo2HRj4NJ3vcW.jpg",
-      "releaseInfo": "1985",
-      "imdbRating": "8.5",
-      "genres": [
-        "Przygodowy",
-        "Komedia",
-        "Sci-Fi"
       ]
     },
     {
@@ -96,19 +64,35 @@
       ]
     },
     {
-      "id": "tt0170016",
+      "id": "tt0109830",
       "type": "movie",
-      "name": "Grinch: Świąt nie będzie",
+      "name": "Forrest Gump",
       "posterShape": "poster",
-      "description": "Na górskim szczycie, w ciemnej jaskini mieszka złośliwy Grinch, który nie cierpi świąt Bożego Narodzenia. Postanawia zepsuć je mieszkańcom leżącego w pobliżu miasteczka. Mała Cindy Lou chcę na własną rękę rozprawić się z Grinchem i jest got",
-      "poster": "https://image.tmdb.org/t/p/w500/zBQWTcFqiLimmLLUVR9SrRXQNF3.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/sy0vo1cmpKqwPRiMUiJ45jyLsX7.jpg",
-      "releaseInfo": "2000",
-      "imdbRating": "6.4",
+      "description": "W ciągu trzech burzliwych dekad, Forrest zmienia się z lekceważonego inwalidy w gwiazdę amerykańskiego futbolu; z bohatera wojny w Wietnamie staje się królem krewetek; od honorów Białego Domu przechodzi w ramiona ukochanej. Jest odzwiercied",
+      "poster": "https://image.tmdb.org/t/p/w500/iixrNXX79OR7knBx1i9S51PfVlz.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/66Kn4XWhkuPkJxOJyPEx4U2CUfN.jpg",
+      "releaseInfo": "1994",
+      "imdbRating": "8.8",
       "genres": [
-        "Familijny",
         "Komedia",
-        "Fantasy"
+        "Dramat",
+        "Romans"
+      ]
+    },
+    {
+      "id": "tt0088763",
+      "type": "movie",
+      "name": "Powrót do przyszłości",
+      "posterShape": "poster",
+      "description": "Połowa lat 80, miasteczko Hill Valley... Młody, sympatyczny Marty (Michael J. Fox) przyjaźni się z pewnym osobliwym, starszym człowiekiem, doktorem Emmetem Brownem (Christopher Lloyd). Kiedy Marty przenosi się w czasie za pomocą wehikułu cz",
+      "poster": "https://image.tmdb.org/t/p/w500/2fEoQxuMRzebtqwHICuyM6B0HTH.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/qskzmLTbarKnXDbo2HRj4NJ3vcW.jpg",
+      "releaseInfo": "1985",
+      "imdbRating": "8.5",
+      "genres": [
+        "Przygodowy",
+        "Komedia",
+        "Sci-Fi"
       ]
     },
     {
@@ -205,22 +189,6 @@
       ]
     },
     {
-      "id": "tt0096061",
-      "type": "movie",
-      "name": "Wigilijny show",
-      "posterShape": "poster",
-      "description": "Frank Cross jest skorumpowanym szefem sieci telewizyjnej. Skąpy, arogancki i władczy mężczyzna poświęca czas głównie pomnażaniu majątku. Nawet święta mają dla niego znaczenie tylko w kontekście wzrostu oglądalności programów telewizyjnych.",
-      "poster": "https://image.tmdb.org/t/p/w500/7daMJbeK2147UHf14dPGSKQPdp9.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/6Cld2xtKYfWnWK3w3gfJRRA82vd.jpg",
-      "releaseInfo": "1988",
-      "imdbRating": "6.9",
-      "genres": [
-        "Fantasy",
-        "Komedia",
-        "Dramat"
-      ]
-    },
-    {
       "id": "tt33071426",
       "type": "movie",
       "name": "Drama",
@@ -234,21 +202,6 @@
         "Romans",
         "Komedia",
         "Dramat"
-      ]
-    },
-    {
-      "id": "tt0211915",
-      "type": "movie",
-      "name": "Amelia",
-      "posterShape": "poster",
-      "description": "Amelia jest nieśmiała. Pracuje w kawiarni i wynajmuje mieszkanie w dzielnicy Montmartre. Chcąc sprawić, by inni poczuli się bardziej szczęśliwi, wymyśla wiele misternych intryg, np. próbuje odnaleźć dorosłego właściciela pudełka z dziecięcy",
-      "poster": "https://image.tmdb.org/t/p/w500/hBAdcYzYgpqsS7qkPeebx7i7ONu.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/6n53UI4mX9QMfe2S0Pgt8mGebY1.jpg",
-      "releaseInfo": "2001",
-      "imdbRating": "8.2",
-      "genres": [
-        "Komedia",
-        "Romans"
       ]
     },
     {
@@ -299,6 +252,22 @@
       ]
     },
     {
+      "id": "tt8946378",
+      "type": "movie",
+      "name": "Na noże",
+      "posterShape": "poster",
+      "description": "Słynny autor powieści kryminalnych Harlan Trombley zostaje znaleziony martwy w swej posiadłości dzień po 85-tych urodzinach. Śledztwo prowadzi równie elegancki, co dociekliwy detektyw Benoit Blanc. Dzień przed fatalnym zejściem Trombleya w",
+      "poster": "https://image.tmdb.org/t/p/w500/fIcDjkeKcLcKuADQHK0MKl5uag2.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/4HWAQu28e2yaWrtupFPGFkdNU7V.jpg",
+      "releaseInfo": "2019",
+      "imdbRating": "7.9",
+      "genres": [
+        "Komedia",
+        "Kryminał",
+        "Tajemnica"
+      ]
+    },
+    {
       "id": "tt32565993",
       "type": "movie",
       "name": "Sprawiedliwość owiec",
@@ -329,22 +298,6 @@
         "Muzyczny",
         "Komedia",
         "Animacja"
-      ]
-    },
-    {
-      "id": "tt37281055",
-      "type": "movie",
-      "name": "Buddy",
-      "posterShape": "poster",
-      "description": "Grupa dzieci zostaje uwięziona w surrealistycznym serialu dla dzieci.",
-      "poster": "https://image.tmdb.org/t/p/w500/1BdZbNvl1SfrrX8J9X5tQzN6Ivu.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/kghxBvN7f3vUt377yjO4ygbefYN.jpg",
-      "releaseInfo": "2026",
-      "imdbRating": "6.5",
-      "genres": [
-        "Horror",
-        "Komedia",
-        "Fantasy"
       ]
     }
   ]

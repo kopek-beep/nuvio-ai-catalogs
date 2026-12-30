@@ -5,7 +5,7 @@
       "type": "movie",
       "name": "To wspaniałe życie",
       "posterShape": "poster",
-      "description": "✨ AI Pick: Ponadczasowy, tradycyjny komediodramat świąteczny niosący ciepło i prawdziwe wzruszenie jako odskocznia od mroku.\n\nGeorge Bailey (James Stewart) wraz ze swoim wujem (Thomas Mitchell) kieruje budowlaną kasą oszczędności w małym miasteczku. Niemal całkowicie poświęca się pracy, pomagając potrzebującym w uzyskaniu własnego mieszkania. Niestety, tuż przed B",
+      "description": "✨ AI Pick: Klasyczna, tradycyjna produkcja świąteczna niosąca ciepły reset emocjonalny.\n\nGeorge Bailey (James Stewart) wraz ze swoim wujem (Thomas Mitchell) kieruje budowlaną kasą oszczędności w małym miasteczku. Niemal całkowicie poświęca się pracy, pomagając potrzebującym w uzyskaniu własnego mieszkania. Niestety, tuż przed B",
       "poster": "https://image.tmdb.org/t/p/w500/5CkXMVRyqlyL1DsUz1CPH4hmFGK.jpg",
       "background": "https://image.tmdb.org/t/p/w1280/ch3lDc4xQ9MpsNEpnRhvR8PIxxK.jpg",
       "releaseInfo": "1946",
@@ -45,22 +45,6 @@
       "genres": [
         "Komedia",
         "Familijny",
-        "Fantasy"
-      ]
-    },
-    {
-      "id": "tt0170016",
-      "type": "movie",
-      "name": "Grinch: Świąt nie będzie",
-      "posterShape": "poster",
-      "description": "Na górskim szczycie, w ciemnej jaskini mieszka złośliwy Grinch, który nie cierpi świąt Bożego Narodzenia. Postanawia zepsuć je mieszkańcom leżącego w pobliżu miasteczka. Mała Cindy Lou chcę na własną rękę rozprawić się z Grinchem i jest got",
-      "poster": "https://image.tmdb.org/t/p/w500/zBQWTcFqiLimmLLUVR9SrRXQNF3.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/sy0vo1cmpKqwPRiMUiJ45jyLsX7.jpg",
-      "releaseInfo": "2000",
-      "imdbRating": "6.4",
-      "genres": [
-        "Familijny",
-        "Komedia",
         "Fantasy"
       ]
     },
@@ -129,22 +113,6 @@
       ]
     },
     {
-      "id": "tt0096061",
-      "type": "movie",
-      "name": "Wigilijny show",
-      "posterShape": "poster",
-      "description": "Frank Cross jest skorumpowanym szefem sieci telewizyjnej. Skąpy, arogancki i władczy mężczyzna poświęca czas głównie pomnażaniu majątku. Nawet święta mają dla niego znaczenie tylko w kontekście wzrostu oglądalności programów telewizyjnych.",
-      "poster": "https://image.tmdb.org/t/p/w500/7daMJbeK2147UHf14dPGSKQPdp9.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/6Cld2xtKYfWnWK3w3gfJRRA82vd.jpg",
-      "releaseInfo": "1988",
-      "imdbRating": "6.9",
-      "genres": [
-        "Fantasy",
-        "Komedia",
-        "Dramat"
-      ]
-    },
-    {
       "id": "tt0903624",
       "type": "movie",
       "name": "Hobbit: Niezwykła podróż",
@@ -177,23 +145,6 @@
       ]
     },
     {
-      "id": "tt26743210",
-      "type": "movie",
-      "name": "Jak wytresować smoka",
-      "posterShape": "poster",
-      "description": "Na surowej wyspie Berk, gdzie wikingowie i smoki są zaciekłymi wrogami od pokoleń, Czkawka wyróżnia się, rzucając wyzwanie wiekom tradycji, gdy zaprzyjaźnia się z Szczerbatkiem, budzącym grozę smokiem Nocnej Furii. Ich nieprawdopodobna więź",
-      "poster": "https://image.tmdb.org/t/p/w500/qzkgpqhSSJiJVCSXU2OwwCOUSqu.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/AeDzjt00Hfh9CuW7TIUdYBJmWYM.jpg",
-      "releaseInfo": "2025",
-      "imdbRating": "7.7",
-      "genres": [
-        "Fantasy",
-        "Familijny",
-        "Akcja",
-        "Przygodowy"
-      ]
-    },
-    {
       "id": "tt0087363",
       "type": "movie",
       "name": "Gremliny rozrabiają",
@@ -210,21 +161,6 @@
       ]
     },
     {
-      "id": "tt5040012",
-      "type": "movie",
-      "name": "Nosferatu",
-      "posterShape": "poster",
-      "description": "Niemcy, XIX wiek. Młoda udręczona kobieta staje się obiektem obsesji starożytnego transylwańskiego wampira, który zaczyna ją prześladować. Wprowadza do jej życia niewypowiedziany horror.",
-      "poster": "https://image.tmdb.org/t/p/w500/d0B8xDdqBZlzlPEzES8lu5LlNQn.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/uWOJbarUXfVf6B4o0368dh138eR.jpg",
-      "releaseInfo": "2024",
-      "imdbRating": "7.1",
-      "genres": [
-        "Horror",
-        "Fantasy"
-      ]
-    },
-    {
       "id": "tt1211837",
       "type": "movie",
       "name": "Doktor Strange",
@@ -238,6 +174,21 @@
         "Fantasy",
         "Przygodowy",
         "Akcja"
+      ]
+    },
+    {
+      "id": "tt5040012",
+      "type": "movie",
+      "name": "Nosferatu",
+      "posterShape": "poster",
+      "description": "Niemcy, XIX wiek. Młoda udręczona kobieta staje się obiektem obsesji starożytnego transylwańskiego wampira, który zaczyna ją prześladować. Wprowadza do jej życia niewypowiedziany horror.",
+      "poster": "https://image.tmdb.org/t/p/w500/d0B8xDdqBZlzlPEzES8lu5LlNQn.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/uWOJbarUXfVf6B4o0368dh138eR.jpg",
+      "releaseInfo": "2024",
+      "imdbRating": "7.1",
+      "genres": [
+        "Horror",
+        "Fantasy"
       ]
     },
     {
@@ -271,22 +222,6 @@
         "Muzyczny",
         "Komedia",
         "Animacja"
-      ]
-    },
-    {
-      "id": "tt37281055",
-      "type": "movie",
-      "name": "Buddy",
-      "posterShape": "poster",
-      "description": "Grupa dzieci zostaje uwięziona w surrealistycznym serialu dla dzieci.",
-      "poster": "https://image.tmdb.org/t/p/w500/1BdZbNvl1SfrrX8J9X5tQzN6Ivu.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/kghxBvN7f3vUt377yjO4ygbefYN.jpg",
-      "releaseInfo": "2026",
-      "imdbRating": "6.5",
-      "genres": [
-        "Horror",
-        "Komedia",
-        "Fantasy"
       ]
     },
     {

@@ -5,7 +5,7 @@
       "type": "movie",
       "name": "Popiół i diament",
       "posterShape": "poster",
-      "description": "✨ AI Pick: Klasyczne, naturalistyczne kino wojenne z pogłębionym portretem psychologicznym pokolenia.\n\nMłody akowiec, Maciek Chełmicki, otrzymuje rozkaz zastrzelenia sekretarza KW PPR. Zbieg okoliczności powoduje, że zabija kogoś innego. Spotykając się twarzą w twarz ze swoją ofiarą doznaje szoku. Staje przed koniecznością powtórzenia zamach",
+      "description": "✨ AI Pick: Arcydzieło polskiej szkoły filmowej o tragicznych wyborach moralnych żołnierzy podziemia.\n\nMłody akowiec, Maciek Chełmicki, otrzymuje rozkaz zastrzelenia sekretarza KW PPR. Zbieg okoliczności powoduje, że zabija kogoś innego. Spotykając się twarzą w twarz ze swoją ofiarą doznaje szoku. Staje przed koniecznością powtórzenia zamach",
       "poster": "https://image.tmdb.org/t/p/w500/66yNLyK66WgySI7sZLXUfa7NRHp.jpg",
       "background": "https://image.tmdb.org/t/p/w1280/1QlZ3Kge4bCH01V3VibxckeVIiu.jpg",
       "releaseInfo": "1958",
@@ -21,7 +21,7 @@
       "type": "movie",
       "name": "Krótki film o miłości",
       "posterShape": "poster",
-      "description": "✨ AI Pick: Poruszający dramat psychologiczny Kieślowskiego o samotności i granicach intymności.\n\nTomek ma dziewiętnaście lat, jest młodym, wrażliwym człowiekiem. Mieszka u matki swojego przyjaciela, który wyjechał z misją wojskową do Syrii. Wieczorami przez lunetę podgląda mieszkającą w pobliżu Magdę, piękną, dojrzałą kobietę. Odziera",
+      "description": "✨ AI Pick: Wnikliwy, nastrojowy dramat psychologiczny Kieślowskiego analizujący granice intymności.\n\nTomek ma dziewiętnaście lat, jest młodym, wrażliwym człowiekiem. Mieszka u matki swojego przyjaciela, który wyjechał z misją wojskową do Syrii. Wieczorami przez lunetę podgląda mieszkającą w pobliżu Magdę, piękną, dojrzałą kobietę. Odziera",
       "poster": "https://image.tmdb.org/t/p/w500/ymx57aOHCwfIvZGmaGQFJ1HD32i.jpg",
       "background": "https://image.tmdb.org/t/p/w1280/mvPL6z8QFhmk67n6o7sNmU2J1fd.jpg",
       "releaseInfo": "1988",
@@ -92,21 +92,6 @@
       ]
     },
     {
-      "id": "tt2495212",
-      "type": "movie",
-      "name": "Miłość",
-      "posterShape": "poster",
-      "description": "Młode małżeństwo musi sobie poradzić ze świadomością o pewnym traumatycznym wydarzeniu z przeszłości, które może zniszczyć ich związek.",
-      "poster": "https://image.tmdb.org/t/p/w500/96rOKaczq73Fold62yLD7kWihNT.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/ypp5chuDE3iwpAdJatVpjTlkzRM.jpg",
-      "releaseInfo": "2012",
-      "imdbRating": "7.0",
-      "genres": [
-        "Dramat",
-        "Romans"
-      ]
-    },
-    {
       "id": "tt10800286",
       "type": "movie",
       "name": "Jak poślubić milionera?",
@@ -138,6 +123,36 @@
       ]
     },
     {
+      "id": "tt0079696",
+      "type": "movie",
+      "name": "Panny z Wilka",
+      "posterShape": "poster",
+      "description": "Niespełna czterdziestoletni Wiktor Ruben po stracie przyjaciela przyjeżdża do wujostwa na wieś, gdzie w pobliskim dworku, w gronie kilku panien, spędził młodzieńcze lata. Julia doczekała się bliźniaczek, wyemancypowana Jola wyszła za mąż, F",
+      "poster": "https://image.tmdb.org/t/p/w500/kYVZkCMgfnxzAUPVPBJvPQ935lZ.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/d6P2YYCEYbzc1xr5LW9FhalctTd.jpg",
+      "releaseInfo": "1979",
+      "imdbRating": "7.3",
+      "genres": [
+        "Dramat",
+        "Romans"
+      ]
+    },
+    {
+      "id": "tt0052083",
+      "type": "movie",
+      "name": "Pożegnania",
+      "posterShape": "poster",
+      "description": "Ostatnie przedwojenne lato. Paweł, chłopak z bogatej mieszczańskiej rodziny, poznaje przypadkiem fordanserkę Lidkę. Oboje szybko ulegają wzajemnej fascynacji, rozdziela ich jednak niezdolność do przeciwstawienia się konwenansom. Ponownie sp",
+      "poster": "https://image.tmdb.org/t/p/w500/6DmqCIbk8AbuYG3lhIrTQXbSf1Z.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/tunKjYdNwBTmwboC5L0kvursCJ8.jpg",
+      "releaseInfo": "1958",
+      "imdbRating": "7.3",
+      "genres": [
+        "Dramat",
+        "Romans"
+      ]
+    },
+    {
       "id": "tt13162484",
       "type": "movie",
       "name": "Listy do M. 4",
@@ -165,23 +180,6 @@
       "genres": [
         "Historyczny",
         "Wojenny",
-        "Romans"
-      ]
-    },
-    {
-      "id": "tt1514837",
-      "type": "movie",
-      "name": "Rewers",
-      "posterShape": "poster",
-      "description": "Lata 50. XX w. Pochodząca z inteligenckiej rodziny Sabina Jankowska pracuje w dziale poezji w redakcji warszawskiego wydawnictwa. Mieszka z matką i babką. Choć skończyła trzydzieści lat, u jej boku nie ma mężczyzny. Matka postanawia znaleźć",
-      "poster": "https://image.tmdb.org/t/p/w500/lmU9wqNlBvNLKx1GsZo6G0hstzP.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/bKokMgTPVNqU4YZUUydzY6kCf5y.jpg",
-      "releaseInfo": "2009",
-      "imdbRating": "7.0",
-      "genres": [
-        "Komedia",
-        "Dramat",
-        "Thriller",
         "Romans"
       ]
     },
@@ -229,36 +227,6 @@
       "genres": [
         "Komedia",
         "Romans"
-      ]
-    },
-    {
-      "id": "tt0060150",
-      "type": "movie",
-      "name": "Bariera",
-      "posterShape": "poster",
-      "description": "Dramat psychologiczny, którego bohater - młody, współczesny człowiek - usiłuje pokonać dzielące go od świata bariery: wieku, pieniądza, starych kultów, konwencji i hierarchii. Bohater rzuca studia, dom akademicki. \"Kiedy brałem stypendium,",
-      "poster": "https://image.tmdb.org/t/p/w500/v8h0iTUJKxnYN9j5Ze6gfkWsj6N.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/pBw0tfdVot0vTlETRSKCcOzwxpW.jpg",
-      "releaseInfo": "1966",
-      "imdbRating": "6.8",
-      "genres": [
-        "Dramat",
-        "Romans"
-      ]
-    },
-    {
-      "id": "tt0114989",
-      "type": "movie",
-      "name": "Wrzeciono czasu",
-      "posterShape": "poster",
-      "description": "Starzejący się filmowiec, bez reszty oddany swojej sztuce, ale odczuwający już brzemię lat, jego żona aktorka, wierna i wyrozumiała towarzyszka życia i ta trzecia. Młoda, ponętna dziewczyna, fascynująca przeżywającego gorycz starzenia się m",
-      "poster": "https://image.tmdb.org/t/p/w500/2AaZTQ1m5cCgot0zpDCc2wDSdPy.jpg",
-      "releaseInfo": "1996",
-      "imdbRating": "6.5",
-      "genres": [
-        "Romans",
-        "Komedia",
-        "Dramat"
       ]
     }
   ]

@@ -1,11 +1,27 @@
 {
   "metas": [
     {
+      "id": "tt40476444",
+      "type": "series",
+      "name": "Garfield",
+      "posterShape": "poster",
+      "description": "✨ AI Pick: Świeże przygody najbardziej rozleniwionego i zabawnego kota na świecie, konesera lasagny!\n\n[W trakcie · 1 sez.]\n\nFollows Garfield, the lasagna-loving orange cat, along with his owner Jon Arbuckle and Odie the dog, as they navigate daily life and various adventures.",
+      "poster": "https://image.tmdb.org/t/p/w500/2ce5kjic2Ed0QNiigGVsQnOW8LD.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/jIDrv6pj4vXXDOfmeC202Ajd32N.jpg",
+      "releaseInfo": "2026",
+      "imdbRating": "6.8",
+      "genres": [
+        "Animacja",
+        "Komedia",
+        "Familijny"
+      ]
+    },
+    {
       "id": "tt41538904",
       "type": "series",
       "name": "LEGO One Piece",
       "posterShape": "poster",
-      "description": "✨ AI Pick: Słomkowi w klockowym wydaniu LEGO – pełna akcji klockowa przygoda na morzu, idealna dla młodych poszukiwaczy przygód!\n\n[Miniserial · 2 odc.] · 🎙️ PL dubbing prawdopodobny · 📺 Netflix\n\nSłomkowi wypływają na szerokie wody w dwuczęściowej LEGO-opowieści! Dołącz do Luffy’ego, Nami, Usoppa i reszty załogi w epickiej podróży — odtworzonej klocek za klockiem.",
+      "description": "✨ AI Pick: Pełna klockowej akcji i humoru morska przygoda z drużyną Luffy'ego dla każdego fana LEGO.\n\n[Miniserial · 2 odc.] · 🎙️ PL dubbing prawdopodobny · 📺 Netflix\n\nSłomkowi wypływają na szerokie wody w dwuczęściowej LEGO-opowieści! Dołącz do Luffy’ego, Nami, Usoppa i reszty załogi w epickiej podróży — odtworzonej klocek za klockiem.",
       "poster": "https://image.tmdb.org/t/p/w500/n8gokJdtX6EQul52u04pJOwe4MV.jpg",
       "background": "https://image.tmdb.org/t/p/w1280/qA8U2ABepV5E2BcNIBcgUaFy4fM.jpg",
       "releaseInfo": "2026",
@@ -15,6 +31,22 @@
         "Akcja i Przygoda",
         "Sci-Fi & Fantasy",
         "Komedia",
+        "Familijny"
+      ]
+    },
+    {
+      "id": "tt35673115",
+      "type": "series",
+      "name": "Hollywood Arts",
+      "posterShape": "poster",
+      "description": "✨ AI Pick: Zabawne szkolne perypetie i muzyczne wyzwania w zakręconym liceum artystycznym.\n\n[W trakcie · 1 sez.] · 🔊 PL dubbing lub lektor · 📺 Netflix\n\nRuszają lekcje w Hollywood Arts. Samozwańcza ikona Trina Vega wraca do szkoły, by poprowadzić nastoletnich artystów chaotyczną i pełną perypetii drogą do sukcesu.",
+      "poster": "https://image.tmdb.org/t/p/w500/xsL1ig6Tyi0j9AZPt23yZprslGS.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/2wjP481Z3G6NlXoUFutN5vcnqzC.jpg",
+      "releaseInfo": "2026",
+      "imdbRating": "6.2",
+      "genres": [
+        "Komedia",
+        "Dramat",
         "Familijny"
       ]
     }

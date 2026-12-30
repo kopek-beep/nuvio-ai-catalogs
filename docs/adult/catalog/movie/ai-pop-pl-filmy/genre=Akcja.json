@@ -5,7 +5,7 @@
       "type": "movie",
       "name": "Gorączka",
       "posterShape": "poster",
-      "description": "✨ AI Pick: Arcydzieło kina kryminalnego: perfekcyjnie zaplanowane napady, psychologiczna głębia i pojedynek gigantów.\n\nKiedy Al Pacino i Robert De Niro wyrównują rachunki, \"Gorączka\" gwałtownie wzrasta. Film w reżyserii i na podstawie scenariusza Michaela Manna składa się z niesamowitych ujęć, w których scenę napadu na bank Mike Clark z \"USA Today\" nazwał \"",
+      "description": "✨ AI Pick: Realistyczny, ciężki kryminał z głębokimi portretami psychologicznymi po obu stronach prawa.\n\nKiedy Al Pacino i Robert De Niro wyrównują rachunki, \"Gorączka\" gwałtownie wzrasta. Film w reżyserii i na podstawie scenariusza Michaela Manna składa się z niesamowitych ujęć, w których scenę napadu na bank Mike Clark z \"USA Today\" nazwał \"",
       "poster": "https://image.tmdb.org/t/p/w500/ksc8jAUScgrtXomBPnoXLlktEV.jpg",
       "background": "https://image.tmdb.org/t/p/w1280/uI22JkEMediWyiRqhllNqeeGtW0.jpg",
       "releaseInfo": "1995",
@@ -21,7 +21,7 @@
       "type": "movie",
       "name": "Szklana pułapka",
       "posterShape": "poster",
-      "description": "✨ AI Pick: Wzorcowe, twarde kino akcji osadzone w wigilijny wieczór, pełne bezkompromisowej walki z terrorystami.\n\nNakatomi Plaza, Los Angeles. Trwa gwiazdkowe przyjęcie dla pracowników Nakatomi Corporation. Radosny nastrój zmienia się w paraliżujący strach, kiedy w ciągu kilku minut budynek zostaje opanowany przez grupę terrorystów z Hansem Gruberem (A",
+      "description": "✨ AI Pick: Żelazna świąteczna klasyka idealna na lżejszy wieczorny reset od ciężkich dramatów.\n\nNakatomi Plaza, Los Angeles. Trwa gwiazdkowe przyjęcie dla pracowników Nakatomi Corporation. Radosny nastrój zmienia się w paraliżujący strach, kiedy w ciągu kilku minut budynek zostaje opanowany przez grupę terrorystów z Hansem Gruberem (A",
       "poster": "https://image.tmdb.org/t/p/w500/qGQYMBuC3A6s6Jp3tHuDUCk09ZC.jpg",
       "background": "https://image.tmdb.org/t/p/w1280/uNfsaypC3jeSkNhN2ulMEE5926.jpg",
       "releaseInfo": "1988",
@@ -45,21 +45,6 @@
         "Akcja",
         "Sci-Fi",
         "Kryminał"
-      ]
-    },
-    {
-      "id": "tt0082971",
-      "type": "movie",
-      "name": "Indiana Jones i poszukiwacze zaginionej Arki",
-      "posterShape": "poster",
-      "description": "Dr. Indiana Jones (Harrison Ford) jest archeologiem, który łączy wykłady uniwersyteckie z ekspedycjami badawczymi. Właśnie powrócił z ostatniej, w trakcie której odniósł porażkę w rywalizacji z naukowcem pracującym dla nazistów. Nie dane je",
-      "poster": "https://image.tmdb.org/t/p/w500/bvDtNNt9skWNip11BNtHZHICDX2.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/zPACwR32amTNvzId9qyapCWXYDJ.jpg",
-      "releaseInfo": "1981",
-      "imdbRating": "8.4",
-      "genres": [
-        "Przygodowy",
-        "Akcja"
       ]
     },
     {
@@ -106,6 +91,21 @@
       "genres": [
         "Przygodowy",
         "Fantasy",
+        "Akcja"
+      ]
+    },
+    {
+      "id": "tt0082971",
+      "type": "movie",
+      "name": "Indiana Jones i poszukiwacze zaginionej Arki",
+      "posterShape": "poster",
+      "description": "Dr. Indiana Jones (Harrison Ford) jest archeologiem, który łączy wykłady uniwersyteckie z ekspedycjami badawczymi. Właśnie powrócił z ostatniej, w trakcie której odniósł porażkę w rywalizacji z naukowcem pracującym dla nazistów. Nie dane je",
+      "poster": "https://image.tmdb.org/t/p/w500/bvDtNNt9skWNip11BNtHZHICDX2.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/zPACwR32amTNvzId9qyapCWXYDJ.jpg",
+      "releaseInfo": "1981",
+      "imdbRating": "8.4",
+      "genres": [
+        "Przygodowy",
         "Akcja"
       ]
     },
@@ -191,6 +191,22 @@
       ]
     },
     {
+      "id": "tt5950044",
+      "type": "movie",
+      "name": "Superman",
+      "posterShape": "poster",
+      "description": "Superman, dziennikarz z Metropolis, wyrusza w podróż, aby pogodzić swoje kryptońskie dziedzictwo z ludzkim wychowaniem jako Clark Kent.",
+      "poster": "https://image.tmdb.org/t/p/w500/g2e0gcSTFcyPkBqs3vKK1YpqBsy.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/uSB5Qjieirfvy5nUoCyWaGzOizY.jpg",
+      "releaseInfo": "2025",
+      "imdbRating": "7.0",
+      "genres": [
+        "Sci-Fi",
+        "Przygodowy",
+        "Akcja"
+      ]
+    },
+    {
       "id": "tt1790864",
       "type": "movie",
       "name": "Więzień labiryntu",
@@ -256,37 +272,6 @@
       ]
     },
     {
-      "id": "tt0266697",
-      "type": "movie",
-      "name": "Kill Bill",
-      "posterShape": "poster",
-      "description": "Panna Młoda (Uma Thurman), należąca niegdyś do płatnych zabójców, a która obecnie spodziewa się dziecka, zostaje zdradzona w dniu swojego ślubu przez swojego szefa (David Carradine). Cudem unika śmierci, mimo iż została postrzelona w głowę.",
-      "poster": "https://image.tmdb.org/t/p/w500/v7TaX8kXMXs5yFFGR41guUDNcnB.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/iffzIhuLAO38Po6sh1s6ZEVwlNL.jpg",
-      "releaseInfo": "2003",
-      "imdbRating": "8.2",
-      "genres": [
-        "Akcja",
-        "Kryminał"
-      ]
-    },
-    {
-      "id": "tt0325980",
-      "type": "movie",
-      "name": "Piraci z Karaibów. Klątwa Czarnej Perły",
-      "posterShape": "poster",
-      "description": "Karaiby, wiek XVIII. Beztroskie, wręcz idylliczne, pirackie życie pełnego zawadiackiego wdzięku Kapitana Jacka Sparrowa (Johnny Depp), wali się w gruzy, gdy dosięga go ręka Nemesis w osobie przebiegłego i podstępnego Kapitana Barbossy (Geof",
-      "poster": "https://image.tmdb.org/t/p/w500/uqReraSvOaQXLkFp3TjqQQT2daf.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/uRNgkJSkNBFbbn9fPsEjDIy8Sh3.jpg",
-      "releaseInfo": "2003",
-      "imdbRating": "8.1",
-      "genres": [
-        "Przygodowy",
-        "Fantasy",
-        "Akcja"
-      ]
-    },
-    {
       "id": "tt31193180",
       "type": "movie",
       "name": "Grzesznicy",
@@ -319,6 +304,22 @@
       ]
     },
     {
+      "id": "tt0325980",
+      "type": "movie",
+      "name": "Piraci z Karaibów. Klątwa Czarnej Perły",
+      "posterShape": "poster",
+      "description": "Karaiby, wiek XVIII. Beztroskie, wręcz idylliczne, pirackie życie pełnego zawadiackiego wdzięku Kapitana Jacka Sparrowa (Johnny Depp), wali się w gruzy, gdy dosięga go ręka Nemesis w osobie przebiegłego i podstępnego Kapitana Barbossy (Geof",
+      "poster": "https://image.tmdb.org/t/p/w500/uqReraSvOaQXLkFp3TjqQQT2daf.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/uRNgkJSkNBFbbn9fPsEjDIy8Sh3.jpg",
+      "releaseInfo": "2003",
+      "imdbRating": "8.1",
+      "genres": [
+        "Przygodowy",
+        "Fantasy",
+        "Akcja"
+      ]
+    },
+    {
       "id": "tt0903624",
       "type": "movie",
       "name": "Hobbit: Niezwykła podróż",
@@ -331,22 +332,6 @@
       "genres": [
         "Przygodowy",
         "Fantasy",
-        "Akcja"
-      ]
-    },
-    {
-      "id": "tt5950044",
-      "type": "movie",
-      "name": "Superman",
-      "posterShape": "poster",
-      "description": "Superman, dziennikarz z Metropolis, wyrusza w podróż, aby pogodzić swoje kryptońskie dziedzictwo z ludzkim wychowaniem jako Clark Kent.",
-      "poster": "https://image.tmdb.org/t/p/w500/g2e0gcSTFcyPkBqs3vKK1YpqBsy.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/uSB5Qjieirfvy5nUoCyWaGzOizY.jpg",
-      "releaseInfo": "2025",
-      "imdbRating": "7.0",
-      "genres": [
-        "Sci-Fi",
-        "Przygodowy",
         "Akcja"
       ]
     },
@@ -398,23 +383,6 @@
       ]
     },
     {
-      "id": "tt26743210",
-      "type": "movie",
-      "name": "Jak wytresować smoka",
-      "posterShape": "poster",
-      "description": "Na surowej wyspie Berk, gdzie wikingowie i smoki są zaciekłymi wrogami od pokoleń, Czkawka wyróżnia się, rzucając wyzwanie wiekom tradycji, gdy zaprzyjaźnia się z Szczerbatkiem, budzącym grozę smokiem Nocnej Furii. Ich nieprawdopodobna więź",
-      "poster": "https://image.tmdb.org/t/p/w500/qzkgpqhSSJiJVCSXU2OwwCOUSqu.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/AeDzjt00Hfh9CuW7TIUdYBJmWYM.jpg",
-      "releaseInfo": "2025",
-      "imdbRating": "7.7",
-      "genres": [
-        "Fantasy",
-        "Familijny",
-        "Akcja",
-        "Przygodowy"
-      ]
-    },
-    {
       "id": "tt3480822",
       "type": "movie",
       "name": "Czarna Wdowa",
@@ -447,19 +415,35 @@
       ]
     },
     {
-      "id": "tt0066999",
+      "id": "tt10545296",
       "type": "movie",
-      "name": "Brudny Harry",
+      "name": "Igrzyska śmierci: Ballada ptaków i węży",
       "posterShape": "poster",
-      "description": "W swojej sztandarowej roli Clint Eastwood wcielił się w postać przebiegłego policyjnego detektywa z San Francisco, który jest najlepszy w tym co robi. Bezwzględny snajper Scorpio (Andrew Robinson) zabił już dwoje niewinnych ludzi. Harry Cal",
-      "poster": "https://image.tmdb.org/t/p/w500/cr0nai1uS8Qyc3zoirMIj8wzhM9.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/3m9hY5uixci0XpUawRG0mGEUe4r.jpg",
-      "releaseInfo": "1971",
-      "imdbRating": "7.7",
+      "description": "Dziesiąte Głodowe Igrzyska. Osiemnastoletni Coriolanus Snow chce skorzystać z szansy, jaką daje rola mentora. Jego potężny niegdyś ród podupadł i przyszłość chłopaka zależy od tego, czy zdoła pokonać konkurentów. Tyle że fortuna mu nie sprz",
+      "poster": "https://image.tmdb.org/t/p/w500/hTm3t6aSH4EC5Woisnwp8wjcEKQ.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/bk1TitfD4YIGrM6AvljonMCtfnl.jpg",
+      "releaseInfo": "2023",
+      "imdbRating": "6.6",
+      "genres": [
+        "Sci-Fi",
+        "Akcja",
+        "Przygodowy"
+      ]
+    },
+    {
+      "id": "tt0948470",
+      "type": "movie",
+      "name": "Niesamowity Spider-Man",
+      "posterShape": "poster",
+      "description": "Nowa obsada, nowy reżyser, nowa historia. Czy zupełnie nowe podejście do najbardziej kasowego komiksu wszech czasów się powiedzie? Jak widać na przykładzie serii o Bondzie, odświeżenie tematu może okazać się wielkim sukcesem. Peter Parker t",
+      "poster": "https://image.tmdb.org/t/p/w500/yEunJcOO74PT9ghWwpJFa1ifoEF.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/sxskOU71CO8LaNX2LOtjYFUtKv7.jpg",
+      "releaseInfo": "2012",
+      "imdbRating": "7.0",
       "genres": [
         "Akcja",
-        "Kryminał",
-        "Thriller"
+        "Przygodowy",
+        "Sci-Fi"
       ]
     },
     {

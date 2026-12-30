@@ -1,11 +1,26 @@
 {
   "metas": [
     {
+      "id": "tt40311603",
+      "type": "movie",
+      "name": "Ghosts: The Possession of Button House",
+      "posterShape": "poster",
+      "description": "✨ AI Pick: Lekka, brytyjska komedia z nutą fantastyki, stanowiąca idealną odskocznię od ciężkich tematów.\n\nKontynuacja oryginalnego brytyjskiego serialu telewizyjnego z 2019 roku. Dla Alison, Mike’a, Mii oraz duchów jest to kwestia życia i śmierci.",
+      "poster": "https://image.tmdb.org/t/p/w500/2gpk2qdgMGCvju44Lp04rTBT86G.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/r87Uwf5yvL69fBWsZHGR2OTbD1A.jpg",
+      "releaseInfo": "2026",
+      "imdbRating": "7.4",
+      "genres": [
+        "Fantasy",
+        "Komedia"
+      ]
+    },
+    {
       "id": "tt37027309",
       "type": "movie",
       "name": "Solidna terapia",
       "posterShape": "poster",
-      "description": "✨ AI Pick: Słodko-gorzki, inteligentny komediodramat o kryzysie metod terapeutycznych.\n\nZnany psychoanalityk nie wierzy już w tradycyjne metody terapii. Przekonany, że gabinet konsultacyjny jest niewystarczający, zaczyna potajemnie ingerować w życie swoich pacjentów i przesuwać granice swojej praktyki, co zdaje się potwierdzać",
+      "description": "✨ AI Pick: Satyryczne spojrzenie na psychoterapię i kryzys wartości w dojrzałym wieku.\n\nZnany psychoanalityk nie wierzy już w tradycyjne metody terapii. Przekonany, że gabinet konsultacyjny jest niewystarczający, zaczyna potajemnie ingerować w życie swoich pacjentów i przesuwać granice swojej praktyki, co zdaje się potwierdzać",
       "poster": "https://image.tmdb.org/t/p/w500/vaok2Dm7suKG2gEY2cKBXL4OMYf.jpg",
       "background": "https://image.tmdb.org/t/p/w1280/3eZQoaWm2cDE2QV02GUHUrWsxAC.jpg",
       "releaseInfo": "2026",
@@ -20,7 +35,7 @@
       "type": "movie",
       "name": "Club Kid",
       "posterShape": "poster",
-      "description": "Gdy Peter dowiaduje się, że ma 10-letniego syna, jego beztroskie życie nocnego imprezowicza wywraca się do góry nogami.",
+      "description": "✨ AI Pick: Słodko-gorzki dramat obyczajowy o niedojrzałym mężczyźnie mierzącym się z nagłym ojcostwem.\n\nGdy Peter dowiaduje się, że ma 10-letniego syna, jego beztroskie życie nocnego imprezowicza wywraca się do góry nogami.",
       "poster": "https://image.tmdb.org/t/p/w500/o1qMU0ZB5XDX8IXJFFu3AkhOqjh.jpg",
       "background": "https://image.tmdb.org/t/p/w1280/4gOsPyhL50VaSpmHXffquJsbYQB.jpg",
       "releaseInfo": "2026",
@@ -55,41 +70,10 @@
       "poster": "https://image.tmdb.org/t/p/w500/yeejjq0swfwzg87k5cdh44TRdSk.jpg",
       "background": "https://image.tmdb.org/t/p/w1280/7wxoJmFd8NCkE3cgpuXpO9XQtT0.jpg",
       "releaseInfo": "2026",
-      "imdbRating": "6.0",
+      "imdbRating": "6.1",
       "genres": [
         "Komedia",
         "Dramat"
-      ]
-    },
-    {
-      "id": "tt40311603",
-      "type": "movie",
-      "name": "Ghosts: The Possession of Button House",
-      "posterShape": "poster",
-      "description": "Kontynuacja oryginalnego brytyjskiego serialu telewizyjnego z 2019 roku. Dla Alison, Mike’a, Mii oraz duchów jest to kwestia życia i śmierci.",
-      "poster": "https://image.tmdb.org/t/p/w500/2gpk2qdgMGCvju44Lp04rTBT86G.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/r87Uwf5yvL69fBWsZHGR2OTbD1A.jpg",
-      "releaseInfo": "2026",
-      "imdbRating": "7.4",
-      "genres": [
-        "Fantasy",
-        "Komedia"
-      ]
-    },
-    {
-      "id": "tt35298123",
-      "type": "movie",
-      "name": "Miłość, śmierć i dojrzewanie w Camp Miasma",
-      "posterShape": "poster",
-      "description": "Po latach nieudanych kontynuacji franczyzy „Camp Miasma” młoda reżyserka obsadza dawną „final girl” serii w swoim projekcie. Wkrótce ich relacja wymyka się spod kontroli.",
-      "poster": "https://image.tmdb.org/t/p/w500/jwbVm2KTB5KOLauXkmJAegzZnhg.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/c3N1tHx6cKmhbv7Gt8M4cwHWPUZ.jpg",
-      "releaseInfo": "2026",
-      "imdbRating": "6.4",
-      "genres": [
-        "Komedia",
-        "Horror",
-        "Romans"
       ]
     },
     {
@@ -132,6 +116,22 @@
       "imdbRating": "5.2",
       "genres": [
         "Komedia"
+      ]
+    },
+    {
+      "id": "tt35298123",
+      "type": "movie",
+      "name": "Miłość, śmierć i dojrzewanie w Camp Miasma",
+      "posterShape": "poster",
+      "description": "Po latach nieudanych kontynuacji franczyzy „Camp Miasma” młoda reżyserka obsadza dawną „final girl” serii w swoim projekcie. Wkrótce ich relacja wymyka się spod kontroli.",
+      "poster": "https://image.tmdb.org/t/p/w500/jwbVm2KTB5KOLauXkmJAegzZnhg.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/c3N1tHx6cKmhbv7Gt8M4cwHWPUZ.jpg",
+      "releaseInfo": "2026",
+      "imdbRating": "6.4",
+      "genres": [
+        "Komedia",
+        "Horror",
+        "Romans"
       ]
     }
   ]

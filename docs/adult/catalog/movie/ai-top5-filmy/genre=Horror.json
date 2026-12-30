@@ -1,11 +1,25 @@
 {
   "metas": [
     {
+      "id": "tt10638522",
+      "type": "movie",
+      "name": "Mów do mnie!",
+      "posterShape": "poster",
+      "description": "✨ AI Pick: Surowy i niepokojący horror skupiony na traumie oraz nieodwracalnych konsekwencjach decyzji.\n\nGrupa przyjaciół organizuje imprezy, podczas których łączą się z zaświatami za pomocą zabalsamowanej dłoni. Każdy, kto weźmie ją do ręki i wypowie słowa: \"Mów do mnie\", oddaje swoje ciało we władanie demona. Panuje tylko jedna żelazna zasad",
+      "poster": "https://image.tmdb.org/t/p/w500/m84qrULV142MMieKlpLXTRf0nTF.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/46Os8U0DEPmI0OnvKDxucl6SLVZ.jpg",
+      "releaseInfo": "2023",
+      "imdbRating": "7.0",
+      "genres": [
+        "Horror"
+      ]
+    },
+    {
       "id": "tt26581740",
       "type": "movie",
       "name": "Zniknięcia",
       "posterShape": "poster",
-      "description": "✨ AI Pick: Mroczna i niepokojąca tajemnica zaginięcia szkolnej klasy w małej społeczności.\n\nDzieci z jednej klasy, poza jednym chłopcem, tajemniczo przepadają bez wieści tej samej nocy. Rozpoczyna się śledztwo, które szybko odmienia życie ich nauczycielki, Justine Gandy w koszmar. Społeczność miasteczka odwraca się od niej, a dyre",
+      "description": "✨ AI Pick: Gęsta atmosfera tajemnicy i powolnie budowane napięcie wokół tragicznego zaginięcia.\n\nDzieci z jednej klasy, poza jednym chłopcem, tajemniczo przepadają bez wieści tej samej nocy. Rozpoczyna się śledztwo, które szybko odmienia życie ich nauczycielki, Justine Gandy w koszmar. Społeczność miasteczka odwraca się od niej, a dyre",
       "poster": "https://image.tmdb.org/t/p/w500/fr5qImekooiYvI3VYijy6cRvcPF.jpg",
       "background": "https://image.tmdb.org/t/p/w1280/8VyTWJrNEyV2MTWvniDVp0MpOAe.jpg",
       "releaseInfo": "2025",
@@ -16,25 +30,11 @@
       ]
     },
     {
-      "id": "tt14966898",
-      "type": "movie",
-      "name": "Późna noc z diabłem",
-      "posterShape": "poster",
-      "description": "✨ AI Pick: Klimatyczny horror retro z lat 70., znakomicie budujący klaustrofobiczne napięcie na żywo w studiu TV.\n\nRok 1977. Jack Delroy, gospodarz nocnego talk show dla cierpiących na bezsenność, który rok wcześniej w tragicznych okolicznościach stracił żonę, walczy ze spadającymi wynikami oglądalności. W Halloween zaprasza do studia specjalnego gościa",
-      "poster": "https://image.tmdb.org/t/p/w500/mu8LRWT9GHkfiyHm7kgxT6YNvMW.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/umyOinNa6vqqnqoVc9QqzyaapUz.jpg",
-      "releaseInfo": "2024",
-      "imdbRating": "7.0",
-      "genres": [
-        "Horror"
-      ]
-    },
-    {
       "id": "tt27534307",
       "type": "movie",
       "name": "Nie mów zła",
       "posterShape": "poster",
-      "description": "✨ AI Pick: Duszny, narastający thriller psychologiczny badający granice uległości i fałszywej uprzejmości.\n\nKiedy amerykańska rodzina zostaje zaproszona na weekend do idyllicznej wiejskiej posiadłości czarującej brytyjskiej rodziny, z którą zaprzyjaźnili się na wakacjach, to to, co zaczyna się jako wymarzone wakacje, szybko przeradza się w pokręc",
+      "description": "✨ AI Pick: Duszny thriller obyczajowy obnażający ludzką słabość i narastającą przemoc psychiczną.\n\nKiedy amerykańska rodzina zostaje zaproszona na weekend do idyllicznej wiejskiej posiadłości czarującej brytyjskiej rodziny, z którą zaprzyjaźnili się na wakacjach, to to, co zaczyna się jako wymarzone wakacje, szybko przeradza się w pokręc",
       "poster": "https://image.tmdb.org/t/p/w500/8BzM7JG894sKtEQz7A4AWlEnR0W.jpg",
       "background": "https://image.tmdb.org/t/p/w1280/1fL2S8LKxCVE9KoPRBXeagmBtex.jpg",
       "releaseInfo": "2024",
@@ -42,6 +42,35 @@
       "genres": [
         "Horror",
         "Thriller"
+      ]
+    },
+    {
+      "id": "tt17526714",
+      "type": "movie",
+      "name": "Substancja",
+      "posterShape": "poster",
+      "description": "✨ AI Pick: Bezkompromisowe, brutalne kino psychologiczne bez taryfy ulgowej dla widza.\n\nZanikająca gwiazda decyduje się na zażycie narkotyku dostępnego na czarnym rynku – substancji replikującej komórki, która tymczasowo pozwala jej stać się młodszą, lepszą wersją siebie.",
+      "poster": "https://image.tmdb.org/t/p/w500/eDghsNBgWC5AtJ3BQ5ghQXKqXUC.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/bVSOgrxasVJF6V71T7v2KfBRSzu.jpg",
+      "releaseInfo": "2024",
+      "imdbRating": "7.2",
+      "genres": [
+        "Horror",
+        "Sci-Fi"
+      ]
+    },
+    {
+      "id": "tt14966898",
+      "type": "movie",
+      "name": "Późna noc z diabłem",
+      "posterShape": "poster",
+      "description": "✨ AI Pick: Skrupulatne odtworzenie realiów końca lat 70. w służbie mrocznego, gęstego klimatu.\n\nRok 1977. Jack Delroy, gospodarz nocnego talk show dla cierpiących na bezsenność, który rok wcześniej w tragicznych okolicznościach stracił żonę, walczy ze spadającymi wynikami oglądalności. W Halloween zaprasza do studia specjalnego gościa",
+      "poster": "https://image.tmdb.org/t/p/w500/mu8LRWT9GHkfiyHm7kgxT6YNvMW.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/umyOinNa6vqqnqoVc9QqzyaapUz.jpg",
+      "releaseInfo": "2024",
+      "imdbRating": "7.0",
+      "genres": [
+        "Horror"
       ]
     },
     {
@@ -61,32 +90,21 @@
       ]
     },
     {
-      "id": "tt17526714",
+      "id": "tt10483152",
       "type": "movie",
-      "name": "Substancja",
+      "name": "Wojny jednorożców",
       "posterShape": "poster",
-      "description": "Zanikająca gwiazda decyduje się na zażycie narkotyku dostępnego na czarnym rynku – substancji replikującej komórki, która tymczasowo pozwala jej stać się młodszą, lepszą wersją siebie.",
-      "poster": "https://image.tmdb.org/t/p/w500/eDghsNBgWC5AtJ3BQ5ghQXKqXUC.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/bVSOgrxasVJF6V71T7v2KfBRSzu.jpg",
-      "releaseInfo": "2024",
-      "imdbRating": "7.2",
+      "description": "Kapłani i wojskowi angażują misie w konflikt z jednorożcami o magiczny las. Wojna w samonapędzającej się spirali okrucieństwa szybko przeistacza się w psychodeliczny koszmar i podróż do kolorowego jądra ciemności, podczas której większe zło",
+      "poster": "https://image.tmdb.org/t/p/w500/joOEYpfltqoqkaiQio24TUTntGM.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/bT0huFZvZ0X8Kch0eaXGyfW0lMA.jpg",
+      "releaseInfo": "2022",
+      "imdbRating": "6.9",
       "genres": [
+        "Akcja",
+        "Animacja",
+        "Fantasy",
         "Horror",
-        "Sci-Fi"
-      ]
-    },
-    {
-      "id": "tt10638522",
-      "type": "movie",
-      "name": "Mów do mnie!",
-      "posterShape": "poster",
-      "description": "Grupa przyjaciół organizuje imprezy, podczas których łączą się z zaświatami za pomocą zabalsamowanej dłoni. Każdy, kto weźmie ją do ręki i wypowie słowa: \"Mów do mnie\", oddaje swoje ciało we władanie demona. Panuje tylko jedna żelazna zasad",
-      "poster": "https://image.tmdb.org/t/p/w500/m84qrULV142MMieKlpLXTRf0nTF.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/46Os8U0DEPmI0OnvKDxucl6SLVZ.jpg",
-      "releaseInfo": "2023",
-      "imdbRating": "7.0",
-      "genres": [
-        "Horror"
+        "Wojenny"
       ]
     }
   ]

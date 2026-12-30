@@ -1,6 +1,23 @@
 {
   "metas": [
     {
+      "id": "tt1690953",
+      "type": "movie",
+      "name": "Minionki rozrabiają",
+      "posterShape": "poster",
+      "description": "🎙️ PL dubbing prawdopodobny · 📺 Amazon Prime Video, SkyShowtime, Polsat Box Go\n\nW domku na przedmieściu mieszka sobie Gru wraz z córeczkami i całą gromadką Minionków. Gru nie jest już superprzestępcą, lecz wytwórcą dżemów i żelek. Minionki dzielnie pomagają mu w pracy, objadając się galaretkami i innymi słodkościami. A",
+      "poster": "https://image.tmdb.org/t/p/w500/mJ82nEBXigTX9Uhh9atsKPfdWXo.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/uD267eSiACfWLxp47t3gYymOQRj.jpg",
+      "releaseInfo": "2013",
+      "imdbRating": "7.3",
+      "genres": [
+        "Animacja",
+        "Komedia",
+        "Familijny",
+        "Sci-Fi"
+      ]
+    },
+    {
       "id": "tt26443616",
       "type": "movie",
       "name": "Hopnięci",
@@ -13,23 +30,6 @@
       "genres": [
         "Animacja",
         "Przygodowy",
-        "Komedia",
-        "Familijny",
-        "Sci-Fi"
-      ]
-    },
-    {
-      "id": "tt1690953",
-      "type": "movie",
-      "name": "Minionki rozrabiają",
-      "posterShape": "poster",
-      "description": "🎙️ PL dubbing prawdopodobny · 📺 Amazon Prime Video, SkyShowtime, Polsat Box Go\n\nW domku na przedmieściu mieszka sobie Gru wraz z córeczkami i całą gromadką Minionków. Gru nie jest już superprzestępcą, lecz wytwórcą dżemów i żelek. Minionki dzielnie pomagają mu w pracy, objadając się galaretkami i innymi słodkościami. A",
-      "poster": "https://image.tmdb.org/t/p/w500/mJ82nEBXigTX9Uhh9atsKPfdWXo.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/uD267eSiACfWLxp47t3gYymOQRj.jpg",
-      "releaseInfo": "2013",
-      "imdbRating": "7.3",
-      "genres": [
-        "Animacja",
         "Komedia",
         "Familijny",
         "Sci-Fi"
@@ -71,23 +71,6 @@
       ]
     },
     {
-      "id": "tt0275847",
-      "type": "movie",
-      "name": "Lilo i Stich",
-      "posterShape": "poster",
-      "description": "🎙️ PL dubbing prawdopodobny · 📺 Disney Plus, Apple TV Store, Player\n\nW wspaniałej scenerii egzotycznych wysp hawajskich, Lilo - samotna mała dziewczynka marzy by poznać prawdziwego przyjaciela. Spotyka Sticha. Lilo nie zdaje sobie sprawy, że wyglądający jak dziwny piesek Stich jest w rzeczywistości niebezpie",
-      "poster": "https://image.tmdb.org/t/p/w500/7bsPTzDJ7WcDZdS2MH2owSCAJow.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/AcxbOWUbwtIEDisfuhNGHQNfnMK.jpg",
-      "releaseInfo": "2002",
-      "imdbRating": "7.4",
-      "genres": [
-        "Animacja",
-        "Familijny",
-        "Komedia",
-        "Sci-Fi"
-      ]
-    },
-    {
       "id": "tt18259086",
       "type": "movie",
       "name": "Sonic 3. Szybki jak błyskawica",
@@ -105,21 +88,20 @@
       ]
     },
     {
-      "id": "tt5848272",
+      "id": "tt0275847",
       "type": "movie",
-      "name": "Ralph Demolka w internecie",
+      "name": "Lilo i Stich",
       "posterShape": "poster",
-      "description": "🎙️ PL dubbing prawdopodobny · 📺 Disney Plus, Apple TV Store, Player\n\nRalph, czarny charakter gry wideo wraz z przyjaciółką Wandelopą von Cuks stawiają wszystko na jedną kartę i wyruszają na tułaczkę po sieci w poszukiwaniu części zamiennej, która uratuje grę Wandelopy. Zagubieni w nieznanym świecie bohaterow",
-      "poster": "https://image.tmdb.org/t/p/w500/phf7JTcjKbBJeGNrXX5FhBTtArc.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/qDQEQbgP3v7B9IYLAUcYexNrVYP.jpg",
-      "releaseInfo": "2018",
-      "imdbRating": "7.0",
+      "description": "🎙️ PL dubbing prawdopodobny · 📺 Disney Plus, Apple TV Store, Player\n\nW wspaniałej scenerii egzotycznych wysp hawajskich, Lilo - samotna mała dziewczynka marzy by poznać prawdziwego przyjaciela. Spotyka Sticha. Lilo nie zdaje sobie sprawy, że wyglądający jak dziwny piesek Stich jest w rzeczywistości niebezpie",
+      "poster": "https://image.tmdb.org/t/p/w500/7bsPTzDJ7WcDZdS2MH2owSCAJow.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/AcxbOWUbwtIEDisfuhNGHQNfnMK.jpg",
+      "releaseInfo": "2002",
+      "imdbRating": "7.4",
       "genres": [
         "Animacja",
+        "Familijny",
         "Komedia",
-        "Przygodowy",
-        "Sci-Fi",
-        "Familijny"
+        "Sci-Fi"
       ]
     },
     {
@@ -154,6 +136,24 @@
         "Akcja",
         "Sci-Fi",
         "Komedia",
+        "Familijny"
+      ]
+    },
+    {
+      "id": "tt5848272",
+      "type": "movie",
+      "name": "Ralph Demolka w internecie",
+      "posterShape": "poster",
+      "description": "🎙️ PL dubbing prawdopodobny · 📺 Disney Plus, Apple TV Store, Player\n\nRalph, czarny charakter gry wideo wraz z przyjaciółką Wandelopą von Cuks stawiają wszystko na jedną kartę i wyruszają na tułaczkę po sieci w poszukiwaniu części zamiennej, która uratuje grę Wandelopy. Zagubieni w nieznanym świecie bohaterow",
+      "poster": "https://image.tmdb.org/t/p/w500/phf7JTcjKbBJeGNrXX5FhBTtArc.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/qDQEQbgP3v7B9IYLAUcYexNrVYP.jpg",
+      "releaseInfo": "2018",
+      "imdbRating": "7.0",
+      "genres": [
+        "Animacja",
+        "Komedia",
+        "Przygodowy",
+        "Sci-Fi",
         "Familijny"
       ]
     }

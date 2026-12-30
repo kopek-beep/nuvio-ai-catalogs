@@ -1,11 +1,27 @@
 {
   "metas": [
     {
+      "id": "tt23770030",
+      "type": "movie",
+      "name": "Pamiętnik ślimaka",
+      "posterShape": "poster",
+      "description": "✨ AI Pick: Gorzka, psychologicznie głęboka animacja dla dorosłych nieunikająca ludzkich tragedii.\n\nGrace Pudel to samotna outsiderka z pasją do zbierania ozdobnych ślimaków i ogromną miłością do książek. W młodym wieku, gdy zostaje rozdzielona ze swoim bratem bliźniakiem Gilbertem, Grace pogrąża się w spirali lęków i niepokoju. Nadzieja",
+      "poster": "https://image.tmdb.org/t/p/w500/woaN8CbloH0akyX0E72ayxlJAB4.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/jl2YIADk391yc6Qjy9JhgCRkHJk.jpg",
+      "releaseInfo": "2024",
+      "imdbRating": "7.8",
+      "genres": [
+        "Animacja",
+        "Komedia",
+        "Dramat"
+      ]
+    },
+    {
       "id": "tt30144839",
       "type": "movie",
       "name": "Jedna bitwa po drugiej",
       "posterShape": "poster",
-      "description": "✨ AI Pick: Trzymający w napięciu kryminał o dawnych rewolucjonistach, zmuszonych do konfrontacji z przeszłością.\n\nPo 16 latach od udanego ataku na więzienie, przeprowadzonego na zlecenie grupy rewolucjonistów, ich były lider Bob Ferguson ukrywa się na pustyni, starając się uciec przed swoim śmiertelnym wrogiem - pułkownikiem Stevenem Lockjawem. Gdy jeg",
+      "description": "✨ AI Pick: Dojrzały thriller kryminalny o długofalowych konsekwencjach dawnych czynów i wyborów.\n\nPo 16 latach od udanego ataku na więzienie, przeprowadzonego na zlecenie grupy rewolucjonistów, ich były lider Bob Ferguson ukrywa się na pustyni, starając się uciec przed swoim śmiertelnym wrogiem - pułkownikiem Stevenem Lockjawem. Gdy jeg",
       "poster": "https://image.tmdb.org/t/p/w500/iOyZtndmwT80IRt1esLpisXPDy.jpg",
       "background": "https://image.tmdb.org/t/p/w1280/hiazLNa1UXuX35OTnMQRKOx3eTk.jpg",
       "releaseInfo": "2025",
@@ -14,21 +30,6 @@
         "Thriller",
         "Kryminał",
         "Komedia"
-      ]
-    },
-    {
-      "id": "tt32549601",
-      "type": "movie",
-      "name": "Caramelo",
-      "posterShape": "poster",
-      "description": "W tym krzepiącym dramacie obiecujący kucharz po otrzymaniu przygnębiającej diagnozy odnajduje nadzieję i humor dzięki przyjaźni z czworonożnym kompanem.",
-      "poster": "https://image.tmdb.org/t/p/w500/c4ZEAah5a01cu27w7vT2IAoFogk.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/wBV11KLQcp5pyxl8JW1lBaDshqr.jpg",
-      "releaseInfo": "2025",
-      "imdbRating": "7.1",
-      "genres": [
-        "Komedia",
-        "Dramat"
       ]
     },
     {
@@ -48,19 +49,36 @@
       ]
     },
     {
-      "id": "tt12300742",
+      "id": "tt2906216",
       "type": "movie",
-      "name": "Bugonia",
+      "name": "Dungeons & Dragons: Złodziejski honor",
       "posterShape": "poster",
-      "description": "Wpływowa dyrektor generalna wielkiej korporacji zostaje porwana przez dwóch mężczyzn, którzy mają bzika na punkcie teorii spiskowych. Uważają, że kobieta jest kosmitką, a ich plan zakłada ratunek Ziemi przed domniemaną inwazją obcych.",
-      "poster": "https://image.tmdb.org/t/p/w500/inKvg8MT59w7wsxq1MggjTZqROn.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/tN3pTxkQoP96wtaEahYuRVdUWb2.jpg",
-      "releaseInfo": "2025",
-      "imdbRating": "7.4",
+      "description": "\"Dungeons & Dragons: Złodziejski Honor\" przenosi bogaty świat i zabawnego ducha legendarnej gry na duży ekran w pełnej akcji przygodzie. Uroczy złodziejaszek i banda niepoprawnych poszukiwaczy przygód podejmują się epickiej kradzieży, aby o",
+      "poster": "https://image.tmdb.org/t/p/w500/dBSRqcEPUd7xlbnaX3846JvU37f.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/AdBXP8e6K3FYdDrMx3Wr6WZqCYF.jpg",
+      "releaseInfo": "2023",
+      "imdbRating": "7.2",
       "genres": [
-        "Sci-Fi",
-        "Thriller",
+        "Przygodowy",
+        "Fantasy",
         "Komedia"
+      ]
+    },
+    {
+      "id": "tt13429870",
+      "type": "movie",
+      "name": "Pies i Robot",
+      "posterShape": "poster",
+      "description": "Za oknem kolorowy, pełen życia i śmiechu Nowy Jork. Zwierzęta, tak jak ludzie, żyją swoimi sprawami, zakochują się, kłócą, znajdują przyjaciół – wszyscy z wyjątkiem Psa, który ze swojego mieszkania patrzy na zwariowane miasto ze smutkiem i",
+      "poster": "https://image.tmdb.org/t/p/w500/2UL8aZu39AzY9tde2mzGAYk9XBO.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/hIeEpk2w1dnC9ly9ZJwwbunH2Cx.jpg",
+      "releaseInfo": "2023",
+      "imdbRating": "7.6",
+      "genres": [
+        "Animacja",
+        "Dramat",
+        "Komedia",
+        "Sci-Fi"
       ]
     },
     {
@@ -75,6 +93,23 @@
       "imdbRating": "7.5",
       "genres": [
         "Romans",
+        "Komedia"
+      ]
+    },
+    {
+      "id": "tt1341338",
+      "type": "movie",
+      "name": "Baw się dobrze i przeżyj",
+      "posterShape": "poster",
+      "description": "Człowiek z przyszłości przybywa do baru w Los Angeles, gdzie musi zwerbować odpowiednią kombinację niezadowolonych klientów, którzy dołączą do niego w jednonocnej wyprawie mającej na celu uratowanie świata przed śmiertelnym zagrożeniem ze s",
+      "poster": "https://image.tmdb.org/t/p/w500/dHYVlDU6wUpe1Mgx4TThVm9UnZq.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/drRxbu2OHG0DEENptZ8wI5f0uEU.jpg",
+      "releaseInfo": "2026",
+      "imdbRating": "7.0",
+      "genres": [
+        "Sci-Fi",
+        "Akcja",
+        "Przygodowy",
         "Komedia"
       ]
     }

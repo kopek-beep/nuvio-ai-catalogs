@@ -5,7 +5,7 @@
       "type": "movie",
       "name": "Popiół i diament",
       "posterShape": "poster",
-      "description": "✨ AI Pick: Klasyczne, naturalistyczne kino wojenne z pogłębionym portretem psychologicznym pokolenia.\n\nMłody akowiec, Maciek Chełmicki, otrzymuje rozkaz zastrzelenia sekretarza KW PPR. Zbieg okoliczności powoduje, że zabija kogoś innego. Spotykając się twarzą w twarz ze swoją ofiarą doznaje szoku. Staje przed koniecznością powtórzenia zamach",
+      "description": "✨ AI Pick: Arcydzieło polskiej szkoły filmowej o tragicznych wyborach moralnych żołnierzy podziemia.\n\nMłody akowiec, Maciek Chełmicki, otrzymuje rozkaz zastrzelenia sekretarza KW PPR. Zbieg okoliczności powoduje, że zabija kogoś innego. Spotykając się twarzą w twarz ze swoją ofiarą doznaje szoku. Staje przed koniecznością powtórzenia zamach",
       "poster": "https://image.tmdb.org/t/p/w500/66yNLyK66WgySI7sZLXUfa7NRHp.jpg",
       "background": "https://image.tmdb.org/t/p/w1280/1QlZ3Kge4bCH01V3VibxckeVIiu.jpg",
       "releaseInfo": "1958",
@@ -21,7 +21,7 @@
       "type": "movie",
       "name": "Kanał",
       "posterShape": "poster",
-      "description": "✨ AI Pick: Wstrząsający obraz Powstania Warszawskiego przesiąknięty brudną estetyką i beznadzieją.\n\nPowstanie Warszawskie. Tragiczne losy żołnierzy oddziału AK, którzy z pozycji na Mokotowie usiłują przedostać się kanałami do walczącego jeszcze Śródmieścia. Wszystkich czeka śmierć. Dowódca \"Zadra\" wraca do kanału, bo oszukany przez tchórz",
+      "description": "✨ AI Pick: Bezwzględny dramat wojenny o heroicznej i tragicznej walce powstańców w warszawskich kanałach.\n\nPowstanie Warszawskie. Tragiczne losy żołnierzy oddziału AK, którzy z pozycji na Mokotowie usiłują przedostać się kanałami do walczącego jeszcze Śródmieścia. Wszystkich czeka śmierć. Dowódca \"Zadra\" wraca do kanału, bo oszukany przez tchórz",
       "poster": "https://image.tmdb.org/t/p/w500/xQ8yk1V4Z2EwEtoAUdwOExCp02B.jpg",
       "background": "https://image.tmdb.org/t/p/w1280/kfuJtNiY3aevZHzSMA007pbVWqH.jpg",
       "releaseInfo": "1957",
@@ -36,7 +36,7 @@
       "type": "movie",
       "name": "Austeria",
       "posterShape": "poster",
-      "description": "✨ AI Pick: Gorzka epopeja wojenna osadzona w unikalnych realiach schyłku dawnego świata.\n\nAkcja filmu, rozgrywa się latem 1914 roku, w momencie wybuchu I wojny światowej. W przydrożnej karczmie prowadzonej przez Taga, kryje się grupą chasydów, uciekających ze swym cadykiem prze nadciągającym oddziałem Kozaków. Nie może ustrzec i",
+      "description": "✨ AI Pick: Gęsty, melancholijny dramat historyczny o ostatnim dniu dawnego świata na pograniczu.\n\nAkcja filmu, rozgrywa się latem 1914 roku, w momencie wybuchu I wojny światowej. W przydrożnej karczmie prowadzonej przez Taga, kryje się grupą chasydów, uciekających ze swym cadykiem prze nadciągającym oddziałem Kozaków. Nie może ustrzec i",
       "poster": "https://image.tmdb.org/t/p/w500/w1wtxV7MWCnsTEqahwiADEu4z52.jpg",
       "background": "https://image.tmdb.org/t/p/w1280/zeQmHiZRZosE6XXp3X15zCakqRb.jpg",
       "releaseInfo": "1983",
@@ -63,6 +63,37 @@
       ]
     },
     {
+      "id": "tt0048500",
+      "type": "movie",
+      "name": "Pokolenie",
+      "posterShape": "poster",
+      "description": "Film opowiada o zwycięstwach, poświęceniach, goryczy i ofiarach grupy młodych idealistów, którzy na progu dorosłości muszą sprostać najtrudniejszym wyzwaniom. Akcja toczy się w czasie okupacji, a tematem są dramatyczne wybory oraz rozterki",
+      "poster": "https://image.tmdb.org/t/p/w500/scQZlYRRxyU8CjExJ3MI5ISA1wx.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/oYWj1Ppws88DMcjizbQQx0ggAV3.jpg",
+      "releaseInfo": "1955",
+      "imdbRating": "7.1",
+      "genres": [
+        "Wojenny",
+        "Dramat"
+      ]
+    },
+    {
+      "id": "tt10136434",
+      "type": "movie",
+      "name": "Zieja",
+      "posterShape": "poster",
+      "description": "Lata 70. XX w. Funkcjonariusz Urzędu Bezpieczeństwa Grosicki przesłuchuje księdza Jana Zieję, charyzmatycznego kapłana, współorganizatora Komitetu Obrony Robotników. Grosicki chce nakłonić duchownego do współpracy z aparatem bezpieczeństwa.",
+      "poster": "https://image.tmdb.org/t/p/w500/hASqMNs7fhZko6kFUpXNBpLzgVJ.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/29KIUtlROWJgsZ5ikUkzfin73Nn.jpg",
+      "releaseInfo": "2020",
+      "imdbRating": "5.8",
+      "genres": [
+        "Dramat",
+        "Wojenny",
+        "Historyczny"
+      ]
+    },
+    {
       "id": "tt3470928",
       "type": "movie",
       "name": "Kamienie na szaniec",
@@ -77,6 +108,22 @@
         "Akcja",
         "Wojenny",
         "Thriller",
+        "Historyczny"
+      ]
+    },
+    {
+      "id": "tt0092713",
+      "type": "movie",
+      "name": "C.K. Dezerterzy",
+      "posterShape": "poster",
+      "description": "Jest rok 1918. Do małego garnizonu, gdzieś na węgierskiej prowincji, przybywa nowy zastępca dowódcy - porucznik von Nogay. To typ fanatyka i sadystycznego służbisty. Jego zadaniem jest przekształcenie wielonarodowościowej zbieraniny dekowni",
+      "poster": "https://image.tmdb.org/t/p/w500/tw2az3Z2Ti0i6oujWREyevANtQK.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/7WB4TyVuDuIXy7dKk4spgK4xIMO.jpg",
+      "releaseInfo": "1986",
+      "imdbRating": "7.3",
+      "genres": [
+        "Komedia",
+        "Wojenny",
         "Historyczny"
       ]
     },
@@ -109,22 +156,6 @@
         "Wojenny",
         "Dramat",
         "Horror"
-      ]
-    },
-    {
-      "id": "tt10136434",
-      "type": "movie",
-      "name": "Zieja",
-      "posterShape": "poster",
-      "description": "Lata 70. XX w. Funkcjonariusz Urzędu Bezpieczeństwa Grosicki przesłuchuje księdza Jana Zieję, charyzmatycznego kapłana, współorganizatora Komitetu Obrony Robotników. Grosicki chce nakłonić duchownego do współpracy z aparatem bezpieczeństwa.",
-      "poster": "https://image.tmdb.org/t/p/w500/hASqMNs7fhZko6kFUpXNBpLzgVJ.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/29KIUtlROWJgsZ5ikUkzfin73Nn.jpg",
-      "releaseInfo": "2020",
-      "imdbRating": "5.8",
-      "genres": [
-        "Dramat",
-        "Wojenny",
-        "Historyczny"
       ]
     },
     {
@@ -175,33 +206,17 @@
       ]
     },
     {
-      "id": "tt0053148",
+      "id": "tt39261166",
       "type": "movie",
-      "name": "Orzeł",
+      "name": "33 zdjęcia z getta",
       "posterShape": "poster",
-      "description": "Po kapitulacji Rzeczpospolitej w kampanii wrześniowej dowództwo \"Orła\" decyduje się nie składać broni i walczyć dalej. Okręt wymyka się niemieckiej obławie i zawija do neutralnej Estonii. W Tallinie załoga uzupełnia paliwo i zostawia ciężko",
-      "poster": "https://image.tmdb.org/t/p/w500/jZ4k0CPLjYwjVre5DJlwHzHLwuf.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/36yr47kAkpUdGu08n1gG57yH33f.jpg",
-      "releaseInfo": "1959",
-      "imdbRating": "7.2",
+      "description": "Historia odkrycia unikalnych zdjęć z powstania w getcie warszawskim w 1943 r., potajemnie wykonanych przez strażaka Leszka Grzywaczewskiego.",
+      "poster": "https://image.tmdb.org/t/p/w500/f4vxsgw0OGWY3GXQwzmirypX9mf.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/yTaTgOkANNCN5AVVBxNKg6KN4q7.jpg",
+      "releaseInfo": "2025",
+      "imdbRating": "6.6",
       "genres": [
-        "Wojenny",
-        "Dramat",
-        "Historyczny"
-      ]
-    },
-    {
-      "id": "tt0272263",
-      "type": "movie",
-      "name": "Przedwiośnie",
-      "posterShape": "poster",
-      "description": "Opowieść o buncie, miłości i dojrzewaniu. Burzliwa historia młodego człowieka, którego namiętnością były kobiety i historia. Ekranizacja powieści Stefana Żeromskiego pod tym samym tytułem, jednej z najważniejszych pozycji literatury polskie",
-      "poster": "https://image.tmdb.org/t/p/w500/itSxBNZySCtsmKKCfbqsQXtkt16.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/5qiQ0t9vjt0AlkknKUJuad4w9Qq.jpg",
-      "releaseInfo": "2001",
-      "imdbRating": "4.8",
-      "genres": [
-        "Dramat",
+        "Dokumentalny",
         "Historyczny",
         "Wojenny"
       ]
@@ -223,17 +238,17 @@
       ]
     },
     {
-      "id": "tt39261166",
+      "id": "tt0272263",
       "type": "movie",
-      "name": "33 zdjęcia z getta",
+      "name": "Przedwiośnie",
       "posterShape": "poster",
-      "description": "Historia odkrycia unikalnych zdjęć z powstania w getcie warszawskim w 1943 r., potajemnie wykonanych przez strażaka Leszka Grzywaczewskiego.",
-      "poster": "https://image.tmdb.org/t/p/w500/f4vxsgw0OGWY3GXQwzmirypX9mf.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/yTaTgOkANNCN5AVVBxNKg6KN4q7.jpg",
-      "releaseInfo": "2025",
-      "imdbRating": "6.6",
+      "description": "Opowieść o buncie, miłości i dojrzewaniu. Burzliwa historia młodego człowieka, którego namiętnością były kobiety i historia. Ekranizacja powieści Stefana Żeromskiego pod tym samym tytułem, jednej z najważniejszych pozycji literatury polskie",
+      "poster": "https://image.tmdb.org/t/p/w500/itSxBNZySCtsmKKCfbqsQXtkt16.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/5qiQ0t9vjt0AlkknKUJuad4w9Qq.jpg",
+      "releaseInfo": "2001",
+      "imdbRating": "4.8",
       "genres": [
-        "Dokumentalny",
+        "Dramat",
         "Historyczny",
         "Wojenny"
       ]

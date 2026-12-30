@@ -1,16 +1,105 @@
 {
   "metas": [
     {
+      "id": "tt0098904",
+      "type": "series",
+      "name": "Kroniki Seinfelda",
+      "posterShape": "poster",
+      "description": "✨ AI Pick: Klasyczna, inteligentna komedia satyryczna stanowiąca idealny reset od ciężkich dramatów.\n\n[Zakończony · 9 sez.]\n\nSerial opowiada o przygodach czwórki znajomych: Elaine, Jerry`ego, Kramera, i Georga.",
+      "poster": "https://image.tmdb.org/t/p/w500/5hKrI8ZWrIlax6Mw5HibjcEAAFD.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/tMRdEsMg9MyXAkcufK9YJEeIaNW.jpg",
+      "releaseInfo": "1989",
+      "imdbRating": "8.8",
+      "genres": [
+        "Komedia"
+      ]
+    },
+    {
+      "id": "tt7587890",
+      "type": "series",
+      "name": "Rekrut",
+      "posterShape": "poster",
+      "description": "[W trakcie · 9 sez.]\n\nJohn Nolan to 40-letni mężczyzna, który podążając za swoim marzeniem przeprowadza się do Los Angeles, gdzie zostaje oficerem policji. Jak policjant poradzi sobie w zupełnie nowym, niebezpiecznym świecie?",
+      "poster": "https://image.tmdb.org/t/p/w500/eskE8lcas9eagG1btv1ToGNAMVm.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/6iNWfGVCEfASDdlNb05TP5nG0ll.jpg",
+      "releaseInfo": "2018",
+      "imdbRating": "8.0",
+      "genres": [
+        "Kryminał",
+        "Dramat",
+        "Komedia"
+      ]
+    },
+    {
+      "id": "tt0108778",
+      "type": "series",
+      "name": "Przyjaciele",
+      "posterShape": "poster",
+      "description": "[Zakończony · 10 sez.]\n\nPrzyjaciele to amerykański sitcom stworzony przez Davida Crane’a i Martę Kauffman. Serial był nadawany od  22 września 1994 do 6 maja 2004 i opowiada historie grupy sześciu przyjaciół mieszkających i pracujących  w Nowym Jorku.",
+      "poster": "https://image.tmdb.org/t/p/w500/zt4JpqUFn0c0LigvfGLjt02IYEQ.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/l0qVZIpXtIo7km9u5Yqh0nKPOr5.jpg",
+      "releaseInfo": "1994",
+      "imdbRating": "8.8",
+      "genres": [
+        "Komedia"
+      ]
+    },
+    {
       "id": "tt1586680",
       "type": "series",
       "name": "Niepokorni",
       "posterShape": "poster",
-      "description": "✨ AI Pick: Surowy i bezkompromisowy obraz dysfunkcyjnej rodziny.\n\n[Zakończony · 11 sez.]\n\nSerial przedstawia losy dysfunkcyjnej rodziny Franka Gallaghera, samotnego ojca szóstki dzieci. Podczas gdy on większość czasu spędza na piciu, dzieci uczą się zajmować same sobą.",
+      "description": "[Zakończony · 11 sez.]\n\nSerial przedstawia losy dysfunkcyjnej rodziny Franka Gallaghera, samotnego ojca szóstki dzieci. Podczas gdy on większość czasu spędza na piciu, dzieci uczą się zajmować same sobą.",
       "poster": "https://image.tmdb.org/t/p/w500/Yi3WVT6hOkPahOwwvmLmif1jhs.jpg",
       "background": "https://image.tmdb.org/t/p/w1280/3w1iNNuMiFVDDUyycJoSAFksjc7.jpg",
       "releaseInfo": "2011",
       "imdbRating": "8.5",
       "genres": [
+        "Dramat",
+        "Komedia"
+      ]
+    },
+    {
+      "id": "tt15203646",
+      "type": "series",
+      "name": "Małpi biznes",
+      "posterShape": "poster",
+      "description": "[W trakcie · 2 sez.]\n\nByły detektyw, a obecnie kontroler w branży gastronomicznej na południowej Florydzie zostaje wciągnięty w świat pełen chciwości i korupcji, gdy turysta znajduje odcięte ramię podczas wędkowania. Pojawia się też małpa.",
+      "poster": "https://image.tmdb.org/t/p/w500/gU96A8DOp7uheyDSfJGAKwlQgXk.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/bJWp7qjkzXEicqZl09N4BdFQhNt.jpg",
+      "releaseInfo": "2024",
+      "imdbRating": "7.4",
+      "genres": [
+        "Komedia",
+        "Kryminał"
+      ]
+    },
+    {
+      "id": "tt4087032",
+      "type": "series",
+      "name": "Good Mythical Morning",
+      "posterShape": "poster",
+      "description": "[W trakcie · 31 sez.]\n\nRhett i Link jedzą niewyobrażalne rzeczy, sprawdzają trendy, grają w gry z celebrytami, prowadzą szalone eksperymenty i bawią się niezliczonymi innymi sposobami.",
+      "poster": "https://image.tmdb.org/t/p/w500/jMpBQr2aNOFAI6wsC47zsOG6qOh.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/hvFCS0dMeC3ffiF4uYTKzUAkvYL.jpg",
+      "releaseInfo": "2012",
+      "imdbRating": "8.7",
+      "genres": [
+        "Komedia"
+      ]
+    },
+    {
+      "id": "tt0410975",
+      "type": "series",
+      "name": "Gotowe na wszystko",
+      "posterShape": "poster",
+      "description": "[Zakończony · 8 sez.]\n\nNa przedmieściach Fairview każda z gospodyń domowych coś ukrywa. Gdy jedna z nich popełni samobójstwo, na jaw zaczną wychodzić mroczne sekrety mieszkańców ulicy Wisteria Lane.",
+      "poster": "https://image.tmdb.org/t/p/w500/5C2zNQpdEHnSs6OS2sqBBnVGCU6.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/hW9NOFs8xUevb90KQYHhbifp9Po.jpg",
+      "releaseInfo": "2004",
+      "imdbRating": "7.7",
+      "genres": [
+        "Tajemnica",
         "Dramat",
         "Komedia"
       ]
@@ -32,50 +121,31 @@
       ]
     },
     {
-      "id": "tt7587890",
+      "id": "tt0386676",
       "type": "series",
-      "name": "Rekrut",
+      "name": "Biuro",
       "posterShape": "poster",
-      "description": "[W trakcie · 9 sez.]\n\nJohn Nolan to 40-letni mężczyzna, który podążając za swoim marzeniem przeprowadza się do Los Angeles, gdzie zostaje oficerem policji. Jak policjant poradzi sobie w zupełnie nowym, niebezpiecznym świecie?",
-      "poster": "https://image.tmdb.org/t/p/w500/eskE8lcas9eagG1btv1ToGNAMVm.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/6iNWfGVCEfASDdlNb05TP5nG0ll.jpg",
-      "releaseInfo": "2018",
-      "imdbRating": "8.0",
+      "description": "[Zakończony · 9 sez.]\n\nSerial oparty jest na na popularnej brytyjskiej serii o tym samym tytule. Podobnie jak oryginał, śledzi codzienne życie grupy pracowników pewnego biura zarządzanego przez managera regionalnego Michaela Scotta, który myśli, że jest najzabawn",
+      "poster": "https://image.tmdb.org/t/p/w500/2kND8XyGerHlxwZFH1NRGc6HJCy.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/bY2J2Jq8rSrKm5xCFtzYzqFh44o.jpg",
+      "releaseInfo": "2005",
+      "imdbRating": "9.0",
       "genres": [
-        "Kryminał",
-        "Dramat",
         "Komedia"
       ]
     },
     {
-      "id": "tt0410975",
+      "id": "tt1442437",
       "type": "series",
-      "name": "Gotowe na wszystko",
+      "name": "Współczesna rodzina",
       "posterShape": "poster",
-      "description": "[Zakończony · 8 sez.]\n\nNa przedmieściach Fairview każda z gospodyń domowych coś ukrywa. Gdy jedna z nich popełni samobójstwo, na jaw zaczną wychodzić mroczne sekrety mieszkańców ulicy Wisteria Lane.",
-      "poster": "https://image.tmdb.org/t/p/w500/5C2zNQpdEHnSs6OS2sqBBnVGCU6.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/hW9NOFs8xUevb90KQYHhbifp9Po.jpg",
-      "releaseInfo": "2004",
-      "imdbRating": "7.7",
+      "description": "[Zakończony · 11 sez.]\n\nSerial opowiada o losach wielopokoleniowej i wielokulturowej amerykańskiej rodziny, której głową jest Jay Pritchett. Jay przeżywa kryzys wieku średniego i po rozwodzie żeni się z dużo od siebie młodszą Kolumbijką, Glorią, adoptując przy oka",
+      "poster": "https://image.tmdb.org/t/p/w500/9vAuFHqJpuwav4MUW7JbC4BbXf8.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/nO7EzksrBzlNpAg5rgv8HzaBIkx.jpg",
+      "releaseInfo": "2009",
+      "imdbRating": "8.5",
       "genres": [
-        "Tajemnica",
-        "Dramat",
         "Komedia"
-      ]
-    },
-    {
-      "id": "tt15203646",
-      "type": "series",
-      "name": "Małpi biznes",
-      "posterShape": "poster",
-      "description": "[W trakcie · 2 sez.]\n\nByły detektyw, a obecnie kontroler w branży gastronomicznej na południowej Florydzie zostaje wciągnięty w świat pełen chciwości i korupcji, gdy turysta znajduje odcięte ramię podczas wędkowania. Pojawia się też małpa.",
-      "poster": "https://image.tmdb.org/t/p/w500/gU96A8DOp7uheyDSfJGAKwlQgXk.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/bJWp7qjkzXEicqZl09N4BdFQhNt.jpg",
-      "releaseInfo": "2024",
-      "imdbRating": "7.4",
-      "genres": [
-        "Komedia",
-        "Kryminał"
       ]
     },
     {
@@ -94,15 +164,15 @@
       ]
     },
     {
-      "id": "tt1305826",
+      "id": "tt0149460",
       "type": "series",
-      "name": "Pora na przygodę!",
+      "name": "Futurama",
       "posterShape": "poster",
-      "description": "[Zakończony · 10 sez.]\n\nSerial opowiada o przygodach chłopca Finna oraz jego przyjaciela i przybranego brata Jake’a, magicznego psa potrafiącego dowolnie zmieniać swój kształt i rozmiar. Mieszkają oni w kolorowej i pełnej magii Krainie Ooo, leżącej na postapokalip",
-      "poster": "https://image.tmdb.org/t/p/w500/nwtFb1PeJ1rUkmUo35qC9m3YWz.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/d8rse1RgMzXwmZvBpDvcG1VUO2Y.jpg",
-      "releaseInfo": "2010",
-      "imdbRating": "8.7",
+      "description": "[Zakończony · 11 sez.]\n\nPhilip J. Fry przez przypadek hibernuje się i budzi w odległej przyszłości, gdzie poznaje krewnego, profesora Hubert J. Farnswortha, który postanawia zatrudnić chłopaka jako kuriera.",
+      "poster": "https://image.tmdb.org/t/p/w500/eM8bbTn8C8vUwwS6upzzm7gX31u.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/4xKG4S1IyLIglHbCYGJDsptgQNh.jpg",
+      "releaseInfo": "1999",
+      "imdbRating": "8.5",
       "genres": [
         "Animacja",
         "Komedia",
@@ -127,20 +197,19 @@
       ]
     },
     {
-      "id": "tt1888075",
+      "id": "tt1305826",
       "type": "series",
-      "name": "Śmierć pod palmami",
+      "name": "Pora na przygodę!",
       "posterShape": "poster",
-      "description": "[W trakcie · 15 sez.]\n\nDetektyw Richard Poole zostaje przeniesiony z Londynu na Saint-Marie na Karaibach, gdzie klimat mu raczej nie odpowiada.",
-      "poster": "https://image.tmdb.org/t/p/w500/ftLTZzhAz0QryY9J5wZTCRot5Q3.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/nCwAmyCcA6w1ZFjKrmwCRPiy4gt.jpg",
-      "releaseInfo": "2011",
-      "imdbRating": "7.8",
+      "description": "[Zakończony · 10 sez.]\n\nSerial opowiada o przygodach chłopca Finna oraz jego przyjaciela i przybranego brata Jake’a, magicznego psa potrafiącego dowolnie zmieniać swój kształt i rozmiar. Mieszkają oni w kolorowej i pełnej magii Krainie Ooo, leżącej na postapokalip",
+      "poster": "https://image.tmdb.org/t/p/w500/nwtFb1PeJ1rUkmUo35qC9m3YWz.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/d8rse1RgMzXwmZvBpDvcG1VUO2Y.jpg",
+      "releaseInfo": "2010",
+      "imdbRating": "8.7",
       "genres": [
+        "Animacja",
         "Komedia",
-        "Kryminał",
-        "Dramat",
-        "Tajemnica"
+        "Sci-Fi & Fantasy"
       ]
     },
     {
@@ -157,6 +226,23 @@
         "Animacja",
         "Komedia",
         "Dramat"
+      ]
+    },
+    {
+      "id": "tt1888075",
+      "type": "series",
+      "name": "Śmierć pod palmami",
+      "posterShape": "poster",
+      "description": "[W trakcie · 15 sez.]\n\nDetektyw Richard Poole zostaje przeniesiony z Londynu na Saint-Marie na Karaibach, gdzie klimat mu raczej nie odpowiada.",
+      "poster": "https://image.tmdb.org/t/p/w500/ftLTZzhAz0QryY9J5wZTCRot5Q3.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/nCwAmyCcA6w1ZFjKrmwCRPiy4gt.jpg",
+      "releaseInfo": "2011",
+      "imdbRating": "7.8",
+      "genres": [
+        "Komedia",
+        "Kryminał",
+        "Dramat",
+        "Tajemnica"
       ]
     },
     {
@@ -191,20 +277,6 @@
       ]
     },
     {
-      "id": "tt0460649",
-      "type": "series",
-      "name": "Jak poznałem waszą matkę",
-      "posterShape": "poster",
-      "description": "[Zakończony · 9 sez.]\n\n\"How I Met Your Mother\" to telewizyjny serial komediowy, opowiadający o (nie)szczęśliwych próbach \"zdobycia\" odpowiedniej narzeczonej przez Teda, głównego bohatera. Poznajemy go w momencie, kiedy jego najlepszy przyjaciel Marshall, student",
-      "poster": "https://image.tmdb.org/t/p/w500/b34jPzmB0wZy7EjUZoleXOl2RRI.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/3f8aW6vcYRP6mTZdgXm83BiuB9t.jpg",
-      "releaseInfo": "2005",
-      "imdbRating": "8.3",
-      "genres": [
-        "Komedia"
-      ]
-    },
-    {
       "id": "tt2467372",
       "type": "series",
       "name": "Brooklyn 9-9",
@@ -217,6 +289,20 @@
       "genres": [
         "Komedia",
         "Kryminał"
+      ]
+    },
+    {
+      "id": "tt0460649",
+      "type": "series",
+      "name": "Jak poznałem waszą matkę",
+      "posterShape": "poster",
+      "description": "[Zakończony · 9 sez.]\n\n\"How I Met Your Mother\" to telewizyjny serial komediowy, opowiadający o (nie)szczęśliwych próbach \"zdobycia\" odpowiedniej narzeczonej przez Teda, głównego bohatera. Poznajemy go w momencie, kiedy jego najlepszy przyjaciel Marshall, student",
+      "poster": "https://image.tmdb.org/t/p/w500/b34jPzmB0wZy7EjUZoleXOl2RRI.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/3f8aW6vcYRP6mTZdgXm83BiuB9t.jpg",
+      "releaseInfo": "2005",
+      "imdbRating": "8.3",
+      "genres": [
+        "Komedia"
       ]
     },
     {
@@ -237,21 +323,6 @@
       ]
     },
     {
-      "id": "tt0106004",
-      "type": "series",
-      "name": "Frasier",
-      "posterShape": "poster",
-      "description": "[Zakończony · 11 sez.]\n\nEkscentryczny terapeuta z Bostonu przeprowadza się do Seattle, aby zacząć życie od nowa. Dzieli się wiedzą w swoim programie radiowym i przeżywa problemy w życiu prywatnym.",
-      "poster": "https://image.tmdb.org/t/p/w500/gYAb6GCVEFsU9hzMCG5rxaxoIv3.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/4FqKFhF4BrNsrK3EdRpVJofVqCp.jpg",
-      "releaseInfo": "1993",
-      "imdbRating": "8.2",
-      "genres": [
-        "Komedia",
-        "Familijny"
-      ]
-    },
-    {
       "id": "tt10986410",
       "type": "series",
       "name": "Ted Lasso",
@@ -264,6 +335,21 @@
       "genres": [
         "Dramat",
         "Komedia"
+      ]
+    },
+    {
+      "id": "tt0106004",
+      "type": "series",
+      "name": "Frasier",
+      "posterShape": "poster",
+      "description": "[Zakończony · 11 sez.]\n\nEkscentryczny terapeuta z Bostonu przeprowadza się do Seattle, aby zacząć życie od nowa. Dzieli się wiedzą w swoim programie radiowym i przeżywa problemy w życiu prywatnym.",
+      "poster": "https://image.tmdb.org/t/p/w500/gYAb6GCVEFsU9hzMCG5rxaxoIv3.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/4FqKFhF4BrNsrK3EdRpVJofVqCp.jpg",
+      "releaseInfo": "1993",
+      "imdbRating": "8.2",
+      "genres": [
+        "Komedia",
+        "Familijny"
       ]
     },
     {
@@ -282,22 +368,6 @@
       ]
     },
     {
-      "id": "tt0149460",
-      "type": "series",
-      "name": "Futurama",
-      "posterShape": "poster",
-      "description": "[Zakończony · 11 sez.]\n\nPhilip J. Fry przez przypadek hibernuje się i budzi w odległej przyszłości, gdzie poznaje krewnego, profesora Hubert J. Farnswortha, który postanawia zatrudnić chłopaka jako kuriera.",
-      "poster": "https://image.tmdb.org/t/p/w500/eM8bbTn8C8vUwwS6upzzm7gX31u.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/4xKG4S1IyLIglHbCYGJDsptgQNh.jpg",
-      "releaseInfo": "1999",
-      "imdbRating": "8.5",
-      "genres": [
-        "Animacja",
-        "Komedia",
-        "Sci-Fi & Fantasy"
-      ]
-    },
-    {
       "id": "tt7660850",
       "type": "series",
       "name": "Sukcesja",
@@ -309,35 +379,6 @@
       "imdbRating": "8.8",
       "genres": [
         "Dramat",
-        "Komedia"
-      ]
-    },
-    {
-      "id": "tt10590066",
-      "type": "series",
-      "name": "Wszystkie stworzenia duże i małe",
-      "posterShape": "poster",
-      "description": "[W trakcie · 7 sez.]\n\nJames Herriot właśnie ukończył Glasgow Veterinary College i chce spełnić swoje marzenia o pracy weterynarza w uroczym hrabstwie Yorkshire. Szybko odkrywa, że leczenie zwierząt to także relacje z ich właścicielami — a te w przypadku farmerów",
-      "poster": "https://image.tmdb.org/t/p/w500/hchdfgmviL9qzJ3OVd0LOkh1b5F.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/zWOhdkAgyo0HVDDHE5ZsztaPtCQ.jpg",
-      "releaseInfo": "2020",
-      "imdbRating": "8.6",
-      "genres": [
-        "Dramat",
-        "Komedia"
-      ]
-    },
-    {
-      "id": "tt0285403",
-      "type": "series",
-      "name": "Hoży doktorzy",
-      "posterShape": "poster",
-      "description": "[Anulowany · 9 sez.]\n\nW nierealnym świecie Szpitala Świętego Serca marzyciel dr John Dorian uczy się medycyny i zawiera nowe przyjaźnie.",
-      "poster": "https://image.tmdb.org/t/p/w500/mrioCYVwa6Ztfj7gbDG5wyQWkRE.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/rRKTV46DKVP8AfdCQDyQMAtJeCl.jpg",
-      "releaseInfo": "2001",
-      "imdbRating": "8.4",
-      "genres": [
         "Komedia"
       ]
     },
@@ -359,6 +400,20 @@
       ]
     },
     {
+      "id": "tt0285403",
+      "type": "series",
+      "name": "Hoży doktorzy",
+      "posterShape": "poster",
+      "description": "[Anulowany · 9 sez.]\n\nW nierealnym świecie Szpitala Świętego Serca marzyciel dr John Dorian uczy się medycyny i zawiera nowe przyjaźnie.",
+      "poster": "https://image.tmdb.org/t/p/w500/mrioCYVwa6Ztfj7gbDG5wyQWkRE.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/rRKTV46DKVP8AfdCQDyQMAtJeCl.jpg",
+      "releaseInfo": "2001",
+      "imdbRating": "8.4",
+      "genres": [
+        "Komedia"
+      ]
+    },
+    {
       "id": "tt0264235",
       "type": "series",
       "name": "Pohamuj entuzjazm",
@@ -369,36 +424,6 @@
       "releaseInfo": "2000",
       "imdbRating": "8.8",
       "genres": [
-        "Komedia"
-      ]
-    },
-    {
-      "id": "tt8962124",
-      "type": "series",
-      "name": "Emily w Paryżu",
-      "posterShape": "poster",
-      "description": "[W trakcie · 6 sez.]\n\nNowe pasje. Nowe trendy. Nowa Emily? Rezolutna amerykańska specjalistka od marketingu rozwija skrzydła w życiu miłosnym i zawodowym, gdy dostaje wymarzoną pracę w Paryżu.",
-      "poster": "https://image.tmdb.org/t/p/w500/4aPapeN3nuCw4scCycKLgeL9NDg.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/jXTZaHarR9TZiMoQwiQWsGYXqnS.jpg",
-      "releaseInfo": "2020",
-      "imdbRating": "6.8",
-      "genres": [
-        "Dramat",
-        "Komedia"
-      ]
-    },
-    {
-      "id": "tt0118375",
-      "type": "series",
-      "name": "Bobby kontra wapniaki",
-      "posterShape": "poster",
-      "description": "[W trakcie · 15 sez.]\n\nSerial przedstawia życie i czasy Hanka Hilla oraz jego rodziny i sąsiadów zamieszkujących przedmieścia fikcyjnego miasteczka Arlen. Hank jest pracowitym, oddanym rodzinie mężczyzną, który pracuje na stanowisku zastępcy kierownika w firmie S",
-      "poster": "https://image.tmdb.org/t/p/w500/c0ZcXh05uWbIwbghZyNFfyLvBY0.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/4CSdS9p0AhLhxCo1hGuQINiE2Sa.jpg",
-      "releaseInfo": "1997",
-      "imdbRating": "7.6",
-      "genres": [
-        "Animacja",
         "Komedia"
       ]
     },
@@ -416,6 +441,21 @@
         "Komedia",
         "Familijny",
         "Dramat"
+      ]
+    },
+    {
+      "id": "tt8962124",
+      "type": "series",
+      "name": "Emily w Paryżu",
+      "posterShape": "poster",
+      "description": "[W trakcie · 6 sez.]\n\nNowe pasje. Nowe trendy. Nowa Emily? Rezolutna amerykańska specjalistka od marketingu rozwija skrzydła w życiu miłosnym i zawodowym, gdy dostaje wymarzoną pracę w Paryżu.",
+      "poster": "https://image.tmdb.org/t/p/w500/4aPapeN3nuCw4scCycKLgeL9NDg.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/jXTZaHarR9TZiMoQwiQWsGYXqnS.jpg",
+      "releaseInfo": "2020",
+      "imdbRating": "6.8",
+      "genres": [
+        "Dramat",
+        "Komedia"
       ]
     }
   ]

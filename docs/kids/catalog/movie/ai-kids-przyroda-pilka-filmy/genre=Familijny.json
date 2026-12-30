@@ -5,7 +5,7 @@
       "type": "movie",
       "name": "Dziki robot",
       "posterShape": "poster",
-      "description": "✨ AI Pick: Niezwykła opowieść o robocie, który uczy się żyć w dzikiej naturze.\n\n🎙️ PL dubbing prawdopodobny · 📺 HBO Max, Polsat Box Go, Apple TV Store\n\nROZZUM jest robotem, jednostką 7134. Rozbija się na niezamieszkanej wyspie i musi nauczyć dostosowywać do surowego otoczenia. Stopniowo zaczyna budować relacje z tamtejszymi zwierzętami i staje się również przybranym rodzicem osieroconej gę",
+      "description": "✨ AI Pick: Poruszająca opowieść o robocie, który uczy się życia w dzikiej naturze i zaprzyjaźnia ze zwierzętami.\n\n🎙️ PL dubbing prawdopodobny · 📺 HBO Max, Polsat Box Go, Apple TV Store\n\nROZZUM jest robotem, jednostką 7134. Rozbija się na niezamieszkanej wyspie i musi nauczyć dostosowywać do surowego otoczenia. Stopniowo zaczyna budować relacje z tamtejszymi zwierzętami i staje się również przybranym rodzicem osieroconej gę",
       "poster": "https://image.tmdb.org/t/p/w500/FTd11HGc8FfkBChRCrFAxtjJJm.jpg",
       "background": "https://image.tmdb.org/t/p/w1280/1pmXyN3sKeYoUhu5VBZiDU4BX21.jpg",
       "releaseInfo": "2024",
@@ -18,11 +18,27 @@
       ]
     },
     {
+      "id": "tt0910970",
+      "type": "movie",
+      "name": "WALL·E",
+      "posterShape": "poster",
+      "description": "✨ AI Pick: Niezwykła kosmiczna przygoda małego robota sprzątającego, który wyrusza w misję ratowania Ziemi.\n\n🎙️ PL dubbing prawdopodobny · 📺 Disney Plus, Apple TV Store, Player\n\nCo się stanie, jeżeli ludzie opuszczą kiedyś Ziemię i pozostanie na niej jedynie mały robot? WALL.E (Wysypiskowy Automat Likwidująco Lewarujący. E-klasa) przez siedemset lat w samotności oczyszcza Ziemię z odpadów pozostawionych przez ludzi",
+      "poster": "https://image.tmdb.org/t/p/w500/hbhFnRzzg6ZDmm8YAmxBnQpQIPh.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/nYs4ZwnJBK4AgljhvzwNz7fpr3E.jpg",
+      "releaseInfo": "2008",
+      "imdbRating": "8.4",
+      "genres": [
+        "Animacja",
+        "Familijny",
+        "Sci-Fi"
+      ]
+    },
+    {
       "id": "tt0317219",
       "type": "movie",
       "name": "Auta",
       "posterShape": "poster",
-      "description": "✨ AI Pick: Porywająca historia wyścigówki Zygzaka McQueena, pełna prędkości i emocji.\n\n🎙️ PL dubbing prawdopodobny · 📺 Disney Plus, Apple TV Store, YouTube\n\nZygzak McQueen jest młodym i ambitnym samochodem wyścigowym, który marzy o olśniewających sukcesach i przygotowuje się do startu w wielkim wyścigu o Mistrzostwo Złotego Tłoka w Kalifornii. Zamiast na trasę wyścigu, trafia jednak do pustynne",
+      "description": "✨ AI Pick: Pełen emocji i prędkości przebój o wyścigówce Zygzaku McQueenie, który odkrywa siłę przyjaźni.\n\n🎙️ PL dubbing prawdopodobny · 📺 Disney Plus, Apple TV Store, YouTube\n\nZygzak McQueen jest młodym i ambitnym samochodem wyścigowym, który marzy o olśniewających sukcesach i przygotowuje się do startu w wielkim wyścigu o Mistrzostwo Złotego Tłoka w Kalifornii. Zamiast na trasę wyścigu, trafia jednak do pustynne",
       "poster": "https://image.tmdb.org/t/p/w500/xTLUx4xnZSgn0AINCJC6vo3vqld.jpg",
       "background": "https://image.tmdb.org/t/p/w1280/sd4xN5xi8tKRPrJOWwNiZEile7f.jpg",
       "releaseInfo": "2006",
@@ -35,27 +51,11 @@
       ]
     },
     {
-      "id": "tt0910970",
-      "type": "movie",
-      "name": "WALL·E",
-      "posterShape": "poster",
-      "description": "✨ AI Pick: Kosmiczna przygoda małego robota ratującego przyszłość Ziemi.\n\n🎙️ PL dubbing prawdopodobny · 📺 Disney Plus, Apple TV Store, Player\n\nCo się stanie, jeżeli ludzie opuszczą kiedyś Ziemię i pozostanie na niej jedynie mały robot? WALL.E (Wysypiskowy Automat Likwidująco Lewarujący. E-klasa) przez siedemset lat w samotności oczyszcza Ziemię z odpadów pozostawionych przez ludzi",
-      "poster": "https://image.tmdb.org/t/p/w500/hbhFnRzzg6ZDmm8YAmxBnQpQIPh.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/nYs4ZwnJBK4AgljhvzwNz7fpr3E.jpg",
-      "releaseInfo": "2008",
-      "imdbRating": "8.4",
-      "genres": [
-        "Animacja",
-        "Familijny",
-        "Sci-Fi"
-      ]
-    },
-    {
       "id": "tt2245084",
       "type": "movie",
       "name": "Wielka Szóstka",
       "posterShape": "poster",
-      "description": "✨ AI Pick: Młody genialny konstruktor i jego potężny robot Baymax w akcji.\n\n🎙️ PL dubbing prawdopodobny · 📺 Disney Plus, Apple TV Store, Player\n\nWypadek podczas pokazów robotyki staje się początkiem serii wydarzeń zagrażających bezpieczeństwu całego miasta San Fransokyo. Pragnąc odkryć źródło zagrożenia i aby zapobiec zbliżającej się katastrofie, Hiro  wraz z przyjaciółmi - nieustar",
+      "description": "✨ AI Pick: Młody genialny konstruktor i sympatyczny robot Baymax łączą siły w pełnej akcji naukowej przygodzie.\n\n🎙️ PL dubbing prawdopodobny · 📺 Disney Plus, Apple TV Store, Player\n\nWypadek podczas pokazów robotyki staje się początkiem serii wydarzeń zagrażających bezpieczeństwu całego miasta San Fransokyo. Pragnąc odkryć źródło zagrożenia i aby zapobiec zbliżającej się katastrofie, Hiro  wraz z przyjaciółmi - nieustar",
       "poster": "https://image.tmdb.org/t/p/w500/erRGYVt8N4rlg79IBywqp8HLmmk.jpg",
       "background": "https://image.tmdb.org/t/p/w1280/4s2d3xdyqotiVNHTlTlJjrr3q0H.jpg",
       "releaseInfo": "2014",
@@ -73,7 +73,7 @@
       "type": "movie",
       "name": "LEGO® Przygoda",
       "posterShape": "poster",
-      "description": "✨ AI Pick: Niezwykły świat klocków LEGO i pełna humoru misja ratowania świata.\n\n🎙️ PL dubbing prawdopodobny · 📺 Apple TV Store, Player, Amazon Video\n\nPierwszy pełnometrażowy film kinowy, przedstawiający przygody postaci ze świata klocków LEGO. Opowiada historię Emmeta, zwyczajnej, niewychylającej się i zupełnie przeciętnej minifigurki LEGO, którą przypadkowo wzięto za bardzo niezwykłą po",
+      "description": "✨ AI Pick: Szalona, pomysłowa i niezwykle zabawna przygoda w świecie zbudowanym z klocków LEGO.\n\n🎙️ PL dubbing prawdopodobny · 📺 Apple TV Store, Player, Amazon Video\n\nPierwszy pełnometrażowy film kinowy, przedstawiający przygody postaci ze świata klocków LEGO. Opowiada historię Emmeta, zwyczajnej, niewychylającej się i zupełnie przeciętnej minifigurki LEGO, którą przypadkowo wzięto za bardzo niezwykłą po",
       "poster": "https://image.tmdb.org/t/p/w500/uJjhjdgHYHBqfOhcw8r2CCQCtV2.jpg",
       "background": "https://image.tmdb.org/t/p/w1280/6gI1dAkOaUQ6659OdRPsTLlsem5.jpg",
       "releaseInfo": "2014",
@@ -87,27 +87,11 @@
       ]
     },
     {
-      "id": "tt1979388",
-      "type": "movie",
-      "name": "Dobry dinozaur",
-      "posterShape": "poster",
-      "description": "✨ AI Pick: Wspaniała podróż młodego dinozaura przez dziką i piękną prehistorię.\n\n🎙️ PL dubbing prawdopodobny · 📺 Disney Plus, Apple TV Store, Player\n\nCo by było, gdyby asteroida, której potężne uderzenie miliony lat temu doprowadziło do zagłady dinozaurów, jednak nie uderzyła w Ziemię? W alternatywnej historii, w której dinozaury nie wymarły, młody apatozaur Arlo wpada do rzeki i zostaje",
-      "poster": "https://image.tmdb.org/t/p/w500/dErLxN7F3km3Ju8znUMtkGsgUW9.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/cF3H9pyUF6dsvqlYUcH0TyBAMTG.jpg",
-      "releaseInfo": "2015",
-      "imdbRating": "6.7",
-      "genres": [
-        "Przygodowy",
-        "Animacja",
-        "Familijny"
-      ]
-    },
-    {
       "id": "tt0129167",
       "type": "movie",
       "name": "Stalowy gigant",
       "posterShape": "poster",
-      "description": "✨ AI Pick: Wzruszająca opowieść o przyjaźni chłopca z wielkim kosmicznym robotem.\n\n🎙️ PL dubbing prawdopodobny · 📺 Apple TV Store, YouTube, Player\n\nJest 1957 rok. Trwa zimna wojna. W małym miasteczku rybak opowiada o potężnym człowieku całym ze stali, który mieszka w morzu. Nikt poza pewnym chłopcem nie wierzy w bajania staruszka. I to jemu właśnie udaje się odnaleźć szesnastometrowego",
+      "description": "✨ AI Pick: Wzruszająca i ekscytująca historia przyjaźni chłopca z potężnym przybyszem z kosmosu.\n\n🎙️ PL dubbing prawdopodobny · 📺 Apple TV Store, YouTube, Player\n\nJest 1957 rok. Trwa zimna wojna. W małym miasteczku rybak opowiada o potężnym człowieku całym ze stali, który mieszka w morzu. Nikt poza pewnym chłopcem nie wierzy w bajania staruszka. I to jemu właśnie udaje się odnaleźć szesnastometrowego",
       "poster": "https://image.tmdb.org/t/p/w500/95QUGuG8XOiSRsG2gw4nTZj4jZC.jpg",
       "background": "https://image.tmdb.org/t/p/w1280/gZ78dyRH9hXeH94ASjuvD9Vw4b5.jpg",
       "releaseInfo": "1999",
@@ -121,11 +105,28 @@
       ]
     },
     {
+      "id": "tt1080016",
+      "type": "movie",
+      "name": "Epoka Lodowcowa 3: Era Dinozaurów",
+      "posterShape": "poster",
+      "description": "✨ AI Pick: Zabawne i pełne zwrotów akcji przygody sympatycznych bohaterów w podziemnym świecie dinozaurów.\n\n🎙️ PL dubbing prawdopodobny · 📺 Netflix, Disney Plus, Apple TV Store\n\nKontynuacja jednego z największych przebojów kina animowanego ostatnich lat, w której poznamy dalsze przygody leniwca Sida, mamuta Manny’ego, tygrysa szablozębego o imieniu Diego i Scrata – wiewiórki, która przyczyniła się do nadejścia epok",
+      "poster": "https://image.tmdb.org/t/p/w500/unbKvc5P1Xpq3LxkrB2IQzy2Qr2.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/o0zPARvs47f0UhAJuUqdQsyQaji.jpg",
+      "releaseInfo": "2009",
+      "imdbRating": "6.9",
+      "genres": [
+        "Animacja",
+        "Komedia",
+        "Familijny",
+        "Przygodowy"
+      ]
+    },
+    {
       "id": "tt4116284",
       "type": "movie",
       "name": "LEGO Batman: Film",
       "posterShape": "poster",
-      "description": "✨ AI Pick: Zabawna i pełna akcji przygoda Batmana w klockowym świecie LEGO.\n\n🎙️ PL dubbing prawdopodobny · 📺 Netflix, Apple TV Store, YouTube\n\nW Gotham szykują się jednak wielkie zmiany. Jeśli Batman chce uratować miasto przed zakusami Jokera, musi porzucić swoją samotnię i spróbować współpracy z innymi, a przy okazji być może przyjąć bardziej pozytywną postawę.",
+      "description": "✨ AI Pick: Niezwykle śmieszne i akcyjne przygody Batmana w zwariowanym świecie klocków LEGO.\n\n🎙️ PL dubbing prawdopodobny · 📺 Netflix, Apple TV Store, YouTube\n\nW Gotham szykują się jednak wielkie zmiany. Jeśli Batman chce uratować miasto przed zakusami Jokera, musi porzucić swoją samotnię i spróbować współpracy z innymi, a przy okazji być może przyjąć bardziej pozytywną postawę.",
       "poster": "https://image.tmdb.org/t/p/w500/739N0hKMpViO8Ba1qpnrTjjdOZ2.jpg",
       "background": "https://image.tmdb.org/t/p/w1280/jqnbac3oind5VOcAN0mTXyapOGh.jpg",
       "releaseInfo": "2017",
@@ -142,7 +143,7 @@
       "type": "movie",
       "name": "Wallace i Gromit: Zemsta pingwina",
       "posterShape": "poster",
-      "description": "✨ AI Pick: Zwariowane wynalazki i emocjonujące przygody genialnego duetu.\n\n🎙️ PL dubbing prawdopodobny · 📺 Netflix\n\nWierny Gromit rzuca się panu na ratunek, gdy najnowszy wynalazek Wallace’a wymyka się spod kontroli i wrabia go w serię dziwnych przestępstw.",
+      "description": "✨ AI Pick: Genialna animacja pełna szalonych wynalazków, humoru i akcji z ulubionymi bohaterami.\n\n🎙️ PL dubbing prawdopodobny · 📺 Netflix\n\nWierny Gromit rzuca się panu na ratunek, gdy najnowszy wynalazek Wallace’a wymyka się spod kontroli i wrabia go w serię dziwnych przestępstw.",
       "poster": "https://image.tmdb.org/t/p/w500/jUWFSBxTOiCinPdTOh3IDUXVemZ.jpg",
       "background": "https://image.tmdb.org/t/p/w1280/kO8auxMzNXrs4YqHdD08lefXIUV.jpg",
       "releaseInfo": "2024",
@@ -155,11 +156,27 @@
       ]
     },
     {
+      "id": "tt1979388",
+      "type": "movie",
+      "name": "Dobry dinozaur",
+      "posterShape": "poster",
+      "description": "✨ AI Pick: Wspaniała opowieść o przyjaźni małego dinozaura i chłopca w nieznanym świecie.\n\n🎙️ PL dubbing prawdopodobny · 📺 Disney Plus, Apple TV Store, Player\n\nCo by było, gdyby asteroida, której potężne uderzenie miliony lat temu doprowadziło do zagłady dinozaurów, jednak nie uderzyła w Ziemię? W alternatywnej historii, w której dinozaury nie wymarły, młody apatozaur Arlo wpada do rzeki i zostaje",
+      "poster": "https://image.tmdb.org/t/p/w500/dErLxN7F3km3Ju8znUMtkGsgUW9.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/cF3H9pyUF6dsvqlYUcH0TyBAMTG.jpg",
+      "releaseInfo": "2015",
+      "imdbRating": "6.7",
+      "genres": [
+        "Przygodowy",
+        "Animacja",
+        "Familijny"
+      ]
+    },
+    {
       "id": "tt0133240",
       "type": "movie",
       "name": "Planeta skarbów",
       "posterShape": "poster",
-      "description": "✨ AI Pick: Kosmiczna wyprawa Jima Hawkinsa w poszukiwaniu legendarnego skarbu.\n\n🎙️ PL dubbing prawdopodobny · 📺 Disney Plus, Player, Amazon Video\n\nW ręce 15-letniego Jima Hawkinsa wpada przypadkowo mapa wskazująca miejsce ukrycia legendarnego skarbu. Rozpoczynają się wielkie poszukiwania. Jim, jako chłopiec okrętowy, wyrusza w fantastyczną, międzygalaktyczną podróż na pokładzie kosmic",
+      "description": "✨ AI Pick: Kosmiczna adaptacja klasycznej powieści przygodowej z niesamowitymi światami i robotami.\n\n🎙️ PL dubbing prawdopodobny · 📺 Disney Plus, Player, Amazon Video\n\nW ręce 15-letniego Jima Hawkinsa wpada przypadkowo mapa wskazująca miejsce ukrycia legendarnego skarbu. Rozpoczynają się wielkie poszukiwania. Jim, jako chłopiec okrętowy, wyrusza w fantastyczną, międzygalaktyczną podróż na pokładzie kosmic",
       "poster": "https://image.tmdb.org/t/p/w500/3JVR9A6NFF4mpnR22mgfRSwgM3b.jpg",
       "background": "https://image.tmdb.org/t/p/w1280/f2opsSUSiMdEp6AiY2sbC8QPd8S.jpg",
       "releaseInfo": "2002",
@@ -170,81 +187,6 @@
         "Animacja",
         "Familijny",
         "Fantasy"
-      ]
-    },
-    {
-      "id": "tt0293092",
-      "type": "movie",
-      "name": "Laboratorium Dextera: Wyprawa w przyszłość",
-      "posterShape": "poster",
-      "description": "✨ AI Pick: Szalona podróż w czasie małego genialnego naukowca Dextera.\n\n🔊 PL dubbing lub lektor\n\nGenialny Dexter wychodzi z siebie... dosłownie i wkracza w historię. Chłopiec ratuje przyszłość świata w dex-tremalnym, trzymającym w napięciu filmie animowanym. Dexter rozpoczyna podróż w daleką przyszłość, ponieważ chce odzyskać swój wsze",
-      "poster": "https://image.tmdb.org/t/p/w500/C1I8Ms5XQLdGkF40M1Jr3F5jnV.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/m5annmG2kgJdIt0VmjNcLArSfAC.jpg",
-      "releaseInfo": "1999",
-      "imdbRating": "7.4",
-      "genres": [
-        "Animacja",
-        "Komedia",
-        "Familijny",
-        "Sci-Fi",
-        "film TV",
-        "Akcja",
-        "Dramat"
-      ]
-    },
-    {
-      "id": "tt3606752",
-      "type": "movie",
-      "name": "Auta 3",
-      "posterShape": "poster",
-      "description": "✨ AI Pick: Zygzak McQueen powraca na tor, by udowodnić swoją wyścigową moc.\n\n🎙️ PL dubbing prawdopodobny · 📺 Disney Plus, Apple TV Store, Player\n\nLegenda sportu motorowego, Zygzak McQueen, zostaje zepchnięty na boczny tor przez nową generację ultraszybkich aut. Wrócić do gry pomoże mu młoda, pełna zapału mechaniczka, która obmyśla autorski plan zwycięstwa. I choć na swojej drodze Zyg",
-      "poster": "https://image.tmdb.org/t/p/w500/eDhmKpPw8qo0GgVoJY8oNiwckrE.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/4mlS1MitcOqdPLhxEFyk9Qwf5rr.jpg",
-      "releaseInfo": "2017",
-      "imdbRating": "6.7",
-      "genres": [
-        "Animacja",
-        "Dramat",
-        "Familijny",
-        "Przygodowy",
-        "Komedia"
-      ]
-    },
-    {
-      "id": "tt7133686",
-      "type": "movie",
-      "name": "Nowa generacja",
-      "posterShape": "poster",
-      "description": "🎙️ PL dubbing prawdopodobny · 📺 Netflix\n\nSamotna Mai przez przypadek budzi tajnego robota i nawiązuje z nim wyjątkową więź. Wspólnie nowi znajomi stają do walki z łobuzami i udaremniają nikczemny plan.",
-      "poster": "https://image.tmdb.org/t/p/w500/hUDDo5MPWM6rc6COQYhaoRNqvhE.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/iohOuTT3OAuvzkiNPFSL7fUWhD6.jpg",
-      "releaseInfo": "2018",
-      "imdbRating": "6.6",
-      "genres": [
-        "Animacja",
-        "Akcja",
-        "Przygodowy",
-        "Komedia",
-        "Familijny",
-        "Sci-Fi"
-      ]
-    },
-    {
-      "id": "tt28650488",
-      "type": "movie",
-      "name": "Super Mario  Galaxy Film",
-      "posterShape": "poster",
-      "description": "🎙️ PL dubbing prawdopodobny · 📺 SkyShowtime, Sky Showtime Amazon Channel, Apple TV Store\n\nMario i Luigi spotykają i szybko zaprzyjaźniają się z Yoshim, po czym wyruszają wraz z Księżniczką Peach i Toadem na przygodę w kosmosie i całej galaktyce. Stają naprzeciwko syna Bowsera, Bowsera Juniora, i poznają Rosalinę.",
-      "poster": "https://image.tmdb.org/t/p/w500/e3D2CQcSbpYq2zswNKbiTxwqD92.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/kxQiIJ4gVcD3K6o14MJ72p5yRcE.jpg",
-      "releaseInfo": "2026",
-      "imdbRating": "6.2",
-      "genres": [
-        "Familijny",
-        "Komedia",
-        "Przygodowy",
-        "Fantasy",
-        "Animacja"
       ]
     },
     {
@@ -262,6 +204,58 @@
         "Animacja",
         "Familijny",
         "Fantasy"
+      ]
+    },
+    {
+      "id": "tt3606752",
+      "type": "movie",
+      "name": "Auta 3",
+      "posterShape": "poster",
+      "description": "✨ AI Pick: Zygzak McQueen powraca na tor, by udowodnić, że pasja i mądrość wygrywają z technologią.\n\n🎙️ PL dubbing prawdopodobny · 📺 Disney Plus, Apple TV Store, Player\n\nLegenda sportu motorowego, Zygzak McQueen, zostaje zepchnięty na boczny tor przez nową generację ultraszybkich aut. Wrócić do gry pomoże mu młoda, pełna zapału mechaniczka, która obmyśla autorski plan zwycięstwa. I choć na swojej drodze Zyg",
+      "poster": "https://image.tmdb.org/t/p/w500/eDhmKpPw8qo0GgVoJY8oNiwckrE.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/4mlS1MitcOqdPLhxEFyk9Qwf5rr.jpg",
+      "releaseInfo": "2017",
+      "imdbRating": "6.7",
+      "genres": [
+        "Animacja",
+        "Dramat",
+        "Familijny",
+        "Przygodowy",
+        "Komedia"
+      ]
+    },
+    {
+      "id": "tt0120623",
+      "type": "movie",
+      "name": "Dawno temu w trawie",
+      "posterShape": "poster",
+      "description": "🎙️ PL dubbing prawdopodobny · 📺 Disney Plus, Apple TV Store, Player\n\n\"Dawno temu w trawie\" to nowy film wytwórni Walta Disneya. Bohaterami tej opowieści są mrówki, koniki polne i wiele różnych owadów żyjących w gęstwinie traw. Mróweczki, które mieszkają na Mrówczej Wyspie, mają wiele problemów z gangiem koni",
+      "poster": "https://image.tmdb.org/t/p/w500/okpV31KV57FfXJglyiHMmOGmOOW.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/hwwFyowfcbLRVmRBOkvnABBNIOs.jpg",
+      "releaseInfo": "1998",
+      "imdbRating": "7.2",
+      "genres": [
+        "Przygodowy",
+        "Animacja",
+        "Komedia",
+        "Familijny"
+      ]
+    },
+    {
+      "id": "tt3521164",
+      "type": "movie",
+      "name": "Vaiana: Skarb oceanu",
+      "posterShape": "poster",
+      "description": "🎙️ PL dubbing prawdopodobny · 📺 Disney Plus, Apple TV Store, Player\n\nTrzy tysiące lat temu najdzielniejsi żeglarze na świecie przemierzali wody południowego Pacyfiku i odkrywali wyspy Oceanii. Jednak w pewnym momencie ich wyprawy ustały na całe tysiąc lat – i nikt nie wie dlaczego… Walt Disney Animation Stud",
+      "poster": "https://image.tmdb.org/t/p/w500/hOhxt3MZyOOmWF8tHboG9XBQUyV.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/qLVNZFHYUR6Li64He67SWl6BHQe.jpg",
+      "releaseInfo": "2016",
+      "imdbRating": "7.6",
+      "genres": [
+        "Przygodowy",
+        "Komedia",
+        "Familijny",
+        "Animacja"
       ]
     },
     {
@@ -299,23 +293,6 @@
       ]
     },
     {
-      "id": "tt0120623",
-      "type": "movie",
-      "name": "Dawno temu w trawie",
-      "posterShape": "poster",
-      "description": "🎙️ PL dubbing prawdopodobny · 📺 Disney Plus, Apple TV Store, Player\n\n\"Dawno temu w trawie\" to nowy film wytwórni Walta Disneya. Bohaterami tej opowieści są mrówki, koniki polne i wiele różnych owadów żyjących w gęstwinie traw. Mróweczki, które mieszkają na Mrówczej Wyspie, mają wiele problemów z gangiem koni",
-      "poster": "https://image.tmdb.org/t/p/w500/okpV31KV57FfXJglyiHMmOGmOOW.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/hwwFyowfcbLRVmRBOkvnABBNIOs.jpg",
-      "releaseInfo": "1998",
-      "imdbRating": "7.2",
-      "genres": [
-        "Przygodowy",
-        "Animacja",
-        "Komedia",
-        "Familijny"
-      ]
-    },
-    {
       "id": "tt0848537",
       "type": "movie",
       "name": "Tajemnica Zielonego Królestwa",
@@ -330,41 +307,6 @@
         "Przygodowy",
         "Familijny",
         "Fantasy"
-      ]
-    },
-    {
-      "id": "tt3521164",
-      "type": "movie",
-      "name": "Vaiana: Skarb oceanu",
-      "posterShape": "poster",
-      "description": "🎙️ PL dubbing prawdopodobny · 📺 Disney Plus, Apple TV Store, Player\n\nTrzy tysiące lat temu najdzielniejsi żeglarze na świecie przemierzali wody południowego Pacyfiku i odkrywali wyspy Oceanii. Jednak w pewnym momencie ich wyprawy ustały na całe tysiąc lat – i nikt nie wie dlaczego… Walt Disney Animation Stud",
-      "poster": "https://image.tmdb.org/t/p/w500/hOhxt3MZyOOmWF8tHboG9XBQUyV.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/qLVNZFHYUR6Li64He67SWl6BHQe.jpg",
-      "releaseInfo": "2016",
-      "imdbRating": "7.6",
-      "genres": [
-        "Przygodowy",
-        "Komedia",
-        "Familijny",
-        "Animacja"
-      ]
-    },
-    {
-      "id": "tt2224026",
-      "type": "movie",
-      "name": "Dom",
-      "posterShape": "poster",
-      "description": "🎙️ PL dubbing prawdopodobny · 📺 Apple TV Store, YouTube, Amazon Video\n\nKomedia animowana w polskiej wersji językowej zrealizowana w studio Dreamworks Animation, w którym powstały takie przeboje, jak \"Shrek\" i \"Madagaskar\". Ekscentryczny przybysz z kosmosu, który doprowadza wszystkich do szału swym wiecznym opt",
-      "poster": "https://image.tmdb.org/t/p/w500/7FVFi7PSDFn7A7YMutu53NrxX0n.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/gnkBzJVH2zicIopP2fHf4kRElne.jpg",
-      "releaseInfo": "2015",
-      "imdbRating": "6.5",
-      "genres": [
-        "Fantasy",
-        "Komedia",
-        "Animacja",
-        "Sci-Fi",
-        "Familijny"
       ]
     },
     {
@@ -386,6 +328,21 @@
       ]
     },
     {
+      "id": "tt0428803",
+      "type": "movie",
+      "name": "Marsz pingwinów",
+      "posterShape": "poster",
+      "description": "📝 PL lektor lub napisy\n\nKażdego roku pingwiny rozpoczynają swój marsz w jedno miejsce, by odnaleźć miłość i założyć rodzinę.",
+      "poster": "https://image.tmdb.org/t/p/w500/7DuALkXeR3CK7xYVnvUAt8dOvWT.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/lPsKI7VR1FJY3w8iEOBZEhWAESc.jpg",
+      "releaseInfo": "2005",
+      "imdbRating": "7.5",
+      "genres": [
+        "Dokumentalny",
+        "Familijny"
+      ]
+    },
+    {
       "id": "tt0765128",
       "type": "movie",
       "name": "Oceany",
@@ -402,104 +359,39 @@
       ]
     },
     {
-      "id": "tt13622970",
+      "id": "tt2224026",
       "type": "movie",
-      "name": "Vaiana 2",
+      "name": "Dom",
       "posterShape": "poster",
-      "description": "🎙️ PL dubbing prawdopodobny · 📺 Disney Plus, Apple TV Store, YouTube\n\nPo otrzymaniu nieoczekiwanego zaproszenia od przodków Moana wyrusza w podróż, która zabierze ją na niebezpieczne wody położone na skraju mórz wysp Pacyfiku. Tam przeżyje przygody, jakich nigdy wcześniej nie doświadczyła.",
-      "poster": "https://image.tmdb.org/t/p/w500/iX5FaZlzqyOfhHZSyb8RZljHS3f.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/vYqt6kb4lcF8wwqsMMaULkP9OEn.jpg",
-      "releaseInfo": "2024",
-      "imdbRating": "6.3",
+      "description": "🎙️ PL dubbing prawdopodobny · 📺 Apple TV Store, YouTube, Amazon Video\n\nKomedia animowana w polskiej wersji językowej zrealizowana w studio Dreamworks Animation, w którym powstały takie przeboje, jak \"Shrek\" i \"Madagaskar\". Ekscentryczny przybysz z kosmosu, który doprowadza wszystkich do szału swym wiecznym opt",
+      "poster": "https://image.tmdb.org/t/p/w500/7FVFi7PSDFn7A7YMutu53NrxX0n.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/gnkBzJVH2zicIopP2fHf4kRElne.jpg",
+      "releaseInfo": "2015",
+      "imdbRating": "6.5",
       "genres": [
-        "Przygodowy",
-        "Animacja",
+        "Fantasy",
         "Komedia",
-        "Familijny",
-        "Fantasy"
-      ]
-    },
-    {
-      "id": "tt0428803",
-      "type": "movie",
-      "name": "Marsz pingwinów",
-      "posterShape": "poster",
-      "description": "📝 PL lektor lub napisy\n\nKażdego roku pingwiny rozpoczynają swój marsz w jedno miejsce, by odnaleźć miłość i założyć rodzinę.",
-      "poster": "https://image.tmdb.org/t/p/w500/7DuALkXeR3CK7xYVnvUAt8dOvWT.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/lPsKI7VR1FJY3w8iEOBZEhWAESc.jpg",
-      "releaseInfo": "2005",
-      "imdbRating": "7.5",
-      "genres": [
-        "Dokumentalny",
+        "Animacja",
+        "Sci-Fi",
         "Familijny"
       ]
     },
     {
-      "id": "tt12816348",
+      "id": "tt28650488",
       "type": "movie",
-      "name": "Świat Miraculum: Zjednoczeni herosi w Nowym Jorku",
+      "name": "Super Mario  Galaxy Film",
       "posterShape": "poster",
-      "description": "🎙️ PL dubbing prawdopodobny · 📺 Netflix, Disney Plus\n\nKlasa Marinette z okazji „Tygodnia przyjaźni francusko-amerykańskiej” udaje się do Nowego Jorku. Bohaterowie na miejscu poznają amerykańskich superbohaterów, których będą musieli ocalić przed zaakumowanym super-złoczyńcą. Biedronka i Czarny",
-      "poster": "https://image.tmdb.org/t/p/w500/xtDCsOxfSwMl9eU6LTHoDpp7A1L.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/2BZ7PC9aISswNXV2tugmjGiriaB.jpg",
-      "releaseInfo": "2020",
-      "imdbRating": "7.2",
+      "description": "🎙️ PL dubbing prawdopodobny · 📺 SkyShowtime, Sky Showtime Amazon Channel, Apple TV Store\n\nMario i Luigi spotykają i szybko zaprzyjaźniają się z Yoshim, po czym wyruszają wraz z Księżniczką Peach i Toadem na przygodę w kosmosie i całej galaktyce. Stają naprzeciwko syna Bowsera, Bowsera Juniora, i poznają Rosalinę.",
+      "poster": "https://image.tmdb.org/t/p/w500/e3D2CQcSbpYq2zswNKbiTxwqD92.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/kxQiIJ4gVcD3K6o14MJ72p5yRcE.jpg",
+      "releaseInfo": "2026",
+      "imdbRating": "6.2",
       "genres": [
-        "Animacja",
         "Familijny",
-        "Akcja",
-        "Przygodowy",
-        "film TV"
-      ]
-    },
-    {
-      "id": "tt5852632",
-      "type": "movie",
-      "name": "L'empereur",
-      "posterShape": "poster",
-      "description": "📝 PL lektor lub napisy · 📺 CANAL+, CDA Premium, Rakuten TV\n\nA young penguin, driven by his instinct, embarks on his first major trip to an unknown destination.",
-      "poster": "https://image.tmdb.org/t/p/w500/s6wAqqtukk7dPgN12c918Buvggb.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/eLUl2ohoTV3tQ92x9EYieto7h19.jpg",
-      "releaseInfo": "2017",
-      "imdbRating": "6.6",
-      "genres": [
-        "Dokumentalny",
-        "Familijny",
-        "Przygodowy"
-      ]
-    },
-    {
-      "id": "tt1080016",
-      "type": "movie",
-      "name": "Epoka Lodowcowa 3: Era Dinozaurów",
-      "posterShape": "poster",
-      "description": "🎙️ PL dubbing prawdopodobny · 📺 Netflix, Disney Plus, Apple TV Store\n\nKontynuacja jednego z największych przebojów kina animowanego ostatnich lat, w której poznamy dalsze przygody leniwca Sida, mamuta Manny’ego, tygrysa szablozębego o imieniu Diego i Scrata – wiewiórki, która przyczyniła się do nadejścia epok",
-      "poster": "https://image.tmdb.org/t/p/w500/unbKvc5P1Xpq3LxkrB2IQzy2Qr2.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/o0zPARvs47f0UhAJuUqdQsyQaji.jpg",
-      "releaseInfo": "2009",
-      "imdbRating": "6.9",
-      "genres": [
-        "Animacja",
         "Komedia",
-        "Familijny",
-        "Przygodowy"
-      ]
-    },
-    {
-      "id": "tt7296782",
-      "type": "movie",
-      "name": "Robaczki z Zaginionej Dżungli",
-      "posterShape": "poster",
-      "description": "🎙️ PL dubbing prawdopodobny · 📺 CDA Premium, Polsat Box Go, CHILI\n\nKiedy mała biedronka zostaje uwięziona w tekturowym pudle i wysyłana na Karaiby, jej tata wyrusza do Gwadelupy, aby ją uratować. Gdy po wielu trudach przybywa na miejsce, z zaskoczeniem odkrywa, że dzielny maluch znalazł sobie nowy dom i zn",
-      "poster": "https://image.tmdb.org/t/p/w500/tQyhxSEfBUJt4KgTh8esmlrB50w.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/ucFj56P5fXnutVG2HWyDTIQLwVX.jpg",
-      "releaseInfo": "2019",
-      "imdbRating": "6.9",
-      "genres": [
-        "Animacja",
         "Przygodowy",
-        "Familijny",
-        "Komedia"
+        "Fantasy",
+        "Animacja"
       ]
     },
     {
@@ -521,18 +413,71 @@
       ]
     },
     {
-      "id": "tt8080302",
+      "id": "tt27613895",
       "type": "movie",
-      "name": "Pingwiny",
+      "name": "Wielka mała koza",
       "posterShape": "poster",
-      "description": "🔊 PL dubbing lub lektor · 📺 Disney Plus, Amazon Video\n\nPingwin białooki o imieniu Steve dołącza do milionów innych samców, kiedy na Antarktydzie zaczyna się wiosna. Jego celem jest zbudowanie odpowiedniego gniazda, znalezienia partnerki życiowej i założenia rodziny. Nie jest to jednak łatwe zad",
-      "poster": "https://image.tmdb.org/t/p/w500/eMSuKJ2e5VgYFr4SwOTLnnl5L15.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/9c1rYqUGEgee9xGNGiafiX341cN.jpg",
-      "releaseInfo": "2019",
-      "imdbRating": "7.1",
+      "description": "🎙️ PL dubbing prawdopodobny · 📺 HBO Max, Polsat Box Go, Apple TV Store\n\nFabuła opowiada o kozie o imieniu Will z wielkimi marzeniami. Will otrzymuje jedyną w życiu szansę, by dołączyć do profesjonalistów i zagrać w rykokosza. To mieszany sport kontaktowy, w którym walczą najszybsze i najgroźniejsze zwierzęta św",
+      "poster": "https://image.tmdb.org/t/p/w500/jjrl3S03IYneESg8O5eMJBBmO70.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/vcM0CWnMGdOo6ty1iyt7zE1jtd6.jpg",
+      "releaseInfo": "2026",
+      "imdbRating": "6.6",
       "genres": [
-        "Dokumentalny",
+        "Animacja",
+        "Komedia",
         "Familijny"
+      ]
+    },
+    {
+      "id": "tt0208185",
+      "type": "movie",
+      "name": "Goofy idzie do college'u",
+      "posterShape": "poster",
+      "description": "🎙️ PL dubbing prawdopodobny · 📺 Disney Plus, Apple TV Store, Amazon Video\n\nGoofie traci pracę gdyż nie może sobie znaleźć miejsca i wszystko mu leci z rąk po tym jak jego syn rozpoczął naukę w college`u.  Jako, że nie posiada wyższego wykształcenia ma problem ze znalezieniem nowej posady. Musi zatem iść do college",
+      "poster": "https://image.tmdb.org/t/p/w500/r3MzGH9wWCqXZCwgFD7TyPqC2KQ.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/2XoHSRRhwSdv42suJMJBgEyWy5b.jpg",
+      "releaseInfo": "2000",
+      "imdbRating": "6.4",
+      "genres": [
+        "Animacja",
+        "Familijny",
+        "Komedia"
+      ]
+    },
+    {
+      "id": "tt13622970",
+      "type": "movie",
+      "name": "Vaiana 2",
+      "posterShape": "poster",
+      "description": "🎙️ PL dubbing prawdopodobny · 📺 Disney Plus, Apple TV Store, YouTube\n\nPo otrzymaniu nieoczekiwanego zaproszenia od przodków Moana wyrusza w podróż, która zabierze ją na niebezpieczne wody położone na skraju mórz wysp Pacyfiku. Tam przeżyje przygody, jakich nigdy wcześniej nie doświadczyła.",
+      "poster": "https://image.tmdb.org/t/p/w500/iX5FaZlzqyOfhHZSyb8RZljHS3f.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/vYqt6kb4lcF8wwqsMMaULkP9OEn.jpg",
+      "releaseInfo": "2024",
+      "imdbRating": "6.3",
+      "genres": [
+        "Przygodowy",
+        "Animacja",
+        "Komedia",
+        "Familijny",
+        "Fantasy"
+      ]
+    },
+    {
+      "id": "tt12816348",
+      "type": "movie",
+      "name": "Świat Miraculum: Zjednoczeni herosi w Nowym Jorku",
+      "posterShape": "poster",
+      "description": "🎙️ PL dubbing prawdopodobny · 📺 Netflix, Disney Plus\n\nKlasa Marinette z okazji „Tygodnia przyjaźni francusko-amerykańskiej” udaje się do Nowego Jorku. Bohaterowie na miejscu poznają amerykańskich superbohaterów, których będą musieli ocalić przed zaakumowanym super-złoczyńcą. Biedronka i Czarny",
+      "poster": "https://image.tmdb.org/t/p/w500/xtDCsOxfSwMl9eU6LTHoDpp7A1L.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/2BZ7PC9aISswNXV2tugmjGiriaB.jpg",
+      "releaseInfo": "2020",
+      "imdbRating": "7.2",
+      "genres": [
+        "Animacja",
+        "Familijny",
+        "Akcja",
+        "Przygodowy",
+        "film TV"
       ]
     },
     {
@@ -556,6 +501,41 @@
       ]
     },
     {
+      "id": "tt7296782",
+      "type": "movie",
+      "name": "Robaczki z Zaginionej Dżungli",
+      "posterShape": "poster",
+      "description": "🎙️ PL dubbing prawdopodobny · 📺 CDA Premium, Polsat Box Go, CHILI\n\nKiedy mała biedronka zostaje uwięziona w tekturowym pudle i wysyłana na Karaiby, jej tata wyrusza do Gwadelupy, aby ją uratować. Gdy po wielu trudach przybywa na miejsce, z zaskoczeniem odkrywa, że dzielny maluch znalazł sobie nowy dom i zn",
+      "poster": "https://image.tmdb.org/t/p/w500/tQyhxSEfBUJt4KgTh8esmlrB50w.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/ucFj56P5fXnutVG2HWyDTIQLwVX.jpg",
+      "releaseInfo": "2019",
+      "imdbRating": "6.9",
+      "genres": [
+        "Animacja",
+        "Przygodowy",
+        "Familijny",
+        "Komedia"
+      ]
+    },
+    {
+      "id": "tt0117705",
+      "type": "movie",
+      "name": "Kosmiczny mecz",
+      "posterShape": "poster",
+      "description": "🎙️ PL dubbing prawdopodobny · 📺 Amazon Prime Video, Apple TV Store, YouTube\n\nKrólik Bugs wraz z przyjaciółmi stawia czoła zrzędliwym przybyszom z obcej planety, których niecne zamiary mogą wszystkim przysporzyć poważnych tarapatów. Pokraczni kosmici zamierzają porwać i przenieść postaci Looney Tunes na ponurą i najn",
+      "poster": "https://image.tmdb.org/t/p/w500/zqC24qoRCGVrOCX6RzAd82osajR.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/lWybXICZZpxnSvWSOW53XxTERUg.jpg",
+      "releaseInfo": "1996",
+      "imdbRating": "6.5",
+      "genres": [
+        "Familijny",
+        "Sci-Fi",
+        "Fantasy",
+        "Komedia",
+        "Animacja"
+      ]
+    },
+    {
       "id": "tt0358082",
       "type": "movie",
       "name": "Roboty",
@@ -573,20 +553,69 @@
       ]
     },
     {
-      "id": "tt6685538",
+      "id": "tt3882074",
       "type": "movie",
-      "name": "Mavka i strażnicy lasu",
+      "name": "The Eagle Huntress",
       "posterShape": "poster",
-      "description": "🎙️ PL dubbing prawdopodobny · 📺 CDA Premium, Polsat Box Go, Player\n\nGdzieś w dalekich ostępach magicznego lasu kryje się źródło życia, którego strzeże urocza wróżka Mavka. Nigdy dotąd żaden człowiek nie zakłócił panującego tu odwiecznego porządku, a zamieszkujące okolicę zwierzęta i mityczne stworzenia nie",
-      "poster": "https://image.tmdb.org/t/p/w500/s0AxyAA9bdJ8IMv3xz2Pm1Bj1or.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/lyHmhoRj3zXSdeCYbs2oOXLCF4K.jpg",
-      "releaseInfo": "2023",
+      "description": "Follow Aisholpan, a 13-year-old girl, as she trains to become the first female in twelve generations of her Kazakh family to become an eagle hunter, and rise to the pinnacle of a tradition that has been typically been handed down from fathe",
+      "poster": "https://image.tmdb.org/t/p/w500/x0dZQM1vmDmFrOa7JoRDOTdLb3Q.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/m6Rk92lA11e4gCisMb6I8OsWQ9t.jpg",
+      "releaseInfo": "2016",
+      "imdbRating": "7.5",
+      "genres": [
+        "Familijny",
+        "Dokumentalny",
+        "Przygodowy"
+      ]
+    },
+    {
+      "id": "tt7133686",
+      "type": "movie",
+      "name": "Nowa generacja",
+      "posterShape": "poster",
+      "description": "🎙️ PL dubbing prawdopodobny · 📺 Netflix\n\nSamotna Mai przez przypadek budzi tajnego robota i nawiązuje z nim wyjątkową więź. Wspólnie nowi znajomi stają do walki z łobuzami i udaremniają nikczemny plan.",
+      "poster": "https://image.tmdb.org/t/p/w500/hUDDo5MPWM6rc6COQYhaoRNqvhE.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/iohOuTT3OAuvzkiNPFSL7fUWhD6.jpg",
+      "releaseInfo": "2018",
       "imdbRating": "6.6",
       "genres": [
         "Animacja",
+        "Akcja",
         "Przygodowy",
+        "Komedia",
         "Familijny",
-        "Fantasy"
+        "Sci-Fi"
+      ]
+    },
+    {
+      "id": "tt0378230",
+      "type": "movie",
+      "name": "Pradawny Ląd 10: Wielka wędrówka Długoszyjców",
+      "posterShape": "poster",
+      "description": "🎙️ PL dubbing prawdopodobny · 📺 Apple TV Store, YouTube, Amazon Video\n\nOpowieść na dobranoc prowadzi Liliputa i jego dziadków w podróż do nowej krainy, gdzie Liliput odkrywa kogoś, kto zniknął, zanim się urodził: swojego ojca! Teraz Liliput musi zdecydować pomiędzy dwoma światami. Czy wróci do swoich przyjació",
+      "poster": "https://image.tmdb.org/t/p/w500/lSwUyNrm4KaFwrM5ilY2ZWY5bEL.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/rhA5xJ2zunWTUbWTJoxnthhp2IZ.jpg",
+      "releaseInfo": "2003",
+      "imdbRating": "6.1",
+      "genres": [
+        "Animacja",
+        "Przygodowy",
+        "Familijny"
+      ]
+    },
+    {
+      "id": "tt8080302",
+      "type": "movie",
+      "name": "Pingwiny",
+      "posterShape": "poster",
+      "description": "🔊 PL dubbing lub lektor · 📺 Disney Plus, Amazon Video\n\nPingwin białooki o imieniu Steve dołącza do milionów innych samców, kiedy na Antarktydzie zaczyna się wiosna. Jego celem jest zbudowanie odpowiedniego gniazda, znalezienia partnerki życiowej i założenia rodziny. Nie jest to jednak łatwe zad",
+      "poster": "https://image.tmdb.org/t/p/w500/eMSuKJ2e5VgYFr4SwOTLnnl5L15.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/9c1rYqUGEgee9xGNGiafiX341cN.jpg",
+      "releaseInfo": "2019",
+      "imdbRating": "7.1",
+      "genres": [
+        "Dokumentalny",
+        "Familijny"
       ]
     },
     {
@@ -603,6 +632,76 @@
         "Animacja",
         "Dramat",
         "Familijny"
+      ]
+    },
+    {
+      "id": "tt1777608",
+      "type": "movie",
+      "name": "Scooby Doo: Epoka Pantozaura",
+      "posterShape": "poster",
+      "description": "🎙️ PL dubbing prawdopodobny · 📺 Apple TV Store, YouTube, Amazon Video\n\nKudłaty przeżył ostatnio za dużo stresu, więc lekarz zaleca mu wypoczynek. Przyjaciele zabierają go do ośrodka SPA w małym, spokojnym miasteczku La Serena, gdzie prowadzone są też wykopaliska paleontologiczne. Niestety, wkrótce pojawia się",
+      "poster": "https://image.tmdb.org/t/p/w500/zER4fuEw6qlMkC3mBGcht0r2Iqw.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/bUaS3K2WrKmgcTvEwmGCdQOd7Er.jpg",
+      "releaseInfo": "2011",
+      "imdbRating": "6.7",
+      "genres": [
+        "Animacja",
+        "Tajemnica",
+        "Komedia",
+        "Familijny"
+      ]
+    },
+    {
+      "id": "tt0130623",
+      "type": "movie",
+      "name": "Dinozaur",
+      "posterShape": "poster",
+      "description": "🎙️ PL dubbing prawdopodobny · 📺 Disney Plus, Apple TV Store, YouTube\n\nZrealizowana w wytwórni Disneya opowieść, rozgrywająca się na Ziemi 65 milionów lat temu, gdy na naszej planecie królowały prehistoryczne olbrzymy-dinozaury. Pełna niezwykłości historia prezentuje losy młodego dinozaura, o imieniu Aladar, k",
+      "poster": "https://image.tmdb.org/t/p/w500/6XSnHossBJGuOroxOuOE4aDs6NA.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/laeEtakR2pLKu3CeRwB2lU5Y53X.jpg",
+      "releaseInfo": "2000",
+      "imdbRating": "6.4",
+      "genres": [
+        "Przygodowy",
+        "Animacja",
+        "Dramat",
+        "Familijny"
+      ]
+    },
+    {
+      "id": "tt0293092",
+      "type": "movie",
+      "name": "Laboratorium Dextera: Wyprawa w przyszłość",
+      "posterShape": "poster",
+      "description": "🔊 PL dubbing lub lektor\n\nGenialny Dexter wychodzi z siebie... dosłownie i wkracza w historię. Chłopiec ratuje przyszłość świata w dex-tremalnym, trzymającym w napięciu filmie animowanym. Dexter rozpoczyna podróż w daleką przyszłość, ponieważ chce odzyskać swój wsze",
+      "poster": "https://image.tmdb.org/t/p/w500/C1I8Ms5XQLdGkF40M1Jr3F5jnV.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/m5annmG2kgJdIt0VmjNcLArSfAC.jpg",
+      "releaseInfo": "1999",
+      "imdbRating": "7.4",
+      "genres": [
+        "Animacja",
+        "Komedia",
+        "Familijny",
+        "Sci-Fi",
+        "film TV",
+        "Akcja",
+        "Dramat"
+      ]
+    },
+    {
+      "id": "tt5852632",
+      "type": "movie",
+      "name": "L'empereur",
+      "posterShape": "poster",
+      "description": "📝 PL lektor lub napisy · 📺 CANAL+, CDA Premium, Rakuten TV\n\nA young penguin, driven by his instinct, embarks on his first major trip to an unknown destination.",
+      "poster": "https://image.tmdb.org/t/p/w500/s6wAqqtukk7dPgN12c918Buvggb.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/eLUl2ohoTV3tQ92x9EYieto7h19.jpg",
+      "releaseInfo": "2017",
+      "imdbRating": "6.6",
+      "genres": [
+        "Dokumentalny",
+        "Familijny",
+        "Przygodowy"
       ]
     },
     {
@@ -623,6 +722,37 @@
       ]
     },
     {
+      "id": "tt6781638",
+      "type": "movie",
+      "name": "Rafa delfinów",
+      "posterShape": "poster",
+      "description": "🔊 PL dubbing lub lektor · 📺 Disney Plus\n\nEcho jest młodym delfinem butlonosym, który uwielbia bawić się w rafie koralowej. Powoli nadchodzi jednak czas, aby dorosnąć i podjąć nowe obowiązki. Wszyscy mieszkańcy rafy, która jest także domem Echa i jego rodziny, muszą wspólnie pracow",
+      "poster": "https://image.tmdb.org/t/p/w500/hjXDxftBdM4mdhcO3eTqJCUt3Y8.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/ySX3SKhiVjs5phEGrIzEqbmp9YR.jpg",
+      "releaseInfo": "2018",
+      "imdbRating": "6.7",
+      "genres": [
+        "Dokumentalny",
+        "Familijny"
+      ]
+    },
+    {
+      "id": "tt10649016",
+      "type": "movie",
+      "name": "Linia obrony",
+      "posterShape": "poster",
+      "description": "🔊 PL dubbing lub lektor · 📺 Disney Plus\n\nHistoria Ray-Raya McElrathbey futbolisty Clemson University, który przemycił na kampus swojego młodszego brata, po tym gdy ich sytuacja rodzinna stała się niepewna.",
+      "poster": "https://image.tmdb.org/t/p/w500/qakkhhfyPv9YAm7225oGL00YBbo.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/pYp4rYNHp3n1dSUbPh3aHtf60wX.jpg",
+      "releaseInfo": "2020",
+      "imdbRating": "6.8",
+      "genres": [
+        "Familijny",
+        "Dramat",
+        "Historyczny"
+      ]
+    },
+    {
       "id": "tt2368672",
       "type": "movie",
       "name": "Robaczki z Zaginionej Doliny",
@@ -635,6 +765,70 @@
       "genres": [
         "Animacja",
         "Przygodowy",
+        "Familijny"
+      ]
+    },
+    {
+      "id": "tt17048330",
+      "type": "movie",
+      "name": "Polar Bear",
+      "posterShape": "poster",
+      "description": "📝 PL lektor lub napisy · 📺 Disney Plus\n\nA new mother’s memories of her own youth prepare her to navigate motherhood in the increasingly challenging world that polar bears face today.",
+      "poster": "https://image.tmdb.org/t/p/w500/nCRUQcbBs6Ix6YaBeCgC9OwE0mt.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/aVSSuDNzgqHVCdAcSSAA1kdhrkK.jpg",
+      "releaseInfo": "2022",
+      "imdbRating": "7.0",
+      "genres": [
+        "Dokumentalny",
+        "Familijny"
+      ]
+    },
+    {
+      "id": "tt6685538",
+      "type": "movie",
+      "name": "Mavka i strażnicy lasu",
+      "posterShape": "poster",
+      "description": "🎙️ PL dubbing prawdopodobny · 📺 CDA Premium, Polsat Box Go, Player\n\nGdzieś w dalekich ostępach magicznego lasu kryje się źródło życia, którego strzeże urocza wróżka Mavka. Nigdy dotąd żaden człowiek nie zakłócił panującego tu odwiecznego porządku, a zamieszkujące okolicę zwierzęta i mityczne stworzenia nie",
+      "poster": "https://image.tmdb.org/t/p/w500/s0AxyAA9bdJ8IMv3xz2Pm1Bj1or.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/lyHmhoRj3zXSdeCYbs2oOXLCF4K.jpg",
+      "releaseInfo": "2023",
+      "imdbRating": "6.6",
+      "genres": [
+        "Animacja",
+        "Przygodowy",
+        "Familijny",
+        "Fantasy"
+      ]
+    },
+    {
+      "id": "tt36424914",
+      "type": "movie",
+      "name": "Szybcy i sprytni",
+      "posterShape": "poster",
+      "description": "🎙️ PL dubbing prawdopodobny · 📺 Polsat Box Go, Player, Amazon Video\n\nGdy sprytny szop o ksywce „Sokół” ładuje się na gapę do superszybkiego pociągu, którym zamierza dotrzeć na drugi koniec Ameryki, nie podejrzewa, że właśnie trafił w pułapkę. Tuż przed odjazdem, z pociągu ewakuowani zostają wszyscy pasażerow",
+      "poster": "https://image.tmdb.org/t/p/w500/uAjTtiKS1JsMi70YAN4ncCMwT86.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/3Gjo73aMqNWxNdBa7PeEj7AXJ3E.jpg",
+      "releaseInfo": "2025",
+      "imdbRating": "6.0",
+      "genres": [
+        "Animacja",
+        "Komedia",
+        "Przygodowy",
+        "Familijny"
+      ]
+    },
+    {
+      "id": "tt0418647",
+      "type": "movie",
+      "name": "Wyścig marzeń",
+      "posterShape": "poster",
+      "description": "🔊 PL dubbing lub lektor · 📺 Player, TVP\n\nBen Crane (Kurt Russell) to wspaniały trener, który marnuje swój talent pracując dla innych i pomnażając ich fortuny. Sonya to świetnie zapowiadający się koń wyścigowy, który niestety łamie nogę. Przez to staje się bezwartościowa dla swojeg",
+      "poster": "https://image.tmdb.org/t/p/w500/7Z5FuLTrP5myJ2Dl9VzDRa6q0CG.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/5ldZJsJ4xMj4PqiYH817tW5Ccpa.jpg",
+      "releaseInfo": "2005",
+      "imdbRating": "6.9",
+      "genres": [
+        "Dramat",
         "Familijny"
       ]
     },
@@ -657,148 +851,33 @@
       ]
     },
     {
-      "id": "tt6781638",
+      "id": "tt0433696",
       "type": "movie",
-      "name": "Rafa delfinów",
+      "name": "Tom i Jerry: Misja na Marsa",
       "posterShape": "poster",
-      "description": "🔊 PL dubbing lub lektor · 📺 Disney Plus\n\nEcho jest młodym delfinem butlonosym, który uwielbia bawić się w rafie koralowej. Powoli nadchodzi jednak czas, aby dorosnąć i podjąć nowe obowiązki. Wszyscy mieszkańcy rafy, która jest także domem Echa i jego rodziny, muszą wspólnie pracow",
-      "poster": "https://image.tmdb.org/t/p/w500/hjXDxftBdM4mdhcO3eTqJCUt3Y8.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/ySX3SKhiVjs5phEGrIzEqbmp9YR.jpg",
-      "releaseInfo": "2018",
-      "imdbRating": "6.7",
+      "description": "🔊 PL dubbing lub lektor\n\nNajsłynniejszy kocio-mysi duet świata mimowolnie bierze udział w misji na czerwoną planetę. Na miejscu Tom i Jerry odkrywają, że Marsjanie naprawdę istnieją i ... chcą zaatakować Ziemię! Odwiecznie skłócona para musi więc się pojednać i raz",
+      "poster": "https://image.tmdb.org/t/p/w500/kW9wG79lfFmzK2KmjXbrjc7vz14.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/qKTyt2DTGVcx36nsD09h8mU8bqb.jpg",
+      "releaseInfo": "2005",
+      "imdbRating": "6.0",
       "genres": [
-        "Dokumentalny",
+        "Animacja",
         "Familijny"
       ]
     },
     {
-      "id": "tt0378230",
+      "id": "tt0265662",
       "type": "movie",
-      "name": "Pradawny Ląd 10: Wielka wędrówka Długoszyjców",
+      "name": "Debiutant",
       "posterShape": "poster",
-      "description": "🎙️ PL dubbing prawdopodobny · 📺 Apple TV Store, YouTube, Amazon Video\n\nOpowieść na dobranoc prowadzi Liliputa i jego dziadków w podróż do nowej krainy, gdzie Liliput odkrywa kogoś, kto zniknął, zanim się urodził: swojego ojca! Teraz Liliput musi zdecydować pomiędzy dwoma światami. Czy wróci do swoich przyjació",
-      "poster": "https://image.tmdb.org/t/p/w500/lSwUyNrm4KaFwrM5ilY2ZWY5bEL.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/rhA5xJ2zunWTUbWTJoxnthhp2IZ.jpg",
-      "releaseInfo": "2003",
-      "imdbRating": "6.1",
-      "genres": [
-        "Animacja",
-        "Przygodowy",
-        "Familijny"
-      ]
-    },
-    {
-      "id": "tt3882074",
-      "type": "movie",
-      "name": "The Eagle Huntress",
-      "posterShape": "poster",
-      "description": "Follow Aisholpan, a 13-year-old girl, as she trains to become the first female in twelve generations of her Kazakh family to become an eagle hunter, and rise to the pinnacle of a tradition that has been typically been handed down from fathe",
-      "poster": "https://image.tmdb.org/t/p/w500/x0dZQM1vmDmFrOa7JoRDOTdLb3Q.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/m6Rk92lA11e4gCisMb6I8OsWQ9t.jpg",
-      "releaseInfo": "2016",
-      "imdbRating": "7.5",
-      "genres": [
-        "Familijny",
-        "Dokumentalny",
-        "Przygodowy"
-      ]
-    },
-    {
-      "id": "tt0375568",
-      "type": "movie",
-      "name": "Astro Boy",
-      "posterShape": "poster",
-      "description": "🎙️ PL dubbing prawdopodobny · 📺 YouTube, Amazon Video\n\nNiesamowita opowieść o chłopcu-robocie, który w poszukiwaniu swojego przeznaczenia przeżywa masę niebywałych przygód! Wyposażony w silniki odrzutowe w butach i działa laserowe w dłoniach wymknie się wojskowemu pościgowi i stoczy niejeden po",
-      "poster": "https://image.tmdb.org/t/p/w500/6AK3uOHaIbl6EDaytHYe4FinZMu.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/t39jaNSYMVNecNPQSVVlW6I4opm.jpg",
-      "releaseInfo": "2009",
-      "imdbRating": "6.3",
-      "genres": [
-        "Animacja",
-        "Akcja",
-        "Familijny",
-        "Sci-Fi"
-      ]
-    },
-    {
-      "id": "tt0208185",
-      "type": "movie",
-      "name": "Goofy idzie do college'u",
-      "posterShape": "poster",
-      "description": "🎙️ PL dubbing prawdopodobny · 📺 Disney Plus, Apple TV Store, Amazon Video\n\nGoofie traci pracę gdyż nie może sobie znaleźć miejsca i wszystko mu leci z rąk po tym jak jego syn rozpoczął naukę w college`u.  Jako, że nie posiada wyższego wykształcenia ma problem ze znalezieniem nowej posady. Musi zatem iść do college",
-      "poster": "https://image.tmdb.org/t/p/w500/r3MzGH9wWCqXZCwgFD7TyPqC2KQ.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/2XoHSRRhwSdv42suJMJBgEyWy5b.jpg",
-      "releaseInfo": "2000",
-      "imdbRating": "6.4",
-      "genres": [
-        "Animacja",
-        "Familijny",
-        "Komedia"
-      ]
-    },
-    {
-      "id": "tt27613895",
-      "type": "movie",
-      "name": "Wielka mała koza",
-      "posterShape": "poster",
-      "description": "🎙️ PL dubbing prawdopodobny · 📺 HBO Max, Polsat Box Go, Apple TV Store\n\nFabuła opowiada o kozie o imieniu Will z wielkimi marzeniami. Will otrzymuje jedyną w życiu szansę, by dołączyć do profesjonalistów i zagrać w rykokosza. To mieszany sport kontaktowy, w którym walczą najszybsze i najgroźniejsze zwierzęta św",
-      "poster": "https://image.tmdb.org/t/p/w500/jjrl3S03IYneESg8O5eMJBBmO70.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/vcM0CWnMGdOo6ty1iyt7zE1jtd6.jpg",
-      "releaseInfo": "2026",
-      "imdbRating": "6.6",
-      "genres": [
-        "Animacja",
-        "Komedia",
-        "Familijny"
-      ]
-    },
-    {
-      "id": "tt17048330",
-      "type": "movie",
-      "name": "Polar Bear",
-      "posterShape": "poster",
-      "description": "📝 PL lektor lub napisy · 📺 Disney Plus\n\nA new mother’s memories of her own youth prepare her to navigate motherhood in the increasingly challenging world that polar bears face today.",
-      "poster": "https://image.tmdb.org/t/p/w500/nCRUQcbBs6Ix6YaBeCgC9OwE0mt.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/aVSSuDNzgqHVCdAcSSAA1kdhrkK.jpg",
-      "releaseInfo": "2022",
+      "description": "🔊 PL dubbing lub lektor · 📺 Disney Plus, Amazon Video\n\nOparta na faktach, niezwykła historia Jimmy'ego Morrisa - człowieka, który stał się legendą. Jimmy od dzieciństwa marzył, by zostać gwiazdą baseballu, lecz kontuzja pozbawiła go szans na karierę sportową. Od tego czasu minęło 12 lat, mężczy",
+      "poster": "https://image.tmdb.org/t/p/w500/3Ssoc69vfJ0mtS7nb3cm7pGfPkI.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/gf5ahmfnGuM02RJyoETKQXTLft0.jpg",
+      "releaseInfo": "2002",
       "imdbRating": "6.9",
       "genres": [
-        "Dokumentalny",
+        "Dramat",
         "Familijny"
-      ]
-    },
-    {
-      "id": "tt7736496",
-      "type": "movie",
-      "name": "Pan Jangle i świąteczna podróż",
-      "posterShape": "poster",
-      "description": "🔊 PL dubbing lub lektor · 📺 Netflix\n\n\"Pan Jangle i świąteczna podróż\" to muzyczna przygoda i wizualna uczta dla całej rodziny. Opowieść osadzona jest w tętniącym życiem, urokliwym miasteczku, w którym legendarny twórca zabawek Jeronicus Jangle (Forest Whitaker) tworzy swoje pe",
-      "poster": "https://image.tmdb.org/t/p/w500/mlblRuMTi32BXuDjX20hsm16lSQ.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/6C7ZGYeR8QpT3X6C2RFEu6yiSKK.jpg",
-      "releaseInfo": "2020",
-      "imdbRating": "6.4",
-      "genres": [
-        "Familijny",
-        "Fantasy",
-        "Muzyczny"
-      ]
-    },
-    {
-      "id": "tt0117705",
-      "type": "movie",
-      "name": "Kosmiczny mecz",
-      "posterShape": "poster",
-      "description": "🎙️ PL dubbing prawdopodobny · 📺 Amazon Prime Video, Apple TV Store, YouTube\n\nKrólik Bugs wraz z przyjaciółmi stawia czoła zrzędliwym przybyszom z obcej planety, których niecne zamiary mogą wszystkim przysporzyć poważnych tarapatów. Pokraczni kosmici zamierzają porwać i przenieść postaci Looney Tunes na ponurą i najn",
-      "poster": "https://image.tmdb.org/t/p/w500/zqC24qoRCGVrOCX6RzAd82osajR.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/lWybXICZZpxnSvWSOW53XxTERUg.jpg",
-      "releaseInfo": "1996",
-      "imdbRating": "6.5",
-      "genres": [
-        "Familijny",
-        "Sci-Fi",
-        "Fantasy",
-        "Komedia",
-        "Animacja"
       ]
     },
     {
@@ -833,53 +912,36 @@
       ]
     },
     {
-      "id": "tt0406375",
+      "id": "tt0457510",
       "type": "movie",
-      "name": "Zathura - kosmiczna przygoda",
+      "name": "Nacho Libre",
       "posterShape": "poster",
-      "description": "🔊 PL dubbing lub lektor · 📺 Apple TV Store, YouTube, Amazon Video\n\nPodczas grania w tajemniczą grę, którą odkryli w piwnicy swojego starego domu, dwaj wiecznie kłócący się bracia zostają wciągnięci do najgłębszej, najciemniejszej przestrzeni kosmicznej. W czasie tej fantastycznej podróży, dołącza do nich o",
-      "poster": "https://image.tmdb.org/t/p/w500/wscv4NPt3JjXqffSycEDO0dm08P.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/s9Bn7Mx4U9cWOR1WdFZjU1DTAkh.jpg",
-      "releaseInfo": "2005",
-      "imdbRating": "6.3",
-      "genres": [
-        "Sci-Fi",
-        "Przygodowy",
-        "Familijny"
-      ]
-    },
-    {
-      "id": "tt1777608",
-      "type": "movie",
-      "name": "Scooby Doo: Epoka Pantozaura",
-      "posterShape": "poster",
-      "description": "🎙️ PL dubbing prawdopodobny · 📺 Apple TV Store, YouTube, Amazon Video\n\nKudłaty przeżył ostatnio za dużo stresu, więc lekarz zaleca mu wypoczynek. Przyjaciele zabierają go do ośrodka SPA w małym, spokojnym miasteczku La Serena, gdzie prowadzone są też wykopaliska paleontologiczne. Niestety, wkrótce pojawia się",
-      "poster": "https://image.tmdb.org/t/p/w500/zER4fuEw6qlMkC3mBGcht0r2Iqw.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/bUaS3K2WrKmgcTvEwmGCdQOd7Er.jpg",
-      "releaseInfo": "2011",
-      "imdbRating": "6.7",
-      "genres": [
-        "Animacja",
-        "Tajemnica",
-        "Komedia",
-        "Familijny"
-      ]
-    },
-    {
-      "id": "tt36424914",
-      "type": "movie",
-      "name": "Szybcy i sprytni",
-      "posterShape": "poster",
-      "description": "🎙️ PL dubbing prawdopodobny · 📺 Polsat Box Go, Player, Amazon Video\n\nGdy sprytny szop o ksywce „Sokół” ładuje się na gapę do superszybkiego pociągu, którym zamierza dotrzeć na drugi koniec Ameryki, nie podejrzewa, że właśnie trafił w pułapkę. Tuż przed odjazdem, z pociągu ewakuowani zostają wszyscy pasażerow",
-      "poster": "https://image.tmdb.org/t/p/w500/uAjTtiKS1JsMi70YAN4ncCMwT86.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/3Gjo73aMqNWxNdBa7PeEj7AXJ3E.jpg",
-      "releaseInfo": "2025",
+      "description": "🔊 PL dubbing lub lektor · 📺 Apple TV Store, YouTube, Amazon Video\n\nKlasztorny kucharz zamierza wesprzeć sierociniec, który ma problemy finansowe. By zrealizować cel, bierze udział w walkach zapaśniczych z najlepszymi zawodnikami Meksyku.",
+      "poster": "https://image.tmdb.org/t/p/w500/kh7B91bMl2lZ0mH9WhPfaNUIEQH.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/nNCleqiADKVMKWDC5G7hjYcVCmv.jpg",
+      "releaseInfo": "2006",
       "imdbRating": "6.0",
       "genres": [
-        "Animacja",
         "Komedia",
-        "Przygodowy",
+        "Akcja",
         "Familijny"
+      ]
+    },
+    {
+      "id": "tt0375568",
+      "type": "movie",
+      "name": "Astro Boy",
+      "posterShape": "poster",
+      "description": "🎙️ PL dubbing prawdopodobny · 📺 YouTube, Amazon Video\n\nNiesamowita opowieść o chłopcu-robocie, który w poszukiwaniu swojego przeznaczenia przeżywa masę niebywałych przygód! Wyposażony w silniki odrzutowe w butach i działa laserowe w dłoniach wymknie się wojskowemu pościgowi i stoczy niejeden po",
+      "poster": "https://image.tmdb.org/t/p/w500/6AK3uOHaIbl6EDaytHYe4FinZMu.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/t39jaNSYMVNecNPQSVVlW6I4opm.jpg",
+      "releaseInfo": "2009",
+      "imdbRating": "6.3",
+      "genres": [
+        "Animacja",
+        "Akcja",
+        "Familijny",
+        "Sci-Fi"
       ]
     }
   ]
