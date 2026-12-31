@@ -5,7 +5,7 @@
       "type": "series",
       "name": "Prawo ulicy",
       "posterShape": "poster",
-      "description": "✨ AI Pick: Absolutne arcydzieło realizmu – bezkompromisowy i gęsty portret przestępczości oraz policji w Baltimore.\n\n[Zakończony · 5 sez.]\n\nJimmy McNulty i jego zawodowa partnerka Shakima Greggs zrobią wszystko, aby przestępcy odpowiedzieli za swoje zbrodnie. Gdy jeden z miejscowych dilerów narkotykowych zostaje oczyszczony z zarzutów o popełnione morderstwo, Jimmy postanawia d",
+      "description": "✨ AI Pick: Absolutne arcydzieło realizmu – surowy, bezlitosny portret policji, przestępczości i rozkładu instytucji.\n\n[Zakończony · 5 sez.]\n\nJimmy McNulty i jego zawodowa partnerka Shakima Greggs zrobią wszystko, aby przestępcy odpowiedzieli za swoje zbrodnie. Gdy jeden z miejscowych dilerów narkotykowych zostaje oczyszczony z zarzutów o popełnione morderstwo, Jimmy postanawia d",
       "poster": "https://image.tmdb.org/t/p/w500/4lbclFySvugI51fwsyxBTOm4DqK.jpg",
       "background": "https://image.tmdb.org/t/p/w1280/aQTtua5pG490fMfeKgtYg5B853e.jpg",
       "releaseInfo": "2002",
@@ -20,7 +20,7 @@
       "type": "series",
       "name": "Rodzina Soprano",
       "posterShape": "poster",
-      "description": "✨ AI Pick: Wybitny, mroczny dramat psychologiczny z genialnie nakreślonymi postaciami ze świata mafii.\n\n[Zakończony · 6 sez.]\n\nNew Jersey, USA. Tony Soprano (James Gandolfini) jest pozornie typowym Amerykaninem włoskiego pochodzenia. Ma żonę Carmelę (Edie Falco), syna Anthonego Jr. (Robert Iler) i córkę Meadow (Jamie-Lynn Sigler). Nie jest to jednak jego jedyna rod",
+      "description": "✨ AI Pick: Brutalna wiwisekcja gangsterskiego półświatka i bezkompromisowe studium moralnego zepsucia.\n\n[Zakończony · 6 sez.]\n\nNew Jersey, USA. Tony Soprano (James Gandolfini) jest pozornie typowym Amerykaninem włoskiego pochodzenia. Ma żonę Carmelę (Edie Falco), syna Anthonego Jr. (Robert Iler) i córkę Meadow (Jamie-Lynn Sigler). Nie jest to jednak jego jedyna rod",
       "poster": "https://image.tmdb.org/t/p/w500/1IHAl0dqWgLBN5QwbrC69JH8J7B.jpg",
       "background": "https://image.tmdb.org/t/p/w1280/lNpkvX2s8LGB0mjGODMT4o6Up7j.jpg",
       "releaseInfo": "1999",
@@ -31,11 +31,27 @@
       ]
     },
     {
+      "id": "tt0773262",
+      "type": "series",
+      "name": "Dexter",
+      "posterShape": "poster",
+      "description": "✨ AI Pick: Mroczne, bezlitosne studium psychopatii i makabrycznych zbrodni w cieniu skrajnych dylematów.\n\n[Zakończony · 8 sez.]\n\nDexter prowadzi podwójne życie. Za dnia jest cenionym specjalistą ds. krwi w departamencie policji, a nocą zabija złoczyńców, którzy wymykają się organom sprawiedliwości.",
+      "poster": "https://image.tmdb.org/t/p/w500/i8ORB1biusVy703lGxUi5Rle6zA.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/nS5ZSmrX92lu1GYAlXZye1mkDfd.jpg",
+      "releaseInfo": "2006",
+      "imdbRating": "8.6",
+      "genres": [
+        "Kryminał",
+        "Dramat",
+        "Tajemnica"
+      ]
+    },
+    {
       "id": "tt2442560",
       "type": "series",
       "name": "Peaky Blinders",
       "posterShape": "poster",
-      "description": "✨ AI Pick: Brudny, klimatyczny dramat historyczny o brutalnym gangu działającym w poodlewniczym Birmingham.\n\n[Zakończony · 6 sez.]\n\nTommy Shelby dowodzi gangiem działającym w Birmingham w 1919 roku. Szef grupy przestępczej zapłaci każdą cenę, aby wspiąć się po szczeblach kariery na sam szczyt.",
+      "description": "✨ AI Pick: Bezwzględny świat powojennej przestępczości, trauma weteranów i gęsty klimat buntu w Birmingham.\n\n[Zakończony · 6 sez.]\n\nTommy Shelby dowodzi gangiem działającym w Birmingham w 1919 roku. Szef grupy przestępczej zapłaci każdą cenę, aby wspiąć się po szczeblach kariery na sam szczyt.",
       "poster": "https://image.tmdb.org/t/p/w500/vUUqzWa2LnHIVqkaKVlVGkVcZIW.jpg",
       "background": "https://image.tmdb.org/t/p/w1280/dzq83RHwQcnP6WGJ6YkenIqeaa5.jpg",
       "releaseInfo": "2013",
@@ -50,7 +66,7 @@
       "type": "series",
       "name": "Zadzwoń do Saula",
       "posterShape": "poster",
-      "description": "✨ AI Pick: Mistrzowsko budowane napięcie i realistyczne studium moralnego upadku prawnika.\n\n[Zakończony · 6 sez.]\n\nPechowy prawnik Saul Goodman robi wszystko, by zaistnieć na sądowej scenie w Albuquerque.",
+      "description": "✨ AI Pick: Wybitna, tragiczna opowieść o moralnym upadku, powolnych kompromisach i ich nieuchronnych skutkach.\n\n[Zakończony · 6 sez.]\n\nPechowy prawnik Saul Goodman robi wszystko, by zaistnieć na sądowej scenie w Albuquerque.",
       "poster": "https://image.tmdb.org/t/p/w500/gJGdWuCNGszNJJzGo6tfYxLTW5v.jpg",
       "background": "https://image.tmdb.org/t/p/w1280/rfxryDIv8huejujg4JueDJx8zCz.jpg",
       "releaseInfo": "2015",
@@ -61,89 +77,11 @@
       ]
     },
     {
-      "id": "tt0773262",
-      "type": "series",
-      "name": "Dexter",
-      "posterShape": "poster",
-      "description": "✨ AI Pick: Mroczne studium psychiki seryjnego mordercy pracującego w policji, pełne trudnych wyborów.\n\n[Zakończony · 8 sez.]\n\nDexter prowadzi podwójne życie. Za dnia jest cenionym specjalistą ds. krwi w departamencie policji, a nocą zabija złoczyńców, którzy wymykają się organom sprawiedliwości.",
-      "poster": "https://image.tmdb.org/t/p/w500/i8ORB1biusVy703lGxUi5Rle6zA.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/nS5ZSmrX92lu1GYAlXZye1mkDfd.jpg",
-      "releaseInfo": "2006",
-      "imdbRating": "8.6",
-      "genres": [
-        "Kryminał",
-        "Dramat",
-        "Tajemnica"
-      ]
-    },
-    {
-      "id": "tt0806910",
-      "type": "series",
-      "name": "Miejsce zbrodni",
-      "posterShape": "poster",
-      "description": "✨ AI Pick: Legenda realistycznego, surowego kryminału policyjnego z dbałością o społeczne tło zbrodni.\n\n[W trakcie · 58 sez.]\n\nPerypetie niemieckiej policji, która każdego dnia rozwiązuje zagadki kryminalne.",
-      "poster": "https://image.tmdb.org/t/p/w500/j73WOp6ArCy8vK4vreIdSunoXAr.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/A4iwF1mpDq8HScQ3MZMhMJuT93k.jpg",
-      "releaseInfo": "1970",
-      "imdbRating": "7.0",
-      "genres": [
-        "Dramat",
-        "Kryminał"
-      ]
-    },
-    {
-      "id": "tt0118401",
-      "type": "series",
-      "name": "Morderstwa w Midsomer",
-      "posterShape": "poster",
-      "description": "✨ AI Pick: Klasyczny brytyjski serial detektywistyczny dla miłośników skrupulatnych śledztw.\n\n[W trakcie · 26 sez.]\n\nSerial detektywistyczny tworzony przez brytyjską telewizję. Akcja rozgrywa się w na pozór spokojnym fikcyjnym hrabstwie Midsomer. Na pozór, gdyż często zdarzają się tam tajemnicze morderstwa. Serial opiera się na powieściach kryminalnych Ca",
-      "poster": "https://image.tmdb.org/t/p/w500/pz7tsWxe0TTdfJnWPjZAEnrSl5M.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/qVmgq1KXBp6BF2EqYPPaUG9iUGy.jpg",
-      "releaseInfo": "1997",
-      "imdbRating": "7.9",
-      "genres": [
-        "Kryminał",
-        "Dramat",
-        "Tajemnica"
-      ]
-    },
-    {
-      "id": "tt0203259",
-      "type": "series",
-      "name": "Prawo i porządek: Sekcja specjalna",
-      "posterShape": "poster",
-      "description": "✨ AI Pick: Ponury serial kryminalny podejmujący trudne i bezkompromisowe tematy społeczne.\n\n[W trakcie · 28 sez.]\n\nSerial opowiada o grupie nowojorskich policjantów zajmujących się przestępstwami na tle seksualnym. Dzięki współpracy z biurem prokuratora okręgowego doprowadzają oni winnych przed sąd, gdzie sprawę przejmuje Zastępca Prokuratora Okręgowego",
-      "poster": "https://image.tmdb.org/t/p/w500/pHNhUwSXuDQ9jPZOCb8SgJaQZsc.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/xhK9YCxNwnE0OB1SWvCY39heHQI.jpg",
-      "releaseInfo": "1999",
-      "imdbRating": "8.1",
-      "genres": [
-        "Kryminał",
-        "Dramat",
-        "Tajemnica"
-      ]
-    },
-    {
-      "id": "tt0098844",
-      "type": "series",
-      "name": "Prawo i porządek",
-      "posterShape": "poster",
-      "description": "✨ AI Pick: Surowy i autentyczny procedural ukazujący kulisy pracy śledczych oraz sal sądowych.\n\n[W trakcie · 26 sez.]\n\nSerial skupia się na zbrodni, zazwyczaj będącą przeróbką aktualnych wiadomości i dzieli się na dwie oddzielne części. Pierwsza część opowiada o śledztwie dotyczącym przestępstwa i prowadzonym przez policję. Natomiast druga część mówi o doch",
-      "poster": "https://image.tmdb.org/t/p/w500/hmd2tEtjolLWpNLCTvXS2PO5VCi.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/hrfP9BQ4mOMZOa8nHbFJLSDHBLz.jpg",
-      "releaseInfo": "1990",
-      "imdbRating": "7.8",
-      "genres": [
-        "Kryminał",
-        "Dramat"
-      ]
-    },
-    {
       "id": "tt0452046",
       "type": "series",
       "name": "Zabójcze umysły",
       "posterShape": "poster",
-      "description": "✨ AI Pick: Gęsty thriller psychologiczny skupiony na analizie motywacji najgroźniejszych przestępców.\n\n[W trakcie · 19 sez.]\n\nSerial kryminalny o jednostce FBI, która zajmuje się tworzeniem profili groźnych przestępców, głównie seryjnych morderców.",
+      "description": "✨ AI Pick: Wnikliwe, chłodne profilowanie najgroźniejszych seryjnych morderców bez unikania brutalnej prawdy.\n\n[W trakcie · 19 sez.]\n\nSerial kryminalny o jednostce FBI, która zajmuje się tworzeniem profili groźnych przestępców, głównie seryjnych morderców.",
       "poster": "https://image.tmdb.org/t/p/w500/gigxjNnACiXAfrwoMox5WJFgc0I.jpg",
       "background": "https://image.tmdb.org/t/p/w1280/tUtXfyVy54BY7eJnRtI8Xnmr1ZL.jpg",
       "releaseInfo": "2005",
@@ -155,47 +93,15 @@
       ]
     },
     {
-      "id": "tt5622316",
+      "id": "tt0203259",
       "type": "series",
-      "name": "The Chosen. Wybrani",
+      "name": "Prawo i porządek: Sekcja specjalna",
       "posterShape": "poster",
-      "description": "✨ AI Pick: Realistycznie zrealizowany dramat historyczny skupiony na ludzkich dylematach bohaterów.\n\n[W trakcie · 7 sez.]\n\nCharyzmatyczny rybak walczący z długiem, piękna kobieta zmagająca się z demonami i utalentowany księgowy wykluczony ze społeczeństwa. Oni jako pierwsi spotykają Jezusa, który dokonując cudów, rozpoczyna swoją misję, aby zmienić świat. Jeszc",
-      "poster": "https://image.tmdb.org/t/p/w500/nr0r7YTn1l84KLG1iCSO5ofHTvO.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/2YQFwn9aF7huTFHxn9lFTAn14F.jpg",
-      "releaseInfo": "2019",
-      "imdbRating": "9.1",
-      "genres": [
-        "Akcja i Przygoda",
-        "Familijny",
-        "Dramat"
-      ]
-    },
-    {
-      "id": "tt1196946",
-      "type": "series",
-      "name": "Mentalista",
-      "posterShape": "poster",
-      "description": "✨ AI Pick: Dojrzały serial śledczy z charyzmatycznym bohaterem ścigającym mordercę swojej rodziny.\n\n[Zakończony · 7 sez.]\n\nTytułowym bohaterem serialu jest Patrick Jane, który pracuje jako niezależny prywatny detektyw  i konsultant w Kalifornijskim Biurze Śledczym. Wcześniej, dzięki niezwykłemu talentowi obserwacji i dedukcji, udawał on medium wykorzystując nai",
-      "poster": "https://image.tmdb.org/t/p/w500/4D6yvXySjV3XqX8eNmZzL1uZkUm.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/rJFqKcmMSttdNP58l0dVzY2NcTA.jpg",
-      "releaseInfo": "2008",
-      "imdbRating": "8.2",
-      "genres": [
-        "Kryminał",
-        "Dramat",
-        "Tajemnica"
-      ]
-    },
-    {
-      "id": "tt0247082",
-      "type": "series",
-      "name": "CSI. Kryminalne zagadki Las Vegas",
-      "posterShape": "poster",
-      "description": "✨ AI Pick: Skrupulatne śledztwa oparte na twardych dowodach naukowych i pracy laborantów.\n\n[Zakończony · 15 sez.]\n\nSerial przedstawia pracę detektywów działu policji zajmujących się badaniem miejsca zbrodni. Pracownicy tego działu używają najnowszych naukowo-technicznych metod, aby bez problemu rozwikłać najtrudniejsze łamigłówki. Scenariusz serialu pow",
-      "poster": "https://image.tmdb.org/t/p/w500/i5hmoRjHNWady4AtAGICTUXknKH.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/cvlLBcQWpO9X21jDHhgPJnE2aVq.jpg",
-      "releaseInfo": "2000",
-      "imdbRating": "7.7",
+      "description": "✨ AI Pick: Bezkompromisowe i realistyczne podejście do najcięższych, traumatycznych zbrodni obyczajowych.\n\n[W trakcie · 28 sez.]\n\nSerial opowiada o grupie nowojorskich policjantów zajmujących się przestępstwami na tle seksualnym. Dzięki współpracy z biurem prokuratora okręgowego doprowadzają oni winnych przed sąd, gdzie sprawę przejmuje Zastępca Prokuratora Okręgowego",
+      "poster": "https://image.tmdb.org/t/p/w500/pHNhUwSXuDQ9jPZOCb8SgJaQZsc.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/xhK9YCxNwnE0OB1SWvCY39heHQI.jpg",
+      "releaseInfo": "1999",
+      "imdbRating": "8.1",
       "genres": [
         "Kryminał",
         "Dramat",
@@ -207,11 +113,164 @@
       "type": "series",
       "name": "Chicago P.D.",
       "posterShape": "poster",
-      "description": "✨ AI Pick: Brudny i twardy serial policyjny ukazujący bezwzględną walkę ze przestępczością.\n\n[W trakcie · 14 sez.]\n\nJednostka śledcza policji z Chicago bada największe zbrodnie w mieście i próbuje dostosować się do zmiennego systemy karnego.",
+      "description": "✨ AI Pick: Twardy, niepoprawny politycznie obraz walki z przestępczością w cieniu wątpliwych moralnie decyzji.\n\n[W trakcie · 14 sez.]\n\nJednostka śledcza policji z Chicago bada największe zbrodnie w mieście i próbuje dostosować się do zmiennego systemy karnego.",
       "poster": "https://image.tmdb.org/t/p/w500/w7R4ooo2IbOfBKOoMDwaiMGsNQf.jpg",
       "background": "https://image.tmdb.org/t/p/w1280/18KSsDgcGQds7yOMC6MVRTbVJwt.jpg",
       "releaseInfo": "2014",
       "imdbRating": "8.1",
+      "genres": [
+        "Kryminał",
+        "Dramat"
+      ]
+    },
+    {
+      "id": "tt1586680",
+      "type": "series",
+      "name": "Niepokorni",
+      "posterShape": "poster",
+      "description": "✨ AI Pick: Bezkompromisowy, brudny i słodko-gorzki portret walki o przetrwanie na społecznym dnie.\n\n[Zakończony · 11 sez.]\n\nSerial przedstawia losy dysfunkcyjnej rodziny Franka Gallaghera, samotnego ojca szóstki dzieci. Podczas gdy on większość czasu spędza na piciu, dzieci uczą się zajmować same sobą.",
+      "poster": "https://image.tmdb.org/t/p/w500/Yi3WVT6hOkPahOwwvmLmif1jhs.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/3w1iNNuMiFVDDUyycJoSAFksjc7.jpg",
+      "releaseInfo": "2011",
+      "imdbRating": "8.5",
+      "genres": [
+        "Dramat",
+        "Komedia"
+      ]
+    },
+    {
+      "id": "tt0275140",
+      "type": "series",
+      "name": "Prawo i porządek: Zbrodniczy zamiar",
+      "posterShape": "poster",
+      "description": "✨ AI Pick: Wnikliwa analiza psychiki sprawcy i motywów zbrodni w ciężkiej, dusznej atmosferze śledztwa.\n\n[Zakończony · 10 sez.]\n\nSeria opowiada niesamowite historie, studiuje zbrodnię od środka – z perspektywy mordercy, zabiera widza w samo centrum akcji, tam gdzie serce bije szybciej, tętno przyspiesza i skąd nie ma już ucieczki.Wejdź w umysł najniebezpieczniejszych",
+      "poster": "https://image.tmdb.org/t/p/w500/zwqeNcgITL8ixEVVhe1dCnMQksq.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/qLYumObEHeRHFMC6N3SfCrnBFjp.jpg",
+      "releaseInfo": "2001",
+      "imdbRating": "7.6",
+      "genres": [
+        "Dramat"
+      ]
+    },
+    {
+      "id": "tt0412142",
+      "type": "series",
+      "name": "Dr House",
+      "posterShape": "poster",
+      "description": "✨ AI Pick: Bezwzględny, cyniczny geniusz konfrontujący się z kruchością ludzkiego życia i fałszem pacjentów.\n\n[Zakończony · 8 sez.]\n\nDoktor Gregory House (Hugh Laurie) ma kiepskie podejście do pacjentów. Najchętniej nie miałby go wcale - nie lubi rozmawiać z pacjentami i unika tego za wszelką cenę. Jest leniwy, brutalnie szczery, niegrzeczny i uzależniony od środków prze",
+      "poster": "https://image.tmdb.org/t/p/w500/txYCbLirXJBxAebZ3SEhgAT91YV.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/r0Q6eeN9L1ORL9QsV0Sg8ZV3vnv.jpg",
+      "releaseInfo": "2004",
+      "imdbRating": "8.7",
+      "genres": [
+        "Dramat"
+      ]
+    },
+    {
+      "id": "tt0098844",
+      "type": "series",
+      "name": "Prawo i porządek",
+      "posterShape": "poster",
+      "description": "✨ AI Pick: Klasyczny, surowy procedural ukazujący bez patosu brutalne śledztwa i bezwzględną machinę sądową.\n\n[W trakcie · 26 sez.]\n\nSerial skupia się na zbrodni, zazwyczaj będącą przeróbką aktualnych wiadomości i dzieli się na dwie oddzielne części. Pierwsza część opowiada o śledztwie dotyczącym przestępstwa i prowadzonym przez policję. Natomiast druga część mówi o doch",
+      "poster": "https://image.tmdb.org/t/p/w500/hmd2tEtjolLWpNLCTvXS2PO5VCi.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/hrfP9BQ4mOMZOa8nHbFJLSDHBLz.jpg",
+      "releaseInfo": "1990",
+      "imdbRating": "7.8",
+      "genres": [
+        "Kryminał",
+        "Dramat"
+      ]
+    },
+    {
+      "id": "tt0455275",
+      "type": "series",
+      "name": "Skazany na śmierć",
+      "posterShape": "poster",
+      "description": "✨ AI Pick: Napięcie i surowa walka o przetrwanie za murami więzienia w cieniu spisku na szczytach władzy.\n\n[Zakończony · 5 sez.]\n\nMłodszy brat skazanego na śmierć więźnia z Fox River postanawia go uratować. Pozoruje napad na bank, by trafić do tego samego zakładu karnego.",
+      "poster": "https://image.tmdb.org/t/p/w500/yEGWKfCNn2nbe7V94WJ3c4Om6p0.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/n3Brk7roueE9HOwVmYlJx5j462g.jpg",
+      "releaseInfo": "2005",
+      "imdbRating": "8.3",
+      "genres": [
+        "Akcja i Przygoda",
+        "Kryminał",
+        "Dramat"
+      ]
+    },
+    {
+      "id": "tt1196946",
+      "type": "series",
+      "name": "Mentalista",
+      "posterShape": "poster",
+      "description": "[Zakończony · 7 sez.]\n\nTytułowym bohaterem serialu jest Patrick Jane, który pracuje jako niezależny prywatny detektyw  i konsultant w Kalifornijskim Biurze Śledczym. Wcześniej, dzięki niezwykłemu talentowi obserwacji i dedukcji, udawał on medium wykorzystując nai",
+      "poster": "https://image.tmdb.org/t/p/w500/4D6yvXySjV3XqX8eNmZzL1uZkUm.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/rJFqKcmMSttdNP58l0dVzY2NcTA.jpg",
+      "releaseInfo": "2008",
+      "imdbRating": "8.2",
+      "genres": [
+        "Kryminał",
+        "Dramat",
+        "Tajemnica"
+      ]
+    },
+    {
+      "id": "tt0118401",
+      "type": "series",
+      "name": "Morderstwa w Midsomer",
+      "posterShape": "poster",
+      "description": "[W trakcie · 26 sez.]\n\nSerial detektywistyczny tworzony przez brytyjską telewizję. Akcja rozgrywa się w na pozór spokojnym fikcyjnym hrabstwie Midsomer. Na pozór, gdyż często zdarzają się tam tajemnicze morderstwa. Serial opiera się na powieściach kryminalnych Ca",
+      "poster": "https://image.tmdb.org/t/p/w500/pz7tsWxe0TTdfJnWPjZAEnrSl5M.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/qVmgq1KXBp6BF2EqYPPaUG9iUGy.jpg",
+      "releaseInfo": "1997",
+      "imdbRating": "7.9",
+      "genres": [
+        "Kryminał",
+        "Dramat",
+        "Tajemnica"
+      ]
+    },
+    {
+      "id": "tt0247082",
+      "type": "series",
+      "name": "CSI. Kryminalne zagadki Las Vegas",
+      "posterShape": "poster",
+      "description": "[Zakończony · 15 sez.]\n\nSerial przedstawia pracę detektywów działu policji zajmujących się badaniem miejsca zbrodni. Pracownicy tego działu używają najnowszych naukowo-technicznych metod, aby bez problemu rozwikłać najtrudniejsze łamigłówki. Scenariusz serialu pow",
+      "poster": "https://image.tmdb.org/t/p/w500/i5hmoRjHNWady4AtAGICTUXknKH.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/cvlLBcQWpO9X21jDHhgPJnE2aVq.jpg",
+      "releaseInfo": "2000",
+      "imdbRating": "7.7",
+      "genres": [
+        "Kryminał",
+        "Dramat",
+        "Tajemnica"
+      ]
+    },
+    {
+      "id": "tt0364845",
+      "type": "series",
+      "name": "Agenci NCIS",
+      "posterShape": "poster",
+      "description": "[W trakcie · 24 sez.]\n\nSerial opowiadający o grupie agentów specjalnych, którzy prowadzą śledztwa kryminalne w obrębie amerykańskiej marynarki wojennej i Marines. Grupie agentów przewodzi Leroy Jethro Gibbs (Mark Harmon, Zakręcony piątek, Córka prezydenta). W jej",
+      "poster": "https://image.tmdb.org/t/p/w500/y4fGncqELtnvRQuwSpuH8LncZqU.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/rHKRZCBpDFSNc45kzyf665LJYp3.jpg",
+      "releaseInfo": "2003",
+      "imdbRating": "7.8",
+      "genres": [
+        "Kryminał",
+        "Dramat",
+        "Akcja i Przygoda"
+      ]
+    },
+    {
+      "id": "tt0460627",
+      "type": "series",
+      "name": "Kości",
+      "posterShape": "poster",
+      "description": "[Zakończony · 12 sez.]\n\nDr Temperance Brennan jest utalentowanym antropologiem pracującym w Jeffersonian Institution, która w wolnych chwilach pisze powieści. Brennan bardzo często współpracuje z agentem FBI Seeley'em Boothem, pomagając zidentyfikować zwłoki, kied",
+      "poster": "https://image.tmdb.org/t/p/w500/rBNSVzSDZ29edSIfHoU5CvTFWrV.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/aSye04zKzWtUP3U6Cl4bOXc5Ih9.jpg",
+      "releaseInfo": "2005",
+      "imdbRating": "7.8",
       "genres": [
         "Kryminał",
         "Dramat"
@@ -234,82 +293,6 @@
       ]
     },
     {
-      "id": "tt0364845",
-      "type": "series",
-      "name": "Agenci NCIS",
-      "posterShape": "poster",
-      "description": "[W trakcie · 24 sez.]\n\nSerial opowiadający o grupie agentów specjalnych, którzy prowadzą śledztwa kryminalne w obrębie amerykańskiej marynarki wojennej i Marines. Grupie agentów przewodzi Leroy Jethro Gibbs (Mark Harmon, Zakręcony piątek, Córka prezydenta). W jej",
-      "poster": "https://image.tmdb.org/t/p/w500/y4fGncqELtnvRQuwSpuH8LncZqU.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/rHKRZCBpDFSNc45kzyf665LJYp3.jpg",
-      "releaseInfo": "2003",
-      "imdbRating": "7.8",
-      "genres": [
-        "Kryminał",
-        "Dramat",
-        "Akcja i Przygoda"
-      ]
-    },
-    {
-      "id": "tt0412142",
-      "type": "series",
-      "name": "Dr House",
-      "posterShape": "poster",
-      "description": "[Zakończony · 8 sez.]\n\nDoktor Gregory House (Hugh Laurie) ma kiepskie podejście do pacjentów. Najchętniej nie miałby go wcale - nie lubi rozmawiać z pacjentami i unika tego za wszelką cenę. Jest leniwy, brutalnie szczery, niegrzeczny i uzależniony od środków prze",
-      "poster": "https://image.tmdb.org/t/p/w500/txYCbLirXJBxAebZ3SEhgAT91YV.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/r0Q6eeN9L1ORL9QsV0Sg8ZV3vnv.jpg",
-      "releaseInfo": "2004",
-      "imdbRating": "8.7",
-      "genres": [
-        "Dramat"
-      ]
-    },
-    {
-      "id": "tt1586680",
-      "type": "series",
-      "name": "Niepokorni",
-      "posterShape": "poster",
-      "description": "[Zakończony · 11 sez.]\n\nSerial przedstawia losy dysfunkcyjnej rodziny Franka Gallaghera, samotnego ojca szóstki dzieci. Podczas gdy on większość czasu spędza na piciu, dzieci uczą się zajmować same sobą.",
-      "poster": "https://image.tmdb.org/t/p/w500/Yi3WVT6hOkPahOwwvmLmif1jhs.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/3w1iNNuMiFVDDUyycJoSAFksjc7.jpg",
-      "releaseInfo": "2011",
-      "imdbRating": "8.5",
-      "genres": [
-        "Dramat",
-        "Komedia"
-      ]
-    },
-    {
-      "id": "tt0455275",
-      "type": "series",
-      "name": "Skazany na śmierć",
-      "posterShape": "poster",
-      "description": "[Zakończony · 5 sez.]\n\nMłodszy brat skazanego na śmierć więźnia z Fox River postanawia go uratować. Pozoruje napad na bank, by trafić do tego samego zakładu karnego.",
-      "poster": "https://image.tmdb.org/t/p/w500/yEGWKfCNn2nbe7V94WJ3c4Om6p0.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/n3Brk7roueE9HOwVmYlJx5j462g.jpg",
-      "releaseInfo": "2005",
-      "imdbRating": "8.3",
-      "genres": [
-        "Akcja i Przygoda",
-        "Kryminał",
-        "Dramat"
-      ]
-    },
-    {
-      "id": "tt0460627",
-      "type": "series",
-      "name": "Kości",
-      "posterShape": "poster",
-      "description": "[Zakończony · 12 sez.]\n\nDr Temperance Brennan jest utalentowanym antropologiem pracującym w Jeffersonian Institution, która w wolnych chwilach pisze powieści. Brennan bardzo często współpracuje z agentem FBI Seeley'em Boothem, pomagając zidentyfikować zwłoki, kied",
-      "poster": "https://image.tmdb.org/t/p/w500/rBNSVzSDZ29edSIfHoU5CvTFWrV.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/aSye04zKzWtUP3U6Cl4bOXc5Ih9.jpg",
-      "releaseInfo": "2005",
-      "imdbRating": "7.8",
-      "genres": [
-        "Kryminał",
-        "Dramat"
-      ]
-    },
-    {
       "id": "tt2261391",
       "type": "series",
       "name": "Chicago Fire",
@@ -321,22 +304,6 @@
       "imdbRating": "8.0",
       "genres": [
         "Dramat"
-      ]
-    },
-    {
-      "id": "tt0460681",
-      "type": "series",
-      "name": "Nie z tego świata",
-      "posterShape": "poster",
-      "description": "[Zakończony · 15 sez.]\n\nSam Winchester dorastał polując na takie właśnie, przerażające rzeczy. Jednak to już przeszłość. Teraz chce studiować prawo, żyć spokojnie i normalnie. I tak jest do chwili, kiedy jego starszy brat Dean zjawia się z niepokojącymi wiadomości",
-      "poster": "https://image.tmdb.org/t/p/w500/8iixmfGx5EIFPdpNvB2JvI3VIqX.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/lirPqYLTtd6XZqGn4cS1wiesTq0.jpg",
-      "releaseInfo": "2005",
-      "imdbRating": "8.4",
-      "genres": [
-        "Dramat",
-        "Tajemnica",
-        "Sci-Fi & Fantasy"
       ]
     },
     {
@@ -356,6 +323,36 @@
       ]
     },
     {
+      "id": "tt0413573",
+      "type": "series",
+      "name": "Chirurdzy",
+      "posterShape": "poster",
+      "description": "[W trakcie · 23 sez.]\n\nSerial opowiada o perypetiach lekarzy i stażystów ze szpitala Seattle Grace. Ukazuje zarówno ich życie zawodowe, jak i prywatne.",
+      "poster": "https://image.tmdb.org/t/p/w500/byswIhxuqAx1W6vdyGOvL0k4Sxw.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/A4NwkQXTXElE5iAsne5RpvS8R2Z.jpg",
+      "releaseInfo": "2005",
+      "imdbRating": "7.6",
+      "genres": [
+        "Dramat"
+      ]
+    },
+    {
+      "id": "tt5622316",
+      "type": "series",
+      "name": "The Chosen. Wybrani",
+      "posterShape": "poster",
+      "description": "[W trakcie · 7 sez.]\n\nCharyzmatyczny rybak walczący z długiem, piękna kobieta zmagająca się z demonami i utalentowany księgowy wykluczony ze społeczeństwa. Oni jako pierwsi spotykają Jezusa, który dokonując cudów, rozpoczyna swoją misję, aby zmienić świat. Jeszc",
+      "poster": "https://image.tmdb.org/t/p/w500/nr0r7YTn1l84KLG1iCSO5ofHTvO.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/2YQFwn9aF7huTFHxn9lFTAn14F.jpg",
+      "releaseInfo": "2019",
+      "imdbRating": "9.1",
+      "genres": [
+        "Akcja i Przygoda",
+        "Familijny",
+        "Dramat"
+      ]
+    },
+    {
       "id": "tt0410975",
       "type": "series",
       "name": "Gotowe na wszystko",
@@ -372,31 +369,19 @@
       ]
     },
     {
-      "id": "tt0275140",
+      "id": "tt0460681",
       "type": "series",
-      "name": "Prawo i porządek: Zbrodniczy zamiar",
+      "name": "Nie z tego świata",
       "posterShape": "poster",
-      "description": "[Zakończony · 10 sez.]\n\nSeria opowiada niesamowite historie, studiuje zbrodnię od środka – z perspektywy mordercy, zabiera widza w samo centrum akcji, tam gdzie serce bije szybciej, tętno przyspiesza i skąd nie ma już ucieczki.Wejdź w umysł najniebezpieczniejszych",
-      "poster": "https://image.tmdb.org/t/p/w500/zwqeNcgITL8ixEVVhe1dCnMQksq.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/qLYumObEHeRHFMC6N3SfCrnBFjp.jpg",
-      "releaseInfo": "2001",
-      "imdbRating": "7.6",
-      "genres": [
-        "Dramat"
-      ]
-    },
-    {
-      "id": "tt0413573",
-      "type": "series",
-      "name": "Chirurdzy",
-      "posterShape": "poster",
-      "description": "[W trakcie · 23 sez.]\n\nSerial opowiada o perypetiach lekarzy i stażystów ze szpitala Seattle Grace. Ukazuje zarówno ich życie zawodowe, jak i prywatne.",
-      "poster": "https://image.tmdb.org/t/p/w500/byswIhxuqAx1W6vdyGOvL0k4Sxw.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/A4NwkQXTXElE5iAsne5RpvS8R2Z.jpg",
+      "description": "[Zakończony · 15 sez.]\n\nSam Winchester dorastał polując na takie właśnie, przerażające rzeczy. Jednak to już przeszłość. Teraz chce studiować prawo, żyć spokojnie i normalnie. I tak jest do chwili, kiedy jego starszy brat Dean zjawia się z niepokojącymi wiadomości",
+      "poster": "https://image.tmdb.org/t/p/w500/8iixmfGx5EIFPdpNvB2JvI3VIqX.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/lirPqYLTtd6XZqGn4cS1wiesTq0.jpg",
       "releaseInfo": "2005",
-      "imdbRating": "7.6",
+      "imdbRating": "8.4",
       "genres": [
-        "Dramat"
+        "Dramat",
+        "Tajemnica",
+        "Sci-Fi & Fantasy"
       ]
     },
     {
@@ -411,6 +396,20 @@
       "imdbRating": "8.5",
       "genres": [
         "Kryminał",
+        "Dramat"
+      ]
+    },
+    {
+      "id": "tt4406178",
+      "type": "series",
+      "name": "Pozłacany wiek",
+      "posterShape": "poster",
+      "description": "[W trakcie · 5 sez.]\n\nPod koniec XIX wieku młoda kobieta zostaje wplątana w konflikt pomiędzy przedstawicielami wyższych sfer Nowego Jorku.",
+      "poster": "https://image.tmdb.org/t/p/w500/960m8XE0fm6u533W2N1uacmwyyP.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/afUVsProh46h31w2EvL7qyHXrqj.jpg",
+      "releaseInfo": "2022",
+      "imdbRating": "8.1",
+      "genres": [
         "Dramat"
       ]
     },
@@ -431,17 +430,18 @@
       ]
     },
     {
-      "id": "tt4406178",
+      "id": "tt0806910",
       "type": "series",
-      "name": "Pozłacany wiek",
+      "name": "Miejsce zbrodni",
       "posterShape": "poster",
-      "description": "[W trakcie · 5 sez.]\n\nPod koniec XIX wieku młoda kobieta zostaje wplątana w konflikt pomiędzy przedstawicielami wyższych sfer Nowego Jorku.",
-      "poster": "https://image.tmdb.org/t/p/w500/960m8XE0fm6u533W2N1uacmwyyP.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/afUVsProh46h31w2EvL7qyHXrqj.jpg",
-      "releaseInfo": "2022",
-      "imdbRating": "8.1",
+      "description": "[W trakcie · 58 sez.]\n\nPerypetie niemieckiej policji, która każdego dnia rozwiązuje zagadki kryminalne.",
+      "poster": "https://image.tmdb.org/t/p/w500/j73WOp6ArCy8vK4vreIdSunoXAr.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/A4iwF1mpDq8HScQ3MZMhMJuT93k.jpg",
+      "releaseInfo": "1970",
+      "imdbRating": "7.0",
       "genres": [
-        "Dramat"
+        "Dramat",
+        "Kryminał"
       ]
     },
     {
@@ -461,22 +461,6 @@
       ]
     },
     {
-      "id": "tt1844624",
-      "type": "series",
-      "name": "American Horror Story",
-      "posterShape": "poster",
-      "description": "[W trakcie · 13 sez.]\n\nAntologia mrożących krew w żyłach opowiadań, których wspólnym mianownikiem są nawiedzone miejsca.",
-      "poster": "https://image.tmdb.org/t/p/w500/yCkPLQ10qKIUgRBXmQVVMF1h96d.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/5G4Bnc4Q0YUK1bwLEUYmIsmm2Ib.jpg",
-      "releaseInfo": "2011",
-      "imdbRating": "7.9",
-      "genres": [
-        "Dramat",
-        "Tajemnica",
-        "Sci-Fi & Fantasy"
-      ]
-    },
-    {
       "id": "tt1466074",
       "type": "series",
       "name": "Columbo",
@@ -493,34 +477,19 @@
       ]
     },
     {
-      "id": "tt1219024",
+      "id": "tt1844624",
       "type": "series",
-      "name": "Castle",
+      "name": "American Horror Story",
       "posterShape": "poster",
-      "description": "[Anulowany · 8 sez.]\n\nPowszechnie znany autor kryminałów Richard Castle (Nathan Fillion) znudzony swoim życiem dowiaduje się, że w Nowym Jorku grasuje morderca naśladowca działający zgodnie z fabułą jego powieści. Rick zostaje przesłuchiwany przez funkcjonariusz",
-      "poster": "https://image.tmdb.org/t/p/w500/diXBeMzvfJb2iJg3G0kCUaMCzEc.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/zOnLMRD3PIhwO5KZmWMVEnLokMo.jpg",
-      "releaseInfo": "2009",
-      "imdbRating": "8.1",
-      "genres": [
-        "Dramat",
-        "Kryminał"
-      ]
-    },
-    {
-      "id": "tt2741602",
-      "type": "series",
-      "name": "Czarna lista",
-      "posterShape": "poster",
-      "description": "[Zakończony · 10 sez.]\n\nByły rządowy agent, Raymond \"Red\" Reddington, od lat znajduje się na liście najbardziej poszukiwanych przestępców FBI. Pewnego dnia oddaje się w ręce służb, składając jednocześnie interesującą propozycję. Pomoże FBI schwytać terrorystę o na",
-      "poster": "https://image.tmdb.org/t/p/w500/40Cmyz3wFzGki9d3zwOD9QzJjQW.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/2eIlCirgcvEwmCSYh2wDfz5Sxvz.jpg",
-      "releaseInfo": "2013",
+      "description": "[W trakcie · 13 sez.]\n\nAntologia mrożących krew w żyłach opowiadań, których wspólnym mianownikiem są nawiedzone miejsca.",
+      "poster": "https://image.tmdb.org/t/p/w500/yCkPLQ10qKIUgRBXmQVVMF1h96d.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/5G4Bnc4Q0YUK1bwLEUYmIsmm2Ib.jpg",
+      "releaseInfo": "2011",
       "imdbRating": "7.9",
       "genres": [
         "Dramat",
-        "Kryminał",
-        "Tajemnica"
+        "Tajemnica",
+        "Sci-Fi & Fantasy"
       ]
     },
     {
@@ -540,6 +509,21 @@
       ]
     },
     {
+      "id": "tt1219024",
+      "type": "series",
+      "name": "Castle",
+      "posterShape": "poster",
+      "description": "[Anulowany · 8 sez.]\n\nPowszechnie znany autor kryminałów Richard Castle (Nathan Fillion) znudzony swoim życiem dowiaduje się, że w Nowym Jorku grasuje morderca naśladowca działający zgodnie z fabułą jego powieści. Rick zostaje przesłuchiwany przez funkcjonariusz",
+      "poster": "https://image.tmdb.org/t/p/w500/diXBeMzvfJb2iJg3G0kCUaMCzEc.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/zOnLMRD3PIhwO5KZmWMVEnLokMo.jpg",
+      "releaseInfo": "2009",
+      "imdbRating": "8.1",
+      "genres": [
+        "Dramat",
+        "Kryminał"
+      ]
+    },
+    {
       "id": "tt1405406",
       "type": "series",
       "name": "Pamiętniki wampirów",
@@ -552,6 +536,22 @@
       "genres": [
         "Dramat",
         "Sci-Fi & Fantasy"
+      ]
+    },
+    {
+      "id": "tt2741602",
+      "type": "series",
+      "name": "Czarna lista",
+      "posterShape": "poster",
+      "description": "[Zakończony · 10 sez.]\n\nByły rządowy agent, Raymond \"Red\" Reddington, od lat znajduje się na liście najbardziej poszukiwanych przestępców FBI. Pewnego dnia oddaje się w ręce służb, składając jednocześnie interesującą propozycję. Pomoże FBI schwytać terrorystę o na",
+      "poster": "https://image.tmdb.org/t/p/w500/40Cmyz3wFzGki9d3zwOD9QzJjQW.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/2eIlCirgcvEwmCSYh2wDfz5Sxvz.jpg",
+      "releaseInfo": "2013",
+      "imdbRating": "7.9",
+      "genres": [
+        "Dramat",
+        "Kryminał",
+        "Tajemnica"
       ]
     },
     {
@@ -620,6 +620,22 @@
       ]
     },
     {
+      "id": "tt7235466",
+      "type": "series",
+      "name": "9-1-1",
+      "posterShape": "poster",
+      "description": "[W trakcie · 10 sez.]\n\nFabuła serialu skupia się na pracy policjantów, sanitariuszy i strażaków, którzy wykonując swoje zawody, narażają swoje życie, a także zdrowie fizyczne i psychiczne. Serial pokaże, jak cienka jest granica pomiędzy dwoma światami – prywatnym",
+      "poster": "https://image.tmdb.org/t/p/w500/u6HuWWohheyzAj5PUn4rBd0eH92.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/5QJtEzMR7NxRxBBEdB7JfM1l7Oj.jpg",
+      "releaseInfo": "2018",
+      "imdbRating": "7.8",
+      "genres": [
+        "Dramat",
+        "Kryminał",
+        "Akcja i Przygoda"
+      ]
+    },
+    {
       "id": "tt0279600",
       "type": "series",
       "name": "Tajemnice Smallville",
@@ -652,18 +668,18 @@
       ]
     },
     {
-      "id": "tt11041332",
+      "id": "tt10986410",
       "type": "series",
-      "name": "Yellowjackets",
+      "name": "Ted Lasso",
       "posterShape": "poster",
-      "description": "[W trakcie · 4 sez.]\n\nSamolot z żeńską drużyną piłkarek rozbija się w ostępach Ontario. Licealistki muszą przetrwać w dziczy. Po 25 latach przyjdzie im raz jeszcze stawić czoła mrocznym wydarzeniom z przeszłości.",
-      "poster": "https://image.tmdb.org/t/p/w500/fW8ZDhrle0t6gQ0FSrIMWqVhbMl.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/ibFWJDWS8cTO6s2vZVd2uKDm8p.jpg",
-      "releaseInfo": "2021",
-      "imdbRating": "7.6",
+      "description": "[W trakcie · 4 sez.]\n\nTed Lasso, trener futbolu amerykańskiego, przeprowadza się do Anglii, by, pomimo braku doświadczenia, prowadzić drużynę piłkarską. Czy cyniczni zawodnicy i zwątpieni kibice docenią metody Teda?",
+      "poster": "https://image.tmdb.org/t/p/w500/uRHsiw1wLxPHFXkkv4Ix1s0O6f4.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/nE94ejEbzNCU48bW1oju0dqBONz.jpg",
+      "releaseInfo": "2020",
+      "imdbRating": "8.7",
       "genres": [
         "Dramat",
-        "Tajemnica"
+        "Komedia"
       ]
     },
     {
@@ -680,21 +696,6 @@
         "Sci-Fi & Fantasy",
         "Dramat",
         "Tajemnica"
-      ]
-    },
-    {
-      "id": "tt10986410",
-      "type": "series",
-      "name": "Ted Lasso",
-      "posterShape": "poster",
-      "description": "[W trakcie · 4 sez.]\n\nTed Lasso, trener futbolu amerykańskiego, przeprowadza się do Anglii, by, pomimo braku doświadczenia, prowadzić drużynę piłkarską. Czy cyniczni zawodnicy i zwątpieni kibice docenią metody Teda?",
-      "poster": "https://image.tmdb.org/t/p/w500/uRHsiw1wLxPHFXkkv4Ix1s0O6f4.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/nE94ejEbzNCU48bW1oju0dqBONz.jpg",
-      "releaseInfo": "2020",
-      "imdbRating": "8.7",
-      "genres": [
-        "Dramat",
-        "Komedia"
       ]
     },
     {
@@ -744,6 +745,22 @@
       ]
     },
     {
+      "id": "tt1520211",
+      "type": "series",
+      "name": "The Walking Dead",
+      "posterShape": "poster",
+      "description": "[Zakończony · 11 sez.]\n\nSerial opowiada o czasie następującym po pandemicznej apokalipsie, po której świat opanowały zombie. Szeryf Rick Grimes podróżuje wraz z rodziną i z garstką ocalałych, w bezustannym poszukiwaniu bezpiecznego schronienia. Ciągła presja oraz",
+      "poster": "https://image.tmdb.org/t/p/w500/hvc6eue1ZWh6RTY7nkCG6OzrQxU.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/rAOjnEFTuNysY7bot8zonhImGMh.jpg",
+      "releaseInfo": "2010",
+      "imdbRating": "8.1",
+      "genres": [
+        "Akcja i Przygoda",
+        "Dramat",
+        "Sci-Fi & Fantasy"
+      ]
+    },
+    {
       "id": "tt0086759",
       "type": "series",
       "name": "Policjanci z Miami",
@@ -759,19 +776,18 @@
       ]
     },
     {
-      "id": "tt1520211",
+      "id": "tt0238784",
       "type": "series",
-      "name": "The Walking Dead",
+      "name": "Kochane kłopoty",
       "posterShape": "poster",
-      "description": "[Zakończony · 11 sez.]\n\nSerial opowiada o czasie następującym po pandemicznej apokalipsie, po której świat opanowały zombie. Szeryf Rick Grimes podróżuje wraz z rodziną i z garstką ocalałych, w bezustannym poszukiwaniu bezpiecznego schronienia. Ciągła presja oraz",
-      "poster": "https://image.tmdb.org/t/p/w500/hvc6eue1ZWh6RTY7nkCG6OzrQxU.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/rAOjnEFTuNysY7bot8zonhImGMh.jpg",
-      "releaseInfo": "2010",
-      "imdbRating": "8.1",
+      "description": "[Anulowany · 7 sez.]\n\nWyjątkowo niezależna samotna matka Lorelai wychowuje ambitną i utalentowaną córkę Rory, nie szczędząc widzom błyskotliwych ripost.",
+      "poster": "https://image.tmdb.org/t/p/w500/IdroFcwIlviSW5jE2In5AgqpzI.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/8U2ndZrneigI2zkvGuTJtt1ZsxK.jpg",
+      "releaseInfo": "2000",
+      "imdbRating": "8.2",
       "genres": [
-        "Akcja i Przygoda",
-        "Dramat",
-        "Sci-Fi & Fantasy"
+        "Komedia",
+        "Dramat"
       ]
     },
     {
@@ -789,17 +805,46 @@
       ]
     },
     {
-      "id": "tt0238784",
+      "id": "tt11041332",
       "type": "series",
-      "name": "Kochane kłopoty",
+      "name": "Yellowjackets",
       "posterShape": "poster",
-      "description": "[Anulowany · 7 sez.]\n\nWyjątkowo niezależna samotna matka Lorelai wychowuje ambitną i utalentowaną córkę Rory, nie szczędząc widzom błyskotliwych ripost.",
-      "poster": "https://image.tmdb.org/t/p/w500/IdroFcwIlviSW5jE2In5AgqpzI.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/8U2ndZrneigI2zkvGuTJtt1ZsxK.jpg",
-      "releaseInfo": "2000",
-      "imdbRating": "8.2",
+      "description": "[W trakcie · 4 sez.]\n\nSamolot z żeńską drużyną piłkarek rozbija się w ostępach Ontario. Licealistki muszą przetrwać w dziczy. Po 25 latach przyjdzie im raz jeszcze stawić czoła mrocznym wydarzeniom z przeszłości.",
+      "poster": "https://image.tmdb.org/t/p/w500/fW8ZDhrle0t6gQ0FSrIMWqVhbMl.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/ibFWJDWS8cTO6s2vZVd2uKDm8p.jpg",
+      "releaseInfo": "2021",
+      "imdbRating": "7.6",
       "genres": [
-        "Komedia",
+        "Dramat",
+        "Tajemnica"
+      ]
+    },
+    {
+      "id": "tt7660850",
+      "type": "series",
+      "name": "Sukcesja",
+      "posterShape": "poster",
+      "description": "[Zakończony · 4 sez.]\n\nNieprzejednany i wpływowy Logan Roy twardą ręką zarządza należącą do rodziny, globalną korporacją medialną. Kendall Roy, jego starszy syn z drugiego małżeństwa, jest obecnie prezesem jednego z oddziałów firmy i oczywistym kandydatem na nast",
+      "poster": "https://image.tmdb.org/t/p/w500/3ahUzoluN5CCZJFuErT0hLRam3H.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/d87JXX3DLkRJMfm5StCmmnmhHuX.jpg",
+      "releaseInfo": "2018",
+      "imdbRating": "8.8",
+      "genres": [
+        "Dramat",
+        "Komedia"
+      ]
+    },
+    {
+      "id": "tt1632701",
+      "type": "series",
+      "name": "W garniturach",
+      "posterShape": "poster",
+      "description": "[Zakończony · 9 sez.]\n\nHarvey Specter (Gabriel Macht) jest najlepszym prawnikiem finalizującym umowy w Nowym Jorku. Jest arogancki, inteligentny. Jednocześnie cały czas robi wszystko z charakterystycznym dla siebie urokiem. Dostaje właśnie szansę na awans w firmi",
+      "poster": "https://image.tmdb.org/t/p/w500/ox4eCpqROlrew1jHZTZW9DIn47y.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/cwKuMNndfjSl8iQIcAISL0C1tDZ.jpg",
+      "releaseInfo": "2011",
+      "imdbRating": "8.4",
+      "genres": [
         "Dramat"
       ]
     },
@@ -820,51 +865,6 @@
       ]
     },
     {
-      "id": "tt1632701",
-      "type": "series",
-      "name": "W garniturach",
-      "posterShape": "poster",
-      "description": "[Zakończony · 9 sez.]\n\nHarvey Specter (Gabriel Macht) jest najlepszym prawnikiem finalizującym umowy w Nowym Jorku. Jest arogancki, inteligentny. Jednocześnie cały czas robi wszystko z charakterystycznym dla siebie urokiem. Dostaje właśnie szansę na awans w firmi",
-      "poster": "https://image.tmdb.org/t/p/w500/ox4eCpqROlrew1jHZTZW9DIn47y.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/cwKuMNndfjSl8iQIcAISL0C1tDZ.jpg",
-      "releaseInfo": "2011",
-      "imdbRating": "8.4",
-      "genres": [
-        "Dramat"
-      ]
-    },
-    {
-      "id": "tt7660850",
-      "type": "series",
-      "name": "Sukcesja",
-      "posterShape": "poster",
-      "description": "[Zakończony · 4 sez.]\n\nNieprzejednany i wpływowy Logan Roy twardą ręką zarządza należącą do rodziny, globalną korporacją medialną. Kendall Roy, jego starszy syn z drugiego małżeństwa, jest obecnie prezesem jednego z oddziałów firmy i oczywistym kandydatem na nast",
-      "poster": "https://image.tmdb.org/t/p/w500/3ahUzoluN5CCZJFuErT0hLRam3H.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/d87JXX3DLkRJMfm5StCmmnmhHuX.jpg",
-      "releaseInfo": "2018",
-      "imdbRating": "8.8",
-      "genres": [
-        "Dramat",
-        "Komedia"
-      ]
-    },
-    {
-      "id": "tt0386950",
-      "type": "series",
-      "name": "Katastrofa w przestworzach",
-      "posterShape": "poster",
-      "description": "[W trakcie · 27 sez.]\n\nKulisy dochodzenia w sprawie najbardziej zagadkowych katastrof, jakie zdarzyły się w historii lotnictwa.",
-      "poster": "https://image.tmdb.org/t/p/w500/lNj4V1wJ4zi2ebhj438jpvbEA2u.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/vxGd8N7Vyfi49xhxZexEXQhRW7O.jpg",
-      "releaseInfo": "2003",
-      "imdbRating": "8.8",
-      "genres": [
-        "Dokumentalny",
-        "Dramat",
-        "Kryminał"
-      ]
-    },
-    {
       "id": "tt1693592",
       "type": "series",
       "name": "Vera",
@@ -881,19 +881,19 @@
       ]
     },
     {
-      "id": "tt7235466",
+      "id": "tt0386950",
       "type": "series",
-      "name": "9-1-1",
+      "name": "Katastrofa w przestworzach",
       "posterShape": "poster",
-      "description": "[W trakcie · 10 sez.]\n\nFabuła serialu skupia się na pracy policjantów, sanitariuszy i strażaków, którzy wykonując swoje zawody, narażają swoje życie, a także zdrowie fizyczne i psychiczne. Serial pokaże, jak cienka jest granica pomiędzy dwoma światami – prywatnym",
-      "poster": "https://image.tmdb.org/t/p/w500/u6HuWWohheyzAj5PUn4rBd0eH92.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/5QJtEzMR7NxRxBBEdB7JfM1l7Oj.jpg",
-      "releaseInfo": "2018",
-      "imdbRating": "7.8",
+      "description": "[W trakcie · 27 sez.]\n\nKulisy dochodzenia w sprawie najbardziej zagadkowych katastrof, jakie zdarzyły się w historii lotnictwa.",
+      "poster": "https://image.tmdb.org/t/p/w500/lNj4V1wJ4zi2ebhj438jpvbEA2u.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/vxGd8N7Vyfi49xhxZexEXQhRW7O.jpg",
+      "releaseInfo": "2003",
+      "imdbRating": "8.8",
       "genres": [
+        "Dokumentalny",
         "Dramat",
-        "Kryminał",
-        "Akcja i Przygoda"
+        "Kryminał"
       ]
     },
     {
@@ -914,36 +914,6 @@
       ]
     },
     {
-      "id": "tt3107288",
-      "type": "series",
-      "name": "Flash",
-      "posterShape": "poster",
-      "description": "[Zakończony · 9 sez.]\n\nMłody naukowiec w wyniku eksplozji laboratorium i porażenia piorunem zostaje obdarzony niesamowitą szybkością, którą wykorzystuje do walki ze złem.",
-      "poster": "https://image.tmdb.org/t/p/w500/yZevl2vHQgmosfwUdVNzviIfaWS.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/gFkHcIh7iE5G0oVOgpmY8ONQjhl.jpg",
-      "releaseInfo": "2014",
-      "imdbRating": "7.4",
-      "genres": [
-        "Dramat",
-        "Sci-Fi & Fantasy"
-      ]
-    },
-    {
-      "id": "tt4158110",
-      "type": "series",
-      "name": "Mr. Robot",
-      "posterShape": "poster",
-      "description": "[Zakończony · 4 sez.]\n\nWspółczesny dramat o młodym programiście, Elliocie, który cierpi na wyniszczające choroby anty-społecznościowe i decyduje, że może łączyć się z ludźmi przez ich hackowanie. On dzierży swoje umiejętności jako broń do ochrony ludzi na których",
-      "poster": "https://image.tmdb.org/t/p/w500/kv1nRqgebSsREnd7vdC2pSGjpLo.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/uJUe985oIuRiD3hmHQYskIMc2WU.jpg",
-      "releaseInfo": "2015",
-      "imdbRating": "8.5",
-      "genres": [
-        "Kryminał",
-        "Dramat"
-      ]
-    },
-    {
       "id": "tt0804503",
       "type": "series",
       "name": "Mad Men",
@@ -958,19 +928,33 @@
       ]
     },
     {
-      "id": "tt0286486",
+      "id": "tt4687880",
       "type": "series",
-      "name": "The Shield: Świat glin",
+      "name": "Walka z Goliatem",
       "posterShape": "poster",
-      "description": "[Zakończony · 7 sez.]\n\nSkorumpowany policjant przewodzi grupą uderzeniową do zadań specjalnych.",
-      "poster": "https://image.tmdb.org/t/p/w500/AfdZXqqlFsPUEfi6kWWWthxw7Nz.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/AuQGIa3ZarPdS0bhWjQWJR0mhJj.jpg",
-      "releaseInfo": "2002",
-      "imdbRating": "8.7",
+      "description": "[Zakończony · 4 sez.]\n\nBilly McBride to wypalony prawnik, który spędza więcej czasu w barze niż na sali sądowej. Niechętnie podejmuje się sprawy dotyczącej zawinionej śmierci przeciwko najważniejszemu klientowi kancelarii, którą pomógł założyć. Billy i jego zespó",
+      "poster": "https://image.tmdb.org/t/p/w500/b7ygC3GRaq4xc0nkWdGnydtMfvD.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/ypWZ3iWt16kOoXfaD7KzgPqa8Bl.jpg",
+      "releaseInfo": "2016",
+      "imdbRating": "8.1",
       "genres": [
         "Kryminał",
+        "Dramat"
+      ]
+    },
+    {
+      "id": "tt3107288",
+      "type": "series",
+      "name": "Flash",
+      "posterShape": "poster",
+      "description": "[Zakończony · 9 sez.]\n\nMłody naukowiec w wyniku eksplozji laboratorium i porażenia piorunem zostaje obdarzony niesamowitą szybkością, którą wykorzystuje do walki ze złem.",
+      "poster": "https://image.tmdb.org/t/p/w500/yZevl2vHQgmosfwUdVNzviIfaWS.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/gFkHcIh7iE5G0oVOgpmY8ONQjhl.jpg",
+      "releaseInfo": "2014",
+      "imdbRating": "7.4",
+      "genres": [
         "Dramat",
-        "Akcja i Przygoda"
+        "Sci-Fi & Fantasy"
       ]
     },
     {
@@ -987,23 +971,6 @@
         "Tajemnica",
         "Dramat",
         "Kryminał"
-      ]
-    },
-    {
-      "id": "tt0103359",
-      "type": "series",
-      "name": "Batman",
-      "posterShape": "poster",
-      "description": "[Zakończony · 4 sez.]\n\nSerial przedstawia Batmana jako detektywa, który stawia czoła różnorodnym przeciwnikom, takim jak Joker, Pingwin, Dwie Twarze czy Trujący Bluszcz. Każdy odcinek to odrębna opowieść, ukazująca zarówno zmagania Batmana z przestępcami, jak i j",
-      "poster": "https://image.tmdb.org/t/p/w500/r8h0j2We1jGBMopY8sSviibG7kE.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/jszr5nLTaK946h85MBl1K2dkvKN.jpg",
-      "releaseInfo": "1992",
-      "imdbRating": "9.0",
-      "genres": [
-        "Akcja i Przygoda",
-        "Animacja",
-        "Dramat",
-        "Tajemnica"
       ]
     },
     {
@@ -1037,49 +1004,19 @@
       ]
     },
     {
-      "id": "tt4687880",
+      "id": "tt0286486",
       "type": "series",
-      "name": "Walka z Goliatem",
+      "name": "The Shield: Świat glin",
       "posterShape": "poster",
-      "description": "[Zakończony · 4 sez.]\n\nBilly McBride to wypalony prawnik, który spędza więcej czasu w barze niż na sali sądowej. Niechętnie podejmuje się sprawy dotyczącej zawinionej śmierci przeciwko najważniejszemu klientowi kancelarii, którą pomógł założyć. Billy i jego zespó",
-      "poster": "https://image.tmdb.org/t/p/w500/b7ygC3GRaq4xc0nkWdGnydtMfvD.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/ypWZ3iWt16kOoXfaD7KzgPqa8Bl.jpg",
-      "releaseInfo": "2016",
-      "imdbRating": "8.1",
+      "description": "[Zakończony · 7 sez.]\n\nSkorumpowany policjant przewodzi grupą uderzeniową do zadań specjalnych.",
+      "poster": "https://image.tmdb.org/t/p/w500/AfdZXqqlFsPUEfi6kWWWthxw7Nz.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/AuQGIa3ZarPdS0bhWjQWJR0mhJj.jpg",
+      "releaseInfo": "2002",
+      "imdbRating": "8.7",
       "genres": [
         "Kryminał",
-        "Dramat"
-      ]
-    },
-    {
-      "id": "tt3006802",
-      "type": "series",
-      "name": "Outlander",
-      "posterShape": "poster",
-      "description": "[Zakończony · 8 sez.]\n\nProdukcja łącząca kilka gatunków: romans, science fiction, historię i przygodę, która rozgrywa się w dwóch okresach historycznych. Główną bohaterką jest Claire – pielęgniarka opiekująca się rannymi żołnierzami podczas II wojny światowej, kt",
-      "poster": "https://image.tmdb.org/t/p/w500/oftZNfyTVNU7IfOqoGLoT8MGvNs.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/nf3Vlxm3C9U1aKUUQHmKFZmxPSc.jpg",
-      "releaseInfo": "2014",
-      "imdbRating": "8.3",
-      "genres": [
         "Dramat",
-        "Sci-Fi & Fantasy"
-      ]
-    },
-    {
-      "id": "tt6111130",
-      "type": "series",
-      "name": "S.W.A.T.",
-      "posterShape": "poster",
-      "description": "[Anulowany · 8 sez.]\n\nSerial opowiada o pracy policjantów S.W.A.T. którzy ratują ludzkie życie i dbają o bezpieczeństwo a także o pracy sierżanta Daniela „Hondo” Harrelsona, który został dowodzącym świetnie wyszkolonej jednostki taktyczniej. Jej zadaniem jest wa",
-      "poster": "https://image.tmdb.org/t/p/w500/1l7vsAIkqOzrqiPwjO27Cb5QdfJ.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/7j4ug9B6JXVeh5HhQjjPScrdj4Z.jpg",
-      "releaseInfo": "2017",
-      "imdbRating": "7.2",
-      "genres": [
-        "Kryminał",
-        "Akcja i Przygoda",
-        "Dramat"
+        "Akcja i Przygoda"
       ]
     },
     {
@@ -1114,6 +1051,70 @@
       ]
     },
     {
+      "id": "tt3006802",
+      "type": "series",
+      "name": "Outlander",
+      "posterShape": "poster",
+      "description": "[Zakończony · 8 sez.]\n\nProdukcja łącząca kilka gatunków: romans, science fiction, historię i przygodę, która rozgrywa się w dwóch okresach historycznych. Główną bohaterką jest Claire – pielęgniarka opiekująca się rannymi żołnierzami podczas II wojny światowej, kt",
+      "poster": "https://image.tmdb.org/t/p/w500/oftZNfyTVNU7IfOqoGLoT8MGvNs.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/nf3Vlxm3C9U1aKUUQHmKFZmxPSc.jpg",
+      "releaseInfo": "2014",
+      "imdbRating": "8.3",
+      "genres": [
+        "Dramat",
+        "Sci-Fi & Fantasy"
+      ]
+    },
+    {
+      "id": "tt6111130",
+      "type": "series",
+      "name": "S.W.A.T.",
+      "posterShape": "poster",
+      "description": "[Anulowany · 8 sez.]\n\nSerial opowiada o pracy policjantów S.W.A.T. którzy ratują ludzkie życie i dbają o bezpieczeństwo a także o pracy sierżanta Daniela „Hondo” Harrelsona, który został dowodzącym świetnie wyszkolonej jednostki taktyczniej. Jej zadaniem jest wa",
+      "poster": "https://image.tmdb.org/t/p/w500/1l7vsAIkqOzrqiPwjO27Cb5QdfJ.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/7j4ug9B6JXVeh5HhQjjPScrdj4Z.jpg",
+      "releaseInfo": "2017",
+      "imdbRating": "7.2",
+      "genres": [
+        "Kryminał",
+        "Akcja i Przygoda",
+        "Dramat"
+      ]
+    },
+    {
+      "id": "tt2193021",
+      "type": "series",
+      "name": "Arrow",
+      "posterShape": "poster",
+      "description": "[Zakończony · 8 sez.]\n\nMultimilioner Oliver Queen (Stephen Amell) pięć lat temu został uznany za zmarłego w wyniku katastrofy morskiej. Jednak niedawno został przypadkiem odnaleziony na bezludnej wyspie. Powraca do cywilizacji zupełnie odmieniony, przestał być wy",
+      "poster": "https://image.tmdb.org/t/p/w500/u8ZHFj1jC384JEkTt3vNg1DfWEb.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/wAFuDJfZJrnh6a1wf1Vt7PqYBvR.jpg",
+      "releaseInfo": "2012",
+      "imdbRating": "7.5",
+      "genres": [
+        "Kryminał",
+        "Dramat",
+        "Akcja i Przygoda"
+      ]
+    },
+    {
+      "id": "tt5753856",
+      "type": "series",
+      "name": "Dark",
+      "posterShape": "poster",
+      "description": "[Zakończony · 3 sez.]\n\nZaginione dziecko zmusza cztery rodziny do gorączkowego poszukiwania odpowiedzi. Pogoń za prawdą ujawnia szokujące, skrywane od pokoleń tajemnice.",
+      "poster": "https://image.tmdb.org/t/p/w500/gw8ZlIXEg6SIx3FgMEQqmBkPYKV.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/3jDXL4Xvj3AzDOF6UH1xeyHW8MH.jpg",
+      "releaseInfo": "2017",
+      "imdbRating": "8.7",
+      "genres": [
+        "Kryminał",
+        "Dramat",
+        "Sci-Fi & Fantasy",
+        "Tajemnica"
+      ]
+    },
+    {
       "id": "tt23664162",
       "type": "series",
       "name": "Morderstwa w Åre",
@@ -1141,22 +1142,6 @@
       "imdbRating": "8.7",
       "genres": [
         "Dramat"
-      ]
-    },
-    {
-      "id": "tt2193021",
-      "type": "series",
-      "name": "Arrow",
-      "posterShape": "poster",
-      "description": "[Zakończony · 8 sez.]\n\nMultimilioner Oliver Queen (Stephen Amell) pięć lat temu został uznany za zmarłego w wyniku katastrofy morskiej. Jednak niedawno został przypadkiem odnaleziony na bezludnej wyspie. Powraca do cywilizacji zupełnie odmieniony, przestał być wy",
-      "poster": "https://image.tmdb.org/t/p/w500/u8ZHFj1jC384JEkTt3vNg1DfWEb.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/wAFuDJfZJrnh6a1wf1Vt7PqYBvR.jpg",
-      "releaseInfo": "2012",
-      "imdbRating": "7.5",
-      "genres": [
-        "Kryminał",
-        "Dramat",
-        "Akcja i Przygoda"
       ]
     }
   ]

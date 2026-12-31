@@ -1,27 +1,11 @@
 {
   "metas": [
     {
-      "id": "tt0105185",
-      "type": "movie",
-      "name": "Psy",
-      "posterShape": "poster",
-      "description": "✨ AI Pick: Bezwzględny klasyk kina sensacyjnego obnażający surową i mroczną rzeczywistość transformacji ustrojowej.\n\nGrupa funkcjonariuszy Służby Bezpieczeństwa zostaje po weryfikacji przeniesiona do policji i rozpoczyna walkę ze zorganizowaną grupą groźnych przestępców. Główny bohater, Franz, z wykształcenia prawnik, swoją \"karierę\" w SB i stabilną pozyc",
-      "poster": "https://image.tmdb.org/t/p/w500/hyMnhtGLlsCs6qFPAc6wh130epN.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/sPSLFoxI747wwdxsX2d1rDBLI4z.jpg",
-      "releaseInfo": "1992",
-      "imdbRating": "7.6",
-      "genres": [
-        "Kryminał",
-        "Thriller",
-        "Dramat"
-      ]
-    },
-    {
       "id": "tt0084548",
       "type": "movie",
       "name": "Przesłuchanie",
       "posterShape": "poster",
-      "description": "✨ AI Pick: Wstrząsający, bezkompromisowy obraz terroru systemowego i niezłomności w obliczu opresji.\n\nArtystka kabaretowa zostaje upita w restauracji przez dwóch mężczyzn, a następnie przewieziona do więzienia. SB żąda od niej zeznań obciążających kolegę z zespołu. W ciągu długich miesięcy okrutnego śledztwa trwa zmaganie oprawców z ofiarą,",
+      "description": "✨ AI Pick: Porażający, bezkompromisowy obraz stalinowskiego terroru i niezłomności ludzkiego ducha.\n\nArtystka kabaretowa zostaje upita w restauracji przez dwóch mężczyzn, a następnie przewieziona do więzienia. SB żąda od niej zeznań obciążających kolegę z zespołu. W ciągu długich miesięcy okrutnego śledztwa trwa zmaganie oprawców z ofiarą,",
       "poster": "https://image.tmdb.org/t/p/w500/diRFffvdByzXJySKniYeFPKuwbs.jpg",
       "background": "https://image.tmdb.org/t/p/w1280/hTkBjpiUjzhrJEBE6b25hMfA9CW.jpg",
       "releaseInfo": "1989",
@@ -33,11 +17,43 @@
       ]
     },
     {
+      "id": "tt2209300",
+      "type": "movie",
+      "name": "Pokłosie",
+      "posterShape": "poster",
+      "description": "✨ AI Pick: Mroczny, surowy thriller rozliczający się z najtrudniejszymi kartami polskiej historii.\n\nFranciszek Kalina po latach emigracji przyjeżdża do Polski, zaalarmowany wiadomością, że jego młodszy brat popadł w konflikt z mieszkańcami swojej wsi. Po przyjeździe odkrywa, że przyczyną jest mroczna tajemnica sprzed lat. Skłóceni od lat",
+      "poster": "https://image.tmdb.org/t/p/w500/nOvZaOA5d0rDx7hg3XaC2TLNeAF.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/jmlATmv6IEIDfrX9vrxoT3epLa9.jpg",
+      "releaseInfo": "2012",
+      "imdbRating": "7.3",
+      "genres": [
+        "Tajemnica",
+        "Dramat",
+        "Thriller"
+      ]
+    },
+    {
+      "id": "tt0105185",
+      "type": "movie",
+      "name": "Psy",
+      "posterShape": "poster",
+      "description": "✨ AI Pick: Brutalny, kultowy kryminał o moralnym rozpadzie i realiach Polski okresu transformacji.\n\nGrupa funkcjonariuszy Służby Bezpieczeństwa zostaje po weryfikacji przeniesiona do policji i rozpoczyna walkę ze zorganizowaną grupą groźnych przestępców. Główny bohater, Franz, z wykształcenia prawnik, swoją \"karierę\" w SB i stabilną pozyc",
+      "poster": "https://image.tmdb.org/t/p/w500/hyMnhtGLlsCs6qFPAc6wh130epN.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/sPSLFoxI747wwdxsX2d1rDBLI4z.jpg",
+      "releaseInfo": "1992",
+      "imdbRating": "7.6",
+      "genres": [
+        "Kryminał",
+        "Thriller",
+        "Dramat"
+      ]
+    },
+    {
       "id": "tt0056291",
       "type": "movie",
       "name": "Nóż w wodzie",
       "posterShape": "poster",
-      "description": "✨ AI Pick: Kultowy, minimalistyczny dreszczowiec psychologiczny mistrza Polańskiego pełen napięcia.\n\nDziennikarz Andrzej (Leon Niemczyk) i jego atrakcyjna żona Krystyna (Jolanta Umecka) wyjeżdżają na jednodniowy rejs jachtem. Po drodze nad jezioro zabierają młodego autostopowicza (Zygmunt Malanowicz), a następnie zapraszają go na jacht. Na",
+      "description": "✨ AI Pick: Gęsty thriller psychologiczny obnażający małżeńskie i klasowe napięcia.\n\nDziennikarz Andrzej (Leon Niemczyk) i jego atrakcyjna żona Krystyna (Jolanta Umecka) wyjeżdżają na jednodniowy rejs jachtem. Po drodze nad jezioro zabierają młodego autostopowicza (Zygmunt Malanowicz), a następnie zapraszają go na jacht. Na",
       "poster": "https://image.tmdb.org/t/p/w500/rEROSauyj7eMfg1YUVI7LLp2EuZ.jpg",
       "background": "https://image.tmdb.org/t/p/w1280/hlS23ABq7d8BwAeB9LKfZ2Xum8L.jpg",
       "releaseInfo": "1962",
@@ -48,30 +64,29 @@
       ]
     },
     {
-      "id": "tt8618118",
-      "type": "movie",
-      "name": "Plagi Breslau",
-      "posterShape": "poster",
-      "description": "✨ AI Pick: Mroczny i brutalny współczesny kryminał z wrocławskim śledztwem w tle.\n\nWspółczesny Wrocław. Codziennie o tej samej porze nieznany sprawca dokonuje brutalnych morderstw. Helena Ruś, policjantka z tutejszego komisariatu, podejrzewa, że za zabójstwami stoi jedna osoba. Tymczasem policyjny partner Heleny, Bronson",
-      "poster": "https://image.tmdb.org/t/p/w500/hcLCLWYuLJFHrN4y23YxHTlZVsV.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/n8IlbxbfK34s3bjAcVjcgNZpBrd.jpg",
-      "releaseInfo": "2018",
-      "imdbRating": "6.0",
-      "genres": [
-        "Kryminał",
-        "Akcja",
-        "Thriller"
-      ]
-    },
-    {
       "id": "tt30235784",
       "type": "movie",
       "name": "Zima pod znakiem wrony",
       "posterShape": "poster",
-      "description": "✨ AI Pick: Duszny, historyczny thriller osadzony w realiach stanu wojennego w Warszawie.\n\n12 grudnia 1981 roku, Joan Andrews, brytyjska profesor psychiatrii ląduje w Warszawie, żeby wziąć udział w międzynarodowej konferencji. Z lotniska odbiera ją młoda doktorantka Alina i zawozi prosto na konferencję. Jej wystąpienie zostaje pr",
+      "description": "12 grudnia 1981 roku, Joan Andrews, brytyjska profesor psychiatrii ląduje w Warszawie, żeby wziąć udział w międzynarodowej konferencji. Z lotniska odbiera ją młoda doktorantka Alina i zawozi prosto na konferencję. Jej wystąpienie zostaje pr",
       "poster": "https://image.tmdb.org/t/p/w500/U5vhHOZnpnmiW3rQiyDGBssVqK.jpg",
       "background": "https://image.tmdb.org/t/p/w1280/2V3EgEgyF3cq93Pw63pcUeb0PNT.jpg",
       "releaseInfo": "2026",
+      "imdbRating": "6.2",
+      "genres": [
+        "Dramat",
+        "Thriller"
+      ]
+    },
+    {
+      "id": "tt6445414",
+      "type": "movie",
+      "name": "Ukryta gra",
+      "posterShape": "poster",
+      "description": "Podczas kryzysu kubańskiego w 1962 roku matematyczny geniusz zostaje wplątany w mecz szachów między USA i ZSRR, w którego cieniu toczy się zabójcza szpiegowska gra.",
+      "poster": "https://image.tmdb.org/t/p/w500/AdpSqlORYePWbKv91GJseAcMCyr.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/3UHkAGbm8H8hbgIUuxyMHOHHLuY.jpg",
+      "releaseInfo": "2019",
       "imdbRating": "6.2",
       "genres": [
         "Dramat",
@@ -91,21 +106,6 @@
       "genres": [
         "Dramat",
         "Tajemnica",
-        "Thriller"
-      ]
-    },
-    {
-      "id": "tt6445414",
-      "type": "movie",
-      "name": "Ukryta gra",
-      "posterShape": "poster",
-      "description": "Podczas kryzysu kubańskiego w 1962 roku matematyczny geniusz zostaje wplątany w mecz szachów między USA i ZSRR, w którego cieniu toczy się zabójcza szpiegowska gra.",
-      "poster": "https://image.tmdb.org/t/p/w500/AdpSqlORYePWbKv91GJseAcMCyr.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/3UHkAGbm8H8hbgIUuxyMHOHHLuY.jpg",
-      "releaseInfo": "2019",
-      "imdbRating": "6.2",
-      "genres": [
-        "Dramat",
         "Thriller"
       ]
     },
@@ -140,19 +140,21 @@
       ]
     },
     {
-      "id": "tt2209300",
+      "id": "tt3470928",
       "type": "movie",
-      "name": "Pokłosie",
+      "name": "Kamienie na szaniec",
       "posterShape": "poster",
-      "description": "Franciszek Kalina po latach emigracji przyjeżdża do Polski, zaalarmowany wiadomością, że jego młodszy brat popadł w konflikt z mieszkańcami swojej wsi. Po przyjeździe odkrywa, że przyczyną jest mroczna tajemnica sprzed lat. Skłóceni od lat",
-      "poster": "https://image.tmdb.org/t/p/w500/nOvZaOA5d0rDx7hg3XaC2TLNeAF.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/jmlATmv6IEIDfrX9vrxoT3epLa9.jpg",
-      "releaseInfo": "2012",
-      "imdbRating": "7.3",
+      "description": "Latem 1939 r. \"Rudy\", \"Zośka\" i \"Alek\" kończą liceum. We wrześniu wybucha wojna. Przyjaciele podejmują walkę z okupantem. Organizują akcje \"małego sabotażu\", z czasem przechodzą do Grup Szturmowych, gdzie obejmują dowództwo. Stają się żołni",
+      "poster": "https://image.tmdb.org/t/p/w500/inLLUI9YqHBZEpz6MIU35Ygyp12.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/aFLlJ16Iq439taolf0VR88Dbe39.jpg",
+      "releaseInfo": "2014",
+      "imdbRating": "6.2",
       "genres": [
-        "Tajemnica",
         "Dramat",
-        "Thriller"
+        "Akcja",
+        "Wojenny",
+        "Thriller",
+        "Historyczny"
       ]
     },
     {
@@ -172,39 +174,6 @@
       ]
     },
     {
-      "id": "tt3470928",
-      "type": "movie",
-      "name": "Kamienie na szaniec",
-      "posterShape": "poster",
-      "description": "Latem 1939 r. \"Rudy\", \"Zośka\" i \"Alek\" kończą liceum. We wrześniu wybucha wojna. Przyjaciele podejmują walkę z okupantem. Organizują akcje \"małego sabotażu\", z czasem przechodzą do Grup Szturmowych, gdzie obejmują dowództwo. Stają się żołni",
-      "poster": "https://image.tmdb.org/t/p/w500/inLLUI9YqHBZEpz6MIU35Ygyp12.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/aFLlJ16Iq439taolf0VR88Dbe39.jpg",
-      "releaseInfo": "2014",
-      "imdbRating": "6.2",
-      "genres": [
-        "Dramat",
-        "Akcja",
-        "Wojenny",
-        "Thriller",
-        "Historyczny"
-      ]
-    },
-    {
-      "id": "tt6666648",
-      "type": "movie",
-      "name": "Amok",
-      "posterShape": "poster",
-      "description": "Odrą dryfuje zmasakrowane ciało z pętlą u szyi i nóg. Po kilku dniach zostaje znalezione przez rybaków. Przerażające odkrycie zostaje nagłośnione przez media i trafia do wszystkich serwisów informacyjnych w kraju. Ofiarą okazuje się archite",
-      "poster": "https://image.tmdb.org/t/p/w500/mOsM7P1CMkmI06IozjKpz1vD3LP.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/c5grLyQ7SbFhDtSID95mHyTwwjQ.jpg",
-      "releaseInfo": "2017",
-      "imdbRating": "5.7",
-      "genres": [
-        "Kryminał",
-        "Thriller"
-      ]
-    },
-    {
       "id": "tt11067160",
       "type": "movie",
       "name": "jestem REN",
@@ -217,22 +186,6 @@
       "genres": [
         "Thriller",
         "Sci-Fi"
-      ]
-    },
-    {
-      "id": "tt3667610",
-      "type": "movie",
-      "name": "Ziarno prawdy",
-      "posterShape": "poster",
-      "description": "Wybitny prokurator przenosi się do Sandomierza, gdzie musi rozwiązać zagadkę morderstwa. W czasie śledztwa na jaw wychodzi historia sprzed ponad 60 lat.",
-      "poster": "https://image.tmdb.org/t/p/w500/vSHuoOaPTFjKkw97VWA2Z5fJytz.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/n0Ft9Dh1yAiOHvntnjhsdHT28nk.jpg",
-      "releaseInfo": "2015",
-      "imdbRating": "6.6",
-      "genres": [
-        "Tajemnica",
-        "Thriller",
-        "Kryminał"
       ]
     },
     {
@@ -267,6 +220,37 @@
       ]
     },
     {
+      "id": "tt6666648",
+      "type": "movie",
+      "name": "Amok",
+      "posterShape": "poster",
+      "description": "Odrą dryfuje zmasakrowane ciało z pętlą u szyi i nóg. Po kilku dniach zostaje znalezione przez rybaków. Przerażające odkrycie zostaje nagłośnione przez media i trafia do wszystkich serwisów informacyjnych w kraju. Ofiarą okazuje się archite",
+      "poster": "https://image.tmdb.org/t/p/w500/mOsM7P1CMkmI06IozjKpz1vD3LP.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/c5grLyQ7SbFhDtSID95mHyTwwjQ.jpg",
+      "releaseInfo": "2017",
+      "imdbRating": "5.7",
+      "genres": [
+        "Kryminał",
+        "Thriller"
+      ]
+    },
+    {
+      "id": "tt3667610",
+      "type": "movie",
+      "name": "Ziarno prawdy",
+      "posterShape": "poster",
+      "description": "Wybitny prokurator przenosi się do Sandomierza, gdzie musi rozwiązać zagadkę morderstwa. W czasie śledztwa na jaw wychodzi historia sprzed ponad 60 lat.",
+      "poster": "https://image.tmdb.org/t/p/w500/vSHuoOaPTFjKkw97VWA2Z5fJytz.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/n0Ft9Dh1yAiOHvntnjhsdHT28nk.jpg",
+      "releaseInfo": "2015",
+      "imdbRating": "6.6",
+      "genres": [
+        "Tajemnica",
+        "Thriller",
+        "Kryminał"
+      ]
+    },
+    {
       "id": "tt3646722",
       "type": "movie",
       "name": "Fotograf",
@@ -277,6 +261,21 @@
       "releaseInfo": "2014",
       "imdbRating": "6.0",
       "genres": [
+        "Thriller"
+      ]
+    },
+    {
+      "id": "tt0117808",
+      "type": "movie",
+      "name": "Szamanka",
+      "posterShape": "poster",
+      "description": "Antropolog Michał  poznaje studentkę AGH - \"Włoszkę\", z którą nawiązuje namiętny i burzliwy romans. W tym samym czasie zostaje wydobyte z bagien znakomicie zachowane ciało szamana żyjącego przed trzema tysiącami lat. Badający zwłoki Michał",
+      "poster": "https://image.tmdb.org/t/p/w500/yg3Bs608W9sHuGH5XhR5UKJTLfY.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/tW1azZ2j0ObJj4d0QMay30AFNTL.jpg",
+      "releaseInfo": "1996",
+      "imdbRating": "5.8",
+      "genres": [
+        "Dramat",
         "Thriller"
       ]
     },
@@ -293,21 +292,6 @@
       "genres": [
         "Thriller",
         "Akcja"
-      ]
-    },
-    {
-      "id": "tt0117808",
-      "type": "movie",
-      "name": "Szamanka",
-      "posterShape": "poster",
-      "description": "Antropolog Michał  poznaje studentkę AGH - \"Włoszkę\", z którą nawiązuje namiętny i burzliwy romans. W tym samym czasie zostaje wydobyte z bagien znakomicie zachowane ciało szamana żyjącego przed trzema tysiącami lat. Badający zwłoki Michał",
-      "poster": "https://image.tmdb.org/t/p/w500/yg3Bs608W9sHuGH5XhR5UKJTLfY.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/tW1azZ2j0ObJj4d0QMay30AFNTL.jpg",
-      "releaseInfo": "1996",
-      "imdbRating": "5.8",
-      "genres": [
-        "Dramat",
-        "Thriller"
       ]
     }
   ]

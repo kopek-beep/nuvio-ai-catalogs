@@ -1,17 +1,33 @@
 {
   "metas": [
     {
-      "id": "tt0078748",
+      "id": "tt1375666",
       "type": "movie",
-      "name": "Obcy: 8 pasażer Nostromo",
+      "name": "Incepcja",
       "posterShape": "poster",
-      "description": "✨ AI Pick: Klaustrofobiczny realizm i mistrzowsko budowane napięcie bez zbędnej widowiskowości.\n\nW pierwszym rozdziale przerażającej sagi \"Obcy\", załoga statku Nostromo odpowiada na sygnał wołania o pomoc pochodzący z opustoszałej planety i odkrywa śmiercionośną formę życia, która wykorzystuje ludzkie ciało do swego rozwoju. Teraz wszy",
-      "poster": "https://image.tmdb.org/t/p/w500/nJmcM3Kw0vOeaErYu9pIzKs9ZRW.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/gZbcm1ADEXuxs1TsBVOBdk4heGI.jpg",
-      "releaseInfo": "1979",
-      "imdbRating": "8.4",
+      "description": "Dom Cobb jest niezwykle sprawnym złodziejem, mistrzem w wydobywaniu wartościowych sekretów ukrytych głęboko w świadomości podczas fazy snu, kiedy umysł jest najbardziej wrażliwy. Wyjątkowe umiejętności Cobba uczyniły z niego ważnego gracza",
+      "poster": "https://image.tmdb.org/t/p/w500/efvcvRgOAZgFC2hrPUa6YqrE1KG.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/8ZTVqvKDQ8emSGUEMjsS4yHAwrp.jpg",
+      "releaseInfo": "2010",
+      "imdbRating": "8.8",
       "genres": [
-        "Horror",
+        "Akcja",
+        "Sci-Fi",
+        "Kryminał"
+      ]
+    },
+    {
+      "id": "tt0133093",
+      "type": "movie",
+      "name": "Matrix",
+      "posterShape": "poster",
+      "description": "Thomas Anderson wiedzie podwójne życie - na co dzień pracuje w koncernie Meta Cortechs jako programista, prywatnie jest genialnym hackerem, działającym pod nickiem Neo. Pewnego dnia nawiązuje z nim kontakt tajemniczy Morfeusz - człowiek, kt",
+      "poster": "https://image.tmdb.org/t/p/w500/xiCMLkZOVlxFbvWJMHuf4FJvnuX.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/bFrAd2tAgmuS81EOSrNobqZ0eks.jpg",
+      "releaseInfo": "1999",
+      "imdbRating": "8.7",
+      "genres": [
+        "Akcja",
         "Sci-Fi"
       ]
     },
@@ -32,19 +48,18 @@
       ]
     },
     {
-      "id": "tt1375666",
+      "id": "tt0078748",
       "type": "movie",
-      "name": "Incepcja",
+      "name": "Obcy: 8 pasażer Nostromo",
       "posterShape": "poster",
-      "description": "Dom Cobb jest niezwykle sprawnym złodziejem, mistrzem w wydobywaniu wartościowych sekretów ukrytych głęboko w świadomości podczas fazy snu, kiedy umysł jest najbardziej wrażliwy. Wyjątkowe umiejętności Cobba uczyniły z niego ważnego gracza",
-      "poster": "https://image.tmdb.org/t/p/w500/efvcvRgOAZgFC2hrPUa6YqrE1KG.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/8ZTVqvKDQ8emSGUEMjsS4yHAwrp.jpg",
-      "releaseInfo": "2010",
-      "imdbRating": "8.8",
+      "description": "W pierwszym rozdziale przerażającej sagi \"Obcy\", załoga statku Nostromo odpowiada na sygnał wołania o pomoc pochodzący z opustoszałej planety i odkrywa śmiercionośną formę życia, która wykorzystuje ludzkie ciało do swego rozwoju. Teraz wszy",
+      "poster": "https://image.tmdb.org/t/p/w500/nJmcM3Kw0vOeaErYu9pIzKs9ZRW.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/gZbcm1ADEXuxs1TsBVOBdk4heGI.jpg",
+      "releaseInfo": "1979",
+      "imdbRating": "8.4",
       "genres": [
-        "Akcja",
-        "Sci-Fi",
-        "Kryminał"
+        "Horror",
+        "Sci-Fi"
       ]
     },
     {
@@ -64,36 +79,6 @@
       ]
     },
     {
-      "id": "tt1160419",
-      "type": "movie",
-      "name": "Diuna",
-      "posterShape": "poster",
-      "description": "Diuna opowiada historię niezwykłej, pełnej przygód i emocji podróży Paula Atreidesa (Timothée Chalamet). Temu genialnemu i utalentowanemu młodemu człowiekowi pisane jest wspaniałe przeznaczenie, którego on sam nie jest w stanie pojąć. Najpi",
-      "poster": "https://image.tmdb.org/t/p/w500/4L3Dkdujbrq5EKcrVdWEdTEvhtb.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/fAccm71iLrz8MTZ5ite2hgWV7I4.jpg",
-      "releaseInfo": "2021",
-      "imdbRating": "8.0",
-      "genres": [
-        "Sci-Fi",
-        "Przygodowy"
-      ]
-    },
-    {
-      "id": "tt0133093",
-      "type": "movie",
-      "name": "Matrix",
-      "posterShape": "poster",
-      "description": "Thomas Anderson wiedzie podwójne życie - na co dzień pracuje w koncernie Meta Cortechs jako programista, prywatnie jest genialnym hackerem, działającym pod nickiem Neo. Pewnego dnia nawiązuje z nim kontakt tajemniczy Morfeusz - człowiek, kt",
-      "poster": "https://image.tmdb.org/t/p/w500/xiCMLkZOVlxFbvWJMHuf4FJvnuX.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/bFrAd2tAgmuS81EOSrNobqZ0eks.jpg",
-      "releaseInfo": "1999",
-      "imdbRating": "8.7",
-      "genres": [
-        "Akcja",
-        "Sci-Fi"
-      ]
-    },
-    {
       "id": "tt0088763",
       "type": "movie",
       "name": "Powrót do przyszłości",
@@ -106,22 +91,6 @@
       "genres": [
         "Przygodowy",
         "Komedia",
-        "Sci-Fi"
-      ]
-    },
-    {
-      "id": "tt0076759",
-      "type": "movie",
-      "name": "Gwiezdne wojny",
-      "posterShape": "poster",
-      "description": "Gwiezdne wojny: Część IV - Nowa nadzieja  Rycerze Jedi zostali wytępieni, a Imperium żelazną ręka sprawuje rządy nad całą galaktyką. Mała grupa Rebeliantów podejmuje walkę kradnąc tajne plany najpotężniejszej broni Imperium - tzw. Gwiazdy Ś",
-      "poster": "https://image.tmdb.org/t/p/w500/A9GSgK58GgzllTIi7eZ2BjqvOwF.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/zqkmTXzjkAgXmEWLRsY4UpTWCeo.jpg",
-      "releaseInfo": "1977",
-      "imdbRating": "8.5",
-      "genres": [
-        "Przygodowy",
-        "Akcja",
         "Sci-Fi"
       ]
     },
@@ -140,6 +109,22 @@
         "Sci-Fi",
         "Kryminał",
         "Tajemnica"
+      ]
+    },
+    {
+      "id": "tt2250912",
+      "type": "movie",
+      "name": "Spider-Man: Homecoming",
+      "posterShape": "poster",
+      "description": "Młody Peter Parker / Spider-Man (Tom Holland), który zadebiutował w filmie \"Kapitan Ameryka: Wojna bohaterów\", zaczyna rozumieć i kontrolować nowo odkrytą tożsamość super bohatera. Po wstrząsających doświadczeniach z Avengersami, Peter wrac",
+      "poster": "https://image.tmdb.org/t/p/w500/2lY3hLaHnMhsOSZxOhefzyhcE7x.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/fn4n6uOYcB6Uh89nbNPoU2w80RV.jpg",
+      "releaseInfo": "2017",
+      "imdbRating": "7.4",
+      "genres": [
+        "Akcja",
+        "Przygodowy",
+        "Sci-Fi"
       ]
     },
     {
@@ -172,38 +157,6 @@
         "Dramat",
         "Sci-Fi",
         "Tajemnica"
-      ]
-    },
-    {
-      "id": "tt2250912",
-      "type": "movie",
-      "name": "Spider-Man: Homecoming",
-      "posterShape": "poster",
-      "description": "Młody Peter Parker / Spider-Man (Tom Holland), który zadebiutował w filmie \"Kapitan Ameryka: Wojna bohaterów\", zaczyna rozumieć i kontrolować nowo odkrytą tożsamość super bohatera. Po wstrząsających doświadczeniach z Avengersami, Peter wrac",
-      "poster": "https://image.tmdb.org/t/p/w500/2lY3hLaHnMhsOSZxOhefzyhcE7x.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/fn4n6uOYcB6Uh89nbNPoU2w80RV.jpg",
-      "releaseInfo": "2017",
-      "imdbRating": "7.4",
-      "genres": [
-        "Akcja",
-        "Przygodowy",
-        "Sci-Fi"
-      ]
-    },
-    {
-      "id": "tt5950044",
-      "type": "movie",
-      "name": "Superman",
-      "posterShape": "poster",
-      "description": "Superman, dziennikarz z Metropolis, wyrusza w podróż, aby pogodzić swoje kryptońskie dziedzictwo z ludzkim wychowaniem jako Clark Kent.",
-      "poster": "https://image.tmdb.org/t/p/w500/g2e0gcSTFcyPkBqs3vKK1YpqBsy.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/uSB5Qjieirfvy5nUoCyWaGzOizY.jpg",
-      "releaseInfo": "2025",
-      "imdbRating": "7.0",
-      "genres": [
-        "Sci-Fi",
-        "Przygodowy",
-        "Akcja"
       ]
     },
     {
@@ -256,6 +209,22 @@
       ]
     },
     {
+      "id": "tt3659388",
+      "type": "movie",
+      "name": "Marsjanin",
+      "posterShape": "poster",
+      "description": "Potężna burza piaskowa sprawia, że sześcioosobowa marsjańska ekspedycja, w której skład wchodzi Mark Watney (Matt Damon), musi ratować się ucieczką z Czerwonej Planety. Kiedy ciężko ranny Mark odzyskuje przytomność, stwierdza, że został na",
+      "poster": "https://image.tmdb.org/t/p/w500/qS3n6AJD302spmHx5TSs88ICAMo.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/lzMS0CI3FLQYC5EgJoWeIaEt0lm.jpg",
+      "releaseInfo": "2015",
+      "imdbRating": "8.0",
+      "genres": [
+        "Sci-Fi",
+        "Dramat",
+        "Przygodowy"
+      ]
+    },
+    {
       "id": "tt0088247",
       "type": "movie",
       "name": "Elektroniczny morderca",
@@ -272,19 +241,19 @@
       ]
     },
     {
-      "id": "tt3659388",
+      "id": "tt30825738",
       "type": "movie",
-      "name": "Marsjanin",
+      "name": "Gwiezdne wojny: Mandalorian i Grogu",
       "posterShape": "poster",
-      "description": "Potężna burza piaskowa sprawia, że sześcioosobowa marsjańska ekspedycja, w której skład wchodzi Mark Watney (Matt Damon), musi ratować się ucieczką z Czerwonej Planety. Kiedy ciężko ranny Mark odzyskuje przytomność, stwierdza, że został na",
-      "poster": "https://image.tmdb.org/t/p/w500/qS3n6AJD302spmHx5TSs88ICAMo.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/lzMS0CI3FLQYC5EgJoWeIaEt0lm.jpg",
-      "releaseInfo": "2015",
-      "imdbRating": "8.0",
+      "description": "Złowieszcze Imperium upadło, a imperialni watażkowie rozpierzchli się po Galaktyce. Kiełkująca Nowa Republika pragnie ochronić wszystko, o co walczyła Rebelia. Werbuje więc legendarnego łowcę nagród, Mandalorianina Din Djarina i jego młodeg",
+      "poster": "https://image.tmdb.org/t/p/w500/ftHUyDqg1LGQhcvj4mWKuXnXpZO.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/ysLlsAxwgNSxBWHCgTKJrmjxpRQ.jpg",
+      "releaseInfo": "2026",
+      "imdbRating": "6.7",
       "genres": [
-        "Sci-Fi",
-        "Dramat",
-        "Przygodowy"
+        "Akcja",
+        "Przygodowy",
+        "Sci-Fi"
       ]
     },
     {
@@ -304,19 +273,19 @@
       ]
     },
     {
-      "id": "tt0338013",
+      "id": "tt5950044",
       "type": "movie",
-      "name": "Zakochany bez pamięci",
+      "name": "Superman",
       "posterShape": "poster",
-      "description": "Joel odkrywa, że jego wieloletnia dziewczyna Clementine, po rozpadnięciu się ich związku poddała się eksperymentalnej operacji doktora Howarda Mierzwiaka, polegającej na wymazaniu z pamięci wszelkich wspomnień o swoim byłym ukochanym. Sfrus",
-      "poster": "https://image.tmdb.org/t/p/w500/n6QrMP8FjQyWOfdfJnaemhNrp6a.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/95qi5TJMIBI5VzWHia88Pbrye7Z.jpg",
-      "releaseInfo": "2004",
-      "imdbRating": "8.3",
+      "description": "Superman, dziennikarz z Metropolis, wyrusza w podróż, aby pogodzić swoje kryptońskie dziedzictwo z ludzkim wychowaniem jako Clark Kent.",
+      "poster": "https://image.tmdb.org/t/p/w500/g2e0gcSTFcyPkBqs3vKK1YpqBsy.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/uSB5Qjieirfvy5nUoCyWaGzOizY.jpg",
+      "releaseInfo": "2025",
+      "imdbRating": "7.0",
       "genres": [
         "Sci-Fi",
-        "Dramat",
-        "Romans"
+        "Przygodowy",
+        "Akcja"
       ]
     },
     {
@@ -368,22 +337,6 @@
       ]
     },
     {
-      "id": "tt0948470",
-      "type": "movie",
-      "name": "Niesamowity Spider-Man",
-      "posterShape": "poster",
-      "description": "Nowa obsada, nowy reżyser, nowa historia. Czy zupełnie nowe podejście do najbardziej kasowego komiksu wszech czasów się powiedzie? Jak widać na przykładzie serii o Bondzie, odświeżenie tematu może okazać się wielkim sukcesem. Peter Parker t",
-      "poster": "https://image.tmdb.org/t/p/w500/yEunJcOO74PT9ghWwpJFa1ifoEF.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/sxskOU71CO8LaNX2LOtjYFUtKv7.jpg",
-      "releaseInfo": "2012",
-      "imdbRating": "7.0",
-      "genres": [
-        "Akcja",
-        "Przygodowy",
-        "Sci-Fi"
-      ]
-    },
-    {
       "id": "tt0087182",
       "type": "movie",
       "name": "Diuna",
@@ -400,19 +353,19 @@
       ]
     },
     {
-      "id": "tt30825738",
+      "id": "tt0478970",
       "type": "movie",
-      "name": "Gwiezdne wojny: Mandalorian i Grogu",
+      "name": "Ant-Man",
       "posterShape": "poster",
-      "description": "Złowieszcze Imperium upadło, a imperialni watażkowie rozpierzchli się po Galaktyce. Kiełkująca Nowa Republika pragnie ochronić wszystko, o co walczyła Rebelia. Werbuje więc legendarnego łowcę nagród, Mandalorianina Din Djarina i jego młodeg",
-      "poster": "https://image.tmdb.org/t/p/w500/ftHUyDqg1LGQhcvj4mWKuXnXpZO.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/ysLlsAxwgNSxBWHCgTKJrmjxpRQ.jpg",
-      "releaseInfo": "2026",
-      "imdbRating": "6.7",
+      "description": "Hank Pym, wybitny naukowiec zostaje zaproszony przez córkę i dawnego protegowanego, Darrena Crossa do siedziby swojej byłej firmy, gdzie uzyskuje informacje o stworzeniu żółtego skafandra, wzorowanego na stroju Ant-Mana, który kiedyś nosił.",
+      "poster": "https://image.tmdb.org/t/p/w500/hdOTyG0b5eaDgMV12H2VCFMQ6cj.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/1K3JmSNUN8OpjYsCjc0Hy0SYxAb.jpg",
+      "releaseInfo": "2015",
+      "imdbRating": "7.2",
       "genres": [
-        "Akcja",
+        "Sci-Fi",
         "Przygodowy",
-        "Sci-Fi"
+        "Akcja"
       ]
     },
     {
@@ -445,6 +398,22 @@
         "Akcja",
         "Fantasy",
         "Sci-Fi"
+      ]
+    },
+    {
+      "id": "tt9032400",
+      "type": "movie",
+      "name": "Eternals",
+      "posterShape": "poster",
+      "description": "Eternals to zespół starożytnych kosmitów, którzy żyją w tajemnicy na Ziemi od tysięcy lat. Kiedy niespodziewana tragedia wyprowadza ich z cienia, są zmuszeni ponownie zjednoczyć się przeciwko najstarszemu wrogowi ludzkości, Deviantom.",
+      "poster": "https://image.tmdb.org/t/p/w500/1DbXEvgQa7IPgkiufByFgSVubsN.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/c6H7Z4u73ir3cIoCteuhJh7UCAR.jpg",
+      "releaseInfo": "2021",
+      "imdbRating": "6.2",
+      "genres": [
+        "Sci-Fi",
+        "Akcja",
+        "Przygodowy"
       ]
     }
   ]

@@ -1,11 +1,27 @@
 {
   "metas": [
     {
+      "id": "tt36482679",
+      "type": "movie",
+      "name": "Jedyny kieszonkowiec w Nowym Jorku",
+      "posterShape": "poster",
+      "description": "✨ AI Pick: Brudna i realistyczna opowieść o nowojorskim kieszonkowcu stawia bohatera przed twardymi wyborami.\n\nHarry to cwaniak starej daty i nowojorczyk z krwi i kości, który w życiu polega głównie na własnym sprycie i rozległych znajomościach, odpowiednio smarując gotówką komu trzeba. Czasy jednak się zmieniają. Łupem kieszonkowca coraz rzadziej p",
+      "poster": "https://image.tmdb.org/t/p/w500/zNh3rksFBTAGC426LBTwQlhehdB.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/oahXjJ0UxnkJthITntGMrXVXQsJ.jpg",
+      "releaseInfo": "2026",
+      "imdbRating": "7.0",
+      "genres": [
+        "Dramat",
+        "Thriller",
+        "Kryminał"
+      ]
+    },
+    {
       "id": "tt37118301",
       "type": "movie",
       "name": "Minotaur",
       "posterShape": "poster",
-      "description": "✨ AI Pick: Trzymający w napięciu dramat psychologiczny o kulisach korporacyjnych decyzji i mrocznej intrydze.\n\nGleb, dyrektor rosyjskiej firmy przygotowuje się do zwolnienia pracowników. Jednocześnie odkrywa, że żona go zdradza.",
+      "description": "✨ AI Pick: Napięcie w rosyjskiej firmie i bezwzględne zwolnienia tworzą gęstą atmosferę opartą na bezwzględności.\n\nGleb, dyrektor rosyjskiej firmy przygotowuje się do zwolnienia pracowników. Jednocześnie odkrywa, że żona go zdradza.",
       "poster": "https://image.tmdb.org/t/p/w500/7XH2vaVsishBS0GuCgO3bOXfCaB.jpg",
       "background": "https://image.tmdb.org/t/p/w1280/m992n3hkPkncKK2n2UDi5FJabRv.jpg",
       "releaseInfo": "2026",
@@ -17,27 +33,11 @@
       ]
     },
     {
-      "id": "tt36482679",
-      "type": "movie",
-      "name": "The Only Living Pickpocket in New York",
-      "posterShape": "poster",
-      "description": "✨ AI Pick: Realistyczna i surowa opowieść o starzejącym się kieszonkowcu walczącym o przetrwanie w Nowym Jorku.\n\nHarry Lehman is an aging pickpocket who plies his trade with ever-diminishing returns in a drastically changed New York. Wallets stuffed with cash have been replaced by easily cancelled credit cards, and Harry struggles to make ends meet as",
-      "poster": "https://image.tmdb.org/t/p/w500/pNdB9va2AEPQe9UfhKAdIt8nus9.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/oahXjJ0UxnkJthITntGMrXVXQsJ.jpg",
-      "releaseInfo": "2026",
-      "imdbRating": "7.0",
-      "genres": [
-        "Kryminał",
-        "Dramat",
-        "Thriller"
-      ]
-    },
-    {
       "id": "tt27706593",
       "type": "movie",
       "name": "Wszyscy moi wrogowie",
       "posterShape": "poster",
-      "description": "✨ AI Pick: Surowy dramat kryminalny o charyzmatycznym outsiderze uwikłanym w lokalne konflikty.\n\nNa uboczu prowincjonalnej Ameryki żyje charyzmatyczny outsider, muzyk i lokalny przedsiębiorca, który przewodzi nietuzinkowej społeczności. Gdy po latach do jego życia niespodziewanie wraca przybrana córka, mężczyzna dostrzega szansę na odb",
+      "description": "✨ AI Pick: Portret charyzmatycznego outsidera z prowincji oferuje mocne, surowe tło obyczajowe.\n\nNa uboczu prowincjonalnej Ameryki żyje charyzmatyczny outsider, muzyk i lokalny przedsiębiorca, który przewodzi nietuzinkowej społeczności. Gdy po latach do jego życia niespodziewanie wraca przybrana córka, mężczyzna dostrzega szansę na odb",
       "poster": "https://image.tmdb.org/t/p/w500/16Wpy400dsr1tFthDQXw2FL3nIl.jpg",
       "background": "https://image.tmdb.org/t/p/w1280/nBSlvQrDX60rmngwcxMeMq33I9m.jpg",
       "releaseInfo": "2026",
@@ -52,7 +52,7 @@
       "type": "movie",
       "name": "Papierowy tygrys",
       "posterShape": "poster",
-      "description": "✨ AI Pick: Brutalna opowieść o braciach walczących o amerykański sen, uwikłanych w niebezpieczną intrygę.\n\nDwaj bracia dążą do spełnienia amerykańskiego snu, jednak zostają wplątani w niebezpieczną intrygę rosyjskiej mafii, która terroryzuje ich rodzinę, wystawiając ich więź na próbę, ponieważ zdrada staje się możliwa.",
+      "description": "✨ AI Pick: Zawiła kryminalna intryga braci w pogoni za amerykańskim snem przynosi potężne dylematy moralne.\n\nDwaj bracia dążą do spełnienia amerykańskiego snu, jednak zostają wplątani w niebezpieczną intrygę rosyjskiej mafii, która terroryzuje ich rodzinę, wystawiając ich więź na próbę, ponieważ zdrada staje się możliwa.",
       "poster": "https://image.tmdb.org/t/p/w500/kvSyOt6VysdkV3JSWQ2y3CLZRjG.jpg",
       "background": "https://image.tmdb.org/t/p/w1280/7QshsnWS3NIZp60qMgcYm1C6dxm.jpg",
       "releaseInfo": "2026",

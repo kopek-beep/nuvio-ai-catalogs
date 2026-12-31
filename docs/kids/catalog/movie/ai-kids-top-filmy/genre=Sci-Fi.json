@@ -5,7 +5,7 @@
       "type": "movie",
       "name": "Transformers: Początek",
       "posterShape": "poster",
-      "description": "✨ AI Pick: Niezwykła i widowiskowa opowieść o genezie rywalizacji kultowych robotów z Cybertronu!\n\n🎙️ PL dubbing prawdopodobny · 📺 Apple TV Store, YouTube, Player\n\nPoznaj historię Optimusa Prime'a i Megatrona, lepiej znanych jako zaprzysięgli wrogowie. Kiedyś byli jednak przyjaciółmi związanymi jak bracia, którzy na zawsze zmienili los Cybertronu.",
+      "description": "✨ AI Pick: Wielkie roboty i spektakularna geneza przyjaźni Optimusa Prime'a z Megatronem.\n\n🎙️ PL dubbing prawdopodobny · 📺 Apple TV Store, YouTube, Player\n\nPoznaj historię Optimusa Prime'a i Megatrona, lepiej znanych jako zaprzysięgli wrogowie. Kiedyś byli jednak przyjaciółmi związanymi jak bracia, którzy na zawsze zmienili los Cybertronu.",
       "poster": "https://image.tmdb.org/t/p/w500/9SreQFuTBKRlMOlcfk9c8IkIS12.jpg",
       "background": "https://image.tmdb.org/t/p/w1280/gfxGibm7hpZxqPl5DOb95QmHy2g.jpg",
       "releaseInfo": "2024",
@@ -22,7 +22,7 @@
       "type": "movie",
       "name": "Nimona",
       "posterShape": "poster",
-      "description": "🎙️ PL dubbing prawdopodobny · 📺 Netflix\n\nRycerz wplątany w tragiczną zbrodnię łączy siły z waleczną zmiennokształtną nastolatką, aby oczyścić swoje imię. Ale co jeśli to ona jest potworem, którego ma zgładzić?",
+      "description": "✨ AI Pick: Futurystyczny świat rycerzy i buntownicza bohaterka zmieniająca kształty.\n\n🎙️ PL dubbing prawdopodobny · 📺 Netflix\n\nRycerz wplątany w tragiczną zbrodnię łączy siły z waleczną zmiennokształtną nastolatką, aby oczyścić swoje imię. Ale co jeśli to ona jest potworem, którego ma zgładzić?",
       "poster": "https://image.tmdb.org/t/p/w500/2NQljeavtfl22207D1kxLpa4LS3.jpg",
       "background": "https://image.tmdb.org/t/p/w1280/sidvlo7V8VMyskNKGwua0Tarbol.jpg",
       "releaseInfo": "2023",
@@ -194,6 +194,22 @@
       ]
     },
     {
+      "id": "tt0098058",
+      "type": "movie",
+      "name": "Pan Samochodzik i praskie tajemnice",
+      "posterShape": "poster",
+      "description": "🎙️ Polski oryginał\n\nW młodzieżowej konwencji przygody pana Samochodzika w Pradze - osnute na intrydze związanej z postacią Davida Katza.",
+      "poster": "https://image.tmdb.org/t/p/w500/ckc87DS3IINVcRoEsYcAA4mgsIj.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/2Zyx2TapOrfBdU5ExPPO248GxJk.jpg",
+      "releaseInfo": "1989",
+      "imdbRating": "4.6",
+      "genres": [
+        "Familijny",
+        "Sci-Fi",
+        "Przygodowy"
+      ]
+    },
+    {
       "id": "tt3919322",
       "type": "movie",
       "name": "Scooby Doo i Frankenstrachy",
@@ -209,22 +225,6 @@
         "Tajemnica",
         "Komedia",
         "Sci-Fi"
-      ]
-    },
-    {
-      "id": "tt0098058",
-      "type": "movie",
-      "name": "Pan Samochodzik i praskie tajemnice",
-      "posterShape": "poster",
-      "description": "🎙️ Polski oryginał\n\nW młodzieżowej konwencji przygody pana Samochodzika w Pradze - osnute na intrydze związanej z postacią Davida Katza.",
-      "poster": "https://image.tmdb.org/t/p/w500/ckc87DS3IINVcRoEsYcAA4mgsIj.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/2Zyx2TapOrfBdU5ExPPO248GxJk.jpg",
-      "releaseInfo": "1989",
-      "imdbRating": "4.6",
-      "genres": [
-        "Familijny",
-        "Sci-Fi",
-        "Przygodowy"
       ]
     },
     {

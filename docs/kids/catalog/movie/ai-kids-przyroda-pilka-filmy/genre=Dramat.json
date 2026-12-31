@@ -5,7 +5,7 @@
       "type": "movie",
       "name": "David Attenborough: Życie na naszej planecie",
       "posterShape": "poster",
-      "description": "✨ AI Pick: Inspirujący dokument Davida Attenborough ukazujący piękno i sekrety naszej planety.\n\n🔊 PL dubbing lub lektor · 📺 Netflix\n\nLegendarny narrator wspomina swoje życie i opowiada o ewolucji życia na Ziemi, ubolewając nad zanikiem dzikiej przyrody i dzieląc się swoją wizją przyszłości.",
+      "description": "✨ AI Pick: Fascynująca lekcja przyrody od najsłynniejszego badacza dzikiego świata na Ziemi.\n\n🔊 PL dubbing lub lektor · 📺 Netflix\n\nLegendarny narrator wspomina swoje życie i opowiada o ewolucji życia na Ziemi, ubolewając nad zanikiem dzikiej przyrody i dzieląc się swoją wizją przyszłości.",
       "poster": "https://image.tmdb.org/t/p/w500/zSKwyUDKDHiFU5syTTvQRDcGBPS.jpg",
       "background": "https://image.tmdb.org/t/p/w1280/hHL4pwGzYS4njLpXhIjfc9skAQJ.jpg",
       "releaseInfo": "2020",
@@ -20,7 +20,7 @@
       "type": "movie",
       "name": "Stalowy gigant",
       "posterShape": "poster",
-      "description": "✨ AI Pick: Wzruszająca i ekscytująca historia przyjaźni chłopca z potężnym przybyszem z kosmosu.\n\n🎙️ PL dubbing prawdopodobny · 📺 Apple TV Store, YouTube, Player\n\nJest 1957 rok. Trwa zimna wojna. W małym miasteczku rybak opowiada o potężnym człowieku całym ze stali, który mieszka w morzu. Nikt poza pewnym chłopcem nie wierzy w bajania staruszka. I to jemu właśnie udaje się odnaleźć szesnastometrowego",
+      "description": "✨ AI Pick: Chłopiec i potężny robot z kosmosu – porywająca historia niezwykłej przyjaźni.\n\n🎙️ PL dubbing prawdopodobny · 📺 Apple TV Store, YouTube, Player\n\nJest 1957 rok. Trwa zimna wojna. W małym miasteczku rybak opowiada o potężnym człowieku całym ze stali, który mieszka w morzu. Nikt poza pewnym chłopcem nie wierzy w bajania staruszka. I to jemu właśnie udaje się odnaleźć szesnastometrowego",
       "poster": "https://image.tmdb.org/t/p/w500/95QUGuG8XOiSRsG2gw4nTZj4jZC.jpg",
       "background": "https://image.tmdb.org/t/p/w1280/gZ78dyRH9hXeH94ASjuvD9Vw4b5.jpg",
       "releaseInfo": "1999",
@@ -38,7 +38,7 @@
       "type": "movie",
       "name": "Auta 3",
       "posterShape": "poster",
-      "description": "✨ AI Pick: Zygzak McQueen powraca na tor, by udowodnić, że pasja i mądrość wygrywają z technologią.\n\n🎙️ PL dubbing prawdopodobny · 📺 Disney Plus, Apple TV Store, Player\n\nLegenda sportu motorowego, Zygzak McQueen, zostaje zepchnięty na boczny tor przez nową generację ultraszybkich aut. Wrócić do gry pomoże mu młoda, pełna zapału mechaniczka, która obmyśla autorski plan zwycięstwa. I choć na swojej drodze Zyg",
+      "description": "✨ AI Pick: Zygzak McQueen powraca, by udowodnić siłę pasji i sportowego charakteru!\n\n🎙️ PL dubbing prawdopodobny · 📺 Disney Plus, Apple TV Store, Player\n\nLegenda sportu motorowego, Zygzak McQueen, zostaje zepchnięty na boczny tor przez nową generację ultraszybkich aut. Wrócić do gry pomoże mu młoda, pełna zapału mechaniczka, która obmyśla autorski plan zwycięstwa. I choć na swojej drodze Zyg",
       "poster": "https://image.tmdb.org/t/p/w500/eDhmKpPw8qo0GgVoJY8oNiwckrE.jpg",
       "background": "https://image.tmdb.org/t/p/w1280/4mlS1MitcOqdPLhxEFyk9Qwf5rr.jpg",
       "releaseInfo": "2017",
@@ -182,6 +182,21 @@
       "genres": [
         "Dramat",
         "Familijny"
+      ]
+    },
+    {
+      "id": "tt1777551",
+      "type": "movie",
+      "name": "Bobby Fischer Against the World",
+      "posterShape": "poster",
+      "description": "The first documentary feature to explore the tragic and bizarre life of the late chess master Bobby Fischer.",
+      "poster": "https://image.tmdb.org/t/p/w500/nWuo6jWdvqLX0zZ9zmOdQObDCHD.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/isSO9bWaaPQFGNuDQThcM6aDHTm.jpg",
+      "releaseInfo": "2011",
+      "imdbRating": "7.4",
+      "genres": [
+        "Dokumentalny",
+        "Dramat"
       ]
     }
   ]

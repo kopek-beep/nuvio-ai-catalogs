@@ -1,27 +1,11 @@
 {
   "metas": [
     {
-      "id": "tt0110912",
-      "type": "movie",
-      "name": "Pulp Fiction",
-      "posterShape": "poster",
-      "description": "✨ AI Pick: Kultowy kryminał łączący brudny półświatek z gorzkim, satyrycznym humorem.\n\nPłatni mordercy, Jules i Vincent, dostają zlecenie, by odzyskać z rąk przypadkowych rabusiów tajemniczą walizkę bossa mafii. Nie dość tego, Vincent dostaje kolejną robotę - na czas nieobecności gangstera w mieście ma zaopiekować się jego po",
-      "poster": "https://image.tmdb.org/t/p/w500/5Whi9po8MTPyUTxAioXfyXGHNQE.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/suaEOtk1N1sgg2MTM7oZd2cfVp3.jpg",
-      "releaseInfo": "1994",
-      "imdbRating": "8.8",
-      "genres": [
-        "Thriller",
-        "Kryminał",
-        "Komedia"
-      ]
-    },
-    {
       "id": "tt0314331",
       "type": "movie",
       "name": "To właśnie miłość",
       "posterShape": "poster",
-      "description": "Nadchodzi Boże Narodzenie w Londynie. Były gwiazdor rocka Billy Mack nagrywa swój przebój w bożonarodzeniowej wersji. Jamie dowiaduje się, że jego dziewczyna ma romans z jego bratem. Peter i Juliet właśnie wzięli ślub, jednak Juliet nie umi",
+      "description": "✨ AI Pick: Ciepła, kultowa komedia świąteczna o różnych odcieniach miłości, idealna na odskocznię.\n\nNadchodzi Boże Narodzenie w Londynie. Były gwiazdor rocka Billy Mack nagrywa swój przebój w bożonarodzeniowej wersji. Jamie dowiaduje się, że jego dziewczyna ma romans z jego bratem. Peter i Juliet właśnie wzięli ślub, jednak Juliet nie umi",
       "poster": "https://image.tmdb.org/t/p/w500/oYhZ8GAf9jaB1yDJh8YjJFoxZId.jpg",
       "background": "https://image.tmdb.org/t/p/w1280/xUWf5xX0AnZgAnYXAMk03zTbsef.jpg",
       "releaseInfo": "2003",
@@ -30,6 +14,54 @@
         "Komedia",
         "Romans",
         "Dramat"
+      ]
+    },
+    {
+      "id": "tt0319343",
+      "type": "movie",
+      "name": "Elf",
+      "posterShape": "poster",
+      "description": "✨ AI Pick: Lekka, familijna komedia świąteczna pozwalająca na bezpieczny relaks.\n\nPodczas świąt Bożego Narodzenia Mikołaj tradycyjnie rozdaje prezenty w domach wszystkich dzieci. Nie zauważył jednak, że w jednym z mieszkań do jego worka wkrada się malutki chłopczyk, który odlatuje razem z nim. Chłopak szybko dorasta i pr",
+      "poster": "https://image.tmdb.org/t/p/w500/tVBP14d2hKS8SC9oLyTxMM4bqIc.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/5nhp41gx49vXjwXuDXJwQrRFsng.jpg",
+      "releaseInfo": "2003",
+      "imdbRating": "7.1",
+      "genres": [
+        "Komedia",
+        "Familijny",
+        "Fantasy"
+      ]
+    },
+    {
+      "id": "tt0170016",
+      "type": "movie",
+      "name": "Grinch: Świąt nie będzie",
+      "posterShape": "poster",
+      "description": "✨ AI Pick: Cyniczny, specyficznie humorystyczny klasyk świąteczny z antypatycznym bohaterem.\n\nNa górskim szczycie, w ciemnej jaskini mieszka złośliwy Grinch, który nie cierpi świąt Bożego Narodzenia. Postanawia zepsuć je mieszkańcom leżącego w pobliżu miasteczka. Mała Cindy Lou chcę na własną rękę rozprawić się z Grinchem i jest got",
+      "poster": "https://image.tmdb.org/t/p/w500/zBQWTcFqiLimmLLUVR9SrRXQNF3.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/sy0vo1cmpKqwPRiMUiJ45jyLsX7.jpg",
+      "releaseInfo": "2000",
+      "imdbRating": "6.4",
+      "genres": [
+        "Familijny",
+        "Komedia",
+        "Fantasy"
+      ]
+    },
+    {
+      "id": "tt0110912",
+      "type": "movie",
+      "name": "Pulp Fiction",
+      "posterShape": "poster",
+      "description": "Płatni mordercy, Jules i Vincent, dostają zlecenie, by odzyskać z rąk przypadkowych rabusiów tajemniczą walizkę bossa mafii. Nie dość tego, Vincent dostaje kolejną robotę - na czas nieobecności gangstera w mieście ma zaopiekować się jego po",
+      "poster": "https://image.tmdb.org/t/p/w500/5Whi9po8MTPyUTxAioXfyXGHNQE.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/suaEOtk1N1sgg2MTM7oZd2cfVp3.jpg",
+      "releaseInfo": "1994",
+      "imdbRating": "8.8",
+      "genres": [
+        "Thriller",
+        "Kryminał",
+        "Komedia"
       ]
     },
     {
@@ -48,38 +80,6 @@
       ]
     },
     {
-      "id": "tt0319343",
-      "type": "movie",
-      "name": "Elf",
-      "posterShape": "poster",
-      "description": "Podczas świąt Bożego Narodzenia Mikołaj tradycyjnie rozdaje prezenty w domach wszystkich dzieci. Nie zauważył jednak, że w jednym z mieszkań do jego worka wkrada się malutki chłopczyk, który odlatuje razem z nim. Chłopak szybko dorasta i pr",
-      "poster": "https://image.tmdb.org/t/p/w500/tVBP14d2hKS8SC9oLyTxMM4bqIc.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/5nhp41gx49vXjwXuDXJwQrRFsng.jpg",
-      "releaseInfo": "2003",
-      "imdbRating": "7.1",
-      "genres": [
-        "Komedia",
-        "Familijny",
-        "Fantasy"
-      ]
-    },
-    {
-      "id": "tt0109830",
-      "type": "movie",
-      "name": "Forrest Gump",
-      "posterShape": "poster",
-      "description": "W ciągu trzech burzliwych dekad, Forrest zmienia się z lekceważonego inwalidy w gwiazdę amerykańskiego futbolu; z bohatera wojny w Wietnamie staje się królem krewetek; od honorów Białego Domu przechodzi w ramiona ukochanej. Jest odzwiercied",
-      "poster": "https://image.tmdb.org/t/p/w500/iixrNXX79OR7knBx1i9S51PfVlz.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/66Kn4XWhkuPkJxOJyPEx4U2CUfN.jpg",
-      "releaseInfo": "1994",
-      "imdbRating": "8.8",
-      "genres": [
-        "Komedia",
-        "Dramat",
-        "Romans"
-      ]
-    },
-    {
       "id": "tt0088763",
       "type": "movie",
       "name": "Powrót do przyszłości",
@@ -93,6 +93,23 @@
         "Przygodowy",
         "Komedia",
         "Sci-Fi"
+      ]
+    },
+    {
+      "id": "tt14948432",
+      "type": "movie",
+      "name": "Czerwona jedynka",
+      "posterShape": "poster",
+      "description": "Kiedy Święty Mikołaj – kryptonim: CZERWONA JEDYNKA – zostaje porwany, szef ochrony bieguna północnego musi podjąć współpracę z owianym najgorszą na świecie sławą łowcą nagród. Ich pełne akcji zadanie zabierze ich w podróż po świecie, a wszy",
+      "poster": "https://image.tmdb.org/t/p/w500/8xfBpl0zisD9wgEvJ1o1egHx5Ep.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/rOmUuQEZfPXglwFs5ELLLUDKodL.jpg",
+      "releaseInfo": "2024",
+      "imdbRating": "6.2",
+      "genres": [
+        "Akcja",
+        "Przygodowy",
+        "Komedia",
+        "Fantasy"
       ]
     },
     {
@@ -189,6 +206,21 @@
       ]
     },
     {
+      "id": "tt0211915",
+      "type": "movie",
+      "name": "Amelia",
+      "posterShape": "poster",
+      "description": "Amelia jest nieśmiała. Pracuje w kawiarni i wynajmuje mieszkanie w dzielnicy Montmartre. Chcąc sprawić, by inni poczuli się bardziej szczęśliwi, wymyśla wiele misternych intryg, np. próbuje odnaleźć dorosłego właściciela pudełka z dziecięcy",
+      "poster": "https://image.tmdb.org/t/p/w500/hBAdcYzYgpqsS7qkPeebx7i7ONu.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/6n53UI4mX9QMfe2S0Pgt8mGebY1.jpg",
+      "releaseInfo": "2001",
+      "imdbRating": "8.2",
+      "genres": [
+        "Komedia",
+        "Romans"
+      ]
+    },
+    {
       "id": "tt33071426",
       "type": "movie",
       "name": "Drama",
@@ -265,6 +297,22 @@
         "Komedia",
         "Kryminał",
         "Tajemnica"
+      ]
+    },
+    {
+      "id": "tt35298123",
+      "type": "movie",
+      "name": "Miłość, śmierć i dojrzewanie w Camp Miasma",
+      "posterShape": "poster",
+      "description": "Po latach nieudanych kontynuacji franczyzy „Camp Miasma” młoda reżyserka obsadza dawną „final girl” serii w swoim projekcie. Wkrótce ich relacja wymyka się spod kontroli.",
+      "poster": "https://image.tmdb.org/t/p/w500/jwbVm2KTB5KOLauXkmJAegzZnhg.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/c3N1tHx6cKmhbv7Gt8M4cwHWPUZ.jpg",
+      "releaseInfo": "2026",
+      "imdbRating": "6.4",
+      "genres": [
+        "Komedia",
+        "Horror",
+        "Romans"
       ]
     },
     {

@@ -1,23 +1,6 @@
 {
   "metas": [
     {
-      "id": "tt1690953",
-      "type": "movie",
-      "name": "Minionki rozrabiają",
-      "posterShape": "poster",
-      "description": "🎙️ PL dubbing prawdopodobny · 📺 Amazon Prime Video, SkyShowtime, Polsat Box Go\n\nW domku na przedmieściu mieszka sobie Gru wraz z córeczkami i całą gromadką Minionków. Gru nie jest już superprzestępcą, lecz wytwórcą dżemów i żelek. Minionki dzielnie pomagają mu w pracy, objadając się galaretkami i innymi słodkościami. A",
-      "poster": "https://image.tmdb.org/t/p/w500/mJ82nEBXigTX9Uhh9atsKPfdWXo.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/uD267eSiACfWLxp47t3gYymOQRj.jpg",
-      "releaseInfo": "2013",
-      "imdbRating": "7.3",
-      "genres": [
-        "Animacja",
-        "Komedia",
-        "Familijny",
-        "Sci-Fi"
-      ]
-    },
-    {
       "id": "tt26443616",
       "type": "movie",
       "name": "Hopnięci",
@@ -30,6 +13,23 @@
       "genres": [
         "Animacja",
         "Przygodowy",
+        "Komedia",
+        "Familijny",
+        "Sci-Fi"
+      ]
+    },
+    {
+      "id": "tt1690953",
+      "type": "movie",
+      "name": "Minionki rozrabiają",
+      "posterShape": "poster",
+      "description": "🎙️ PL dubbing prawdopodobny · 📺 Amazon Prime Video, SkyShowtime, Polsat Box Go\n\nW domku na przedmieściu mieszka sobie Gru wraz z córeczkami i całą gromadką Minionków. Gru nie jest już superprzestępcą, lecz wytwórcą dżemów i żelek. Minionki dzielnie pomagają mu w pracy, objadając się galaretkami i innymi słodkościami. A",
+      "poster": "https://image.tmdb.org/t/p/w500/mJ82nEBXigTX9Uhh9atsKPfdWXo.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/uD267eSiACfWLxp47t3gYymOQRj.jpg",
+      "releaseInfo": "2013",
+      "imdbRating": "7.3",
+      "genres": [
+        "Animacja",
         "Komedia",
         "Familijny",
         "Sci-Fi"
