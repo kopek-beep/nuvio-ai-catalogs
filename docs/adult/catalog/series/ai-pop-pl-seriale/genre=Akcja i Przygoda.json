@@ -1,22 +1,6 @@
 {
   "metas": [
     {
-      "id": "tt0455275",
-      "type": "series",
-      "name": "Skazany na śmierć",
-      "posterShape": "poster",
-      "description": "✨ AI Pick: Napięcie i surowa walka o przetrwanie za murami więzienia w cieniu spisku na szczytach władzy.\n\n[Zakończony · 5 sez.]\n\nMłodszy brat skazanego na śmierć więźnia z Fox River postanawia go uratować. Pozoruje napad na bank, by trafić do tego samego zakładu karnego.",
-      "poster": "https://image.tmdb.org/t/p/w500/yEGWKfCNn2nbe7V94WJ3c4Om6p0.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/n3Brk7roueE9HOwVmYlJx5j462g.jpg",
-      "releaseInfo": "2005",
-      "imdbRating": "8.3",
-      "genres": [
-        "Akcja i Przygoda",
-        "Kryminał",
-        "Dramat"
-      ]
-    },
-    {
       "id": "tt0364845",
       "type": "series",
       "name": "Agenci NCIS",
@@ -33,19 +17,35 @@
       ]
     },
     {
-      "id": "tt5622316",
+      "id": "tt0455275",
       "type": "series",
-      "name": "The Chosen. Wybrani",
+      "name": "Skazany na śmierć",
       "posterShape": "poster",
-      "description": "[W trakcie · 7 sez.]\n\nCharyzmatyczny rybak walczący z długiem, piękna kobieta zmagająca się z demonami i utalentowany księgowy wykluczony ze społeczeństwa. Oni jako pierwsi spotykają Jezusa, który dokonując cudów, rozpoczyna swoją misję, aby zmienić świat. Jeszc",
-      "poster": "https://image.tmdb.org/t/p/w500/nr0r7YTn1l84KLG1iCSO5ofHTvO.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/2YQFwn9aF7huTFHxn9lFTAn14F.jpg",
-      "releaseInfo": "2019",
-      "imdbRating": "9.1",
+      "description": "[Zakończony · 5 sez.]\n\nMłodszy brat skazanego na śmierć więźnia z Fox River postanawia go uratować. Pozoruje napad na bank, by trafić do tego samego zakładu karnego.",
+      "poster": "https://image.tmdb.org/t/p/w500/yEGWKfCNn2nbe7V94WJ3c4Om6p0.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/n3Brk7roueE9HOwVmYlJx5j462g.jpg",
+      "releaseInfo": "2005",
+      "imdbRating": "8.3",
       "genres": [
         "Akcja i Przygoda",
-        "Familijny",
+        "Kryminał",
         "Dramat"
+      ]
+    },
+    {
+      "id": "tt4574334",
+      "type": "series",
+      "name": "Stranger Things",
+      "posterShape": "poster",
+      "description": "[Zakończony · 5 sez.]\n\nW małym miasteczku znika chłopiec. Wkrótce mieszkańcy odkrywają tajemnicę sekretnych eksperymentów, przerażających sił nadprzyrodzonych i małej dziwnej dziewczynki.",
+      "poster": "https://image.tmdb.org/t/p/w500/uOOtwVbSr4QDjAGIifLDwpb2Pdl.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/9P4IIMYY3HifqeruZq0ZZ9g7YUi.jpg",
+      "releaseInfo": "2016",
+      "imdbRating": "8.6",
+      "genres": [
+        "Akcja i Przygoda",
+        "Tajemnica",
+        "Sci-Fi & Fantasy"
       ]
     },
     {
@@ -64,19 +64,19 @@
       ]
     },
     {
-      "id": "tt4574334",
+      "id": "tt5622316",
       "type": "series",
-      "name": "Stranger Things",
+      "name": "The Chosen. Wybrani",
       "posterShape": "poster",
-      "description": "[Zakończony · 5 sez.]\n\nW małym miasteczku znika chłopiec. Wkrótce mieszkańcy odkrywają tajemnicę sekretnych eksperymentów, przerażających sił nadprzyrodzonych i małej dziwnej dziewczynki.",
-      "poster": "https://image.tmdb.org/t/p/w500/uOOtwVbSr4QDjAGIifLDwpb2Pdl.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/9P4IIMYY3HifqeruZq0ZZ9g7YUi.jpg",
-      "releaseInfo": "2016",
-      "imdbRating": "8.6",
+      "description": "[W trakcie · 7 sez.]\n\nCharyzmatyczny rybak walczący z długiem, piękna kobieta zmagająca się z demonami i utalentowany księgowy wykluczony ze społeczeństwa. Oni jako pierwsi spotykają Jezusa, który dokonując cudów, rozpoczyna swoją misję, aby zmienić świat. Jeszc",
+      "poster": "https://image.tmdb.org/t/p/w500/nr0r7YTn1l84KLG1iCSO5ofHTvO.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/2YQFwn9aF7huTFHxn9lFTAn14F.jpg",
+      "releaseInfo": "2019",
+      "imdbRating": "9.1",
       "genres": [
         "Akcja i Przygoda",
-        "Tajemnica",
-        "Sci-Fi & Fantasy"
+        "Familijny",
+        "Dramat"
       ]
     },
     {
@@ -143,22 +143,6 @@
       ]
     },
     {
-      "id": "tt7235466",
-      "type": "series",
-      "name": "9-1-1",
-      "posterShape": "poster",
-      "description": "[W trakcie · 10 sez.]\n\nFabuła serialu skupia się na pracy policjantów, sanitariuszy i strażaków, którzy wykonując swoje zawody, narażają swoje życie, a także zdrowie fizyczne i psychiczne. Serial pokaże, jak cienka jest granica pomiędzy dwoma światami – prywatnym",
-      "poster": "https://image.tmdb.org/t/p/w500/u6HuWWohheyzAj5PUn4rBd0eH92.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/5QJtEzMR7NxRxBBEdB7JfM1l7Oj.jpg",
-      "releaseInfo": "2018",
-      "imdbRating": "7.8",
-      "genres": [
-        "Dramat",
-        "Kryminał",
-        "Akcja i Przygoda"
-      ]
-    },
-    {
       "id": "tt0279600",
       "type": "series",
       "name": "Tajemnice Smallville",
@@ -172,6 +156,24 @@
         "Sci-Fi & Fantasy",
         "Akcja i Przygoda",
         "Dramat"
+      ]
+    },
+    {
+      "id": "tt1865718",
+      "type": "series",
+      "name": "Wodogrzmoty małe",
+      "posterShape": "poster",
+      "description": "[Zakończony · 2 sez.]\n\nKiedy rodzice Dippera i Mejbel wygrywają bilety na wakacyjny rejs luksusowym statkiem, rodzeństwo trafia do jedynego dyspozycyjnego krewnego – wujka Stana. Nie byłoby w tym nic dziwnego, gdyby nie fakt, że podstarzały wujaszek jest czarną o",
+      "poster": "https://image.tmdb.org/t/p/w500/4J7Wr6zaemzcxEjzmaPwxwP31Jp.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/l0XvAI856XdyDYEfr1njztjH7u0.jpg",
+      "releaseInfo": "2012",
+      "imdbRating": "8.9",
+      "genres": [
+        "Animacja",
+        "Akcja i Przygoda",
+        "Tajemnica",
+        "Familijny",
+        "Sci-Fi & Fantasy"
       ]
     },
     {
@@ -192,21 +194,19 @@
       ]
     },
     {
-      "id": "tt1865718",
+      "id": "tt7235466",
       "type": "series",
-      "name": "Wodogrzmoty małe",
+      "name": "9-1-1",
       "posterShape": "poster",
-      "description": "[Zakończony · 2 sez.]\n\nKiedy rodzice Dippera i Mejbel wygrywają bilety na wakacyjny rejs luksusowym statkiem, rodzeństwo trafia do jedynego dyspozycyjnego krewnego – wujka Stana. Nie byłoby w tym nic dziwnego, gdyby nie fakt, że podstarzały wujaszek jest czarną o",
-      "poster": "https://image.tmdb.org/t/p/w500/4J7Wr6zaemzcxEjzmaPwxwP31Jp.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/l0XvAI856XdyDYEfr1njztjH7u0.jpg",
-      "releaseInfo": "2012",
-      "imdbRating": "8.9",
+      "description": "[W trakcie · 10 sez.]\n\nFabuła serialu skupia się na pracy policjantów, sanitariuszy i strażaków, którzy wykonując swoje zawody, narażają swoje życie, a także zdrowie fizyczne i psychiczne. Serial pokaże, jak cienka jest granica pomiędzy dwoma światami – prywatnym",
+      "poster": "https://image.tmdb.org/t/p/w500/u6HuWWohheyzAj5PUn4rBd0eH92.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/5QJtEzMR7NxRxBBEdB7JfM1l7Oj.jpg",
+      "releaseInfo": "2018",
+      "imdbRating": "7.8",
       "genres": [
-        "Animacja",
-        "Akcja i Przygoda",
-        "Tajemnica",
-        "Familijny",
-        "Sci-Fi & Fantasy"
+        "Dramat",
+        "Kryminał",
+        "Akcja i Przygoda"
       ]
     },
     {

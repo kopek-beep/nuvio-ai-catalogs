@@ -1,26 +1,11 @@
 {
   "metas": [
     {
-      "id": "tt9058654",
-      "type": "movie",
-      "name": "Kolacja po amerykańsku",
-      "posterShape": "poster",
-      "description": "✨ AI Pick: Nietuzinkowy romans z dużą dawką ironii i specyficznego humoru.\n\nZ całej galerii nietuzinkowych osobowości, jakie przewijają się przez \"Dinner in America\", na pierwszy plan wysuwają się Simon oraz Patty. On jest typem buntownika bez (?) powodu, mającego wyraźne problemy z przestrzeganiem obowiązujących z",
-      "poster": "https://image.tmdb.org/t/p/w500/t63UhnHaWQGcuE3pViuW3LSjBJj.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/cOPonfWB5T2jE8eo10OSHQNSRXr.jpg",
-      "releaseInfo": "2022",
-      "imdbRating": "7.5",
-      "genres": [
-        "Romans",
-        "Komedia"
-      ]
-    },
-    {
       "id": "tt32549601",
       "type": "movie",
       "name": "Caramelo",
       "posterShape": "poster",
-      "description": "✨ AI Pick: Krzepiący, ale dojrzały dramat o stawianiu czoła bezwzględnej diagnozie i losowi.\n\nW tym krzepiącym dramacie obiecujący kucharz po otrzymaniu przygnębiającej diagnozy odnajduje nadzieję i humor dzięki przyjaźni z czworonożnym kompanem.",
+      "description": "✨ AI Pick: Krzepiący komediodramat o odnajdywaniu nadziei w obliczu dramatycznej diagnozy.\n\nW tym krzepiącym dramacie obiecujący kucharz po otrzymaniu przygnębiającej diagnozy odnajduje nadzieję i humor dzięki przyjaźni z czworonożnym kompanem.",
       "poster": "https://image.tmdb.org/t/p/w500/c4ZEAah5a01cu27w7vT2IAoFogk.jpg",
       "background": "https://image.tmdb.org/t/p/w1280/wBV11KLQcp5pyxl8JW1lBaDshqr.jpg",
       "releaseInfo": "2025",
@@ -31,17 +16,111 @@
       ]
     },
     {
+      "id": "tt12593682",
+      "type": "movie",
+      "name": "Bullet Train",
+      "posterShape": "poster",
+      "description": "✨ AI Pick: dynamiczne kino akcji z elementami czarnego humoru w zamkniętej przestrzeni pędzącego pociągu.\n\nPłatny zabójca, działający pod pseudonimem Ladybug, przyjmuje różne zlecenia i ma za sobą kilka nieudanych prób, jednak chce w końcu spokojnie wykonywać swoją pracę. W superszybkim pociągu jadącym z Tokio do Morioki musi zmierzyć się ze śmi",
+      "poster": "https://image.tmdb.org/t/p/w500/hh8KE9FZlnYmkILoZj2fraIN3yx.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/y2Ca1neKke2mGPMaHzlCNDVZqsK.jpg",
+      "releaseInfo": "2022",
+      "imdbRating": "7.3",
+      "genres": [
+        "Akcja",
+        "Komedia",
+        "Thriller"
+      ]
+    },
+    {
+      "id": "tt14142060",
+      "type": "movie",
+      "name": "Rodzina do wynajęcia",
+      "posterShape": "poster",
+      "description": "✨ AI Pick: Ciepła komedia obyczajowa z nutą refleksji nad poszukiwaniem sensu życia.\n\nAmerykański aktor w Tokio, który próbuje znaleźć sens życia, dostaje nietypową robotę: pracuje dla japońskiej agencji „wynajmującej rodziny”, wcielając się w role zastępcze dla nieznajomych. Odkrywa na nowo sens życia, poczucie przynależnoś",
+      "poster": "https://image.tmdb.org/t/p/w500/A5lswNlytTUrnMWsuD0NFfhZlf3.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/euoXeFAOt9o7yAWA9zGZk7DdZWZ.jpg",
+      "releaseInfo": "2025",
+      "imdbRating": "7.5",
+      "genres": [
+        "Komedia",
+        "Dramat"
+      ]
+    },
+    {
+      "id": "tt30144839",
+      "type": "movie",
+      "name": "Jedna bitwa po drugiej",
+      "posterShape": "poster",
+      "description": "✨ AI Pick: Skomplikowany thriller kryminalny osadzony w brutalnym świecie dawnych porachunków.\n\nPo 16 latach od udanego ataku na więzienie, przeprowadzonego na zlecenie grupy rewolucjonistów, ich były lider Bob Ferguson ukrywa się na pustyni, starając się uciec przed swoim śmiertelnym wrogiem - pułkownikiem Stevenem Lockjawem. Gdy jeg",
+      "poster": "https://image.tmdb.org/t/p/w500/iOyZtndmwT80IRt1esLpisXPDy.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/hiazLNa1UXuX35OTnMQRKOx3eTk.jpg",
+      "releaseInfo": "2025",
+      "imdbRating": "7.6",
+      "genres": [
+        "Thriller",
+        "Kryminał",
+        "Komedia"
+      ]
+    },
+    {
       "id": "tt4627382",
       "type": "movie",
       "name": "Urodzony rabuś",
       "posterShape": "poster",
-      "description": "✨ AI Pick: Ciężki kryminał o moralnym upadku i desperackich wyborach życiowych byłego żołnierza.\n\nByły żołnierz Rangersów i ojciec, który zmaga się z problemami finansowymi, zaczyna okradać restauracje McDonald’s, wycinając dziury w dachach, co przyniosło mu przydomek „Dachowiec”. Po ucieczce z więzienia, przez sześć miesięcy potajemnie",
+      "description": "✨ AI Pick: Przyziemny kryminał o moralnych dylematach ojca zmagającego się z długami.\n\nByły żołnierz Rangersów i ojciec, który zmaga się z problemami finansowymi, zaczyna okradać restauracje McDonald’s, wycinając dziury w dachach, co przyniosło mu przydomek „Dachowiec”. Po ucieczce z więzienia, przez sześć miesięcy potajemnie",
       "poster": "https://image.tmdb.org/t/p/w500/435gq72JwQHZh6FseFmv7fJDmjA.jpg",
       "background": "https://image.tmdb.org/t/p/w1280/E7hhuSZ1U5xymN2Olg2EOr4N4P.jpg",
       "releaseInfo": "2025",
       "imdbRating": "6.9",
       "genres": [
         "Kryminał",
+        "Komedia",
+        "Dramat"
+      ]
+    },
+    {
+      "id": "tt9058654",
+      "type": "movie",
+      "name": "Kolacja po amerykańsku",
+      "posterShape": "poster",
+      "description": "✨ AI Pick: Nietuzinkowy romans z wyrazistym, specyficznym humorem trafiającym w lżejsze tony.\n\nZ całej galerii nietuzinkowych osobowości, jakie przewijają się przez \"Dinner in America\", na pierwszy plan wysuwają się Simon oraz Patty. On jest typem buntownika bez (?) powodu, mającego wyraźne problemy z przestrzeganiem obowiązujących z",
+      "poster": "https://image.tmdb.org/t/p/w500/t63UhnHaWQGcuE3pViuW3LSjBJj.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/cOPonfWB5T2jE8eo10OSHQNSRXr.jpg",
+      "releaseInfo": "2022",
+      "imdbRating": "7.5",
+      "genres": [
+        "Romans",
+        "Komedia"
+      ]
+    },
+    {
+      "id": "tt2906216",
+      "type": "movie",
+      "name": "Dungeons & Dragons: Złodziejski honor",
+      "posterShape": "poster",
+      "description": "\"Dungeons & Dragons: Złodziejski Honor\" przenosi bogaty świat i zabawnego ducha legendarnej gry na duży ekran w pełnej akcji przygodzie. Uroczy złodziejaszek i banda niepoprawnych poszukiwaczy przygód podejmują się epickiej kradzieży, aby o",
+      "poster": "https://image.tmdb.org/t/p/w500/dBSRqcEPUd7xlbnaX3846JvU37f.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/AdBXP8e6K3FYdDrMx3Wr6WZqCYF.jpg",
+      "releaseInfo": "2023",
+      "imdbRating": "7.2",
+      "genres": [
+        "Przygodowy",
+        "Fantasy",
+        "Komedia"
+      ]
+    },
+    {
+      "id": "tt24950660",
+      "type": "movie",
+      "name": "Eternity. Wybieram Ciebie",
+      "posterShape": "poster",
+      "description": "Między niebem a ziemią dusze mają siedem dni, by podjąć decyzję o swym dalszym losie – i miłości. Joan staje przed wyborem najtrudniejszym z możliwych. O jej względy stara się nie tylko Larry, u boku którego spędziła całe życie, lecz także",
+      "poster": "https://image.tmdb.org/t/p/w500/chyUGnBBfmfj7emmp5wTCmAVxGf.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/fuacZLpnohQtLD0AhtCErcPVL98.jpg",
+      "releaseInfo": "2025",
+      "imdbRating": "6.9",
+      "genres": [
+        "Romans",
         "Komedia",
         "Dramat"
       ]
@@ -61,53 +140,6 @@
         "Akcja",
         "Przygodowy",
         "Komedia"
-      ]
-    },
-    {
-      "id": "tt12076762",
-      "type": "movie",
-      "name": "Cuando sea joven",
-      "posterShape": "poster",
-      "description": "70-year-old Malena gets a second chance at life when she magically turns into her 22-year-old self. Now, posing as \"Maria\" to hide her true identity, she becomes the lead singer of her grandson's band and tries to recover her dream of singi",
-      "poster": "https://image.tmdb.org/t/p/w500/9hPa1NDUZCjGBDt0nvg4hnWis7W.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/ejnlCzBd5pOGAYCpxC93NXSrdrz.jpg",
-      "releaseInfo": "2022",
-      "imdbRating": "7.0",
-      "genres": [
-        "Komedia",
-        "Fantasy"
-      ]
-    },
-    {
-      "id": "tt30144839",
-      "type": "movie",
-      "name": "Jedna bitwa po drugiej",
-      "posterShape": "poster",
-      "description": "Po 16 latach od udanego ataku na więzienie, przeprowadzonego na zlecenie grupy rewolucjonistów, ich były lider Bob Ferguson ukrywa się na pustyni, starając się uciec przed swoim śmiertelnym wrogiem - pułkownikiem Stevenem Lockjawem. Gdy jeg",
-      "poster": "https://image.tmdb.org/t/p/w500/iOyZtndmwT80IRt1esLpisXPDy.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/hiazLNa1UXuX35OTnMQRKOx3eTk.jpg",
-      "releaseInfo": "2025",
-      "imdbRating": "7.6",
-      "genres": [
-        "Thriller",
-        "Kryminał",
-        "Komedia"
-      ]
-    },
-    {
-      "id": "tt24950660",
-      "type": "movie",
-      "name": "Eternity. Wybieram Ciebie",
-      "posterShape": "poster",
-      "description": "Między niebem a ziemią dusze mają siedem dni, by podjąć decyzję o swym dalszym losie – i miłości. Joan staje przed wyborem najtrudniejszym z możliwych. O jej względy stara się nie tylko Larry, u boku którego spędziła całe życie, lecz także",
-      "poster": "https://image.tmdb.org/t/p/w500/chyUGnBBfmfj7emmp5wTCmAVxGf.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/fuacZLpnohQtLD0AhtCErcPVL98.jpg",
-      "releaseInfo": "2025",
-      "imdbRating": "6.9",
-      "genres": [
-        "Romans",
-        "Komedia",
-        "Dramat"
       ]
     }
   ]

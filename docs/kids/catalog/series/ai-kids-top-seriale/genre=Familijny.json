@@ -5,7 +5,7 @@
       "type": "series",
       "name": "Auta w Trasie",
       "posterShape": "poster",
-      "description": "✨ AI Pick: Zygzak McQueen i Złomek ruszają w pełną humoru i przygód trasę!\n\n[Miniserial · 9 odc.] · 🎙️ PL dubbing prawdopodobny · 📺 Disney Plus\n\n„Auta” powracają! Dwaj kumple, Zygzak McQueen i Złomek wyruszają z Chłodnicy Górskiej na wschód, aby spotkać się z siostrą Złomka.  Po drodze czekają  na nich zaskakujące przygody, a każdy postój to okazja do poznania nowych przyjaciół.",
+      "description": "✨ AI Pick: Zygzak McQueen zabiera Cię w nową, pełną humoru trasę pełną przygód!\n\n[Miniserial · 9 odc.] · 🎙️ PL dubbing prawdopodobny · 📺 Disney Plus\n\n„Auta” powracają! Dwaj kumple, Zygzak McQueen i Złomek wyruszają z Chłodnicy Górskiej na wschód, aby spotkać się z siostrą Złomka.  Po drodze czekają  na nich zaskakujące przygody, a każdy postój to okazja do poznania nowych przyjaciół.",
       "poster": "https://image.tmdb.org/t/p/w500/avZPEOQ7TqyhYG1gzIawZGtJXb.jpg",
       "background": "https://image.tmdb.org/t/p/w1280/u2s4grihC8ayQFf9y9bc7fM7PUq.jpg",
       "releaseInfo": "2022",
@@ -23,7 +23,7 @@
       "type": "series",
       "name": "Byli sobie wynalazcy",
       "posterShape": "poster",
-      "description": "✨ AI Pick: Fascynująca i mądra podróż przez historię największych odkryć nauki!\n\n[Zakończony · 1 sez.] · 🎙️ PL dubbing prawdopodobny · 📺 Polsat Box Go\n\nOto ekscytująca historia wielkich odkryć oraz tych, którzy ich dokonali, kształtując w ten sposób świat, i czyniąc go tym, czym jest dziś. Od chińskiego pisma po wynalezienie samochodu (Ford), od elektryczności (Faraday) po szczepionki (Pas",
+      "description": "✨ AI Pick: Fascynująca podróż przez historię wielkich odkryć i wynalazków.\n\n[Zakończony · 1 sez.] · 🎙️ PL dubbing prawdopodobny · 📺 Polsat Box Go\n\nOto ekscytująca historia wielkich odkryć oraz tych, którzy ich dokonali, kształtując w ten sposób świat, i czyniąc go tym, czym jest dziś. Od chińskiego pisma po wynalezienie samochodu (Ford), od elektryczności (Faraday) po szczepionki (Pas",
       "poster": "https://image.tmdb.org/t/p/w500/r3DVg6amgOOPLyisV09ZH0kxO5y.jpg",
       "background": "https://image.tmdb.org/t/p/w1280/6lXd9cXcdB3eo73fNd8SGc2UrCj.jpg",
       "releaseInfo": "1994",
@@ -35,19 +35,53 @@
       ]
     },
     {
-      "id": "tt2746404",
+      "id": "tt13634444",
       "type": "series",
-      "name": "Baranek Shaun: Sportowiec",
+      "name": "Pixar Popcorn",
       "posterShape": "poster",
-      "description": "✨ AI Pick: Zwariowane zawody sportowe na farmie z niezawodnym Shaunem na czele!\n\n[Zakończony · 1 sez.] · 🎙️ PL dubbing prawdopodobny · 📺 Disney Plus\n\nShaun and friends are abuzz with sporting excitement and decide to stage their own competition on the farm. As tenacious and imaginative as ever, Shaun and friends perform a series of spectacular sporting events in their very own, self-buil",
-      "poster": "https://image.tmdb.org/t/p/w500/zUhpRAYVdYNeRHkJBqkoVY26WUM.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/lOEeQrPlSciLTme3A52wMbqQATw.jpg",
-      "releaseInfo": "2012",
+      "description": "✨ AI Pick: Krótkie, zabawne i uwielbiane animowane przekąski od Pixara.\n\n[Miniserial · 10 odc.] · 🎙️ PL dubbing prawdopodobny · 📺 Disney Plus\n\nPixarowa przekąska! Oto nowa seria animacji z ulubionymi bohaterami.",
+      "poster": "https://image.tmdb.org/t/p/w500/pRpwcEKPvsj0WKbhrowQbyy4bIg.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/20vaL9s1GfZqgA7Ty1JrDqK58qX.jpg",
+      "releaseInfo": "2021",
+      "imdbRating": "6.5",
+      "genres": [
+        "Animacja",
+        "Komedia",
+        "Familijny"
+      ]
+    },
+    {
+      "id": "tt6710836",
+      "type": "series",
+      "name": "Mustang: Duch wolności",
+      "posterShape": "poster",
+      "description": "✨ AI Pick: Porywająca opowieść o wolności i przyjaźni z dzikim mustangiem.\n\n[Zakończony · 8 sez.] · 🎙️ PL dubbing prawdopodobny · 📺 Netflix\n\nMustang Spirit i odważna dziewczyna imieniem Lucky wspólnie poznają smak przyjaźni, wolności i galopu bez granic. Serial na podstawie filmu nominowanego do Oscara.",
+      "poster": "https://image.tmdb.org/t/p/w500/jRJYUWTH1qyTL0us4dix6wasN0A.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/2boe4RpWbab88pPRIa3iBbU5NvJ.jpg",
+      "releaseInfo": "2017",
+      "imdbRating": "6.5",
+      "genres": [
+        "Animacja",
+        "Akcja i Przygoda",
+        "Familijny",
+        "Western"
+      ]
+    },
+    {
+      "id": "tt18302114",
+      "type": "series",
+      "name": "Epoka lodowcowa: Przygody Scrata",
+      "posterShape": "poster",
+      "description": "✨ AI Pick: Przeszczęśliwe i zwariowane gagi z pechową wiewiórką Scratem!\n\n[Miniserial · 6 odc.] · 🎙️ PL dubbing prawdopodobny · 📺 Disney Plus\n\nSześć całkiem nowych animowanych przygód ze świata \"Epoki lodowcowej\". Scrat, pechowa wiewiórka szablastozębna, poznaje jasne i ciemne strony rodzicielstwa, przywiązując się do uroczego, choć niesfornego Scrata Juniora, a jednocześnie rywal",
+      "poster": "https://image.tmdb.org/t/p/w500/wu0t9v1cWCchKZiLZAgZPSNd791.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/d6bd55iIpEd5iuTSxJNvW4ATdwq.jpg",
+      "releaseInfo": "2022",
       "imdbRating": "7.2",
       "genres": [
         "Animacja",
         "Familijny",
-        "Komedia"
+        "Komedia",
+        "Kids"
       ]
     },
     {
@@ -55,7 +89,7 @@
       "type": "series",
       "name": "Kryptonim: Klan na drzewie",
       "posterShape": "poster",
-      "description": "✨ AI Pick: Tajna baza na drzewie, niezwykłe gadżety i arcyzabawne misje dzieciaków!\n\n[Zakończony · 6 sez.] · 🔊 PL dubbing lub lektor\n\nPiątka mocno zakręconych dzieciaków tworzy sekretną drużynę znaną pod kryptonimem Klan Na Drzewie. Ich zadaniem jest ochrona małolatów przed bezwzględnym światem dorosłych. Numer 1, Nigel Uno, jest charyzmatycznym przywódcą bandy i mistrzem",
+      "description": "✨ AI Pick: Tajne misje i zakręcone zabawy ekipy z Klanu na Drzewie!\n\n[Zakończony · 6 sez.] · 🔊 PL dubbing lub lektor\n\nPiątka mocno zakręconych dzieciaków tworzy sekretną drużynę znaną pod kryptonimem Klan Na Drzewie. Ich zadaniem jest ochrona małolatów przed bezwzględnym światem dorosłych. Numer 1, Nigel Uno, jest charyzmatycznym przywódcą bandy i mistrzem",
       "poster": "https://image.tmdb.org/t/p/w500/9oTedS82oVnrjHp3BHIpHefuBCG.jpg",
       "background": "https://image.tmdb.org/t/p/w1280/h7rHu5pt9Wzkb7vLGKrA5XD63ge.jpg",
       "releaseInfo": "2002",
@@ -70,11 +104,45 @@
       ]
     },
     {
+      "id": "tt4215734",
+      "type": "series",
+      "name": "Wyluzuj, Scooby-Doo!",
+      "posterShape": "poster",
+      "description": "✨ AI Pick: Zrelaksuj się i rozwiązuj zagadki razem z Scooby-Doo!\n\n[Zakończony · 2 sez.] · 🔊 PL dubbing lub lektor\n\nKoniec szkoły średniej to wydarzenie, które trzeba uczcić, więc Scooby-Doo, Kudłaty, Velma, Fred i Daphne wybierają się w ostatnią letnią podróż Wehikułem Tajemnic. Jednak okropne upiory, morskie potwory i inne przerażające stwory nie dadzą",
+      "poster": "https://image.tmdb.org/t/p/w500/zLnvsGa8apRkBzpWW4BLGedub2P.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/cbX2t9bg9rhpmABQYI5tLbxT3xD.jpg",
+      "releaseInfo": "2015",
+      "imdbRating": "6.7",
+      "genres": [
+        "Komedia",
+        "Animacja",
+        "Tajemnica",
+        "Sci-Fi & Fantasy",
+        "Familijny"
+      ]
+    },
+    {
+      "id": "tt0284736",
+      "type": "series",
+      "name": "Były sobie Ameryki",
+      "posterShape": "poster",
+      "description": "✨ AI Pick: Edukacyjna podróż przez dziejowe tajemnice dawnych Ameryk.\n\n[Zakończony · 1 sez.] · 🔊 PL dubbing lub lektor\n\nW serii „Były sobie Ameryki” Mistrz opowiada o pierwszych mieszkańcach obu Ameryk. Zabiera dzieci w podróż po preriach, do indiańskich wiosek, odwiedza z nimi „złote miasta”. Młodzi widzowie poznają Azteków, Majów i Inków. Dowiadują się, w",
+      "poster": "https://image.tmdb.org/t/p/w500/ah2rqHUJMVa4lHgQMCyJpPeU8aW.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/1s2EoHBCK409CzDaI5LZ1AtMqRA.jpg",
+      "releaseInfo": "1992",
+      "imdbRating": "7.4",
+      "genres": [
+        "Animacja",
+        "Dokumentalny",
+        "Familijny"
+      ]
+    },
+    {
       "id": "tt13624054",
       "type": "series",
       "name": "Szalone przygody Asa",
       "posterShape": "poster",
-      "description": "✨ AI Pick: Ciepłe i przezabawne perypetie uroczego psa znanego z filmu Odlot!\n\n[Miniserial · 5 odc.] · 🎙️ PL dubbing prawdopodobny · 📺 Disney Plus\n\nPrzygody psa Duga, który odkrywa uroki mieszkania na przedmieściach.",
+      "description": "✨ AI Pick: Przesympatyczny pies Dug odkrywa uroki życia na nowym przedmieściu.\n\n[Miniserial · 5 odc.] · 🎙️ PL dubbing prawdopodobny · 📺 Disney Plus\n\nPrzygody psa Duga, który odkrywa uroki mieszkania na przedmieściach.",
       "poster": "https://image.tmdb.org/t/p/w500/mLXD6YmOusAnBatFIBLYMSKjDRI.jpg",
       "background": "https://image.tmdb.org/t/p/w1280/pgWgB8AfFOtwKSSoGYbmWsO5Mfq.jpg",
       "releaseInfo": "2021",
@@ -86,77 +154,11 @@
       ]
     },
     {
-      "id": "tt12415378",
-      "type": "series",
-      "name": "Monkie Kid",
-      "posterShape": "poster",
-      "description": "✨ AI Pick: Dynamiczna akcja klockowych bohaterów inspirowana legendami i humorem!\n\n[Zakończony · 5 sez.] · 🔊 PL dubbing lub lektor\n\nMK to zwykły chłopak, który dostarcza jedzenie z knajpy Pigsy’ego. Ma jedną pasję: uwielbia stare legendy! Zaprowadziły go one do kryjówki, gdzie znalazł magiczne przybory potężnego Króla Małp. Wtedy przyłapał dwójkę złoczyńców na uwalniani",
-      "poster": "https://image.tmdb.org/t/p/w500/rd0lSOPWdVXFjMlfWod8bA2insc.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/xN9waTugj6Kn9sTrFw2buEUyply.jpg",
-      "releaseInfo": "2020",
-      "imdbRating": "7.5",
-      "genres": [
-        "Animacja",
-        "Akcja i Przygoda",
-        "Sci-Fi & Fantasy",
-        "Komedia",
-        "Familijny"
-      ]
-    },
-    {
-      "id": "tt0112174",
-      "type": "series",
-      "name": "Dwa światy",
-      "posterShape": "poster",
-      "description": "✨ AI Pick: Emocjonująca wyprawa do równoległego świata pełnego magii i maszyn!\n\n[Zakończony · 2 sez.] · 🔊 PL dubbing lub lektor · 📺 TVP\n\nPodczas wycieczki w Góry Błękitne Paul Reynolds trafia przypadkiem do równoległego świata przypominającego średniowieczną Europę, gdzie mierzy się z mistrzami magii.",
-      "poster": "https://image.tmdb.org/t/p/w500/loc9hb3ybciLZNmDzvWMJSFmJ0E.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/3PmwAKpsZuJErjGkVP5BqvYVNP.jpg",
-      "releaseInfo": "1995",
-      "imdbRating": "8.1",
-      "genres": [
-        "Familijny",
-        "Sci-Fi & Fantasy",
-        "Akcja i Przygoda"
-      ]
-    },
-    {
-      "id": "tt18302114",
-      "type": "series",
-      "name": "Epoka lodowcowa: Przygody Scrata",
-      "posterShape": "poster",
-      "description": "✨ AI Pick: Zimowa dawka śmiechu z pechową wiewiórką i jej ukochanym żołędziem!\n\n[Miniserial · 6 odc.] · 🎙️ PL dubbing prawdopodobny · 📺 Disney Plus\n\nSześć całkiem nowych animowanych przygód ze świata \"Epoki lodowcowej\". Scrat, pechowa wiewiórka szablastozębna, poznaje jasne i ciemne strony rodzicielstwa, przywiązując się do uroczego, choć niesfornego Scrata Juniora, a jednocześnie rywal",
-      "poster": "https://image.tmdb.org/t/p/w500/wu0t9v1cWCchKZiLZAgZPSNd791.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/d6bd55iIpEd5iuTSxJNvW4ATdwq.jpg",
-      "releaseInfo": "2022",
-      "imdbRating": "7.2",
-      "genres": [
-        "Animacja",
-        "Familijny",
-        "Komedia",
-        "Kids"
-      ]
-    },
-    {
-      "id": "tt0404667",
-      "type": "series",
-      "name": "Siedem życzeń",
-      "posterShape": "poster",
-      "description": "✨ AI Pick: Kultowy polski serial o chłopcu i gadającym kocie spełniającym życzenia!\n\n[Miniserial · 7 odc.] · 🎙️ Polski oryginał\n\nSerial opowiada o trzynastoletnim chłopcu, który ratuje przed podwórkowymi chuliganami czarnego kota – Rademenesa.\n\nOkazuje się, że nie jest to zwyczajne zwierzę, a mówiący kot. Rademenes, wdzięczny za uratowanie życia, obiecuje spełnić Dar",
-      "poster": "https://image.tmdb.org/t/p/w500/p51jczoeCTuniEsvrsmpITuSOM1.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/vFdG30rWHOV0BJUcxslGWeLJ4RK.jpg",
-      "releaseInfo": "1986",
-      "imdbRating": "7.6",
-      "genres": [
-        "Familijny",
-        "Sci-Fi & Fantasy"
-      ]
-    },
-    {
       "id": "tt10332322",
       "type": "series",
       "name": "LEGO City: Miejskie Przygody",
       "posterShape": "poster",
-      "description": "✨ AI Pick: Dzielni policjanci i strażacy dbają o porządek w klockowym mieście!\n\n[Zakończony · 4 sez.] · 🎙️ PL dubbing prawdopodobny · 📺 Netflix\n\nEkipa niesztampowych policjantów i strażaków ma ręce pełne roboty, starając się zachować porządek w ich pełnym zabawy, przyjaźni i zwariowanych psikusów mieście.",
+      "description": "✨ AI Pick: Dynamiczne akcje ratunkowe z klockami LEGO w miejskiej dżungli.\n\n[Zakończony · 4 sez.] · 🎙️ PL dubbing prawdopodobny · 📺 Netflix\n\nEkipa niesztampowych policjantów i strażaków ma ręce pełne roboty, starając się zachować porządek w ich pełnym zabawy, przyjaźni i zwariowanych psikusów mieście.",
       "poster": "https://image.tmdb.org/t/p/w500/6fBhyepVUkIxka9vLGtb3kH6QGf.jpg",
       "background": "https://image.tmdb.org/t/p/w1280/mZW1kOVgsKvkna2f3rE4LiDit6A.jpg",
       "releaseInfo": "2019",
@@ -170,21 +172,19 @@
       ]
     },
     {
-      "id": "tt1055335",
+      "id": "tt2746404",
       "type": "series",
-      "name": "Transformers: Animated",
+      "name": "Baranek Shaun: Sportowiec",
       "posterShape": "poster",
-      "description": "✨ AI Pick: Wielkie roboty bronią Ziemi przed groźnymi Decepticonami w Detroit!\n\n[Zakończony · 3 sez.] · 🔊 PL dubbing lub lektor\n\nZłe Decepticony pojawiły się w Detroit. Dzięki wszechpotężnej Allspark Megatron może go użyć do przekształcenia wszystkich ziemskich robotów w Decepticony. Jednak Optimus Prime i jego Autoboty przybywają i planują powstrzymać Megatrona i je",
-      "poster": "https://image.tmdb.org/t/p/w500/kZkn34WF6AIYlPP2w1iR6g0gcIZ.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/oMSLTx2LcQug67O2OD06lLB0xNS.jpg",
-      "releaseInfo": "2007",
-      "imdbRating": "6.8",
+      "description": "✨ AI Pick: Sportowe emocje i niesamowite igrzyska w wykonaniu ekipy Shauna.\n\n[Zakończony · 1 sez.] · 🎙️ PL dubbing prawdopodobny · 📺 Disney Plus\n\nShaun and friends are abuzz with sporting excitement and decide to stage their own competition on the farm. As tenacious and imaginative as ever, Shaun and friends perform a series of spectacular sporting events in their very own, self-buil",
+      "poster": "https://image.tmdb.org/t/p/w500/zUhpRAYVdYNeRHkJBqkoVY26WUM.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/lOEeQrPlSciLTme3A52wMbqQATw.jpg",
+      "releaseInfo": "2012",
+      "imdbRating": "7.3",
       "genres": [
-        "Akcja i Przygoda",
         "Animacja",
         "Familijny",
-        "Sci-Fi & Fantasy",
-        "Kids"
+        "Komedia"
       ]
     },
     {
@@ -192,7 +192,7 @@
       "type": "series",
       "name": "Wytwórnia filmowa Śpioch",
       "posterShape": "poster",
-      "description": "✨ AI Pick: Niezwykła podróż za kulisy powstawania snów w głowie młodej Riley!\n\n[Miniserial · 4 odc.] · 🎙️ PL dubbing prawdopodobny · 📺 Disney Plus\n\nRiley dorasta i jej wspomnienia wymagają dodatkowej obróbki, więc Radość i reszta emocji wysyłają je do wytwórni snów. A tam znana reżyserka Paula Persimmon stawia czoło koszmarowi: musi nakręcić hit, za prawą rękę mając Xeniego, zadufanego",
+      "description": "✨ AI Pick: Odkryj zakulisowe sekrety dorastania i zwariowane emocje Riley.\n\n[Miniserial · 4 odc.] · 🎙️ PL dubbing prawdopodobny · 📺 Disney Plus\n\nRiley dorasta i jej wspomnienia wymagają dodatkowej obróbki, więc Radość i reszta emocji wysyłają je do wytwórni snów. A tam znana reżyserka Paula Persimmon stawia czoło koszmarowi: musi nakręcić hit, za prawą rękę mając Xeniego, zadufanego",
       "poster": "https://image.tmdb.org/t/p/w500/8oM6MKlW4xtMFkZaghgDBzVSSLF.jpg",
       "background": "https://image.tmdb.org/t/p/w1280/6sHfXN6sCzCcIJa3wwXPIJqFtuI.jpg",
       "releaseInfo": "2024",
@@ -205,36 +205,85 @@
       ]
     },
     {
-      "id": "tt6710836",
+      "id": "tt0404667",
       "type": "series",
-      "name": "Mustang: Duch wolności",
+      "name": "Siedem życzeń",
       "posterShape": "poster",
-      "description": "[Zakończony · 8 sez.] · 🎙️ PL dubbing prawdopodobny · 📺 Netflix\n\nMustang Spirit i odważna dziewczyna imieniem Lucky wspólnie poznają smak przyjaźni, wolności i galopu bez granic. Serial na podstawie filmu nominowanego do Oscara.",
-      "poster": "https://image.tmdb.org/t/p/w500/jRJYUWTH1qyTL0us4dix6wasN0A.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/2boe4RpWbab88pPRIa3iBbU5NvJ.jpg",
-      "releaseInfo": "2017",
-      "imdbRating": "6.5",
+      "description": "[Miniserial · 7 odc.] · 🎙️ Polski oryginał\n\nSerial opowiada o trzynastoletnim chłopcu, który ratuje przed podwórkowymi chuliganami czarnego kota – Rademenesa.\n\nOkazuje się, że nie jest to zwyczajne zwierzę, a mówiący kot. Rademenes, wdzięczny za uratowanie życia, obiecuje spełnić Dar",
+      "poster": "https://image.tmdb.org/t/p/w500/p51jczoeCTuniEsvrsmpITuSOM1.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/vFdG30rWHOV0BJUcxslGWeLJ4RK.jpg",
+      "releaseInfo": "1986",
+      "imdbRating": "7.6",
       "genres": [
-        "Animacja",
-        "Akcja i Przygoda",
         "Familijny",
-        "Western"
+        "Sci-Fi & Fantasy"
       ]
     },
     {
-      "id": "tt0376364",
+      "id": "tt0213363",
       "type": "series",
-      "name": "31 Minutos",
+      "name": "Oggy i karaluchy",
       "posterShape": "poster",
-      "description": "[Zakończony · 4 sez.] · 🔊 PL dubbing lub lektor\n\nProgram skupia się na przygodach ekipy nisko prestiżowego dziennika, gdzie zawsze dzieje się coś niespodziewanego. Ich notatki, choć niektóre są dość śmieszne, inne mają charakter edukacyjny i pozostawiają wiadomość zarówno w sposób wyraźny",
-      "poster": "https://image.tmdb.org/t/p/w500/rI0hXEJFcgRaigCWGEuqEXQvOjY.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/ooFdkopLCwPp42zymuM9syg8M22.jpg",
-      "releaseInfo": "2003",
-      "imdbRating": "9.1",
+      "description": "[W trakcie · 8 sez.] · 🎙️ PL dubbing prawdopodobny · 📺 Rakuten TV\n\nNiezwykle zabawna opowieść o Oggy'm, który jest spokojnym, grubym kotem. Marzy on o leżeniu na swojej różowej poduszce i oglądaniu zabawnych programów w telewizji. Niestesty w idylli przeszkadza mu trzech rozrabiajacych w jego domku karaluc",
+      "poster": "https://image.tmdb.org/t/p/w500/lTMXcC62uabRzDDWQyWcz1AbsLm.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/fVO7r9tAnauny8DAqbetlQ1tVtu.jpg",
+      "releaseInfo": "1999",
+      "imdbRating": "7.5",
+      "genres": [
+        "Animacja",
+        "Komedia",
+        "Familijny",
+        "Akcja i Przygoda",
+        "Sci-Fi & Fantasy"
+      ]
+    },
+    {
+      "id": "tt0165019",
+      "type": "series",
+      "name": "Goście",
+      "posterShape": "poster",
+      "description": "[Miniserial · 15 odc.] · 🔊 PL dubbing lub lektor · 📺 CDA Premium\n\nW roku 2484 Ziemi grozi zagłada - w stronę naszej planety pędzi meteoryt. Pomysłów na zatrzymanie zniszczenia jest wiele, a jednak żaden z nich nie ma większych szans powodzenia. W końcu przyjęta zostaje koncepcja prof. Richarda, wyznawcy i",
+      "poster": "https://image.tmdb.org/t/p/w500/dY0e2zKHhgwOmp21QlGOAu8YgFu.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/aM8wGH0RDVEQZKR0QiPyuOPy42i.jpg",
+      "releaseInfo": "1983",
+      "imdbRating": "8.2",
+      "genres": [
+        "Sci-Fi & Fantasy",
+        "Familijny",
+        "Komedia"
+      ]
+    },
+    {
+      "id": "tt1415889",
+      "type": "series",
+      "name": "Powodzenia Charlie",
+      "posterShape": "poster",
+      "description": "[Zakończony · 4 sez.] · 🎙️ PL dubbing prawdopodobny · 📺 Disney Plus, Polsat Box Go\n\nThe Duncans a European-American family in Colorado is adjusting to the surprise birth of their fourth child, Charlie. When parents Amy and Bob return to work they put their latest addition in the care of her three older siblings, PJ, Teddy,",
+      "poster": "https://image.tmdb.org/t/p/w500/cyYwkXW1vd3YpiFVlb7y0hgIzuu.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/u1jUHmL3oKM48HVGmwrscdRK5hy.jpg",
+      "releaseInfo": "2010",
+      "imdbRating": "7.1",
       "genres": [
         "Komedia",
-        "Kids",
-        "Familijny"
+        "Familijny",
+        "Kids"
+      ]
+    },
+    {
+      "id": "tt0092383",
+      "type": "series",
+      "name": "The Storyteller",
+      "posterShape": "poster",
+      "description": "[Miniserial · 9 odc.] · 📝 PL lektor lub napisy · 📺 Plex\n\nThe Storyteller, aided by his cynical dog, narrates classic folk tales, fables, and legends.",
+      "poster": "https://image.tmdb.org/t/p/w500/4zyfBsIxQfEK0RcfJvwXgHTKqfn.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/celzfQGiEaOLzZaGPYrO3fP2ogX.jpg",
+      "releaseInfo": "1988",
+      "imdbRating": "8.8",
+      "genres": [
+        "Akcja i Przygoda",
+        "Familijny",
+        "Sci-Fi & Fantasy",
+        "Dramat"
       ]
     },
     {
@@ -257,53 +306,51 @@
       ]
     },
     {
-      "id": "tt0092383",
+      "id": "tt0376364",
       "type": "series",
-      "name": "The Storyteller",
+      "name": "31 Minutos",
       "posterShape": "poster",
-      "description": "[Miniserial · 9 odc.] · 📝 PL lektor lub napisy · 📺 Plex\n\nThe Storyteller, aided by his cynical dog, narrates classic folk tales, fables, and legends.",
-      "poster": "https://image.tmdb.org/t/p/w500/4zyfBsIxQfEK0RcfJvwXgHTKqfn.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/celzfQGiEaOLzZaGPYrO3fP2ogX.jpg",
-      "releaseInfo": "1988",
-      "imdbRating": "8.8",
+      "description": "[Zakończony · 4 sez.] · 🔊 PL dubbing lub lektor\n\nProgram skupia się na przygodach ekipy nisko prestiżowego dziennika, gdzie zawsze dzieje się coś niespodziewanego. Ich notatki, choć niektóre są dość śmieszne, inne mają charakter edukacyjny i pozostawiają wiadomość zarówno w sposób wyraźny",
+      "poster": "https://image.tmdb.org/t/p/w500/rI0hXEJFcgRaigCWGEuqEXQvOjY.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/ooFdkopLCwPp42zymuM9syg8M22.jpg",
+      "releaseInfo": "2003",
+      "imdbRating": "9.1",
       "genres": [
-        "Akcja i Przygoda",
-        "Familijny",
-        "Sci-Fi & Fantasy",
-        "Dramat"
+        "Komedia",
+        "Kids",
+        "Familijny"
       ]
     },
     {
-      "id": "tt0220880",
+      "id": "tt0112174",
       "type": "series",
-      "name": "Chojrak - tchórzliwy pies",
+      "name": "Dwa światy",
       "posterShape": "poster",
-      "description": "[Zakończony · 4 sez.] · 🎙️ PL dubbing prawdopodobny · 📺 HBO Max\n\nChojrak został porzucony jeszcze jako szczenię. Znalazła go Muriel, mieszkająca w Kansas wraz z mężem Eustachym. Pies ma strzec domu, jednak jest to bardzo tchórzliwe zwierzę, dlatego zadanie staje się o wiele trudniejsze. Pomagaja mu jego",
-      "poster": "https://image.tmdb.org/t/p/w500/naMNYKydBlNKdWCVl5VkJUhFOr.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/dugFpakDXxjDjEUloukNqAx3cjK.jpg",
-      "releaseInfo": "1999",
+      "description": "[Zakończony · 2 sez.] · 🔊 PL dubbing lub lektor · 📺 TVP\n\nPodczas wycieczki w Góry Błękitne Paul Reynolds trafia przypadkiem do równoległego świata przypominającego średniowieczną Europę, gdzie mierzy się z mistrzami magii.",
+      "poster": "https://image.tmdb.org/t/p/w500/loc9hb3ybciLZNmDzvWMJSFmJ0E.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/3PmwAKpsZuJErjGkVP5BqvYVNP.jpg",
+      "releaseInfo": "1995",
+      "imdbRating": "8.1",
+      "genres": [
+        "Familijny",
+        "Sci-Fi & Fantasy",
+        "Akcja i Przygoda"
+      ]
+    },
+    {
+      "id": "tt0286336",
+      "type": "series",
+      "name": "Zwierzęta z Zielonego Lasu",
+      "posterShape": "poster",
+      "description": "[Zakończony · 3 sez.] · 🔊 PL dubbing lub lektor\n\nSerial opowiada o grupie zwierząt, które początkowo zamieszkiwały Zielony las. Niestety, pewnego razu w lesie pojawili się ludzie, którzy zaczęli go karczować. Zwierzęta zebrały się w tej sprawie na naradę i zdecydowały, za radą Ropucha, że",
+      "poster": "https://image.tmdb.org/t/p/w500/mD6NVPlTolu7iCGzvnNw13wVDXV.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/oWPi1aZUpjJLEX9vxz0FFtTjOI2.jpg",
+      "releaseInfo": "1993",
       "imdbRating": "8.3",
       "genres": [
-        "Animacja",
         "Familijny",
-        "Sci-Fi & Fantasy",
-        "Komedia",
+        "Animacja",
         "Kids"
-      ]
-    },
-    {
-      "id": "tt0433735",
-      "type": "series",
-      "name": "Rodzina zastępcza Plus",
-      "posterShape": "poster",
-      "description": "[W trakcie · 12 sez.] · 🎙️ Polski oryginał\n\nRodzina zastępcza to serial, który opowiada o życiu typowej polskiej rodziny. Mówi on o losach rodziców, którzy muszą uporać się z siódemką dzieci. Jacek- inżynier, człowiek z trudnym i ciężkim charakterem, który pragnie tylko świętego spok",
-      "poster": "https://image.tmdb.org/t/p/w500/hy3xZqSa2tZDppS7U8P9ZU5Ddte.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/ep464sCEgTB39Atp0jBet7GE6yM.jpg",
-      "releaseInfo": "2004",
-      "imdbRating": "5.5",
-      "genres": [
-        "Komedia",
-        "Familijny"
       ]
     },
     {
@@ -338,67 +385,21 @@
       ]
     },
     {
-      "id": "tt0286336",
+      "id": "tt1055335",
       "type": "series",
-      "name": "Zwierzęta z Zielonego Lasu",
+      "name": "Transformers: Animated",
       "posterShape": "poster",
-      "description": "[Zakończony · 3 sez.] · 🔊 PL dubbing lub lektor\n\nSerial opowiada o grupie zwierząt, które początkowo zamieszkiwały Zielony las. Niestety, pewnego razu w lesie pojawili się ludzie, którzy zaczęli go karczować. Zwierzęta zebrały się w tej sprawie na naradę i zdecydowały, za radą Ropucha, że",
-      "poster": "https://image.tmdb.org/t/p/w500/mD6NVPlTolu7iCGzvnNw13wVDXV.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/oWPi1aZUpjJLEX9vxz0FFtTjOI2.jpg",
-      "releaseInfo": "1993",
-      "imdbRating": "8.3",
+      "description": "[Zakończony · 3 sez.] · 🔊 PL dubbing lub lektor\n\nZłe Decepticony pojawiły się w Detroit. Dzięki wszechpotężnej Allspark Megatron może go użyć do przekształcenia wszystkich ziemskich robotów w Decepticony. Jednak Optimus Prime i jego Autoboty przybywają i planują powstrzymać Megatrona i je",
+      "poster": "https://image.tmdb.org/t/p/w500/kZkn34WF6AIYlPP2w1iR6g0gcIZ.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/oMSLTx2LcQug67O2OD06lLB0xNS.jpg",
+      "releaseInfo": "2007",
+      "imdbRating": "6.8",
       "genres": [
+        "Akcja i Przygoda",
+        "Animacja",
         "Familijny",
-        "Animacja",
-        "Kids"
-      ]
-    },
-    {
-      "id": "tt0284736",
-      "type": "series",
-      "name": "Były sobie Ameryki",
-      "posterShape": "poster",
-      "description": "[Zakończony · 1 sez.] · 🔊 PL dubbing lub lektor\n\nW serii „Były sobie Ameryki” Mistrz opowiada o pierwszych mieszkańcach obu Ameryk. Zabiera dzieci w podróż po preriach, do indiańskich wiosek, odwiedza z nimi „złote miasta”. Młodzi widzowie poznają Azteków, Majów i Inków. Dowiadują się, w",
-      "poster": "https://image.tmdb.org/t/p/w500/ah2rqHUJMVa4lHgQMCyJpPeU8aW.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/1s2EoHBCK409CzDaI5LZ1AtMqRA.jpg",
-      "releaseInfo": "1992",
-      "imdbRating": "7.4",
-      "genres": [
-        "Animacja",
-        "Dokumentalny",
-        "Familijny"
-      ]
-    },
-    {
-      "id": "tt13634444",
-      "type": "series",
-      "name": "Pixar Popcorn",
-      "posterShape": "poster",
-      "description": "[Miniserial · 10 odc.] · 🎙️ PL dubbing prawdopodobny · 📺 Disney Plus\n\nPixarowa przekąska! Oto nowa seria animacji z ulubionymi bohaterami.",
-      "poster": "https://image.tmdb.org/t/p/w500/pRpwcEKPvsj0WKbhrowQbyy4bIg.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/20vaL9s1GfZqgA7Ty1JrDqK58qX.jpg",
-      "releaseInfo": "2021",
-      "imdbRating": "6.5",
-      "genres": [
-        "Animacja",
-        "Komedia",
-        "Familijny"
-      ]
-    },
-    {
-      "id": "tt0165019",
-      "type": "series",
-      "name": "Goście",
-      "posterShape": "poster",
-      "description": "[Miniserial · 15 odc.] · 🔊 PL dubbing lub lektor · 📺 CDA Premium\n\nW roku 2484 Ziemi grozi zagłada - w stronę naszej planety pędzi meteoryt. Pomysłów na zatrzymanie zniszczenia jest wiele, a jednak żaden z nich nie ma większych szans powodzenia. W końcu przyjęta zostaje koncepcja prof. Richarda, wyznawcy i",
-      "poster": "https://image.tmdb.org/t/p/w500/dY0e2zKHhgwOmp21QlGOAu8YgFu.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/aM8wGH0RDVEQZKR0QiPyuOPy42i.jpg",
-      "releaseInfo": "1983",
-      "imdbRating": "8.2",
-      "genres": [
         "Sci-Fi & Fantasy",
-        "Familijny",
-        "Komedia"
+        "Kids"
       ]
     },
     {
@@ -411,21 +412,6 @@
       "background": "https://image.tmdb.org/t/p/w1280/cAXMljCbVw0hruBPJYRoIRKfjDN.jpg",
       "releaseInfo": "2019",
       "imdbRating": "6.4",
-      "genres": [
-        "Komedia",
-        "Familijny"
-      ]
-    },
-    {
-      "id": "tt1252374",
-      "type": "series",
-      "name": "Słoneczna Sonny",
-      "posterShape": "poster",
-      "description": "[Anulowany · 2 sez.] · 🔊 PL dubbing lub lektor · 📺 Disney Plus\n\nSONNY wygrywa ogólnokrajowy konkurs talentów i weźmie udział w popularnym serialu telewizyjnym „Z innej beczki”. Wraz ze swoją mamą Connie wyprowadza się z Wisconsin i przygotowuje się do nowego rozdziału w swoim życiu. Serial „Słoneczna So",
-      "poster": "https://image.tmdb.org/t/p/w500/2i7gZYvhaBlG8FHcljeonYLCvdR.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/edkpfJLutoFxmf0qwGE4rqWCVRZ.jpg",
-      "releaseInfo": "2009",
-      "imdbRating": "6.1",
       "genres": [
         "Komedia",
         "Familijny"

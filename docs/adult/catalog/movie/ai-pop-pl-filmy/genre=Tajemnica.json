@@ -5,7 +5,7 @@
       "type": "movie",
       "name": "Siedem",
       "posterShape": "poster",
-      "description": "✨ AI Pick: Mroczny, genialny thriller kryminalny o zepsuciu świata i bezwzględnych konsekwencjach zbrodni.\n\nOdchodzący na emeryturę stary policyjny wyga William Somerset ma przekazać swoje obowiązki młodemu detektywowi Davidovi Millsowi. Różni ich wszystko: spokój, rozsądek, zmęczenie życiem i zawodem Somerseta kontrastuje z energią, porywczością",
+      "description": "✨ AI Pick: Mroczny i gęsty thriller detektywistyczny z genialnym budowaniem napięcia i tragicznym finałem.\n\nOdchodzący na emeryturę stary policyjny wyga William Somerset ma przekazać swoje obowiązki młodemu detektywowi Davidovi Millsowi. Różni ich wszystko: spokój, rozsądek, zmęczenie życiem i zawodem Somerseta kontrastuje z energią, porywczością",
       "poster": "https://image.tmdb.org/t/p/w500/jKstsinBR4nXRzmOItLjmpt9CQ4.jpg",
       "background": "https://image.tmdb.org/t/p/w1280/jwBs4djVIe9Kz3Vu9rsI9aEEKWU.jpg",
       "releaseInfo": "1995",
@@ -21,7 +21,7 @@
       "type": "movie",
       "name": "Batman",
       "posterShape": "poster",
-      "description": "✨ AI Pick: Mroczna, detektywistyczna opowieść o korupcji, zgnilizny miasta i moralnym zagubieniu.\n\nDwa lata pod postacią Batmana i strach w sercach kryminalistów sprawiły, że Bruce Wayne ujrzał najmroczniejsze oblicze Gotham City. Mając u boku jedynie garstkę zaufanych sojuszników - w tym Alfreda Pennywortha i porucznika Jamesa Gordona -",
+      "description": "✨ AI Pick: Mroczny i brutalny thriller kryminalny przedstawiający skorumpowane miasto bez złudzeń.\n\nDwa lata pod postacią Batmana i strach w sercach kryminalistów sprawiły, że Bruce Wayne ujrzał najmroczniejsze oblicze Gotham City. Mając u boku jedynie garstkę zaufanych sojuszników - w tym Alfreda Pennywortha i porucznika Jamesa Gordona -",
       "poster": "https://image.tmdb.org/t/p/w500/qpqCvFzHH8GfAteK4pkuT4Hwlhi.jpg",
       "background": "https://image.tmdb.org/t/p/w1280/rvtdN5XkWAfGX6xDuPL6yYS2seK.jpg",
       "releaseInfo": "2022",
@@ -146,6 +146,21 @@
       ]
     },
     {
+      "id": "tt27543632",
+      "type": "movie",
+      "name": "Pomoc domowa",
+      "posterShape": "poster",
+      "description": "Milli ma za sobą niełatwą przeszłość, więc to czego dziś szuka, to spokojna przystań z dala od zgiełku i potencjalnych kłopotów. Chętnie więc zatrudnia się jako pomoc domowa w wielkim domu bogatego małżeństwa Winchesterów. Sprząta, gotuje,",
+      "poster": "https://image.tmdb.org/t/p/w500/dBrHjS0OyjuYX09EqVxGTzVe2LV.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/zTnAnYIn0Iv3cn0ZHlzLhou3ybm.jpg",
+      "releaseInfo": "2025",
+      "imdbRating": "6.7",
+      "genres": [
+        "Tajemnica",
+        "Thriller"
+      ]
+    },
+    {
       "id": "tt0120663",
       "type": "movie",
       "name": "Oczy szeroko zamknięte",
@@ -162,18 +177,19 @@
       ]
     },
     {
-      "id": "tt27543632",
+      "id": "tt32565993",
       "type": "movie",
-      "name": "Pomoc domowa",
+      "name": "Sprawiedliwość owiec",
       "posterShape": "poster",
-      "description": "Milli ma za sobą niełatwą przeszłość, więc to czego dziś szuka, to spokojna przystań z dala od zgiełku i potencjalnych kłopotów. Chętnie więc zatrudnia się jako pomoc domowa w wielkim domu bogatego małżeństwa Winchesterów. Sprząta, gotuje,",
-      "poster": "https://image.tmdb.org/t/p/w500/dBrHjS0OyjuYX09EqVxGTzVe2LV.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/zTnAnYIn0Iv3cn0ZHlzLhou3ybm.jpg",
-      "releaseInfo": "2025",
-      "imdbRating": "6.7",
+      "description": "George Hardy, pasterz, kocha swoje owce i hoduje je wyłącznie dla ich wełny. Każdego wieczoru czyta im na głos kryminał, udając, że owce nie potrafią go zrozumieć, nigdy nie podejrzewając, że nie tylko rozumieją, ale po lekturze przez długi",
+      "poster": "https://image.tmdb.org/t/p/w500/sy2BxTT8vUF0x0hrsPzNBiCNSB8.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/g6uEVedSBXsZ3QuXKP4WDCeSsOy.jpg",
+      "releaseInfo": "2026",
+      "imdbRating": "7.3",
       "genres": [
+        "Komedia",
         "Tajemnica",
-        "Thriller"
+        "Familijny"
       ]
     },
     {
@@ -193,21 +209,6 @@
       ]
     },
     {
-      "id": "tt26581740",
-      "type": "movie",
-      "name": "Zniknięcia",
-      "posterShape": "poster",
-      "description": "Dzieci z jednej klasy, poza jednym chłopcem, tajemniczo przepadają bez wieści tej samej nocy. Rozpoczyna się śledztwo, które szybko odmienia życie ich nauczycielki, Justine Gandy w koszmar. Społeczność miasteczka odwraca się od niej, a dyre",
-      "poster": "https://image.tmdb.org/t/p/w500/fr5qImekooiYvI3VYijy6cRvcPF.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/8VyTWJrNEyV2MTWvniDVp0MpOAe.jpg",
-      "releaseInfo": "2025",
-      "imdbRating": "7.4",
-      "genres": [
-        "Horror",
-        "Tajemnica"
-      ]
-    },
-    {
       "id": "tt8946378",
       "type": "movie",
       "name": "Na noże",
@@ -221,22 +222,6 @@
         "Komedia",
         "Kryminał",
         "Tajemnica"
-      ]
-    },
-    {
-      "id": "tt32565993",
-      "type": "movie",
-      "name": "Sprawiedliwość owiec",
-      "posterShape": "poster",
-      "description": "George Hardy, pasterz, kocha swoje owce i hoduje je wyłącznie dla ich wełny. Każdego wieczoru czyta im na głos kryminał, udając, że owce nie potrafią go zrozumieć, nigdy nie podejrzewając, że nie tylko rozumieją, ale po lekturze przez długi",
-      "poster": "https://image.tmdb.org/t/p/w500/sy2BxTT8vUF0x0hrsPzNBiCNSB8.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/g6uEVedSBXsZ3QuXKP4WDCeSsOy.jpg",
-      "releaseInfo": "2026",
-      "imdbRating": "7.3",
-      "genres": [
-        "Komedia",
-        "Tajemnica",
-        "Familijny"
       ]
     }
   ]

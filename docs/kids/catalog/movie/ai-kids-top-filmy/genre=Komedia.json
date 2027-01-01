@@ -1,11 +1,96 @@
 {
   "metas": [
     {
+      "id": "tt2850386",
+      "type": "movie",
+      "name": "Krudowie 2: Nowa era",
+      "posterShape": "poster",
+      "description": "✨ AI Pick: Prehistoryczna rodzina Krudów rusza w kolejną zwariowaną i pełną przygód podróż!\n\n🎙️ PL dubbing prawdopodobny · 📺 Amazon Prime Video, SkyShowtime, Polsat Box Go\n\nPierwsza prehistoryczna rodzina jest gotowa na kolejną niezapomnianą przygodę! Krudowie przeżyli bestie z kłami, klęski żywiołowe, a nawet młodą miłość, jednak teraz muszą stawić czoła jeszcze większemu wyzwaniu: kolejnej rodzinie! W poszuk",
+      "poster": "https://image.tmdb.org/t/p/w500/rbp1xIeKQGbocG5JR567sIDBAux.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/ytTQoYkdpsgtfDWrNFCei8Mfbxu.jpg",
+      "releaseInfo": "2020",
+      "imdbRating": "6.9",
+      "genres": [
+        "Animacja",
+        "Familijny",
+        "Przygodowy",
+        "Fantasy",
+        "Komedia"
+      ]
+    },
+    {
+      "id": "tt0312004",
+      "type": "movie",
+      "name": "Wallace i Gromit: Klątwa królika",
+      "posterShape": "poster",
+      "description": "✨ AI Pick: Mistrzowska animacja o przygodach miłośnika sera Wallace'a i jego wiernego psa.\n\n🎙️ PL dubbing prawdopodobny · 📺 Apple TV Store, YouTube, Amazon Video\n\nMiłośnik sera i krakersów Wallace (Peter Sallis) i jego wierny pies Gromit - uwielbiana przez widzów para z nagrodzonych Oskarem animowanych filmów studia Aardaman z serii \"Wallace & Gromit\" wystąpili w pełnometrażowej komedii w reżyserii N",
+      "poster": "https://image.tmdb.org/t/p/w500/hsaET4caB1GbubyHIBg366sge4u.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/Aqvtwgu1G4eEwIf8nSIxiCN5ewC.jpg",
+      "releaseInfo": "2005",
+      "imdbRating": "7.5",
+      "genres": [
+        "Przygodowy",
+        "Animacja",
+        "Komedia",
+        "Familijny"
+      ]
+    },
+    {
+      "id": "tt0108037",
+      "type": "movie",
+      "name": "Amatorzy sportu",
+      "posterShape": "poster",
+      "description": "✨ AI Pick: Ciepła komedia familijna o marzeniach małego chłopca pragnącego grać w bejsbol.\n\n🔊 PL dubbing lub lektor · 📺 Apple TV Store, YouTube, Amazon Video\n\nPołudniowa Kalifornia, lata 50. XX w. Nastoletni Scotty marzy, by nauczyć się grać w bejsbol. Właśnie przeprowadził się do nowego miasta. Poznaje tam kilku rówieśników i dołącza do ich drużyny.",
+      "poster": "https://image.tmdb.org/t/p/w500/7PYqz0viEuW8qTvuGinUMjDWMnj.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/wjxyKpUAZu6OVbKx9krhgI9KMl2.jpg",
+      "releaseInfo": "1993",
+      "imdbRating": "7.8",
+      "genres": [
+        "Familijny",
+        "Komedia",
+        "Dramat"
+      ]
+    },
+    {
+      "id": "tt10954718",
+      "type": "movie",
+      "name": "Dog Man",
+      "posterShape": "poster",
+      "description": "✨ AI Pick: Dog Man to zwariowana misja i mnóstwo śmiechu w zupełnie nowej, szalonej animacji.\n\n🎙️ PL dubbing prawdopodobny · 📺 CANAL+, Apple TV Store, Player\n\nPierwsza misja Dog Mana to od razu skok na szaloną wodę, bo Dog Man musi powstrzymać niecne plany kociego superzłoczyńcy Petey’a, którego najnowszym planem jest sklonowanie samego siebie do postaci Lil Peteya, po to by podwoić swoją zdolnoś",
+      "poster": "https://image.tmdb.org/t/p/w500/8i7NqdP8bdiEDIUqnOslBbuBIFr.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/iXU87IdtNsYt7n6OigPJBDdbFf1.jpg",
+      "releaseInfo": "2025",
+      "imdbRating": "6.2",
+      "genres": [
+        "Familijny",
+        "Komedia",
+        "Przygodowy",
+        "Animacja",
+        "Akcja"
+      ]
+    },
+    {
+      "id": "tt5851904",
+      "type": "movie",
+      "name": "Wielki zły lis i inne opowieści",
+      "posterShape": "poster",
+      "description": "✨ AI Pick: Urocze i bardzo zabawne opowieści o zwierzakach przeżywających wielkie przygody.\n\n🎙️ PL dubbing prawdopodobny · 📺 CDA Premium, Polsat Box Go\n\nTrzy historie, w których zwierzęta gospodarcze przeżywają niezwykle przygody.",
+      "poster": "https://image.tmdb.org/t/p/w500/opduaXaTUpekvNUkLE7ccXfYmBb.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/xte6dUGLvFss0ZJIau9avtrfTQR.jpg",
+      "releaseInfo": "2017",
+      "imdbRating": "7.4",
+      "genres": [
+        "Familijny",
+        "Animacja",
+        "Komedia"
+      ]
+    },
+    {
       "id": "tt5814534",
       "type": "movie",
       "name": "Tajni i fajni",
       "posterShape": "poster",
-      "description": "✨ AI Pick: Superagenci, zwariowane gadżety i masa śmiechu w dynamicznej animacji szpiegowskiej.\n\n🎙️ PL dubbing prawdopodobny · 📺 Disney Plus, YouTube, Player\n\nSuperagent Lance Sterling (Will Smith) i naukowiec Walter Beckett (Tom Holland) są niemal dokładnymi przeciwieństwami. Lance jest pewny siebie, elegancki i obyty. Walter natomiast nie jest zbyt kontaktowy, ale nadrabia to sprytem i inwencją",
+      "description": "✨ AI Pick: Kapitalny duet tajnego agenta i genialnego naukowca w dynamicznej, zabawnej akcji.\n\n🎙️ PL dubbing prawdopodobny · 📺 Disney Plus, YouTube, Player\n\nSuperagent Lance Sterling (Will Smith) i naukowiec Walter Beckett (Tom Holland) są niemal dokładnymi przeciwieństwami. Lance jest pewny siebie, elegancki i obyty. Walter natomiast nie jest zbyt kontaktowy, ale nadrabia to sprytem i inwencją",
       "poster": "https://image.tmdb.org/t/p/w500/p8xbwRTrCtcKHR9nSfjAQuDIoUN.jpg",
       "background": "https://image.tmdb.org/t/p/w1280/uG1v9Hk1XKICd6IJChRR20mBh8i.jpg",
       "releaseInfo": "2019",
@@ -23,7 +108,7 @@
       "type": "movie",
       "name": "Droga do El Dorado",
       "posterShape": "poster",
-      "description": "✨ AI Pick: Złote miasto, sprytni poszukiwacze przygód i mnóstwo humoru w stylu klasycznego kina akcji.\n\n🎙️ PL dubbing prawdopodobny · 📺 Apple TV Store, YouTube, Amazon Video\n\nW ręce dwóch drobnych rzezimieszków wpada mapa, wytyczająca drogę do El Dorado - legendarnego Miasta Złota. Tulio i Miguel wierzą, że dzięki niej zsykają sławę i bogactwo, nie zdają sobie sprawy jak trudne czeka ich zadanie. Przyjdzie im po",
+      "description": "✨ AI Pick: Legendarna wyprawa dwójki spryciarzy po skarby zaginionego Miasta Złota.\n\n🎙️ PL dubbing prawdopodobny · 📺 Apple TV Store, YouTube, Amazon Video\n\nW ręce dwóch drobnych rzezimieszków wpada mapa, wytyczająca drogę do El Dorado - legendarnego Miasta Złota. Tulio i Miguel wierzą, że dzięki niej zsykają sławę i bogactwo, nie zdają sobie sprawy jak trudne czeka ich zadanie. Przyjdzie im po",
       "poster": "https://image.tmdb.org/t/p/w500/iv4ph9qA9ySsBQq1FQ3h2X3D0WM.jpg",
       "background": "https://image.tmdb.org/t/p/w1280/ciM5RFsBoWEj0tbwJy42Hr76iRd.jpg",
       "releaseInfo": "2000",
@@ -34,91 +119,6 @@
         "Animacja",
         "Komedia",
         "Fantasy"
-      ]
-    },
-    {
-      "id": "tt0312004",
-      "type": "movie",
-      "name": "Wallace i Gromit: Klątwa królika",
-      "posterShape": "poster",
-      "description": "✨ AI Pick: Niezwykłe wynalazki i mnóstwo brytyjskiego humoru w starciu z gigantycznym królikiem.\n\n🎙️ PL dubbing prawdopodobny · 📺 Apple TV Store, YouTube, Amazon Video\n\nMiłośnik sera i krakersów Wallace (Peter Sallis) i jego wierny pies Gromit - uwielbiana przez widzów para z nagrodzonych Oskarem animowanych filmów studia Aardaman z serii \"Wallace & Gromit\" wystąpili w pełnometrażowej komedii w reżyserii N",
-      "poster": "https://image.tmdb.org/t/p/w500/hsaET4caB1GbubyHIBg366sge4u.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/Aqvtwgu1G4eEwIf8nSIxiCN5ewC.jpg",
-      "releaseInfo": "2005",
-      "imdbRating": "7.5",
-      "genres": [
-        "Przygodowy",
-        "Animacja",
-        "Komedia",
-        "Familijny"
-      ]
-    },
-    {
-      "id": "tt2850386",
-      "type": "movie",
-      "name": "Krudowie 2: Nowa era",
-      "posterShape": "poster",
-      "description": "✨ AI Pick: Przezabawna rodzina jaskiniowców stawia czoła nowym, technologicznym wyzwaniom.\n\n🎙️ PL dubbing prawdopodobny · 📺 Amazon Prime Video, SkyShowtime, Polsat Box Go\n\nPierwsza prehistoryczna rodzina jest gotowa na kolejną niezapomnianą przygodę! Krudowie przeżyli bestie z kłami, klęski żywiołowe, a nawet młodą miłość, jednak teraz muszą stawić czoła jeszcze większemu wyzwaniu: kolejnej rodzinie! W poszuk",
-      "poster": "https://image.tmdb.org/t/p/w500/rbp1xIeKQGbocG5JR567sIDBAux.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/ytTQoYkdpsgtfDWrNFCei8Mfbxu.jpg",
-      "releaseInfo": "2020",
-      "imdbRating": "6.9",
-      "genres": [
-        "Animacja",
-        "Familijny",
-        "Przygodowy",
-        "Fantasy",
-        "Komedia"
-      ]
-    },
-    {
-      "id": "tt6324278",
-      "type": "movie",
-      "name": "O Yeti!",
-      "posterShape": "poster",
-      "description": "✨ AI Pick: Śnieżna, wzruszająca wyprawa z młodym Yeti na sam szczyt Mount Everestu.\n\n🎙️ PL dubbing prawdopodobny · 📺 Netflix, SkyShowtime, Sky Showtime Amazon Channel\n\nPrzed nami niezwykła przygoda – wprost z tłocznych ulic Szanghaju trafimy w zapierające dech w piersiach krajobrazy Himalajów. Kiedy nastolatka Yi spotyka młodego Yeti na dachu apartamentowca, w którym mieszka, ona i jej psotni przyjaciele",
-      "poster": "https://image.tmdb.org/t/p/w500/6mdnM4KKEQkzqa7cl3q3E3cEO6Y.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/jXk3ZMq7n4ugOqKYq0CtMn3gia8.jpg",
-      "releaseInfo": "2019",
-      "imdbRating": "7.0",
-      "genres": [
-        "Familijny",
-        "Animacja",
-        "Przygodowy",
-        "Komedia",
-        "Fantasy"
-      ]
-    },
-    {
-      "id": "tt0108037",
-      "type": "movie",
-      "name": "Amatorzy sportu",
-      "posterShape": "poster",
-      "description": "✨ AI Pick: Kultowy film o paczce chłopaków, wakacyjnej przyjaźni i wielkiej pasji do sportu.\n\n🔊 PL dubbing lub lektor · 📺 Apple TV Store, YouTube, Amazon Video\n\nPołudniowa Kalifornia, lata 50. XX w. Nastoletni Scotty marzy, by nauczyć się grać w bejsbol. Właśnie przeprowadził się do nowego miasta. Poznaje tam kilku rówieśników i dołącza do ich drużyny.",
-      "poster": "https://image.tmdb.org/t/p/w500/7PYqz0viEuW8qTvuGinUMjDWMnj.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/wjxyKpUAZu6OVbKx9krhgI9KMl2.jpg",
-      "releaseInfo": "1993",
-      "imdbRating": "7.8",
-      "genres": [
-        "Familijny",
-        "Komedia",
-        "Dramat"
-      ]
-    },
-    {
-      "id": "tt5851904",
-      "type": "movie",
-      "name": "Wielki zły lis i inne opowieści",
-      "posterShape": "poster",
-      "description": "🎙️ PL dubbing prawdopodobny · 📺 CDA Premium, Polsat Box Go\n\nTrzy historie, w których zwierzęta gospodarcze przeżywają niezwykle przygody.",
-      "poster": "https://image.tmdb.org/t/p/w500/opduaXaTUpekvNUkLE7ccXfYmBb.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/xte6dUGLvFss0ZJIau9avtrfTQR.jpg",
-      "releaseInfo": "2017",
-      "imdbRating": "7.4",
-      "genres": [
-        "Familijny",
-        "Animacja",
-        "Komedia"
       ]
     },
     {
@@ -160,38 +160,20 @@
       ]
     },
     {
-      "id": "tt4717798",
+      "id": "tt3411444",
       "type": "movie",
-      "name": "Scooby-Doo i Kiss: Straszenie na scenie",
+      "name": "Fernando",
       "posterShape": "poster",
-      "description": "🎙️ PL dubbing prawdopodobny · 📺 Apple TV Store, Amazon Video, CHILI\n\nPrzygotuj się na mocne brzmienie! Scooby-Doo i Brygada Detektywów staje na scenie u boku legendarnej grupy rockowej Kiss w zupełnie nowej przygodzie nie-z-tego-świata! Dołącz do detektywów w Świecie Kiss – parku rozrywki dla fanów grupy – i",
-      "poster": "https://image.tmdb.org/t/p/w500/nTkQZPXZl9yx3tfPS9TSDZBdhHC.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/asiuMK2TcJGhbcn2dvHF2nLqpqw.jpg",
-      "releaseInfo": "2015",
-      "imdbRating": "6.4",
-      "genres": [
-        "Familijny",
-        "Animacja",
-        "Komedia",
-        "Tajemnica",
-        "Fantasy"
-      ]
-    },
-    {
-      "id": "tt2235542",
-      "type": "movie",
-      "name": "Scooby-Doo: Wielka draka wilkołaka",
-      "posterShape": "poster",
-      "description": "🎙️ PL dubbing prawdopodobny · 📺 Apple TV Store, Amazon Video, Rakuten TV\n\nNajnowsza opowieść o losach czteronożnego bohatera rozgrywa się w… cyrku. Tutaj Tajemniczej Spółki jeszcze nie było! Scooby-Doo wraz ze swoją wierną, nieustraszoną drużyną stara się rozwikłać zagadkę tajemniczego wilkołaka, który nawiedza a",
-      "poster": "https://image.tmdb.org/t/p/w500/8B140s7kPBy4FgEVP4mo5llGaE2.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/e4FPEArBE5sChp2ZGBgxP7UdsXL.jpg",
-      "releaseInfo": "2012",
+      "description": "🎙️ PL dubbing prawdopodobny · 📺 Disney Plus, Apple TV Store, YouTube\n\nFernando jest młodym byczkiem niepodobnym do innych – zamiast walczyć, woli bowiem leżeć pod drzewem i wąchać kwiatki. Pewnego dnia pięciu mężczyzn poszukuje najwaleczniejszego i najodważniejszego byka, który weźmie udział w walkach w Madry",
+      "poster": "https://image.tmdb.org/t/p/w500/9FK1cwIYrT3CfBlbJQTkRp0rflG.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/sTOhZruocNubL0HxjvdouwCEL9I.jpg",
+      "releaseInfo": "2017",
       "imdbRating": "6.7",
       "genres": [
-        "Familijny",
         "Animacja",
-        "Komedia",
-        "Tajemnica"
+        "Familijny",
+        "Przygodowy",
+        "Komedia"
       ]
     },
     {
@@ -230,25 +212,6 @@
       ]
     },
     {
-      "id": "tt5257726",
-      "type": "movie",
-      "name": "Hej Arnold! W dżungli",
-      "posterShape": "poster",
-      "description": "🎙️ PL dubbing prawdopodobny · 📺 SkyShowtime, Sky Showtime Amazon Channel\n\nKlasa Arnolda Niedużego wyrusza na wycieczkę samolotem do San Lorenzo. W pewnym momencie chłopiec orientuje się, że uczestnikom wyprawy grozi niebezpieczeństwo. Jedyna szansa na szczęśliwy powrót do domu wiąże się rozwiązaniem zagadki tajem",
-      "poster": "https://image.tmdb.org/t/p/w500/asBhWDiqGxelve0DtMfMFIzR0Jm.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/eWMHecmPAbOCqALSrq45Jqj4BhF.jpg",
-      "releaseInfo": "2018",
-      "imdbRating": "7.4",
-      "genres": [
-        "Familijny",
-        "Komedia",
-        "Animacja",
-        "Przygodowy",
-        "film TV",
-        "Fantasy"
-      ]
-    },
-    {
       "id": "tt8660492",
       "type": "movie",
       "name": "Scooby-Doo! spotyka ducha łasucha",
@@ -266,74 +229,40 @@
       ]
     },
     {
-      "id": "tt10954718",
+      "id": "tt6324278",
       "type": "movie",
-      "name": "Dog Man",
+      "name": "O Yeti!",
       "posterShape": "poster",
-      "description": "🎙️ PL dubbing prawdopodobny · 📺 CANAL+, Apple TV Store, Player\n\nPierwsza misja Dog Mana to od razu skok na szaloną wodę, bo Dog Man musi powstrzymać niecne plany kociego superzłoczyńcy Petey’a, którego najnowszym planem jest sklonowanie samego siebie do postaci Lil Peteya, po to by podwoić swoją zdolnoś",
-      "poster": "https://image.tmdb.org/t/p/w500/8i7NqdP8bdiEDIUqnOslBbuBIFr.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/iXU87IdtNsYt7n6OigPJBDdbFf1.jpg",
-      "releaseInfo": "2025",
-      "imdbRating": "6.2",
+      "description": "🎙️ PL dubbing prawdopodobny · 📺 Netflix, SkyShowtime, Sky Showtime Amazon Channel\n\nPrzed nami niezwykła przygoda – wprost z tłocznych ulic Szanghaju trafimy w zapierające dech w piersiach krajobrazy Himalajów. Kiedy nastolatka Yi spotyka młodego Yeti na dachu apartamentowca, w którym mieszka, ona i jej psotni przyjaciele",
+      "poster": "https://image.tmdb.org/t/p/w500/6mdnM4KKEQkzqa7cl3q3E3cEO6Y.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/jXk3ZMq7n4ugOqKYq0CtMn3gia8.jpg",
+      "releaseInfo": "2019",
+      "imdbRating": "7.0",
       "genres": [
         "Familijny",
-        "Komedia",
-        "Przygodowy",
         "Animacja",
-        "Akcja"
+        "Przygodowy",
+        "Komedia",
+        "Fantasy"
       ]
     },
     {
-      "id": "tt6425560",
+      "id": "tt5257726",
       "type": "movie",
-      "name": "Scooby-Doo! Na Dzikim Zachodzie",
+      "name": "Hej Arnold! W dżungli",
       "posterShape": "poster",
-      "description": "🎙️ PL dubbing prawdopodobny · 📺 Apple TV Store, Amazon Video, CHILI\n\nGdy Scooby, Shaggy i reszta ferajny odwiedzają ranczo, odkrywają, że okolica nawiedzona jest przez ducha kowboja Jacka Dappera, z którego broni strzela jednak prawdziwy ogień. Czy zatem i sama zjawa jest równie prawdziwa? A może ktoś się po",
-      "poster": "https://image.tmdb.org/t/p/w500/7gbCgVgv1hdKSJaxr4fTC1jfw49.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/kEmUiByLncHy5tQTdNYDvom8UR.jpg",
-      "releaseInfo": "2017",
-      "imdbRating": "6.6",
+      "description": "🎙️ PL dubbing prawdopodobny · 📺 SkyShowtime, Sky Showtime Amazon Channel\n\nKlasa Arnolda Niedużego wyrusza na wycieczkę samolotem do San Lorenzo. W pewnym momencie chłopiec orientuje się, że uczestnikom wyprawy grozi niebezpieczeństwo. Jedyna szansa na szczęśliwy powrót do domu wiąże się rozwiązaniem zagadki tajem",
+      "poster": "https://image.tmdb.org/t/p/w500/asBhWDiqGxelve0DtMfMFIzR0Jm.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/eWMHecmPAbOCqALSrq45Jqj4BhF.jpg",
+      "releaseInfo": "2018",
+      "imdbRating": "7.4",
       "genres": [
-        "Animacja",
-        "Familijny",
-        "Tajemnica",
-        "Komedia",
-        "Western"
-      ]
-    },
-    {
-      "id": "tt10474606",
-      "type": "movie",
-      "name": "Między nami, misiami. Film",
-      "posterShape": "poster",
-      "description": "🎙️ PL dubbing prawdopodobny · 📺 HBO Max, Apple TV Store\n\nPrzyjaciele Grizz, Panda i Lodomir spłatali w San Francisco na tyle poważne figle, że są zmuszeni uciekać do Kanady. Ścigają ich agent specjalny z Wydziału Kontroli Dzikiej Natury oraz stróże prawda. Podczas wycieczki kolorowym samochodem n",
-      "poster": "https://image.tmdb.org/t/p/w500/gCZxqJumGCtp0zE5RU0QuLQufm5.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/pO1SnM5a1fEsYrFaVZW78Wb0zRJ.jpg",
-      "releaseInfo": "2020",
-      "imdbRating": "6.8",
-      "genres": [
-        "Animacja",
-        "Przygodowy",
         "Familijny",
         "Komedia",
-        "film TV"
-      ]
-    },
-    {
-      "id": "tt3411444",
-      "type": "movie",
-      "name": "Fernando",
-      "posterShape": "poster",
-      "description": "🎙️ PL dubbing prawdopodobny · 📺 Disney Plus, Apple TV Store, YouTube\n\nFernando jest młodym byczkiem niepodobnym do innych – zamiast walczyć, woli bowiem leżeć pod drzewem i wąchać kwiatki. Pewnego dnia pięciu mężczyzn poszukuje najwaleczniejszego i najodważniejszego byka, który weźmie udział w walkach w Madry",
-      "poster": "https://image.tmdb.org/t/p/w500/9FK1cwIYrT3CfBlbJQTkRp0rflG.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/sTOhZruocNubL0HxjvdouwCEL9I.jpg",
-      "releaseInfo": "2017",
-      "imdbRating": "6.7",
-      "genres": [
         "Animacja",
-        "Familijny",
         "Przygodowy",
-        "Komedia"
+        "film TV",
+        "Fantasy"
       ]
     },
     {
@@ -356,21 +285,21 @@
       ]
     },
     {
-      "id": "tt3025994",
+      "id": "tt4717798",
       "type": "movie",
-      "name": "Scooby-Doo! Upiór w operze",
+      "name": "Scooby-Doo i Kiss: Straszenie na scenie",
       "posterShape": "poster",
-      "description": "🎙️ PL dubbing prawdopodobny · 📺 Apple TV Store, YouTube, Amazon Video\n\nDołącz do Scooby-Doo, Kudłatego i Brygady Detektywów, którzy udają się do Chicago na konkurs talentów, wycieczkę po muzeach i degustowanie ogromnych ilości pizzy! Do ścisłego finału programu \"Talent Star\" zakwalifikowali się Fred i Daphne.",
-      "poster": "https://image.tmdb.org/t/p/w500/i0ughVvSyAfAPkFYTrfyEziQAFr.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/1GhYVdeeFzr4ZnVAolAblunYeSD.jpg",
-      "releaseInfo": "2013",
-      "imdbRating": "6.8",
+      "description": "🎙️ PL dubbing prawdopodobny · 📺 Apple TV Store, Amazon Video, CHILI\n\nPrzygotuj się na mocne brzmienie! Scooby-Doo i Brygada Detektywów staje na scenie u boku legendarnej grupy rockowej Kiss w zupełnie nowej przygodzie nie-z-tego-świata! Dołącz do detektywów w Świecie Kiss – parku rozrywki dla fanów grupy – i",
+      "poster": "https://image.tmdb.org/t/p/w500/nTkQZPXZl9yx3tfPS9TSDZBdhHC.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/asiuMK2TcJGhbcn2dvHF2nLqpqw.jpg",
+      "releaseInfo": "2015",
+      "imdbRating": "6.4",
       "genres": [
         "Familijny",
-        "Przygodowy",
         "Animacja",
         "Komedia",
-        "Tajemnica"
+        "Tajemnica",
+        "Fantasy"
       ]
     },
     {
@@ -393,86 +322,39 @@
       ]
     },
     {
-      "id": "tt1599351",
+      "id": "tt10474606",
       "type": "movie",
-      "name": "Scooby-Doo Abrakadabra Doo",
+      "name": "Między nami, misiami. Film",
       "posterShape": "poster",
-      "description": "🎙️ PL dubbing prawdopodobny · 📺 Apple TV Store, Amazon Video, Rakuten TV\n\nScooby-Doo wraz z przyjaciółmi wybiera się w odwiedziny do młodszej siostry Velmy - Madelyn, która studiuje w Magicznej Akademii Whirlena Merlina. Tam jednak natrafiają na kłopoty - okazuje się, że w okolicy pojawił się mitologiczny zwierz",
-      "poster": "https://image.tmdb.org/t/p/w500/1cKL7mZW5shP9r9TlTNQX4doMQN.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/4m99oWQglMXNSLTrtXU6f9j9fGT.jpg",
-      "releaseInfo": "2010",
-      "imdbRating": "6.9",
+      "description": "🎙️ PL dubbing prawdopodobny · 📺 HBO Max, Apple TV Store\n\nPrzyjaciele Grizz, Panda i Lodomir spłatali w San Francisco na tyle poważne figle, że są zmuszeni uciekać do Kanady. Ścigają ich agent specjalny z Wydziału Kontroli Dzikiej Natury oraz stróże prawda. Podczas wycieczki kolorowym samochodem n",
+      "poster": "https://image.tmdb.org/t/p/w500/gCZxqJumGCtp0zE5RU0QuLQufm5.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/pO1SnM5a1fEsYrFaVZW78Wb0zRJ.jpg",
+      "releaseInfo": "2020",
+      "imdbRating": "6.8",
       "genres": [
         "Animacja",
+        "Przygodowy",
+        "Familijny",
         "Komedia",
+        "film TV"
+      ]
+    },
+    {
+      "id": "tt6425560",
+      "type": "movie",
+      "name": "Scooby-Doo! Na Dzikim Zachodzie",
+      "posterShape": "poster",
+      "description": "🎙️ PL dubbing prawdopodobny · 📺 Apple TV Store, Amazon Video, CHILI\n\nGdy Scooby, Shaggy i reszta ferajny odwiedzają ranczo, odkrywają, że okolica nawiedzona jest przez ducha kowboja Jacka Dappera, z którego broni strzela jednak prawdziwy ogień. Czy zatem i sama zjawa jest równie prawdziwa? A może ktoś się po",
+      "poster": "https://image.tmdb.org/t/p/w500/7gbCgVgv1hdKSJaxr4fTC1jfw49.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/kEmUiByLncHy5tQTdNYDvom8UR.jpg",
+      "releaseInfo": "2017",
+      "imdbRating": "6.6",
+      "genres": [
+        "Animacja",
         "Familijny",
         "Tajemnica",
-        "Fantasy"
-      ]
-    },
-    {
-      "id": "tt13575806",
-      "type": "movie",
-      "name": "Dzika ekipa",
-      "posterShape": "poster",
-      "description": "🎙️ PL dubbing prawdopodobny · 📺 Netflix\n\nSzalona ekipa najstraszliwszych australijskich stworów ma już dość zamknięcia w gadzim terrarium. Ileż można znosić spojrzenia ludzi, którzy traktują cię jak najgorszego potwora? W końcu nadchodzi więc czas, aby uciec z zoo i wyprawić się n",
-      "poster": "https://image.tmdb.org/t/p/w500/6sbdvtGDgY3dGmuWsryIMP4f6IH.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/5B22eed7ErxFiYAG4Ksb4eLwKNF.jpg",
-      "releaseInfo": "2021",
-      "imdbRating": "6.5",
-      "genres": [
-        "Familijny",
-        "Animacja",
-        "Przygodowy",
-        "Komedia"
-      ]
-    },
-    {
-      "id": "tt7214954",
-      "type": "movie",
-      "name": "Łut szczęścia",
-      "posterShape": "poster",
-      "description": "🎙️ PL dubbing prawdopodobny · 📺 Apple TV, Apple TV Amazon Channel\n\nSam Greenfield to najbardziej pechowa osoba na świecie! Kiedy nagle znajduje się w zupełnie nieznanej krainie szczęścia, musi połączyć siły z mieszkającymi tam magicznymi stworzeniami, by odwrócić swój los.",
-      "poster": "https://image.tmdb.org/t/p/w500/8LAfxBhVyBWiHJB7OEvbLnd6nwh.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/sKvQUSyqsFq8e1ts6oo3Xp3dPH2.jpg",
-      "releaseInfo": "2022",
-      "imdbRating": "6.5",
-      "genres": [
-        "Animacja",
-        "Przygodowy",
         "Komedia",
-        "Fantasy",
-        "Familijny"
-      ]
-    },
-    {
-      "id": "tt0100197",
-      "type": "movie",
-      "name": "Mów mi Rockefeller",
-      "posterShape": "poster",
-      "description": "🎙️ Polski oryginał\n\nMałżeństwo Malinowskich szykuje się do kontraktowego wyjazdu za granicę. Szukają dla swojej trójki dzieci odpowiedniej gospodyni, ale zamiast niejakiej Anny Gocławskiej, kandydującej na tę posadę, zjawia się para oszustów - Jagoda i Matros.",
-      "poster": "https://image.tmdb.org/t/p/w500/qYBXnt7x0JyS96JkXgUIJB7Fchq.jpg",
-      "releaseInfo": "1990",
-      "imdbRating": "6.1",
-      "genres": [
-        "Komedia",
-        "Familijny"
-      ]
-    },
-    {
-      "id": "tt39288671",
-      "type": "movie",
-      "name": "Psoty",
-      "posterShape": "poster",
-      "description": "🎙️ Polski oryginał · 📺 Netflix, Polsat Box Go, Player\n\nNastolatka mieszkająca z wiecznie zapracowanymi rodzicami zaprzyjaźnia się z bezdomnym psem i zmienia go w internetową gwiazdę, co ma zaskakujący wpływ na jej rodzinę.",
-      "poster": "https://image.tmdb.org/t/p/w500/fddlkJGlz3W9QE1s5BcFUbPKbns.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/pc4wuqhvjdKSno3OAx8rAYgknnn.jpg",
-      "releaseInfo": "2026",
-      "imdbRating": "5.9",
-      "genres": [
-        "Familijny",
-        "Przygodowy",
-        "Komedia"
+        "Western"
       ]
     },
     {
@@ -512,20 +394,121 @@
       ]
     },
     {
-      "id": "tt1623288",
+      "id": "tt1436562",
       "type": "movie",
-      "name": "ParaNorman",
+      "name": "Rio",
       "posterShape": "poster",
-      "description": "🎙️ PL dubbing prawdopodobny · 📺 Apple TV Store, Amazon Video\n\nAkcja filmu będzie się toczyć w miasteczku, na którym od dawna wisi klątwa. Tylko pewien chłopiec Norman może pomóc, gdyż potrafi rozmawiać z zombie, jednak jego nikt nie chce słuchać…",
-      "poster": "https://image.tmdb.org/t/p/w500/9DZPtuYTKYxt6vzHvZ5FLThG4fl.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/fRhpdmaA1wTAboeiKW2ZHvDezIm.jpg",
-      "releaseInfo": "2012",
-      "imdbRating": "7.0",
+      "description": "🎙️ PL dubbing prawdopodobny · 📺 Amazon Prime Video, Disney Plus, Apple TV Store\n\nPoczuj rytm...usłysz brzmienie... i uwolnij swojego ducha! Twórcy \"Epoki lodowcowej\" przedstawiają odlotową, animowaną komedię dla całej rodziny.  Blu to egzotyczny ptak, który wierzy, że jest ostatnim przedstawicielem swojego gatunku. Jedn",
+      "poster": "https://image.tmdb.org/t/p/w500/4nJxhUknKV8Gqdhov8pU1YWDYfb.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/yoyLhm534GHsWvx5cNBDhfZdTG7.jpg",
+      "releaseInfo": "2011",
+      "imdbRating": "6.9",
+      "genres": [
+        "Animacja",
+        "Przygodowy",
+        "Komedia",
+        "Familijny"
+      ]
+    },
+    {
+      "id": "tt0100197",
+      "type": "movie",
+      "name": "Mów mi Rockefeller",
+      "posterShape": "poster",
+      "description": "🎙️ Polski oryginał\n\nMałżeństwo Malinowskich szykuje się do kontraktowego wyjazdu za granicę. Szukają dla swojej trójki dzieci odpowiedniej gospodyni, ale zamiast niejakiej Anny Gocławskiej, kandydującej na tę posadę, zjawia się para oszustów - Jagoda i Matros.",
+      "poster": "https://image.tmdb.org/t/p/w500/qYBXnt7x0JyS96JkXgUIJB7Fchq.jpg",
+      "releaseInfo": "1990",
+      "imdbRating": "6.1",
+      "genres": [
+        "Komedia",
+        "Familijny"
+      ]
+    },
+    {
+      "id": "tt39288671",
+      "type": "movie",
+      "name": "Psoty",
+      "posterShape": "poster",
+      "description": "🎙️ Polski oryginał · 📺 Netflix, Polsat Box Go, Player\n\nNastolatka mieszkająca z wiecznie zapracowanymi rodzicami zaprzyjaźnia się z bezdomnym psem i zmienia go w internetową gwiazdę, co ma zaskakujący wpływ na jej rodzinę.",
+      "poster": "https://image.tmdb.org/t/p/w500/fddlkJGlz3W9QE1s5BcFUbPKbns.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/pc4wuqhvjdKSno3OAx8rAYgknnn.jpg",
+      "releaseInfo": "2026",
+      "imdbRating": "5.9",
+      "genres": [
+        "Familijny",
+        "Przygodowy",
+        "Komedia"
+      ]
+    },
+    {
+      "id": "tt7214954",
+      "type": "movie",
+      "name": "Łut szczęścia",
+      "posterShape": "poster",
+      "description": "🎙️ PL dubbing prawdopodobny · 📺 Apple TV, Apple TV Amazon Channel\n\nSam Greenfield to najbardziej pechowa osoba na świecie! Kiedy nagle znajduje się w zupełnie nieznanej krainie szczęścia, musi połączyć siły z mieszkającymi tam magicznymi stworzeniami, by odwrócić swój los.",
+      "poster": "https://image.tmdb.org/t/p/w500/8LAfxBhVyBWiHJB7OEvbLnd6nwh.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/sKvQUSyqsFq8e1ts6oo3Xp3dPH2.jpg",
+      "releaseInfo": "2022",
+      "imdbRating": "6.5",
+      "genres": [
+        "Animacja",
+        "Przygodowy",
+        "Komedia",
+        "Fantasy",
+        "Familijny"
+      ]
+    },
+    {
+      "id": "tt13575806",
+      "type": "movie",
+      "name": "Dzika ekipa",
+      "posterShape": "poster",
+      "description": "🎙️ PL dubbing prawdopodobny · 📺 Netflix\n\nSzalona ekipa najstraszliwszych australijskich stworów ma już dość zamknięcia w gadzim terrarium. Ileż można znosić spojrzenia ludzi, którzy traktują cię jak najgorszego potwora? W końcu nadchodzi więc czas, aby uciec z zoo i wyprawić się n",
+      "poster": "https://image.tmdb.org/t/p/w500/6sbdvtGDgY3dGmuWsryIMP4f6IH.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/5B22eed7ErxFiYAG4Ksb4eLwKNF.jpg",
+      "releaseInfo": "2021",
+      "imdbRating": "6.5",
       "genres": [
         "Familijny",
         "Animacja",
         "Przygodowy",
         "Komedia"
+      ]
+    },
+    {
+      "id": "tt1599351",
+      "type": "movie",
+      "name": "Scooby-Doo Abrakadabra Doo",
+      "posterShape": "poster",
+      "description": "🎙️ PL dubbing prawdopodobny · 📺 Apple TV Store, Amazon Video, Rakuten TV\n\nScooby-Doo wraz z przyjaciółmi wybiera się w odwiedziny do młodszej siostry Velmy - Madelyn, która studiuje w Magicznej Akademii Whirlena Merlina. Tam jednak natrafiają na kłopoty - okazuje się, że w okolicy pojawił się mitologiczny zwierz",
+      "poster": "https://image.tmdb.org/t/p/w500/1cKL7mZW5shP9r9TlTNQX4doMQN.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/4m99oWQglMXNSLTrtXU6f9j9fGT.jpg",
+      "releaseInfo": "2010",
+      "imdbRating": "6.9",
+      "genres": [
+        "Animacja",
+        "Komedia",
+        "Familijny",
+        "Tajemnica",
+        "Fantasy"
+      ]
+    },
+    {
+      "id": "tt3025994",
+      "type": "movie",
+      "name": "Scooby-Doo! Upiór w operze",
+      "posterShape": "poster",
+      "description": "🎙️ PL dubbing prawdopodobny · 📺 Apple TV Store, YouTube, Amazon Video\n\nDołącz do Scooby-Doo, Kudłatego i Brygady Detektywów, którzy udają się do Chicago na konkurs talentów, wycieczkę po muzeach i degustowanie ogromnych ilości pizzy! Do ścisłego finału programu \"Talent Star\" zakwalifikowali się Fred i Daphne.",
+      "poster": "https://image.tmdb.org/t/p/w500/i0ughVvSyAfAPkFYTrfyEziQAFr.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/1GhYVdeeFzr4ZnVAolAblunYeSD.jpg",
+      "releaseInfo": "2013",
+      "imdbRating": "6.8",
+      "genres": [
+        "Familijny",
+        "Przygodowy",
+        "Animacja",
+        "Komedia",
+        "Tajemnica"
       ]
     },
     {
@@ -545,21 +528,37 @@
       ]
     },
     {
-      "id": "tt15352542",
+      "id": "tt2235542",
       "type": "movie",
-      "name": "Looney Tunes. Porky i Daffy ratują świat",
+      "name": "Scooby-Doo: Wielka draka wilkołaka",
       "posterShape": "poster",
-      "description": "🎙️ PL dubbing prawdopodobny · 📺 Amazon Prime Video, Player, Amazon Video\n\nKaczor Daffy i Prosiak Porky to bohaterowie jedyni w swoim rodzaju. Nazwanie ich przyjaźni „szorstką” to kurtuazja, bo czasami bywa w tym związku więcej niż burzliwie. Tym razem Daffy i Porky muszą wziąć na barki losy swego miasteczka i cał",
-      "poster": "https://image.tmdb.org/t/p/w500/7XMG7Rf8BK8GrbJ2NZgEfoBUpPq.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/5U3VLeWr2H4Nd3G7IkHItFimsIz.jpg",
-      "releaseInfo": "2024",
+      "description": "🎙️ PL dubbing prawdopodobny · 📺 Apple TV Store, Amazon Video, Rakuten TV\n\nNajnowsza opowieść o losach czteronożnego bohatera rozgrywa się w… cyrku. Tutaj Tajemniczej Spółki jeszcze nie było! Scooby-Doo wraz ze swoją wierną, nieustraszoną drużyną stara się rozwikłać zagadkę tajemniczego wilkołaka, który nawiedza a",
+      "poster": "https://image.tmdb.org/t/p/w500/8B140s7kPBy4FgEVP4mo5llGaE2.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/e4FPEArBE5sChp2ZGBgxP7UdsXL.jpg",
+      "releaseInfo": "2012",
       "imdbRating": "6.7",
       "genres": [
         "Familijny",
-        "Komedia",
-        "Przygodowy",
         "Animacja",
-        "Sci-Fi"
+        "Komedia",
+        "Tajemnica"
+      ]
+    },
+    {
+      "id": "tt1623288",
+      "type": "movie",
+      "name": "ParaNorman",
+      "posterShape": "poster",
+      "description": "🎙️ PL dubbing prawdopodobny · 📺 Apple TV Store, Amazon Video\n\nAkcja filmu będzie się toczyć w miasteczku, na którym od dawna wisi klątwa. Tylko pewien chłopiec Norman może pomóc, gdyż potrafi rozmawiać z zombie, jednak jego nikt nie chce słuchać…",
+      "poster": "https://image.tmdb.org/t/p/w500/9DZPtuYTKYxt6vzHvZ5FLThG4fl.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/fRhpdmaA1wTAboeiKW2ZHvDezIm.jpg",
+      "releaseInfo": "2012",
+      "imdbRating": "7.0",
+      "genres": [
+        "Familijny",
+        "Animacja",
+        "Przygodowy",
+        "Komedia"
       ]
     },
     {
@@ -598,6 +597,41 @@
       ]
     },
     {
+      "id": "tt15352542",
+      "type": "movie",
+      "name": "Looney Tunes. Porky i Daffy ratują świat",
+      "posterShape": "poster",
+      "description": "🎙️ PL dubbing prawdopodobny · 📺 Amazon Prime Video, Player, Amazon Video\n\nKaczor Daffy i Prosiak Porky to bohaterowie jedyni w swoim rodzaju. Nazwanie ich przyjaźni „szorstką” to kurtuazja, bo czasami bywa w tym związku więcej niż burzliwie. Tym razem Daffy i Porky muszą wziąć na barki losy swego miasteczka i cał",
+      "poster": "https://image.tmdb.org/t/p/w500/7XMG7Rf8BK8GrbJ2NZgEfoBUpPq.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/5U3VLeWr2H4Nd3G7IkHItFimsIz.jpg",
+      "releaseInfo": "2024",
+      "imdbRating": "6.7",
+      "genres": [
+        "Familijny",
+        "Komedia",
+        "Przygodowy",
+        "Animacja",
+        "Sci-Fi"
+      ]
+    },
+    {
+      "id": "tt12412888",
+      "type": "movie",
+      "name": "Sonic 2. Szybki jak błyskawica",
+      "posterShape": "poster",
+      "description": "🔊 PL dubbing lub lektor · 📺 SkyShowtime, Polsat Box Go, Sky Showtime Amazon Channel\n\nPo osiedleniu się w Green Hills, Sonic jest gotów na więcej swobody, a Tom i Maddie zgadzają się pozostawić go w domu, podczas gdy oni wybierają się na wakacje. Jednak zanim wyjadą, Doktor Robotnik powraca, tym razem ze swoim nowym pomocnik",
+      "poster": "https://image.tmdb.org/t/p/w500/ssDzsnqKJivILrxoyQS3S1sfFaQ.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/xuLA0pii2IMJW2puT7EvJtgpg0H.jpg",
+      "releaseInfo": "2022",
+      "imdbRating": "6.5",
+      "genres": [
+        "Akcja",
+        "Przygodowy",
+        "Familijny",
+        "Komedia"
+      ]
+    },
+    {
       "id": "tt0108158",
       "type": "movie",
       "name": "Skutki noszenia kapelusza w maju",
@@ -611,24 +645,6 @@
         "Komedia",
         "Familijny",
         "film TV"
-      ]
-    },
-    {
-      "id": "tt3919322",
-      "type": "movie",
-      "name": "Scooby Doo i Frankenstrachy",
-      "posterShape": "poster",
-      "description": "🎙️ PL dubbing prawdopodobny · 📺 YouTube, Amazon Video, CHILI\n\nVelma dowiaduje się, że odziedziczyła po swoim stryjecznym dziadku, baronie von Dinkensteinie, nawiedzony zamek w upiornym mieście Transylwanii w Pensylwanii. Kiedy przyjaciele przekonują Velmę, aby zgłosiła się po swój spadek, duch barona",
-      "poster": "https://image.tmdb.org/t/p/w500/9Ql1KEdLPr0bl5503qFiUscDT1q.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/8y0TzKXeyQa56YVduWU3R63d361.jpg",
-      "releaseInfo": "2014",
-      "imdbRating": "6.6",
-      "genres": [
-        "Animacja",
-        "Familijny",
-        "Tajemnica",
-        "Komedia",
-        "Sci-Fi"
       ]
     },
     {
@@ -663,23 +679,6 @@
       ]
     },
     {
-      "id": "tt12412888",
-      "type": "movie",
-      "name": "Sonic 2. Szybki jak błyskawica",
-      "posterShape": "poster",
-      "description": "🔊 PL dubbing lub lektor · 📺 SkyShowtime, Polsat Box Go, Sky Showtime Amazon Channel\n\nPo osiedleniu się w Green Hills, Sonic jest gotów na więcej swobody, a Tom i Maddie zgadzają się pozostawić go w domu, podczas gdy oni wybierają się na wakacje. Jednak zanim wyjadą, Doktor Robotnik powraca, tym razem ze swoim nowym pomocnik",
-      "poster": "https://image.tmdb.org/t/p/w500/ssDzsnqKJivILrxoyQS3S1sfFaQ.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/xuLA0pii2IMJW2puT7EvJtgpg0H.jpg",
-      "releaseInfo": "2022",
-      "imdbRating": "6.5",
-      "genres": [
-        "Akcja",
-        "Przygodowy",
-        "Familijny",
-        "Komedia"
-      ]
-    },
-    {
       "id": "tt1525884",
       "type": "movie",
       "name": "Rodzina Leśniewskich",
@@ -694,20 +693,21 @@
       ]
     },
     {
-      "id": "tt4196868",
+      "id": "tt3919322",
       "type": "movie",
-      "name": "Scooby-Doo i WWE: Potworny wyścig",
+      "name": "Scooby Doo i Frankenstrachy",
       "posterShape": "poster",
-      "description": "🎙️ PL dubbing prawdopodobny · 📺 YouTube, Amazon Video, CHILI\n\nWysokooktanowy film pełnometrażowy ze Scooby-Doo, w którym Brygada Detektywów wciśnie gaz do dechy, łącząc siły z gwiazdami WWE! Scooby-Doo, Kudłaty i reszta ekipy przyjeżdżają na wyścigi samochodów terenowych. Jednak kiedy widowisko zostaj",
-      "poster": "https://image.tmdb.org/t/p/w500/wRrvPis7C8YfbOBuuyUoZel7MC4.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/jXlyxmwM39pNUupSMrZiXXy70ah.jpg",
-      "releaseInfo": "2016",
-      "imdbRating": "6.0",
+      "description": "🎙️ PL dubbing prawdopodobny · 📺 YouTube, Amazon Video, CHILI\n\nVelma dowiaduje się, że odziedziczyła po swoim stryjecznym dziadku, baronie von Dinkensteinie, nawiedzony zamek w upiornym mieście Transylwanii w Pensylwanii. Kiedy przyjaciele przekonują Velmę, aby zgłosiła się po swój spadek, duch barona",
+      "poster": "https://image.tmdb.org/t/p/w500/9Ql1KEdLPr0bl5503qFiUscDT1q.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/8y0TzKXeyQa56YVduWU3R63d361.jpg",
+      "releaseInfo": "2014",
+      "imdbRating": "6.6",
       "genres": [
         "Animacja",
         "Familijny",
+        "Tajemnica",
         "Komedia",
-        "Tajemnica"
+        "Sci-Fi"
       ]
     },
     {
@@ -725,6 +725,23 @@
         "Komedia",
         "film TV",
         "Fantasy"
+      ]
+    },
+    {
+      "id": "tt4196868",
+      "type": "movie",
+      "name": "Scooby-Doo i WWE: Potworny wyścig",
+      "posterShape": "poster",
+      "description": "🎙️ PL dubbing prawdopodobny · 📺 YouTube, Amazon Video, CHILI\n\nWysokooktanowy film pełnometrażowy ze Scooby-Doo, w którym Brygada Detektywów wciśnie gaz do dechy, łącząc siły z gwiazdami WWE! Scooby-Doo, Kudłaty i reszta ekipy przyjeżdżają na wyścigi samochodów terenowych. Jednak kiedy widowisko zostaj",
+      "poster": "https://image.tmdb.org/t/p/w500/wRrvPis7C8YfbOBuuyUoZel7MC4.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/jXlyxmwM39pNUupSMrZiXXy70ah.jpg",
+      "releaseInfo": "2016",
+      "imdbRating": "6.0",
+      "genres": [
+        "Animacja",
+        "Familijny",
+        "Komedia",
+        "Tajemnica"
       ]
     }
   ]

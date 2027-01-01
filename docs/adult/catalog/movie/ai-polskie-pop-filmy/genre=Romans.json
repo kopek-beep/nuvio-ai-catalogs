@@ -5,7 +5,7 @@
       "type": "movie",
       "name": "Popiół i diament",
       "posterShape": "poster",
-      "description": "✨ AI Pick: Klasyk polskiego kina z tragicznym dylematem moralnym w powojennej rzeczywistości.\n\nMłody akowiec, Maciek Chełmicki, otrzymuje rozkaz zastrzelenia sekretarza KW PPR. Zbieg okoliczności powoduje, że zabija kogoś innego. Spotykając się twarzą w twarz ze swoją ofiarą doznaje szoku. Staje przed koniecznością powtórzenia zamach",
+      "description": "✨ AI Pick: Arcydzieło polskiego kina wojennego z tragicznymi dylematami moralnymi pokolenia Kolumbów.\n\nMłody akowiec, Maciek Chełmicki, otrzymuje rozkaz zastrzelenia sekretarza KW PPR. Zbieg okoliczności powoduje, że zabija kogoś innego. Spotykając się twarzą w twarz ze swoją ofiarą doznaje szoku. Staje przed koniecznością powtórzenia zamach",
       "poster": "https://image.tmdb.org/t/p/w500/66yNLyK66WgySI7sZLXUfa7NRHp.jpg",
       "background": "https://image.tmdb.org/t/p/w1280/1QlZ3Kge4bCH01V3VibxckeVIiu.jpg",
       "releaseInfo": "1958",
@@ -21,7 +21,7 @@
       "type": "movie",
       "name": "Krótki film o miłości",
       "posterShape": "poster",
-      "description": "✨ AI Pick: Kameralny, psychologiczny dramat Kieślowskiego o samotności i obsesji uczuć.\n\nTomek ma dziewiętnaście lat, jest młodym, wrażliwym człowiekiem. Mieszka u matki swojego przyjaciela, który wyjechał z misją wojskową do Syrii. Wieczorami przez lunetę podgląda mieszkającą w pobliżu Magdę, piękną, dojrzałą kobietę. Odziera",
+      "description": "Tomek ma dziewiętnaście lat, jest młodym, wrażliwym człowiekiem. Mieszka u matki swojego przyjaciela, który wyjechał z misją wojskową do Syrii. Wieczorami przez lunetę podgląda mieszkającą w pobliżu Magdę, piękną, dojrzałą kobietę. Odziera",
       "poster": "https://image.tmdb.org/t/p/w500/ymx57aOHCwfIvZGmaGQFJ1HD32i.jpg",
       "background": "https://image.tmdb.org/t/p/w1280/mvPL6z8QFhmk67n6o7sNmU2J1fd.jpg",
       "releaseInfo": "1988",
@@ -32,34 +32,19 @@
       ]
     },
     {
-      "id": "tt3526924",
+      "id": "tt10886166",
       "type": "movie",
-      "name": "Letnie przesilenie",
+      "name": "365 dni",
       "posterShape": "poster",
-      "description": "Romek i Guido mają po siedemnaście lat i przed sobą całe życie. Ich marzenia nie różnią się od marzeń innych nastolatków – chcą słuchać muzyki, tańczyć swinga, umawiać się z dziewczynami. Gdyby nie okoliczności, mogliby być najlepszymi kump",
-      "poster": "https://image.tmdb.org/t/p/w500/ptUYhZyWnMPgaKBm3JGMhCIrlHn.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/vt3YBOSgQryDw09UIbfc6iX7ZEO.jpg",
-      "releaseInfo": "2015",
-      "imdbRating": "6.2",
+      "description": "Kobieta zostaje porwana przez nieznoszącego sprzeciwu szefa mafii, który daje jej 365 dni na to, by go pokochała.",
+      "poster": "https://image.tmdb.org/t/p/w500/ibaDBJBAvWd4J5lzfbpq1PJ6ZU1.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/29mZ5bR5m2w3xuvwJH7BHMFQQwH.jpg",
+      "releaseInfo": "2020",
+      "imdbRating": "3.3",
       "genres": [
         "Romans",
         "Dramat",
-        "Wojenny"
-      ]
-    },
-    {
-      "id": "tt0054119",
-      "type": "movie",
-      "name": "Niewinni czarodzieje",
-      "posterShape": "poster",
-      "description": "Historia przypadkowego spotkania młodego lekarza i dziewczyny, którzy poznają się w piwnicy jazzowej i spędzają ze sobą noc. Akcja rozgrywa się głównie w czterech ścianach mieszkania, a tło społeczne zostaje ledwo zarysowane. Niewiele też d",
-      "poster": "https://image.tmdb.org/t/p/w500/hQRD3Gh69SR5izkp8V1W3wHZV8B.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/yVywZerF7Blnq4lZcGTl9OtRvEr.jpg",
-      "releaseInfo": "1960",
-      "imdbRating": "7.3",
-      "genres": [
-        "Romans",
-        "Komedia"
+        "Kryminał"
       ]
     },
     {
@@ -93,6 +78,52 @@
       ]
     },
     {
+      "id": "tt0054119",
+      "type": "movie",
+      "name": "Niewinni czarodzieje",
+      "posterShape": "poster",
+      "description": "Historia przypadkowego spotkania młodego lekarza i dziewczyny, którzy poznają się w piwnicy jazzowej i spędzają ze sobą noc. Akcja rozgrywa się głównie w czterech ścianach mieszkania, a tło społeczne zostaje ledwo zarysowane. Niewiele też d",
+      "poster": "https://image.tmdb.org/t/p/w500/hQRD3Gh69SR5izkp8V1W3wHZV8B.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/yVywZerF7Blnq4lZcGTl9OtRvEr.jpg",
+      "releaseInfo": "1960",
+      "imdbRating": "7.3",
+      "genres": [
+        "Romans",
+        "Komedia"
+      ]
+    },
+    {
+      "id": "tt3526924",
+      "type": "movie",
+      "name": "Letnie przesilenie",
+      "posterShape": "poster",
+      "description": "Romek i Guido mają po siedemnaście lat i przed sobą całe życie. Ich marzenia nie różnią się od marzeń innych nastolatków – chcą słuchać muzyki, tańczyć swinga, umawiać się z dziewczynami. Gdyby nie okoliczności, mogliby być najlepszymi kump",
+      "poster": "https://image.tmdb.org/t/p/w500/ptUYhZyWnMPgaKBm3JGMhCIrlHn.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/vt3YBOSgQryDw09UIbfc6iX7ZEO.jpg",
+      "releaseInfo": "2015",
+      "imdbRating": "6.2",
+      "genres": [
+        "Romans",
+        "Dramat",
+        "Wojenny"
+      ]
+    },
+    {
+      "id": "tt0064570",
+      "type": "movie",
+      "name": "Lalka",
+      "posterShape": "poster",
+      "description": "Historia Stanisława Wokulskiego i jego miłości do pięknej, zubożałej arystokratki Izabeli Łęckiej. Wokulski to dawny uczestnik powstania styczniowego, dorobił się majątku dzięki korzystnemu małżeństwu. Teraz wszystkie finansowe przedsięwzię",
+      "poster": "https://image.tmdb.org/t/p/w500/kCoZ0kAcNI8oXc2xyPwLl5DWzXO.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/o8OfpYwlLQXaNzdCXNK1JlIm7RG.jpg",
+      "releaseInfo": "1968",
+      "imdbRating": "6.9",
+      "genres": [
+        "Dramat",
+        "Romans"
+      ]
+    },
+    {
       "id": "tt5127398",
       "type": "movie",
       "name": "Planeta Singli",
@@ -123,21 +154,6 @@
       ]
     },
     {
-      "id": "tt10800286",
-      "type": "movie",
-      "name": "Jak poślubić milionera?",
-      "posterShape": "poster",
-      "description": "„Jak poślubić milionera” to komediowy przewodnik dla wszystkich, którzy marzą o szczęśliwych związkach. Główni bohaterowie filmu zamiast czekać, aż ślepy los ześle im upragnioną miłość, biorą sprawy w swoje ręce i zapisują się na kurs gwara",
-      "poster": "https://image.tmdb.org/t/p/w500/7eLSLcluylwAK48Jh93sPTHibMs.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/3JrXCvsehGjsiA7xfyt7k0p5ydL.jpg",
-      "releaseInfo": "2019",
-      "imdbRating": "4.6",
-      "genres": [
-        "Komedia",
-        "Romans"
-      ]
-    },
-    {
       "id": "tt6712374",
       "type": "movie",
       "name": "Kamerdyner",
@@ -151,6 +167,21 @@
         "Historyczny",
         "Romans",
         "Wojenny"
+      ]
+    },
+    {
+      "id": "tt10800286",
+      "type": "movie",
+      "name": "Jak poślubić milionera?",
+      "posterShape": "poster",
+      "description": "„Jak poślubić milionera” to komediowy przewodnik dla wszystkich, którzy marzą o szczęśliwych związkach. Główni bohaterowie filmu zamiast czekać, aż ślepy los ześle im upragnioną miłość, biorą sprawy w swoje ręce i zapisują się na kurs gwara",
+      "poster": "https://image.tmdb.org/t/p/w500/7eLSLcluylwAK48Jh93sPTHibMs.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/3JrXCvsehGjsiA7xfyt7k0p5ydL.jpg",
+      "releaseInfo": "2019",
+      "imdbRating": "4.6",
+      "genres": [
+        "Komedia",
+        "Romans"
       ]
     },
     {
@@ -170,36 +201,6 @@
       ]
     },
     {
-      "id": "tt0079696",
-      "type": "movie",
-      "name": "Panny z Wilka",
-      "posterShape": "poster",
-      "description": "Niespełna czterdziestoletni Wiktor Ruben po stracie przyjaciela przyjeżdża do wujostwa na wieś, gdzie w pobliskim dworku, w gronie kilku panien, spędził młodzieńcze lata. Julia doczekała się bliźniaczek, wyemancypowana Jola wyszła za mąż, F",
-      "poster": "https://image.tmdb.org/t/p/w500/kYVZkCMgfnxzAUPVPBJvPQ935lZ.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/d6P2YYCEYbzc1xr5LW9FhalctTd.jpg",
-      "releaseInfo": "1979",
-      "imdbRating": "7.3",
-      "genres": [
-        "Dramat",
-        "Romans"
-      ]
-    },
-    {
-      "id": "tt0060150",
-      "type": "movie",
-      "name": "Bariera",
-      "posterShape": "poster",
-      "description": "Dramat psychologiczny, którego bohater - młody, współczesny człowiek - usiłuje pokonać dzielące go od świata bariery: wieku, pieniądza, starych kultów, konwencji i hierarchii. Bohater rzuca studia, dom akademicki. \"Kiedy brałem stypendium,",
-      "poster": "https://image.tmdb.org/t/p/w500/v8h0iTUJKxnYN9j5Ze6gfkWsj6N.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/pBw0tfdVot0vTlETRSKCcOzwxpW.jpg",
-      "releaseInfo": "1966",
-      "imdbRating": "6.8",
-      "genres": [
-        "Dramat",
-        "Romans"
-      ]
-    },
-    {
       "id": "tt3800576",
       "type": "movie",
       "name": "Warsaw by Night",
@@ -213,36 +214,6 @@
         "Romans",
         "Komedia",
         "Dramat"
-      ]
-    },
-    {
-      "id": "tt0114989",
-      "type": "movie",
-      "name": "Wrzeciono czasu",
-      "posterShape": "poster",
-      "description": "Starzejący się filmowiec, bez reszty oddany swojej sztuce, ale odczuwający już brzemię lat, jego żona aktorka, wierna i wyrozumiała towarzyszka życia i ta trzecia. Młoda, ponętna dziewczyna, fascynująca przeżywającego gorycz starzenia się m",
-      "poster": "https://image.tmdb.org/t/p/w500/2AaZTQ1m5cCgot0zpDCc2wDSdPy.jpg",
-      "releaseInfo": "1996",
-      "imdbRating": "6.5",
-      "genres": [
-        "Romans",
-        "Komedia",
-        "Dramat"
-      ]
-    },
-    {
-      "id": "tt0064570",
-      "type": "movie",
-      "name": "Lalka",
-      "posterShape": "poster",
-      "description": "Historia Stanisława Wokulskiego i jego miłości do pięknej, zubożałej arystokratki Izabeli Łęckiej. Wokulski to dawny uczestnik powstania styczniowego, dorobił się majątku dzięki korzystnemu małżeństwu. Teraz wszystkie finansowe przedsięwzię",
-      "poster": "https://image.tmdb.org/t/p/w500/kCoZ0kAcNI8oXc2xyPwLl5DWzXO.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/o8OfpYwlLQXaNzdCXNK1JlIm7RG.jpg",
-      "releaseInfo": "1968",
-      "imdbRating": "6.9",
-      "genres": [
-        "Dramat",
-        "Romans"
       ]
     }
   ]

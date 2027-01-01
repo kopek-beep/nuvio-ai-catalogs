@@ -1,34 +1,19 @@
 {
   "metas": [
     {
-      "id": "tt0102237",
+      "id": "tt8618118",
       "type": "movie",
-      "name": "Kroll",
+      "name": "Plagi Breslau",
       "posterShape": "poster",
-      "description": "✨ AI Pick: Surowy, męski dramat demaskujący bezwzględne realia służby wojskowej lat 90.\n\nMarcin Kroll dezerteruje z jednostki wojskowej wyruszającej na poligon. Jego tropem wyrusza porucznik Arek, którego zadaniem jest sprowadzenie Krolla z powrotem do jednostki przed rozpoczęciem śledztwa. Kadra oficerska boi się skandalu: śle",
-      "poster": "https://image.tmdb.org/t/p/w500/bsBuFbD4WJvoUtC9GmhxkgJDkSO.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/jfs0mFGPMVqIgkfPE0sUCIONcFP.jpg",
-      "releaseInfo": "1991",
-      "imdbRating": "6.8",
+      "description": "✨ AI Pick: Mroczny i brutalny thriller kryminalny osadzony we współczesnych realiach Wrocławia.\n\nWspółczesny Wrocław. Codziennie o tej samej porze nieznany sprawca dokonuje brutalnych morderstw. Helena Ruś, policjantka z tutejszego komisariatu, podejrzewa, że za zabójstwami stoi jedna osoba. Tymczasem policyjny partner Heleny, Bronson",
+      "poster": "https://image.tmdb.org/t/p/w500/hcLCLWYuLJFHrN4y23YxHTlZVsV.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/n8IlbxbfK34s3bjAcVjcgNZpBrd.jpg",
+      "releaseInfo": "2018",
+      "imdbRating": "6.0",
       "genres": [
-        "Dramat",
-        "Akcja"
-      ]
-    },
-    {
-      "id": "tt0097253",
-      "type": "movie",
-      "name": "Deja vu",
-      "posterShape": "poster",
-      "description": "Odessa. Rok 1925. Do portu wpływa statek z Ameryki. Na pokładzie jest wynajęty przez chicagowską mafię Johnny Pollack. Ma zabić Micka Nitscha, gangstera-zdrajcę, który uciekł do ZSRR.",
-      "poster": "https://image.tmdb.org/t/p/w500/wZ8UYRvIeVjC9GjxBMERWvzpt4a.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/rSK9U2acisLsqMpiabzZspcH93D.jpg",
-      "releaseInfo": "1990",
-      "imdbRating": "7.5",
-      "genres": [
-        "Komedia",
         "Kryminał",
-        "Akcja"
+        "Akcja",
+        "Thriller"
       ]
     },
     {
@@ -36,7 +21,7 @@
       "type": "movie",
       "name": "Kurier",
       "posterShape": "poster",
-      "description": "Fabuła filmu opowiada o kilkunastu dniach przed wybuchem Powstania, kiedy dowództwo Armii Krajowej rozważa wszystkie za i przeciw rozpoczęciu otwartej bitwy z Niemcami. Trudna misja, jakiej podjął się Nowak-Jeziorański, polegała na przedost",
+      "description": "✨ AI Pick: Solidne kino historyczno-wojenne o dramatycznych misjach kurierów podziemnego państwa.\n\nFabuła filmu opowiada o kilkunastu dniach przed wybuchem Powstania, kiedy dowództwo Armii Krajowej rozważa wszystkie za i przeciw rozpoczęciu otwartej bitwy z Niemcami. Trudna misja, jakiej podjął się Nowak-Jeziorański, polegała na przedost",
       "poster": "https://image.tmdb.org/t/p/w500/bKnEtWCBnMKAw80WMnd6NPkHgdP.jpg",
       "background": "https://image.tmdb.org/t/p/w1280/w5fJZQASD37RuXDiFL9bYMQXhFk.jpg",
       "releaseInfo": "2019",
@@ -48,21 +33,49 @@
       ]
     },
     {
-      "id": "tt3470928",
+      "id": "tt0097253",
       "type": "movie",
-      "name": "Kamienie na szaniec",
+      "name": "Deja vu",
       "posterShape": "poster",
-      "description": "Latem 1939 r. \"Rudy\", \"Zośka\" i \"Alek\" kończą liceum. We wrześniu wybucha wojna. Przyjaciele podejmują walkę z okupantem. Organizują akcje \"małego sabotażu\", z czasem przechodzą do Grup Szturmowych, gdzie obejmują dowództwo. Stają się żołni",
-      "poster": "https://image.tmdb.org/t/p/w500/inLLUI9YqHBZEpz6MIU35Ygyp12.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/aFLlJ16Iq439taolf0VR88Dbe39.jpg",
-      "releaseInfo": "2014",
-      "imdbRating": "6.2",
+      "description": "✨ AI Pick: Błyskotliwa, retro komedia kryminalna łącząca polski i radziecki humor z intrygą.\n\nOdessa. Rok 1925. Do portu wpływa statek z Ameryki. Na pokładzie jest wynajęty przez chicagowską mafię Johnny Pollack. Ma zabić Micka Nitscha, gangstera-zdrajcę, który uciekł do ZSRR.",
+      "poster": "https://image.tmdb.org/t/p/w500/wZ8UYRvIeVjC9GjxBMERWvzpt4a.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/rSK9U2acisLsqMpiabzZspcH93D.jpg",
+      "releaseInfo": "1990",
+      "imdbRating": "7.5",
+      "genres": [
+        "Komedia",
+        "Kryminał",
+        "Akcja"
+      ]
+    },
+    {
+      "id": "tt0102237",
+      "type": "movie",
+      "name": "Kroll",
+      "posterShape": "poster",
+      "description": "Marcin Kroll dezerteruje z jednostki wojskowej wyruszającej na poligon. Jego tropem wyrusza porucznik Arek, którego zadaniem jest sprowadzenie Krolla z powrotem do jednostki przed rozpoczęciem śledztwa. Kadra oficerska boi się skandalu: śle",
+      "poster": "https://image.tmdb.org/t/p/w500/bsBuFbD4WJvoUtC9GmhxkgJDkSO.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/jfs0mFGPMVqIgkfPE0sUCIONcFP.jpg",
+      "releaseInfo": "1991",
+      "imdbRating": "6.8",
       "genres": [
         "Dramat",
-        "Akcja",
-        "Wojenny",
-        "Thriller",
-        "Historyczny"
+        "Akcja"
+      ]
+    },
+    {
+      "id": "tt10804178",
+      "type": "movie",
+      "name": "Jak zostałem gangsterem. Historia prawdziwa",
+      "posterShape": "poster",
+      "description": "Akcja filmu zaczyna się w latach 70. – już wtedy młody Bohater wie, że adrenalina smakuje bardziej niż mleko w proszku. Z czasem odkrywa też pragnienie pieniędzy, władzy i bycia ponad prawem. Rozpoczyna się transformacja, a jego gangsterski",
+      "poster": "https://image.tmdb.org/t/p/w500/kXfR0pprbVDKejYvppgO1U7XN4C.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/pHvHLrbvMogNMH1l7Uon3VzE3px.jpg",
+      "releaseInfo": "2019",
+      "imdbRating": "6.9",
+      "genres": [
+        "Kryminał",
+        "Akcja"
       ]
     },
     {
@@ -94,21 +107,6 @@
         "Kryminał",
         "Akcja",
         "Dramat"
-      ]
-    },
-    {
-      "id": "tt10804178",
-      "type": "movie",
-      "name": "Jak zostałem gangsterem. Historia prawdziwa",
-      "posterShape": "poster",
-      "description": "Akcja filmu zaczyna się w latach 70. – już wtedy młody Bohater wie, że adrenalina smakuje bardziej niż mleko w proszku. Z czasem odkrywa też pragnienie pieniędzy, władzy i bycia ponad prawem. Rozpoczyna się transformacja, a jego gangsterski",
-      "poster": "https://image.tmdb.org/t/p/w500/kXfR0pprbVDKejYvppgO1U7XN4C.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/pHvHLrbvMogNMH1l7Uon3VzE3px.jpg",
-      "releaseInfo": "2019",
-      "imdbRating": "6.9",
-      "genres": [
-        "Kryminał",
-        "Akcja"
       ]
     },
     {

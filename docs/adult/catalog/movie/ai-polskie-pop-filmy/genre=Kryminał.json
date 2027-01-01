@@ -5,7 +5,7 @@
       "type": "movie",
       "name": "Przesłuchanie",
       "posterShape": "poster",
-      "description": "✨ AI Pick: Porażający, bezkompromisowy obraz stalinowskiego terroru i niezłomności ludzkiego ducha.\n\nArtystka kabaretowa zostaje upita w restauracji przez dwóch mężczyzn, a następnie przewieziona do więzienia. SB żąda od niej zeznań obciążających kolegę z zespołu. W ciągu długich miesięcy okrutnego śledztwa trwa zmaganie oprawców z ofiarą,",
+      "description": "✨ AI Pick: Bezwzględny i surowy dramat więzienny z głębokim, psychologicznym studium ludzkiej niszczycielskiej siły.\n\nArtystka kabaretowa zostaje upita w restauracji przez dwóch mężczyzn, a następnie przewieziona do więzienia. SB żąda od niej zeznań obciążających kolegę z zespołu. W ciągu długich miesięcy okrutnego śledztwa trwa zmaganie oprawców z ofiarą,",
       "poster": "https://image.tmdb.org/t/p/w500/diRFffvdByzXJySKniYeFPKuwbs.jpg",
       "background": "https://image.tmdb.org/t/p/w1280/hTkBjpiUjzhrJEBE6b25hMfA9CW.jpg",
       "releaseInfo": "1989",
@@ -17,27 +17,11 @@
       ]
     },
     {
-      "id": "tt0105185",
-      "type": "movie",
-      "name": "Psy",
-      "posterShape": "poster",
-      "description": "✨ AI Pick: Brutalny, kultowy kryminał o moralnym rozpadzie i realiach Polski okresu transformacji.\n\nGrupa funkcjonariuszy Służby Bezpieczeństwa zostaje po weryfikacji przeniesiona do policji i rozpoczyna walkę ze zorganizowaną grupą groźnych przestępców. Główny bohater, Franz, z wykształcenia prawnik, swoją \"karierę\" w SB i stabilną pozyc",
-      "poster": "https://image.tmdb.org/t/p/w500/hyMnhtGLlsCs6qFPAc6wh130epN.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/sPSLFoxI747wwdxsX2d1rDBLI4z.jpg",
-      "releaseInfo": "1992",
-      "imdbRating": "7.6",
-      "genres": [
-        "Kryminał",
-        "Thriller",
-        "Dramat"
-      ]
-    },
-    {
       "id": "tt0083271",
       "type": "movie",
       "name": "Vabank",
       "posterShape": "poster",
-      "description": "✨ AI Pick: Znakomita, inteligentna komedia kryminalna ze świetnym klimatem dawnej Warszawy.\n\nDoświadczony kasiarz Henryk Kwinto zbiera grupę włamywaczy, aby obrobić bank Gustawa Kramera. Skok na kasę jest zarazem elementem osobistej zemsty na prezesie banku.",
+      "description": "✨ AI Pick: Klasyczna, inteligentna komedia kryminalna z czasów PRL z niepowtarzalnym rodzimym humorem.\n\nDoświadczony kasiarz Henryk Kwinto zbiera grupę włamywaczy, aby obrobić bank Gustawa Kramera. Skok na kasę jest zarazem elementem osobistej zemsty na prezesie banku.",
       "poster": "https://image.tmdb.org/t/p/w500/9dJWToqtIghRBkC62CldV4JMdeH.jpg",
       "background": "https://image.tmdb.org/t/p/w1280/y4tFR7iZTPJ2pREvDTlTkauvWZ5.jpg",
       "releaseInfo": "1981",
@@ -49,11 +33,60 @@
       ]
     },
     {
+      "id": "tt0105185",
+      "type": "movie",
+      "name": "Psy",
+      "posterShape": "poster",
+      "description": "✨ AI Pick: Kultowy, mroczny kryminał Pasikowskiego obnażający brutalną rzeczywistość transformacji ustrojowej.\n\nGrupa funkcjonariuszy Służby Bezpieczeństwa zostaje po weryfikacji przeniesiona do policji i rozpoczyna walkę ze zorganizowaną grupą groźnych przestępców. Główny bohater, Franz, z wykształcenia prawnik, swoją \"karierę\" w SB i stabilną pozyc",
+      "poster": "https://image.tmdb.org/t/p/w500/hyMnhtGLlsCs6qFPAc6wh130epN.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/sPSLFoxI747wwdxsX2d1rDBLI4z.jpg",
+      "releaseInfo": "1992",
+      "imdbRating": "7.6",
+      "genres": [
+        "Kryminał",
+        "Thriller",
+        "Dramat"
+      ]
+    },
+    {
+      "id": "tt0076750",
+      "type": "movie",
+      "name": "Sprawa Gorgonowej",
+      "posterShape": "poster",
+      "description": "✨ AI Pick: Misterny dramat sądowy oparty na jednym z najgłośniejszych skandali dwudziestolecia międzywojennego.\n\nHistoria dochodzenia i rozprawy sądowej głośnego zabójstwa, do którego doszło w latach 30 -tych.  30 grudnia 1931 roku w willi inż. Henryka Zaremby w Brzuchowicach k. Lwowa zamordowana została jego siedemnastoletnia córka. O morderstwo oska",
+      "poster": "https://image.tmdb.org/t/p/w500/upsgVMb5mH4dJM49nN9t5QHKDC9.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/iPZs8xvfgePktAiPNXfb1buIGLw.jpg",
+      "releaseInfo": "1977",
+      "imdbRating": "7.1",
+      "genres": [
+        "Dramat",
+        "Kryminał",
+        "Tajemnica",
+        "Historyczny"
+      ]
+    },
+    {
+      "id": "tt8618118",
+      "type": "movie",
+      "name": "Plagi Breslau",
+      "posterShape": "poster",
+      "description": "✨ AI Pick: Mroczny i brutalny thriller kryminalny osadzony we współczesnych realiach Wrocławia.\n\nWspółczesny Wrocław. Codziennie o tej samej porze nieznany sprawca dokonuje brutalnych morderstw. Helena Ruś, policjantka z tutejszego komisariatu, podejrzewa, że za zabójstwami stoi jedna osoba. Tymczasem policyjny partner Heleny, Bronson",
+      "poster": "https://image.tmdb.org/t/p/w500/hcLCLWYuLJFHrN4y23YxHTlZVsV.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/n8IlbxbfK34s3bjAcVjcgNZpBrd.jpg",
+      "releaseInfo": "2018",
+      "imdbRating": "6.0",
+      "genres": [
+        "Kryminał",
+        "Akcja",
+        "Thriller"
+      ]
+    },
+    {
       "id": "tt0097253",
       "type": "movie",
       "name": "Deja vu",
       "posterShape": "poster",
-      "description": "Odessa. Rok 1925. Do portu wpływa statek z Ameryki. Na pokładzie jest wynajęty przez chicagowską mafię Johnny Pollack. Ma zabić Micka Nitscha, gangstera-zdrajcę, który uciekł do ZSRR.",
+      "description": "✨ AI Pick: Błyskotliwa, retro komedia kryminalna łącząca polski i radziecki humor z intrygą.\n\nOdessa. Rok 1925. Do portu wpływa statek z Ameryki. Na pokładzie jest wynajęty przez chicagowską mafię Johnny Pollack. Ma zabić Micka Nitscha, gangstera-zdrajcę, który uciekł do ZSRR.",
       "poster": "https://image.tmdb.org/t/p/w500/wZ8UYRvIeVjC9GjxBMERWvzpt4a.jpg",
       "background": "https://image.tmdb.org/t/p/w1280/rSK9U2acisLsqMpiabzZspcH93D.jpg",
       "releaseInfo": "1990",
@@ -65,17 +98,18 @@
       ]
     },
     {
-      "id": "tt1511447",
+      "id": "tt10886166",
       "type": "movie",
-      "name": "Ostatnia akcja",
+      "name": "365 dni",
       "posterShape": "poster",
-      "description": "Mateusz Zuber pracuje jako kelner w klubie prowadzącego nielegalne interesy mecenasa Szary. Pewnego dnia chłopak staje w obronie koleżanki, za co zostaje wyrzucony z pracy. Chcąc odebrać należną wypłatę, Zuber udaje się do klubu, gdzie zost",
-      "poster": "https://image.tmdb.org/t/p/w500/fpNYjSgpxF8Xt9UcfCho9xrQ2w9.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/fmKOW12yN1ueLlB3HaXzID0UPad.jpg",
-      "releaseInfo": "2009",
-      "imdbRating": "5.1",
+      "description": "Kobieta zostaje porwana przez nieznoszącego sprzeciwu szefa mafii, który daje jej 365 dni na to, by go pokochała.",
+      "poster": "https://image.tmdb.org/t/p/w500/ibaDBJBAvWd4J5lzfbpq1PJ6ZU1.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/29mZ5bR5m2w3xuvwJH7BHMFQQwH.jpg",
+      "releaseInfo": "2020",
+      "imdbRating": "3.3",
       "genres": [
-        "Komedia",
+        "Romans",
+        "Dramat",
         "Kryminał"
       ]
     },
@@ -95,6 +129,21 @@
       ]
     },
     {
+      "id": "tt1511447",
+      "type": "movie",
+      "name": "Ostatnia akcja",
+      "posterShape": "poster",
+      "description": "Mateusz Zuber pracuje jako kelner w klubie prowadzącego nielegalne interesy mecenasa Szary. Pewnego dnia chłopak staje w obronie koleżanki, za co zostaje wyrzucony z pracy. Chcąc odebrać należną wypłatę, Zuber udaje się do klubu, gdzie zost",
+      "poster": "https://image.tmdb.org/t/p/w500/fpNYjSgpxF8Xt9UcfCho9xrQ2w9.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/fmKOW12yN1ueLlB3HaXzID0UPad.jpg",
+      "releaseInfo": "2009",
+      "imdbRating": "5.1",
+      "genres": [
+        "Komedia",
+        "Kryminał"
+      ]
+    },
+    {
       "id": "tt5328350",
       "type": "movie",
       "name": "Pokot",
@@ -108,39 +157,6 @@
         "Kryminał",
         "Tajemnica",
         "Thriller"
-      ]
-    },
-    {
-      "id": "tt0076750",
-      "type": "movie",
-      "name": "Sprawa Gorgonowej",
-      "posterShape": "poster",
-      "description": "Historia dochodzenia i rozprawy sądowej głośnego zabójstwa, do którego doszło w latach 30 -tych.  30 grudnia 1931 roku w willi inż. Henryka Zaremby w Brzuchowicach k. Lwowa zamordowana została jego siedemnastoletnia córka. O morderstwo oska",
-      "poster": "https://image.tmdb.org/t/p/w500/upsgVMb5mH4dJM49nN9t5QHKDC9.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/iPZs8xvfgePktAiPNXfb1buIGLw.jpg",
-      "releaseInfo": "1977",
-      "imdbRating": "7.1",
-      "genres": [
-        "Dramat",
-        "Kryminał",
-        "Tajemnica",
-        "Historyczny"
-      ]
-    },
-    {
-      "id": "tt14319068",
-      "type": "movie",
-      "name": "Small World",
-      "posterShape": "poster",
-      "description": "W tajemniczych okolicznościach, sprzed rodzinnego domu, zostaje uprowadzona dziewczynka. Jedynym śladem zajścia pozostaje widziana w okolicy rosyjska ciężarówka. Matka dziewczynki, wspierana przez policjanta Roberta, wyrusza w pościg, ale n",
-      "poster": "https://image.tmdb.org/t/p/w500/ykgqDzMNiXfPgGBrLSNdGfzMEZR.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/mtUYpuzDHAMAdR3KVPJ48KpXh6K.jpg",
-      "releaseInfo": "2021",
-      "imdbRating": "5.6",
-      "genres": [
-        "Kryminał",
-        "Akcja",
-        "Dramat"
       ]
     },
     {
@@ -174,19 +190,19 @@
       ]
     },
     {
-      "id": "tt3667610",
+      "id": "tt14319068",
       "type": "movie",
-      "name": "Ziarno prawdy",
+      "name": "Small World",
       "posterShape": "poster",
-      "description": "Wybitny prokurator przenosi się do Sandomierza, gdzie musi rozwiązać zagadkę morderstwa. W czasie śledztwa na jaw wychodzi historia sprzed ponad 60 lat.",
-      "poster": "https://image.tmdb.org/t/p/w500/vSHuoOaPTFjKkw97VWA2Z5fJytz.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/n0Ft9Dh1yAiOHvntnjhsdHT28nk.jpg",
-      "releaseInfo": "2015",
-      "imdbRating": "6.6",
+      "description": "W tajemniczych okolicznościach, sprzed rodzinnego domu, zostaje uprowadzona dziewczynka. Jedynym śladem zajścia pozostaje widziana w okolicy rosyjska ciężarówka. Matka dziewczynki, wspierana przez policjanta Roberta, wyrusza w pościg, ale n",
+      "poster": "https://image.tmdb.org/t/p/w500/ykgqDzMNiXfPgGBrLSNdGfzMEZR.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/mtUYpuzDHAMAdR3KVPJ48KpXh6K.jpg",
+      "releaseInfo": "2021",
+      "imdbRating": "5.6",
       "genres": [
-        "Tajemnica",
-        "Thriller",
-        "Kryminał"
+        "Kryminał",
+        "Akcja",
+        "Dramat"
       ]
     },
     {
