@@ -5,7 +5,7 @@
       "type": "movie",
       "name": "To wspaniałe życie",
       "posterShape": "poster",
-      "description": "✨ AI Pick: Ponadczasowy, klasyczny dramat świąteczny dający nadzieję i lekką odskocznię.\n\nGeorge Bailey (James Stewart) wraz ze swoim wujem (Thomas Mitchell) kieruje budowlaną kasą oszczędności w małym miasteczku. Niemal całkowicie poświęca się pracy, pomagając potrzebującym w uzyskaniu własnego mieszkania. Niestety, tuż przed B",
+      "description": "✨ AI Pick: Klasyczne, ciepłe kino świąteczne stanowiące idealną, bezpieczną odskocznię od mrocznych dramatów.\n\nGeorge Bailey (James Stewart) wraz ze swoim wujem (Thomas Mitchell) kieruje budowlaną kasą oszczędności w małym miasteczku. Niemal całkowicie poświęca się pracy, pomagając potrzebującym w uzyskaniu własnego mieszkania. Niestety, tuż przed B",
       "poster": "https://image.tmdb.org/t/p/w500/5CkXMVRyqlyL1DsUz1CPH4hmFGK.jpg",
       "background": "https://image.tmdb.org/t/p/w1280/ch3lDc4xQ9MpsNEpnRhvR8PIxxK.jpg",
       "releaseInfo": "1946",
@@ -33,17 +33,18 @@
       ]
     },
     {
-      "id": "tt0241527",
+      "id": "tt0170016",
       "type": "movie",
-      "name": "Harry Potter i Kamień Filozoficzny",
+      "name": "Grinch: Świąt nie będzie",
       "posterShape": "poster",
-      "description": "Harry Potter dowiaduje się, w dniu swoich 11-tych urodzin, że jest osieroconym dzieckiem dwojga potężnych czarodziejów i sam posiada magiczne zdolności. W Szkole Magii i Czarodziejstwa w Hogwarcie przeżywa największą przygodę swojego życia.",
-      "poster": "https://image.tmdb.org/t/p/w500/wNRk1vec98vfAQa2YdZOt7h0DGe.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/lvOLivVeX3DVVcwfVkxKf0R22D8.jpg",
-      "releaseInfo": "2001",
-      "imdbRating": "7.7",
+      "description": "Na górskim szczycie, w ciemnej jaskini mieszka złośliwy Grinch, który nie cierpi świąt Bożego Narodzenia. Postanawia zepsuć je mieszkańcom leżącego w pobliżu miasteczka. Mała Cindy Lou chcę na własną rękę rozprawić się z Grinchem i jest got",
+      "poster": "https://image.tmdb.org/t/p/w500/zBQWTcFqiLimmLLUVR9SrRXQNF3.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/sy0vo1cmpKqwPRiMUiJ45jyLsX7.jpg",
+      "releaseInfo": "2000",
+      "imdbRating": "6.4",
       "genres": [
-        "Przygodowy",
+        "Familijny",
+        "Komedia",
         "Fantasy"
       ]
     },
@@ -60,22 +61,6 @@
       "genres": [
         "Komedia",
         "Familijny",
-        "Fantasy"
-      ]
-    },
-    {
-      "id": "tt0170016",
-      "type": "movie",
-      "name": "Grinch: Świąt nie będzie",
-      "posterShape": "poster",
-      "description": "Na górskim szczycie, w ciemnej jaskini mieszka złośliwy Grinch, który nie cierpi świąt Bożego Narodzenia. Postanawia zepsuć je mieszkańcom leżącego w pobliżu miasteczka. Mała Cindy Lou chcę na własną rękę rozprawić się z Grinchem i jest got",
-      "poster": "https://image.tmdb.org/t/p/w500/zBQWTcFqiLimmLLUVR9SrRXQNF3.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/sy0vo1cmpKqwPRiMUiJ45jyLsX7.jpg",
-      "releaseInfo": "2000",
-      "imdbRating": "6.4",
-      "genres": [
-        "Familijny",
-        "Komedia",
         "Fantasy"
       ]
     },
@@ -97,19 +82,18 @@
       ]
     },
     {
-      "id": "tt2056785",
+      "id": "tt0241527",
       "type": "movie",
-      "name": "Kroniki lasu. Wildwood",
+      "name": "Harry Potter i Kamień Filozoficzny",
       "posterShape": "poster",
-      "description": "Nastoletnia Prue wyrusza do magicznego lasu, by odnaleźć porwanego brata i odkryć świat, o którego istnieniu nie miała pojęcia.",
-      "poster": "https://image.tmdb.org/t/p/w500/gGNOZLrDE6EiOAqxbROS1K0FjQb.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/cf7cL3raEGYTGa3qT8LOas7QWgN.jpg",
-      "releaseInfo": "2026",
-      "imdbRating": "8.3",
+      "description": "Harry Potter dowiaduje się, w dniu swoich 11-tych urodzin, że jest osieroconym dzieckiem dwojga potężnych czarodziejów i sam posiada magiczne zdolności. W Szkole Magii i Czarodziejstwa w Hogwarcie przeżywa największą przygodę swojego życia.",
+      "poster": "https://image.tmdb.org/t/p/w500/wNRk1vec98vfAQa2YdZOt7h0DGe.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/lvOLivVeX3DVVcwfVkxKf0R22D8.jpg",
+      "releaseInfo": "2001",
+      "imdbRating": "7.7",
       "genres": [
-        "Animacja",
-        "Fantasy",
-        "Przygodowy"
+        "Przygodowy",
+        "Fantasy"
       ]
     },
     {
@@ -126,6 +110,22 @@
         "Akcja",
         "Przygodowy",
         "Fantasy"
+      ]
+    },
+    {
+      "id": "tt2056785",
+      "type": "movie",
+      "name": "Kroniki lasu. Wildwood",
+      "posterShape": "poster",
+      "description": "Nastoletnia Prue wyrusza do magicznego lasu, by odnaleźć porwanego brata i odkryć świat, o którego istnieniu nie miała pojęcia.",
+      "poster": "https://image.tmdb.org/t/p/w500/gGNOZLrDE6EiOAqxbROS1K0FjQb.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/cf7cL3raEGYTGa3qT8LOas7QWgN.jpg",
+      "releaseInfo": "2026",
+      "imdbRating": "8.3",
+      "genres": [
+        "Animacja",
+        "Fantasy",
+        "Przygodowy"
       ]
     },
     {
@@ -194,6 +194,22 @@
       ]
     },
     {
+      "id": "tt1517268",
+      "type": "movie",
+      "name": "Barbie",
+      "posterShape": "poster",
+      "description": "Barbieland to bajkowa kraina, w której każda Barbie odnosi niesamowite sukcesy, wiodąc bajkowe życie pełne zabawy, brokatu i pięknych kreacji! Nieodłącznym elementem codzienności każdej lalki jest radość i tocząca się dookoła niej egzystenc",
+      "poster": "https://image.tmdb.org/t/p/w500/iuFNMS8U5cb6xfzi51Dbkovj7vM.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/1esAE8sLJRWWFsLLeh5r3g2WanI.jpg",
+      "releaseInfo": "2023",
+      "imdbRating": "6.7",
+      "genres": [
+        "Komedia",
+        "Przygodowy",
+        "Fantasy"
+      ]
+    },
+    {
       "id": "tt1211837",
       "type": "movie",
       "name": "Doktor Strange",
@@ -222,39 +238,6 @@
       "genres": [
         "Horror",
         "Fantasy"
-      ]
-    },
-    {
-      "id": "tt1517268",
-      "type": "movie",
-      "name": "Barbie",
-      "posterShape": "poster",
-      "description": "Barbieland to bajkowa kraina, w której każda Barbie odnosi niesamowite sukcesy, wiodąc bajkowe życie pełne zabawy, brokatu i pięknych kreacji! Nieodłącznym elementem codzienności każdej lalki jest radość i tocząca się dookoła niej egzystenc",
-      "poster": "https://image.tmdb.org/t/p/w500/iuFNMS8U5cb6xfzi51Dbkovj7vM.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/1esAE8sLJRWWFsLLeh5r3g2WanI.jpg",
-      "releaseInfo": "2023",
-      "imdbRating": "6.7",
-      "genres": [
-        "Komedia",
-        "Przygodowy",
-        "Fantasy"
-      ]
-    },
-    {
-      "id": "tt14205554",
-      "type": "movie",
-      "name": "K-popowe łowczynie demonów",
-      "posterShape": "poster",
-      "description": "Gwiazdy K-popu Rumi, Mira i Zoey w przerwach między koncertami na pełnych stadionach bronią fanów przed nadnaturalnymi zagrożeniami, korzystając ze swoich tajemnych mocy.",
-      "poster": "https://image.tmdb.org/t/p/w500/aYm6w4caAZr3aD8EDlxZSdQDdxe.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/w3Bi0wygeFQctn6AqFTwhGNXRwL.jpg",
-      "releaseInfo": "2025",
-      "imdbRating": "7.4",
-      "genres": [
-        "Fantasy",
-        "Muzyczny",
-        "Komedia",
-        "Animacja"
       ]
     },
     {

@@ -1,11 +1,27 @@
 {
   "metas": [
     {
+      "id": "tt0097253",
+      "type": "movie",
+      "name": "Deja vu",
+      "posterShape": "poster",
+      "description": "✨ AI Pick: Przepełniona specyficznym humorem szalona komedia akcji z lat 90.\n\nOdessa. Rok 1925. Do portu wpływa statek z Ameryki. Na pokładzie jest wynajęty przez chicagowską mafię Johnny Pollack. Ma zabić Micka Nitscha, gangstera-zdrajcę, który uciekł do ZSRR.",
+      "poster": "https://image.tmdb.org/t/p/w500/wZ8UYRvIeVjC9GjxBMERWvzpt4a.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/rSK9U2acisLsqMpiabzZspcH93D.jpg",
+      "releaseInfo": "1990",
+      "imdbRating": "7.5",
+      "genres": [
+        "Komedia",
+        "Kryminał",
+        "Akcja"
+      ]
+    },
+    {
       "id": "tt8618118",
       "type": "movie",
       "name": "Plagi Breslau",
       "posterShape": "poster",
-      "description": "✨ AI Pick: Mroczny i brutalny thriller kryminalny osadzony we współczesnych realiach Wrocławia.\n\nWspółczesny Wrocław. Codziennie o tej samej porze nieznany sprawca dokonuje brutalnych morderstw. Helena Ruś, policjantka z tutejszego komisariatu, podejrzewa, że za zabójstwami stoi jedna osoba. Tymczasem policyjny partner Heleny, Bronson",
+      "description": "✨ AI Pick: Mroczny i brutalny współczesny kryminał z Wrocławia pełen zagadek.\n\nWspółczesny Wrocław. Codziennie o tej samej porze nieznany sprawca dokonuje brutalnych morderstw. Helena Ruś, policjantka z tutejszego komisariatu, podejrzewa, że za zabójstwami stoi jedna osoba. Tymczasem policyjny partner Heleny, Bronson",
       "poster": "https://image.tmdb.org/t/p/w500/hcLCLWYuLJFHrN4y23YxHTlZVsV.jpg",
       "background": "https://image.tmdb.org/t/p/w1280/n8IlbxbfK34s3bjAcVjcgNZpBrd.jpg",
       "releaseInfo": "2018",
@@ -21,7 +37,7 @@
       "type": "movie",
       "name": "Kurier",
       "posterShape": "poster",
-      "description": "✨ AI Pick: Solidne kino historyczno-wojenne o dramatycznych misjach kurierów podziemnego państwa.\n\nFabuła filmu opowiada o kilkunastu dniach przed wybuchem Powstania, kiedy dowództwo Armii Krajowej rozważa wszystkie za i przeciw rozpoczęciu otwartej bitwy z Niemcami. Trudna misja, jakiej podjął się Nowak-Jeziorański, polegała na przedost",
+      "description": "Fabuła filmu opowiada o kilkunastu dniach przed wybuchem Powstania, kiedy dowództwo Armii Krajowej rozważa wszystkie za i przeciw rozpoczęciu otwartej bitwy z Niemcami. Trudna misja, jakiej podjął się Nowak-Jeziorański, polegała na przedost",
       "poster": "https://image.tmdb.org/t/p/w500/bKnEtWCBnMKAw80WMnd6NPkHgdP.jpg",
       "background": "https://image.tmdb.org/t/p/w1280/w5fJZQASD37RuXDiFL9bYMQXhFk.jpg",
       "releaseInfo": "2019",
@@ -30,22 +46,6 @@
         "Historyczny",
         "Akcja",
         "Wojenny"
-      ]
-    },
-    {
-      "id": "tt0097253",
-      "type": "movie",
-      "name": "Deja vu",
-      "posterShape": "poster",
-      "description": "✨ AI Pick: Błyskotliwa, retro komedia kryminalna łącząca polski i radziecki humor z intrygą.\n\nOdessa. Rok 1925. Do portu wpływa statek z Ameryki. Na pokładzie jest wynajęty przez chicagowską mafię Johnny Pollack. Ma zabić Micka Nitscha, gangstera-zdrajcę, który uciekł do ZSRR.",
-      "poster": "https://image.tmdb.org/t/p/w500/wZ8UYRvIeVjC9GjxBMERWvzpt4a.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/rSK9U2acisLsqMpiabzZspcH93D.jpg",
-      "releaseInfo": "1990",
-      "imdbRating": "7.5",
-      "genres": [
-        "Komedia",
-        "Kryminał",
-        "Akcja"
       ]
     },
     {
@@ -79,21 +79,6 @@
       ]
     },
     {
-      "id": "tt0322120",
-      "type": "movie",
-      "name": "E=mc²",
-      "posterShape": "poster",
-      "description": "Maks, młody doktor filozofii, dorabia do skromnej pensji, pisząc różne prace na zamówienie. Jedną z jego klientek jest Stella, dziewczyna gangstera Ramzesa, którą wyręcza w napisaniu pracy magisterskiej. Niebawem i sam Ramzes składa mu prop",
-      "poster": "https://image.tmdb.org/t/p/w500/cY3Jv6as4IQjdQdybvDz9YHw3BT.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/rbFvIeRROVIW3pXlmd1PbcP14lU.jpg",
-      "releaseInfo": "2002",
-      "imdbRating": "5.5",
-      "genres": [
-        "Akcja",
-        "Komedia"
-      ]
-    },
-    {
       "id": "tt14319068",
       "type": "movie",
       "name": "Small World",
@@ -110,6 +95,21 @@
       ]
     },
     {
+      "id": "tt0322120",
+      "type": "movie",
+      "name": "E=mc²",
+      "posterShape": "poster",
+      "description": "Maks, młody doktor filozofii, dorabia do skromnej pensji, pisząc różne prace na zamówienie. Jedną z jego klientek jest Stella, dziewczyna gangstera Ramzesa, którą wyręcza w napisaniu pracy magisterskiej. Niebawem i sam Ramzes składa mu prop",
+      "poster": "https://image.tmdb.org/t/p/w500/cY3Jv6as4IQjdQdybvDz9YHw3BT.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/rbFvIeRROVIW3pXlmd1PbcP14lU.jpg",
+      "releaseInfo": "2002",
+      "imdbRating": "5.5",
+      "genres": [
+        "Akcja",
+        "Komedia"
+      ]
+    },
+    {
       "id": "tt10516196",
       "type": "movie",
       "name": "Najmro",
@@ -122,20 +122,6 @@
       "genres": [
         "Komedia",
         "Kryminał",
-        "Akcja"
-      ]
-    },
-    {
-      "id": "tt0112314",
-      "type": "movie",
-      "name": "Akwarium",
-      "posterShape": "poster",
-      "description": "Ekranizacja powieści Wiktora Suworowa. Rzecz o mechanizmach funkcjonowania radzieckich służb specjalnych GRU i KGB. Nie ma tu jednak przygód w stylu bondowskim. Są za to męczarnie agenta Wiktora poddawanego morderczej, psychicznej presji ni",
-      "poster": "https://image.tmdb.org/t/p/w500/bpOhJfCmeXdp4HszNhZweGP9qHD.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/mNiuBCZzt1rfXbFEReYEW72NsV9.jpg",
-      "releaseInfo": "1996",
-      "imdbRating": "6.6",
-      "genres": [
         "Akcja"
       ]
     },

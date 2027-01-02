@@ -1,43 +1,11 @@
 {
   "metas": [
     {
-      "id": "tt34385689",
-      "type": "movie",
-      "name": "Papierowy tygrys",
-      "posterShape": "poster",
-      "description": "✨ AI Pick: Skomplikowana intryga kryminalna pełna napięcia i brutalnie realistycznego podejścia do ludzkich wyborów.\n\nDwaj bracia dążą do spełnienia amerykańskiego snu, jednak zostają wplątani w niebezpieczną intrygę rosyjskiej mafii, która terroryzuje ich rodzinę, wystawiając ich więź na próbę, ponieważ zdrada staje się możliwa.",
-      "poster": "https://image.tmdb.org/t/p/w500/kvSyOt6VysdkV3JSWQ2y3CLZRjG.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/7QshsnWS3NIZp60qMgcYm1C6dxm.jpg",
-      "releaseInfo": "2026",
-      "imdbRating": "6.7",
-      "genres": [
-        "Kryminał",
-        "Dramat",
-        "Thriller"
-      ]
-    },
-    {
-      "id": "tt37118301",
-      "type": "movie",
-      "name": "Minotaur",
-      "posterShape": "poster",
-      "description": "✨ AI Pick: Bezwzględny thriller o brudnej korporacyjnej rzeczywistości i ciężkich wyborach moralnych.\n\nGleb, dyrektor rosyjskiej firmy przygotowuje się do zwolnienia pracowników. Jednocześnie odkrywa, że żona go zdradza.",
-      "poster": "https://image.tmdb.org/t/p/w500/7XH2vaVsishBS0GuCgO3bOXfCaB.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/8NcMlv4etPg6Df2YR2Xvz3gynfH.jpg",
-      "releaseInfo": "2026",
-      "imdbRating": "7.6",
-      "genres": [
-        "Dramat",
-        "Kryminał",
-        "Thriller"
-      ]
-    },
-    {
       "id": "tt36482679",
       "type": "movie",
       "name": "Jedyny kieszonkowiec w Nowym Jorku",
       "posterShape": "poster",
-      "description": "✨ AI Pick: Surowy kryminał o nowojorskim cwaniaku polegającym wyłącznie na własnym sprycie i bezwzględnym instynkcie.\n\nHarry to cwaniak starej daty i nowojorczyk z krwi i kości, który w życiu polega głównie na własnym sprycie i rozległych znajomościach, odpowiednio smarując gotówką komu trzeba. Czasy jednak się zmieniają. Łupem kieszonkowca coraz rzadziej p",
+      "description": "✨ AI Pick: Klasyczny, surowy kryminał o nowojorskim cwaniaku stawiającym na własne zasady w brutalnym świecie.\n\nHarry to cwaniak starej daty i nowojorczyk z krwi i kości, który w życiu polega głównie na własnym sprycie i rozległych znajomościach, odpowiednio smarując gotówką komu trzeba. Czasy jednak się zmieniają. Łupem kieszonkowca coraz rzadziej p",
       "poster": "https://image.tmdb.org/t/p/w500/zNh3rksFBTAGC426LBTwQlhehdB.jpg",
       "background": "https://image.tmdb.org/t/p/w1280/oahXjJ0UxnkJthITntGMrXVXQsJ.jpg",
       "releaseInfo": "2026",
@@ -49,11 +17,27 @@
       ]
     },
     {
+      "id": "tt37118301",
+      "type": "movie",
+      "name": "Minotaur",
+      "posterShape": "poster",
+      "description": "✨ AI Pick: Trzymający w napięciu dramat z elementami thrillera o moralnych dylematach bezwzględnego korporacyjnego świata.\n\nGleb, dyrektor rosyjskiej firmy przygotowuje się do zwolnienia pracowników. Jednocześnie odkrywa, że żona go zdradza.",
+      "poster": "https://image.tmdb.org/t/p/w500/7XH2vaVsishBS0GuCgO3bOXfCaB.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/8NcMlv4etPg6Df2YR2Xvz3gynfH.jpg",
+      "releaseInfo": "2026",
+      "imdbRating": "7.6",
+      "genres": [
+        "Dramat",
+        "Kryminał",
+        "Thriller"
+      ]
+    },
+    {
       "id": "tt27706593",
       "type": "movie",
       "name": "Wszyscy moi wrogowie",
       "posterShape": "poster",
-      "description": "✨ AI Pick: Gęsty dramat o outsiderze mierzącym się z trudną prowincjonalną rzeczywistością.\n\nNa uboczu prowincjonalnej Ameryki żyje charyzmatyczny outsider, muzyk i lokalny przedsiębiorca, który przewodzi nietuzinkowej społeczności. Gdy po latach do jego życia niespodziewanie wraca przybrana córka, mężczyzna dostrzega szansę na odb",
+      "description": "✨ AI Pick: Surowy dramat o charyzmatycznym outsiderze walczącym o swoją niezależność na prowincji.\n\nNa uboczu prowincjonalnej Ameryki żyje charyzmatyczny outsider, muzyk i lokalny przedsiębiorca, który przewodzi nietuzinkowej społeczności. Gdy po latach do jego życia niespodziewanie wraca przybrana córka, mężczyzna dostrzega szansę na odb",
       "poster": "https://image.tmdb.org/t/p/w500/16Wpy400dsr1tFthDQXw2FL3nIl.jpg",
       "background": "https://image.tmdb.org/t/p/w1280/nBSlvQrDX60rmngwcxMeMq33I9m.jpg",
       "releaseInfo": "2026",
@@ -64,11 +48,27 @@
       ]
     },
     {
+      "id": "tt34385689",
+      "type": "movie",
+      "name": "Papierowy tygrys",
+      "posterShape": "poster",
+      "description": "✨ AI Pick: Mroczna opowieść o braciach uwikłanych w niebezpieczną intrygę kryminalną.\n\nDwaj bracia dążą do spełnienia amerykańskiego snu, jednak zostają wplątani w niebezpieczną intrygę rosyjskiej mafii, która terroryzuje ich rodzinę, wystawiając ich więź na próbę, ponieważ zdrada staje się możliwa.",
+      "poster": "https://image.tmdb.org/t/p/w500/kvSyOt6VysdkV3JSWQ2y3CLZRjG.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/7QshsnWS3NIZp60qMgcYm1C6dxm.jpg",
+      "releaseInfo": "2026",
+      "imdbRating": "6.7",
+      "genres": [
+        "Kryminał",
+        "Dramat",
+        "Thriller"
+      ]
+    },
+    {
       "id": "tt35866986",
       "type": "movie",
       "name": "Jak obrabować bank",
       "posterShape": "poster",
-      "description": "Grupa rabusiów, doskonale odnajdujących się w świecie mediów społecznościowych, transmituje swoje brawurowe napady, nie zdając sobie sprawy, że rosnąca internetowa sława stawia ich na celowniku doświadczonego agenta FBI oraz błyskotliwej zn",
+      "description": "✨ AI Pick: Dynamiczny thriller kryminalny o zuchwałym napadzie transmitowanym w mediach społecznościowych.\n\nGrupa rabusiów, doskonale odnajdujących się w świecie mediów społecznościowych, transmituje swoje brawurowe napady, nie zdając sobie sprawy, że rosnąca internetowa sława stawia ich na celowniku doświadczonego agenta FBI oraz błyskotliwej zn",
       "poster": "https://image.tmdb.org/t/p/w500/ifYDZkr2qkHFz87TNVvlxajOxl5.jpg",
       "background": "https://image.tmdb.org/t/p/w1280/u8pxIGImNTfTFscsBuAxru7HMSF.jpg",
       "releaseInfo": "2026",

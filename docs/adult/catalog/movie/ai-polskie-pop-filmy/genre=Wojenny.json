@@ -5,7 +5,7 @@
       "type": "movie",
       "name": "Popiół i diament",
       "posterShape": "poster",
-      "description": "✨ AI Pick: Arcydzieło polskiego kina wojennego z tragicznymi dylematami moralnymi pokolenia Kolumbów.\n\nMłody akowiec, Maciek Chełmicki, otrzymuje rozkaz zastrzelenia sekretarza KW PPR. Zbieg okoliczności powoduje, że zabija kogoś innego. Spotykając się twarzą w twarz ze swoją ofiarą doznaje szoku. Staje przed koniecznością powtórzenia zamach",
+      "description": "✨ AI Pick: Wybitny dramat historyczno-wojenny rozliczający dramatyczne wybory polskiego pokolenia.\n\nMłody akowiec, Maciek Chełmicki, otrzymuje rozkaz zastrzelenia sekretarza KW PPR. Zbieg okoliczności powoduje, że zabija kogoś innego. Spotykając się twarzą w twarz ze swoją ofiarą doznaje szoku. Staje przed koniecznością powtórzenia zamach",
       "poster": "https://image.tmdb.org/t/p/w500/66yNLyK66WgySI7sZLXUfa7NRHp.jpg",
       "background": "https://image.tmdb.org/t/p/w1280/1QlZ3Kge4bCH01V3VibxckeVIiu.jpg",
       "releaseInfo": "1958",
@@ -21,7 +21,7 @@
       "type": "movie",
       "name": "Kanał",
       "posterShape": "poster",
-      "description": "✨ AI Pick: Przytłaczający, naturalistyczny obraz Powstania Warszawskiego w bezwzględnym piekle kanałów.\n\nPowstanie Warszawskie. Tragiczne losy żołnierzy oddziału AK, którzy z pozycji na Mokotowie usiłują przedostać się kanałami do walczącego jeszcze Śródmieścia. Wszystkich czeka śmierć. Dowódca \"Zadra\" wraca do kanału, bo oszukany przez tchórz",
+      "description": "✨ AI Pick: Przytłaczający, naturalistyczny obraz powstańczego piekła w warszawskich kanałach.\n\nPowstanie Warszawskie. Tragiczne losy żołnierzy oddziału AK, którzy z pozycji na Mokotowie usiłują przedostać się kanałami do walczącego jeszcze Śródmieścia. Wszystkich czeka śmierć. Dowódca \"Zadra\" wraca do kanału, bo oszukany przez tchórz",
       "poster": "https://image.tmdb.org/t/p/w500/xQ8yk1V4Z2EwEtoAUdwOExCp02B.jpg",
       "background": "https://image.tmdb.org/t/p/w1280/kfuJtNiY3aevZHzSMA007pbVWqH.jpg",
       "releaseInfo": "1957",
@@ -36,7 +36,7 @@
       "type": "movie",
       "name": "Kurier",
       "posterShape": "poster",
-      "description": "✨ AI Pick: Solidne kino historyczno-wojenne o dramatycznych misjach kurierów podziemnego państwa.\n\nFabuła filmu opowiada o kilkunastu dniach przed wybuchem Powstania, kiedy dowództwo Armii Krajowej rozważa wszystkie za i przeciw rozpoczęciu otwartej bitwy z Niemcami. Trudna misja, jakiej podjął się Nowak-Jeziorański, polegała na przedost",
+      "description": "Fabuła filmu opowiada o kilkunastu dniach przed wybuchem Powstania, kiedy dowództwo Armii Krajowej rozważa wszystkie za i przeciw rozpoczęciu otwartej bitwy z Niemcami. Trudna misja, jakiej podjął się Nowak-Jeziorański, polegała na przedost",
       "poster": "https://image.tmdb.org/t/p/w500/bKnEtWCBnMKAw80WMnd6NPkHgdP.jpg",
       "background": "https://image.tmdb.org/t/p/w1280/w5fJZQASD37RuXDiFL9bYMQXhFk.jpg",
       "releaseInfo": "2019",
@@ -44,6 +44,22 @@
       "genres": [
         "Historyczny",
         "Akcja",
+        "Wojenny"
+      ]
+    },
+    {
+      "id": "tt0099949",
+      "type": "movie",
+      "name": "Korczak",
+      "posterShape": "poster",
+      "description": "Janusz Korczak przed wojną znany był głównie dzięki swym audycjom radiowym. Gdy w 1936 roku jego program został zdjęty z anteny, doktor poświęcił się całkowicie opiece nad sierotami. Gdy wybuchła wojna Korczak znalazł się w warszawskim getc",
+      "poster": "https://image.tmdb.org/t/p/w500/oCrjLiap6UXaqqD18s7ZziwJlwV.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/4lV7RWF2XnoWlExYQM0ibfVS4or.jpg",
+      "releaseInfo": "1990",
+      "imdbRating": "7.4",
+      "genres": [
+        "Dramat",
+        "Historyczny",
         "Wojenny"
       ]
     },
@@ -75,22 +91,6 @@
       "genres": [
         "Romans",
         "Dramat",
-        "Wojenny"
-      ]
-    },
-    {
-      "id": "tt0099949",
-      "type": "movie",
-      "name": "Korczak",
-      "posterShape": "poster",
-      "description": "Janusz Korczak przed wojną znany był głównie dzięki swym audycjom radiowym. Gdy w 1936 roku jego program został zdjęty z anteny, doktor poświęcił się całkowicie opiece nad sierotami. Gdy wybuchła wojna Korczak znalazł się w warszawskim getc",
-      "poster": "https://image.tmdb.org/t/p/w500/oCrjLiap6UXaqqD18s7ZziwJlwV.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/4lV7RWF2XnoWlExYQM0ibfVS4or.jpg",
-      "releaseInfo": "1990",
-      "imdbRating": "7.4",
-      "genres": [
-        "Dramat",
-        "Historyczny",
         "Wojenny"
       ]
     },
@@ -142,6 +142,22 @@
       ]
     },
     {
+      "id": "tt0053148",
+      "type": "movie",
+      "name": "Orzeł",
+      "posterShape": "poster",
+      "description": "Po kapitulacji Rzeczpospolitej w kampanii wrześniowej dowództwo \"Orła\" decyduje się nie składać broni i walczyć dalej. Okręt wymyka się niemieckiej obławie i zawija do neutralnej Estonii. W Tallinie załoga uzupełnia paliwo i zostawia ciężko",
+      "poster": "https://image.tmdb.org/t/p/w500/jZ4k0CPLjYwjVre5DJlwHzHLwuf.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/36yr47kAkpUdGu08n1gG57yH33f.jpg",
+      "releaseInfo": "1959",
+      "imdbRating": "7.2",
+      "genres": [
+        "Wojenny",
+        "Dramat",
+        "Historyczny"
+      ]
+    },
+    {
       "id": "tt0053465",
       "type": "movie",
       "name": "Zamach",
@@ -154,37 +170,6 @@
       "genres": [
         "Wojenny",
         "Dramat"
-      ]
-    },
-    {
-      "id": "tt32890130",
-      "type": "movie",
-      "name": "Pod wulkanem",
-      "posterShape": "poster",
-      "description": "Ukraińska czteroosobowa rodzina spędza ostatni dzień wakacji na  wyspę Teneryfę. Nie wiedzą jeszcze, że następnego dnia ich lot do  Kijów zostanie odwołany, a na jego kraj zaczną spadać rosyjskie bomby.",
-      "poster": "https://image.tmdb.org/t/p/w500/dMoFCXRf8PyZ7HMLGSrv4PZX4Sk.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/mSor3C78wpTKumUp957arHLrdAm.jpg",
-      "releaseInfo": "2024",
-      "imdbRating": "6.1",
-      "genres": [
-        "Dramat",
-        "Wojenny"
-      ]
-    },
-    {
-      "id": "tt6712374",
-      "type": "movie",
-      "name": "Kamerdyner",
-      "posterShape": "poster",
-      "description": "Mateusz, nisko urodzony i wychowany wśród arystokratów sierota cierpi z powodu zakazanej miłości, podczas gdy trzy narody walczą o kontrolę nad jego okolicą na przestrzeni 40 lat.",
-      "poster": "https://image.tmdb.org/t/p/w500/zAvSaKtVWphTUb7OegxgAFgsEoB.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/iRO3LX9fPBTxjhZtM1KikWPf9w.jpg",
-      "releaseInfo": "2018",
-      "imdbRating": "6.2",
-      "genres": [
-        "Historyczny",
-        "Romans",
-        "Wojenny"
       ]
     },
     {
@@ -220,6 +205,84 @@
       ]
     },
     {
+      "id": "tt32890130",
+      "type": "movie",
+      "name": "Pod wulkanem",
+      "posterShape": "poster",
+      "description": "Ukraińska czteroosobowa rodzina spędza ostatni dzień wakacji na  wyspę Teneryfę. Nie wiedzą jeszcze, że następnego dnia ich lot do  Kijów zostanie odwołany, a na jego kraj zaczną spadać rosyjskie bomby.",
+      "poster": "https://image.tmdb.org/t/p/w500/dMoFCXRf8PyZ7HMLGSrv4PZX4Sk.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/mSor3C78wpTKumUp957arHLrdAm.jpg",
+      "releaseInfo": "2024",
+      "imdbRating": "6.1",
+      "genres": [
+        "Dramat",
+        "Wojenny"
+      ]
+    },
+    {
+      "id": "tt6712374",
+      "type": "movie",
+      "name": "Kamerdyner",
+      "posterShape": "poster",
+      "description": "Mateusz, nisko urodzony i wychowany wśród arystokratów sierota cierpi z powodu zakazanej miłości, podczas gdy trzy narody walczą o kontrolę nad jego okolicą na przestrzeni 40 lat.",
+      "poster": "https://image.tmdb.org/t/p/w500/zAvSaKtVWphTUb7OegxgAFgsEoB.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/iRO3LX9fPBTxjhZtM1KikWPf9w.jpg",
+      "releaseInfo": "2018",
+      "imdbRating": "6.2",
+      "genres": [
+        "Historyczny",
+        "Romans",
+        "Wojenny"
+      ]
+    },
+    {
+      "id": "tt9546624",
+      "type": "movie",
+      "name": "Legiony",
+      "posterShape": "poster",
+      "description": "Okres Pierwszej Wojny Światowej. Polskie tereny stanowią krwawe pole bitwy, na którym odbywa się walka o wolność kraju. Do sztabu przygotowujących się do walki \"Legionów\" Piłsudskiego zrządzeniem losu trafia dezerter z carskiej armii. Na mi",
+      "poster": "https://image.tmdb.org/t/p/w500/ru4iaK4G8TraFyGRECQbUgxN7Ty.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/r3j0VCyDTHcKqhovRkY31Ks3OtP.jpg",
+      "releaseInfo": "2019",
+      "imdbRating": "5.6",
+      "genres": [
+        "Dramat",
+        "Historyczny",
+        "Wojenny"
+      ]
+    },
+    {
+      "id": "tt22818370",
+      "type": "movie",
+      "name": "Dwie siostry",
+      "posterShape": "poster",
+      "description": "Dwie od lat skonfliktowane przyrodnie siostry wyruszają na Ukrainę po ciężko rannego ojca. Podróżują samochodem, potem pociągiem, na końcu pieszo. Stopniowo przed ich oczami staje świat wojny, zbombardowane domy, spalone czołgi. Pod Charkow",
+      "poster": "https://image.tmdb.org/t/p/w500/fJ7buR8l0wPfIBF7Qrw7bZWBsZl.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/KJeeYVP9YsLOz2ct4CL38rgTy5.jpg",
+      "releaseInfo": "2025",
+      "imdbRating": "6.0",
+      "genres": [
+        "Dramat",
+        "Wojenny"
+      ]
+    },
+    {
+      "id": "tt0049077",
+      "type": "movie",
+      "name": "Cień",
+      "posterShape": "poster",
+      "description": "Para jadąca samochodem zauważa skaczącego z pociągu mężczyznę, który podczas wypadku masakruje sobie twarz.Trzy osoby, połączone mniej lub bardziej z tym tragicznym wydarzeniem, przypominają sobie epizody ze swojego życia, które podobnie ja",
+      "poster": "https://image.tmdb.org/t/p/w500/gi97vqhIWEMM1mTj0ljOrJNeh5V.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/4XqKh1PbVU1nQGq4M6I8coEiiO.jpg",
+      "releaseInfo": "1956",
+      "imdbRating": "6.7",
+      "genres": [
+        "Kryminał",
+        "Dramat",
+        "Wojenny"
+      ]
+    },
+    {
       "id": "tt0272263",
       "type": "movie",
       "name": "Przedwiośnie",
@@ -233,22 +296,6 @@
         "Dramat",
         "Historyczny",
         "Wojenny"
-      ]
-    },
-    {
-      "id": "tt1799110",
-      "type": "movie",
-      "name": "Joanna",
-      "posterShape": "poster",
-      "description": "Kraków, czas okupacji hitlerowskiej. Samotna wdowa Joanna Kurska ratuje z łapanki 7-letnią Żydówkę, którą ukrywa w swoim mieszkaniu. O sekrecie nie wie nawet rodzina, lecz odkrywa go oficer SS rewidujący mieszkanie. Zafascynowany młodą Polk",
-      "poster": "https://image.tmdb.org/t/p/w500/A05Qy8cUCaCjMjxiol4OusUHH6C.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/rxSE7RMx13ShVnfOP7RjSgbTSKX.jpg",
-      "releaseInfo": "2010",
-      "imdbRating": "6.8",
-      "genres": [
-        "Dramat",
-        "Wojenny",
-        "Historyczny"
       ]
     }
   ]

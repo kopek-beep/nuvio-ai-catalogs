@@ -1,11 +1,44 @@
 {
   "metas": [
     {
+      "id": "tt27995113",
+      "type": "series",
+      "name": "Black Doves",
+      "posterShape": "poster",
+      "description": "✨ AI Pick: Dojrzały brytyjski thriller szpiegowski o tajemnicach, zdradzie i brutalnej zemście.\n\n[W trakcie · 2 sez.]\n\nGdy agentka działająca pod przykrywką żony polityka dowiaduje się, że zamordowano jej kochanka, stary przyjaciel zabójca pomaga jej odkryć prawdę — i dokonać zemsty.",
+      "poster": "https://image.tmdb.org/t/p/w500/srlsyEfIBz2MNWBndVc3opOaNGS.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/uyL0MH8gtDlChQKpfpkVoUP41VY.jpg",
+      "releaseInfo": "2024",
+      "imdbRating": "7.2",
+      "genres": [
+        "Akcja i Przygoda",
+        "Dramat",
+        "Tajemnica",
+        "Kryminał"
+      ]
+    },
+    {
+      "id": "tt10405370",
+      "type": "series",
+      "name": "Oddział dla zuchwałych",
+      "posterShape": "poster",
+      "description": "✨ AI Pick: Surowy i bezkompromisowy dramat wojenny o powstaniu jednostki SAS w 1941 roku.\n\n[W trakcie · 2 sez.]\n\nRok 1941. Brytyjski arystokrata, porucznik David Stirling (Connor Swindells), ma dość wojny na libijskiej pustyni. Jest sfrustrowany błędami i nieudolnymi decyzjami. Obmyśla koncept toczonej w powietrzu walki zaczepno-dywersyjnej na tyłach",
+      "poster": "https://image.tmdb.org/t/p/w500/AjGhN0S8IzfAAXCPdqGY4pd5j0b.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/hGdTq9BX3DB2gwGGFMLTdipCBPk.jpg",
+      "releaseInfo": "2022",
+      "imdbRating": "8.2",
+      "genres": [
+        "Dramat",
+        "War & Politics",
+        "Akcja i Przygoda"
+      ]
+    },
+    {
       "id": "tt20285780",
       "type": "series",
       "name": "Spryciarz",
       "posterShape": "poster",
-      "description": "✨ AI Pick: Złożony moralnie dramat kryminalny z dawką czarnego charakteru.\n\n[W trakcie · 2 sez.]\n\nTo zakręcona opowieść o poszukiwaniu siebie, zdradzie, odkupieniu i miłości. Jack Dawkins z kieszonkowca zmienił się w zręcznego chirurga. Jest rozdarty pomiędzy zakazaną miłością do kobiety z wyższych sfer a instynktowną pokusą kryminalneg",
+      "description": "✨ AI Pick: Wciągający dramat epokowy pełen skomplikowanych relacji i dylematów moralnych.\n\n[W trakcie · 2 sez.]\n\nTo zakręcona opowieść o poszukiwaniu siebie, zdradzie, odkupieniu i miłości. Jack Dawkins z kieszonkowca zmienił się w zręcznego chirurga. Jest rozdarty pomiędzy zakazaną miłością do kobiety z wyższych sfer a instynktowną pokusą kryminalneg",
       "poster": "https://image.tmdb.org/t/p/w500/vJQevfe3tgHMmXdParyLn3qyRuv.jpg",
       "background": "https://image.tmdb.org/t/p/w1280/8SqmduaPoPvSpqPUEw0YNXvJoQj.jpg",
       "releaseInfo": "2023",
@@ -17,19 +50,34 @@
       ]
     },
     {
-      "id": "tt10405370",
+      "id": "tt12628850",
       "type": "series",
-      "name": "Oddział dla zuchwałych",
+      "name": "Harina",
       "posterShape": "poster",
-      "description": "✨ AI Pick: Surowy dramat wojenny o początkach elitarnej jednostki w Afryce.\n\n[W trakcie · 2 sez.]\n\nRok 1941. Brytyjski arystokrata, porucznik David Stirling (Connor Swindells), ma dość wojny na libijskiej pustyni. Jest sfrustrowany błędami i nieudolnymi decyzjami. Obmyśla koncept toczonej w powietrzu walki zaczepno-dywersyjnej na tyłach",
-      "poster": "https://image.tmdb.org/t/p/w500/AjGhN0S8IzfAAXCPdqGY4pd5j0b.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/hGdTq9BX3DB2gwGGFMLTdipCBPk.jpg",
+      "description": "[W trakcie · 2 sez.]\n\nThe misadventures of Lieutenant Harina and his partner, Officer Ramírez, a very special police couple, who find themselves with the opportunity of a lifetime",
+      "poster": "https://image.tmdb.org/t/p/w500/aqW5UWQ2M13lQWVrGNrUzs3hn2x.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/zCmzFn7T2IWfs7Gb80YYYJSxsyD.jpg",
       "releaseInfo": "2022",
-      "imdbRating": "8.2",
+      "imdbRating": "7.6",
       "genres": [
-        "Dramat",
-        "War & Politics",
-        "Akcja i Przygoda"
+        "Komedia",
+        "Akcja i Przygoda",
+        "Kryminał"
+      ]
+    },
+    {
+      "id": "tt8599532",
+      "type": "series",
+      "name": "Młody Sherlock",
+      "posterShape": "poster",
+      "description": "[W trakcie · 2 sez.]\n\nGuy Ritchie przedstawia legendarne pierwsze przygody Sherlocka Holmesa w niekonwencjonalnym i pełnym akcji wydaniu.",
+      "poster": "https://image.tmdb.org/t/p/w500/egmn4A2ixwTbLVIIYVlBznVB4rC.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/8mmDLb108DoFZlE8sfc64TRqLvm.jpg",
+      "releaseInfo": "2026",
+      "imdbRating": "7.5",
+      "genres": [
+        "Akcja i Przygoda",
+        "Tajemnica"
       ]
     },
     {
@@ -61,54 +109,6 @@
       "genres": [
         "Sci-Fi & Fantasy",
         "Akcja i Przygoda"
-      ]
-    },
-    {
-      "id": "tt8599532",
-      "type": "series",
-      "name": "Młody Sherlock",
-      "posterShape": "poster",
-      "description": "[W trakcie · 2 sez.]\n\nGuy Ritchie przedstawia legendarne pierwsze przygody Sherlocka Holmesa w niekonwencjonalnym i pełnym akcji wydaniu.",
-      "poster": "https://image.tmdb.org/t/p/w500/egmn4A2ixwTbLVIIYVlBznVB4rC.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/8mmDLb108DoFZlE8sfc64TRqLvm.jpg",
-      "releaseInfo": "2026",
-      "imdbRating": "7.5",
-      "genres": [
-        "Akcja i Przygoda",
-        "Tajemnica"
-      ]
-    },
-    {
-      "id": "tt27995113",
-      "type": "series",
-      "name": "Black Doves",
-      "posterShape": "poster",
-      "description": "[W trakcie · 2 sez.]\n\nGdy agentka działająca pod przykrywką żony polityka dowiaduje się, że zamordowano jej kochanka, stary przyjaciel zabójca pomaga jej odkryć prawdę — i dokonać zemsty.",
-      "poster": "https://image.tmdb.org/t/p/w500/srlsyEfIBz2MNWBndVc3opOaNGS.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/uyL0MH8gtDlChQKpfpkVoUP41VY.jpg",
-      "releaseInfo": "2024",
-      "imdbRating": "7.2",
-      "genres": [
-        "Akcja i Przygoda",
-        "Dramat",
-        "Tajemnica",
-        "Kryminał"
-      ]
-    },
-    {
-      "id": "tt12628850",
-      "type": "series",
-      "name": "Harina",
-      "posterShape": "poster",
-      "description": "[W trakcie · 2 sez.]\n\nThe misadventures of Lieutenant Harina and his partner, Officer Ramírez, a very special police couple, who find themselves with the opportunity of a lifetime",
-      "poster": "https://image.tmdb.org/t/p/w500/aqW5UWQ2M13lQWVrGNrUzs3hn2x.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/zCmzFn7T2IWfs7Gb80YYYJSxsyD.jpg",
-      "releaseInfo": "2022",
-      "imdbRating": "7.6",
-      "genres": [
-        "Komedia",
-        "Akcja i Przygoda",
-        "Kryminał"
       ]
     },
     {
@@ -161,22 +161,6 @@
       ]
     },
     {
-      "id": "tt13918776",
-      "type": "series",
-      "name": "Nocny agent",
-      "posterShape": "poster",
-      "description": "[W trakcie · 4 sez.]\n\nAgent FBI i ekspertka ds. cyberbezpieczeństwa, których połączyła nocna rozmowa telefoniczna, muszą rozplątać przytłaczającą sieć politycznych spisków.",
-      "poster": "https://image.tmdb.org/t/p/w500/qZlwHlPDzk8NgKib4y6boy6DbK0.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/gklrevVndG98GHGDwfm8y8kxESo.jpg",
-      "releaseInfo": "2023",
-      "imdbRating": "7.4",
-      "genres": [
-        "Akcja i Przygoda",
-        "Dramat",
-        "Tajemnica"
-      ]
-    },
-    {
       "id": "tt14681924",
       "type": "series",
       "name": "Moje przygody z Supermanem",
@@ -190,6 +174,22 @@
         "Animacja",
         "Akcja i Przygoda",
         "Sci-Fi & Fantasy"
+      ]
+    },
+    {
+      "id": "tt13918776",
+      "type": "series",
+      "name": "Nocny agent",
+      "posterShape": "poster",
+      "description": "[W trakcie · 4 sez.]\n\nAgent FBI i ekspertka ds. cyberbezpieczeństwa, których połączyła nocna rozmowa telefoniczna, muszą rozplątać przytłaczającą sieć politycznych spisków.",
+      "poster": "https://image.tmdb.org/t/p/w500/qZlwHlPDzk8NgKib4y6boy6DbK0.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/gklrevVndG98GHGDwfm8y8kxESo.jpg",
+      "releaseInfo": "2023",
+      "imdbRating": "7.4",
+      "genres": [
+        "Akcja i Przygoda",
+        "Dramat",
+        "Tajemnica"
       ]
     },
     {

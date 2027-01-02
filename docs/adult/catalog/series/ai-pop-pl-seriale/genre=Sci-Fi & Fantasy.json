@@ -1,6 +1,38 @@
 {
   "metas": [
     {
+      "id": "tt1844624",
+      "type": "series",
+      "name": "American Horror Story",
+      "posterShape": "poster",
+      "description": "[W trakcie · 13 sez.]\n\nAntologia mrożących krew w żyłach opowiadań, których wspólnym mianownikiem są nawiedzone miejsca.",
+      "poster": "https://image.tmdb.org/t/p/w500/yCkPLQ10qKIUgRBXmQVVMF1h96d.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/5G4Bnc4Q0YUK1bwLEUYmIsmm2Ib.jpg",
+      "releaseInfo": "2011",
+      "imdbRating": "7.9",
+      "genres": [
+        "Dramat",
+        "Tajemnica",
+        "Sci-Fi & Fantasy"
+      ]
+    },
+    {
+      "id": "tt0460681",
+      "type": "series",
+      "name": "Nie z tego świata",
+      "posterShape": "poster",
+      "description": "[Zakończony · 15 sez.]\n\nSam Winchester dorastał polując na takie właśnie, przerażające rzeczy. Jednak to już przeszłość. Teraz chce studiować prawo, żyć spokojnie i normalnie. I tak jest do chwili, kiedy jego starszy brat Dean zjawia się z niepokojącymi wiadomości",
+      "poster": "https://image.tmdb.org/t/p/w500/8iixmfGx5EIFPdpNvB2JvI3VIqX.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/lirPqYLTtd6XZqGn4cS1wiesTq0.jpg",
+      "releaseInfo": "2005",
+      "imdbRating": "8.4",
+      "genres": [
+        "Dramat",
+        "Tajemnica",
+        "Sci-Fi & Fantasy"
+      ]
+    },
+    {
       "id": "tt4574334",
       "type": "series",
       "name": "Stranger Things",
@@ -29,39 +61,6 @@
       "genres": [
         "Sci-Fi & Fantasy",
         "Akcja i Przygoda"
-      ]
-    },
-    {
-      "id": "tt0460681",
-      "type": "series",
-      "name": "Nie z tego świata",
-      "posterShape": "poster",
-      "description": "[Zakończony · 15 sez.]\n\nSam Winchester dorastał polując na takie właśnie, przerażające rzeczy. Jednak to już przeszłość. Teraz chce studiować prawo, żyć spokojnie i normalnie. I tak jest do chwili, kiedy jego starszy brat Dean zjawia się z niepokojącymi wiadomości",
-      "poster": "https://image.tmdb.org/t/p/w500/8iixmfGx5EIFPdpNvB2JvI3VIqX.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/lirPqYLTtd6XZqGn4cS1wiesTq0.jpg",
-      "releaseInfo": "2005",
-      "imdbRating": "8.4",
-      "genres": [
-        "Dramat",
-        "Tajemnica",
-        "Sci-Fi & Fantasy"
-      ]
-    },
-    {
-      "id": "tt0852863",
-      "type": "series",
-      "name": "Fineasz i Ferb",
-      "posterShape": "poster",
-      "description": "[W trakcie · 6 sez.]\n\nDwaj przyrodni bracia o niebywałej wyobraźni - Fineasz Flynn i małomówny, zielonowłosy Ferbie Fletcher nie cierpią nudy, więc co dzień wymyślają coraz to nowe i szalone plany na spędzenie wakacyjnych chwil. Ich starsza siostra Fretka, nieus",
-      "poster": "https://image.tmdb.org/t/p/w500/hnAWa44lYwD19z06hCQuZs1YjKl.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/5MWFjQ3NuNtNeOE9FdrVLeNMNPs.jpg",
-      "releaseInfo": "2007",
-      "imdbRating": "8.1",
-      "genres": [
-        "Animacja",
-        "Komedia",
-        "Familijny",
-        "Sci-Fi & Fantasy"
       ]
     },
     {
@@ -97,6 +96,23 @@
       ]
     },
     {
+      "id": "tt0852863",
+      "type": "series",
+      "name": "Fineasz i Ferb",
+      "posterShape": "poster",
+      "description": "[W trakcie · 6 sez.]\n\nDwaj przyrodni bracia o niebywałej wyobraźni - Fineasz Flynn i małomówny, zielonowłosy Ferbie Fletcher nie cierpią nudy, więc co dzień wymyślają coraz to nowe i szalone plany na spędzenie wakacyjnych chwil. Ich starsza siostra Fretka, nieus",
+      "poster": "https://image.tmdb.org/t/p/w500/hnAWa44lYwD19z06hCQuZs1YjKl.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/5MWFjQ3NuNtNeOE9FdrVLeNMNPs.jpg",
+      "releaseInfo": "2007",
+      "imdbRating": "8.1",
+      "genres": [
+        "Animacja",
+        "Komedia",
+        "Familijny",
+        "Sci-Fi & Fantasy"
+      ]
+    },
+    {
       "id": "tt7631058",
       "type": "series",
       "name": "Władca Pierścieni: Pierścienie Władzy",
@@ -108,22 +124,6 @@
       "imdbRating": "6.8",
       "genres": [
         "Akcja i Przygoda",
-        "Sci-Fi & Fantasy"
-      ]
-    },
-    {
-      "id": "tt1844624",
-      "type": "series",
-      "name": "American Horror Story",
-      "posterShape": "poster",
-      "description": "[W trakcie · 13 sez.]\n\nAntologia mrożących krew w żyłach opowiadań, których wspólnym mianownikiem są nawiedzone miejsca.",
-      "poster": "https://image.tmdb.org/t/p/w500/yCkPLQ10qKIUgRBXmQVVMF1h96d.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/5G4Bnc4Q0YUK1bwLEUYmIsmm2Ib.jpg",
-      "releaseInfo": "2011",
-      "imdbRating": "7.9",
-      "genres": [
-        "Dramat",
-        "Tajemnica",
         "Sci-Fi & Fantasy"
       ]
     },
@@ -175,6 +175,22 @@
       ]
     },
     {
+      "id": "tt0279600",
+      "type": "series",
+      "name": "Tajemnice Smallville",
+      "posterShape": "poster",
+      "description": "[Zakończony · 10 sez.]\n\nW 1989 roku olbrzymi deszcz meteorytów spada z nieba na mieszkańców Smallville w Kansas. Niszczy większość miasta i zabija sporą ilość ludzi. Dwanaście lat później, proces gojenia ran po katastrofie pozostawił w mieście strach i sekrety. Z",
+      "poster": "https://image.tmdb.org/t/p/w500/pUhJGETy2sec4vEkiqJ9eGeIywc.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/4wVq9ICc4MI2XcssrumpCOhKLpI.jpg",
+      "releaseInfo": "2001",
+      "imdbRating": "7.5",
+      "genres": [
+        "Sci-Fi & Fantasy",
+        "Akcja i Przygoda",
+        "Dramat"
+      ]
+    },
+    {
       "id": "tt0158552",
       "type": "series",
       "name": "Czarodziejki",
@@ -189,22 +205,6 @@
         "Dramat",
         "Tajemnica",
         "Sci-Fi & Fantasy"
-      ]
-    },
-    {
-      "id": "tt0279600",
-      "type": "series",
-      "name": "Tajemnice Smallville",
-      "posterShape": "poster",
-      "description": "[Zakończony · 10 sez.]\n\nW 1989 roku olbrzymi deszcz meteorytów spada z nieba na mieszkańców Smallville w Kansas. Niszczy większość miasta i zabija sporą ilość ludzi. Dwanaście lat później, proces gojenia ran po katastrofie pozostawił w mieście strach i sekrety. Z",
-      "poster": "https://image.tmdb.org/t/p/w500/pUhJGETy2sec4vEkiqJ9eGeIywc.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/4wVq9ICc4MI2XcssrumpCOhKLpI.jpg",
-      "releaseInfo": "2001",
-      "imdbRating": "7.5",
-      "genres": [
-        "Sci-Fi & Fantasy",
-        "Akcja i Przygoda",
-        "Dramat"
       ]
     },
     {
@@ -226,6 +226,22 @@
       ]
     },
     {
+      "id": "tt1830617",
+      "type": "series",
+      "name": "Grimm",
+      "posterShape": "poster",
+      "description": "[Zakończony · 6 sez.]\n\nDetektyw z wydziału zabójstw dowiaduje się, że jest spadkobiercą grupy łowców zwanej Grimmami. Ich celem była ochrona ludzkości przed nadprzyrodzonymi kreaturami i innymi siłami zła. Detektyw okazuje się być ostatnim żyjącym łowcą i tylko o",
+      "poster": "https://image.tmdb.org/t/p/w500/iOptnt1QHi6bIHmOq6adnZTV0bU.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/oS3nip9GGsx5A7vWp8A1cazqJlF.jpg",
+      "releaseInfo": "2011",
+      "imdbRating": "7.9",
+      "genres": [
+        "Dramat",
+        "Tajemnica",
+        "Sci-Fi & Fantasy"
+      ]
+    },
+    {
       "id": "tt1710308",
       "type": "series",
       "name": "Zwyczajny serial",
@@ -239,22 +255,6 @@
         "Animacja",
         "Komedia",
         "Akcja i Przygoda",
-        "Sci-Fi & Fantasy"
-      ]
-    },
-    {
-      "id": "tt1830617",
-      "type": "series",
-      "name": "Grimm",
-      "posterShape": "poster",
-      "description": "[Zakończony · 6 sez.]\n\nDetektyw z wydziału zabójstw dowiaduje się, że jest spadkobiercą grupy łowców zwanej Grimmami. Ich celem była ochrona ludzkości przed nadprzyrodzonymi kreaturami i innymi siłami zła. Detektyw okazuje się być ostatnim żyjącym łowcą i tylko o",
-      "poster": "https://image.tmdb.org/t/p/w500/iOptnt1QHi6bIHmOq6adnZTV0bU.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/oS3nip9GGsx5A7vWp8A1cazqJlF.jpg",
-      "releaseInfo": "2011",
-      "imdbRating": "7.9",
-      "genres": [
-        "Dramat",
-        "Tajemnica",
         "Sci-Fi & Fantasy"
       ]
     },
@@ -402,18 +402,19 @@
       ]
     },
     {
-      "id": "tt0475784",
+      "id": "tt13016388",
       "type": "series",
-      "name": "Westworld",
+      "name": "Problem trzech ciał",
       "posterShape": "poster",
-      "description": "[Anulowany · 4 sez.]\n\nWestworld to futurystyczny park rozrywki, w którym ludzie mogą spełniać swoje najbardziej mroczne fantazje. Twórcą parku Westworld jest genialny naukowiec Robert Ford snujący ambitne wizje przyszłości. Jego pomocnikiem jest Bernard Lowe . W",
-      "poster": "https://image.tmdb.org/t/p/w500/6xOCBBzA5EsljUmwhhu3pOJFVjR.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/rX5hvSRB2k4YoIvRg6Zky52rWk0.jpg",
-      "releaseInfo": "2016",
-      "imdbRating": "8.4",
+      "description": "[W trakcie · 2 sez.]\n\nPiątka genialnych przyjaciół dokonuje przełomowych odkryć na przestrzeni lat. Rozwikływanie praw nauki prowadzi w końcu do wykrycia śmiertelnego zagrożenia.",
+      "poster": "https://image.tmdb.org/t/p/w500/7LwtIDmOfbEH8jw24Tcl4kmLQmO.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/ciizJ9Okzt9tBBGK7Q3T14LFT2j.jpg",
+      "releaseInfo": "2024",
+      "imdbRating": "7.5",
       "genres": [
         "Sci-Fi & Fantasy",
-        "Western"
+        "Tajemnica",
+        "Dramat"
       ]
     }
   ]

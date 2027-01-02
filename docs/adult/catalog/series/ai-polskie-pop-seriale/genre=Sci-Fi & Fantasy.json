@@ -1,17 +1,18 @@
 {
   "metas": [
     {
-      "id": "tt0297639",
+      "id": "tt1070742",
       "type": "series",
-      "name": "Świat według Kiepskich",
+      "name": "Wiedźmin",
       "posterShape": "poster",
-      "description": "[Zakończony · 35 sez.]\n\nPolski serial komediowy (sitcom) w reżyserii Okiła Khamidowa (w latach 1999-2007), Patricka Yoki (w latach 2008–2017), a obecnie Adka Drabińskiego produkowany przez ATM dla telewizji Polsat, wymyślony w 1997 przez Aleksandra Sobiszewskiego,",
-      "poster": "https://image.tmdb.org/t/p/w500/niekd6jAbPZJnZrktBSM5rgXSra.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/hWhGL1gpxhI9MdX4kc5qMzzmciW.jpg",
-      "releaseInfo": "1999",
-      "imdbRating": "6.6",
+      "description": "[Miniserial · 13 odc.]\n\n\"Później mówiono, że człowiek ten nadszedł od północy od bramy Powroźniczej. Szedł pieszo, a objuczonego konia prowadził za uzdę. Było późne popołudnie i kramy powroźników i rymarzy były już zamknięte, a uliczka pusta. Było ciepło, a człowi",
+      "poster": "https://image.tmdb.org/t/p/w500/5Su6Cq1icggn2ObdsYgZyjABizA.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/ctW5cIR3romaxkynGLI00DehWlA.jpg",
+      "releaseInfo": "2002",
+      "imdbRating": "5.9",
       "genres": [
-        "Komedia",
+        "Dramat",
+        "Akcja i Przygoda",
         "Sci-Fi & Fantasy"
       ]
     },
@@ -32,34 +33,17 @@
       ]
     },
     {
-      "id": "tt1070742",
+      "id": "tt0297639",
       "type": "series",
-      "name": "Wiedźmin",
+      "name": "Świat według Kiepskich",
       "posterShape": "poster",
-      "description": "[Miniserial · 13 odc.]\n\n\"Później mówiono, że człowiek ten nadszedł od północy od bramy Powroźniczej. Szedł pieszo, a objuczonego konia prowadził za uzdę. Było późne popołudnie i kramy powroźników i rymarzy były już zamknięte, a uliczka pusta. Było ciepło, a człowi",
-      "poster": "https://image.tmdb.org/t/p/w500/5Su6Cq1icggn2ObdsYgZyjABizA.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/ctW5cIR3romaxkynGLI00DehWlA.jpg",
-      "releaseInfo": "2002",
-      "imdbRating": "5.9",
+      "description": "[Zakończony · 35 sez.]\n\nPolski serial komediowy (sitcom) w reżyserii Okiła Khamidowa (w latach 1999-2007), Patricka Yoki (w latach 2008–2017), a obecnie Adka Drabińskiego produkowany przez ATM dla telewizji Polsat, wymyślony w 1997 przez Aleksandra Sobiszewskiego,",
+      "poster": "https://image.tmdb.org/t/p/w500/niekd6jAbPZJnZrktBSM5rgXSra.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/hWhGL1gpxhI9MdX4kc5qMzzmciW.jpg",
+      "releaseInfo": "1999",
+      "imdbRating": "6.6",
       "genres": [
-        "Dramat",
-        "Akcja i Przygoda",
-        "Sci-Fi & Fantasy"
-      ]
-    },
-    {
-      "id": "tt36895254",
-      "type": "series",
-      "name": "Akademia Pana Kleksa: wersja rozszerzona",
-      "posterShape": "poster",
-      "description": "[Miniserial · 5 odc.]\n\nDwunastolatka przeżywa przygodę życia, gdy odkrywa czarodziejskie korzenie swojej rodziny i otrzymuje niezwykłe zaproszenie do akademii magii!",
-      "poster": "https://image.tmdb.org/t/p/w500/pR63pMcvJyiT7k7f8N0HA8NjP7X.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/l4KlqcpdloNOvGge0ZKeGDu8ZQO.jpg",
-      "releaseInfo": "2024",
-      "imdbRating": "7.5",
-      "genres": [
-        "Familijny",
-        "Akcja i Przygoda",
+        "Komedia",
         "Sci-Fi & Fantasy"
       ]
     },
@@ -97,21 +81,6 @@
       ]
     },
     {
-      "id": "tt15433902",
-      "type": "series",
-      "name": "Powrót",
-      "posterShape": "poster",
-      "description": "[Miniserial · 6 odc.]\n\nHistoria zwykłego faceta, Jana Starosteckiego, która zaczyna się od nagłej śmierci i jeszcze bardziej zaskakującego zmartwychwstania.",
-      "poster": "https://image.tmdb.org/t/p/w500/dwkLG7xdvbKIO0H5xhkVyWXImNp.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/2DbFORkgNBfaR6b22evNNDnKodK.jpg",
-      "releaseInfo": "2022",
-      "imdbRating": "6.6",
-      "genres": [
-        "Dramat",
-        "Sci-Fi & Fantasy"
-      ]
-    },
-    {
       "id": "tt1875596",
       "type": "series",
       "name": "Miś Uszatek",
@@ -123,6 +92,21 @@
       "genres": [
         "Familijny",
         "Animacja",
+        "Sci-Fi & Fantasy"
+      ]
+    },
+    {
+      "id": "tt15433902",
+      "type": "series",
+      "name": "Powrót",
+      "posterShape": "poster",
+      "description": "[Miniserial · 6 odc.]\n\nHistoria zwykłego faceta, Jana Starosteckiego, która zaczyna się od nagłej śmierci i jeszcze bardziej zaskakującego zmartwychwstania.",
+      "poster": "https://image.tmdb.org/t/p/w500/dwkLG7xdvbKIO0H5xhkVyWXImNp.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/2DbFORkgNBfaR6b22evNNDnKodK.jpg",
+      "releaseInfo": "2022",
+      "imdbRating": "6.6",
+      "genres": [
+        "Dramat",
         "Sci-Fi & Fantasy"
       ]
     },

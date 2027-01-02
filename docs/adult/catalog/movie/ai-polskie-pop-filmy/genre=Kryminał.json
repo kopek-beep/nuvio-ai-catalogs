@@ -1,43 +1,11 @@
 {
   "metas": [
     {
-      "id": "tt0084548",
-      "type": "movie",
-      "name": "Przesłuchanie",
-      "posterShape": "poster",
-      "description": "✨ AI Pick: Bezwzględny i surowy dramat więzienny z głębokim, psychologicznym studium ludzkiej niszczycielskiej siły.\n\nArtystka kabaretowa zostaje upita w restauracji przez dwóch mężczyzn, a następnie przewieziona do więzienia. SB żąda od niej zeznań obciążających kolegę z zespołu. W ciągu długich miesięcy okrutnego śledztwa trwa zmaganie oprawców z ofiarą,",
-      "poster": "https://image.tmdb.org/t/p/w500/diRFffvdByzXJySKniYeFPKuwbs.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/hTkBjpiUjzhrJEBE6b25hMfA9CW.jpg",
-      "releaseInfo": "1989",
-      "imdbRating": "7.9",
-      "genres": [
-        "Dramat",
-        "Thriller",
-        "Kryminał"
-      ]
-    },
-    {
-      "id": "tt0083271",
-      "type": "movie",
-      "name": "Vabank",
-      "posterShape": "poster",
-      "description": "✨ AI Pick: Klasyczna, inteligentna komedia kryminalna z czasów PRL z niepowtarzalnym rodzimym humorem.\n\nDoświadczony kasiarz Henryk Kwinto zbiera grupę włamywaczy, aby obrobić bank Gustawa Kramera. Skok na kasę jest zarazem elementem osobistej zemsty na prezesie banku.",
-      "poster": "https://image.tmdb.org/t/p/w500/9dJWToqtIghRBkC62CldV4JMdeH.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/y4tFR7iZTPJ2pREvDTlTkauvWZ5.jpg",
-      "releaseInfo": "1981",
-      "imdbRating": "7.8",
-      "genres": [
-        "Kryminał",
-        "Komedia",
-        "Historyczny"
-      ]
-    },
-    {
       "id": "tt0105185",
       "type": "movie",
       "name": "Psy",
       "posterShape": "poster",
-      "description": "✨ AI Pick: Kultowy, mroczny kryminał Pasikowskiego obnażający brutalną rzeczywistość transformacji ustrojowej.\n\nGrupa funkcjonariuszy Służby Bezpieczeństwa zostaje po weryfikacji przeniesiona do policji i rozpoczyna walkę ze zorganizowaną grupą groźnych przestępców. Główny bohater, Franz, z wykształcenia prawnik, swoją \"karierę\" w SB i stabilną pozyc",
+      "description": "✨ AI Pick: Kultowy polski kryminał z lat 90. pokazujący brutalny moralny upadek i rozliczenie.\n\nGrupa funkcjonariuszy Służby Bezpieczeństwa zostaje po weryfikacji przeniesiona do policji i rozpoczyna walkę ze zorganizowaną grupą groźnych przestępców. Główny bohater, Franz, z wykształcenia prawnik, swoją \"karierę\" w SB i stabilną pozyc",
       "poster": "https://image.tmdb.org/t/p/w500/hyMnhtGLlsCs6qFPAc6wh130epN.jpg",
       "background": "https://image.tmdb.org/t/p/w1280/sPSLFoxI747wwdxsX2d1rDBLI4z.jpg",
       "releaseInfo": "1992",
@@ -49,11 +17,43 @@
       ]
     },
     {
+      "id": "tt0083271",
+      "type": "movie",
+      "name": "Vabank",
+      "posterShape": "poster",
+      "description": "✨ AI Pick: Genialna, klasyczna polska komedia kryminalna w retro klimacie i z doskonałym humorem.\n\nDoświadczony kasiarz Henryk Kwinto zbiera grupę włamywaczy, aby obrobić bank Gustawa Kramera. Skok na kasę jest zarazem elementem osobistej zemsty na prezesie banku.",
+      "poster": "https://image.tmdb.org/t/p/w500/9dJWToqtIghRBkC62CldV4JMdeH.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/y4tFR7iZTPJ2pREvDTlTkauvWZ5.jpg",
+      "releaseInfo": "1981",
+      "imdbRating": "7.8",
+      "genres": [
+        "Kryminał",
+        "Komedia",
+        "Historyczny"
+      ]
+    },
+    {
+      "id": "tt0084548",
+      "type": "movie",
+      "name": "Przesłuchanie",
+      "posterShape": "poster",
+      "description": "✨ AI Pick: Bezwzględne, surowe arcydzieło o terrorze aparatu bezpieczeństwa i ludzkiej godności.\n\nArtystka kabaretowa zostaje upita w restauracji przez dwóch mężczyzn, a następnie przewieziona do więzienia. SB żąda od niej zeznań obciążających kolegę z zespołu. W ciągu długich miesięcy okrutnego śledztwa trwa zmaganie oprawców z ofiarą,",
+      "poster": "https://image.tmdb.org/t/p/w500/diRFffvdByzXJySKniYeFPKuwbs.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/hTkBjpiUjzhrJEBE6b25hMfA9CW.jpg",
+      "releaseInfo": "1989",
+      "imdbRating": "7.9",
+      "genres": [
+        "Dramat",
+        "Thriller",
+        "Kryminał"
+      ]
+    },
+    {
       "id": "tt0076750",
       "type": "movie",
       "name": "Sprawa Gorgonowej",
       "posterShape": "poster",
-      "description": "✨ AI Pick: Misterny dramat sądowy oparty na jednym z najgłośniejszych skandali dwudziestolecia międzywojennego.\n\nHistoria dochodzenia i rozprawy sądowej głośnego zabójstwa, do którego doszło w latach 30 -tych.  30 grudnia 1931 roku w willi inż. Henryka Zaremby w Brzuchowicach k. Lwowa zamordowana została jego siedemnastoletnia córka. O morderstwo oska",
+      "description": "✨ AI Pick: Gęsty kryminał sądowy rekonstruujący głośną zbrodnię okresu międzywojennego.\n\nHistoria dochodzenia i rozprawy sądowej głośnego zabójstwa, do którego doszło w latach 30 -tych.  30 grudnia 1931 roku w willi inż. Henryka Zaremby w Brzuchowicach k. Lwowa zamordowana została jego siedemnastoletnia córka. O morderstwo oska",
       "poster": "https://image.tmdb.org/t/p/w500/upsgVMb5mH4dJM49nN9t5QHKDC9.jpg",
       "background": "https://image.tmdb.org/t/p/w1280/iPZs8xvfgePktAiPNXfb1buIGLw.jpg",
       "releaseInfo": "1977",
@@ -66,27 +66,11 @@
       ]
     },
     {
-      "id": "tt8618118",
-      "type": "movie",
-      "name": "Plagi Breslau",
-      "posterShape": "poster",
-      "description": "✨ AI Pick: Mroczny i brutalny thriller kryminalny osadzony we współczesnych realiach Wrocławia.\n\nWspółczesny Wrocław. Codziennie o tej samej porze nieznany sprawca dokonuje brutalnych morderstw. Helena Ruś, policjantka z tutejszego komisariatu, podejrzewa, że za zabójstwami stoi jedna osoba. Tymczasem policyjny partner Heleny, Bronson",
-      "poster": "https://image.tmdb.org/t/p/w500/hcLCLWYuLJFHrN4y23YxHTlZVsV.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/n8IlbxbfK34s3bjAcVjcgNZpBrd.jpg",
-      "releaseInfo": "2018",
-      "imdbRating": "6.0",
-      "genres": [
-        "Kryminał",
-        "Akcja",
-        "Thriller"
-      ]
-    },
-    {
       "id": "tt0097253",
       "type": "movie",
       "name": "Deja vu",
       "posterShape": "poster",
-      "description": "✨ AI Pick: Błyskotliwa, retro komedia kryminalna łącząca polski i radziecki humor z intrygą.\n\nOdessa. Rok 1925. Do portu wpływa statek z Ameryki. Na pokładzie jest wynajęty przez chicagowską mafię Johnny Pollack. Ma zabić Micka Nitscha, gangstera-zdrajcę, który uciekł do ZSRR.",
+      "description": "✨ AI Pick: Przepełniona specyficznym humorem szalona komedia akcji z lat 90.\n\nOdessa. Rok 1925. Do portu wpływa statek z Ameryki. Na pokładzie jest wynajęty przez chicagowską mafię Johnny Pollack. Ma zabić Micka Nitscha, gangstera-zdrajcę, który uciekł do ZSRR.",
       "poster": "https://image.tmdb.org/t/p/w500/wZ8UYRvIeVjC9GjxBMERWvzpt4a.jpg",
       "background": "https://image.tmdb.org/t/p/w1280/rSK9U2acisLsqMpiabzZspcH93D.jpg",
       "releaseInfo": "1990",
@@ -98,27 +82,11 @@
       ]
     },
     {
-      "id": "tt10886166",
-      "type": "movie",
-      "name": "365 dni",
-      "posterShape": "poster",
-      "description": "Kobieta zostaje porwana przez nieznoszącego sprzeciwu szefa mafii, który daje jej 365 dni na to, by go pokochała.",
-      "poster": "https://image.tmdb.org/t/p/w500/ibaDBJBAvWd4J5lzfbpq1PJ6ZU1.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/29mZ5bR5m2w3xuvwJH7BHMFQQwH.jpg",
-      "releaseInfo": "2020",
-      "imdbRating": "3.3",
-      "genres": [
-        "Romans",
-        "Dramat",
-        "Kryminał"
-      ]
-    },
-    {
       "id": "tt0425622",
       "type": "movie",
       "name": "Vinci",
       "posterShape": "poster",
-      "description": "Po wyjściu z więzienia Cuma, złodziej dzieł sztuki, prosi dawnego wspólnika o pomoc w kradzieży bezcennego obrazu — problem w tym, że jego przyjaciel pracuje teraz dla policji.",
+      "description": "✨ AI Pick: Inteligentna komedia kryminalna zgrabnie łącząca intrygę z doskonałym humorem.\n\nPo wyjściu z więzienia Cuma, złodziej dzieł sztuki, prosi dawnego wspólnika o pomoc w kradzieży bezcennego obrazu — problem w tym, że jego przyjaciel pracuje teraz dla policji.",
       "poster": "https://image.tmdb.org/t/p/w500/iaRRMChNuPUcYN22KSg05BjJLBj.jpg",
       "background": "https://image.tmdb.org/t/p/w1280/AgFrceDa45lqEJVj1fi8jTKFOZI.jpg",
       "releaseInfo": "2004",
@@ -126,6 +94,22 @@
       "genres": [
         "Kryminał",
         "Komedia"
+      ]
+    },
+    {
+      "id": "tt8618118",
+      "type": "movie",
+      "name": "Plagi Breslau",
+      "posterShape": "poster",
+      "description": "✨ AI Pick: Mroczny i brutalny współczesny kryminał z Wrocławia pełen zagadek.\n\nWspółczesny Wrocław. Codziennie o tej samej porze nieznany sprawca dokonuje brutalnych morderstw. Helena Ruś, policjantka z tutejszego komisariatu, podejrzewa, że za zabójstwami stoi jedna osoba. Tymczasem policyjny partner Heleny, Bronson",
+      "poster": "https://image.tmdb.org/t/p/w500/hcLCLWYuLJFHrN4y23YxHTlZVsV.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/n8IlbxbfK34s3bjAcVjcgNZpBrd.jpg",
+      "releaseInfo": "2018",
+      "imdbRating": "6.0",
+      "genres": [
+        "Kryminał",
+        "Akcja",
+        "Thriller"
       ]
     },
     {
@@ -160,21 +144,6 @@
       ]
     },
     {
-      "id": "tt10804178",
-      "type": "movie",
-      "name": "Jak zostałem gangsterem. Historia prawdziwa",
-      "posterShape": "poster",
-      "description": "Akcja filmu zaczyna się w latach 70. – już wtedy młody Bohater wie, że adrenalina smakuje bardziej niż mleko w proszku. Z czasem odkrywa też pragnienie pieniędzy, władzy i bycia ponad prawem. Rozpoczyna się transformacja, a jego gangsterski",
-      "poster": "https://image.tmdb.org/t/p/w500/kXfR0pprbVDKejYvppgO1U7XN4C.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/pHvHLrbvMogNMH1l7Uon3VzE3px.jpg",
-      "releaseInfo": "2019",
-      "imdbRating": "6.9",
-      "genres": [
-        "Kryminał",
-        "Akcja"
-      ]
-    },
-    {
       "id": "tt6666648",
       "type": "movie",
       "name": "Amok",
@@ -187,6 +156,21 @@
       "genres": [
         "Kryminał",
         "Thriller"
+      ]
+    },
+    {
+      "id": "tt10804178",
+      "type": "movie",
+      "name": "Jak zostałem gangsterem. Historia prawdziwa",
+      "posterShape": "poster",
+      "description": "Akcja filmu zaczyna się w latach 70. – już wtedy młody Bohater wie, że adrenalina smakuje bardziej niż mleko w proszku. Z czasem odkrywa też pragnienie pieniędzy, władzy i bycia ponad prawem. Rozpoczyna się transformacja, a jego gangsterski",
+      "poster": "https://image.tmdb.org/t/p/w500/kXfR0pprbVDKejYvppgO1U7XN4C.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/pHvHLrbvMogNMH1l7Uon3VzE3px.jpg",
+      "releaseInfo": "2019",
+      "imdbRating": "6.9",
+      "genres": [
+        "Kryminał",
+        "Akcja"
       ]
     },
     {
@@ -235,6 +219,22 @@
         "Kryminał",
         "Dramat",
         "Akcja"
+      ]
+    },
+    {
+      "id": "tt0049077",
+      "type": "movie",
+      "name": "Cień",
+      "posterShape": "poster",
+      "description": "Para jadąca samochodem zauważa skaczącego z pociągu mężczyznę, który podczas wypadku masakruje sobie twarz.Trzy osoby, połączone mniej lub bardziej z tym tragicznym wydarzeniem, przypominają sobie epizody ze swojego życia, które podobnie ja",
+      "poster": "https://image.tmdb.org/t/p/w500/gi97vqhIWEMM1mTj0ljOrJNeh5V.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/4XqKh1PbVU1nQGq4M6I8coEiiO.jpg",
+      "releaseInfo": "1956",
+      "imdbRating": "6.7",
+      "genres": [
+        "Kryminał",
+        "Dramat",
+        "Wojenny"
       ]
     }
   ]

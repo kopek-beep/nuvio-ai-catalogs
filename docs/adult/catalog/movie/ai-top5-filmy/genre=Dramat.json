@@ -1,40 +1,11 @@
 {
   "metas": [
     {
-      "id": "tt32549601",
-      "type": "movie",
-      "name": "Caramelo",
-      "posterShape": "poster",
-      "description": "✨ AI Pick: Krzepiący komediodramat o odnajdywaniu nadziei w obliczu dramatycznej diagnozy.\n\nW tym krzepiącym dramacie obiecujący kucharz po otrzymaniu przygnębiającej diagnozy odnajduje nadzieję i humor dzięki przyjaźni z czworonożnym kompanem.",
-      "poster": "https://image.tmdb.org/t/p/w500/c4ZEAah5a01cu27w7vT2IAoFogk.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/wBV11KLQcp5pyxl8JW1lBaDshqr.jpg",
-      "releaseInfo": "2025",
-      "imdbRating": "7.1",
-      "genres": [
-        "Komedia",
-        "Dramat"
-      ]
-    },
-    {
-      "id": "tt27410895",
-      "type": "movie",
-      "name": "Czasem trzeba odpuścić",
-      "posterShape": "poster",
-      "description": "✨ AI Pick: Intymny dramat o próbie odzyskania kontroli nad własnym życiem w obliczu kryzysu.\n\nOdkrywanie, co naprawdę się liczy. W centrum jest Stella. Ma wszystko pod kontrolą... poza ciągłą potrzebą uwagi syna w wieku przedszkolnym, nastoletnimi wahaniami nastroju córki i emocjonalnie niedostępnym mężem. Rodzina jest bliska rozpad",
-      "poster": "https://image.tmdb.org/t/p/w500/hyLKAvkKqUb57STkTiPno2nw4Fx.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/lk2V8WFnAoXa44q8vqVeYyK6WJK.jpg",
-      "releaseInfo": "2024",
-      "imdbRating": "7.0",
-      "genres": [
-        "Dramat"
-      ]
-    },
-    {
       "id": "tt32086046",
       "type": "movie",
       "name": "Historia Souleymane'a",
       "posterShape": "poster",
-      "description": "✨ AI Pick: Poruszający dramat obyczajowy o zmaganiach jednostki z brutalną rzeczywistością.\n\nPedałując ulicami Paryża i rozwożąc posiłki, Souleymane powtarza swoją historię. Za dwa dni musi przejść rozmowę w sprawie wniosku o azyl, która jest kluczem do uzyskania dokumentów. Ale Souleymane nie jest gotowy.",
+      "description": "✨ AI Pick: Surowy, naturalistyczny dramat społeczny pokazujący walkę o przetrwanie na ulicach Paryża.\n\nPedałując ulicami Paryża i rozwożąc posiłki, Souleymane powtarza swoją historię. Za dwa dni musi przejść rozmowę w sprawie wniosku o azyl, która jest kluczem do uzyskania dokumentów. Ale Souleymane nie jest gotowy.",
       "poster": "https://image.tmdb.org/t/p/w500/jUVmSuqiJ4FTBpkeJe89khym116.jpg",
       "background": "https://image.tmdb.org/t/p/w1280/pq6IdEEXEfrcT8O1dzuqkPCUvVM.jpg",
       "releaseInfo": "2024",
@@ -44,91 +15,45 @@
       ]
     },
     {
-      "id": "tt14142060",
+      "id": "tt27410895",
       "type": "movie",
-      "name": "Rodzina do wynajęcia",
+      "name": "Czasem trzeba odpuścić",
       "posterShape": "poster",
-      "description": "✨ AI Pick: Ciepła komedia obyczajowa z nutą refleksji nad poszukiwaniem sensu życia.\n\nAmerykański aktor w Tokio, który próbuje znaleźć sens życia, dostaje nietypową robotę: pracuje dla japońskiej agencji „wynajmującej rodziny”, wcielając się w role zastępcze dla nieznajomych. Odkrywa na nowo sens życia, poczucie przynależnoś",
-      "poster": "https://image.tmdb.org/t/p/w500/A5lswNlytTUrnMWsuD0NFfhZlf3.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/euoXeFAOt9o7yAWA9zGZk7DdZWZ.jpg",
-      "releaseInfo": "2025",
-      "imdbRating": "7.5",
-      "genres": [
-        "Komedia",
-        "Dramat"
-      ]
-    },
-    {
-      "id": "tt16419074",
-      "type": "movie",
-      "name": "Air",
-      "posterShape": "poster",
-      "description": "✨ AI Pick: Fascynujący dramat historyczny o kulisach przełomowej biznesowo-sportowej decyzji.\n\nOpowieść o przełomowej współpracy między Michaelem Jordanem a nowo powstałym działem koszykówki Nike, która zrewolucjonizowała świat sportu i kultury.",
-      "poster": "https://image.tmdb.org/t/p/w500/9WnzA0kJKB8uHVFUx584A4Jevaf.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/aT3sRVqgpkyCo23fp9myVfKPWbA.jpg",
-      "releaseInfo": "2023",
-      "imdbRating": "7.4",
-      "genres": [
-        "Dramat",
-        "Historyczny"
-      ]
-    },
-    {
-      "id": "tt4627382",
-      "type": "movie",
-      "name": "Urodzony rabuś",
-      "posterShape": "poster",
-      "description": "✨ AI Pick: Przyziemny kryminał o moralnych dylematach ojca zmagającego się z długami.\n\nByły żołnierz Rangersów i ojciec, który zmaga się z problemami finansowymi, zaczyna okradać restauracje McDonald’s, wycinając dziury w dachach, co przyniosło mu przydomek „Dachowiec”. Po ucieczce z więzienia, przez sześć miesięcy potajemnie",
-      "poster": "https://image.tmdb.org/t/p/w500/435gq72JwQHZh6FseFmv7fJDmjA.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/E7hhuSZ1U5xymN2Olg2EOr4N4P.jpg",
-      "releaseInfo": "2025",
-      "imdbRating": "6.9",
-      "genres": [
-        "Kryminał",
-        "Komedia",
-        "Dramat"
-      ]
-    },
-    {
-      "id": "tt32204858",
-      "type": "movie",
-      "name": "Heldin",
-      "posterShape": "poster",
-      "description": "✨ AI Pick: Surowy dramat o poświęceniu i codziennej walce na skrajnie obciążonym oddziale.\n\nPielęgniarka Floria pracuje z niezachwianym poświęceniem na oddziale cierpiącym na niedobór personelu. Jej kolejna zmiana przeradza się w nerwowy wyścig z czasem.",
-      "poster": "https://image.tmdb.org/t/p/w500/yfzWIdiS10jb9GpeOXYuxHXGIAa.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/hBTOBzXTa5q1Hpxo7sWfXVBkpv3.jpg",
-      "releaseInfo": "2025",
-      "imdbRating": "7.7",
-      "genres": [
-        "Dramat"
-      ]
-    },
-    {
-      "id": "tt11242162",
-      "type": "movie",
-      "name": "Wschodząca gwiazda",
-      "posterShape": "poster",
-      "description": "Widzowie nigdy nie widzieli historii takiej jak ta, którą przeżyli Antetokounmpo. Po wyemigrowaniu z Nigerii do Grecji Charles i Vera Antetokounmpo walczyli o przetrwanie i utrzymanie pięciorga dzieci, żyjąc pod codzienną groźbą deportacji.",
-      "poster": "https://image.tmdb.org/t/p/w500/iHu0c3BZQJuH8H0o2NwzpQmYdqP.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/uKL39lSf3rQbcMG8XbByoHBwGId.jpg",
-      "releaseInfo": "2022",
-      "imdbRating": "7.0",
-      "genres": [
-        "Dramat"
-      ]
-    },
-    {
-      "id": "tt10720352",
-      "type": "movie",
-      "name": "Mój pies Artur",
-      "posterShape": "poster",
-      "description": "Miłośnik sportu i adrenaliny Michael Light staje przed największym wyzwaniem w dotychczasowej karierze. Wraz z trzyosobową ekipą zaufanych zawodników przystępuje do Mistrzostw Świata w Rajdach Przygodowych na Dominikanie. Stając na starcie",
-      "poster": "https://image.tmdb.org/t/p/w500/g5WZpN3LeTqADmDAlkpdMsvMKLg.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/jw4SNkaSgbrO7VJPsZUZqbBg1Ph.jpg",
+      "description": "✨ AI Pick: Słodko-gorzki dramat obyczajowy ze Szwecji skupiony na realiach relacji rodzinnych i dorastaniu.\n\nOdkrywanie, co naprawdę się liczy. W centrum jest Stella. Ma wszystko pod kontrolą... poza ciągłą potrzebą uwagi syna w wieku przedszkolnym, nastoletnimi wahaniami nastroju córki i emocjonalnie niedostępnym mężem. Rodzina jest bliska rozpad",
+      "poster": "https://image.tmdb.org/t/p/w500/hyLKAvkKqUb57STkTiPno2nw4Fx.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/lk2V8WFnAoXa44q8vqVeYyK6WJK.jpg",
       "releaseInfo": "2024",
       "imdbRating": "7.0",
       "genres": [
-        "Przygodowy",
+        "Dramat"
+      ]
+    },
+    {
+      "id": "tt8503618",
+      "type": "movie",
+      "name": "Hamilton",
+      "posterShape": "poster",
+      "description": "✨ AI Pick: Wciągający dramat historyczny ukazujący kulisy polityki, moralne dylematy i trudne wybory.\n\nAlexander Hamilton jest jednym z ojców założycieli Stanów Zjednoczonych, pochodzącym z Brytyjskich Indii Zachodnich. Stał się jednym z głównych amerykańskich mężów stanu, walczył w amerykańskiej wojnie o niepodległość, pomógł ukształtować r",
+      "poster": "https://image.tmdb.org/t/p/w500/h1B7tW0t399VDjAcWJh8m87469b.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/uWVkEo9PWHu9algZsiLPi6sRU64.jpg",
+      "releaseInfo": "2025",
+      "imdbRating": "8.3",
+      "genres": [
+        "Historyczny",
+        "Dramat"
+      ]
+    },
+    {
+      "id": "tt1200263",
+      "type": "movie",
+      "name": "Kolor purpury",
+      "posterShape": "poster",
+      "description": "✨ AI Pick: Poruszający dramat społeczny o przetrwaniu, zmaganiu z przeciwnościami losu i walce o godność.\n\nOpowieść obejmująca dziesięciolecia, opisująca miłość, wytrwałość oraz podróż kobiety ku samodzielności. Mimo licznych trudności, Celie odnajduje niezwykłą siłę i nadzieję w niepodważalnych więzach siostrzanej solidarności.",
+      "poster": "https://image.tmdb.org/t/p/w500/h5bqIxM8GO4TewJ0u6Rzkg58ssJ.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/rSle4ix2IZ6UMgCDY8L3ngdOmSZ.jpg",
+      "releaseInfo": "2023",
+      "imdbRating": "6.8",
+      "genres": [
         "Dramat"
       ]
     },
@@ -137,7 +62,7 @@
       "type": "movie",
       "name": "Elvis",
       "posterShape": "poster",
-      "description": "Historia Elvisa Presleya zgłębia złożoną, ponad dwudziestoletnią relację Presleya z Parkerem, która rozpoczęła się wraz z początkiem bezprecedensowej kariery piosenkarza, na tle ewoluującego krajobrazu kulturowego i końca amerykańskiej niew",
+      "description": "✨ AI Pick: Złożony dramat historyczny ukazujący skomplikowane relacje oraz brud świata rozrywki.\n\nHistoria Elvisa Presleya zgłębia złożoną, ponad dwudziestoletnią relację Presleya z Parkerem, która rozpoczęła się wraz z początkiem bezprecedensowej kariery piosenkarza, na tle ewoluującego krajobrazu kulturowego i końca amerykańskiej niew",
       "poster": "https://image.tmdb.org/t/p/w500/qBOKWqAFbveZ4ryjJJwbie6tXkQ.jpg",
       "background": "https://image.tmdb.org/t/p/w1280/rLo9T9jEg67UZPq3midjLnTUYYi.jpg",
       "releaseInfo": "2022",
@@ -149,18 +74,32 @@
       ]
     },
     {
-      "id": "tt14260836",
+      "id": "tt32204858",
       "type": "movie",
-      "name": "Better Man: Niesamowity Robbie Williams",
+      "name": "Heldin",
       "posterShape": "poster",
-      "description": "Porywający portret zwykłego brytyjskiego chłopaka, który podbił świat rozrywki najpierw w zespole Take That, a potem w karierze solowej.",
-      "poster": "https://image.tmdb.org/t/p/w500/dCXxnUr6l0bnbjgZMEJyjgV47ew.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/wP0NGOGf2PG4lHXHWEqFW0kBOye.jpg",
-      "releaseInfo": "2024",
-      "imdbRating": "7.5",
+      "description": "✨ AI Pick: Gęsty dramat obyczajowy ze Szwajcarii o dylematach moralnych i pracy w szpitalu na skraju wydolności.\n\nPielęgniarka Floria pracuje z niezachwianym poświęceniem na oddziale cierpiącym na niedobór personelu. Jej kolejna zmiana przeradza się w nerwowy wyścig z czasem.",
+      "poster": "https://image.tmdb.org/t/p/w500/yfzWIdiS10jb9GpeOXYuxHXGIAa.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/hBTOBzXTa5q1Hpxo7sWfXVBkpv3.jpg",
+      "releaseInfo": "2025",
+      "imdbRating": "7.7",
       "genres": [
-        "Muzyczny",
         "Dramat"
+      ]
+    },
+    {
+      "id": "tt16419074",
+      "type": "movie",
+      "name": "Air",
+      "posterShape": "poster",
+      "description": "✨ AI Pick: Świetny dramat historyczny oparty na faktach, skupiony na kulisach biznesu bez zbędnego patosu.\n\nOpowieść o przełomowej współpracy między Michaelem Jordanem a nowo powstałym działem koszykówki Nike, która zrewolucjonizowała świat sportu i kultury.",
+      "poster": "https://image.tmdb.org/t/p/w500/9WnzA0kJKB8uHVFUx584A4Jevaf.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/aT3sRVqgpkyCo23fp9myVfKPWbA.jpg",
+      "releaseInfo": "2023",
+      "imdbRating": "7.4",
+      "genres": [
+        "Dramat",
+        "Historyczny"
       ]
     },
     {
@@ -180,30 +119,32 @@
       ]
     },
     {
-      "id": "tt4996328",
+      "id": "tt11242162",
       "type": "movie",
-      "name": "Aniołowie są wśród nas",
+      "name": "Wschodząca gwiazda",
       "posterShape": "poster",
-      "description": "Zainspirowany niesamowitą prawdziwą historią fryzjera, który samotnie zjednocza całą społeczność, aby pomóc wdowiemu ojcu uratować życie jego krytycznie chorej młodej córki.",
-      "poster": "https://image.tmdb.org/t/p/w500/wdi9kEU4W2UeBTtdqOPZISGMtDR.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/rBo0yYQTruIYEuXdyCAyVVlNb2H.jpg",
-      "releaseInfo": "2024",
-      "imdbRating": "7.4",
+      "description": "Widzowie nigdy nie widzieli historii takiej jak ta, którą przeżyli Antetokounmpo. Po wyemigrowaniu z Nigerii do Grecji Charles i Vera Antetokounmpo walczyli o przetrwanie i utrzymanie pięciorga dzieci, żyjąc pod codzienną groźbą deportacji.",
+      "poster": "https://image.tmdb.org/t/p/w500/iHu0c3BZQJuH8H0o2NwzpQmYdqP.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/uKL39lSf3rQbcMG8XbByoHBwGId.jpg",
+      "releaseInfo": "2022",
+      "imdbRating": "7.0",
       "genres": [
         "Dramat"
       ]
     },
     {
-      "id": "tt1200263",
+      "id": "tt23770030",
       "type": "movie",
-      "name": "Kolor purpury",
+      "name": "Pamiętnik ślimaka",
       "posterShape": "poster",
-      "description": "Opowieść obejmująca dziesięciolecia, opisująca miłość, wytrwałość oraz podróż kobiety ku samodzielności. Mimo licznych trudności, Celie odnajduje niezwykłą siłę i nadzieję w niepodważalnych więzach siostrzanej solidarności.",
-      "poster": "https://image.tmdb.org/t/p/w500/h5bqIxM8GO4TewJ0u6Rzkg58ssJ.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/rSle4ix2IZ6UMgCDY8L3ngdOmSZ.jpg",
-      "releaseInfo": "2023",
-      "imdbRating": "6.8",
+      "description": "Grace Pudel to samotna outsiderka z pasją do zbierania ozdobnych ślimaków i ogromną miłością do książek. W młodym wieku, gdy zostaje rozdzielona ze swoim bratem bliźniakiem Gilbertem, Grace pogrąża się w spirali lęków i niepokoju. Nadzieja",
+      "poster": "https://image.tmdb.org/t/p/w500/woaN8CbloH0akyX0E72ayxlJAB4.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/jl2YIADk391yc6Qjy9JhgCRkHJk.jpg",
+      "releaseInfo": "2024",
+      "imdbRating": "7.8",
       "genres": [
+        "Animacja",
+        "Komedia",
         "Dramat"
       ]
     },
@@ -220,6 +161,82 @@
       "genres": [
         "Familijny",
         "Dramat"
+      ]
+    },
+    {
+      "id": "tt10720352",
+      "type": "movie",
+      "name": "Mój pies Artur",
+      "posterShape": "poster",
+      "description": "Miłośnik sportu i adrenaliny Michael Light staje przed największym wyzwaniem w dotychczasowej karierze. Wraz z trzyosobową ekipą zaufanych zawodników przystępuje do Mistrzostw Świata w Rajdach Przygodowych na Dominikanie. Stając na starcie",
+      "poster": "https://image.tmdb.org/t/p/w500/g5WZpN3LeTqADmDAlkpdMsvMKLg.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/jw4SNkaSgbrO7VJPsZUZqbBg1Ph.jpg",
+      "releaseInfo": "2024",
+      "imdbRating": "7.0",
+      "genres": [
+        "Przygodowy",
+        "Dramat"
+      ]
+    },
+    {
+      "id": "tt14260836",
+      "type": "movie",
+      "name": "Better Man: Niesamowity Robbie Williams",
+      "posterShape": "poster",
+      "description": "Porywający portret zwykłego brytyjskiego chłopaka, który podbił świat rozrywki najpierw w zespole Take That, a potem w karierze solowej.",
+      "poster": "https://image.tmdb.org/t/p/w500/dCXxnUr6l0bnbjgZMEJyjgV47ew.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/wP0NGOGf2PG4lHXHWEqFW0kBOye.jpg",
+      "releaseInfo": "2024",
+      "imdbRating": "7.5",
+      "genres": [
+        "Muzyczny",
+        "Dramat"
+      ]
+    },
+    {
+      "id": "tt4996328",
+      "type": "movie",
+      "name": "Aniołowie są wśród nas",
+      "posterShape": "poster",
+      "description": "Zainspirowany niesamowitą prawdziwą historią fryzjera, który samotnie zjednocza całą społeczność, aby pomóc wdowiemu ojcu uratować życie jego krytycznie chorej młodej córki.",
+      "poster": "https://image.tmdb.org/t/p/w500/wdi9kEU4W2UeBTtdqOPZISGMtDR.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/rBo0yYQTruIYEuXdyCAyVVlNb2H.jpg",
+      "releaseInfo": "2024",
+      "imdbRating": "7.4",
+      "genres": [
+        "Dramat"
+      ]
+    },
+    {
+      "id": "tt32549601",
+      "type": "movie",
+      "name": "Caramelo",
+      "posterShape": "poster",
+      "description": "W tym krzepiącym dramacie obiecujący kucharz po otrzymaniu przygnębiającej diagnozy odnajduje nadzieję i humor dzięki przyjaźni z czworonożnym kompanem.",
+      "poster": "https://image.tmdb.org/t/p/w500/c4ZEAah5a01cu27w7vT2IAoFogk.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/wBV11KLQcp5pyxl8JW1lBaDshqr.jpg",
+      "releaseInfo": "2025",
+      "imdbRating": "7.1",
+      "genres": [
+        "Komedia",
+        "Dramat"
+      ]
+    },
+    {
+      "id": "tt13429870",
+      "type": "movie",
+      "name": "Pies i Robot",
+      "posterShape": "poster",
+      "description": "Za oknem kolorowy, pełen życia i śmiechu Nowy Jork. Zwierzęta, tak jak ludzie, żyją swoimi sprawami, zakochują się, kłócą, znajdują przyjaciół – wszyscy z wyjątkiem Psa, który ze swojego mieszkania patrzy na zwariowane miasto ze smutkiem i",
+      "poster": "https://image.tmdb.org/t/p/w500/2UL8aZu39AzY9tde2mzGAYk9XBO.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/hIeEpk2w1dnC9ly9ZJwwbunH2Cx.jpg",
+      "releaseInfo": "2023",
+      "imdbRating": "7.6",
+      "genres": [
+        "Animacja",
+        "Dramat",
+        "Komedia",
+        "Sci-Fi"
       ]
     }
   ]

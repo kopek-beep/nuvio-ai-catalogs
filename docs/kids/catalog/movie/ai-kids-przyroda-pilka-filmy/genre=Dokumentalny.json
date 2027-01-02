@@ -5,7 +5,7 @@
       "type": "movie",
       "name": "David Attenborough: Życie na naszej planecie",
       "posterShape": "poster",
-      "description": "✨ AI Pick: Wspaniały dokument Davida Attenborough o niezwykłym życiu na naszej planecie.\n\n🔊 PL dubbing lub lektor · 📺 Netflix\n\nLegendarny narrator wspomina swoje życie i opowiada o ewolucji życia na Ziemi, ubolewając nad zanikiem dzikiej przyrody i dzieląc się swoją wizją przyszłości.",
+      "description": "✨ AI Pick: Niezwykły dokument przyrodniczy ukazujący cuda naszej planety i potęgę natury.\n\n🔊 PL dubbing lub lektor · 📺 Netflix\n\nLegendarny narrator wspomina swoje życie i opowiada o ewolucji życia na Ziemi, ubolewając nad zanikiem dzikiej przyrody i dzieląc się swoją wizją przyszłości.",
       "poster": "https://image.tmdb.org/t/p/w500/zSKwyUDKDHiFU5syTTvQRDcGBPS.jpg",
       "background": "https://image.tmdb.org/t/p/w1280/hHL4pwGzYS4njLpXhIjfc9skAQJ.jpg",
       "releaseInfo": "2020",
@@ -16,11 +16,41 @@
       ]
     },
     {
+      "id": "tt14539726",
+      "type": "movie",
+      "name": "Świat na granicy: Nasza planeta oczami naukowców",
+      "posterShape": "poster",
+      "description": "🔊 PL dubbing lub lektor · 📺 Netflix\n\nDavid Attenborough i naukowiec Johan Rockström opowiadają o kryzysie bioróżnorodności na Ziemi i zastanawiają się, jak mu zaradzić.",
+      "poster": "https://image.tmdb.org/t/p/w500/kRs7kdlw06DVkxOVidWloqZ3HCw.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/AdAHsXhT6MlQTpztfMC3G1utA1r.jpg",
+      "releaseInfo": "2021",
+      "imdbRating": "7.7",
+      "genres": [
+        "Dokumentalny"
+      ]
+    },
+    {
+      "id": "tt12036052",
+      "type": "movie",
+      "name": "Śladami słoni",
+      "posterShape": "poster",
+      "description": "🔊 PL dubbing lub lektor · 📺 Disney Plus\n\nFilmowcy wyruszają w podróż za stadem słoni, ukazując ich niebezpieczną przeprawę przez pustynię Kalahari.",
+      "poster": "https://image.tmdb.org/t/p/w500/wvRbUiOuqedyDmwToErkp7wuFCv.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/jqEaYZQTwvvq6CThrtXDTfVfk7m.jpg",
+      "releaseInfo": "2020",
+      "imdbRating": "7.3",
+      "genres": [
+        "Dokumentalny",
+        "Familijny",
+        "Przygodowy"
+      ]
+    },
+    {
       "id": "tt1363109",
       "type": "movie",
       "name": "Podróż na kraniec wszechświata",
       "posterShape": "poster",
-      "description": "✨ AI Pick: Fascynująca podróż w głąb całego wszechświata pełna naukowych ciekawostek.\n\n📝 PL lektor lub napisy\n\nPrezentujemy dokument, w którym próbujemy zbadać, jak wyglądałaby podróż wzdłuż i wszerz całego uniwersum.Zapraszamy na podróż wzdłuż i wszerz wszechświata. Cofniemy się w czasie aż do chwili, kiedy Neil Armstrong postawił stopę na Księżycu",
+      "description": "📝 PL lektor lub napisy\n\nPrezentujemy dokument, w którym próbujemy zbadać, jak wyglądałaby podróż wzdłuż i wszerz całego uniwersum.Zapraszamy na podróż wzdłuż i wszerz wszechświata. Cofniemy się w czasie aż do chwili, kiedy Neil Armstrong postawił stopę na Księżycu",
       "poster": "https://image.tmdb.org/t/p/w500/14mR0hzWv9gU1oU61hBbCRyo4QE.jpg",
       "background": "https://image.tmdb.org/t/p/w1280/t4YCK5T4SEAaUycwbmNgQ1zjy4v.jpg",
       "releaseInfo": "2008",
@@ -30,43 +60,15 @@
       ]
     },
     {
-      "id": "tt14372240",
+      "id": "tt39314348",
       "type": "movie",
-      "name": "Rok, który odmienił świat",
+      "name": "David Attenborough: Opowieść o gorylach",
       "posterShape": "poster",
-      "description": "✨ AI Pick: Unikalne spojrzenie na to, jak dzika przyroda zmieniła się podczas globalnej pauzy.\n\n🔊 PL dubbing lub lektor · 📺 Apple TV, Apple TV Amazon Channel\n\nDavid Attenborough jako narrator tych niepublikowanych dotąd materiałów filmowych opowiada o tym, jak lockdown pozwolił naturze znów rozkwitnąć. Na lądzie, w morzach i w powietrzu Ziemia odnalazła swój rytm, gdy my się zatrzymaliśmy.",
-      "poster": "https://image.tmdb.org/t/p/w500/lhQJeg5N7S3B5hI31MWC9ZWCKSb.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/2P7mnMJGMP5mNRujxki0di8lSmp.jpg",
-      "releaseInfo": "2021",
-      "imdbRating": "8.2",
-      "genres": [
-        "Dokumentalny"
-      ]
-    },
-    {
-      "id": "tt0393597",
-      "type": "movie",
-      "name": "Ziemia",
-      "posterShape": "poster",
-      "description": "✨ AI Pick: Zapierający dech w piersiach dokument o najpiękniejszych zakątkach Ziemi.\n\n📝 PL lektor lub napisy\n\nTen pełnometrażowy film autorstwa uznanego zespołu BBC, który przyniósł wam wizualną ucztę „Planeta Ziemia”, zawiera niektóre z tych samych materiałów z serii, ze wszystkimi nowymi scenami przedstawiającymi trzy niezwykłe, ale niestety zagr",
-      "poster": "https://image.tmdb.org/t/p/w500/xybnXW6E28W9agiwUeGLbTYS454.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/4ADZ2iiATjoKxZwjJRiEo1x6Fk0.jpg",
-      "releaseInfo": "2007",
-      "imdbRating": "7.9",
-      "genres": [
-        "Dokumentalny"
-      ]
-    },
-    {
-      "id": "tt12833022",
-      "type": "movie",
-      "name": "Planeta Ziemia: Celebracja",
-      "posterShape": "poster",
-      "description": "✨ AI Pick: Najbardziej niesamowite sekwencje przyrodnicze wybrane z legendarnej serii.\n\n📝 PL lektor lub napisy\n\nSpecjalny jednogodzinny program obejmuje osiem najbardziej niezwykłych sekwencji z Planeta Ziemia II i Niebieska Planeta II. Z nową narracją Davida Attenborough, nowymi kompozycjami i aranżacjami Hansa Zimmera, Jacoba Shea i zespołu Bleedin",
-      "poster": "https://image.tmdb.org/t/p/w500/tpAyNA2ZOEbUeu5Dbyepf5Rcy5l.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/uBWEqs4gD3NMvBMvIXa12QwjlW.jpg",
-      "releaseInfo": "2020",
-      "imdbRating": "8.6",
+      "description": "🔊 PL dubbing lub lektor · 📺 Netflix\n\nLegendarny przyrodnik sir David Attenborough opowiada historię niezwykłego stada goryli, od swojego pierwszego spotkania z nimi w latach 70. aż po współczesność.",
+      "poster": "https://image.tmdb.org/t/p/w500/5X6VyjG0YYMbJu94l6xEY2YQvss.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/r80zWzxQn5pMAPgDHd4CiKIGOyU.jpg",
+      "releaseInfo": "2026",
+      "imdbRating": "8.0",
       "genres": [
         "Dokumentalny"
       ]
@@ -87,47 +89,43 @@
       ]
     },
     {
-      "id": "tt0765128",
+      "id": "tt13975730",
       "type": "movie",
-      "name": "Oceany",
+      "name": "The Hidden Kingdoms of China",
       "posterShape": "poster",
-      "description": "📝 PL lektor lub napisy\n\nEkologiczny dramat/dokument, kręcony na całym świecie. Po części thriller, po części rozważanie nad znikającymi cudami podwodnego świata.",
-      "poster": "https://image.tmdb.org/t/p/w500/bNsjMkRx7TlU8in7RT6fCipYcZn.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/hZVk7Tc16mkfM3Y53ZQwMQIoolV.jpg",
-      "releaseInfo": "2010",
-      "imdbRating": "7.7",
-      "genres": [
-        "Dokumentalny",
-        "Familijny",
-        "Dramat"
-      ]
-    },
-    {
-      "id": "tt12036052",
-      "type": "movie",
-      "name": "Śladami słoni",
-      "posterShape": "poster",
-      "description": "🔊 PL dubbing lub lektor · 📺 Disney Plus\n\nFilmowcy wyruszają w podróż za stadem słoni, ukazując ich niebezpieczną przeprawę przez pustynię Kalahari.",
-      "poster": "https://image.tmdb.org/t/p/w500/wvRbUiOuqedyDmwToErkp7wuFCv.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/jqEaYZQTwvvq6CThrtXDTfVfk7m.jpg",
+      "description": "📝 PL lektor lub napisy · 📺 Disney Plus\n\nExploring the secrets of China to reveal the beauty of its hidden kingdoms, with unique access to locations across the country.",
+      "poster": "https://image.tmdb.org/t/p/w500/p5gp1BnSt1HwpGocQjyc0B13sZZ.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/ghyZSzNgyvV9i8TWOefGhZLOBW4.jpg",
       "releaseInfo": "2020",
-      "imdbRating": "7.3",
+      "imdbRating": "9.4",
       "genres": [
-        "Dokumentalny",
-        "Familijny",
-        "Przygodowy"
+        "Dokumentalny"
       ]
     },
     {
-      "id": "tt0117040",
+      "id": "tt33022710",
       "type": "movie",
-      "name": "Mikrokosmos",
+      "name": "David Attenborough Świat oceanów",
       "posterShape": "poster",
-      "description": "📝 PL lektor lub napisy\n\nMikrokosmos to niezwykły film przedstawiający życie mieszkańców łąki: biedronek, ślimaków, pająków, pszczół, gąsienic i innych owadów. Nigdy dotąd nie byliśmy tak blisko ich radości, dramatów i uczuć. Dzięki technice towarzyszymy bohaterom",
-      "poster": "https://image.tmdb.org/t/p/w500/2noErzPWymATn78d3gg87trqhQy.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/87NFGpptRN7xnI3VfERAZEwbh7C.jpg",
-      "releaseInfo": "1996",
-      "imdbRating": "7.9",
+      "description": "🔊 PL dubbing lub lektor · 📺 Disney Plus\n\nDavid Attenborough zabiera widzów w zapierającą dech w piersiach podróż, pokazując, że nie ma niczego ważniejszego dla naszego przetrwania, bardziej pełnego życia, cudów i niespodzianek niż ocean. Poprzez spektakularne sekwencje przedstawia",
+      "poster": "https://image.tmdb.org/t/p/w500/5eyWzOasD10W5yhHbvP2Z9oSSjZ.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/2hthvh4L1pHYZ5alepSqIAFYrRv.jpg",
+      "releaseInfo": "2025",
+      "imdbRating": "8.4",
+      "genres": [
+        "Dokumentalny"
+      ]
+    },
+    {
+      "id": "tt14372240",
+      "type": "movie",
+      "name": "Rok, który odmienił świat",
+      "posterShape": "poster",
+      "description": "🔊 PL dubbing lub lektor · 📺 Apple TV, Apple TV Amazon Channel\n\nDavid Attenborough jako narrator tych niepublikowanych dotąd materiałów filmowych opowiada o tym, jak lockdown pozwolił naturze znów rozkwitnąć. Na lądzie, w morzach i w powietrzu Ziemia odnalazła swój rytm, gdy my się zatrzymaliśmy.",
+      "poster": "https://image.tmdb.org/t/p/w500/lhQJeg5N7S3B5hI31MWC9ZWCKSb.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/2P7mnMJGMP5mNRujxki0di8lSmp.jpg",
+      "releaseInfo": "2021",
+      "imdbRating": "8.2",
       "genres": [
         "Dokumentalny"
       ]
@@ -162,57 +160,15 @@
       ]
     },
     {
-      "id": "tt33022710",
+      "id": "tt0393597",
       "type": "movie",
-      "name": "David Attenborough Świat oceanów",
+      "name": "Ziemia",
       "posterShape": "poster",
-      "description": "🔊 PL dubbing lub lektor · 📺 Disney Plus\n\nDavid Attenborough zabiera widzów w zapierającą dech w piersiach podróż, pokazując, że nie ma niczego ważniejszego dla naszego przetrwania, bardziej pełnego życia, cudów i niespodzianek niż ocean. Poprzez spektakularne sekwencje przedstawia",
-      "poster": "https://image.tmdb.org/t/p/w500/5eyWzOasD10W5yhHbvP2Z9oSSjZ.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/2hthvh4L1pHYZ5alepSqIAFYrRv.jpg",
-      "releaseInfo": "2025",
-      "imdbRating": "8.4",
-      "genres": [
-        "Dokumentalny"
-      ]
-    },
-    {
-      "id": "tt14539726",
-      "type": "movie",
-      "name": "Świat na granicy: Nasza planeta oczami naukowców",
-      "posterShape": "poster",
-      "description": "🔊 PL dubbing lub lektor · 📺 Netflix\n\nDavid Attenborough i naukowiec Johan Rockström opowiadają o kryzysie bioróżnorodności na Ziemi i zastanawiają się, jak mu zaradzić.",
-      "poster": "https://image.tmdb.org/t/p/w500/kRs7kdlw06DVkxOVidWloqZ3HCw.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/AdAHsXhT6MlQTpztfMC3G1utA1r.jpg",
-      "releaseInfo": "2021",
-      "imdbRating": "7.7",
-      "genres": [
-        "Dokumentalny"
-      ]
-    },
-    {
-      "id": "tt13975730",
-      "type": "movie",
-      "name": "The Hidden Kingdoms of China",
-      "posterShape": "poster",
-      "description": "📝 PL lektor lub napisy · 📺 Disney Plus\n\nExploring the secrets of China to reveal the beauty of its hidden kingdoms, with unique access to locations across the country.",
-      "poster": "https://image.tmdb.org/t/p/w500/p5gp1BnSt1HwpGocQjyc0B13sZZ.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/ghyZSzNgyvV9i8TWOefGhZLOBW4.jpg",
-      "releaseInfo": "2020",
-      "imdbRating": "9.4",
-      "genres": [
-        "Dokumentalny"
-      ]
-    },
-    {
-      "id": "tt39314348",
-      "type": "movie",
-      "name": "David Attenborough: Opowieść o gorylach",
-      "posterShape": "poster",
-      "description": "🔊 PL dubbing lub lektor · 📺 Netflix\n\nLegendarny przyrodnik sir David Attenborough opowiada historię niezwykłego stada goryli, od swojego pierwszego spotkania z nimi w latach 70. aż po współczesność.",
-      "poster": "https://image.tmdb.org/t/p/w500/5X6VyjG0YYMbJu94l6xEY2YQvss.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/r80zWzxQn5pMAPgDHd4CiKIGOyU.jpg",
-      "releaseInfo": "2026",
-      "imdbRating": "8.0",
+      "description": "📝 PL lektor lub napisy\n\nTen pełnometrażowy film autorstwa uznanego zespołu BBC, który przyniósł wam wizualną ucztę „Planeta Ziemia”, zawiera niektóre z tych samych materiałów z serii, ze wszystkimi nowymi scenami przedstawiającymi trzy niezwykłe, ale niestety zagr",
+      "poster": "https://image.tmdb.org/t/p/w500/xybnXW6E28W9agiwUeGLbTYS454.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/4ADZ2iiATjoKxZwjJRiEo1x6Fk0.jpg",
+      "releaseInfo": "2007",
+      "imdbRating": "7.9",
       "genres": [
         "Dokumentalny"
       ]
@@ -233,16 +189,31 @@
       ]
     },
     {
-      "id": "tt0301727",
+      "id": "tt12833022",
       "type": "movie",
-      "name": "Makrokosmos",
+      "name": "Planeta Ziemia: Celebracja",
       "posterShape": "poster",
-      "description": "📝 PL lektor lub napisy\n\nDokument przedstawia kilka gatunków ptaków migrujących przez cztery lata filmowania. Te ptaki pokonują setki, a nawet tysiące mil w kierunku równika jesienią, a wiosną wracają do swoich letnich siedzib, zawsze podążając tą samą trasą, używa",
-      "poster": "https://image.tmdb.org/t/p/w500/e6iAOlxN7J14k9nTHdPu8KDyEno.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/c8lCUmgvyxfM3oJzbD9bQf8bV02.jpg",
-      "releaseInfo": "2001",
-      "imdbRating": "7.9",
+      "description": "📝 PL lektor lub napisy\n\nSpecjalny jednogodzinny program obejmuje osiem najbardziej niezwykłych sekwencji z Planeta Ziemia II i Niebieska Planeta II. Z nową narracją Davida Attenborough, nowymi kompozycjami i aranżacjami Hansa Zimmera, Jacoba Shea i zespołu Bleedin",
+      "poster": "https://image.tmdb.org/t/p/w500/tpAyNA2ZOEbUeu5Dbyepf5Rcy5l.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/uBWEqs4gD3NMvBMvIXa12QwjlW.jpg",
+      "releaseInfo": "2020",
+      "imdbRating": "8.6",
       "genres": [
+        "Dokumentalny"
+      ]
+    },
+    {
+      "id": "tt0892375",
+      "type": "movie",
+      "name": "U2 3D",
+      "posterShape": "poster",
+      "description": "A 3-D presentation of U2's global \"Vertigo\" tour. Shot at seven different shows, this production employs the greatest number of 3-D cameras ever used for a single project.",
+      "poster": "https://image.tmdb.org/t/p/w500/5OT1s7NOpnJ5IVlpe5hGC7dYGoK.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/62fRvoQhnp7ufDxX0XyI5iYFCS1.jpg",
+      "releaseInfo": "2008",
+      "imdbRating": "8.4",
+      "genres": [
+        "Muzyczny",
         "Dokumentalny"
       ]
     },
@@ -305,6 +276,22 @@
       ]
     },
     {
+      "id": "tt0765128",
+      "type": "movie",
+      "name": "Oceany",
+      "posterShape": "poster",
+      "description": "📝 PL lektor lub napisy\n\nEkologiczny dramat/dokument, kręcony na całym świecie. Po części thriller, po części rozważanie nad znikającymi cudami podwodnego świata.",
+      "poster": "https://image.tmdb.org/t/p/w500/bNsjMkRx7TlU8in7RT6fCipYcZn.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/hZVk7Tc16mkfM3Y53ZQwMQIoolV.jpg",
+      "releaseInfo": "2010",
+      "imdbRating": "7.7",
+      "genres": [
+        "Dokumentalny",
+        "Familijny",
+        "Dramat"
+      ]
+    },
+    {
       "id": "tt1222815",
       "type": "movie",
       "name": "Szympans",
@@ -319,18 +306,46 @@
       ]
     },
     {
-      "id": "tt0925248",
+      "id": "tt6781638",
       "type": "movie",
-      "name": "In the Shadow of the Moon",
+      "name": "Rafa delfinów",
       "posterShape": "poster",
-      "description": "📝 PL lektor lub napisy\n\nW filmie opowiedziano historie załogantów każdej z wypraw, które lądowały na Księżycu. W latach 1968 - 72 dziewięć amerykańskich lądowników znalazło się na Księżycu, a po jego powierzchni przespacerowało się dwunastu astronautów.",
-      "poster": "https://image.tmdb.org/t/p/w500/xvthKnu7EjK0QvEBPY9ZnO3SiHe.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/plO8XyDagV9iCnikOFBsy4tmfMR.jpg",
-      "releaseInfo": "2007",
-      "imdbRating": "8.0",
+      "description": "🔊 PL dubbing lub lektor · 📺 Disney Plus\n\nEcho jest młodym delfinem butlonosym, który uwielbia bawić się w rafie koralowej. Powoli nadchodzi jednak czas, aby dorosnąć i podjąć nowe obowiązki. Wszyscy mieszkańcy rafy, która jest także domem Echa i jego rodziny, muszą wspólnie pracow",
+      "poster": "https://image.tmdb.org/t/p/w500/hjXDxftBdM4mdhcO3eTqJCUt3Y8.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/ySX3SKhiVjs5phEGrIzEqbmp9YR.jpg",
+      "releaseInfo": "2018",
+      "imdbRating": "6.7",
       "genres": [
         "Dokumentalny",
-        "Historyczny"
+        "Familijny"
+      ]
+    },
+    {
+      "id": "tt2004304",
+      "type": "movie",
+      "name": "Mission Blue",
+      "posterShape": "poster",
+      "description": "🔊 PL dubbing lub lektor · 📺 Netflix\n\nDokument śledzi losy oceanograf Sylvii Earle i jej misji mającej na celu ocalenie oceanów przed zagrożeniami, jak nadmierne połowy i toksyczne odpady.",
+      "poster": "https://image.tmdb.org/t/p/w500/34sR023uQt7gNMFWNIWRHaacrVc.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/gkp83BnUbnXoZpIW5e6u9P6wFzd.jpg",
+      "releaseInfo": "2014",
+      "imdbRating": "7.9",
+      "genres": [
+        "Dokumentalny"
+      ]
+    },
+    {
+      "id": "tt2458776",
+      "type": "movie",
+      "name": "Niedźwiedzie",
+      "posterShape": "poster",
+      "description": "🔊 PL dubbing lub lektor · 📺 Disney Plus, Player, Amazon Video\n\nSpojrzenie na życie niedźwiedzi brunatnych zamieszkujących przybrzeżne góry oraz wybrzeża Alaski.",
+      "poster": "https://image.tmdb.org/t/p/w500/dO2JdK7MonWis9Jg2im9IcVq7eJ.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/8dqdWKHbrFTQj0ttq6AdwWkUYeU.jpg",
+      "releaseInfo": "2014",
+      "imdbRating": "7.3",
+      "genres": [
+        "Dokumentalny"
       ]
     },
     {
@@ -350,20 +365,6 @@
       ]
     },
     {
-      "id": "tt2004304",
-      "type": "movie",
-      "name": "Mission Blue",
-      "posterShape": "poster",
-      "description": "🔊 PL dubbing lub lektor · 📺 Netflix\n\nDokument śledzi losy oceanograf Sylvii Earle i jej misji mającej na celu ocalenie oceanów przed zagrożeniami, jak nadmierne połowy i toksyczne odpady.",
-      "poster": "https://image.tmdb.org/t/p/w500/34sR023uQt7gNMFWNIWRHaacrVc.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/gkp83BnUbnXoZpIW5e6u9P6wFzd.jpg",
-      "releaseInfo": "2014",
-      "imdbRating": "7.9",
-      "genres": [
-        "Dokumentalny"
-      ]
-    },
-    {
       "id": "tt5852632",
       "type": "movie",
       "name": "L'empereur",
@@ -380,47 +381,18 @@
       ]
     },
     {
-      "id": "tt2458776",
+      "id": "tt9154632",
       "type": "movie",
-      "name": "Niedźwiedzie",
+      "name": "Nadciąga wielka woda",
       "posterShape": "poster",
-      "description": "🔊 PL dubbing lub lektor · 📺 Disney Plus, Player, Amazon Video\n\nSpojrzenie na życie niedźwiedzi brunatnych zamieszkujących przybrzeżne góry oraz wybrzeża Alaski.",
-      "poster": "https://image.tmdb.org/t/p/w500/dO2JdK7MonWis9Jg2im9IcVq7eJ.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/8dqdWKHbrFTQj0ttq6AdwWkUYeU.jpg",
-      "releaseInfo": "2014",
-      "imdbRating": "7.3",
-      "genres": [
-        "Dokumentalny"
-      ]
-    },
-    {
-      "id": "tt3264102",
-      "type": "movie",
-      "name": "Red Army",
-      "posterShape": "poster",
-      "description": "📝 PL lektor lub napisy · 📺 Apple TV Store, YouTube, Amazon Video\n\nA documentary highlighting the Soviet Union's legendary and enigmatic hockey training culture and world-dominating team through the eyes of the team's Captain Slava Fetisov, following his shift from hockey star and celebrated national hero",
-      "poster": "https://image.tmdb.org/t/p/w500/y2e6I7A8AgNTfB1MeNZfhh9Q4ES.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/cVzqqF4akx3TQgMPgJcn6Dc68a5.jpg",
-      "releaseInfo": "2015",
-      "imdbRating": "7.6",
-      "genres": [
-        "Dokumentalny",
-        "Historyczny"
-      ]
-    },
-    {
-      "id": "tt6781638",
-      "type": "movie",
-      "name": "Rafa delfinów",
-      "posterShape": "poster",
-      "description": "🔊 PL dubbing lub lektor · 📺 Disney Plus\n\nEcho jest młodym delfinem butlonosym, który uwielbia bawić się w rafie koralowej. Powoli nadchodzi jednak czas, aby dorosnąć i podjąć nowe obowiązki. Wszyscy mieszkańcy rafy, która jest także domem Echa i jego rodziny, muszą wspólnie pracow",
-      "poster": "https://image.tmdb.org/t/p/w500/hjXDxftBdM4mdhcO3eTqJCUt3Y8.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/ySX3SKhiVjs5phEGrIzEqbmp9YR.jpg",
+      "description": "🔊 PL dubbing lub lektor · 📺 Disney Plus\n\nW sercu największej pustyni południowej Afryki leży cud – botswańska delta Okawango. To jedno z najbardziej zróżnicowanych siedlisk na Ziemi co roku przechodzi niesamowitą transformację, gdy pustynia zamienia się w wodną krainę czarów. Dla",
+      "poster": "https://image.tmdb.org/t/p/w500/earnxIcHf04XiPHqM4pl7FsplQb.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/m7qMZnDGAFsKRQv4cAtkhp4kk1F.jpg",
       "releaseInfo": "2018",
-      "imdbRating": "6.7",
+      "imdbRating": "7.5",
       "genres": [
         "Dokumentalny",
-        "Familijny"
+        "film TV"
       ]
     },
     {
@@ -452,20 +424,6 @@
       ]
     },
     {
-      "id": "tt3660770",
-      "type": "movie",
-      "name": "Królestwo małp",
-      "posterShape": "poster",
-      "description": "🔊 PL dubbing lub lektor · 📺 Disney Plus, Apple TV Store, Player\n\nDla Mai, sprytnej i zaradnej małpy blondynki – bohaterki filmu \"Królestwo małp\", którego akcja rozgrywa się pośród starożytnych ruin w dżunglach południowej Azji – życie to jedna wielka przygoda. Świat Mai zmienia się na zawsze, gdy w jej l",
-      "poster": "https://image.tmdb.org/t/p/w500/xLnHomaE6zR0NWlBIz3Tj1z4YH9.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/ztEbGnKWoNmMlGDRQa2nB06GQpR.jpg",
-      "releaseInfo": "2015",
-      "imdbRating": "7.2",
-      "genres": [
-        "Dokumentalny"
-      ]
-    },
-    {
       "id": "tt17048330",
       "type": "movie",
       "name": "Polar Bear",
@@ -481,17 +439,32 @@
       ]
     },
     {
-      "id": "tt1433813",
+      "id": "tt3660770",
       "type": "movie",
-      "name": "IMAX Hubble",
+      "name": "Królestwo małp",
       "posterShape": "poster",
-      "description": "An IMAX 3D camera chronicles the effort of 7 astronauts aboard the Space Shuttle Atlantis to repair the Hubble Space Telescope.",
-      "poster": "https://image.tmdb.org/t/p/w500/jdS9wcRTY5ROjNAGJ4KEZNj091o.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/qKbYJHQecf5QPLr57702msopoSs.jpg",
-      "releaseInfo": "2010",
-      "imdbRating": "7.6",
+      "description": "🔊 PL dubbing lub lektor · 📺 Disney Plus, Apple TV Store, Player\n\nDla Mai, sprytnej i zaradnej małpy blondynki – bohaterki filmu \"Królestwo małp\", którego akcja rozgrywa się pośród starożytnych ruin w dżunglach południowej Azji – życie to jedna wielka przygoda. Świat Mai zmienia się na zawsze, gdy w jej l",
+      "poster": "https://image.tmdb.org/t/p/w500/xLnHomaE6zR0NWlBIz3Tj1z4YH9.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/ztEbGnKWoNmMlGDRQa2nB06GQpR.jpg",
+      "releaseInfo": "2015",
+      "imdbRating": "7.2",
       "genres": [
         "Dokumentalny"
+      ]
+    },
+    {
+      "id": "tt0925248",
+      "type": "movie",
+      "name": "In the Shadow of the Moon",
+      "posterShape": "poster",
+      "description": "📝 PL lektor lub napisy\n\nW filmie opowiedziano historie załogantów każdej z wypraw, które lądowały na Księżycu. W latach 1968 - 72 dziewięć amerykańskich lądowników znalazło się na Księżycu, a po jego powierzchni przespacerowało się dwunastu astronautów.",
+      "poster": "https://image.tmdb.org/t/p/w500/xvthKnu7EjK0QvEBPY9ZnO3SiHe.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/plO8XyDagV9iCnikOFBsy4tmfMR.jpg",
+      "releaseInfo": "2007",
+      "imdbRating": "8.0",
+      "genres": [
+        "Dokumentalny",
+        "Historyczny"
       ]
     },
     {
@@ -509,15 +482,15 @@
       ]
     },
     {
-      "id": "tt16227014",
+      "id": "tt0117040",
       "type": "movie",
-      "name": "Wulkan miłości",
+      "name": "Mikrokosmos",
       "posterShape": "poster",
-      "description": "🔊 PL dubbing lub lektor · 📺 Disney Plus\n\nKatia i Maurice Krafftowie kochali dwie rzeczy — siebie nawzajem i wulkany. Para ta wędrowała po całej kuli ziemskiej, goniąc za wybuchami wulkanów i dokumentując swoje odkrycia. Zginęli w 1991 roku, ale pozostawili po sobie spuściznę, któr",
-      "poster": "https://image.tmdb.org/t/p/w500/5PYQakGkEK4FrWOD5lscCvUrKQI.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/3oRwn7WIMt4Vtw65mnydDQHthwQ.jpg",
-      "releaseInfo": "2022",
-      "imdbRating": "7.6",
+      "description": "📝 PL lektor lub napisy\n\nMikrokosmos to niezwykły film przedstawiający życie mieszkańców łąki: biedronek, ślimaków, pająków, pszczół, gąsienic i innych owadów. Nigdy dotąd nie byliśmy tak blisko ich radości, dramatów i uczuć. Dzięki technice towarzyszymy bohaterom",
+      "poster": "https://image.tmdb.org/t/p/w500/2noErzPWymATn78d3gg87trqhQy.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/87NFGpptRN7xnI3VfERAZEwbh7C.jpg",
+      "releaseInfo": "1996",
+      "imdbRating": "7.9",
       "genres": [
         "Dokumentalny"
       ]
@@ -537,18 +510,46 @@
       ]
     },
     {
-      "id": "tt9154632",
+      "id": "tt0301727",
       "type": "movie",
-      "name": "Nadciąga wielka woda",
+      "name": "Makrokosmos",
       "posterShape": "poster",
-      "description": "🔊 PL dubbing lub lektor · 📺 Disney Plus\n\nW sercu największej pustyni południowej Afryki leży cud – botswańska delta Okawango. To jedno z najbardziej zróżnicowanych siedlisk na Ziemi co roku przechodzi niesamowitą transformację, gdy pustynia zamienia się w wodną krainę czarów. Dla",
-      "poster": "https://image.tmdb.org/t/p/w500/earnxIcHf04XiPHqM4pl7FsplQb.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/m7qMZnDGAFsKRQv4cAtkhp4kk1F.jpg",
-      "releaseInfo": "2018",
-      "imdbRating": "7.5",
+      "description": "📝 PL lektor lub napisy\n\nDokument przedstawia kilka gatunków ptaków migrujących przez cztery lata filmowania. Te ptaki pokonują setki, a nawet tysiące mil w kierunku równika jesienią, a wiosną wracają do swoich letnich siedzib, zawsze podążając tą samą trasą, używa",
+      "poster": "https://image.tmdb.org/t/p/w500/e6iAOlxN7J14k9nTHdPu8KDyEno.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/c8lCUmgvyxfM3oJzbD9bQf8bV02.jpg",
+      "releaseInfo": "2001",
+      "imdbRating": "7.9",
+      "genres": [
+        "Dokumentalny"
+      ]
+    },
+    {
+      "id": "tt16227014",
+      "type": "movie",
+      "name": "Wulkan miłości",
+      "posterShape": "poster",
+      "description": "🔊 PL dubbing lub lektor · 📺 Disney Plus\n\nKatia i Maurice Krafftowie kochali dwie rzeczy — siebie nawzajem i wulkany. Para ta wędrowała po całej kuli ziemskiej, goniąc za wybuchami wulkanów i dokumentując swoje odkrycia. Zginęli w 1991 roku, ale pozostawili po sobie spuściznę, któr",
+      "poster": "https://image.tmdb.org/t/p/w500/5PYQakGkEK4FrWOD5lscCvUrKQI.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/3oRwn7WIMt4Vtw65mnydDQHthwQ.jpg",
+      "releaseInfo": "2022",
+      "imdbRating": "7.6",
+      "genres": [
+        "Dokumentalny"
+      ]
+    },
+    {
+      "id": "tt3264102",
+      "type": "movie",
+      "name": "Red Army",
+      "posterShape": "poster",
+      "description": "📝 PL lektor lub napisy · 📺 Apple TV Store, YouTube, Amazon Video\n\nA documentary highlighting the Soviet Union's legendary and enigmatic hockey training culture and world-dominating team through the eyes of the team's Captain Slava Fetisov, following his shift from hockey star and celebrated national hero",
+      "poster": "https://image.tmdb.org/t/p/w500/y2e6I7A8AgNTfB1MeNZfhh9Q4ES.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/cVzqqF4akx3TQgMPgJcn6Dc68a5.jpg",
+      "releaseInfo": "2015",
+      "imdbRating": "7.6",
       "genres": [
         "Dokumentalny",
-        "film TV"
+        "Historyczny"
       ]
     },
     {
@@ -580,15 +581,15 @@
       ]
     },
     {
-      "id": "tt2174750",
+      "id": "tt18059108",
       "type": "movie",
-      "name": "Lot motyli",
+      "name": "Jak przeżyć w raju: Opowieść rodzinna",
       "posterShape": "poster",
-      "description": "🔊 PL dubbing lub lektor · 📺 Netflix\n\nMotyl monarcha potrzebuje dwóch lub trzech pokoleń, aby dotrzeć do kanadyjskich terenów lęgowych, ale już tylko jedno „superpokolenie” pokona dystans 3200km w podróży powrotnej z powrotem na południe, do środkowego Meksyku. Film dokumentaln",
-      "poster": "https://image.tmdb.org/t/p/w500/qe4uH8xlUvQI6pzD3DPQhz03hbc.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/jIRoi64qYaozalYChmqxOleLiaO.jpg",
-      "releaseInfo": "2012",
-      "imdbRating": "7.2",
+      "description": "🔊 PL dubbing lub lektor · 📺 Netflix\n\nW tym dramacie przyrodniczym pogarszające się w porze suchej warunki na pustyni Kalahari zmuszają zwierzęta wszystkich gatunków do trzymania się swoich stad, aby przeżyć.",
+      "poster": "https://image.tmdb.org/t/p/w500/c7cA49RgpTYgk7Db3XAzb8vExAD.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/x8i57R0I8e4URRJ4MzK0YWSV48W.jpg",
+      "releaseInfo": "2022",
+      "imdbRating": "7.5",
       "genres": [
         "Dokumentalny"
       ]
@@ -608,43 +609,30 @@
       ]
     },
     {
-      "id": "tt18059108",
+      "id": "tt7573844",
       "type": "movie",
-      "name": "Jak przeżyć w raju: Opowieść rodzinna",
+      "name": "Delta rzeki Okawango",
       "posterShape": "poster",
-      "description": "🔊 PL dubbing lub lektor · 📺 Netflix\n\nW tym dramacie przyrodniczym pogarszające się w porze suchej warunki na pustyni Kalahari zmuszają zwierzęta wszystkich gatunków do trzymania się swoich stad, aby przeżyć.",
-      "poster": "https://image.tmdb.org/t/p/w500/c7cA49RgpTYgk7Db3XAzb8vExAD.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/x8i57R0I8e4URRJ4MzK0YWSV48W.jpg",
-      "releaseInfo": "2022",
+      "description": "📝 PL lektor lub napisy\n\nDorzecze rzeki Okawango jest ważnym źródłem wody dla lokalnych mieszkańców i wielu gatunków afrykańskich zwierząt. Oaza ta jest jednak obecnie zagrożona z powodu rosnącej presji ze strony działalności człowieka. Wybierz się na epicką wypraw",
+      "poster": "https://image.tmdb.org/t/p/w500/rJJC4mZ3ETive9r5xzKLGfiRIrQ.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/xgBLZ4Lnjhmwvp5Pu0SVm1q2ap8.jpg",
+      "releaseInfo": "2018",
       "imdbRating": "7.5",
       "genres": [
-        "Dokumentalny"
+        "Dokumentalny",
+        "film TV"
       ]
     },
     {
-      "id": "tt4008652",
+      "id": "tt1433813",
       "type": "movie",
-      "name": "Muhammad Ali. Legenda",
+      "name": "IMAX Hubble",
       "posterShape": "poster",
-      "description": "🔊 PL dubbing lub lektor · 📺 Apple TV Store, Amazon Video, CHILI\n\nWywiady rodziny oraz przyjaciół dotyczące kariery Muhammada Aliego, który na przełomie lat stał się legendą boksu.",
-      "poster": "https://image.tmdb.org/t/p/w500/tWUhh4v5NEMQwsXMtxlCUFtMfre.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/dNFtDcFDLKwpCqOcvZNsNSZiLWf.jpg",
-      "releaseInfo": "2014",
-      "imdbRating": "7.2",
-      "genres": [
-        "Dokumentalny"
-      ]
-    },
-    {
-      "id": "tt4629266",
-      "type": "movie",
-      "name": "Born in China",
-      "posterShape": "poster",
-      "description": "📝 PL lektor lub napisy · 📺 Disney Plus, Apple TV Store, Amazon Video\n\nVenturing into the wilds of China, \"Born in China\" captures intimate moments with a panda bear and her growing cub, a young golden monkey who feels displaced by his baby sister, and a mother snow leopard struggling to raise her two cubs.",
-      "poster": "https://image.tmdb.org/t/p/w500/vOJutpsa44ufiwBtKNuirraJE6b.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/6kGg5jANkqrQK7X8EJUJCNi9n0e.jpg",
-      "releaseInfo": "2016",
-      "imdbRating": "7.2",
+      "description": "An IMAX 3D camera chronicles the effort of 7 astronauts aboard the Space Shuttle Atlantis to repair the Hubble Space Telescope.",
+      "poster": "https://image.tmdb.org/t/p/w500/jdS9wcRTY5ROjNAGJ4KEZNj091o.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/qKbYJHQecf5QPLr57702msopoSs.jpg",
+      "releaseInfo": "2010",
+      "imdbRating": "7.6",
       "genres": [
         "Dokumentalny"
       ]
@@ -679,15 +667,15 @@
       ]
     },
     {
-      "id": "tt1093824",
+      "id": "tt4629266",
       "type": "movie",
-      "name": "Spotkania na krańcach świata",
+      "name": "Born in China",
       "posterShape": "poster",
-      "description": "📝 PL lektor lub napisy\n\nAcclaimed filmmaker Werner Herzog travels to Antarctica, where he finds a desolate, beautiful landscape, largely untouched by human hands, and a group of truly unique people who risk their lives to study it. Centered at McMurdo Station, the",
-      "poster": "https://image.tmdb.org/t/p/w500/gZVQoVCCFhqWoeskAcMtPHjTbro.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/k5wG09wKslKid7EqxJ351oFytFx.jpg",
-      "releaseInfo": "2008",
-      "imdbRating": "7.7",
+      "description": "📝 PL lektor lub napisy · 📺 Disney Plus, Apple TV Store, Amazon Video\n\nVenturing into the wilds of China, \"Born in China\" captures intimate moments with a panda bear and her growing cub, a young golden monkey who feels displaced by his baby sister, and a mother snow leopard struggling to raise her two cubs.",
+      "poster": "https://image.tmdb.org/t/p/w500/vOJutpsa44ufiwBtKNuirraJE6b.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/6kGg5jANkqrQK7X8EJUJCNi9n0e.jpg",
+      "releaseInfo": "2016",
+      "imdbRating": "7.2",
       "genres": [
         "Dokumentalny"
       ]
@@ -702,6 +690,20 @@
       "background": "https://image.tmdb.org/t/p/w1280/atYQhfY63qCQyRE0NadXcaHDz7w.jpg",
       "releaseInfo": "2024",
       "imdbRating": "7.3",
+      "genres": [
+        "Dokumentalny"
+      ]
+    },
+    {
+      "id": "tt1093824",
+      "type": "movie",
+      "name": "Spotkania na krańcach świata",
+      "posterShape": "poster",
+      "description": "📝 PL lektor lub napisy\n\nAcclaimed filmmaker Werner Herzog travels to Antarctica, where he finds a desolate, beautiful landscape, largely untouched by human hands, and a group of truly unique people who risk their lives to study it. Centered at McMurdo Station, the",
+      "poster": "https://image.tmdb.org/t/p/w500/gZVQoVCCFhqWoeskAcMtPHjTbro.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/k5wG09wKslKid7EqxJ351oFytFx.jpg",
+      "releaseInfo": "2008",
+      "imdbRating": "7.7",
       "genres": [
         "Dokumentalny"
       ]
@@ -735,6 +737,21 @@
       ]
     },
     {
+      "id": "tt40233113",
+      "type": "movie",
+      "name": "Orangutan",
+      "posterShape": "poster",
+      "description": "🔊 PL dubbing lub lektor · 📺 Disney Plus\n\nWysoko w koronach drzew Azji Południowo-Wschodniej żyje niezwykła i tajemnicza społeczność pełna zabawnych osobowości. Narratorem produkcji Disneynature „Orangutan” jest Josh Gad, który zabiera widzów do jednego z najbardziej majestatycznyc",
+      "poster": "https://image.tmdb.org/t/p/w500/mrk4Mbuqer9TBSoaYDWtetXuKtr.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/ZD3yggq4r36Z7mw3Dg3OcCOeYp.jpg",
+      "releaseInfo": "2026",
+      "imdbRating": "6.6",
+      "genres": [
+        "Dokumentalny",
+        "Familijny"
+      ]
+    },
+    {
       "id": "tt7332500",
       "type": "movie",
       "name": "Ghost of the Mountains",
@@ -746,64 +763,6 @@
       "imdbRating": "7.1",
       "genres": [
         "Dokumentalny"
-      ]
-    },
-    {
-      "id": "tt11464016",
-      "type": "movie",
-      "name": "Gunda",
-      "posterShape": "poster",
-      "description": "📝 PL lektor lub napisy · 📺 CDA Premium, Polsat Box Go, TVP\n\nA glimpse into the raw and simple power of nature through encounters with farm animals: the eponymous Gunda, a mother pig; two cows, and a one-legged chicken.",
-      "poster": "https://image.tmdb.org/t/p/w500/v7qyEGkdBWt1b2bh570zjVxPdYx.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/5iqk9TjyF71PdmVoJLCvUIP2if9.jpg",
-      "releaseInfo": "2021",
-      "imdbRating": "7.1",
-      "genres": [
-        "Dokumentalny"
-      ]
-    },
-    {
-      "id": "tt13237174",
-      "type": "movie",
-      "name": "The Real Right Stuff",
-      "posterShape": "poster",
-      "description": "The story of America's first astronauts, known as the Mercury 7, told through archival news & radio reports, newly transferred & previously unheard NASA mission audio recordings, and more rare & unseen material.",
-      "poster": "https://image.tmdb.org/t/p/w500/zaonNMYv8HhrtNyKS81bRaBU1w7.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/cMtEhyQsamhxzKRsPblhx4WE9jp.jpg",
-      "releaseInfo": "2020",
-      "imdbRating": "7.2",
-      "genres": [
-        "Dokumentalny",
-        "Historyczny"
-      ]
-    },
-    {
-      "id": "tt1286821",
-      "type": "movie",
-      "name": "More than a Game",
-      "posterShape": "poster",
-      "description": "This documentary follows NBA superstar LeBron James and four of his talented teammates through the trials and tribulations of high school basketball in Ohio and James' journey to fame.",
-      "poster": "https://image.tmdb.org/t/p/w500/iiavln0DMnsd93LLfAySslKsDjj.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/n39eDdSDiPlgr51qkQByRTX9ZN9.jpg",
-      "releaseInfo": "2008",
-      "imdbRating": "7.6",
-      "genres": [
-        "Dokumentalny"
-      ]
-    },
-    {
-      "id": "tt17074544",
-      "type": "movie",
-      "name": "Dinosaurs: The Final Day with David Attenborough",
-      "posterShape": "poster",
-      "description": "📝 PL lektor lub napisy · 📺 CDA Premium, BBC Player Amazon Channel\n\nDavid Attenborough brings to life, in unprecedented detail, the last days of the dinosaurs.  Palaeontologist Robert DePalma has made an incredible discovery in a prehistoric graveyard: fossilised creatures, astonishingly well preserved, tha",
-      "poster": "https://image.tmdb.org/t/p/w500/6Fo956wSGoaFD6vS6ZXQbrNpHfB.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/8jY6p9fDTUmRP7jzlInhZzPIVlf.jpg",
-      "releaseInfo": "2022",
-      "imdbRating": "7.4",
-      "genres": [
-        "Dokumentalny",
-        "Historyczny"
       ]
     }
   ]

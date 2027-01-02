@@ -5,7 +5,7 @@
       "type": "movie",
       "name": "Wiking",
       "posterShape": "poster",
-      "description": "✨ AI Pick: Bezwzględna, surowa opowieść o zemście przesiąknięta mroczną atmosferą wikingów.\n\nMłody książę Amleth jest u progu stania się mężczyzną, gdy jego ojciec, król Aurvandil War Raven, zostaje brutalnie zamordowany przez wuja Fjolnira, który porywa matkę chłopca - księżną Gudrún. Uciekając łodzią ze swojego królestwa, dziecko",
+      "description": "✨ AI Pick: Mroczny i brutalny epik historyczny z niesamowitą atmosferą oraz naturalistycznym realizmem.\n\nMłody książę Amleth jest u progu stania się mężczyzną, gdy jego ojciec, król Aurvandil War Raven, zostaje brutalnie zamordowany przez wuja Fjolnira, który porywa matkę chłopca - księżną Gudrún. Uciekając łodzią ze swojego królestwa, dziecko",
       "poster": "https://image.tmdb.org/t/p/w500/eyFLed4sQ9Su6jQ0S79uUvIB6JZ.jpg",
       "background": "https://image.tmdb.org/t/p/w1280/fMiEp00v8gGWEceL4QeLu6H6z69.jpg",
       "releaseInfo": "2022",
@@ -17,18 +17,20 @@
       ]
     },
     {
-      "id": "tt10720352",
+      "id": "tt26743210",
       "type": "movie",
-      "name": "Mój pies Artur",
+      "name": "Jak wytresować smoka",
       "posterShape": "poster",
-      "description": "Miłośnik sportu i adrenaliny Michael Light staje przed największym wyzwaniem w dotychczasowej karierze. Wraz z trzyosobową ekipą zaufanych zawodników przystępuje do Mistrzostw Świata w Rajdach Przygodowych na Dominikanie. Stając na starcie",
-      "poster": "https://image.tmdb.org/t/p/w500/g5WZpN3LeTqADmDAlkpdMsvMKLg.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/jw4SNkaSgbrO7VJPsZUZqbBg1Ph.jpg",
-      "releaseInfo": "2024",
-      "imdbRating": "7.0",
+      "description": "Na surowej wyspie Berk, gdzie wikingowie i smoki są zaciekłymi wrogami od pokoleń, Czkawka wyróżnia się, rzucając wyzwanie wiekom tradycji, gdy zaprzyjaźnia się z Szczerbatkiem, budzącym grozę smokiem Nocnej Furii. Ich nieprawdopodobna więź",
+      "poster": "https://image.tmdb.org/t/p/w500/qzkgpqhSSJiJVCSXU2OwwCOUSqu.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/AeDzjt00Hfh9CuW7TIUdYBJmWYM.jpg",
+      "releaseInfo": "2025",
+      "imdbRating": "7.7",
       "genres": [
-        "Przygodowy",
-        "Dramat"
+        "Fantasy",
+        "Familijny",
+        "Akcja",
+        "Przygodowy"
       ]
     },
     {
@@ -48,20 +50,34 @@
       ]
     },
     {
-      "id": "tt26743210",
+      "id": "tt14641788",
       "type": "movie",
-      "name": "Jak wytresować smoka",
+      "name": "Enola Holmes 2",
       "posterShape": "poster",
-      "description": "Na surowej wyspie Berk, gdzie wikingowie i smoki są zaciekłymi wrogami od pokoleń, Czkawka wyróżnia się, rzucając wyzwanie wiekom tradycji, gdy zaprzyjaźnia się z Szczerbatkiem, budzącym grozę smokiem Nocnej Furii. Ich nieprawdopodobna więź",
-      "poster": "https://image.tmdb.org/t/p/w500/qzkgpqhSSJiJVCSXU2OwwCOUSqu.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/AeDzjt00Hfh9CuW7TIUdYBJmWYM.jpg",
-      "releaseInfo": "2025",
-      "imdbRating": "7.7",
+      "description": "Enola przyjmuje pierwszą oficjalną sprawę jako detektyw, jednak aby rozwiązać tajemnicę zaginięcia dziewczyny, będzie potrzebować pomocy przyjaciół i brata Sherlocka.",
+      "poster": "https://image.tmdb.org/t/p/w500/2sg3kXlqHdEAaFT8iaO40WRi1vX.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/rjlG7C5GZfXutoVoE3BJaYGUhk4.jpg",
+      "releaseInfo": "2022",
+      "imdbRating": "6.8",
       "genres": [
-        "Fantasy",
-        "Familijny",
-        "Akcja",
-        "Przygodowy"
+        "Przygodowy",
+        "Tajemnica",
+        "Kryminał"
+      ]
+    },
+    {
+      "id": "tt10720352",
+      "type": "movie",
+      "name": "Mój pies Artur",
+      "posterShape": "poster",
+      "description": "Miłośnik sportu i adrenaliny Michael Light staje przed największym wyzwaniem w dotychczasowej karierze. Wraz z trzyosobową ekipą zaufanych zawodników przystępuje do Mistrzostw Świata w Rajdach Przygodowych na Dominikanie. Stając na starcie",
+      "poster": "https://image.tmdb.org/t/p/w500/g5WZpN3LeTqADmDAlkpdMsvMKLg.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/jw4SNkaSgbrO7VJPsZUZqbBg1Ph.jpg",
+      "releaseInfo": "2024",
+      "imdbRating": "7.0",
+      "genres": [
+        "Przygodowy",
+        "Dramat"
       ]
     },
     {

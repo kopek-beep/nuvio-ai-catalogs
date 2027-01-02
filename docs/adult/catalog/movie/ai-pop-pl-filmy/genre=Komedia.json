@@ -1,27 +1,11 @@
 {
   "metas": [
     {
-      "id": "tt0110912",
-      "type": "movie",
-      "name": "Pulp Fiction",
-      "posterShape": "poster",
-      "description": "✨ AI Pick: Bezwzględny, kultowy kryminał o barwnych przestępcach i brudnej, intrygującej fabule.\n\nPłatni mordercy, Jules i Vincent, dostają zlecenie, by odzyskać z rąk przypadkowych rabusiów tajemniczą walizkę bossa mafii. Nie dość tego, Vincent dostaje kolejną robotę - na czas nieobecności gangstera w mieście ma zaopiekować się jego po",
-      "poster": "https://image.tmdb.org/t/p/w500/5Whi9po8MTPyUTxAioXfyXGHNQE.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/suaEOtk1N1sgg2MTM7oZd2cfVp3.jpg",
-      "releaseInfo": "1994",
-      "imdbRating": "8.8",
-      "genres": [
-        "Thriller",
-        "Kryminał",
-        "Komedia"
-      ]
-    },
-    {
       "id": "tt0314331",
       "type": "movie",
       "name": "To właśnie miłość",
       "posterShape": "poster",
-      "description": "✨ AI Pick: Ciepła, uwielbiana komedia świąteczna idealna na bezpieczny seans.\n\nNadchodzi Boże Narodzenie w Londynie. Były gwiazdor rocka Billy Mack nagrywa swój przebój w bożonarodzeniowej wersji. Jamie dowiaduje się, że jego dziewczyna ma romans z jego bratem. Peter i Juliet właśnie wzięli ślub, jednak Juliet nie umi",
+      "description": "✨ AI Pick: Klasyczna komedia świąteczna stanowiąca lekką, nastrojową odskocznię w bożonarodzeniowym klimacie.\n\nNadchodzi Boże Narodzenie w Londynie. Były gwiazdor rocka Billy Mack nagrywa swój przebój w bożonarodzeniowej wersji. Jamie dowiaduje się, że jego dziewczyna ma romans z jego bratem. Peter i Juliet właśnie wzięli ślub, jednak Juliet nie umi",
       "poster": "https://image.tmdb.org/t/p/w500/oYhZ8GAf9jaB1yDJh8YjJFoxZId.jpg",
       "background": "https://image.tmdb.org/t/p/w1280/xUWf5xX0AnZgAnYXAMk03zTbsef.jpg",
       "releaseInfo": "2003",
@@ -33,19 +17,34 @@
       ]
     },
     {
-      "id": "tt0088763",
+      "id": "tt0457939",
       "type": "movie",
-      "name": "Powrót do przyszłości",
+      "name": "Holiday",
       "posterShape": "poster",
-      "description": "Połowa lat 80, miasteczko Hill Valley... Młody, sympatyczny Marty (Michael J. Fox) przyjaźni się z pewnym osobliwym, starszym człowiekiem, doktorem Emmetem Brownem (Christopher Lloyd). Kiedy Marty przenosi się w czasie za pomocą wehikułu cz",
-      "poster": "https://image.tmdb.org/t/p/w500/2fEoQxuMRzebtqwHICuyM6B0HTH.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/qskzmLTbarKnXDbo2HRj4NJ3vcW.jpg",
-      "releaseInfo": "1985",
-      "imdbRating": "8.5",
+      "description": "✨ AI Pick: Ciepły, nastrojowy seans świąteczny dający doskonałe wytchnienie od ciężkiego repertuaru.\n\nAmanda, bizneswoman z Los Angeles, wyrzuca z domu niewiernego kochanka. Mieszkająca w Londynie Iris kocha mężczyznę, który lada dzień ma poślubić inną kobietę. Zdesperowane panie trafiają na siebie na stronie internetowej, oferującej tymcza",
+      "poster": "https://image.tmdb.org/t/p/w500/ew4gt1IYriNJiUbdnC3O9nWj2BY.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/9Ebn8atCcGk5OZrx4xmoTobAxoh.jpg",
+      "releaseInfo": "2006",
+      "imdbRating": "7.0",
       "genres": [
-        "Przygodowy",
         "Komedia",
-        "Sci-Fi"
+        "Romans"
+      ]
+    },
+    {
+      "id": "tt0110912",
+      "type": "movie",
+      "name": "Pulp Fiction",
+      "posterShape": "poster",
+      "description": "Płatni mordercy, Jules i Vincent, dostają zlecenie, by odzyskać z rąk przypadkowych rabusiów tajemniczą walizkę bossa mafii. Nie dość tego, Vincent dostaje kolejną robotę - na czas nieobecności gangstera w mieście ma zaopiekować się jego po",
+      "poster": "https://image.tmdb.org/t/p/w500/5Whi9po8MTPyUTxAioXfyXGHNQE.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/suaEOtk1N1sgg2MTM7oZd2cfVp3.jpg",
+      "releaseInfo": "1994",
+      "imdbRating": "8.8",
+      "genres": [
+        "Thriller",
+        "Kryminał",
+        "Komedia"
       ]
     },
     {
@@ -65,34 +64,19 @@
       ]
     },
     {
-      "id": "tt0457939",
+      "id": "tt0088763",
       "type": "movie",
-      "name": "Holiday",
+      "name": "Powrót do przyszłości",
       "posterShape": "poster",
-      "description": "Amanda, bizneswoman z Los Angeles, wyrzuca z domu niewiernego kochanka. Mieszkająca w Londynie Iris kocha mężczyznę, który lada dzień ma poślubić inną kobietę. Zdesperowane panie trafiają na siebie na stronie internetowej, oferującej tymcza",
-      "poster": "https://image.tmdb.org/t/p/w500/ew4gt1IYriNJiUbdnC3O9nWj2BY.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/9Ebn8atCcGk5OZrx4xmoTobAxoh.jpg",
-      "releaseInfo": "2006",
-      "imdbRating": "7.0",
+      "description": "Połowa lat 80, miasteczko Hill Valley... Młody, sympatyczny Marty (Michael J. Fox) przyjaźni się z pewnym osobliwym, starszym człowiekiem, doktorem Emmetem Brownem (Christopher Lloyd). Kiedy Marty przenosi się w czasie za pomocą wehikułu cz",
+      "poster": "https://image.tmdb.org/t/p/w500/2fEoQxuMRzebtqwHICuyM6B0HTH.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/qskzmLTbarKnXDbo2HRj4NJ3vcW.jpg",
+      "releaseInfo": "1985",
+      "imdbRating": "8.5",
       "genres": [
+        "Przygodowy",
         "Komedia",
-        "Romans"
-      ]
-    },
-    {
-      "id": "tt0319343",
-      "type": "movie",
-      "name": "Elf",
-      "posterShape": "poster",
-      "description": "Podczas świąt Bożego Narodzenia Mikołaj tradycyjnie rozdaje prezenty w domach wszystkich dzieci. Nie zauważył jednak, że w jednym z mieszkań do jego worka wkrada się malutki chłopczyk, który odlatuje razem z nim. Chłopak szybko dorasta i pr",
-      "poster": "https://image.tmdb.org/t/p/w500/tVBP14d2hKS8SC9oLyTxMM4bqIc.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/5nhp41gx49vXjwXuDXJwQrRFsng.jpg",
-      "releaseInfo": "2003",
-      "imdbRating": "7.1",
-      "genres": [
-        "Komedia",
-        "Familijny",
-        "Fantasy"
+        "Sci-Fi"
       ]
     },
     {
@@ -112,6 +96,22 @@
       ]
     },
     {
+      "id": "tt0319343",
+      "type": "movie",
+      "name": "Elf",
+      "posterShape": "poster",
+      "description": "Podczas świąt Bożego Narodzenia Mikołaj tradycyjnie rozdaje prezenty w domach wszystkich dzieci. Nie zauważył jednak, że w jednym z mieszkań do jego worka wkrada się malutki chłopczyk, który odlatuje razem z nim. Chłopak szybko dorasta i pr",
+      "poster": "https://image.tmdb.org/t/p/w500/tVBP14d2hKS8SC9oLyTxMM4bqIc.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/5nhp41gx49vXjwXuDXJwQrRFsng.jpg",
+      "releaseInfo": "2003",
+      "imdbRating": "7.1",
+      "genres": [
+        "Komedia",
+        "Familijny",
+        "Fantasy"
+      ]
+    },
+    {
       "id": "tt14948432",
       "type": "movie",
       "name": "Czerwona jedynka",
@@ -126,22 +126,6 @@
         "Przygodowy",
         "Komedia",
         "Fantasy"
-      ]
-    },
-    {
-      "id": "tt3783958",
-      "type": "movie",
-      "name": "La La Land",
-      "posterShape": "poster",
-      "description": "Mia jest początkującą aktorką, która w oczekiwaniu na szansę pracuje jako kelnerka. Sebastian to muzyk jazzowy, który zamiast nagrywać płyty, gra do kotleta w podrzędnej knajpce. Gdy drogi tych dwojga przetną się, połączy ich wspólne pragni",
-      "poster": "https://image.tmdb.org/t/p/w500/uDO8zWDhfWwoFdKS4fzkUJt0Rf0.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/nlPCdZlHtRNcF6C9hzUH4ebmV1w.jpg",
-      "releaseInfo": "2016",
-      "imdbRating": "8.0",
-      "genres": [
-        "Komedia",
-        "Dramat",
-        "Romans"
       ]
     },
     {
@@ -176,6 +160,22 @@
       ]
     },
     {
+      "id": "tt3783958",
+      "type": "movie",
+      "name": "La La Land",
+      "posterShape": "poster",
+      "description": "Mia jest początkującą aktorką, która w oczekiwaniu na szansę pracuje jako kelnerka. Sebastian to muzyk jazzowy, który zamiast nagrywać płyty, gra do kotleta w podrzędnej knajpce. Gdy drogi tych dwojga przetną się, połączy ich wspólne pragni",
+      "poster": "https://image.tmdb.org/t/p/w500/uDO8zWDhfWwoFdKS4fzkUJt0Rf0.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/nlPCdZlHtRNcF6C9hzUH4ebmV1w.jpg",
+      "releaseInfo": "2016",
+      "imdbRating": "8.0",
+      "genres": [
+        "Komedia",
+        "Dramat",
+        "Romans"
+      ]
+    },
+    {
       "id": "tt7131622",
       "type": "movie",
       "name": "Pewnego razu… w Hollywood",
@@ -189,21 +189,6 @@
         "Komedia",
         "Dramat",
         "Thriller"
-      ]
-    },
-    {
-      "id": "tt0120382",
-      "type": "movie",
-      "name": "Truman Show",
-      "posterShape": "poster",
-      "description": "Truman Burbank mieszka w uroczym nadmorskim miasteczku i wiedzie przeciętne, raczej szczęśliwe życie u boku kochającej żony Meryl. To, co dla wielu byłoby nieziszczalnym marzeniem, Truman otrzymał bez specjalnego wysiłku. Właśnie - otrzymał",
-      "poster": "https://image.tmdb.org/t/p/w500/4BuOoIULkVhVYMKGg0JISxgl34f.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/rmiG2uwcNoGFmBKMoa1pIcf514L.jpg",
-      "releaseInfo": "1998",
-      "imdbRating": "8.2",
-      "genres": [
-        "Komedia",
-        "Dramat"
       ]
     },
     {
@@ -222,33 +207,16 @@
       ]
     },
     {
-      "id": "tt32565993",
+      "id": "tt0120382",
       "type": "movie",
-      "name": "Sprawiedliwość owiec",
+      "name": "Truman Show",
       "posterShape": "poster",
-      "description": "George Hardy, pasterz, kocha swoje owce i hoduje je wyłącznie dla ich wełny. Każdego wieczoru czyta im na głos kryminał, udając, że owce nie potrafią go zrozumieć, nigdy nie podejrzewając, że nie tylko rozumieją, ale po lekturze przez długi",
-      "poster": "https://image.tmdb.org/t/p/w500/sy2BxTT8vUF0x0hrsPzNBiCNSB8.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/g6uEVedSBXsZ3QuXKP4WDCeSsOy.jpg",
-      "releaseInfo": "2026",
-      "imdbRating": "7.3",
+      "description": "Truman Burbank mieszka w uroczym nadmorskim miasteczku i wiedzie przeciętne, raczej szczęśliwe życie u boku kochającej żony Meryl. To, co dla wielu byłoby nieziszczalnym marzeniem, Truman otrzymał bez specjalnego wysiłku. Właśnie - otrzymał",
+      "poster": "https://image.tmdb.org/t/p/w500/4BuOoIULkVhVYMKGg0JISxgl34f.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/rmiG2uwcNoGFmBKMoa1pIcf514L.jpg",
+      "releaseInfo": "1998",
+      "imdbRating": "8.2",
       "genres": [
-        "Komedia",
-        "Tajemnica",
-        "Familijny"
-      ]
-    },
-    {
-      "id": "tt33071426",
-      "type": "movie",
-      "name": "Drama",
-      "posterShape": "poster",
-      "description": "Pozornie idealna para przechodzi kryzys, gdy na kilka dni przed ślubem na jaw wychodzą skrywane tajemnice.",
-      "poster": "https://image.tmdb.org/t/p/w500/hLh6Ivz2Iyl0dr1QGN11GMiFYIh.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/1oKLEA9JOhvaBwLpqjROisvWMy7.jpg",
-      "releaseInfo": "2026",
-      "imdbRating": "7.1",
-      "genres": [
-        "Romans",
         "Komedia",
         "Dramat"
       ]
@@ -269,34 +237,19 @@
       ]
     },
     {
-      "id": "tt8946378",
+      "id": "tt33071426",
       "type": "movie",
-      "name": "Na noże",
+      "name": "Drama",
       "posterShape": "poster",
-      "description": "Słynny autor powieści kryminalnych Harlan Trombley zostaje znaleziony martwy w swej posiadłości dzień po 85-tych urodzinach. Śledztwo prowadzi równie elegancki, co dociekliwy detektyw Benoit Blanc. Dzień przed fatalnym zejściem Trombleya w",
-      "poster": "https://image.tmdb.org/t/p/w500/fIcDjkeKcLcKuADQHK0MKl5uag2.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/4HWAQu28e2yaWrtupFPGFkdNU7V.jpg",
-      "releaseInfo": "2019",
-      "imdbRating": "7.9",
+      "description": "Pozornie idealna para przechodzi kryzys, gdy na kilka dni przed ślubem na jaw wychodzą skrywane tajemnice.",
+      "poster": "https://image.tmdb.org/t/p/w500/hLh6Ivz2Iyl0dr1QGN11GMiFYIh.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/1oKLEA9JOhvaBwLpqjROisvWMy7.jpg",
+      "releaseInfo": "2026",
+      "imdbRating": "7.1",
       "genres": [
+        "Romans",
         "Komedia",
-        "Kryminał",
-        "Tajemnica"
-      ]
-    },
-    {
-      "id": "tt0458352",
-      "type": "movie",
-      "name": "Diabeł ubiera się u Prady",
-      "posterShape": "poster",
-      "description": "Młoda dziewczyna zdobywa upragnioną pracę w jednym z najbardziej prestiżowych nowojorskich magazynów poświęconych modzie, mając nadzieję, że otworzy jej to drogę do wielkiej kariery. Pech w tym, że jej bezwzględna szefowa to kobieta z piekł",
-      "poster": "https://image.tmdb.org/t/p/w500/8PLZbXClHZog3aAEkesGp5K8dUs.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/gkh6Nt8DtY1XT4gQsyFq9XAVJlJ.jpg",
-      "releaseInfo": "2006",
-      "imdbRating": "7.0",
-      "genres": [
-        "Dramat",
-        "Komedia"
+        "Dramat"
       ]
     },
     {
@@ -316,36 +269,50 @@
       ]
     },
     {
-      "id": "tt35298123",
+      "id": "tt0458352",
       "type": "movie",
-      "name": "Miłość, śmierć i dojrzewanie w Camp Miasma",
+      "name": "Diabeł ubiera się u Prady",
       "posterShape": "poster",
-      "description": "Po latach nieudanych kontynuacji franczyzy „Camp Miasma” młoda reżyserka obsadza dawną „final girl” serii w swoim projekcie. Wkrótce ich relacja wymyka się spod kontroli.",
-      "poster": "https://image.tmdb.org/t/p/w500/jwbVm2KTB5KOLauXkmJAegzZnhg.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/d1n2ySWSanU34eEsluRjfrjRq52.jpg",
-      "releaseInfo": "2026",
-      "imdbRating": "6.4",
+      "description": "Młoda dziewczyna zdobywa upragnioną pracę w jednym z najbardziej prestiżowych nowojorskich magazynów poświęconych modzie, mając nadzieję, że otworzy jej to drogę do wielkiej kariery. Pech w tym, że jej bezwzględna szefowa to kobieta z piekł",
+      "poster": "https://image.tmdb.org/t/p/w500/8PLZbXClHZog3aAEkesGp5K8dUs.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/gkh6Nt8DtY1XT4gQsyFq9XAVJlJ.jpg",
+      "releaseInfo": "2006",
+      "imdbRating": "7.0",
       "genres": [
-        "Komedia",
-        "Horror",
-        "Romans"
+        "Dramat",
+        "Komedia"
       ]
     },
     {
-      "id": "tt14205554",
+      "id": "tt8946378",
       "type": "movie",
-      "name": "K-popowe łowczynie demonów",
+      "name": "Na noże",
       "posterShape": "poster",
-      "description": "Gwiazdy K-popu Rumi, Mira i Zoey w przerwach między koncertami na pełnych stadionach bronią fanów przed nadnaturalnymi zagrożeniami, korzystając ze swoich tajemnych mocy.",
-      "poster": "https://image.tmdb.org/t/p/w500/aYm6w4caAZr3aD8EDlxZSdQDdxe.jpg",
-      "background": "https://image.tmdb.org/t/p/w1280/w3Bi0wygeFQctn6AqFTwhGNXRwL.jpg",
-      "releaseInfo": "2025",
-      "imdbRating": "7.4",
+      "description": "Słynny autor powieści kryminalnych Harlan Trombley zostaje znaleziony martwy w swej posiadłości dzień po 85-tych urodzinach. Śledztwo prowadzi równie elegancki, co dociekliwy detektyw Benoit Blanc. Dzień przed fatalnym zejściem Trombleya w",
+      "poster": "https://image.tmdb.org/t/p/w500/fIcDjkeKcLcKuADQHK0MKl5uag2.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/4HWAQu28e2yaWrtupFPGFkdNU7V.jpg",
+      "releaseInfo": "2019",
+      "imdbRating": "7.9",
       "genres": [
-        "Fantasy",
-        "Muzyczny",
         "Komedia",
-        "Animacja"
+        "Kryminał",
+        "Tajemnica"
+      ]
+    },
+    {
+      "id": "tt32565993",
+      "type": "movie",
+      "name": "Sprawiedliwość owiec",
+      "posterShape": "poster",
+      "description": "George Hardy, pasterz, kocha swoje owce i hoduje je wyłącznie dla ich wełny. Każdego wieczoru czyta im na głos kryminał, udając, że owce nie potrafią go zrozumieć, nigdy nie podejrzewając, że nie tylko rozumieją, ale po lekturze przez długi",
+      "poster": "https://image.tmdb.org/t/p/w500/sy2BxTT8vUF0x0hrsPzNBiCNSB8.jpg",
+      "background": "https://image.tmdb.org/t/p/w1280/g6uEVedSBXsZ3QuXKP4WDCeSsOy.jpg",
+      "releaseInfo": "2026",
+      "imdbRating": "7.3",
+      "genres": [
+        "Komedia",
+        "Tajemnica",
+        "Familijny"
       ]
     }
   ]
